@@ -1895,6 +1895,164 @@
         "en": "ことにしました = I or we decided. ことになりました = it was decided. Notices use the softer one.",
         "ms": "ことにしました = saya atau kami memutuskan. ことになりました = telah diputuskan. Notis guna yang lebih lembut."
       }
+    },
+    {
+      "id": "ja-pai-45",
+      "type": "choose",
+      "band": 4,
+      "topic": "state",
+      "context": "Reporting on a plant after a storm",
+      "prompt": "一部の配管が___ことが、点検で分かりました。",
+      "options": [
+        {
+          "text": "外れていた",
+          "meaning": {
+            "en": "外れていた = had come off; the state found",
+            "ms": "外れていた = telah tercabut; keadaan yang ditemui"
+          },
+          "why": {
+            "en": "Nobody did it on purpose: 外れる + ていた.",
+            "ms": "Tiada siapa sengaja melakukannya: 外れる + ていた."
+          }
+        },
+        {
+          "text": "外していた",
+          "meaning": {
+            "en": "外していた = had taken (it) off",
+            "ms": "外していた = telah menanggalkannya"
+          },
+          "why": {
+            "en": "With が, the pipes would be the ones taking something off.",
+            "ms": "Dengan が, paip itu pula yang menanggalkan sesuatu."
+          }
+        },
+        {
+          "text": "外してあった",
+          "meaning": {
+            "en": "外してあった = had been taken off on purpose",
+            "ms": "外してあった = sengaja ditanggalkan"
+          },
+          "why": {
+            "en": "てある says somebody did it for a reason. A storm has none.",
+            "ms": "てある bermaksud seseorang sengaja melakukannya. Ribut tidak begitu."
+          }
+        }
+      ],
+      "rule": {
+        "en": "\"It happens\" verb + ている = the state you see (電気がついている). \"Do it\" verb + てある = someone did it for a reason (電気がつけてある).",
+        "ms": "Kata kerja \"berlaku\" + ている = keadaan yang dilihat (電気がついている). Kata kerja \"membuat\" + てある = seseorang sengaja membuatnya (電気がつけてある)."
+      }
+    },
+    {
+      "id": "ja-pai-46",
+      "type": "fix",
+      "band": 4,
+      "topic": "blame",
+      "context": "Explaining a delay honestly",
+      "sentence": "担当者への 引き継ぎが 不十分で、 ご連絡が [遅らせて] しまいました。",
+      "options": [
+        {
+          "text": "遅れて",
+          "meaning": {
+            "en": "遅れて = became late",
+            "ms": "遅れて = menjadi lewat"
+          },
+          "why": {
+            "en": "ご連絡が遅れる: the reply is late, and しまいました shows regret.",
+            "ms": "ご連絡が遅れる: maklum balas lewat, dan しまいました menunjukkan kesal."
+          }
+        },
+        {
+          "text": "遅くて",
+          "meaning": {
+            "en": "遅くて = is late and ...; an adjective",
+            "ms": "遅くて = lewat dan ...; kata adjektif"
+          },
+          "why": {
+            "en": "しまう follows a verb.",
+            "ms": "しまう mengikuti kata kerja."
+          }
+        },
+        {
+          "text": "遅れさせて",
+          "meaning": {
+            "en": "遅れさせて = made or let (someone) be late",
+            "ms": "遅れさせて = menyebabkan (seseorang) lewat"
+          },
+          "why": {
+            "en": "が marks the reply itself, so nothing is being made late.",
+            "ms": "が menandakan maklum balas itu sendiri."
+          }
+        }
+      ],
+      "corrected": "担当者への 引き継ぎが 不十分で、 ご連絡が 遅れて しまいました。",
+      "rule": {
+        "en": "が + 遅れる, を + 遅らせる. If you decided to wait, say so: ご連絡を遅らせました.",
+        "ms": "が + 遅れる, を + 遅らせる. Jika anda yang memutuskan untuk menunggu: ご連絡を遅らせました."
+      }
+    },
+    {
+      "id": "ja-pai-47",
+      "type": "choose",
+      "band": 4,
+      "topic": "pairs",
+      "context": "Talking about a merger",
+      "prompt": "両社の強みを___、新しい市場を開拓してまいります。",
+      "options": [
+        {
+          "text": "生かし",
+          "meaning": {
+            "en": "生かし = make use of (something)",
+            "ms": "生かし = memanfaatkan (sesuatu)"
+          },
+          "why": {
+            "en": "を + 生かす: you put the strength to use.",
+            "ms": "を + 生かす: anda memanfaatkan kekuatan itu."
+          }
+        },
+        {
+          "text": "生き",
+          "meaning": {
+            "en": "生き = live, be alive",
+            "ms": "生き = hidup"
+          },
+          "why": {
+            "en": "強みが生きる is fine with が, but not with を.",
+            "ms": "強みが生きる betul dengan が, tetapi bukan dengan を."
+          }
+        },
+        {
+          "text": "生かされ",
+          "meaning": {
+            "en": "生かされ = be put to use",
+            "ms": "生かされ = dimanfaatkan"
+          },
+          "why": {
+            "en": "The passive takes が: 強みが生かされる.",
+            "ms": "Pasif menerima が: 強みが生かされる."
+          }
+        }
+      ],
+      "rule": {
+        "en": "を + the \"do it\" verb (ドアを開ける). が + the \"it happens\" verb (ドアが開く). Malay often uses one word, buka, for both.",
+        "ms": "を + kata kerja \"membuat\" (ドアを開ける). が + kata kerja \"berlaku\" (ドアが開く). Bahasa Melayu sering guna satu kata, buka, untuk kedua-duanya."
+      }
+    },
+    {
+      "id": "ja-pai-48",
+      "type": "build",
+      "band": 4,
+      "topic": "blame",
+      "context": "Announcing a change softly",
+      "target": "来月より 受付の 場所が 二階に 変わります。",
+      "distractors": [
+        "変えます"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "A notice says 変わります and not 変えます: the change is the news, not who made it.",
+        "ms": "Notis menyebut 変わります, bukan 変えます: perubahan itu beritanya, bukan siapa yang membuatnya."
+      }
     }
   ]
 }

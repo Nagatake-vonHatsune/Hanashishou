@@ -1,0 +1,2007 @@
+{
+  "id": "ms-linkers",
+  "kind": "grammar",
+  "icon": "🔗",
+  "order": 8,
+  "group": "trouble",
+  "title": {
+    "en": "Joining ideas: yang, bahawa, walaupun",
+    "ja": "文をつなぐ：yang・bahawa・walaupun",
+    "ja_en": "Joining sentences: yang, bahawa, walaupun",
+    "ms": "Menyambung idea: yang, bahawa, walaupun"
+  },
+  "summary": {
+    "en": "yang and bahawa, reasons and results, even though and so that, and time words. In Japanese the joining word comes last. In Malay it comes first.",
+    "ja": "yang と bahawa、理由と結果、「〜けれど」「〜ように」、時の言葉。日本語ではつなぐ言葉が後ろに来ますが、マレー語では前に来ます。",
+    "ja_en": "yang and bahawa, reason and result, \"although\", \"so that\", words of time. In Japanese the linking word comes after; in Malay it comes in front.",
+    "ms": "yang dan bahawa, sebab dan akibat, walaupun dan supaya, serta kata masa. Dalam bahasa Jepun kata hubung di belakang, dalam bahasa Melayu di hadapan."
+  },
+  "topics": {
+    "yang": {
+      "en": "yang and bahawa",
+      "ja": "yang と bahawa",
+      "ja_en": "yang and bahawa",
+      "ms": "yang dan bahawa"
+    },
+    "reason": {
+      "en": "Reason, result, purpose",
+      "ja": "理由・結果・目的",
+      "ja_en": "Reason, result, purpose",
+      "ms": "Sebab, akibat, tujuan"
+    },
+    "contrast": {
+      "en": "Contrast: tetapi, walaupun, manakala",
+      "ja": "逆のこと・比べること：tetapi・walaupun・manakala",
+      "ja_en": "Contrast and comparison: tetapi, walaupun, manakala",
+      "ms": "Pertentangan: tetapi, walaupun, manakala"
+    },
+    "time_if": {
+      "en": "When, while, if",
+      "ja": "〜とき・〜ながら・〜たら",
+      "ja_en": "When, while, if",
+      "ms": "Apabila, semasa, jika"
+    }
+  },
+  "items": [
+    {
+      "id": "ms-lin-01",
+      "type": "choose",
+      "band": 2,
+      "topic": "yang",
+      "context": "Pointing someone out at a party",
+      "prompt": "Lelaki ___ memakai baju biru itu bos saya.",
+      "options": [
+        {
+          "text": "yang",
+          "meaning": {
+            "en": "yang = who, that; joins the description to the noun",
+            "ja": "yang＝名詞に説明をつなぐ言葉",
+            "ja_en": "yang = the word joining a description to a noun"
+          },
+          "why": {
+            "en": "lelaki yang memakai baju biru = 青い服を着ている男の人.",
+            "ja": "lelaki yang memakai baju biru＝青い服を着ている男の人。",
+            "ja_en": "lelaki yang memakai baju biru = the man wearing blue."
+          }
+        },
+        {
+          "text": "bahawa",
+          "meaning": {
+            "en": "bahawa = that, before a whole sentence",
+            "ja": "bahawa＝〜ということ（文の前）",
+            "ja_en": "bahawa = that (before a sentence)"
+          },
+          "why": {
+            "en": "bahawa follows say, think and know, not a noun like lelaki.",
+            "ja": "bahawa は「言う・思う」などの後に使い、lelaki のような名詞にはつきません。",
+            "ja_en": "bahawa is used after say, think, not after nouns such as lelaki."
+          }
+        },
+        {
+          "text": "siapa",
+          "meaning": {
+            "en": "siapa = who? (a question)",
+            "ja": "siapa＝だれ（質問）",
+            "ja_en": "siapa = who (question)"
+          },
+          "why": {
+            "en": "English uses \"who\" for both. Malay uses siapa only to ask.",
+            "ja": "siapa は質問だけに使います。",
+            "ja_en": "siapa is used only for questions."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本.",
+        "ja": "名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。",
+        "ja_en": "The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought)."
+      }
+    },
+    {
+      "id": "ms-lin-02",
+      "type": "choose",
+      "band": 2,
+      "topic": "yang",
+      "context": "Choosing a present",
+      "prompt": "Saya hendak beli beg ___ untuk ibu saya.",
+      "options": [
+        {
+          "text": "yang ringan",
+          "meaning": {
+            "en": "yang ringan = a light one; yang can come before an adjective",
+            "ja": "yang ringan＝軽いもの",
+            "ja_en": "yang ringan = a light one"
+          },
+          "why": {
+            "en": "beg yang ringan: the noun first, then the description.",
+            "ja": "beg yang ringan：名詞が先、説明が後です。",
+            "ja_en": "beg yang ringan: noun first, description after."
+          }
+        },
+        {
+          "text": "ringan yang",
+          "meaning": {
+            "en": "ringan yang = the Japanese order",
+            "ja": "ringan yang＝日本語の順番",
+            "ja_en": "ringan yang = the Japanese order"
+          },
+          "why": {
+            "en": "Japanese puts 軽い before かばん. Malay puts it after.",
+            "ja": "日本語は「軽い」が先ですが、マレー語は後です。",
+            "ja_en": "In Japanese \"light\" is first, in Malay it is after."
+          }
+        },
+        {
+          "text": "ringannya",
+          "meaning": {
+            "en": "ringannya = its lightness; \"how light!\"",
+            "ja": "ringannya＝その軽さ、「なんて軽い」",
+            "ja_en": "ringannya = its lightness, \"how light\""
+          },
+          "why": {
+            "en": "It is a noun or an exclamation. It does not describe beg.",
+            "ja": "名詞か感嘆の言葉で、beg の説明にはなりません。",
+            "ja_en": "A noun or exclamation, not a description of beg."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本.",
+        "ja": "名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。",
+        "ja_en": "The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought)."
+      }
+    },
+    {
+      "id": "ms-lin-03",
+      "type": "fix",
+      "band": 2,
+      "topic": "yang",
+      "context": "Talking about a restaurant",
+      "sentence": "[Kami makan yang restoran] semalam sangat bagus.",
+      "options": [
+        {
+          "text": "Restoran yang kami pergi",
+          "meaning": {
+            "en": "Restoran yang kami pergi = the restaurant we went to",
+            "ja": "Restoran yang kami pergi＝私たちが行ったレストラン",
+            "ja_en": "Restoran yang kami pergi = the restaurant we went to"
+          },
+          "why": {
+            "en": "Noun first: restoran + yang + kami pergi.",
+            "ja": "名詞が先：restoran＋yang＋kami pergi。",
+            "ja_en": "Noun first: restoran + yang + kami pergi."
+          }
+        },
+        {
+          "text": "Yang kami pergi restoran",
+          "meaning": {
+            "en": "Yang kami pergi restoran = the noun at the end",
+            "ja": "Yang kami pergi restoran＝名詞が最後に来た形",
+            "ja_en": "Yang kami pergi restoran = the noun has come last"
+          },
+          "why": {
+            "en": "That is the Japanese order.",
+            "ja": "それは日本語の順番です。",
+            "ja_en": "That is Japanese order."
+          }
+        },
+        {
+          "text": "Restoran bahawa kami pergi",
+          "meaning": {
+            "en": "Restoran bahawa kami pergi = bahawa after a noun",
+            "ja": "Restoran bahawa kami pergi＝名詞の後に bahawa を使った形",
+            "ja_en": "Restoran bahawa kami pergi = bahawa used after a noun"
+          },
+          "why": {
+            "en": "Describing a noun takes yang.",
+            "ja": "名詞の説明は yang です。",
+            "ja_en": "Describing a noun takes yang."
+          }
+        }
+      ],
+      "corrected": "Restoran yang kami pergi semalam sangat bagus.",
+      "rule": {
+        "en": "The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本.",
+        "ja": "名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。",
+        "ja_en": "The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought)."
+      }
+    },
+    {
+      "id": "ms-lin-04",
+      "type": "build",
+      "band": 2,
+      "topic": "yang",
+      "context": "Asking about a book",
+      "target": "Buku yang awak pinjam itu buku siapa?",
+      "distractors": [
+        "bahawa"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本.",
+        "ja": "名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。",
+        "ja_en": "The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought)."
+      }
+    },
+    {
+      "id": "ms-lin-05",
+      "type": "choose",
+      "band": 2,
+      "topic": "reason",
+      "context": "Telling your teacher why you were late",
+      "prompt": "Maaf, saya lambat ___ jalan sesak.",
+      "options": [
+        {
+          "text": "kerana",
+          "meaning": {
+            "en": "kerana = because; the reason follows",
+            "ja": "kerana＝〜から、〜ので。後に理由が来る",
+            "ja_en": "kerana = because. The reason follows"
+          },
+          "why": {
+            "en": "kerana + jalan sesak. 渋滞だった「から」.",
+            "ja": "kerana の後に理由（jalan sesak）を言います。",
+            "ja_en": "After kerana, say the reason (jalan sesak)."
+          }
+        },
+        {
+          "text": "jadi",
+          "meaning": {
+            "en": "jadi = so; the result follows",
+            "ja": "jadi＝だから。後に結果が来る",
+            "ja_en": "jadi = so. The result follows"
+          },
+          "why": {
+            "en": "Jalan sesak, jadi saya lambat: the other way round.",
+            "ja": "Jalan sesak, jadi saya lambat なら正しい順です。",
+            "ja_en": "Jalan sesak, jadi saya lambat would be the right order."
+          }
+        },
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that",
+            "ja": "supaya＝〜するように",
+            "ja_en": "supaya = so that"
+          },
+          "why": {
+            "en": "You were not late in order to have a traffic jam.",
+            "ja": "渋滞になるように遅れたのではありません。",
+            "ja_en": "You were not late so that there would be a jam."
+          }
+        }
+      ],
+      "rule": {
+        "en": "kerana + the reason. jadi, oleh itu + the result. The linking word stands in front of its part, unlike から and ので.",
+        "ja": "kerana＋理由。jadi・oleh itu＋結果。「から・ので」と違い、つなぐ言葉は前に来ます。",
+        "ja_en": "kerana + reason. jadi, oleh itu + result. Unlike \"kara, node\", the linking word comes in front."
+      }
+    },
+    {
+      "id": "ms-lin-06",
+      "type": "choose",
+      "band": 2,
+      "topic": "reason",
+      "context": "Explaining why you study",
+      "prompt": "Saya belajar bahasa Melayu ___ bercakap dengan jiran saya.",
+      "options": [
+        {
+          "text": "untuk",
+          "meaning": {
+            "en": "untuk = in order to; the same person does both",
+            "ja": "untuk＝〜ために。同じ人がする",
+            "ja_en": "untuk = in order to. Same person"
+          },
+          "why": {
+            "en": "I study, and I speak: untuk.",
+            "ja": "勉強するのも話すのも私なので untuk です。",
+            "ja_en": "I both study and speak, so untuk."
+          }
+        },
+        {
+          "text": "kerana",
+          "meaning": {
+            "en": "kerana = because; a reason, not an aim",
+            "ja": "kerana＝〜から。目的ではなく理由",
+            "ja_en": "kerana = because. A reason, not an aim"
+          },
+          "why": {
+            "en": "kerana needs a full reason: kerana saya mahu bercakap ....",
+            "ja": "kerana なら kerana saya mahu bercakap … と文にします。",
+            "ja_en": "With kerana, make a sentence: kerana saya mahu bercakap ...."
+          }
+        },
+        {
+          "text": "jadi",
+          "meaning": {
+            "en": "jadi = so, therefore",
+            "ja": "jadi＝だから",
+            "ja_en": "jadi = so"
+          },
+          "why": {
+            "en": "jadi gives a result, not an aim.",
+            "ja": "jadi は目的ではなく結果です。",
+            "ja_en": "jadi gives a result, not an aim."
+          }
+        }
+      ],
+      "rule": {
+        "en": "untuk + verb: the same person does both. supaya or agar + sentence: so that someone or something else can.",
+        "ja": "untuk＋動詞：同じ人がするとき（〜ために）。supaya・agar＋文：ほかの人や物がそうなるように（〜ように）。",
+        "ja_en": "untuk + verb: when the same person does it (in order to). supaya, agar + sentence: so that others become so."
+      }
+    },
+    {
+      "id": "ms-lin-07",
+      "type": "fix",
+      "band": 2,
+      "topic": "reason",
+      "context": "Talking about the weather",
+      "sentence": "Hujan lebat [supaya] kami tidak jadi pergi ke pantai.",
+      "options": [
+        {
+          "text": "jadi",
+          "meaning": {
+            "en": "jadi = so",
+            "ja": "jadi＝だから、それで",
+            "ja_en": "jadi = so"
+          },
+          "why": {
+            "en": "Rain first, then the result.",
+            "ja": "雨が原因で、後が結果です。",
+            "ja_en": "Rain is the cause and what follows is the result."
+          }
+        },
+        {
+          "text": "kerana",
+          "meaning": {
+            "en": "kerana = because",
+            "ja": "kerana＝〜から",
+            "ja_en": "kerana = because"
+          },
+          "why": {
+            "en": "That would make the cancelled trip the cause of the rain.",
+            "ja": "行かなかったことが雨の原因になってしまいます。",
+            "ja_en": "Not going would become the cause of the rain."
+          }
+        },
+        {
+          "text": "untuk",
+          "meaning": {
+            "en": "untuk = in order to",
+            "ja": "untuk＝〜ために",
+            "ja_en": "untuk = in order to"
+          },
+          "why": {
+            "en": "The rain has no aim.",
+            "ja": "雨に目的はありません。",
+            "ja_en": "The rain has no aim."
+          }
+        }
+      ],
+      "corrected": "Hujan lebat jadi kami tidak jadi pergi ke pantai.",
+      "rule": {
+        "en": "kerana + the reason. jadi, oleh itu + the result. The linking word stands in front of its part, unlike から and ので.",
+        "ja": "kerana＋理由。jadi・oleh itu＋結果。「から・ので」と違い、つなぐ言葉は前に来ます。",
+        "ja_en": "kerana + reason. jadi, oleh itu + result. Unlike \"kara, node\", the linking word comes in front."
+      }
+    },
+    {
+      "id": "ms-lin-08",
+      "type": "build",
+      "band": 2,
+      "topic": "reason",
+      "context": "Asking a friend to speak up",
+      "target": "Tolong cakap kuat sikit supaya semua orang boleh dengar.",
+      "distractors": [
+        "untuk"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "untuk + verb: the same person does both. supaya or agar + sentence: so that someone or something else can.",
+        "ja": "untuk＋動詞：同じ人がするとき（〜ために）。supaya・agar＋文：ほかの人や物がそうなるように（〜ように）。",
+        "ja_en": "untuk + verb: when the same person does it (in order to). supaya, agar + sentence: so that others become so."
+      }
+    },
+    {
+      "id": "ms-lin-09",
+      "type": "choose",
+      "band": 2,
+      "topic": "contrast",
+      "context": "Talking about a cheap shop",
+      "prompt": "Kedai itu kecil, ___ barangnya banyak.",
+      "options": [
+        {
+          "text": "tetapi",
+          "meaning": {
+            "en": "tetapi = but",
+            "ja": "tetapi＝しかし、〜が",
+            "ja_en": "tetapi = but"
+          },
+          "why": {
+            "en": "Small, but well stocked: two facts that pull apart.",
+            "ja": "小さい「が」品物は多い。反対のことをつなぎます。",
+            "ja_en": "Small \"but\" many goods. Joins opposites."
+          }
+        },
+        {
+          "text": "walaupun",
+          "meaning": {
+            "en": "walaupun = even though; the surprising fact follows",
+            "ja": "walaupun＝〜けれども。後に意外な事実が来る",
+            "ja_en": "walaupun = although. The surprising fact follows"
+          },
+          "why": {
+            "en": "Turn it round: Walaupun kedai itu kecil, barangnya banyak.",
+            "ja": "Walaupun kedai itu kecil, barangnya banyak なら正しいです。",
+            "ja_en": "Walaupun kedai itu kecil, barangnya banyak is right."
+          }
+        },
+        {
+          "text": "jadi",
+          "meaning": {
+            "en": "jadi = so",
+            "ja": "jadi＝だから",
+            "ja_en": "jadi = so"
+          },
+          "why": {
+            "en": "Being small is not the reason for having many goods.",
+            "ja": "小さいことは品物が多い理由になりません。",
+            "ja_en": "Being small is not a reason for many goods."
+          }
+        }
+      ],
+      "rule": {
+        "en": "tetapi (tapi in speech) stands before the second fact. walaupun stands before the first one.",
+        "ja": "tetapi（会話では tapi）は後の事実の前に、walaupun は先の事実の前に置きます。",
+        "ja_en": "tetapi (tapi in speech) goes before the second fact, walaupun before the first."
+      }
+    },
+    {
+      "id": "ms-lin-10",
+      "type": "build",
+      "band": 2,
+      "topic": "contrast",
+      "context": "Talking about a hard worker",
+      "target": "Walaupun dia penat, dia masih datang ke kelas.",
+      "distractors": [
+        "tetapi"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "walaupun or meskipun opens the sentence, and you do not add tetapi in the second half.",
+        "ja": "walaupun・meskipun で始めたら、後半に tetapi はつけません。",
+        "ja_en": "If you start with walaupun or meskipun, do not add tetapi in the second half."
+      }
+    },
+    {
+      "id": "ms-lin-11",
+      "type": "choose",
+      "band": 2,
+      "topic": "time_if",
+      "context": "Giving instructions to a visitor",
+      "prompt": "___ Encik sampai di lobi, tolong telefon saya.",
+      "options": [
+        {
+          "text": "Apabila",
+          "meaning": {
+            "en": "Apabila = when (it happens)",
+            "ja": "Apabila＝〜したら、〜とき",
+            "ja_en": "Apabila = when"
+          },
+          "why": {
+            "en": "You are sure he will arrive, so \"when\".",
+            "ja": "着くことは決まっているので apabila です。",
+            "ja_en": "It is certain he will arrive, so apabila."
+          }
+        },
+        {
+          "text": "Sambil",
+          "meaning": {
+            "en": "Sambil = while doing (two things at once)",
+            "ja": "Sambil＝〜しながら",
+            "ja_en": "Sambil = while doing"
+          },
+          "why": {
+            "en": "Arriving and phoning are not done together.",
+            "ja": "着くことと電話を同時にするのではありません。",
+            "ja_en": "You do not arrive and phone at the same time."
+          }
+        },
+        {
+          "text": "Selagi",
+          "meaning": {
+            "en": "Selagi = as long as",
+            "ja": "Selagi＝〜する限り",
+            "ja_en": "Selagi = as long as"
+          },
+          "why": {
+            "en": "selagi is for something that goes on.",
+            "ja": "selagi は続いていることに使います。",
+            "ja_en": "selagi is for something continuing."
+          }
+        }
+      ],
+      "rule": {
+        "en": "apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if.",
+        "ja": "apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。",
+        "ja_en": "apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if."
+      }
+    },
+    {
+      "id": "ms-lin-12",
+      "type": "fix",
+      "band": 2,
+      "topic": "time_if",
+      "context": "Cooking with the radio on",
+      "sentence": "Saya suka mendengar radio [sehingga] memasak.",
+      "options": [
+        {
+          "text": "sambil",
+          "meaning": {
+            "en": "sambil = while (I do two things)",
+            "ja": "sambil＝〜しながら",
+            "ja_en": "sambil = while (doing two things)"
+          },
+          "why": {
+            "en": "聞きながら料理する: one person, two things at once.",
+            "ja": "一人が同時に二つのことをします。",
+            "ja_en": "One person does two things at the same time."
+          }
+        },
+        {
+          "text": "sejak",
+          "meaning": {
+            "en": "sejak = since",
+            "ja": "sejak＝〜てから、〜以来",
+            "ja_en": "sejak = since"
+          },
+          "why": {
+            "en": "sejak needs a starting point in the past.",
+            "ja": "sejak には過去の始まりの時が必要です。",
+            "ja_en": "sejak needs a past starting point."
+          }
+        },
+        {
+          "text": "sebelum",
+          "meaning": {
+            "en": "sebelum = before",
+            "ja": "sebelum＝〜する前に",
+            "ja_en": "sebelum = before"
+          },
+          "why": {
+            "en": "You listen while you cook, not before.",
+            "ja": "料理の前ではなく、同時です。",
+            "ja_en": "It is at the same time, not before."
+          }
+        }
+      ],
+      "corrected": "Saya suka mendengar radio sambil memasak.",
+      "rule": {
+        "en": "apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if.",
+        "ja": "apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。",
+        "ja_en": "apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if."
+      }
+    },
+    {
+      "id": "ms-lin-13",
+      "type": "build",
+      "band": 2,
+      "topic": "time_if",
+      "context": "Planning a trip",
+      "target": "Kalau esok tidak hujan, kita pergi ke Taman Botani.",
+      "distractors": [
+        "Apabila"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if.",
+        "ja": "apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。",
+        "ja_en": "apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if."
+      }
+    },
+    {
+      "id": "ms-lin-14",
+      "type": "choose",
+      "band": 3,
+      "topic": "yang",
+      "context": "Reporting what the client said",
+      "prompt": "Puan Lim berkata ___ sampel itu belum sampai.",
+      "options": [
+        {
+          "text": "bahawa",
+          "meaning": {
+            "en": "bahawa = that; opens what was said",
+            "ja": "bahawa＝〜と（言った内容の前）",
+            "ja_en": "bahawa = that (before what was said)"
+          },
+          "why": {
+            "en": "「サンプルがまだ届いていない」と = bahawa sampel itu belum sampai.",
+            "ja": "「〜と」が前に来ると考えます。",
+            "ja_en": "Think of \"to\" coming in front."
+          }
+        },
+        {
+          "text": "yang",
+          "meaning": {
+            "en": "yang = who, that; describes a noun",
+            "ja": "yang＝名詞を説明する",
+            "ja_en": "yang = describes a noun"
+          },
+          "why": {
+            "en": "There is no noun before it to describe.",
+            "ja": "説明する名詞が前にありません。",
+            "ja_en": "There is no noun in front to describe."
+          }
+        },
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that, asking someone to",
+            "ja": "supaya＝〜するように（頼む）",
+            "ja_en": "supaya = so that (request)"
+          },
+          "why": {
+            "en": "berkata supaya would give an order.",
+            "ja": "命令や依頼になってしまいます。",
+            "ja_en": "It becomes an order or request."
+          }
+        }
+      ],
+      "rule": {
+        "en": "bahawa = that, before a whole sentence after say, think, know, hope. In speech it is often left out.",
+        "ja": "bahawa＝「〜と・〜ということ」。言う・思う・知るなどの後、文の前に置きます。会話ではよく省きます。",
+        "ja_en": "bahawa = \"that\". Placed before a sentence after say, think, know. Often omitted in speech."
+      }
+    },
+    {
+      "id": "ms-lin-15",
+      "type": "choose",
+      "band": 3,
+      "topic": "yang",
+      "context": "Asking for a decision",
+      "prompt": "Perkara ___ perlu kita putuskan hari ini ialah tarikh pelancaran.",
+      "options": [
+        {
+          "text": "yang",
+          "meaning": {
+            "en": "yang = that; describes perkara",
+            "ja": "yang＝perkara を説明する",
+            "ja_en": "yang = describes perkara"
+          },
+          "why": {
+            "en": "perkara yang perlu kita putuskan = 決めなければならないこと.",
+            "ja": "決めなければならないこと。",
+            "ja_en": "The thing we must decide."
+          }
+        },
+        {
+          "text": "di mana",
+          "meaning": {
+            "en": "di mana = where; often overused from English",
+            "ja": "di mana＝どこ。英語の where / which の影響で使いすぎやすい",
+            "ja_en": "di mana = where. Easily overused from English influence"
+          },
+          "why": {
+            "en": "perkara is not a place. Even for places, careful Malay prefers yang or tempat.",
+            "ja": "perkara は場所ではありません。",
+            "ja_en": "perkara is not a place."
+          }
+        },
+        {
+          "text": "bahawa",
+          "meaning": {
+            "en": "bahawa = that, before a full sentence",
+            "ja": "bahawa＝〜ということ（文の前）",
+            "ja_en": "bahawa = that (before a sentence)"
+          },
+          "why": {
+            "en": "What follows describes perkara, so yang.",
+            "ja": "後の部分は perkara の説明なので yang です。",
+            "ja_en": "What follows describes perkara, so yang."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本.",
+        "ja": "名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。",
+        "ja_en": "The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought)."
+      }
+    },
+    {
+      "id": "ms-lin-16",
+      "type": "fix",
+      "band": 3,
+      "topic": "yang",
+      "context": "Talking about a hope",
+      "sentence": "Kami berharap [yang] tuan dapat hadir ke majlis itu.",
+      "options": [
+        {
+          "text": "agar",
+          "meaning": {
+            "en": "agar = that, so that; after hoping or asking",
+            "ja": "agar＝〜するように、〜ことを（願う）",
+            "ja_en": "agar = that (wish)"
+          },
+          "why": {
+            "en": "berharap agar or berharap supaya = 〜ことを願う.",
+            "ja": "berharap agar・berharap supaya＝〜ことを願う。",
+            "ja_en": "berharap agar, berharap supaya = hope that."
+          }
+        },
+        {
+          "text": "kerana",
+          "meaning": {
+            "en": "kerana = because",
+            "ja": "kerana＝〜から",
+            "ja_en": "kerana = because"
+          },
+          "why": {
+            "en": "This gives a reason for hoping, not the hope.",
+            "ja": "願いの内容ではなく理由になります。",
+            "ja_en": "It becomes a reason, not the content of the wish."
+          }
+        },
+        {
+          "text": "siapa",
+          "meaning": {
+            "en": "siapa = who?",
+            "ja": "siapa＝だれ",
+            "ja_en": "siapa = who"
+          },
+          "why": {
+            "en": "Nothing is being asked.",
+            "ja": "質問ではありません。",
+            "ja_en": "It is not a question."
+          }
+        }
+      ],
+      "corrected": "Kami berharap agar tuan dapat hadir ke majlis itu.",
+      "rule": {
+        "en": "After berharap, meminta and mencadangkan use agar or supaya. After berkata, tahu and percaya use bahawa.",
+        "ja": "berharap・meminta・mencadangkan の後は agar か supaya。berkata・tahu・percaya の後は bahawa。",
+        "ja_en": "After berharap, meminta, mencadangkan use agar or supaya. After berkata, tahu, percaya use bahawa."
+      }
+    },
+    {
+      "id": "ms-lin-17",
+      "type": "build",
+      "band": 3,
+      "topic": "yang",
+      "context": "Reporting a rule to the team",
+      "target": "Pengurus memaklumkan bahawa pejabat akan ditutup pada hari Jumaat.",
+      "distractors": [
+        "yang"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "bahawa = that, before a whole sentence after say, think, know, hope. In speech it is often left out.",
+        "ja": "bahawa＝「〜と・〜ということ」。言う・思う・知るなどの後、文の前に置きます。会話ではよく省きます。",
+        "ja_en": "bahawa = \"that\". Placed before a sentence after say, think, know. Often omitted in speech."
+      }
+    },
+    {
+      "id": "ms-lin-18",
+      "type": "choose",
+      "band": 3,
+      "topic": "reason",
+      "context": "Writing to a client about a delay",
+      "prompt": "Kapal lewat tiba di pelabuhan. ___, penghantaran akan ditunda ke hari Khamis.",
+      "options": [
+        {
+          "text": "Oleh itu",
+          "meaning": {
+            "en": "Oleh itu = therefore; opens a new sentence",
+            "ja": "Oleh itu＝そのため、したがって（文の初め）",
+            "ja_en": "Oleh itu = therefore (start of sentence)"
+          },
+          "why": {
+            "en": "Cause in one sentence, result in the next: Oleh itu.",
+            "ja": "前の文が原因、次の文が結果です。",
+            "ja_en": "The first sentence is the cause, the next the result."
+          }
+        },
+        {
+          "text": "Oleh kerana",
+          "meaning": {
+            "en": "Oleh kerana = because; the reason must follow",
+            "ja": "Oleh kerana＝〜ので。後に理由が来る",
+            "ja_en": "Oleh kerana = because. The reason follows"
+          },
+          "why": {
+            "en": "The reason has already been said.",
+            "ja": "理由はもう言ってあります。",
+            "ja_en": "The reason has already been stated."
+          }
+        },
+        {
+          "text": "Oleh",
+          "meaning": {
+            "en": "Oleh = by",
+            "ja": "Oleh＝〜によって",
+            "ja_en": "Oleh = by"
+          },
+          "why": {
+            "en": "On its own it only marks the doer of a passive.",
+            "ja": "それだけでは受け身のする人を示します。",
+            "ja_en": "Alone it marks the doer of a passive."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Oleh kerana + reason, .... / Reason. Oleh itu, + result. Do not mix the two.",
+        "ja": "Oleh kerana＋理由, …。／理由。Oleh itu,＋結果。混ぜないようにしましょう。",
+        "ja_en": "Oleh kerana + reason, .... / Reason. Oleh itu, + result. Do not mix them."
+      }
+    },
+    {
+      "id": "ms-lin-19",
+      "type": "choose",
+      "band": 3,
+      "topic": "reason",
+      "context": "Asking the team to share a file",
+      "prompt": "Sila simpan fail itu dalam folder kongsi ___ semua orang dapat melihatnya.",
+      "options": [
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that",
+            "ja": "supaya＝〜するように、〜できるように",
+            "ja_en": "supaya = so that"
+          },
+          "why": {
+            "en": "Other people will see it, so supaya + sentence.",
+            "ja": "見るのはほかの人なので supaya＋文です。",
+            "ja_en": "Others will see it, so supaya + sentence."
+          }
+        },
+        {
+          "text": "untuk",
+          "meaning": {
+            "en": "untuk = in order to; straight before a verb",
+            "ja": "untuk＝〜ために。すぐ後に動詞が来る",
+            "ja_en": "untuk = in order to. A verb follows directly"
+          },
+          "why": {
+            "en": "untuk is followed by a verb, not by semua orang dapat ....",
+            "ja": "untuk の後は動詞で、semua orang dapat … のような文は来ません。",
+            "ja_en": "A verb follows untuk, not a sentence like semua orang dapat ...."
+          }
+        },
+        {
+          "text": "sehingga",
+          "meaning": {
+            "en": "sehingga = until, to the point that",
+            "ja": "sehingga＝〜まで、〜ほど",
+            "ja_en": "sehingga = until, to the extent that"
+          },
+          "why": {
+            "en": "sehingga tells how far something went.",
+            "ja": "sehingga は程度や期限を表します。",
+            "ja_en": "sehingga expresses degree or limit."
+          }
+        }
+      ],
+      "rule": {
+        "en": "untuk + verb: the same person does both. supaya or agar + sentence: so that someone or something else can.",
+        "ja": "untuk＋動詞：同じ人がするとき（〜ために）。supaya・agar＋文：ほかの人や物がそうなるように（〜ように）。",
+        "ja_en": "untuk + verb: when the same person does it (in order to). supaya, agar + sentence: so that others become so."
+      }
+    },
+    {
+      "id": "ms-lin-20",
+      "type": "fix",
+      "band": 3,
+      "topic": "reason",
+      "context": "Giving a reason in an email",
+      "sentence": "[Sebab] mesyuarat dengan pelanggan, saya tidak dapat hadir ke taklimat itu.",
+      "options": [
+        {
+          "text": "Disebabkan",
+          "meaning": {
+            "en": "Disebabkan = because of, due to",
+            "ja": "Disebabkan＝〜のため（原因）",
+            "ja_en": "Disebabkan = due to"
+          },
+          "why": {
+            "en": "Before a noun phrase in writing: disebabkan or kerana.",
+            "ja": "書き言葉で名詞の前には disebabkan（または kerana）を使います。",
+            "ja_en": "In writing before a noun, use disebabkan (or kerana)."
+          }
+        },
+        {
+          "text": "Menyebabkan",
+          "meaning": {
+            "en": "Menyebabkan = to cause (something)",
+            "ja": "Menyebabkan＝〜を引き起こす",
+            "ja_en": "Menyebabkan = to cause ~"
+          },
+          "why": {
+            "en": "The meeting is the cause, not the result.",
+            "ja": "会議は原因で、結果ではありません。",
+            "ja_en": "The meeting is the cause, not the result."
+          }
+        },
+        {
+          "text": "Bersebab",
+          "meaning": {
+            "en": "Bersebab = having a reason",
+            "ja": "Bersebab＝理由がある",
+            "ja_en": "Bersebab = having a reason"
+          },
+          "why": {
+            "en": "It describes something, and does not join two parts.",
+            "ja": "説明の言葉で、文をつなぎません。",
+            "ja_en": "It is descriptive and does not join sentences."
+          }
+        }
+      ],
+      "corrected": "Disebabkan mesyuarat dengan pelanggan, saya tidak dapat hadir ke taklimat itu.",
+      "rule": {
+        "en": "In speech sebab is fine for \"because\". In writing use kerana, oleh sebab or disebabkan.",
+        "ja": "会話では sebab で大丈夫です。書き言葉では kerana・oleh sebab・disebabkan を使います。",
+        "ja_en": "In speech sebab is fine. In writing use kerana, oleh sebab, disebabkan."
+      }
+    },
+    {
+      "id": "ms-lin-21",
+      "type": "build",
+      "band": 3,
+      "topic": "reason",
+      "context": "Explaining a price rise",
+      "target": "Harga bahan mentah naik, jadi kami terpaksa menaikkan harga.",
+      "distractors": [
+        "kerana"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "kerana + the reason. jadi, oleh itu + the result. The linking word stands in front of its part, unlike から and ので.",
+        "ja": "kerana＋理由。jadi・oleh itu＋結果。「から・ので」と違い、つなぐ言葉は前に来ます。",
+        "ja_en": "kerana + reason. jadi, oleh itu + result. Unlike \"kara, node\", the linking word comes in front."
+      }
+    },
+    {
+      "id": "ms-lin-22",
+      "type": "choose",
+      "band": 3,
+      "topic": "contrast",
+      "context": "Comparing two offices",
+      "prompt": "Pejabat di Shah Alam mengurus jualan, ___ pejabat di Johor mengurus gudang.",
+      "options": [
+        {
+          "text": "manakala",
+          "meaning": {
+            "en": "manakala = while, whereas",
+            "ja": "manakala＝一方で",
+            "ja_en": "manakala = whereas"
+          },
+          "why": {
+            "en": "Two facts side by side, with no surprise.",
+            "ja": "二つの事実を並べて比べます。",
+            "ja_en": "Compares two facts side by side."
+          }
+        },
+        {
+          "text": "walaupun",
+          "meaning": {
+            "en": "walaupun = even though",
+            "ja": "walaupun＝〜けれども",
+            "ja_en": "walaupun = although"
+          },
+          "why": {
+            "en": "There is nothing surprising here.",
+            "ja": "意外なことを言っているのではありません。",
+            "ja_en": "Nothing surprising is said."
+          }
+        },
+        {
+          "text": "sambil",
+          "meaning": {
+            "en": "sambil = while (one person doing two things)",
+            "ja": "sambil＝〜しながら（一人が二つのことをする）",
+            "ja_en": "sambil = while (one person doing two things)"
+          },
+          "why": {
+            "en": "Two offices do two things.",
+            "ja": "二つの事務所の話です。",
+            "ja_en": "It is about two offices."
+          }
+        }
+      ],
+      "rule": {
+        "en": "manakala, sedangkan = 一方で (comparing). sedangkan can also carry surprise. sambil = 〜ながら (same person).",
+        "ja": "manakala・sedangkan＝一方で（比べる）。sedangkan には「〜のに」の気持ちもあります。sambil＝〜ながら（同じ人）。",
+        "ja_en": "manakala, sedangkan = on the other hand (comparing). sedangkan also has a \"despite\" feeling. sambil = while (same person)."
+      }
+    },
+    {
+      "id": "ms-lin-23",
+      "type": "fix",
+      "band": 3,
+      "topic": "contrast",
+      "context": "Reporting on sales",
+      "sentence": "Walaupun harga dinaikkan, [tetapi jualan] masih meningkat.",
+      "options": [
+        {
+          "text": "jualan",
+          "meaning": {
+            "en": "jualan = sales; no tetapi is needed",
+            "ja": "jualan＝売り上げ。tetapi はいらない",
+            "ja_en": "jualan = sales. No tetapi needed"
+          },
+          "why": {
+            "en": "walaupun already carries the \"but\".",
+            "ja": "walaupun だけで「〜けれども」になります。",
+            "ja_en": "walaupun alone gives \"although\"."
+          }
+        },
+        {
+          "text": "namun jualan",
+          "meaning": {
+            "en": "namun jualan = however, sales",
+            "ja": "namun jualan＝しかし売り上げは",
+            "ja_en": "namun jualan = however, sales"
+          },
+          "why": {
+            "en": "namun repeats the contrast, like tetapi.",
+            "ja": "namun も tetapi と同じで、二重になります。",
+            "ja_en": "namun, like tetapi, doubles it."
+          }
+        },
+        {
+          "text": "jadi jualan",
+          "meaning": {
+            "en": "jadi jualan = so sales",
+            "ja": "jadi jualan＝だから売り上げは",
+            "ja_en": "jadi jualan = so sales"
+          },
+          "why": {
+            "en": "Higher prices do not lead to higher sales here.",
+            "ja": "結果ではなく、意外なことを言っています。",
+            "ja_en": "It is a surprise, not a result."
+          }
+        }
+      ],
+      "corrected": "Walaupun harga dinaikkan, jualan masih meningkat.",
+      "rule": {
+        "en": "walaupun or meskipun opens the sentence, and you do not add tetapi in the second half.",
+        "ja": "walaupun・meskipun で始めたら、後半に tetapi はつけません。",
+        "ja_en": "If you start with walaupun or meskipun, do not add tetapi in the second half."
+      }
+    },
+    {
+      "id": "ms-lin-24",
+      "type": "build",
+      "band": 3,
+      "topic": "contrast",
+      "context": "Giving a balanced opinion",
+      "target": "Cadangan ini menarik, namun kosnya agak tinggi.",
+      "distractors": [
+        "walaupun"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "namun = however. A little more formal than tetapi, and it often opens a new sentence: Namun, ....",
+        "ja": "namun＝しかし。tetapi より少し改まっていて、文の初めにもよく使います：Namun, …。",
+        "ja_en": "namun = however. A bit more formal than tetapi, and often used at the start of a sentence: Namun, ...."
+      }
+    },
+    {
+      "id": "ms-lin-25",
+      "type": "choose",
+      "band": 3,
+      "topic": "time_if",
+      "context": "Describing how an accident happened",
+      "prompt": "Kemalangan itu berlaku ___ dia sedang mengangkat kotak.",
+      "options": [
+        {
+          "text": "semasa",
+          "meaning": {
+            "en": "semasa = while, during",
+            "ja": "semasa＝〜している間に、〜中に",
+            "ja_en": "semasa = while, during"
+          },
+          "why": {
+            "en": "Something happened in the middle of something longer.",
+            "ja": "続いている動作の途中に起きたことです。",
+            "ja_en": "It happened in the middle of an ongoing action."
+          }
+        },
+        {
+          "text": "sambil",
+          "meaning": {
+            "en": "sambil = while (one person, two actions)",
+            "ja": "sambil＝〜しながら（同じ人の二つの動作）",
+            "ja_en": "sambil = while (two actions of one person)"
+          },
+          "why": {
+            "en": "An accident is not something you do while lifting.",
+            "ja": "事故は「しながら」することではありません。",
+            "ja_en": "An accident is not something you do \"while\"."
+          }
+        },
+        {
+          "text": "selepas",
+          "meaning": {
+            "en": "selepas = after",
+            "ja": "selepas＝〜した後で",
+            "ja_en": "selepas = after"
+          },
+          "why": {
+            "en": "sedang shows the lifting was still going on.",
+            "ja": "sedang があるので、まだ途中です。",
+            "ja_en": "With sedang, it was still in progress."
+          }
+        }
+      ],
+      "rule": {
+        "en": "apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if.",
+        "ja": "apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。",
+        "ja_en": "apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if."
+      }
+    },
+    {
+      "id": "ms-lin-26",
+      "type": "choose",
+      "band": 3,
+      "topic": "time_if",
+      "context": "Checking a condition with a client",
+      "prompt": "___ tuan bersetuju, kami boleh mulakan kerja minggu depan.",
+      "options": [
+        {
+          "text": "Sekiranya",
+          "meaning": {
+            "en": "Sekiranya = if, in case; polite",
+            "ja": "Sekiranya＝もし〜でしたら（丁寧）",
+            "ja_en": "Sekiranya = if (polite)"
+          },
+          "why": {
+            "en": "You do not know yet whether the client agrees.",
+            "ja": "お客様が賛成するかまだ分かりません。",
+            "ja_en": "You do not yet know if the client agrees."
+          }
+        },
+        {
+          "text": "Semasa",
+          "meaning": {
+            "en": "Semasa = during, while",
+            "ja": "Semasa＝〜の間",
+            "ja_en": "Semasa = during"
+          },
+          "why": {
+            "en": "Agreeing is not a long activity.",
+            "ja": "賛成は続く動作ではありません。",
+            "ja_en": "Agreeing is not a continuing action."
+          }
+        },
+        {
+          "text": "Sejak",
+          "meaning": {
+            "en": "Sejak = since",
+            "ja": "Sejak＝〜てから、〜以来",
+            "ja_en": "Sejak = since"
+          },
+          "why": {
+            "en": "sejak looks back to a starting point in the past.",
+            "ja": "sejak は過去の始まりを表します。",
+            "ja_en": "sejak expresses a past starting point."
+          }
+        }
+      ],
+      "rule": {
+        "en": "kalau (speech), jika (neutral), sekiranya and andai kata (polite, less certain).",
+        "ja": "kalau（会話）、jika（ふつう）、sekiranya・andai kata（丁寧で、仮定の気持ちが強い）。",
+        "ja_en": "kalau (speech), jika (neutral), sekiranya, andai kata (polite, more hypothetical)."
+      }
+    },
+    {
+      "id": "ms-lin-27",
+      "type": "fix",
+      "band": 3,
+      "topic": "time_if",
+      "context": "Asking about a choice",
+      "sentence": "Saya belum pasti [kalau] mereka akan datang.",
+      "options": [
+        {
+          "text": "sama ada",
+          "meaning": {
+            "en": "sama ada = whether",
+            "ja": "sama ada＝〜かどうか",
+            "ja_en": "sama ada = whether"
+          },
+          "why": {
+            "en": "〜かどうか = sama ada (... atau tidak).",
+            "ja": "「〜かどうか」は sama ada（… atau tidak）です。",
+            "ja_en": "\"Whether\" is sama ada (... atau tidak)."
+          }
+        },
+        {
+          "text": "walaupun",
+          "meaning": {
+            "en": "walaupun = even though",
+            "ja": "walaupun＝〜けれども",
+            "ja_en": "walaupun = although"
+          },
+          "why": {
+            "en": "You are unsure. You are not surprised.",
+            "ja": "迷っているだけで、逆のことではありません。",
+            "ja_en": "You are unsure; it is not a contrast."
+          }
+        },
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that",
+            "ja": "supaya＝〜するように",
+            "ja_en": "supaya = so that"
+          },
+          "why": {
+            "en": "Being unsure has no aim.",
+            "ja": "目的の話ではありません。",
+            "ja_en": "It is not about a purpose."
+          }
+        }
+      ],
+      "corrected": "Saya belum pasti sama ada mereka akan datang.",
+      "rule": {
+        "en": "sama ada = whether. kalau and jika = if (a condition). English \"if\" covers both, so take care.",
+        "ja": "sama ada＝〜かどうか。kalau・jika＝もし〜なら。英語の if は両方に使うので注意しましょう。",
+        "ja_en": "sama ada = whether. kalau, jika = if. English \"if\" covers both, so be careful."
+      }
+    },
+    {
+      "id": "ms-lin-28",
+      "type": "build",
+      "band": 3,
+      "topic": "time_if",
+      "context": "Talking about a rule on visits",
+      "target": "Pelawat mesti mendaftar sebelum masuk ke kawasan kilang.",
+      "distractors": [
+        "semasa"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "sebelum = before, selepas or setelah = after, semasa = during. They come in front of the action.",
+        "ja": "sebelum＝〜する前に、selepas・setelah＝〜した後で、semasa＝〜の間に。動作の前に置きます。",
+        "ja_en": "sebelum = before, selepas, setelah = after, semasa = during. Placed before the action."
+      }
+    },
+    {
+      "id": "ms-lin-29",
+      "type": "choose",
+      "band": 4,
+      "topic": "yang",
+      "context": "Writing a proposal",
+      "prompt": "Antara faktor ___ menyumbang kepada kelewatan itu ialah kekurangan tenaga kerja.",
+      "options": [
+        {
+          "text": "yang",
+          "meaning": {
+            "en": "yang = that; describes faktor",
+            "ja": "yang＝faktor を説明する",
+            "ja_en": "yang = describes faktor"
+          },
+          "why": {
+            "en": "faktor yang menyumbang kepada ... = 〜の一因となった要素.",
+            "ja": "faktor yang menyumbang kepada …＝〜の一因となったもの。",
+            "ja_en": "faktor yang menyumbang kepada ... = a factor that contributed."
+          }
+        },
+        {
+          "text": "di mana",
+          "meaning": {
+            "en": "di mana = where; a calque from English in this use",
+            "ja": "di mana＝どこ。この使い方は英語の直訳",
+            "ja_en": "di mana = where. This use is a literal translation from English"
+          },
+          "why": {
+            "en": "Avoid di mana for \"which\" in careful writing.",
+            "ja": "正しい文では「〜するところの」の意味で di mana を使いません。",
+            "ja_en": "In careful writing do not use di mana for \"which\"."
+          }
+        },
+        {
+          "text": "untuk",
+          "meaning": {
+            "en": "untuk = for, in order to",
+            "ja": "untuk＝〜ために",
+            "ja_en": "untuk = in order to"
+          },
+          "why": {
+            "en": "The factor did not aim to contribute.",
+            "ja": "目的ではありません。",
+            "ja_en": "It is not a purpose."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本.",
+        "ja": "名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。",
+        "ja_en": "The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought)."
+      }
+    },
+    {
+      "id": "ms-lin-30",
+      "type": "choose",
+      "band": 4,
+      "topic": "yang",
+      "context": "Formal letter to a partner",
+      "prompt": "Sukacita dimaklumkan ___ permohonan tuan telah diluluskan.",
+      "options": [
+        {
+          "text": "bahawa",
+          "meaning": {
+            "en": "bahawa = that; needed in formal writing",
+            "ja": "bahawa＝〜ということ。改まった文では省かない",
+            "ja_en": "bahawa = that. Not omitted in formal writing"
+          },
+          "why": {
+            "en": "Sukacita dimaklumkan bahawa ... is a set opening.",
+            "ja": "Sukacita dimaklumkan bahawa … は決まった書き出しです。",
+            "ja_en": "Sukacita dimaklumkan bahawa ... is a set opening."
+          }
+        },
+        {
+          "text": "yang",
+          "meaning": {
+            "en": "yang = who, that; describes a noun",
+            "ja": "yang＝名詞を説明する",
+            "ja_en": "yang = describes a noun"
+          },
+          "why": {
+            "en": "dimaklumkan is not a noun to describe.",
+            "ja": "dimaklumkan は名詞ではありません。",
+            "ja_en": "dimaklumkan is not a noun."
+          }
+        },
+        {
+          "text": "agar",
+          "meaning": {
+            "en": "agar = so that; for wishes and requests",
+            "ja": "agar＝〜するように（願い・依頼）",
+            "ja_en": "agar = so that (wish, request)"
+          },
+          "why": {
+            "en": "You report a fact, not a wish.",
+            "ja": "願いではなく事実を伝えています。",
+            "ja_en": "You convey a fact, not a wish."
+          }
+        }
+      ],
+      "rule": {
+        "en": "bahawa = that, before a whole sentence after say, think, know, hope. In speech it is often left out.",
+        "ja": "bahawa＝「〜と・〜ということ」。言う・思う・知るなどの後、文の前に置きます。会話ではよく省きます。",
+        "ja_en": "bahawa = \"that\". Placed before a sentence after say, think, know. Often omitted in speech."
+      }
+    },
+    {
+      "id": "ms-lin-31",
+      "type": "build",
+      "band": 4,
+      "topic": "yang",
+      "context": "Describing a new rule",
+      "target": "Pembekal yang gagal mematuhi syarat ini akan disenarai hitam.",
+      "distractors": [
+        "bahawa"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "The noun comes first, then yang + the description: buku yang saya beli. Japanese is the other way round: 私が買った本.",
+        "ja": "名詞が先で、その後に yang＋説明：buku yang saya beli。日本語（私が買った本）と逆の順です。",
+        "ja_en": "The noun first, then yang + description: buku yang saya beli. The opposite of Japanese order (the book I bought)."
+      }
+    },
+    {
+      "id": "ms-lin-32",
+      "type": "choose",
+      "band": 4,
+      "topic": "reason",
+      "context": "Presenting results",
+      "prompt": "Permintaan merosot pada suku kedua, ___ syarikat terpaksa mengurangkan pengeluaran.",
+      "options": [
+        {
+          "text": "sehinggakan",
+          "meaning": {
+            "en": "sehinggakan = so much so that",
+            "ja": "sehinggakan＝その結果〜するほど",
+            "ja_en": "sehinggakan = to the point that"
+          },
+          "why": {
+            "en": "It shows how serious the drop was.",
+            "ja": "落ち込みの大きさと、その結果を表します。",
+            "ja_en": "Shows the size of the drop and its result."
+          }
+        },
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that; an aim",
+            "ja": "supaya＝〜するように（目的）",
+            "ja_en": "supaya = so that (aim)"
+          },
+          "why": {
+            "en": "Demand did not fall on purpose.",
+            "ja": "目的があって減ったのではありません。",
+            "ja_en": "It did not fall for a purpose."
+          }
+        },
+        {
+          "text": "kerana",
+          "meaning": {
+            "en": "kerana = because",
+            "ja": "kerana＝〜から",
+            "ja_en": "kerana = because"
+          },
+          "why": {
+            "en": "This turns cause and result round.",
+            "ja": "原因と結果が逆になります。",
+            "ja_en": "Cause and result are reversed."
+          }
+        }
+      ],
+      "rule": {
+        "en": "sehingga or sehinggakan = to the point that (a result). supaya or agar = so that (an aim).",
+        "ja": "sehingga・sehinggakan＝〜ほど、その結果。supaya・agar＝〜するように（目的）。",
+        "ja_en": "sehingga, sehinggakan = to the point that (result). supaya, agar = so that (aim)."
+      }
+    },
+    {
+      "id": "ms-lin-33",
+      "type": "fix",
+      "band": 4,
+      "topic": "reason",
+      "context": "Writing a report",
+      "sentence": "Jualan semakin meningkat. [Oleh kerana], kami mencadangkan agar kontrak ini disambung.",
+      "options": [
+        {
+          "text": "Oleh hal yang demikian",
+          "meaning": {
+            "en": "Oleh hal yang demikian = for that reason; formal",
+            "ja": "Oleh hal yang demikian＝以上のことから（改まった形）",
+            "ja_en": "Oleh hal yang demikian = for that reason (formal)"
+          },
+          "why": {
+            "en": "A formal way to open a conclusion. Oleh itu is fine too.",
+            "ja": "結論を始める改まった言い方です。Oleh itu でも大丈夫です。",
+            "ja_en": "A formal way to start a conclusion. Oleh itu is fine too."
+          }
+        },
+        {
+          "text": "Kerana oleh",
+          "meaning": {
+            "en": "Kerana oleh = the words turned round",
+            "ja": "Kerana oleh＝語順が逆の形",
+            "ja_en": "Kerana oleh = reversed word order"
+          },
+          "why": {
+            "en": "The set phrases are oleh itu and oleh kerana + a reason.",
+            "ja": "決まった形は oleh itu と oleh kerana＋理由です。",
+            "ja_en": "The set forms are oleh itu and oleh kerana + reason."
+          }
+        },
+        {
+          "text": "Supaya itu",
+          "meaning": {
+            "en": "Supaya itu = not a phrase in use",
+            "ja": "Supaya itu＝使われない形",
+            "ja_en": "Supaya itu = a form not in use"
+          },
+          "why": {
+            "en": "supaya needs a sentence after it.",
+            "ja": "supaya の後は文です。",
+            "ja_en": "A sentence follows supaya."
+          }
+        }
+      ],
+      "corrected": "Jualan semakin meningkat. Oleh hal yang demikian, kami mencadangkan agar kontrak ini disambung.",
+      "rule": {
+        "en": "Oleh kerana needs its reason. To point back, use oleh itu, oleh sebab itu or oleh hal yang demikian.",
+        "ja": "Oleh kerana の後には理由が必要です。前の話を受けるときは oleh itu・oleh sebab itu・oleh hal yang demikian。",
+        "ja_en": "Oleh kerana needs a reason. To refer back use oleh itu, oleh sebab itu, oleh hal yang demikian."
+      }
+    },
+    {
+      "id": "ms-lin-34",
+      "type": "build",
+      "band": 4,
+      "topic": "reason",
+      "context": "Closing a proposal",
+      "target": "Kami mencadangkan agar latihan ini diadakan dua kali setahun.",
+      "distractors": [
+        "bahawa"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "mencadangkan agar or supaya + sentence = suggest that someone should.",
+        "ja": "mencadangkan agar・supaya＋文＝〜するよう提案する。",
+        "ja_en": "mencadangkan agar, supaya + sentence = propose that."
+      }
+    },
+    {
+      "id": "ms-lin-35",
+      "type": "choose",
+      "band": 4,
+      "topic": "contrast",
+      "context": "Presenting two options",
+      "prompt": "Pilihan pertama lebih murah. ___, pilihan kedua lebih menjimatkan masa.",
+      "options": [
+        {
+          "text": "Sebaliknya",
+          "meaning": {
+            "en": "Sebaliknya = on the other hand",
+            "ja": "Sebaliknya＝それに対して、反対に",
+            "ja_en": "Sebaliknya = on the other hand"
+          },
+          "why": {
+            "en": "It sets the second option against the first.",
+            "ja": "二つ目を一つ目と対比させます。",
+            "ja_en": "It contrasts the second with the first."
+          }
+        },
+        {
+          "text": "Tambahan pula",
+          "meaning": {
+            "en": "Tambahan pula = what is more",
+            "ja": "Tambahan pula＝その上",
+            "ja_en": "Tambahan pula = in addition"
+          },
+          "why": {
+            "en": "That adds a point on the same side.",
+            "ja": "同じ向きの理由を加える言葉です。",
+            "ja_en": "A word that adds a point in the same direction."
+          }
+        },
+        {
+          "text": "Akibatnya",
+          "meaning": {
+            "en": "Akibatnya = as a result",
+            "ja": "Akibatnya＝その結果",
+            "ja_en": "Akibatnya = as a result"
+          },
+          "why": {
+            "en": "The second option does not result from the first.",
+            "ja": "結果ではありません。",
+            "ja_en": "It is not a result."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Sebaliknya = on the other hand. Tambahan pula = what is more. Akibatnya = as a result. Walau bagaimanapun = nevertheless.",
+        "ja": "Sebaliknya＝それに対して。Tambahan pula＝その上。Akibatnya＝その結果。Walau bagaimanapun＝それでも。",
+        "ja_en": "Sebaliknya = on the other hand. Tambahan pula = in addition. Akibatnya = as a result. Walau bagaimanapun = nevertheless."
+      }
+    },
+    {
+      "id": "ms-lin-36",
+      "type": "fix",
+      "band": 4,
+      "topic": "contrast",
+      "context": "Writing about a risk",
+      "sentence": "Projek ini berisiko tinggi. [Walaupun], pulangannya amat menggalakkan.",
+      "options": [
+        {
+          "text": "Walau bagaimanapun",
+          "meaning": {
+            "en": "Walau bagaimanapun = nevertheless; stands alone at the start",
+            "ja": "Walau bagaimanapun＝それでも、とはいえ（文の初めに独立）",
+            "ja_en": "Walau bagaimanapun = nevertheless (alone at the start)"
+          },
+          "why": {
+            "en": "walaupun joins two halves. Alone before a comma, use walau bagaimanapun.",
+            "ja": "walaupun は文をつなぐ言葉です。コンマの前に一つだけなら walau bagaimanapun。",
+            "ja_en": "walaupun joins clauses. Alone before a comma, use walau bagaimanapun."
+          }
+        },
+        {
+          "text": "Walaupun bagaimana",
+          "meaning": {
+            "en": "Walaupun bagaimana = the two phrases mixed",
+            "ja": "Walaupun bagaimana＝二つの言い方が混ざった形",
+            "ja_en": "Walaupun bagaimana = a mix of two phrases"
+          },
+          "why": {
+            "en": "The set phrase is walau bagaimanapun.",
+            "ja": "決まった形は walau bagaimanapun です。",
+            "ja_en": "The set form is walau bagaimanapun."
+          }
+        },
+        {
+          "text": "Meskipun",
+          "meaning": {
+            "en": "Meskipun = even though",
+            "ja": "Meskipun＝〜けれども",
+            "ja_en": "Meskipun = although"
+          },
+          "why": {
+            "en": "It has the same trouble as walaupun: it needs a clause after it.",
+            "ja": "walaupun と同じで、後に文が必要です。",
+            "ja_en": "Like walaupun, a clause is needed after it."
+          }
+        }
+      ],
+      "corrected": "Projek ini berisiko tinggi. Walau bagaimanapun, pulangannya amat menggalakkan.",
+      "rule": {
+        "en": "walaupun or meskipun opens the sentence, and you do not add tetapi in the second half.",
+        "ja": "walaupun・meskipun で始めたら、後半に tetapi はつけません。",
+        "ja_en": "If you start with walaupun or meskipun, do not add tetapi in the second half."
+      }
+    },
+    {
+      "id": "ms-lin-37",
+      "type": "build",
+      "band": 4,
+      "topic": "contrast",
+      "context": "Concluding a comparison",
+      "target": "Meskipun kosnya lebih tinggi, sistem baharu ini jauh lebih selamat.",
+      "distractors": [
+        "tetapi"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "walaupun or meskipun opens the sentence, and you do not add tetapi in the second half.",
+        "ja": "walaupun・meskipun で始めたら、後半に tetapi はつけません。",
+        "ja_en": "If you start with walaupun or meskipun, do not add tetapi in the second half."
+      }
+    },
+    {
+      "id": "ms-lin-38",
+      "type": "choose",
+      "band": 4,
+      "topic": "time_if",
+      "context": "Stating a term in a contract",
+      "prompt": "Bayaran akan dibuat ___ barang diterima dalam keadaan baik.",
+      "options": [
+        {
+          "text": "setelah",
+          "meaning": {
+            "en": "setelah = after (formal)",
+            "ja": "setelah＝〜した後で（改まった形）",
+            "ja_en": "setelah = after (formal)"
+          },
+          "why": {
+            "en": "The goods arrive first, then the payment.",
+            "ja": "品物の受け取りが先で、支払いが後です。",
+            "ja_en": "Receipt comes first, payment after."
+          }
+        },
+        {
+          "text": "sementara",
+          "meaning": {
+            "en": "sementara = while; for the time being",
+            "ja": "sementara＝〜の間に、一時的に",
+            "ja_en": "sementara = while, temporarily"
+          },
+          "why": {
+            "en": "Payment is not made during the receiving.",
+            "ja": "受け取っている間に払うのではありません。",
+            "ja_en": "Payment is not made during receiving."
+          }
+        },
+        {
+          "text": "seketika",
+          "meaning": {
+            "en": "seketika = for a moment",
+            "ja": "seketika＝しばらくの間",
+            "ja_en": "seketika = for a moment"
+          },
+          "why": {
+            "en": "It is an adverb and joins nothing.",
+            "ja": "副詞なので文をつなぎません。",
+            "ja_en": "It is an adverb and does not join."
+          }
+        }
+      ],
+      "rule": {
+        "en": "apabila or bila: when it happens. semasa or ketika: during. sambil: while doing two things yourself. jika or kalau: if.",
+        "ja": "apabila・bila＝〜したら・〜するとき。semasa・ketika＝〜の間。sambil＝〜しながら。jika・kalau＝もし〜なら。",
+        "ja_en": "apabila, bila = when. semasa, ketika = during. sambil = while doing. jika, kalau = if."
+      }
+    },
+    {
+      "id": "ms-lin-39",
+      "type": "fix",
+      "band": 4,
+      "topic": "time_if",
+      "context": "Writing to a tenant",
+      "sentence": "[Kalau tak], pihak kami akan mengambil tindakan selanjutnya.",
+      "options": [
+        {
+          "text": "Jika tidak",
+          "meaning": {
+            "en": "Jika tidak = if not, otherwise",
+            "ja": "Jika tidak＝そうでない場合は",
+            "ja_en": "Jika tidak = otherwise"
+          },
+          "why": {
+            "en": "The same meaning in the written style.",
+            "ja": "同じ意味の書き言葉です。",
+            "ja_en": "The written form with the same meaning."
+          }
+        },
+        {
+          "text": "Kalau tidak pun",
+          "meaning": {
+            "en": "Kalau tidak pun = even if not; or at least",
+            "ja": "Kalau tidak pun＝そうでなくても",
+            "ja_en": "Kalau tidak pun = even if not"
+          },
+          "why": {
+            "en": "This says it makes no difference.",
+            "ja": "「どちらでも同じ」という意味になります。",
+            "ja_en": "It means \"either way is the same\"."
+          }
+        },
+        {
+          "text": "Tidak jika",
+          "meaning": {
+            "en": "Tidak jika = the words turned round",
+            "ja": "Tidak jika＝語順が逆の形",
+            "ja_en": "Tidak jika = reversed word order"
+          },
+          "why": {
+            "en": "jika comes first.",
+            "ja": "jika が先です。",
+            "ja_en": "jika comes first."
+          }
+        }
+      ],
+      "corrected": "Jika tidak, pihak kami akan mengambil tindakan selanjutnya.",
+      "rule": {
+        "en": "kalau tak (speech) → jika tidak or sekiranya tidak (writing).",
+        "ja": "kalau tak（会話）→ jika tidak・sekiranya tidak（書き言葉）。",
+        "ja_en": "kalau tak (speech) → jika tidak, sekiranya tidak (writing)."
+      }
+    },
+    {
+      "id": "ms-lin-40",
+      "type": "choose",
+      "band": 2,
+      "topic": "reason",
+      "context": "Asking a child to be careful",
+      "prompt": "Jangan lari, ___ jatuh nanti.",
+      "options": [
+        {
+          "text": "takut",
+          "meaning": {
+            "en": "takut = in case, for fear that (everyday speech)",
+            "ja": "takut＝〜といけないから（話し言葉）",
+            "ja_en": "takut = lest (spoken)"
+          },
+          "why": {
+            "en": "takut jatuh nanti = 転ぶといけないから.",
+            "ja": "takut jatuh nanti＝転ぶといけないから。",
+            "ja_en": "takut jatuh nanti = in case you fall."
+          }
+        },
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that",
+            "ja": "supaya＝〜するように",
+            "ja_en": "supaya = so that"
+          },
+          "why": {
+            "en": "This would say \"so that you fall\". Say supaya tidak jatuh.",
+            "ja": "「転ぶように」になります。supaya tidak jatuh なら正しいです。",
+            "ja_en": "It becomes \"so that you fall\". supaya tidak jatuh is right."
+          }
+        },
+        {
+          "text": "walaupun",
+          "meaning": {
+            "en": "walaupun = even though",
+            "ja": "walaupun＝〜けれども",
+            "ja_en": "walaupun = although"
+          },
+          "why": {
+            "en": "There is no contrast here, only a worry.",
+            "ja": "逆のことではなく、心配しているだけです。",
+            "ja_en": "It is only a worry, not a contrast."
+          }
+        }
+      ],
+      "rule": {
+        "en": "takut + something bad = in case it happens. supaya tidak + verb = so that it does not.",
+        "ja": "takut＋よくないこと＝〜といけないから。supaya tidak＋動詞＝〜しないように。",
+        "ja_en": "takut + bad thing = in case. supaya tidak + verb = so that not."
+      }
+    },
+    {
+      "id": "ms-lin-41",
+      "type": "build",
+      "band": 2,
+      "topic": "contrast",
+      "context": "Talking about food",
+      "target": "Saya suka durian, tetapi suami saya tidak suka baunya.",
+      "distractors": [
+        "jadi"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "tetapi (tapi in speech) stands before the second fact. walaupun stands before the first one.",
+        "ja": "tetapi（会話では tapi）は後の事実の前に、walaupun は先の事実の前に置きます。",
+        "ja_en": "tetapi (tapi in speech) goes before the second fact, walaupun before the first."
+      }
+    },
+    {
+      "id": "ms-lin-42",
+      "type": "choose",
+      "band": 4,
+      "topic": "time_if",
+      "context": "Writing a condition into an offer",
+      "prompt": "Tawaran ini sah ___ tuan mengesahkannya sebelum 31 Januari.",
+      "options": [
+        {
+          "text": "dengan syarat",
+          "meaning": {
+            "en": "dengan syarat = on condition that",
+            "ja": "dengan syarat＝〜という条件で",
+            "ja_en": "dengan syarat = on condition that"
+          },
+          "why": {
+            "en": "The offer holds only if the client confirms.",
+            "ja": "お客様の確認が条件です。",
+            "ja_en": "The client's confirmation is the condition."
+          }
+        },
+        {
+          "text": "dengan alasan",
+          "meaning": {
+            "en": "dengan alasan = on the grounds that",
+            "ja": "dengan alasan＝〜という理由で",
+            "ja_en": "dengan alasan = for the reason that"
+          },
+          "why": {
+            "en": "That gives a reason, not a condition.",
+            "ja": "条件ではなく理由です。",
+            "ja_en": "It is a reason, not a condition."
+          }
+        },
+        {
+          "text": "dengan segera",
+          "meaning": {
+            "en": "dengan segera = at once",
+            "ja": "dengan segera＝すぐに",
+            "ja_en": "dengan segera = at once"
+          },
+          "why": {
+            "en": "It is an adverb and joins nothing.",
+            "ja": "副詞なので文をつなぎません。",
+            "ja_en": "An adverb does not join sentences."
+          }
+        }
+      ],
+      "rule": {
+        "en": "dengan syarat or asalkan = as long as (a condition). dengan alasan = on the grounds that (a reason).",
+        "ja": "dengan syarat・asalkan＝〜という条件で。dengan alasan＝〜という理由で。",
+        "ja_en": "dengan syarat, asalkan = on condition that. dengan alasan = for the reason that."
+      }
+    },
+    {
+      "id": "ms-lin-43",
+      "type": "fix",
+      "band": 4,
+      "topic": "yang",
+      "context": "Writing a summary",
+      "sentence": "Dapatan kajian menunjukkan [yang] pelanggan lebih gemar membayar secara dalam talian.",
+      "options": [
+        {
+          "text": "bahawa",
+          "meaning": {
+            "en": "bahawa = that; opens the finding",
+            "ja": "bahawa＝〜ということ（分かった内容の前）",
+            "ja_en": "bahawa = that (before the finding)"
+          },
+          "why": {
+            "en": "menunjukkan bahawa ... is the written form. yang is heard in speech.",
+            "ja": "書き言葉は menunjukkan bahawa … です。yang は会話で聞きます。",
+            "ja_en": "The written form is menunjukkan bahawa .... yang is heard in speech."
+          }
+        },
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that",
+            "ja": "supaya＝〜するように",
+            "ja_en": "supaya = so that"
+          },
+          "why": {
+            "en": "The study does not ask customers to do anything.",
+            "ja": "調査がお客様に何かを求めているのではありません。",
+            "ja_en": "The study does not ask customers to do something."
+          }
+        },
+        {
+          "text": "di mana",
+          "meaning": {
+            "en": "di mana = where",
+            "ja": "di mana＝どこ",
+            "ja_en": "di mana = where"
+          },
+          "why": {
+            "en": "No place is meant.",
+            "ja": "場所の話ではありません。",
+            "ja_en": "It is not about a place."
+          }
+        }
+      ],
+      "corrected": "Dapatan kajian menunjukkan bahawa pelanggan lebih gemar membayar secara dalam talian.",
+      "rule": {
+        "en": "bahawa = that, before a whole sentence after say, think, know, hope. In speech it is often left out.",
+        "ja": "bahawa＝「〜と・〜ということ」。言う・思う・知るなどの後、文の前に置きます。会話ではよく省きます。",
+        "ja_en": "bahawa = \"that\". Placed before a sentence after say, think, know. Often omitted in speech."
+      }
+    },
+    {
+      "id": "ms-lin-44",
+      "type": "choose",
+      "band": 4,
+      "topic": "contrast",
+      "context": "Giving both sides in a report",
+      "prompt": "Kos operasi meningkat, ___ jualan pula tidak berubah.",
+      "options": [
+        {
+          "text": "sedangkan",
+          "meaning": {
+            "en": "sedangkan = whereas, although (with some surprise)",
+            "ja": "sedangkan＝〜のに、一方で（意外な気持ち）",
+            "ja_en": "sedangkan = whereas (with surprise)"
+          },
+          "why": {
+            "en": "Costs up, sales flat: a contrast that worries you.",
+            "ja": "費用は増えたのに売り上げは同じ、という心配な対比です。",
+            "ja_en": "Costs rose but sales are the same: a worrying contrast."
+          }
+        },
+        {
+          "text": "supaya",
+          "meaning": {
+            "en": "supaya = so that",
+            "ja": "supaya＝〜するように",
+            "ja_en": "supaya = so that"
+          },
+          "why": {
+            "en": "Costs did not rise in order to keep sales flat.",
+            "ja": "目的ではありません。",
+            "ja_en": "It is not a purpose."
+          }
+        },
+        {
+          "text": "sekiranya",
+          "meaning": {
+            "en": "sekiranya = if",
+            "ja": "sekiranya＝もし〜なら",
+            "ja_en": "sekiranya = if"
+          },
+          "why": {
+            "en": "Both facts are known, so nothing is supposed.",
+            "ja": "どちらも事実で、仮定ではありません。",
+            "ja_en": "Both are facts, not suppositions."
+          }
+        }
+      ],
+      "rule": {
+        "en": "manakala, sedangkan = on the other hand (comparing). sedangkan can also carry surprise.",
+        "ja": "manakala・sedangkan＝一方で（比べる）。sedangkan には「〜のに」の気持ちもあります。",
+        "ja_en": "manakala, sedangkan = on the other hand (comparing). sedangkan also has a \"despite\" feeling."
+      }
+    },
+    {
+      "id": "ms-lin-45",
+      "type": "build",
+      "band": 4,
+      "topic": "time_if",
+      "context": "Planning a site visit",
+      "target": "Sementara menunggu kelulusan, kami akan menyediakan dokumen yang diperlukan.",
+      "distractors": [
+        "setelah"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "sementara = while, in the meantime. It suits something you do while you wait.",
+        "ja": "sementara＝〜の間に。何かを待つ間にすることを言うときに合います。",
+        "ja_en": "sementara = while, in the meantime. Suits things done while waiting."
+      }
+    }
+  ]
+}

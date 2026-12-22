@@ -2179,6 +2179,147 @@
         "en": "Sentence + という + 理由・話・意見・うわさ = \"sebab / cerita / pendapat bahawa ...\".",
         "ms": "Ayat + という + 理由・話・意見・うわさ = \"sebab / cerita / pendapat bahawa ...\"."
       }
+    },
+    {
+      "id": "ja-frm-51",
+      "type": "choose",
+      "band": 4,
+      "topic": "te_form",
+      "context": "Reporting a decision after a check",
+      "prompt": "現場の状況を___上で、改めてご連絡いたします。",
+      "options": [
+        {
+          "text": "確認した",
+          "meaning": {
+            "en": "確認した = after checking; た-form + 上で",
+            "ms": "確認した = selepas menyemak; bentuk た + 上で"
+          },
+          "why": {
+            "en": "た + 上で = \"after doing, and because of it\".",
+            "ms": "た + 上で = \"selepas membuat, dan berdasarkan itu\"."
+          }
+        },
+        {
+          "text": "確認する",
+          "meaning": {
+            "en": "確認する = to check; 確認する上で means \"in checking\"",
+            "ms": "確認する = menyemak; 確認する上で bermaksud \"dalam proses menyemak\""
+          },
+          "why": {
+            "en": "する上で is about something needed while you do it: 確認する上で必要な資料.",
+            "ms": "する上で ialah tentang perkara yang diperlukan semasa membuatnya."
+          }
+        },
+        {
+          "text": "確認して",
+          "meaning": {
+            "en": "確認して = checking, and; it cannot stand before 上で",
+            "ms": "確認して = menyemak, dan; tidak boleh hadir sebelum 上で"
+          },
+          "why": {
+            "en": "上 is a noun, so て cannot come before it.",
+            "ms": "上 ialah kata nama, jadi て tidak boleh hadir sebelumnya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "た + 上で = after doing, then decide. る + 上で = in doing. Both are common in reports.",
+        "ms": "た + 上で = selepas membuat, baru memutuskan. る + 上で = dalam membuat. Kedua-duanya biasa dalam laporan."
+      }
+    },
+    {
+      "id": "ja-frm-52",
+      "type": "choose",
+      "band": 4,
+      "topic": "nai_ta",
+      "context": "Declining politely in writing",
+      "prompt": "誠に残念ながら、今回はご要望に___ことをおわび申し上げます。",
+      "options": [
+        {
+          "text": "お応えできない",
+          "meaning": {
+            "en": "お応えできない = we cannot meet (humble), plain before こと",
+            "ms": "お応えできない = kami tidak dapat memenuhi (merendah diri), bentuk biasa sebelum こと"
+          },
+          "why": {
+            "en": "こと is a noun, so the polite sentence still has a plain form inside.",
+            "ms": "こと ialah kata nama, jadi ayat sopan tetap mempunyai bentuk biasa di dalamnya."
+          }
+        },
+        {
+          "text": "お応えできません",
+          "meaning": {
+            "en": "お応えできません = we cannot (polite); it ends a sentence",
+            "ms": "お応えできません = tidak dapat (sopan); ia menamatkan ayat"
+          },
+          "why": {
+            "en": "ません cannot stand before こと.",
+            "ms": "ません tidak boleh berada sebelum こと."
+          }
+        },
+        {
+          "text": "お応えになれない",
+          "meaning": {
+            "en": "お応えになれない = (you) cannot respond (respectful)",
+            "ms": "お応えになれない = (tuan/puan) tidak dapat memenuhi (hormat)"
+          },
+          "why": {
+            "en": "This raises your own company.",
+            "ms": "Ini meninggikan syarikat sendiri."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Before こと, の, ため and よう the verb is plain, however polite the sentence is.",
+        "ms": "Sebelum こと, の, ため dan よう, kata kerja bentuk biasa, walau betapa sopan ayatnya."
+      }
+    },
+    {
+      "id": "ja-frm-53",
+      "type": "choose",
+      "band": 4,
+      "topic": "modifiers",
+      "context": "Introducing a guest speaker",
+      "prompt": "本日は、長年この分野の研究に___田村先生をお招きしております。",
+      "options": [
+        {
+          "text": "携わってこられた",
+          "meaning": {
+            "en": "携わってこられた = who has long been engaged in (respectful)",
+            "ms": "携わってこられた = yang sudah lama menceburi (hormat)"
+          },
+          "why": {
+            "en": "A respectful past in plain form can describe a person: 〜てこられた先生.",
+            "ms": "Bentuk lampau hormat dalam bentuk biasa boleh menerangkan orang: 〜てこられた先生."
+          }
+        },
+        {
+          "text": "携わってまいった",
+          "meaning": {
+            "en": "携わってまいった = has been engaged in (humble)",
+            "ms": "携わってまいった = telah menceburi (merendah diri)"
+          },
+          "why": {
+            "en": "まいる lowers the guest. It is for your own side.",
+            "ms": "まいる merendahkan tetamu. Ia untuk pihak sendiri."
+          }
+        },
+        {
+          "text": "携わってきました",
+          "meaning": {
+            "en": "携わってきました = has been engaged in; ends a sentence",
+            "ms": "携わってきました = telah menceburi; menamatkan ayat"
+          },
+          "why": {
+            "en": "The polite ました cannot stand before 田村先生.",
+            "ms": "ました yang sopan tidak boleh berada sebelum 田村先生."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The whole description goes before the noun in plain form, with no word for \"yang\": 昨日買った本.",
+        "ms": "Seluruh penerangan diletakkan sebelum kata nama dalam bentuk biasa, tanpa perkataan untuk \"yang\": 昨日買った本."
+      }
     }
   ]
 }

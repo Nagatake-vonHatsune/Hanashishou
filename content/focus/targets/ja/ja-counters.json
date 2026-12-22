@@ -1754,6 +1754,211 @@
         "en": "各 + number + ずつ = that many of each item. Lists of orders use 個, 点 or 台.",
         "ms": "各 + nombor + ずつ = sebanyak itu bagi setiap item. Senarai pesanan guna 個, 点 atau 台."
       }
+    },
+    {
+      "id": "ja-cnt-42",
+      "type": "choose",
+      "band": 4,
+      "topic": "things",
+      "context": "Reporting on a tender",
+      "prompt": "今回の入札には、五___が参加しました。",
+      "options": [
+        {
+          "text": "社",
+          "meaning": {
+            "en": "社 = companies; 五社 (ごしゃ)",
+            "ms": "社 = syarikat; 五社 (ごしゃ)"
+          },
+          "why": {
+            "en": "Bidders are companies: 五社.",
+            "ms": "Pembida ialah syarikat: 五社."
+          }
+        },
+        {
+          "text": "件",
+          "meaning": {
+            "en": "件 = cases, orders, contracts",
+            "ms": "件 = kes, pesanan, kontrak"
+          },
+          "why": {
+            "en": "五件 is five tenders, not five bidders.",
+            "ms": "五件 ialah lima tender, bukan lima pembida."
+          }
+        },
+        {
+          "text": "部",
+          "meaning": {
+            "en": "部 = copies of a document",
+            "ms": "部 = salinan dokumen"
+          },
+          "why": {
+            "en": "五部 is five copies.",
+            "ms": "五部 ialah lima salinan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Work counters: 件 (cases, contracts), 社 (companies), 点 (items, points), 部 (copies), 通 (letters).",
+        "ms": "Penjodoh di tempat kerja: 件 (kes, kontrak), 社 (syarikat), 点 (item, perkara), 部 (salinan), 通 (surat)."
+      }
+    },
+    {
+      "id": "ja-cnt-43",
+      "type": "choose",
+      "band": 4,
+      "topic": "things",
+      "context": "Opening the main part of a presentation",
+      "prompt": "本日は、改善策を三___に絞ってご説明いたします。",
+      "options": [
+        {
+          "text": "点",
+          "meaning": {
+            "en": "点 = points to discuss; 三点 (さんてん)",
+            "ms": "点 = perkara untuk dibincangkan; 三点 (さんてん)"
+          },
+          "why": {
+            "en": "Points in a talk are 点: 三点ございます.",
+            "ms": "Perkara dalam pembentangan ialah 点: 三点ございます."
+          }
+        },
+        {
+          "text": "回",
+          "meaning": {
+            "en": "回 = times",
+            "ms": "回 = kali"
+          },
+          "why": {
+            "en": "三回 is explaining three times over.",
+            "ms": "三回 ialah menerangkan tiga kali."
+          }
+        },
+        {
+          "text": "本",
+          "meaning": {
+            "en": "本 = long things, films, articles",
+            "ms": "本 = benda panjang, filem, artikel"
+          },
+          "why": {
+            "en": "Measures and ideas are not 本.",
+            "ms": "Langkah dan idea bukan 本."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Signpost with 点: 三点ございます。一点目は…、二点目は….",
+        "ms": "Beri petunjuk dengan 点: 三点ございます。一点目は…、二点目は…."
+      }
+    },
+    {
+      "id": "ja-cnt-44",
+      "type": "choose",
+      "band": 4,
+      "topic": "time_money",
+      "context": "Explaining a delivery term",
+      "prompt": "納品は、ご注文から二週間___を予定しております。",
+      "options": [
+        {
+          "text": "前後",
+          "meaning": {
+            "en": "前後 = around, give or take",
+            "ms": "前後 = lebih kurang"
+          },
+          "why": {
+            "en": "二週間前後 = about two weeks, a little more or less.",
+            "ms": "二週間前後 = lebih kurang dua minggu."
+          }
+        },
+        {
+          "text": "途中",
+          "meaning": {
+            "en": "途中 = on the way, in the middle of",
+            "ms": "途中 = dalam perjalanan, di tengah-tengah"
+          },
+          "why": {
+            "en": "途中 does not follow a length to mean \"about\".",
+            "ms": "途中 tidak mengikuti tempoh untuk bermaksud \"kira-kira\"."
+          }
+        },
+        {
+          "text": "以来",
+          "meaning": {
+            "en": "以来 = ever since",
+            "ms": "以来 = sejak itu"
+          },
+          "why": {
+            "en": "以来 looks back to a point in the past.",
+            "ms": "以来 merujuk kepada titik masa lampau."
+          }
+        }
+      ],
+      "rule": {
+        "en": "前後 = around. 程度 = about. 弱 = a little under. 強 = a little over (二週間強).",
+        "ms": "前後 = lebih kurang. 程度 = kira-kira. 弱 = kurang sedikit. 強 = lebih sedikit (二週間強)."
+      }
+    },
+    {
+      "id": "ja-cnt-45",
+      "type": "fix",
+      "band": 4,
+      "topic": "order",
+      "context": "Reporting costs to head office",
+      "sentence": "経費は 一人 [ずつ] 約 三万円 かかっております。",
+      "options": [
+        {
+          "text": "あたり",
+          "meaning": {
+            "en": "あたり = per",
+            "ms": "あたり = bagi setiap"
+          },
+          "why": {
+            "en": "一人あたり = per person, for rates and averages.",
+            "ms": "一人あたり = bagi setiap orang, untuk kadar dan purata."
+          }
+        },
+        {
+          "text": "おきに",
+          "meaning": {
+            "en": "おきに = at intervals of",
+            "ms": "おきに = selang"
+          },
+          "why": {
+            "en": "一人おきに is \"every other person\".",
+            "ms": "一人おきに ialah \"selang seorang\"."
+          }
+        },
+        {
+          "text": "以上",
+          "meaning": {
+            "en": "以上 = or more",
+            "ms": "以上 = atau lebih"
+          },
+          "why": {
+            "en": "一人以上 is \"one person or more\".",
+            "ms": "一人以上 ialah \"seorang atau lebih\"."
+          }
+        }
+      ],
+      "corrected": "経費は 一人 あたり 約 三万円 かかっております。",
+      "rule": {
+        "en": "ずつ shares things out (一人二つずつ取る). あたり gives a rate (一人あたり三万円).",
+        "ms": "ずつ membahagikan (一人二つずつ取る). あたり memberi kadar (一人あたり三万円)."
+      }
+    },
+    {
+      "id": "ja-cnt-46",
+      "type": "build",
+      "band": 4,
+      "topic": "order",
+      "context": "Announcing a limit on places",
+      "target": "定員は 二十名と なっており、 先着順で 受け付けます。",
+      "distractors": [
+        "二十個"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "定員 (the limit) takes 名. 先着順 = first come, first served.",
+        "ms": "定員 (had bilangan) menggunakan 名. 先着順 = siapa cepat dia dapat."
+      }
     }
   ]
 }

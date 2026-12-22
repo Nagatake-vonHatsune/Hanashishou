@@ -79,6 +79,49 @@ describe('Focus for each learnt language', () => {
   });
 });
 
+// Trouble spots for the other two learnt languages (Sam, 22 Dec 2026: the three languages at equal content and quality).
+describe('trouble spots in Japanese and Malay', () => {
+  const SPOTS = {
+    ja: { drills: ['ja-forms', 'ja-pairs', 'ja-counters', 'ja-giving'], sounds: 'ja-sounds' },
+    ms: { drills: ['ms-affixes', 'ms-passive', 'ms-linkers'], sounds: 'ms-sounds' },
+  } as const;
+  const read = (lang: string, id: string) => JSON.parse(fs.readFileSync(path.join(CONTENT, 'focus', 'targets', lang, `${id}.json`), 'utf8')) as GrammarPack;
+  it('drill packs: 45 items or more, 15 or more per band, all three item types, six or more per topic, on the trouble shelf', () => {
+    for (const [lang, s] of Object.entries(SPOTS))
+      for (const id of s.drills) {
+        const g = read(lang, id);
+        expect(g.group, id).toBe('trouble');
+        expect(g.items.length, id).toBeGreaterThanOrEqual(45);
+        for (const b of [2, 3, 4]) expect(g.items.filter((i) => i.band === b).length, `${id} band ${b}`).toBeGreaterThanOrEqual(15);
+        for (const k of Object.keys(g.topics)) expect(g.items.filter((i) => i.topic === k).length, `${id} ${k}`).toBeGreaterThanOrEqual(6);
+        expect(new Set(g.items.map((i) => i.type)), id).toEqual(new Set(['choose', 'fix', 'build']));
+      }
+  });
+  it('sounds packs: practice only, hear-and-pick pairs of two different words and say-it sentences', () => {
+    for (const [lang, s] of Object.entries(SPOTS)) {
+      const g = read(lang, s.sounds);
+      expect(g.practice, s.sounds).toBe(true);
+      expect(g.items.length, s.sounds).toBeGreaterThanOrEqual(45);
+      expect(new Set(g.items.map((i) => i.type)), s.sounds).toEqual(new Set(['listen', 'say']));
+      for (const i of g.items) if (i.type === 'say') for (const f of i.focus) expect(i.text, i.id).toContain(f);
+    }
+  });
+  it('no question is asked twice across a language’s packs', () => {
+    for (const lang of Object.keys(SPOTS)) {
+      const seen = new Map<string, string>();
+      for (const f of fs.readdirSync(path.join(CONTENT, 'focus', 'targets', lang)).filter((x) => x.endsWith('.json') && x !== 'self-check.json')) {
+        const g = read(lang, f.replace('.json', ''));
+        if (g.kind !== 'grammar') continue;
+        for (const i of g.items) {
+          const q = i.type === 'choose' ? i.prompt : i.type === 'fix' ? i.sentence : i.type === 'build' ? i.target : i.type === 'say' ? i.text : i.options.map((o) => o.text).join('/');
+          expect(seen.get(q), `${i.id} repeats`).toBeUndefined();
+          seen.set(q, i.id);
+        }
+      }
+    }
+  });
+});
+
 describe('Japanese fix items', () => {
   it('compare with spaces between tiles, and show without them', () => {
     expect(applyFix('毎朝 電車 [を] 乗って 会社に 来ます。', 'に')).toBe(applyFix('毎朝 電車 に 乗って 会社に 来ます。', ''));

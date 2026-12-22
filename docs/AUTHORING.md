@@ -339,6 +339,15 @@ since/for/ago, yet/already, ever and been/gone, with have been doing and had don
 a Japanese speaker (no articles, no plural marking, no countable/uncountable split, one particle に for in/on/at,
 and 〜しています covering both is doing and has done).
 
+**Trouble spots in Malay and Japanese** (Sam, 22 Dec 2026): `content/focus/targets/<lang>/` packs with `group: "trouble"`, at the
+same size (45 items or more, 15 or more per band, six or more per topic; `tests/unit/focus-targets.test.ts`). The notes fit
+who is learning: Japanese packs explain in English and Malay why a Malay speaker slips (verbs that change, を or が, に or
+から, 二つ or 二人), Malay packs in English and Japanese why a Japanese speaker does (one ん for -n, -ng and -m, the
+person as subject in 財布を盗まれた, the linking word at the end). Aim for one clear right answer: a sentence that is only less
+usual (三個のお弁当を買う, 工事は進めております) is not a wrong one, so change the sentence until the slip is a slip. Write
+Japanese sentences to fix, build or say with spaces between the tiles; the app shows them without. Malay below B1 belongs in
+Kata-Kata: link to it (`KATAKATA_SILAP` in `src/primer/katakata.ts`).
+
 The `sounds` pack (L, R and TH; `practice: true`) uses `listen` and `say` items and the device voice only: no audio files.
 A practice pack saves tries and Redo my mistakes but sends no level signal, and its pack card and rounds say so. Pick
 minimal pairs that are both real words, and where a `frame` is used, both words should make sense in it, so the sentence

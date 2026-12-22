@@ -1677,6 +1677,258 @@
         "en": "賜る (たまわる) is the most formal \"receive\", used in letters and speeches.",
         "ms": "賜る (たまわる) ialah \"menerima\" yang paling formal, digunakan dalam surat dan ucapan."
       }
+    },
+    {
+      "id": "ja-giv-41",
+      "type": "choose",
+      "band": 2,
+      "topic": "favours",
+      "context": "Offering a friend your umbrella",
+      "prompt": "雨が降っていますね。傘を貸して___よ。",
+      "options": [
+        {
+          "text": "あげます",
+          "meaning": {
+            "en": "あげます = I will do it for you; fine to a friend",
+            "ms": "あげます = saya buatkan untuk awak; sesuai dengan kawan"
+          },
+          "why": {
+            "en": "To a friend てあげる is kind. To a boss say お貸しします.",
+            "ms": "Kepada kawan てあげる ialah baik hati. Kepada bos sebut お貸しします."
+          }
+        },
+        {
+          "text": "くれます",
+          "meaning": {
+            "en": "くれます = (someone) does it for me",
+            "ms": "くれます = (seseorang) membuatnya untuk saya"
+          },
+          "why": {
+            "en": "You are the one who lends it.",
+            "ms": "Anda yang meminjamkannya."
+          }
+        },
+        {
+          "text": "もらいます",
+          "meaning": {
+            "en": "もらいます = I get it done",
+            "ms": "もらいます = saya mendapat bantuan"
+          },
+          "why": {
+            "en": "This says you get someone to lend it.",
+            "ms": "Ini bermaksud anda meminta orang meminjamkannya."
+          }
+        }
+      ],
+      "rule": {
+        "en": "てくれる: they do it for me. てもらう: I get them to do it. てあげる: I do it for them (not to your boss or a client).",
+        "ms": "てくれる: mereka membuatnya untuk saya. てもらう: saya meminta mereka membuatnya. てあげる: saya membuatnya untuk mereka (bukan kepada bos atau pelanggan)."
+      }
+    },
+    {
+      "id": "ja-giv-42",
+      "type": "choose",
+      "band": 4,
+      "topic": "things",
+      "context": "Writing a thank-you letter",
+      "prompt": "このたびは結構なお品を___、誠にありがとうございます。",
+      "options": [
+        {
+          "text": "頂戴し",
+          "meaning": {
+            "en": "頂戴し = receiving (humble, formal)",
+            "ms": "頂戴し = menerima (merendah diri, formal)"
+          },
+          "why": {
+            "en": "頂戴する is a formal いただく for gifts.",
+            "ms": "頂戴する ialah いただく yang formal untuk hadiah."
+          }
+        },
+        {
+          "text": "差し上げ",
+          "meaning": {
+            "en": "差し上げ = giving (humble)",
+            "ms": "差し上げ = memberi (merendah diri)"
+          },
+          "why": {
+            "en": "You would then be the one who gave the gift.",
+            "ms": "Anda pula menjadi pemberi hadiah."
+          }
+        },
+        {
+          "text": "お納めになり",
+          "meaning": {
+            "en": "お納めになり = (you) accept (respectful)",
+            "ms": "お納めになり = (tuan/puan) menerima (hormat)"
+          },
+          "why": {
+            "en": "納める is what the receiver does. When you give, say お納めください.",
+            "ms": "納める ialah perbuatan penerima. Semasa memberi, sebut お納めください."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Gifts in letters: 頂戴する (receive), 差し上げる (give), お納めください (please accept).",
+        "ms": "Hadiah dalam surat: 頂戴する (menerima), 差し上げる (memberi), お納めください (sila terima)."
+      }
+    },
+    {
+      "id": "ja-giv-43",
+      "type": "choose",
+      "band": 4,
+      "topic": "causative",
+      "context": "Asking for permission to quote a client",
+      "prompt": "御社のお名前を導入事例に___よろしいでしょうか。",
+      "options": [
+        {
+          "text": "掲載させていただいて",
+          "meaning": {
+            "en": "掲載させていただいて = if we may publish it",
+            "ms": "掲載させていただいて = jika kami boleh menyiarkannya"
+          },
+          "why": {
+            "en": "You publish, and you need their leave: させていただいてもよろしいでしょうか.",
+            "ms": "Anda yang menyiarkan dan perlukan izin: させていただいてもよろしいでしょうか."
+          }
+        },
+        {
+          "text": "掲載していただいて",
+          "meaning": {
+            "en": "掲載していただいて = having you publish it",
+            "ms": "掲載していただいて = meminta tuan/puan menyiarkannya"
+          },
+          "why": {
+            "en": "This makes the client do the publishing.",
+            "ms": "Ini menjadikan pelanggan yang menyiarkan."
+          }
+        },
+        {
+          "text": "掲載なさって",
+          "meaning": {
+            "en": "掲載なさって = (you) publishing it (respectful)",
+            "ms": "掲載なさって = (tuan/puan) menyiarkannya (hormat)"
+          },
+          "why": {
+            "en": "なさる raises the doer, and here the doer is you.",
+            "ms": "なさる meninggikan pelaku, dan di sini pelakunya anda."
+          }
+        }
+      ],
+      "rule": {
+        "en": "させる = make or let someone do. させてください and させていただけますか ask to be allowed to do it yourself.",
+        "ms": "させる = menyuruh atau membenarkan. させてください dan させていただけますか meminta izin untuk membuatnya sendiri."
+      }
+    },
+    {
+      "id": "ja-giv-44",
+      "type": "fix",
+      "band": 4,
+      "topic": "favours",
+      "context": "Passing on a client's kindness",
+      "sentence": "先方の 部長が わざわざ 資料を 届けて [いただきました]。",
+      "options": [
+        {
+          "text": "くださいました",
+          "meaning": {
+            "en": "くださいました = kindly did it for us",
+            "ms": "くださいました = sudi membuatnya untuk kami"
+          },
+          "why": {
+            "en": "部長が is the doer, so くださる. With いただく it would be 部長に.",
+            "ms": "部長が ialah pelaku, jadi くださる. Dengan いただく ia menjadi 部長に."
+          }
+        },
+        {
+          "text": "差し上げました",
+          "meaning": {
+            "en": "差し上げました = did it humbly for someone",
+            "ms": "差し上げました = membuatnya dengan merendah diri untuk orang"
+          },
+          "why": {
+            "en": "This lowers the client's manager.",
+            "ms": "Ini merendahkan pengurus pelanggan."
+          }
+        },
+        {
+          "text": "いたしました",
+          "meaning": {
+            "en": "いたしました = did (humble)",
+            "ms": "いたしました = membuat (merendah diri)"
+          },
+          "why": {
+            "en": "いたす is for your own side.",
+            "ms": "いたす untuk pihak sendiri."
+          }
+        }
+      ],
+      "corrected": "先方の 部長が わざわざ 資料を 届けて くださいました。",
+      "rule": {
+        "en": "くださる: the doer takes が. いただく: the doer takes に. Both thank the same person.",
+        "ms": "くださる: pelaku menerima が. いただく: pelaku menerima に. Kedua-duanya menghargai orang yang sama."
+      }
+    },
+    {
+      "id": "ja-giv-45",
+      "type": "choose",
+      "band": 4,
+      "topic": "polite",
+      "context": "Introducing a guest's talk",
+      "prompt": "それでは、田中様よりごあいさつを___。",
+      "options": [
+        {
+          "text": "頂戴します",
+          "meaning": {
+            "en": "頂戴します = we receive (humble)",
+            "ms": "頂戴します = kami menerima (merendah diri)"
+          },
+          "why": {
+            "en": "The host receives a greeting from the guest: ごあいさつを頂戴する.",
+            "ms": "Tuan rumah menerima ucapan daripada tetamu: ごあいさつを頂戴する."
+          }
+        },
+        {
+          "text": "差し上げます",
+          "meaning": {
+            "en": "差し上げます = we give (humble)",
+            "ms": "差し上げます = kami memberi (merendah diri)"
+          },
+          "why": {
+            "en": "より shows it comes from the guest.",
+            "ms": "より menunjukkan ia datang daripada tetamu."
+          }
+        },
+        {
+          "text": "くださいます",
+          "meaning": {
+            "en": "くださいます = kindly gives; the giver takes が",
+            "ms": "くださいます = sudi memberi; pemberi menerima が"
+          },
+          "why": {
+            "en": "With より, the host speaks as the receiver.",
+            "ms": "Dengan より, tuan rumah bercakap sebagai penerima."
+          }
+        }
+      ],
+      "rule": {
+        "en": "At events: ごあいさつを頂戴します, ご祝辞を賜ります. The host is always the receiver.",
+        "ms": "Dalam majlis: ごあいさつを頂戴します, ご祝辞を賜ります. Tuan rumah sentiasa penerima."
+      }
+    },
+    {
+      "id": "ja-giv-46",
+      "type": "build",
+      "band": 4,
+      "topic": "causative",
+      "context": "Giving a careful opinion in a meeting",
+      "target": "一点だけ 補足させて いただいても よろしいでしょうか。",
+      "distractors": [
+        "補足して"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "させていただいてもよろしいでしょうか is a safe way to step into a meeting politely.",
+        "ms": "させていただいてもよろしいでしょうか ialah cara selamat untuk mencelah mesyuarat dengan sopan."
+      }
     }
   ]
 }
