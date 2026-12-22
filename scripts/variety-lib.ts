@@ -4,11 +4,12 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { checkConcept, emailGapConcept, emailGapId, examConcept, grammarConcept, lessonConcept, recallConcept, sceneGameConcept } from '../src/concepts';
+import { checkConcept, emailGapConcept, emailGapId, examConcept, grammarConcept, lessonConcept, primerConcept, recallConcept, sceneGameConcept } from '../src/concepts';
 import { isItem } from '../src/focus/lesson';
 import type { EmailPack, FocusPack, Lesson } from '../src/focus/types';
 import type { ExamBank } from '../src/exam/types';
 import type { CheckBank, MinigameData } from '../src/content/types';
+import type { PrimerChapter } from '../src/primer/types';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const C = (...p: string[]) => path.join(ROOT, 'content', ...p);
@@ -17,7 +18,7 @@ const jsonFiles = (dir: string) => (fs.existsSync(dir) ? fs.readdirSync(dir).fil
 
 export const TARGETS = ['en', 'ms', 'ja'] as const;
 
-export type QuestionKind = 'grammar' | 'lesson' | 'email-gap' | 'exam' | 'levelcheck' | 'scene-game' | 'recall';
+export type QuestionKind = 'grammar' | 'lesson' | 'email-gap' | 'exam' | 'levelcheck' | 'scene-game' | 'recall' | 'primer';
 
 export interface Question {
   kind: QuestionKind;
@@ -74,6 +75,21 @@ function examQuestions(): Question[] {
   return out;
 }
 
+/** English primer practice tasks (content/primer/<lang>/<chapter>.json). */
+function primerQuestions(target: string): Question[] {
+  const out: Question[] = [];
+  for (const f of jsonFiles(C('primer', target))) {
+    const ch = readJson<PrimerChapter | Record<string, unknown>>(f) as PrimerChapter;
+    if (!Array.isArray(ch.practice)) continue;
+    for (const it of ch.practice) {
+      const body =
+        it.type === 'choose' ? it.prompt : it.type === 'fix' ? it.sentence : it.type === 'build' ? it.target : it.type === 'say' ? it.text : `${it.frame ?? ''} ${it.options.map((o) => o.text).join('|')}`;
+      out.push({ kind: 'primer', target, id: `${ch.id}/${it.id}`, concept: primerConcept(target, ch.id, it), text: norm(`${it.type}: ${body}`), source: rel(f) });
+    }
+  }
+  return out;
+}
+
 function checkQuestions(target: string): Question[] {
   const f = C('levelcheck', `${target}.json`);
   if (!fs.existsSync(f)) return [];
@@ -121,7 +137,7 @@ function sceneQuestions(target: string): Question[] {
 
 /** Every question in the content, in a stable order. */
 export function allQuestions(): Question[] {
-  return [...TARGETS.flatMap((t) => [...focusQuestions(t), ...checkQuestions(t), ...sceneQuestions(t)]), ...examQuestions()];
+  return [...TARGETS.flatMap((t) => [...focusQuestions(t), ...checkQuestions(t), ...sceneQuestions(t), ...primerQuestions(t)]), ...examQuestions()];
 }
 
 export interface ConceptCount {

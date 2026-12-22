@@ -3,7 +3,7 @@
 // it; old records keep working; class runs still record nothing.
 
 import { beforeEach, describe, expect, it } from 'vitest';
-import { checkConcept, conceptKey, emailGapConcept, examConcept, grammarConcept, lessonConcept, pickFresh, recallConcept, sceneGameConcept } from '../../src/concepts';
+import { checkConcept, conceptKey, emailGapConcept, examConcept, grammarConcept, lessonConcept, pickFresh, primerConcept, recallConcept, sceneGameConcept } from '../../src/concepts';
 import { CLEAR_GAP_MS, conceptOf, missAgain, missedOf, missExam, missFocus, missRecall, rightOnConcept, rightRecall } from '../../src/mistakes';
 import { recordGap, recordScored } from '../../src/focus/record';
 import { recordExamAnswers } from '../../src/exam/record';
@@ -25,7 +25,7 @@ describe('every question has a concept', () => {
 
   it('finds every kind of question in the content', () => {
     const kinds = new Set(qs.map((q) => q.kind));
-    expect([...kinds].sort()).toEqual(['email-gap', 'exam', 'grammar', 'lesson', 'levelcheck', 'recall', 'scene-game']);
+    expect([...kinds].sort()).toEqual(['email-gap', 'exam', 'grammar', 'lesson', 'levelcheck', 'primer', 'recall', 'scene-game']);
     for (const t of ['en', 'ms', 'ja']) expect(qs.filter((q) => q.target === t && q.kind === 'grammar').length).toBeGreaterThan(100);
   });
 
@@ -67,6 +67,7 @@ describe('deriving concepts', () => {
     expect(checkConcept('ms', { skill: 'words', level: 'B1' })).toBe('levelcheck:ms:words:B1');
     expect(sceneGameConcept('ja', { type: 'phrase_fit' })).toBe('scene-game:ja:phrase_fit');
     expect(recallConcept('en', 'daily-life', 'airport_checkin', 'gate')).toBe('recall:en:daily-life/airport_checkin/gate');
+    expect(primerConcept('en', 'hello', {})).toBe('primer:en:hello');
   });
 });
 

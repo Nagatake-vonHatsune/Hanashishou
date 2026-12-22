@@ -14,6 +14,7 @@ const KIND_TITLE: Record<QuestionKind, string> = {
   levelcheck: 'Level Check',
   'scene-game': 'Minigames in scenes',
   recall: 'Recall checks in scenes',
+  primer: 'English primer practice (practice only, never in Redo)',
 };
 const KINDS = Object.keys(KIND_TITLE) as QuestionKind[];
 const LANG: Record<string, string> = { en: 'English', ms: 'Malay', ja: 'Japanese' };

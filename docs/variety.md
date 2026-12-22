@@ -18,7 +18,8 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Level Check | 360 | 45 | 8 | 0 (0) |
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
-| **All** | **3048** | **396** | | |
+| English primer practice (practice only, never in Redo) | 80 | 10 | 8 | 0 (0) |
+| **All** | **3128** | **406** | | |
 
 ## Allowlist
 
@@ -249,4 +250,19 @@ Each recall check is its own concept (one question; allowlisted above).
 | Malay · office | 15 |
 | Malay · social | 24 |
 | Malay · tutorial | 1 |
+
+## English primer practice (practice only, never in Redo)
+
+| Concept | Learnt language | Questions |
+|---|---|---:|
+| `primer:en:around` | English | 8 |
+| `primer:en:food` | English | 8 |
+| `primer:en:health` | English | 8 |
+| `primer:en:hello` | English | 8 |
+| `primer:en:help` | English | 8 |
+| `primer:en:me` | English | 8 |
+| `primer:en:numbers` | English | 8 |
+| `primer:en:shop` | English | 8 |
+| `primer:en:time` | English | 8 |
+| `primer:en:work` | English | 8 |
 

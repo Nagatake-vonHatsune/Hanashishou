@@ -14,6 +14,7 @@
 //   Level Check question      levelcheck:<learnt language>:<skill>:<level>
 //   scene minigame            scene-game:<learnt language>:<type>     scene-game:en:sentence_builder
 //   scene recall question     recall:<learnt language>:<pack>/<episode>/<label>  (one question each: see docs/variety.md)
+//   English primer task       primer:<learnt language>:<chapter>      (practice only: counted for variety, never in Redo)
 
 import { errorTypesFor } from '../focus/types';
 
@@ -65,6 +66,9 @@ export const gameTypeOfConcept = (concept: string) => (concept.startsWith('scene
 
 /** A recall check inside a scene: one fact said earlier in that conversation, so each is its own concept. */
 export const recallConcept = (target: string, packId: string, episodeId: string, label: string) => `recall:${target}:${packId}/${episodeId}/${label}`;
+
+/** A practice task in the English primer: its chapter. The primer is practice only, so it never goes to Redo. */
+export const primerConcept = (target: string, chapterId: string, task: { concept?: string }) => task.concept ?? `primer:${target}:${chapterId}`;
 
 // ---------- picking a fresh question ----------
 
