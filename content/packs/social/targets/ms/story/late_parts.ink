@@ -6,12 +6,12 @@ VAR rel_inventor = 0
 
 === lp1_the_call ===
 Bengkel kawan anda. Dua ratus motor kecil untuk dron dia sepatutnya sampai hari Isnin. Sekarang hari Rabu. Dia sibuk kimpal sesuatu, jadi dia bagi telefon kepada anda untuk call pembekal. #vocab: pembekal
-Pereka: Nombor pesanan JX-42! Cakap elok-elok, tapi dapatkan tarikh. Tarikh yang betul! #note: order_no=JX-42
+Pereka: Nombor pesanan MT-42! Cakap elok-elok, tapi dapatkan tarikh. Tarikh yang betul! #note: order_no=MT-42
 Encik Kumar: Kumar Parts, selamat pagi.
-* {band <= 2} [Helo. Pesanan kami JX-42 lewat. Patut sampai hari Isnin. #tone: neutral #lvl: 1 #ladder: chase_order #speak]
-* {band <= 3} [Selamat pagi. Saya call tentang pesanan JX-42. Patut sampai hari Isnin, tapi belum sampai lagi. #tone: warm #lvl: 2 #ladder: chase_order #speak]
-* {band >= 3} [Selamat pagi. Saya menelefon tentang pesanan JX-42. Ia sepatutnya sampai hari Isnin, tetapi kami belum menerimanya. Boleh encik semak? #tone: warm #lvl: 3 #ladder: chase_order #speak]
-* {band == 4} [Selamat pagi. Saya ingin bertanya lanjut tentang pesanan JX-42, yang sepatutnya tiba pada hari Isnin. Kami masih belum menerimanya, jadi saya harap encik dapat menyemaknya. #tone: warm #lvl: 4 #ladder: chase_order #speak #vocab: bertanya lanjut]
+* {band <= 2} [Helo. Pesanan kami MT-42 lewat. Patut sampai hari Isnin. #tone: neutral #lvl: 1 #ladder: chase_order #speak]
+* {band <= 3} [Selamat pagi. Saya call tentang pesanan MT-42. Patut sampai hari Isnin, tapi belum sampai lagi. #tone: warm #lvl: 2 #ladder: chase_order #speak]
+* {band >= 3} [Selamat pagi. Saya menelefon tentang pesanan MT-42. Ia sepatutnya sampai hari Isnin, tetapi kami belum menerimanya. Boleh encik semak? #tone: warm #lvl: 3 #ladder: chase_order #speak]
+* {band == 4} [Selamat pagi. Saya ingin bertanya lanjut tentang pesanan MT-42, yang sepatutnya tiba pada hari Isnin. Kami masih belum menerimanya, jadi saya harap encik dapat menyemaknya. #tone: warm #lvl: 4 #ladder: chase_order #speak #vocab: bertanya lanjut]
 * [Mana pesanan kami? #tone: blunt #lvl: 1]
   Encik Kumar: Pesanan yang mana? Kami ada ramai pelanggan. #explain: chase_politely
 -
@@ -19,7 +19,7 @@ Encik Kumar: Kumar Parts, selamat pagi.
 
 = date_loop
 {stopping:
-- Encik Kumar: Ah, JX-42. Maaf, barang dari kilang lambat. Mungkin minggu depan. #loop: date #stretch #explain: firm_date
+- Encik Kumar: Ah, MT-42. Maaf, barang dari kilang lambat. Mungkin minggu depan. #loop: date #stretch #explain: firm_date
 - Encik Kumar: Minggu depan, patutnya. #loop: date #stretch
 - Encik Kumar: Susah nak cakap. #loop: date #stretch
 }

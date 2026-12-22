@@ -6,12 +6,12 @@ VAR rel_inventor = 0
 
 === lp1_the_call ===
 発明家の友だちの工房です。ドローン用の小さいモーター200個が、月曜日に届くはずでした。今日は水曜日です。友だちは溶接中で手が離せないので、あなたに取引先への電話をお願いしました。 #vocab: 取引先
-発明家：注文番号はJX-42！ていねいにね。でも、日にちはちゃんと聞いて。本当の日にち！ #note: order_no=JX-42
+発明家：注文番号はMT-42！ていねいにね。でも、日にちはちゃんと聞いて。本当の日にち！ #note: order_no=MT-42
 鈴木：はい、鈴木部品でございます。
-* {band <= 2} [もしもし。注文番号JX-42です。月曜日に来ませんでした。 #tone: neutral #lvl: 1 #ladder: chase_order #speak]
-* {band <= 3} [お世話になっています。注文番号JX-42の件でお電話しました。月曜日に届く予定でしたが、まだ来ていないんです。 #tone: warm #lvl: 2 #ladder: chase_order #speak]
-* {band >= 3} [お世話になっております。注文番号JX-42の件なんですが、月曜日着の予定で、まだ届いていないんです。状況を確認してもらえますか。 #tone: warm #lvl: 3 #ladder: chase_order #speak]
-* {band == 4} [いつもお世話になっております。月曜日に納品予定だった注文番号JX-42の件で、確認させていただきたくお電話いたしました。まだこちらに届いておりませんので、ご確認いただけますでしょうか。 #tone: warm #lvl: 4 #ladder: chase_order #speak #vocab: 納品]
+* {band <= 2} [もしもし。注文番号MT-42です。月曜日に来ませんでした。 #tone: neutral #lvl: 1 #ladder: chase_order #speak]
+* {band <= 3} [お世話になっています。注文番号MT-42の件でお電話しました。月曜日に届く予定でしたが、まだ来ていないんです。 #tone: warm #lvl: 2 #ladder: chase_order #speak]
+* {band >= 3} [お世話になっております。注文番号MT-42の件なんですが、月曜日着の予定で、まだ届いていないんです。状況を確認してもらえますか。 #tone: warm #lvl: 3 #ladder: chase_order #speak]
+* {band == 4} [いつもお世話になっております。月曜日に納品予定だった注文番号MT-42の件で、確認させていただきたくお電話いたしました。まだこちらに届いておりませんので、ご確認いただけますでしょうか。 #tone: warm #lvl: 4 #ladder: chase_order #speak #vocab: 納品]
 * [注文、どこですか。 #tone: blunt #lvl: 1]
   鈴木：ええと…どちらのご注文でしょうか。 #explain: chase_politely
 -
@@ -19,7 +19,7 @@ VAR rel_inventor = 0
 
 = date_loop
 {stopping:
-- 鈴木：ああ、JX-42ですね。申し訳ございません、工場からの出荷が遅れておりまして…。来週には、たぶん。 #loop: date #stretch #explain: firm_date
+- 鈴木：ああ、MT-42ですね。申し訳ございません、工場からの出荷が遅れておりまして…。来週には、たぶん。 #loop: date #stretch #explain: firm_date
 - 鈴木：来週には、届くと思うんですが…。 #loop: date #stretch
 - 鈴木：ちょっと、はっきりとは…。 #loop: date #stretch
 }
