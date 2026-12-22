@@ -238,7 +238,7 @@ function PhraseRun({ packs }: { packs: PackData[] }) {
           <p class="muted small">{t('games.progress', { n: inRound.length + 1, total: perRound })} · {cl(`episode.${phrase.episodeId}.title`, phrase.packId)}</p>
           <Game
             key={`${phrase.text}-${i}`}
-            data={phrasePuzzle(phrase, i % 2 === 1)!}
+            data={phrasePuzzle(phrase)!}
             hint={{ en: t('games.phrases.build'), lang: 'en', placeholder: false }}
             onDone={(r: MinigameResult) => {
               setInRound([...inRound, r]);

@@ -25,10 +25,9 @@ export function makeTiles(target: string, distractors: string[] = [], seed = tar
   return shuffle(all, seed);
 }
 
-/** Which word comes next: from the front, or from the back (build the end of the sentence first). */
-export function expectedNext(target: string[], placedCount: number, direction: 'front' | 'back'): string | undefined {
-  if (placedCount >= target.length) return undefined;
-  return direction === 'front' ? target[placedCount] : target[target.length - 1 - placedCount];
+/** Which word comes next: sentences are built from the front (Sam, 22 Dec 2026). */
+export function expectedNext(target: string[], placedCount: number): string | undefined {
+  return placedCount >= target.length ? undefined : target[placedCount];
 }
 
 export const builderScore = (wordCount: number, mistakes: number) => Math.max(0, 1 - mistakes / wordCount);
