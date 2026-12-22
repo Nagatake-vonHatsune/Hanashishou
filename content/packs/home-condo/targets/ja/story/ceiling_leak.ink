@@ -64,7 +64,7 @@ You: 1203号室です。 #speak
 + {band >= 2} [あいにくその時間は仕事なんです。18時以降か、土曜日の午前中は可能でしょうか。 #tone: warm #lvl: 3 #ladder: decline_slot #speak #vocab: あいにく]
   ~ rel_office += 1
   -> saturday
-+ {band >= 3} [申し訳ないのですが、18時までは仕事でして。その後か、もしそちらのほうがよろしければ、土曜日の午前中にお願いすることは可能でしょうか。 #tone: warm #lvl: 4 #ladder: decline_slot #speak #vocab: 申し訳ない]
++ {band >= 3} [明日は18時まで仕事なんです。そのあとか、土曜の午前中ならいつでも。 #tone: warm #lvl: 4 #ladder: decline_slot #speak #vocab: 申し訳ない]
   ~ rel_office += 1
   -> saturday
 
@@ -101,7 +101,7 @@ You: 1203号室です。 #speak
   小林：そうです、2日間です。
 * {band >= 3} [確認ですが、2日間はこの浴室を使わない、それから管理会社が上の階の方に連絡する、ということですね。 #tone: warm #lvl: 3 #ladder: check_understanding #speak #vocab: 連絡]
   小林：はい、両方ともそのとおりです。
-* {band == 4} [念のため確認させてください。今後2日間はこの浴室の使用を控えて、管理会社から上の階の方にご連絡いただく、ということでよろしいでしょうか。 #tone: warm #lvl: 4 #ladder: check_understanding #speak #vocab: 控える #vocab: 念のため]
+* {band == 4} [2日間はここを使わない。上の階には管理会社から。それで、終わったらまた見に来てもらえるんですね。 #tone: warm #lvl: 4 #ladder: check_understanding #speak #vocab: 控える #vocab: 念のため]
   小林：はい、おっしゃるとおりです。
 * [2日？長すぎますよ。 #tone: blunt #lvl: 1]
   小林：すみません。天井が乾くまで、時間がかかるんです。

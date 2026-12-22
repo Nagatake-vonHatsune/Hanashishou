@@ -14,7 +14,7 @@ Sifu: Mari mula dengan mudah. Cuba beri salam kepada saya. #explain: tut_lines
 * {band <= 2} [Helo. Gembira jumpa awak. #tone: neutral #lvl: 1 #ladder: tut_greet #speak]
 * {band <= 3} [Helo! Gembira jumpa awak. Saya baru di sini. #tone: warm #lvl: 2 #ladder: tut_greet #speak]
 * {band >= 3} [Hai, gembira dapat berkenalan! Saya baru mula menggunakan Hanashishou. #tone: warm #lvl: 3 #ladder: tut_greet #speak]
-* {band == 4} [Hai, saya berbesar hati dapat berkenalan. Saya baru bermula, jadi saya tidak sabar untuk mengikuti lawatan ini. #tone: warm #lvl: 4 #ladder: tut_greet #speak #vocab: tidak sabar]
+* {band == 4} [Hai, Sifu! Hari pertama saya ni, jadi jangan ketawakan saya, ya. #tone: warm #lvl: 4 #ladder: tut_greet #speak #vocab: tidak sabar]
 * [Haa, hai. #tone: blunt #lvl: 1]
   Sifu: Hmm. Pendek, dan agak dingin. Tengok label nada! #explain: tut_tone
 -
@@ -39,7 +39,7 @@ Sifu: Sekarang, ingat ini: teh kegemaran saya ialah teh melati. #note: tea=teh m
   -> asked
 + {band >= 2} [Apa yang Sifu paling suka tentang kerja sebagai guru? #tone: warm #lvl: 3 #ladder: tut_ask_back #speak]
   -> asked
-+ {band >= 3} [Saya ingin tahu: apa yang Sifu paling gemari tentang mengajar, dan sudah berapa lama Sifu melakukannya? #tone: warm #lvl: 4 #ladder: tut_ask_back #speak #vocab: ingin tahu]
++ {band >= 3} [Macam mana Sifu boleh jadi guru? Mesti ada ceritanya. #tone: warm #lvl: 4 #ladder: tut_ask_back #speak #vocab: ingin tahu]
   -> asked
 
 = asked
@@ -70,7 +70,7 @@ Sifu: Selepas setiap babak, penilai tunjuk tahap awak dan langkah seterusnya. Di
 * {band <= 2} [Terima kasih. Saya faham sekarang. #tone: warm #lvl: 1 #ladder: tut_thanks #speak]
 * {band <= 3} [Terima kasih! Sekarang saya tahu cara guna. #tone: warm #lvl: 2 #ladder: tut_thanks #speak]
 * {band >= 3} [Terima kasih banyak. Penerangan itu sangat jelas, dan saya rasa sudah bersedia untuk cuba babak sebenar. #tone: warm #lvl: 3 #ladder: tut_thanks #speak #vocab: bersedia]
-* {band == 4} [Terima kasih atas pengenalan yang sangat jelas. Saya kini bersedia untuk mencuba babak sebenar. #tone: warm #lvl: 4 #ladder: tut_thanks #speak #vocab: bersedia]
+* {band == 4} [Terima kasih, Sifu. Itu yang saya perlukan. Jadi, dari mana saya patut mula? #tone: warm #lvl: 4 #ladder: tut_thanks #speak]
 -
 Sifu: Satu lagi: di skrin seterusnya, cuba Semakan Tahap. Lebih kurang sepuluh minit, dan saya akan cadang tahap yang sesuai untuk awak mula. #explain: tut_levelcheck
 Sifu: Awak sudah sedia. Sekarang cuba babak sebenar, dan ingat: jangan takut buat salah.

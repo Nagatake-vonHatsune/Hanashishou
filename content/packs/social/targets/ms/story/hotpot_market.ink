@@ -10,7 +10,7 @@ Penjual: Pagi! Nak apa?
 * {band <= 2} [Bawang perai tiga batang. Berapa? #tone: neutral #lvl: 1 #ladder: buy_veg #speak]
 * {band <= 3} [Boleh bagi tiga batang bawang perai? Berapa harga? #tone: warm #lvl: 2 #ladder: buy_veg #speak]
 * {band >= 3} [Selamat pagi! Boleh saya dapatkan tiga batang bawang perai, yang besar kalau ada? Berapa harganya? #tone: warm #lvl: 3 #ladder: buy_veg #speak]
-* {band == 4} [Selamat pagi! Saya mencari tiga batang bawang perai, lebih besar lebih baik; untuk steamboat. Berapa semuanya? #tone: warm #lvl: 4 #ladder: buy_veg #speak]
+* {band == 4} [Pagi, kak! Bawang perai tiga batang, pilih yang gemuk-gemuk, ya. Nak buat steamboat. #tone: warm #lvl: 4 #ladder: buy_veg #speak]
 * [Bawang perai. #tone: blunt #lvl: 1]
   Penjual: Berapa? #explain: one_word_answers
 -
@@ -34,7 +34,7 @@ Penjual: Tiga ikat, enam ringgit. Ada lagi? #note: price=enam ringgit #explain: 
   -> paid
 + {band >= 2} [Kebetulan! Cendawan satu kotak juga. Itu sahaja. #tone: warm #lvl: 3 #ladder: add_item #speak #vocab: kebetulan]
   -> paid
-+ {band >= 3} [Tepat sekali, memang ada dalam senarai saya. Cendawan satu kotak juga, dan itu sahaja, terima kasih. #tone: warm #lvl: 4 #ladder: add_item #speak]
++ {band >= 3} [Eh, nasib baik kakak sebut! Cendawan satu kotak. Dah, itu saja. #tone: warm #lvl: 4 #ladder: add_item #speak]
   -> paid
 
 = paid
@@ -65,7 +65,7 @@ Penjual: Datang lagi? Ada masalah?
 * {band <= 2} [Maaf, ini daun bawang. Saya nak bawang perai. Boleh tukar? #tone: warm #lvl: 1 #ladder: exchange_item #speak]
 * {band <= 3} [Maaf, saya rasa ini daun bawang. Saya nak bawang perai. Boleh tukar, tolong? #tone: warm #lvl: 2 #ladder: exchange_item #speak]
 * {band >= 3} [Maaf mengganggu lagi. Rasanya ada salah faham: ini daun bawang, tetapi saya minta bawang perai. Boleh saya tukar? #tone: warm #lvl: 3 #ladder: exchange_item #speak]
-* {band == 4} [Maaf kerana datang semula; mungkin kita tersalah faham: ini daun bawang, sedangkan saya mencari bawang perai. Boleh saya menukarnya? #tone: warm #lvl: 4 #ladder: exchange_item #speak #vocab: sedangkan]
+* {band == 4} [Saya balik, kak! Ni daun bawang rupanya, saya sebut tak jelas tadi kot. Boleh tukar bawang perai? #tone: warm #lvl: 4 #ladder: exchange_item #speak #vocab: sedangkan]
 * [Awak bagi barang salah. #tone: blunt #lvl: 1]
   Penjual: Hmm. Ya ke? #explain: blame_free
 -

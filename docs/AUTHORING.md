@@ -10,12 +10,13 @@ content/
   packs/<setting>/pack.json             chapters → episodes → scenes, characters
   packs/<setting>/story/en/<story>.ink  the scenes, one knot per scene
   packs/<setting>/ladders.json          Level Ladder entries (all four bands)
+  packs/<setting>/traps.json            wrong replies for each key moment, with reasons (see "Wrong replies")
   packs/<setting>/minigames.json        minigame data
   packs/<setting>/vocab.json            vocabulary cards
   packs/<setting>/lang/<lang>.json      titles, explainers, note labels, feature notes...
   packs/<setting>/targets/<t>/          the same pack for learners of Japanese (ja) or Malay (ms):
-                                        story/*.ink, characters.json, ladders.json, minigames.json,
-                                        vocab.json, lang/en.json + lang/<support>.json
+                                        story/*.ink, characters.json, ladders.json, traps.json,
+                                        minigames.json, vocab.json, lang/en.json + lang/<support>.json
   packs/<setting>/targets/ms/course.json  Malay only: the course chapter each linked episode suits (see below)
   targets/<t>/<lang>.json               shared strings for that learnt language: feature labels with
                                         examples in that language, explainer overrides, framework examples
@@ -188,7 +189,7 @@ Line tags go at the end of the line. **Choice tags go inside the brackets**:
 | `#loop: key` | line | Marks a loop pass (shown as ↻ again) |
 | `#game: type:id` | line | Launches a minigame from `minigames.json`; the line text is the instruction |
 | `#pattern: type` + `#framework: key` | last line of a scene | Pattern card naming the framework |
-| `#vocab: word` | line or choice | Adds the word to the student's deck (card in `vocab.json`) |
+| `#vocab: word` | line or choice | Adds the word to the student's deck (card in `vocab.json`). On a spoken band 4 reply it may name the formal twin of what the reply says |
 | `#speaker: Name` | line | Optional; overrides the `Name:` prefix |
 
 ## Minigames (`minigames.json`)
@@ -249,6 +250,39 @@ note's value). Aim for every episode to end on a concrete outcome: an agreed tim
   sticky `+` choices that exit, so the loop always resolves. Vary the wording with `{stopping: ...}`.
 - **No fail state.** Wrong recall answers explain and divert back for another try.
 - Keep key choices (with ladders) to a few per scene: each needs all four bands written.
+
+## Graded replies
+
+What makes band 4 advanced is set out, with sources, in [`ADVANCED-REPLIES.md`](ADVANCED-REPLIES.md). In short, a band 4 reply must
+beat band 3 on at least one of these and fail none: it fits this person and moment; the softening matches the size of the
+request; it is as sure as it should be; it says less and trusts the listener; it is shaped and timed like a real turn; its
+words are plain and natural. If the only difference is a rarer word or one more clause, it is still band 3. Shorter is fine.
+
+## Wrong replies
+
+`traps.json` (next to `ladders.json`, in every learnt language) holds wrong replies by ladder key. One is mixed in with the
+choices whenever a moment carries that `#ladder`, in a random place. Nothing goes in the ink file.
+
+```json
+"ask_file": [
+  { "text": "Can you send me file?", "bands": [1, 2], "tone": "neutral", "kind": "grammar",
+    "why": { "en": "...", "ja": "...", "ms": "..." } },
+  { "text": "...", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": { "en": "...", "ja": "...", "ms": "..." } }
+]
+```
+
+- **Bands 1 and 2, plainly wrong:** `meaning`, `grammar`, `rude`, `unclear`.
+- **Bands 3 and 4, correct language and still wrong:** `register` (formality), `face` (hurts or corners the listener),
+  `implication` (says more than you mean), `timing`, `overdone`, `literal` (word for word from another language), `stance`
+  (too sure, or not sure enough). No grammar slips here: the language itself must be right.
+- The reason says what the listener would hear, then what to do instead, in 28 words of English or fewer. Give it in every
+  support language (English always; for Malay add `ja`, for Japanese add `ms`).
+- Only one reply on screen may be wrong in a way nobody could defend. If you can argue for it, it is not a trap.
+- `tone` is how it sounds on the surface, so the label does not give it away.
+- Vary the length: at band 4 the trap must not usually be the shortest or the longest (`tests/unit/traps.test.ts`).
+- Write Malay and Japanese ones from how people go wrong *in that language*, not as translations of the English.
+- Never add `#speak`: wrong replies are not read aloud. More than one per level is welcome; one is drawn each time.
+- The tutorial has none.
 
 ## Learnt languages (English, Japanese, Malay)
 

@@ -33,7 +33,7 @@ Pembuat bunga api: Hai! Saya pembuat bunga api itu! Saya buat lebih untuk parti 
 + {band >= 2} [Cantiknya! Apa kata kita nyalakan di luar, di taman seberang jalan? Dapur terlalu kecil. #tone: warm #lvl: 3 #ladder: set_condition #speak]
   ~ rel_inventor += 1
   -> deal
-+ {band >= 3} [Saya sangat menghargai awak buat semua ini! Mari kita nyalakan di taman, pukul 9 bila semua orang sudah sampai. Cuma janji dengan saya, jangan ada apa-apa dekat langsir. #tone: warm #lvl: 4 #ladder: set_condition #speak #vocab: janji]
++ {band >= 3} [Wah, awak buat sendiri? Kita pasang di taman, pukul 9, semua dah ada. Janji, jauh dari langsir! #tone: warm #lvl: 4 #ladder: set_condition #speak #vocab: janji]
   ~ rel_inventor += 1
   -> deal
 
@@ -67,7 +67,7 @@ Pembuat bunga api: Jadi... melampau sangat ke? Cakap jujur. #explain: maker_hone
   ~ rel_inventor += 1
 * {band >= 3} [Jujurnya? Itu bahagian terbaik malam ini. Terima kasih sebab buat untuk kami. #tone: warm #lvl: 3 #ladder: reassure_friend #speak #vocab: jujurnya]
   ~ rel_inventor += 1
-* {band == 4} [Sejujurnya, itulah kemuncak parti ini. Awak sudah berusaha keras membuatnya, dan semua orang dapat merasakannya. #tone: warm #lvl: 4 #ladder: reassure_friend #speak #vocab: kemuncak]
+* {band == 4} [Mana ada melampau! Itu yang orang sebut sampai sekarang. Berjam-jam awak buat, kan? Nampak. #tone: warm #lvl: 4 #ladder: reassure_friend #speak #vocab: kemuncak]
   ~ rel_inventor += 1
 * [Ya, banyak sangat. #tone: blunt #lvl: 1]
   ~ rel_inventor -= 1

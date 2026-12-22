@@ -16,7 +16,7 @@ Chairperson: Well? Be precise. I don't have time for vague compliments. #vocab: 
   ~ rel_chair += 1
 * {band >= 3} [The structure is excellent, and your opening is strong. One thing: you speak quite fast, so slowing down would help people follow. #tone: warm #lvl: 3 #ladder: give_feedback #speak #vocab: structure]
   ~ rel_chair += 1
-* {band == 4} [Your argument is the strongest I've heard, especially the opening. If I had one suggestion, it'd be to slow down and pause after key points, so people have time to take them in. #tone: warm #lvl: 4 #ladder: give_feedback #speak #vocab: take in]
+* {band == 4} [The opening's excellent. The one thing I'd change is the pace: pause after each key point, so people can take it in. #tone: warm #lvl: 4 #ladder: give_feedback #speak #vocab: take in]
   ~ rel_chair += 1
 * [It's perfect! #tone: neutral #lvl: 1]
   Chairperson: Nothing is perfect. You're flattering me. Try again, properly. #explain: empty_praise

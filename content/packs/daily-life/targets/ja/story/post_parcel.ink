@@ -16,7 +16,7 @@ VAR rel_post = 0
   ~ rel_post += 1
 * {band >= 3} [すみません、これをマレーシアに送りたいんですが。中身はお菓子と本です。 #tone: warm #lvl: 3 #ladder: send_parcel #speak #vocab: 中身]
   ~ rel_post += 1
-* {band == 4} [こちらの小包を、マレーシアのクアラルンプールまでお願いしたいんですが。中身はお菓子と本だけで、壊れやすいものは入っていません。 #tone: warm #lvl: 4 #ladder: send_parcel #speak #vocab: 壊れやすい]
+* {band == 4} [マレーシアまで。中はお菓子と本で、割れ物はないです。 #tone: warm #lvl: 4 #ladder: send_parcel #speak #vocab: 壊れやすい]
   ~ rel_post += 1
 * [マレーシア。早く。 #tone: blunt #lvl: 1]
   ~ rel_post -= 1
@@ -44,7 +44,7 @@ VAR rel_post = 0
   -> form
 + {band >= 2} [航空便にします。2か月かかると、お菓子の賞味期限が切れてしまうかもしれないので。 #tone: warm #lvl: 3 #ladder: choose_speed #speak #vocab: 賞味期限]
   -> form
-+ {band >= 3} [航空便でお願いします。2か月ですと、お菓子の賞味期限が切れてしまうおそれがありますので。 #tone: warm #lvl: 4 #ladder: choose_speed #speak #vocab: 賞味期限]
++ {band >= 3} [航空便で。2か月もかかったら、お菓子がだめになっちゃうので。 #tone: warm #lvl: 4 #ladder: choose_speed #speak]
   -> form
 
 = form
@@ -60,7 +60,7 @@ VAR rel_post = 0
 * {band <= 2} [小包がまだ届きません。 #tone: neutral #lvl: 1 #ladder: follow_up #speak]
 * {band <= 3} [すみません、マレーシアに小包を送ったんですが、まだ届いていないんです。 #tone: warm #lvl: 2 #ladder: follow_up #speak]
 * {band >= 3} [10日前に航空便でマレーシアに小包を送ったんですが、まだ届いていないんです。どこにあるか調べていただけますか。 #tone: warm #lvl: 3 #ladder: follow_up #speak #vocab: 調べる]
-* {band == 4} [10日前に航空便で発送した小包についてお問い合わせしたいのですが。まだ届いていないようなので、状況を確認していただけますでしょうか。 #tone: warm #lvl: 4 #ladder: follow_up #speak #vocab: 問い合わせ #vocab: 状況]
+* {band == 4} [10日前にマレーシアへ航空便で送った荷物が、まだ着かないんです。追跡番号があるので、調べてもらえますか。 #tone: warm #lvl: 4 #ladder: follow_up #speak #vocab: 問い合わせ #vocab: 状況]
 -
 -> tracking_check
 

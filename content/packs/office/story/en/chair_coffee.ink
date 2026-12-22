@@ -9,7 +9,7 @@ VAR rel_chair = 0
 * {band <= 2} [Please, you go first. #tone: warm #lvl: 1 #ladder: offer_turn #speak]
 * {band <= 3} [Please go ahead, Madam Chair. #tone: warm #lvl: 2 #ladder: offer_turn #speak #vocab: go ahead]
 * {band >= 3} [Oh, please go ahead. I'm not in a rush. #tone: warm #lvl: 3 #ladder: offer_turn #speak #vocab: in a rush]
-* {band == 4} [Please, after you, Madam Chair. I'm in no rush at all. #tone: warm #lvl: 4 #ladder: offer_turn #speak]
+* {band == 4} [After you, Madam Chair. #tone: warm #lvl: 4 #ladder: offer_turn #speak]
 * [I'm first. #tone: blunt #lvl: 1]
   ~ rel_chair -= 1
   Chairperson: ...Indeed you are. #explain: let_them_go_first

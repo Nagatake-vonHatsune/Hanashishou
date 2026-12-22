@@ -10,7 +10,7 @@ VAR rel_pharm = 0
 * {band <= 2} [せきと鼻づまりがあります。3日前からです。 #tone: neutral #lvl: 1 #vocab: 鼻づまり #ladder: describe_cold #speak]
 * {band <= 3} [3日前から、せきと鼻づまりがあるんですが、何かいい薬はありますか。 #tone: warm #lvl: 2 #ladder: describe_cold #speak]
 * {band >= 3} [3日ほど前から鼻がつまっていて、から咳も続いているんです。何かおすすめの薬はありますか。 #tone: warm #lvl: 3 #ladder: describe_cold #speak]
-* {band == 4} [ここ3日ほど鼻づまりと、しつこいから咳が続いておりまして。特に夜がひどいのですが、何かおすすめはございますか。 #tone: warm #lvl: 4 #ladder: describe_cold #speak]
+* {band == 4} [3日前から鼻づまりと、から咳です。夜、眠れなくて。何がいいですか。 #tone: warm #lvl: 4 #ladder: describe_cold #speak]
 * [薬。 #tone: blunt #lvl: 1]
   薬剤師：どのような症状でしょうか。 #explain: one_word_answers
 -
@@ -34,7 +34,7 @@ VAR rel_pharm = 0
   -> swapped
 + {band >= 2} [あ、仕事で運転するので、眠くなるのはちょっと困るんです。眠くなりにくいタイプはありますか。 #tone: warm #lvl: 3 #ladder: ask_non_drowsy #speak]
   -> swapped
-+ {band >= 3} [教えていただいてありがとうございます。運転の仕事をしておりますので、眠気が出るものは避けたいのですが、ほかに何かございますか。 #tone: warm #lvl: 4 #ladder: ask_non_drowsy #speak #vocab: 眠気]
++ {band >= 3} [あ、それは困ります。運転の仕事なんです。眠くならないのはありますか。 #tone: warm #lvl: 4 #ladder: ask_non_drowsy #speak #vocab: 眠気]
   -> swapped
 
 = swapped
@@ -63,7 +63,7 @@ VAR rel_pharm = 0
 * {band <= 2} [1回1錠、1日3回、食後ですね。 #tone: warm #lvl: 1 #ladder: read_back_dose #speak]
 * {band <= 3} [確認ですが、1回1錠を1日3回、ごはんのあとに飲めばいいんですよね。 #tone: warm #lvl: 2 #ladder: read_back_dose #speak]
 * {band >= 3} [念のため確認させてください。1回1錠を1日3回、食後に。それから、これは眠くなりにくいほうですね。 #tone: warm #lvl: 3 #ladder: read_back_dose #speak]
-* {band == 4} [確認させていただきます。1回1錠を1日3回食後に服用し、1週間たってもよくならなければ、病院を受診すればよろしいでしょうか。 #tone: warm #lvl: 4 #ladder: read_back_dose #speak #vocab: 服用]
+* {band == 4} [1回1錠、1日3回、食後。1週間たってもだめなら、病院ですね。 #tone: warm #lvl: 4 #ladder: read_back_dose #speak #vocab: 服用]
 -
 薬剤師：そのとおりです。1週間たってもよくならなければ、病院に行ってくださいね。
 箱に書いてもらいましょう。言葉を順番に並べてください。 #game: sentence_builder:pharmacy_write_front

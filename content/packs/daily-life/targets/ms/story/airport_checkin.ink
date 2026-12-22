@@ -9,7 +9,7 @@ Kaunter Daftar Masuk: Beg awak 23 kilo. Hadnya 20. Caj lebihan bagasi RM150. #ex
 * {band <= 2} [RM150? Mahal. Boleh saya keluarkan sikit barang? #tone: neutral #lvl: 1 #ladder: propose_move #speak]
 * {band <= 3} [Oh, maaf. Boleh saya pindah sikit barang ke bagasi tangan? #tone: warm #lvl: 2 #ladder: propose_move #speak #vocab: bagasi tangan]
 * {band >= 3} [Ah, maaf. Boleh saya pindahkan beberapa buku ke bagasi tangan, bukan bayar caj? #tone: warm #lvl: 3 #ladder: propose_move #speak]
-* {band == 4} [Maaf, saya tersilap anggar. Bolehkah saya memindahkan beberapa buku ke bagasi kabin dan bukannya membayar caj lebihan? #tone: warm #lvl: 4 #ladder: propose_move #speak #vocab: bagasi kabin]
+* {band == 4} [Alamak, silap kira saya. Kalau saya pindahkan buku ke beg tangan, lepas tak? #tone: warm #lvl: 4 #ladder: propose_move #speak #vocab: bagasi kabin]
 * [Mahal sangat! #tone: blunt #lvl: 1]
   ~ rel_agent -= 1
   Kaunter Daftar Masuk: Itu harga yang ditetapkan, maaf. #explain: baggage_options
@@ -33,7 +33,7 @@ Kaunter Daftar Masuk: Beg awak 23 kilo. Hadnya 20. Caj lebihan bagasi RM150. #ex
   -> sorted
 + {band >= 2} [Lebih kurang 4 kilo, jadi kalau saya pindahkan 3 kilo buku, kedua-dua beg tepat pada had. Boleh begitu? #tone: warm #lvl: 3 #ladder: check_weight #speak]
   -> sorted
-+ {band >= 3} [Lebih kurang 4 kilo, jadi dengan memindahkan 3 kilo buku, kedua-dua beg tepat pada had. Adakah itu boleh diterima? #tone: warm #lvl: 4 #ladder: check_weight #speak]
++ {band >= 3} [Yang ni empat kilo. Tambah buku tiga kilo, dua-dua beg cukup-cukup had. Boleh, kan? #tone: warm #lvl: 4 #ladder: check_weight #speak]
   -> sorted
 
 = sorted
@@ -62,7 +62,7 @@ Pintu berapa yang tertulis pada pas masuk anda? #recall: gate
 * {band <= 2} [Maaf. Penerbangan saya di Pintu 12. Sekarang di mana? #tone: warm #lvl: 1 #ladder: ask_gate #speak]
 * {band <= 3} [Maaf, penerbangan saya di Pintu 12, tapi pintu sudah tukar. Awak tahu pintu baharu? #tone: warm #lvl: 2 #ladder: ask_gate #speak]
 * {band >= 3} [Maaf mengganggu; penerbangan saya sepatutnya dari Pintu 12, tapi skrin kata sudah bertukar. Boleh beritahu ke mana ia dipindahkan? #tone: warm #lvl: 3 #ladder: ask_gate #speak]
-* {band == 4} [Maaf menyusahkan: penerbangan saya dijadualkan menaiki pesawat di Pintu 12, tetapi pintunya telah bertukar. Adakah anda tahu ke mana ia dipindahkan? #tone: warm #lvl: 4 #ladder: ask_gate #speak]
+* {band == 4} [Maaf, tumpang tanya. Pintu 12 ni dah tukar, ya? Penerbangan saya sekarang di pintu mana? #tone: warm #lvl: 4 #ladder: ask_gate #speak]
 -
 Staf Lapangan Terbang: Saya semak... Pintu 31. Sepuluh minit berjalan kaki, jadi pergi sekarang!
 Ucap terima kasih dengan cepat. Bina ayat satu demi satu perkataan. #game: sentence_builder:gate_thanks_front

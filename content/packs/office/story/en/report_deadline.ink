@@ -21,7 +21,7 @@ Priya: Hi! Sorry, super busy today, month-end closing. What's up? #explain: mont
 * {band >= 3} [Would you mind sending me the file before Thursday's meeting? I'd like to review it first. #tone: warm #lvl: 3 #ladder: ask_file #speak #vocab: review]
   ~ rel_priya += 1
   Priya: Sure. The Q3 sales figures, is it? #explain: msian_is_it
-* {band == 4} [If it's not too much trouble, could you send the file through before Thursday? That way I can flag anything before we meet. #tone: warm #lvl: 4 #ladder: ask_file #speak #vocab: flag]
+* {band == 4} [Month-end, I know! No rush today, but could I get the file before Thursday? Then I can flag anything before we meet. #tone: warm #lvl: 4 #ladder: ask_file #speak #vocab: flag]
   ~ rel_priya += 1
   Priya: Sure, good idea. The Q3 sales figures, is it? #explain: msian_is_it
 * [I need the file now. #tone: blunt #lvl: 1]

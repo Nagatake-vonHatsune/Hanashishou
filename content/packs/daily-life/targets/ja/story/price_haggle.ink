@@ -9,7 +9,7 @@ VAR rel_seller = 0
 * {band <= 2} [こんにちは！このバッグ、かわいいですね。いくらですか。 #tone: warm #lvl: 1 #ladder: ask_price #speak]
 * {band <= 3} [こんにちは。このバッグ、すごく気に入ったんですが、おいくらですか。 #tone: warm #lvl: 2 #ladder: ask_price #speak]
 * {band >= 3} [こんにちは！すてきなバッグですね。おいくらでお考えですか。 #tone: warm #lvl: 3 #ladder: ask_price #speak]
-* {band == 4} [こんにちは。先ほどから、こちらのバッグが気になっておりまして。おいくらでお譲りいただけますか。 #tone: warm #lvl: 4 #ladder: ask_price #speak #vocab: 譲る]
+* {band == 4} [こんにちは。このバッグ、いいですね。おいくらですか。 #tone: warm #lvl: 4 #ladder: ask_price #speak #vocab: 譲る]
 * [いくら？ #tone: blunt #lvl: 1]
   出店者：えっと、どれのことですか。 #explain: one_word_answers
 -
@@ -33,7 +33,7 @@ VAR rel_seller = 0
   -> counter
 + {band >= 2} [とてもすてきなんですが、予算を少しオーバーしていて。今すぐ現金で払うので、1,800円にしていただけませんか。 #tone: warm #lvl: 3 #ladder: make_offer #speak #vocab: 現金]
   -> counter
-+ {band >= 3} [とても気に入ったのですが、少々予算を超えておりまして。今この場で現金でお支払いしますので、1,800円でいかがでしょうか。 #tone: warm #lvl: 4 #ladder: make_offer #speak #vocab: 現金]
++ {band >= 3} [すごく気に入ったんですけど、ちょっと予算が…。現金で今すぐなら、1,800円ってどうですか。 #tone: warm #lvl: 4 #ladder: make_offer #speak #vocab: 現金]
   -> counter
 
 = counter
@@ -61,7 +61,7 @@ VAR rel_seller = 0
 * {band <= 2} [2,000円はどうですか。今払います。 #tone: warm #lvl: 1 #ladder: meet_middle #speak]
 * {band <= 3} [2,000円になりませんか。今すぐ払えるので。 #tone: warm #lvl: 2 #ladder: meet_middle #speak]
 * {band >= 3} [間を取って、2,000円でいかがですか。今、現金でお支払いします。 #tone: warm #lvl: 3 #ladder: meet_middle #speak]
-* {band == 4} [間を取りまして、2,000円でお願いできませんでしょうか。現金ですぐにお支払いしますし、友人にもこちらのお店を紹介しますので。 #tone: warm #lvl: 4 #ladder: meet_middle #speak]
+* {band == 4} [じゃあ、間を取って2,000円！これでどうでしょう。 #tone: warm #lvl: 4 #ladder: meet_middle #speak]
 -
 出店者：うーん…わかりました！2,000円で。
 決まった値段を確認しましょう。言葉を順番に並べてください。 #game: sentence_builder:haggle_deal_front

@@ -63,7 +63,7 @@ Before you say anything, check: what did you order? #recall: safe
 * {band <= 2} [Excuse me. This has peanuts. I can't eat it. #tone: warm #lvl: 1 #ladder: send_back #speak]
 * {band <= 3} [Excuse me, sorry, but there are peanuts on this. I told you about my allergy. #tone: warm #lvl: 2 #ladder: send_back #speak]
 * {band >= 3} [Sorry to bother you, but there are crushed peanuts on top of this, and I mentioned my allergy. #tone: warm #lvl: 3 #ladder: send_back #speak]
-* {band == 4} [Sorry to be a pain, but this has crushed peanuts sprinkled on top, and I did mention my allergy when I ordered. #tone: warm #lvl: 4 #ladder: send_back #speak]
+* {band == 4} [Sorry, I can't touch this: it's got peanuts on it, and I'm allergic. Could they make a fresh one, in a clean pan? #tone: warm #lvl: 4 #ladder: send_back #speak]
 -
 Server: Oh no, I'm so sorry! The kitchen always adds them.
 Ask for a fresh one. Build it word by word. #game: sentence_builder:allergy_new_front

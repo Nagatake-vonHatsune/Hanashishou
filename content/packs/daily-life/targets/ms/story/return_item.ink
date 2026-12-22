@@ -15,7 +15,7 @@ Pembantu Kedai: Hai, boleh saya bantu?
   ~ rel_shop += 1
 * {band >= 3} [Hai, saya beli baju ini di sini semalam, tetapi saiznya kecil sedikit. Boleh saya tukar dengan saiz yang lebih besar? #tone: warm #lvl: 3 #ladder: explain_return #speak #vocab: tukar #vocab: saiz]
   ~ rel_shop += 1
-* {band == 4} [Hai, saya membeli baju ini di sini semalam, tetapi ternyata saiznya terlalu kecil. Bolehkah saya menukarnya? Saya ada resit. #tone: warm #lvl: 4 #ladder: explain_return #speak #vocab: ternyata]
+* {band == 4} [Hai, baju ni saya beli semalam, tapi kecil pula bila cuba di rumah. Boleh tukar? Resit ada. #tone: warm #lvl: 4 #ladder: explain_return #speak #vocab: ternyata]
   ~ rel_shop += 1
 * [Baju ini teruk. Bagi balik duit saya. #tone: blunt #lvl: 1]
   ~ rel_shop -= 1
@@ -46,7 +46,7 @@ Pembantu Kedai: Boleh saya tengok resit? Okey, beli semalam, saiz S. #note: size
 + {band >= 2} [Tidak mengapa. Boleh saya tukar ke saiz M? Kalau tiada saiz M, saiz L pun boleh. #tone: warm #lvl: 3 #ladder: choose_exchange #speak]
   ~ rel_shop += 1
   -> exchanged
-+ {band >= 3} [Tiada masalah, pertukaran pun baik. Bolehkah saya menukarnya dengan saiz M? Kalau stok saiz M sudah habis, saiz L pun sesuai. #tone: warm #lvl: 4 #ladder: choose_exchange #speak #vocab: stok]
++ {band >= 3} [Boleh, tukar pun okey. Saiz M ada? Kalau dah habis, L pun boleh. #tone: warm #lvl: 4 #ladder: choose_exchange #speak #vocab: stok]
   ~ rel_shop += 1
   -> exchanged
 
@@ -76,7 +76,7 @@ Pembantu Kedai: Eh, awak datang minggu lepas, kan? Hari tu tukar ke saiz apa? #r
 * {band <= 2} [Ya. Biru, saiz M. #tone: neutral #lvl: 1 #ladder: buy_again #speak]
 * {band <= 3} [Ya, boleh. Baju yang sama, warna biru, saiz M. #tone: warm #lvl: 2 #ladder: buy_again #speak]
 * {band >= 3} [Ya, yang sama warna biru, saiz M. Boleh saya cuba dulu? #tone: warm #lvl: 3 #ladder: buy_again #speak #vocab: cuba]
-* {band == 4} [Ya, fesyen yang sama warna biru, saiz M. Bolehkah saya mencubanya dahulu, untuk memastikan saiznya betul? #tone: warm #lvl: 4 #ladder: buy_again #speak]
+* {band == 4} [Ha, yang biru tu, M juga. Saya cuba sekejap, ya, takut tersilap lagi. #tone: warm #lvl: 4 #ladder: buy_again #speak]
 -
 Pembantu Kedai: Boleh, bilik persalinan di belakang. #vocab: bilik persalinan
 Anda minta dengan tepat, dan cuba dulu, jadi tak perlu tukar lagi. #pattern: request #framework: order_item_detail

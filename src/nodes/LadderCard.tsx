@@ -5,8 +5,10 @@ import { t, cl } from '../i18n';
 import { BANDS, type Band } from '../content/types';
 import { PlayContext } from './context';
 import { assistShows } from '../app/options';
+import { NotThese } from '../replies/NotThese';
+import type { NotThis } from '../replies/traps';
 
-export function LadderCard({ k, lvl }: { k: string; lvl: Band }) {
+export function LadderCard({ k, lvl, not }: { k: string; lvl: Band; not?: NotThis[] }) {
   const { pack, assist } = useContext(PlayContext);
   const ladder = pack.ladders[k];
   if (!ladder) return null;
@@ -27,6 +29,7 @@ export function LadderCard({ k, lvl }: { k: string; lvl: Band }) {
           );
         })}
       </ol>
+      {not && <NotThese not={not} />}
     </details>
   );
 }

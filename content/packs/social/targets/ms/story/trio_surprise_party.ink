@@ -43,7 +43,7 @@ Kedai kek: Helo, Sunny Bakery! Boleh saya bantu?
 * {band <= 2} [Helo. Saya nak kek hari jadi untuk hari Sabtu. #tone: neutral #lvl: 1 #ladder: order_cake #speak]
 * {band <= 3} [Hai, saya nak pesan kek hari jadi untuk Sabtu ini. #tone: warm #lvl: 2 #ladder: order_cake #speak]
 * {band >= 3} [Hai, saya ingin memesan kek hari jadi untuk hari Sabtu, cukup untuk lebih kurang lapan orang. #tone: warm #lvl: 3 #ladder: order_cake #speak]
-* {band == 4} [Hai, saya berhasrat untuk menempah sebiji kek hari jadi untuk Sabtu ini, mencukupi untuk kira-kira lapan orang. #tone: warm #lvl: 4 #ladder: order_cake #speak #vocab: berhasrat]
+* {band == 4} [Helo, Sabtu ni sempat lagi tak nak tempah kek hari jadi? Dalam lapan orang makan. #tone: warm #lvl: 4 #ladder: order_cake #speak #vocab: berhasrat]
 -
 Kedai kek: Baik. Boleh ambil hari Sabtu mulai pukul 1 tengah hari. Nama apa yang nak ditulis? #note: pickup=pukul 1 #explain: cake_order
 -> name_loop
@@ -65,7 +65,7 @@ Kedai kek: Baik. Boleh ambil hari Sabtu mulai pukul 1 tengah hari. Nama apa yang
   -> spelled
 + {band >= 2} [Mira: M macam mata, I macam ikan, R macam rumah, A macam ayam. Tulis "Selamat Hari Jadi Mira", ya. #tone: warm #lvl: 3 #ladder: spell_name #speak]
   -> spelled
-+ {band >= 3} [Baik, namanya Mira, dieja M-I-R-A: M macam mata, I macam ikan, R macam rumah, A macam ayam. Bolehkah ditulis "Selamat Hari Jadi Mira" dalam warna emas, jika boleh? #tone: warm #lvl: 4 #ladder: spell_name #speak #vocab: dieja]
++ {band >= 3} [Mira, R macam roti. M-I-R-A. Tulis "Selamat Hari Jadi Mira", warna emas kalau ada. #tone: warm #lvl: 4 #ladder: spell_name #speak #vocab: dieja]
   -> spelled
 
 = spelled

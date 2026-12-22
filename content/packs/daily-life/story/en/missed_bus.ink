@@ -34,7 +34,7 @@ Ticket counter: Next, please.
   -> changed
 + {band >= 2} [That's fair. In that case, could I move my ticket to the next bus? I'm happy to pay a small fee. #tone: warm #lvl: 3 #ladder: ask_change #speak]
   -> changed
-+ {band >= 3} [Fair enough, I wouldn't expect one. Would it be possible to transfer my ticket to the next departure instead, even with a fee? #tone: warm #lvl: 4 #ladder: ask_change #speak #vocab: departure]
++ {band >= 3} [Fair enough, I wouldn't expect one. Could you put me on the next departure? I'm happy to pay a change fee. #tone: warm #lvl: 4 #ladder: ask_change #speak #vocab: departure]
   -> changed
 
 = changed

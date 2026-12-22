@@ -27,7 +27,7 @@ export function jaFiles(root) {
     path.join(root, 'content/levelcheck/ja.json'),
     path.join(root, 'content/targets/ja/ja.json'),
     path.join(root, 'content/buytime/ja.json'),
-    ...fs.readdirSync(packs).sort().flatMap((p) => ['vocab', 'ladders', 'minigames'].map((n) => path.join(packs, p, 'targets/ja', `${n}.json`)).filter((f) => fs.existsSync(f))),
+    ...fs.readdirSync(packs).sort().flatMap((p) => ['vocab', 'ladders', 'traps', 'minigames'].map((n) => path.join(packs, p, 'targets/ja', `${n}.json`)).filter((f) => fs.existsSync(f))),
   ];
 }
 

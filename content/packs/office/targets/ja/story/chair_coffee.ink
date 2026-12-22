@@ -34,7 +34,7 @@ VAR rel_chair = 0
   -> request
 + {band >= 2} [主に新しい予約アプリです。来月のリリースに向けて、ユーザーテストをしております。会長は、お忙しい一週間でしたか。 #tone: warm #lvl: 3 #ladder: say_project #speak]
   -> request
-+ {band >= 3} [主に新しい予約アプリを担当しております。来月のリリースに向けて、ユーザーテストを進めているところです。会長も、今週はお忙しかったのではありませんか。 #tone: warm #lvl: 4 #ladder: say_project #speak]
++ {band >= 3} [新しい予約アプリです。来月のリリース前に、お客様に実際に触ってもらっています。予想外の所を押されますね。 #tone: warm #lvl: 4 #ladder: say_project #speak]
   -> request
 
 = request

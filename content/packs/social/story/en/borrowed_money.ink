@@ -10,7 +10,7 @@ Aisyah: Look, my new phone! The camera is amazing. #explain: money_with_friends
 * {band <= 2} [Wow, nice! By the way, the concert ticket money... #tone: warm #lvl: 1 #ladder: raise_money #speak]
 * {band <= 3} [Wow, it's really nice! Oh, by the way, about the concert tickets... #tone: warm #lvl: 2 #ladder: raise_money #speak]
 * {band >= 3} [It's gorgeous! Oh, that reminds me, I meant to ask about the concert tickets. #tone: warm #lvl: 3 #ladder: raise_money #speak #vocab: that reminds me]
-* {band == 4} [That camera's incredible! Oh, speaking of money well spent, I meant to ask you about the concert tickets. #tone: warm #lvl: 4 #ladder: raise_money #speak]
+* {band == 4} [Ooh, that's a good camera. That reminds me, did we ever settle up for the concert? #tone: warm #lvl: 4 #ladder: raise_money #speak]
 * [You owe me money. #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1
   Aisyah: Wow. OK. Hello to you too. #explain: money_with_friends
@@ -34,7 +34,7 @@ Aisyah: Look, my new phone! The camera is amazing. #explain: money_with_friends
   -> settled
 + {band >= 2} [No worries, but would Friday work? It's just that my rent is due next week. #tone: warm #lvl: 3 #ladder: ask_date #speak]
   -> settled
-+ {band >= 3} [No rush at all, it's just that rent's due next week. Would you be able to sort it out by Friday? #tone: warm #lvl: 4 #ladder: ask_date #speak #vocab: sort out]
++ {band >= 3} [Could we sort it out by Friday? My rent's due next week, so it'd really help. #tone: warm #lvl: 4 #ladder: ask_date #speak #vocab: sort out]
   -> settled
 
 = settled

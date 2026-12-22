@@ -10,7 +10,7 @@ VAR rel_raju = 0
 * {band <= 2} [2万5千円は高いです。何の料金ですか。 #tone: neutral #lvl: 1 #ladder: ask_breakdown #speak]
 * {band <= 3} [うーん、ちょっと高いですね。2万5千円には何が入っているんですか。 #tone: warm #lvl: 2 #ladder: ask_breakdown #speak]
 * {band >= 3} [思っていたより少し高いですね。2万5千円の内訳を教えていただけますか。 #tone: warm #lvl: 3 #ladder: ask_breakdown #speak #vocab: 内訳]
-* {band == 4} [予算より少々高めでして。恐れ入りますが、2万5千円の内訳をお聞かせいただけますでしょうか。 #tone: warm #lvl: 4 #ladder: ask_breakdown #speak #vocab: 内訳]
+* {band == 4} [あー、けっこうしますね。それぞれ、おいくらですか。 #tone: warm #lvl: 4 #ladder: ask_breakdown #speak]
 * [高すぎます！ #tone: blunt #lvl: 1]
   ~ rel_raju -= 1
   小林：高い？これが相場ですよ。 #explain: ask_whats_included
@@ -34,7 +34,7 @@ VAR rel_raju = 0
   -> broken_down
 + {band >= 2} [はい、わかります。ただ、決める前に、それぞれいくらかかるのか知りたいんです。 #tone: warm #lvl: 3 #ladder: ask_each #speak]
   -> broken_down
-+ {band >= 3} [適正な金額だとは思います。ただ、お願いする前に、内訳を確認させていただければと思いまして。 #tone: warm #lvl: 4 #ladder: ask_each #speak]
++ {band >= 3} [ええ、疑ってるわけじゃないんです。一つずつの値段がわかると、選びやすいので。 #tone: warm #lvl: 4 #ladder: ask_each #speak]
   -> broken_down
 
 = broken_down
@@ -63,7 +63,7 @@ VAR rel_raju = 0
 * {band <= 2} [じゃあ、クリーニングと部品を先にお願いします。1万5千円ですね。 #tone: warm #lvl: 1 #ladder: propose_step #speak]
 * {band <= 3} [じゃあ、先にクリーニングと部品の交換をお願いします。1万5千円ですよね。ガスは必要なときだけで。 #tone: warm #lvl: 2 #ladder: propose_step #speak]
 * {band >= 3} [では、まずクリーニングと排水の部品だけで1万5千円にして、それでも冷えなければガスを補充する、というのはどうでしょう。 #tone: warm #lvl: 3 #ladder: propose_step #speak]
-* {band == 4} [それでは、まずクリーニングと排水部品の交換、計1万5千円でお願いし、それでも冷えが悪いようでしたら、改めてガスの補充をお願いするという形でいかがでしょうか。 #tone: warm #lvl: 4 #ladder: propose_step #speak]
+* {band == 4} [じゃあ、まずクリーニングと部品で1万5千円。ガスは、それでも冷えなかったら、でどうですか。 #tone: warm #lvl: 4 #ladder: propose_step #speak]
 -
 小林：いいですね、そうしましょう。じゃあ始めます。
 金額をまとめ、小さい最初の一歩を提案して、相手が納得しているか確かめました。 #pattern: negotiation #framework: summarise_propose_check

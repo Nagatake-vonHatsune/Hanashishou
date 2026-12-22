@@ -13,7 +13,7 @@ VAR rel_lim = 0
 * {band <= 2} [おはようございます。今日は体の具合が悪いです。会社を休みます。すみません。 #tone: neutral #lvl: 1 #ladder: sick_message #speak]
 * {band <= 3} [林課長、おはようございます。熱があるので、今日は休ませていただけませんか。申し訳ありません。 #tone: warm #lvl: 2 #ladder: sick_message #speak]
 * {band >= 3} [林課長、おはようございます。今朝から体調をくずして熱が出てしまい、本日はお休みをいただきたいです。メールは確認するようにします。 #tone: warm #lvl: 3 #ladder: sick_message #speak #vocab: 体調]
-* {band == 4} [林課長、おはようございます。朝早くに申し訳ございません。発熱のため、本日はお休みをいただけますでしょうか。メールは随時確認し、明日改めてご報告いたします。 #tone: warm #lvl: 4 #ladder: sick_message #speak]
+* {band == 4} [林課長、おはようございます。38.5度の熱があるため、今日はお休みをいただきます。急ぎの件は佐々木さんにお願いしました。 #tone: warm #lvl: 4 #ladder: sick_message #speak]
 * [今日行けません。 #tone: blunt #lvl: 1]
   ~ rel_lim -= 1
   林課長：…わかった。大丈夫か？ #explain: sick_message_tips
@@ -38,7 +38,7 @@ VAR rel_lim = 0
   -> agreed
 + {band >= 2} [中村さんがこのお客様に詳しいので、お願いできればと思います。下書きとメモは共有フォルダにあります。 #tone: warm #lvl: 3 #ladder: suggest_cover #speak]
   -> agreed
-+ {band >= 3} [このお客様の担当経験がある中村さんにお願いするのがよいかと存じます。必要な資料は共有フォルダにまとめてあり、残りの二つの項目に印をつけております。 #tone: warm #lvl: 4 #ladder: suggest_cover #speak]
++ {band >= 3} [中村さんが適任だと思います。先方をよく知っていますし、資料も残りの二か所に印をつけてあります。 #tone: warm #lvl: 4 #ladder: suggest_cover #speak]
   -> agreed
 
 = agreed
@@ -69,7 +69,7 @@ VAR rel_lim = 0
 * {band <= 2} [中村さん、ありがとうございます。とても助かります。 #tone: warm #lvl: 1 #ladder: thank_cover #speak]
 * {band <= 3} [中村さん、本当にありがとうございます。今日は本当に助かりました。 #tone: warm #lvl: 2 #ladder: thank_cover #speak]
 * {band >= 3} [急なお願いを引き受けてくださって、ありがとうございます。この借りは必ず返します。戻ったらランチをごちそうさせてください。 #tone: warm #lvl: 3 #ladder: thank_cover #speak]
-* {band == 4} [急なお願いにもかかわらず引き受けていただき、本当に感謝しております。おかげで安心して休めます。戻りましたら、ぜひランチをごちそうさせてください。 #tone: warm #lvl: 4 #ladder: thank_cover #speak #vocab: 引き受ける]
+* {band == 4} [中村さん、ありがとうございます。これで安心して寝られます。戻ったら、お昼おごりますね。 #tone: warm #lvl: 4 #ladder: thank_cover #speak #vocab: 引き受ける]
 -
 中村：じゃあ、楽しみにしてます。まずは元気になってくださいね！
 何を、いつまでに、どこに資料があるかをはっきり引き継ぎ、きちんとお礼を言いました。 #pattern: thanks #framework: thank_specific_impact

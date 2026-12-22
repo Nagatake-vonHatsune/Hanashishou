@@ -12,7 +12,7 @@ VAR rel_waiter = 0
 * {band <= 2} [すみません、塩ラーメンを頼みました。 #tone: neutral #lvl: 1 #ladder: point_out_mistake #speak]
 * {band <= 3} [すみません、これ、わたしのじゃないと思います。塩ラーメンを頼んだんですが。 #tone: warm #lvl: 2 #ladder: point_out_mistake #speak]
 * {band >= 3} [すみません、取り違えがあったみたいです。わたしが頼んだのは塩ラーメンなんです。 #tone: warm #lvl: 3 #ladder: point_out_mistake #speak #vocab: 取り違え]
-* {band == 4} [お忙しいところ申し訳ありません。どうやら取り違えがあったようで、わたしは塩ラーメンをお願いしておりました。ほかのお席のものかもしれません。 #tone: warm #lvl: 4 #ladder: point_out_mistake #speak #vocab: 取り違え]
+* {band == 4} [あ、すみません、たぶんほかの席のだと思います。わたし、塩ラーメンなんです。 #tone: warm #lvl: 4 #ladder: point_out_mistake #speak]
 * [ちがいます！これ、ちがう！ #tone: blunt #lvl: 1]
   ~ rel_waiter -= 1
   店員：あっ、す、すみません… #explain: point_out_politely
@@ -37,7 +37,7 @@ VAR rel_waiter = 0
   -> fixed
 + {band >= 2} [大丈夫です、塩ラーメンを待ちます。辛いものが食べられないので、辛くないか確認してもらえますか。 #tone: warm #lvl: 3 #ladder: pick_fix #speak]
   -> fixed
-+ {band >= 3} [お気になさらないでください、待ちますので。ただ、辛いものがまったく食べられないので、念のため辛味が入っていないか確認していただけますか。 #tone: warm #lvl: 4 #ladder: pick_fix #speak]
++ {band >= 3} [大丈夫、待ちます。辛いのだけは本当に無理なので、そこだけお願いします。 #tone: warm #lvl: 4 #ladder: pick_fix #speak]
   -> fixed
 
 = fixed
@@ -65,7 +65,7 @@ VAR rel_waiter = 0
 * {band <= 2} [すみません、ラーメンが二つあります。わたしは一つです。 #tone: warm #lvl: 1 #ladder: check_bill #speak]
 * {band <= 3} [すみません、伝票に辛味噌ラーメンも入っていると思います。わたしは塩ラーメンだけです。 #tone: warm #lvl: 2 #ladder: check_bill #speak #vocab: 伝票]
 * {band >= 3} [すみません、さっきの辛味噌ラーメンが、まちがって伝票に入っているみたいなんですが。食べたのは塩ラーメンだけです。 #tone: warm #lvl: 3 #ladder: check_bill #speak #vocab: 伝票]
-* {band == 4} [恐れ入ります、一点だけ。先ほどの辛味噌ラーメンが、誤って伝票に含まれているようでして。いただいたのは塩ラーメンのみです。 #tone: warm #lvl: 4 #ladder: check_bill #speak #vocab: 伝票]
+* {band == 4} [すみません、これ、辛味噌の分も入ってませんか。食べたのは塩だけなんですけど。 #tone: warm #lvl: 4 #ladder: check_bill #speak]
 * [この伝票、まちがってます。直して。 #tone: blunt #lvl: 1]
   店員：は、はい…確認します。 #explain: check_the_bill
 -

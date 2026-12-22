@@ -10,7 +10,7 @@ VAR rel_support = 0
 * {band <= 2} [すみません。インターネットがつながりません。今朝からです。 #tone: neutral #lvl: 1 #ladder: report_fault #speak]
 * {band <= 3} [すみません、家のインターネットが使えないんです。今朝から止まっています。 #tone: warm #lvl: 2 #ladder: report_fault #speak]
 * {band >= 3} [今朝から自宅のインターネットがつながらなくて、ルーターのランプが赤く点滅しているんです。 #tone: warm #lvl: 3 #ladder: report_fault #speak #vocab: 点滅]
-* {band == 4} [今朝8時ごろから自宅の回線がつながらない状態でして、ルーターのランプが赤く点滅し続けております。 #tone: warm #lvl: 4 #ladder: report_fault #speak #vocab: 回線]
+* {band == 4} [朝の8時から、うちのネットが全然つながらないんです。ルーターは赤く点滅してます。 #tone: warm #lvl: 4 #ladder: report_fault #speak #vocab: 回線]
 * [ネットが壊れました。直してください。 #tone: blunt #lvl: 1]
   ~ rel_support -= 1
   サポート：かしこまりました。まず、いくつか状況を教えていただけますか。 #explain: describe_tech_problem
@@ -35,7 +35,7 @@ VAR rel_support = 0
   -> found
 + {band >= 2} [はい、コンセントを1分抜いてから、2回再起動しましたが、ランプは赤いままなんです。 #tone: warm #lvl: 3 #ladder: already_tried #speak]
   -> found
-+ {band >= 3} [はい、試しました。電源を1分ほど抜いてから2回再起動いたしましたが、ランプは赤く点滅したままです。 #tone: warm #lvl: 4 #ladder: already_tried #speak #vocab: 点滅]
++ {band >= 3} [2回やりました。1分抜いて入れ直しても、赤いままです。 #tone: warm #lvl: 4 #ladder: already_tried #speak]
   -> found
 
 = found
@@ -63,7 +63,7 @@ VAR rel_support = 0
 * {band <= 2} [はい、14時から16時で大丈夫です。来る前に電話をください。 #tone: warm #lvl: 1 #ladder: confirm_slot #speak]
 * {band <= 3} [はい、明日の14時から16時でお願いします。来る前に電話してもらえますか。 #tone: warm #lvl: 2 #ladder: confirm_slot #speak]
 * {band >= 3} [明日の14時から16時で大丈夫です。作業員の方から、30分くらい前に電話をもらえますか。 #tone: warm #lvl: 3 #ladder: confirm_slot #speak #vocab: 作業員]
-* {band == 4} [ぜひお願いいたします。明日14時から16時で結構です。恐れ入りますが、事前に30分ほど前にお電話をいただくことは可能でしょうか。 #tone: warm #lvl: 4 #ladder: confirm_slot #speak #vocab: 事前]
+* {band == 4} [14時から16時、家にいます。来る30分前に電話をもらえると助かります。 #tone: warm #lvl: 4 #ladder: confirm_slot #speak #vocab: 事前]
 * [はい。遅れないでください。 #tone: blunt #lvl: 1]
   サポート：…できるかぎり努めます。
 -

@@ -79,10 +79,10 @@
       ]
     },
     "4": {
-      "text": "Just so I'm clear: I should avoid using this bathroom for the next two days, and the management office will get in touch with the owner upstairs. Is that right?",
+      "text": "So we avoid the bathroom for two days, the office gets in touch with upstairs, and then you're back to check?",
       "features": [
-        "full_summary",
-        "phrasal_verb"
+        "says_less",
+        "next_step"
       ]
     }
   },
@@ -337,10 +337,10 @@
       ]
     },
     "4": {
-      "text": "Hi, my parents are visiting this Saturday. Could I pre-register their car for visitor parking?",
+      "text": "My parents are coming on Saturday. What do you need from me for their parking?",
       "features": [
-        "possibility_question",
-        "precise_noun"
+        "says_less",
+        "next_step"
       ]
     }
   },
@@ -392,10 +392,10 @@
       ]
     },
     "4": {
-      "text": "Thanks for sorting out the parking on Saturday; my parents found the bays straight away, which made their visit so much easier.",
+      "text": "Thanks for Saturday. My parents drove straight in, no trouble at all.",
       "features": [
-        "appreciation_verb",
-        "explains_effect"
+        "says_less",
+        "impact_statement"
       ]
     }
   },
@@ -483,11 +483,10 @@
       ]
     },
     "4": {
-      "text": "Thank you, Mrs Ong. Would you mind confirming that by message, so we've both got it in writing?",
+      "text": "Thanks, Mrs Ong. I'll message you the amount and the date. Could you just reply OK?",
       "features": [
-        "softer_modal",
-        "natural_idiom",
-        "purpose_clause"
+        "offers_own_action",
+        "right_weight"
       ]
     }
   },
@@ -515,10 +514,9 @@
       ]
     },
     "4": {
-      "text": "That's a fair bit more than I'd budgeted for. Would you mind breaking down what the 450 covers?",
+      "text": "Hmm, that's more than I was expecting. Can you talk me through it?",
       "features": [
-        "natural_idiom",
-        "softer_modal",
+        "right_weight",
         "phrasal_verb"
       ]
     }
@@ -611,11 +609,10 @@
       ]
     },
     "4": {
-      "text": "I'm so sorry, Mr Hassan; that's entirely my fault. I was hauling boxes upstairs and completely lost track of time. Let me move it this second.",
+      "text": "Mr Hassan, I'm so sorry. My fault entirely. Moving it now.",
       "features": [
-        "apology_opener",
-        "face_saving",
-        "natural_idiom"
+        "fits_moment",
+        "takes_blame"
       ]
     }
   },
@@ -644,11 +641,10 @@
       ]
     },
     "4": {
-      "text": "You're absolutely right, and I'm sorry I've made you late for your meeting. It won't happen again; I'm moving it now.",
+      "text": "You're right, and I've made you late. I'm so sorry. Ten seconds and you're out.",
       "features": [
-        "intensifier",
-        "explains_effect",
-        "offers_own_action"
+        "takes_blame",
+        "fits_moment"
       ]
     }
   },
@@ -773,11 +769,10 @@
       ]
     },
     "4": {
-      "text": "He had a whale of a time! The afternoon was noticeably quieter too, so I think the walker's made all the difference. Thanks for acting on it so quickly.",
+      "text": "He loved it! And it was so quiet this afternoon, I almost missed him. The walker's made all the difference.",
       "features": [
-        "natural_idiom",
-        "explains_effect",
-        "specific_praise"
+        "light_touch",
+        "impact_statement"
       ]
     }
   },
@@ -906,12 +901,10 @@
       ]
     },
     "4": {
-      "text": "Hi there, I got a notification that a parcel was left here for me. Would I be able to pick it up?",
+      "text": "Evening! I've had a notification about a parcel.",
       "features": [
-        "polite_opener",
-        "explains_why",
-        "softer_modal",
-        "phrasal_verb"
+        "implied_request",
+        "says_less"
       ]
     }
   },
@@ -937,10 +930,9 @@
       ]
     },
     "4": {
-      "text": "It should be under Unit B-12-3; that's Block B, twelfth floor, unit three.",
+      "text": "B-12-3. It should be under Kenji.",
       "features": [
-        "hedge",
-        "precise_detail",
+        "says_less",
         "adds_detail"
       ]
     }
@@ -1070,11 +1062,10 @@
       ]
     },
     "4": {
-      "text": "Please do; tomorrow between 2 and 4 suits me. Would it be possible for the technician to give me a call half an hour beforehand?",
+      "text": "Two to four is great, thanks. Could he give me a ring half an hour before?",
       "features": [
-        "positive_agreement",
-        "indirect_request",
-        "time_estimate"
+        "right_weight",
+        "phrasal_verb"
       ]
     }
   }

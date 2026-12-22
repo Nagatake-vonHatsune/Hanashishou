@@ -59,7 +59,7 @@ VAR rel_inventor = 0
 * {band <= 2} [わかりました。でも、土曜日に終わらせてください。日曜日に使います。 #tone: warm #lvl: 1 #ladder: agree_extra #speak]
 * {band <= 3} [わかりました、大丈夫です。土曜日までにできますか。日曜日の朝に使うんです。 #tone: warm #lvl: 2 #ladder: agree_extra #speak]
 * {band >= 3} [大丈夫です、お願いします。ただ、日曜の朝一番に使うので、土曜日の午後までに仕上げていただけますか。 #tone: warm #lvl: 3 #ladder: agree_extra #speak #vocab: 仕上げる]
-* {band == 4} [承知しました、その部品でお願いします。一点だけ、日曜の朝一番に使う予定なので、土曜日の午後までに必ず仕上げていただけると助かります。 #tone: warm #lvl: 4 #ladder: agree_extra #speak #vocab: 朝一番]
+* {band == 4} [いいですよ、交換しちゃってください。でも日曜の朝に乗るので、土曜の午後には欲しいです。 #tone: warm #lvl: 4 #ladder: agree_extra #speak #vocab: 朝一番]
 * [なんでそんなに高いんですか。 #tone: blunt #lvl: 1]
   木村：部品代だってば、私のせいじゃないよ！注文する？しない？ #explain: yes_with_a_condition
 -
