@@ -7755,7 +7755,7 @@ content/focus/targets/ms/. Drafts for native review.
 | `ms-aff-33.rule` | meN- changes with the first sound: me+l/r/m/n, mem+b/(p), men+d/c/j/(t), meng+vowel/g/h/(k), meny+(s). The sounds in brackets drop: tulis → menulis. | meN- は次の音で変わります。me＋l/r/m/n、mem＋b/(p)、men＋d/c/j/(t)、meng＋母音/g/h/(k)、meny＋(s)。かっこの音は消えます：tulis → menulis。 | meN- changes with the next sound. me + l/r/m/n, mem + b/(p), men + d/c/j/(t), meng + vowel/g/h/(k), meny + (s). Sounds in brackets disappear: tulis → menulis. |  |
 | `ms-aff-34.rule` | Before l, r, m, n and ny the prefix is just me-: meluluskan, merancang, menaikkan. | l・r・m・n・ny の前は me- だけです：meluluskan, merancang, menaikkan。 | Before l, r, m, n, ny it is just me-: meluluskan, merancang, menaikkan. |  |
 | `ms-aff-35.options[1].meaning` | Penggabungan = the merging | Penggabungan＝合併（すること） | Penggabungan = merger (the doing) |  |
-| `ms-aff-35.options[1].why` | gabung → menggabungkan → penggabungan: the act of merging. | gabung → menggabungkan → penggabungan：合併するという動作。 | gabung → menggabungkan → penggabungan: the act of merging. |  |
+| `ms-aff-35.options[1].why` | gabung → menggabungkan → penggabungan: an act, so it can be carried out (dilakukan). | gabung → menggabungkan → penggabungan。動作なので「行われる」（dilakukan）と言えます。 | gabung → menggabungkan → penggabungan. An act, so it can be "carried out" (dilakukan). |  |
 | `ms-aff-35.options[2].meaning` | Gabungan = a combination, an alliance | Gabungan＝組み合わせ、連合 | Gabungan = combination, alliance |  |
 | `ms-aff-35.options[2].why` | gabungan is the group that results. | gabungan はできた結果の連合です。 | gabungan is the resulting alliance. |  |
 | `ms-aff-35.options[3].meaning` | Bergabung = to join together | Bergabung＝一緒になる | Bergabung = to join together |  |
@@ -7811,12 +7811,12 @@ content/focus/targets/ms/. Drafts for native review.
 | `ms-aff-42.options[3].why` | Use mengatasi masalah. | mengatasi masalah と言います。 | Say mengatasi masalah. |  |
 | `ms-aff-42.rule` | -kan: the thing moves, or you do it for or to someone (menghantarkan, membelikan). -i: the place or person stays, and the action goes there (menghadiri, menghubungi, menandatangani). | -kan は物が動く、またはだれかのためにする（menghantarkan, membelikan）。-i は場所や人が動かず、そこに動作が向かう（menghadiri, menghubungi, menandatangani）。 | -kan: the thing moves, or doing for someone (menghantarkan, membelikan). -i: the place or person does not move and the action goes toward it (menghadiri, menghubungi, menandatangani). |  |
 | `ms-aff-43.rule` | mempertimbangkan = to consider carefully. The memper-...-kan pair is common in formal Malay: memperkenalkan, mempersembahkan. | mempertimbangkan＝よく検討する。memper-…-kan は改まったマレー語でよく使います：memperkenalkan, mempersembahkan。 | mempertimbangkan = to consider carefully. memper-...-kan is common in formal Malay: memperkenalkan, mempersembahkan. |  |
-| `ms-aff-44.options[1].meaning` | pengurusan = management; the managing of | pengurusan＝管理（すること） | pengurusan = management (the doing) |  |
-| `ms-aff-44.options[1].why` | urus → mengurus → pengurusan: the action as a noun. | urus → mengurus → pengurusan：動作を名詞にしたもの。 | urus → mengurus → pengurusan: the action as a noun. |  |
-| `ms-aff-44.options[2].meaning` | urusan = a matter, business to deal with | urusan＝用事、事柄 | urusan = an errand, a matter |  |
-| `ms-aff-44.options[2].why` | urusan peribadi is a personal matter. | urusan peribadi＝私用。 | urusan peribadi = a private matter. |  |
-| `ms-aff-44.options[3].meaning` | pengurus = a manager | pengurus＝部長、管理する人 | pengurus = a manager |  |
-| `ms-aff-44.options[3].why` | pengurus sumber manusia is one person, the HR manager. | pengurus sumber manusia は人事部長という一人の人です。 | pengurus sumber manusia is one person, the HR manager. |  |
+| `ms-aff-44.options[1].meaning` | Pembuangan = the disposing of something | Pembuangan＝廃棄（すること） | Pembuangan = disposal (the doing) |  |
+| `ms-aff-44.options[1].why` | buang → membuang → pembuangan: the action as a noun. | buang → membuang → pembuangan：動作を名詞にしたもの。 | buang → membuang → pembuangan: the action as a noun. |  |
+| `ms-aff-44.options[2].meaning` | Buangan = waste; what is thrown away | Buangan＝捨てられた物、廃棄物 | Buangan = waste, what is thrown away |  |
+| `ms-aff-44.options[2].why` | -an is the thing. A thing cannot be carried out (dilakukan). | -an は物です。物を「行う」（dilakukan）ことはできません。 | -an is a thing. A thing cannot be "carried out". |  |
+| `ms-aff-44.options[3].meaning` | Pembuang = a person or tool that throws away | Pembuang＝捨てる人・道具 | Pembuang = a person or tool that discards |  |
+| `ms-aff-44.options[3].why` | peN- is the doer. | peN- はする人や道具です。 | peN- is the doer or tool. |  |
 | `ms-aff-44.rule` | peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan). | peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。 | peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan). |  |
 | `ms-aff-45.options[1].meaning` | Keputusan = the decision, the result | Keputusan＝決定、結果 | Keputusan = decision, result |  |
 | `ms-aff-45.options[1].why` | ke-an: putus → keputusan. | ke-an：putus → keputusan。 | ke-an: putus → keputusan. |  |

@@ -1597,7 +1597,7 @@
       "band": 4,
       "topic": "nouns",
       "context": "Reporting a merger",
-      "prompt": "___ dua syarikat itu akan mewujudkan 200 peluang pekerjaan.",
+      "prompt": "___ dua syarikat itu akan dilakukan secara berperingkat.",
       "options": [
         {
           "text": "Penggabungan",
@@ -1607,9 +1607,9 @@
             "ja_en": "Penggabungan = merger (the doing)"
           },
           "why": {
-            "en": "gabung → menggabungkan → penggabungan: the act of merging.",
-            "ja": "gabung → menggabungkan → penggabungan：合併するという動作。",
-            "ja_en": "gabung → menggabungkan → penggabungan: the act of merging."
+            "en": "gabung → menggabungkan → penggabungan: an act, so it can be carried out (dilakukan).",
+            "ja": "gabung → menggabungkan → penggabungan。動作なので「行われる」（dilakukan）と言えます。",
+            "ja_en": "gabung → menggabungkan → penggabungan. An act, so it can be \"carried out\" (dilakukan)."
           }
         },
         {
@@ -1760,7 +1760,7 @@
       "band": 4,
       "topic": "ber_ter",
       "context": "Formal letter about a contract",
-      "prompt": "Perjanjian ini hendaklah ___ dari 1 Januari 2027.",
+      "prompt": "Perjanjian ini hendaklah ___ pada 1 Januari 2027.",
       "options": [
         {
           "text": "berkuat kuasa",
@@ -2048,46 +2048,46 @@
       "type": "choose",
       "band": 4,
       "topic": "nouns",
-      "context": "Title of a report",
-      "prompt": "Laporan ini membincangkan ___ sumber manusia di kilang Senai.",
+      "context": "Writing a rule for the plant",
+      "prompt": "___ sisa kimia mesti dilakukan oleh kontraktor berlesen.",
       "options": [
         {
-          "text": "pengurusan",
+          "text": "Pembuangan",
           "meaning": {
-            "en": "pengurusan = management; the managing of",
-            "ja": "pengurusan＝管理（すること）",
-            "ja_en": "pengurusan = management (the doing)"
+            "en": "Pembuangan = the disposing of something",
+            "ja": "Pembuangan＝廃棄（すること）",
+            "ja_en": "Pembuangan = disposal (the doing)"
           },
           "why": {
-            "en": "urus → mengurus → pengurusan: the action as a noun.",
-            "ja": "urus → mengurus → pengurusan：動作を名詞にしたもの。",
-            "ja_en": "urus → mengurus → pengurusan: the action as a noun."
+            "en": "buang → membuang → pembuangan: the action as a noun.",
+            "ja": "buang → membuang → pembuangan：動作を名詞にしたもの。",
+            "ja_en": "buang → membuang → pembuangan: the action as a noun."
           }
         },
         {
-          "text": "urusan",
+          "text": "Buangan",
           "meaning": {
-            "en": "urusan = a matter, business to deal with",
-            "ja": "urusan＝用事、事柄",
-            "ja_en": "urusan = an errand, a matter"
+            "en": "Buangan = waste; what is thrown away",
+            "ja": "Buangan＝捨てられた物、廃棄物",
+            "ja_en": "Buangan = waste, what is thrown away"
           },
           "why": {
-            "en": "urusan peribadi is a personal matter.",
-            "ja": "urusan peribadi＝私用。",
-            "ja_en": "urusan peribadi = a private matter."
+            "en": "-an is the thing. A thing cannot be carried out (dilakukan).",
+            "ja": "-an は物です。物を「行う」（dilakukan）ことはできません。",
+            "ja_en": "-an is a thing. A thing cannot be \"carried out\"."
           }
         },
         {
-          "text": "pengurus",
+          "text": "Pembuang",
           "meaning": {
-            "en": "pengurus = a manager",
-            "ja": "pengurus＝部長、管理する人",
-            "ja_en": "pengurus = a manager"
+            "en": "Pembuang = a person or tool that throws away",
+            "ja": "Pembuang＝捨てる人・道具",
+            "ja_en": "Pembuang = a person or tool that discards"
           },
           "why": {
-            "en": "pengurus sumber manusia is one person, the HR manager.",
-            "ja": "pengurus sumber manusia は人事部長という一人の人です。",
-            "ja_en": "pengurus sumber manusia is one person, the HR manager."
+            "en": "peN- is the doer.",
+            "ja": "peN- はする人や道具です。",
+            "ja_en": "peN- is the doer or tool."
           }
         }
       ],
