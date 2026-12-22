@@ -37,7 +37,11 @@ const check = (cond, msg) => {
   console.log(`  ${cond ? '✓' : '✗'} ${msg}`);
 };
 const vis = (loc) => loc.isVisible().catch(() => false);
-const wait = (page, s) => page.clock.runFor(s * 1000);
+/** Let a smooth scroll end first (its scroll events count as the student being there), then turn the clock on. */
+const wait = async (page, s) => {
+  await page.waitForTimeout(700);
+  await page.clock.runFor(s * 1000);
+};
 const tip = (page) => vis(page.locator('.nudge-tip'));
 const shot = (page, name) => (process.env.SHOTS_DIR ? page.screenshot({ path: path.join(SHOTS, `nudge-${name}.png`) }) : null);
 
