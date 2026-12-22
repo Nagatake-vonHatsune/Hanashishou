@@ -26,7 +26,14 @@ try {
   await page.waitForTimeout(500);
   await page.screenshot({ path: 'test-results/kana-2-focus-answered.png', fullPage: true });
   await go('#/focus/lesson/ja-biz-calls', 'kana-3-lesson');
+  await go('#/play/daily-life/grab_pickup', 'kana-3b-opener');
   await go('#/vocab', 'kana-4-vocab');
+  await page.locator('button', { hasText: 'Developing' }).first().click();
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: 'test-results/kana-4b-vocab.png', fullPage: true });
+  await page.locator('.btn.primary').first().click().catch(() => {});
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: 'test-results/kana-4c-quiz.png', fullPage: true });
   await go('#/check', 'kana-5-check');
   await page.getByTestId('lc-start').click();
   await page.waitForTimeout(500);
@@ -34,7 +41,17 @@ try {
   await page.getByTestId('lc-warmup-done').click();
   await page.waitForTimeout(700);
   await page.screenshot({ path: 'test-results/kana-7-question.png', fullPage: true });
+  for (let i = 0; i < 40 && !(await page.locator('[data-testid=lc-option] ruby').count()); i++) {
+    await page.getByTestId('lc-option').first().click({ timeout: 2000 }).catch(() => {});
+    await page.getByTestId('lc-knew').click({ timeout: 300 }).catch(() => {});
+    await page.locator('.btn.primary').first().click({ timeout: 200 }).catch(() => {});
+    await page.waitForTimeout(150);
+  }
+  await page.screenshot({ path: 'test-results/kana-7b-options.png', fullPage: true });
   await go('#/focus/ja-emails', 'kana-8-emails');
+  await page.locator('[data-testid=focus-mix], a.btn.primary, a.card').first().click().catch(() => {});
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: 'test-results/kana-8b-email.png', fullPage: true });
   await go('#/focus/ja-talk', 'kana-9-talk');
   await go('#/games', 'kana-10-games');
   console.log('page errors:', errors);
