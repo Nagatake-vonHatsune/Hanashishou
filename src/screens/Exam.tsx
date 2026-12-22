@@ -11,6 +11,8 @@ import { tx } from '../focus/logic';
 import { BilingualText } from '../nodes/BilingualText';
 import { clock, guideFor, LETTERS, percent, pickSession, questionsOf, shuffleSessionOptions, scoreSession, splitBlanks, timeLimit, type ExamScore } from '../exam/logic';
 import { examRuns, examSeen, recordExamAnswers, saveRun } from '../exam/record';
+import { MIXED_SIZE_LIST, MIXED_SIZES, mixedKind, parseMixedKind } from '../exam/mixed';
+import { MixedTest } from './MixedTest';
 import { EXAM_KINDS, EXAM_PARTS, type ExamBank, type ExamDoc, type ExamKind, type ExamMode, type ExamQuestion, type ExamSet } from '../exam/types';
 
 const parseKind = (k?: string): ExamKind | undefined => (k === 'mini' ? 'mini' : EXAM_PARTS.find((p) => String(p) === k));
@@ -42,6 +44,8 @@ export function Exam({ kind, mode }: { kind?: string; mode?: string }) {
     );
   if (error) return <div class="screen center"><p>{t('error.load')}</p></div>;
   if (!bank) return <div class="screen center">{t('common.loading')}</div>;
+  const mixed = parseMixedKind(kind);
+  if (mixed) return <MixedTest key={`${mixed}/${run}`} bank={bank} size={mixed} onAgain={() => setRun((n) => n + 1)} />;
   const k = parseKind(kind);
   if (k === undefined) return <ExamHome bank={bank} />;
   return <ExamRunScreen key={`${k}/${mode}/${run}`} bank={bank} kind={k} mode={parseMode(mode)} onAgain={() => setRun((n) => n + 1)} />;
@@ -71,13 +75,25 @@ function ExamHome({ bank }: { bank: ExamBank }) {
           </a>
         ))}
       </div>
+      <section class="card" aria-labelledby="exam-mixed" data-testid="exam-mixed">
+        <h2 id="exam-mixed" class="card-kicker">{t('exam.mixed.heading')}</h2>
+        <p class="muted small">{t('exam.mixed.intro')}</p>
+        <div class="tiles">
+          {MIXED_SIZE_LIST.map((size) => (
+            <a key={size} class="btn tile" href={href.exam(mixedKind(size))} data-testid={`exam-mixed-${size}`}>
+              {t('exam.mixed.size', { n: MIXED_SIZES[size].questions })}
+              <span class="sub">{t('exam.mixed.minutes', { min: MIXED_SIZES[size].seconds / 60 })}</span>
+            </a>
+          ))}
+        </div>
+      </section>
       {runs.length > 0 && (
         <section class="card" aria-labelledby="exam-history">
           <h2 id="exam-history" class="card-kicker">{t('exam.history')}</h2>
           <ul class="exam-history">
             {runs.map((r) => (
               <li key={r.at}>
-                {t(`exam.kind.${r.kind}`)} · {t(`exam.mode.${r.mode}`)} · {r.right}/{r.total} ({percent(r)}%) · <span class="muted">{new Date(r.at).toLocaleDateString()}</span>
+                {r.kind === 'mixed' ? t('exam.mixed.history', { n: r.size ?? r.total }) : `${t(`exam.kind.${r.kind}`)} · ${t(`exam.mode.${r.mode}`)}`} · {r.right}/{r.total} ({percent(r)}%) · <span class="muted">{new Date(r.at).toLocaleDateString()}</span>
               </li>
             ))}
           </ul>

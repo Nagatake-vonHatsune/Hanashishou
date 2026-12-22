@@ -1,16 +1,17 @@
 // Exam practice results into the learner's profile. Kept on this device only (and in a backup file the learner makes).
 
 import { getProfile, MAX_EXAM_RUNS, update, type ExamRun } from '../store';
-import { missExam, rightOnConcept } from '../mistakes';
+import { missExam, missFocus, rightOnConcept } from '../mistakes';
 import { examConcept } from '../concepts';
 import type { ExamSet } from './types';
+import type { MixedQuestion } from './mixed';
 import type { TargetLang } from '../content/types';
 
 export function saveRun(run: ExamRun, setIds: string[]) {
   update('exam', (e) => {
     const seen = { ...(e?.seen ?? {}) };
     for (const id of setIds) seen[id] = run.at;
-    return { runs: [run, ...(e?.runs ?? [])].slice(0, MAX_EXAM_RUNS), seen };
+    return { ...e, runs: [run, ...(e?.runs ?? [])].slice(0, MAX_EXAM_RUNS), seen };
   });
 }
 
@@ -30,4 +31,48 @@ export function recordExamAnswers(sets: ExamSet[], answers: Record<string, numbe
       if (a === q.answer) rightOnConcept(target, examConcept(q), q.id);
       else missExam({ target, setId: set.id, questionId: q.id, concept: examConcept(q) });
     }
+}
+
+// ---------- Mixed test (src/exam/mixed.ts) ----------
+
+/** Question ids of the last mixed test in this tab, for a class run that saves nothing to the profile. */
+const MIXED_LAST_KEY = 'hanashishou.mixedLast';
+
+/** The question ids of the learner's last mixed test (the profile's, and this tab's for class runs). */
+export function mixedLast(): string[] {
+  let session: string[] = [];
+  try {
+    const raw = sessionStorage.getItem(MIXED_LAST_KEY);
+    session = raw ? (JSON.parse(raw) as string[]) : [];
+  } catch {
+    session = [];
+  }
+  return [...new Set([...(getProfile().exam?.lastMixed ?? []), ...(Array.isArray(session) ? session : [])])];
+}
+
+/**
+ * A finished mixed test. Always remembers its questions in this tab (so the next test avoids them). With `record`
+ * (a phone run, or class view with the Record switch on) it also saves the run and its questions in the profile and
+ * sends every answered question to Redo my mistakes through its concept: a miss joins the concept's record (a Focus
+ * item as a Focus mistake, an exam question as an exam mistake); a right answer on a question not missed before clears
+ * the concept once the last miss is old enough. Questions left unanswered when time ran out count neither way (as in timed exam practice).
+ */
+export function saveMixedTest(questions: MixedQuestion[], answers: Record<string, number>, run: ExamRun, opts: { record: boolean; target?: TargetLang }) {
+  const ids = questions.map((q) => q.id);
+  try {
+    sessionStorage.setItem(MIXED_LAST_KEY, JSON.stringify(ids));
+  } catch {
+    /* storage blocked: the profile's copy (if any) still applies */
+  }
+  if (!opts.record) return;
+  const target = opts.target ?? 'en';
+  update('exam', (e) => ({ ...e, runs: [run, ...(e?.runs ?? [])].slice(0, MAX_EXAM_RUNS), seen: e?.seen ?? {}, lastMixed: ids }));
+  for (const q of questions) {
+    const a = answers[q.id];
+    if (a === undefined) continue;
+    const s = q.source;
+    if (a === q.answer) rightOnConcept(target, q.concept, q.id);
+    else if (s.src === 'focus') missFocus({ target, focusPack: s.packId, unitId: s.item.id, concept: q.concept });
+    else missExam({ target, setId: s.set.id, questionId: s.q.id, concept: q.concept });
+  }
 }
