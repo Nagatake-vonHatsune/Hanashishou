@@ -1,0 +1,477 @@
+{
+  "id": "work",
+  "order": 9,
+  "icon": "💼",
+  "title": {
+    "en": "At work",
+    "ja": "職場で",
+    "ja_en": "At the workplace",
+    "ms": "Di tempat kerja"
+  },
+  "summary": {
+    "en": "Simple, polite phrases for everyday work: asking, offering, saying when things are done.",
+    "ja": "日々の仕事で使う、簡単で丁寧なフレーズ：頼む、申し出る、終わったことを伝える。",
+    "ja_en": "Simple, polite phrases for daily work: asking, offering, saying something is finished.",
+    "ms": "Frasa ringkas dan sopan untuk kerja harian: meminta, menawarkan bantuan dan memberitahu apabila sesuatu selesai."
+  },
+  "goal": {
+    "en": "You can ask a colleague for something politely, offer help, and say what is done and what is next.",
+    "ja": "同僚に丁寧に頼み、手伝いを申し出て、終わったことと次にすることを伝えられます。",
+    "ja_en": "You can ask a colleague for something politely, offer help, and say what is finished and what comes next.",
+    "ms": "Anda boleh meminta sesuatu daripada rakan sekerja dengan sopan, menawarkan bantuan, dan memberitahu apa yang sudah selesai dan apa yang seterusnya."
+  },
+  "phrases": [
+    {
+      "text": "Could you send me the file, please?",
+      "gloss": {
+        "en": "A polite request to a colleague.",
+        "ja": "ファイルを送っていただけますか？",
+        "ms": "Boleh tolong hantar fail itu kepada saya?"
+      }
+    },
+    {
+      "text": "Can I ask you something?",
+      "gloss": {
+        "en": "Before a question, to start politely.",
+        "ja": "ちょっと聞いてもいいですか？",
+        "ms": "Boleh saya tanya sesuatu?"
+      }
+    },
+    {
+      "text": "Do you need any help?",
+      "gloss": {
+        "en": "Offer help.",
+        "ja": "何か手伝いましょうか？",
+        "ms": "Perlukan bantuan?"
+      }
+    },
+    {
+      "text": "I've finished the report.",
+      "gloss": {
+        "en": "Say something is done.",
+        "ja": "報告書が終わりました。",
+        "ms": "Saya sudah siapkan laporan itu."
+      }
+    },
+    {
+      "text": "I'm working on it.",
+      "gloss": {
+        "en": "It is not finished yet; you are doing it now.",
+        "ja": "今やっているところです。",
+        "ms": "Saya sedang buat."
+      }
+    },
+    {
+      "text": "I'll do it by Friday.",
+      "gloss": {
+        "en": "A promise: done no later than Friday.",
+        "ja": "金曜日までにやります。",
+        "ms": "Saya akan siapkan sebelum hari Jumaat."
+      },
+      "note": {
+        "en": "by Friday = Friday or before. until Friday = all the time up to Friday.",
+        "ja": "by Friday は「金曜日までに（金曜日かその前）」、until Friday は「金曜日までずっと」です。",
+        "ja_en": "by Friday means on Friday or before; until Friday means all the time up to Friday.",
+        "ms": "by Friday = pada atau sebelum hari Jumaat. until Friday = sepanjang masa hingga hari Jumaat."
+      }
+    },
+    {
+      "text": "I'm in a meeting.",
+      "gloss": {
+        "en": "You are busy in a meeting now.",
+        "ja": "会議中です。",
+        "ms": "Saya dalam mesyuarat."
+      }
+    },
+    {
+      "text": "Let me check.",
+      "gloss": {
+        "en": "You will look and answer soon.",
+        "ja": "確認します。",
+        "ms": "Biar saya semak."
+      }
+    },
+    {
+      "text": "Sorry, I'm late.",
+      "gloss": {
+        "en": "Say sorry when you arrive late.",
+        "ja": "遅れてすみません。",
+        "ms": "Maaf, saya lambat."
+      }
+    },
+    {
+      "text": "Thanks for your help.",
+      "gloss": {
+        "en": "Thank a colleague.",
+        "ja": "手伝ってくれてありがとう。",
+        "ms": "Terima kasih atas bantuan anda."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "Could you ___, please?",
+      "examples": [
+        "Could you check this, please?",
+        "Could you send me the slides, please?",
+        "Could you call the client, please?"
+      ],
+      "note": {
+        "en": "Could you + verb + please? This is polite for a colleague or your boss.",
+        "ja": "Could you + 動詞 + please? 同僚にも上司にも使える丁寧な言い方です。",
+        "ja_en": "Could you + verb + please? A polite way for a colleague or your boss.",
+        "ms": "Could you + kata kerja + please? Ini sopan untuk rakan sekerja atau bos anda."
+      }
+    },
+    {
+      "frame": "I'll ___ by Friday.",
+      "examples": [
+        "I'll send it by Friday.",
+        "I'll finish the report by Friday.",
+        "I'll call them by Friday."
+      ],
+      "note": {
+        "en": "I'll + verb = a promise or a plan. by + a day = no later than that day.",
+        "ja": "I'll + 動詞は約束や予定。by + 曜日は「その日までに」。",
+        "ja_en": "I'll + verb is a promise or plan. by + day means no later than that day.",
+        "ms": "I'll + kata kerja = janji atau rancangan. by + hari = tidak lewat daripada hari itu."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Your team leader stops by your desk.",
+      "ja": "チームリーダーがあなたの席に来ました。",
+      "ja_en": "Your team leader came to your desk.",
+      "ms": "Ketua pasukan anda singgah di meja anda."
+    },
+    "lines": [
+      {
+        "speaker": "Ms Tan",
+        "text": "Hi Ken. How is the sales report?",
+        "gloss": {
+          "ja": "ケン、売上報告書はどう？",
+          "ms": "Hai Ken. Bagaimana laporan jualan itu?"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "I'm working on it. I'll finish it by Thursday.",
+        "gloss": {
+          "ja": "今やっているところです。木曜日までに終わらせます。",
+          "ms": "Saya sedang buat. Saya akan siapkannya sebelum hari Khamis."
+        }
+      },
+      {
+        "speaker": "Ms Tan",
+        "text": "Great. Do you need any help?",
+        "gloss": {
+          "ja": "いいね。何か手伝いはいる？",
+          "ms": "Bagus. Perlukan bantuan?"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "Yes. Could you send me last month's figures, please?",
+        "gloss": {
+          "ja": "はい。先月の数字を送っていただけますか？",
+          "ms": "Ya. Boleh tolong hantar angka bulan lepas kepada saya?"
+        }
+      },
+      {
+        "speaker": "Ms Tan",
+        "text": "Sure. Let me check. I'll send them this afternoon.",
+        "gloss": {
+          "ja": "いいよ。確認するね。今日の午後に送ります。",
+          "ms": "Boleh. Biar saya semak. Saya akan hantar petang ini."
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "Thanks for your help!",
+        "gloss": {
+          "ja": "手伝ってくれてありがとうございます！",
+          "ms": "Terima kasih atas bantuan anda!"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "work-1",
+      "type": "choose",
+      "prompt": "___ send me the file, please?",
+      "options": [
+        {
+          "text": "Could you",
+          "why": {
+            "en": "Right: Could you … please? is a polite request.",
+            "ja": "正解。Could you … please? は丁寧なお願いです。",
+            "ja_en": "Correct. Could you … please? is a polite request.",
+            "ms": "Betul: Could you … please? ialah permintaan yang sopan."
+          }
+        },
+        {
+          "text": "You must",
+          "why": {
+            "en": "\"You must\" sounds like an order. Ask: \"Could you …?\"",
+            "ja": "\"You must\" は命令に聞こえます。\"Could you …?\" と頼みましょう。",
+            "ja_en": "\"You must\" sounds like an order. Ask \"Could you …?\"",
+            "ms": "\"You must\" kedengaran seperti arahan. Tanya: \"Could you …?\""
+          }
+        },
+        {
+          "text": "Please you",
+          "why": {
+            "en": "\"Please you\" is not English. Put \"please\" at the end.",
+            "ja": "\"Please you\" という言い方はありません。\"please\" は最後につけます。",
+            "ja_en": "\"Please you\" is not English. Put \"please\" at the end.",
+            "ms": "\"Please you\" bukan bahasa Inggeris. Letakkan \"please\" di hujung."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Could you + verb + please? works with colleagues, your boss and clients.",
+        "ja": "Could you + 動詞 + please? は同僚、上司、お客様に使えます。",
+        "ja_en": "Could you + verb + please? works with colleagues, your boss and customers.",
+        "ms": "Could you + kata kerja + please? sesuai dengan rakan sekerja, bos dan pelanggan."
+      }
+    },
+    {
+      "id": "work-2",
+      "type": "choose",
+      "prompt": "I'll send the report ___ Friday. (Friday or before)",
+      "options": [
+        {
+          "text": "by",
+          "why": {
+            "en": "Right: by Friday = no later than Friday.",
+            "ja": "正解。by Friday は「金曜日までに」です。",
+            "ja_en": "Correct. by Friday means no later than Friday.",
+            "ms": "Betul: by Friday = tidak lewat daripada hari Jumaat."
+          }
+        },
+        {
+          "text": "until",
+          "why": {
+            "en": "\"until\" means all the time up to Friday (I'm on leave until Friday).",
+            "ja": "\"until\" は「金曜日までずっと」（I'm on leave until Friday）です。",
+            "ja_en": "\"until\" means all the time up to Friday (I'm on leave until Friday).",
+            "ms": "\"until\" bermaksud sepanjang masa hingga hari Jumaat (I'm on leave until Friday)."
+          }
+        },
+        {
+          "text": "on",
+          "why": {
+            "en": "\"on Friday\" means on that day only, not \"Friday or before\".",
+            "ja": "\"on Friday\" は「金曜日に」で、「金曜日かその前」ではありません。",
+            "ja_en": "\"on Friday\" means on that day, not \"Friday or before\".",
+            "ms": "\"on Friday\" bermaksud pada hari itu sahaja, bukan \"pada atau sebelum hari Jumaat\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "A deadline takes \"by\": by Friday, by 5 p.m., by the end of the month.",
+        "ja": "締め切りには \"by\"：by Friday、by 5 p.m.、by the end of the month。",
+        "ja_en": "Deadlines take \"by\": by Friday, by 5 p.m., by the end of the month.",
+        "ms": "Tarikh akhir menggunakan \"by\": by Friday, by 5 p.m., by the end of the month."
+      }
+    },
+    {
+      "id": "work-3",
+      "type": "choose",
+      "prompt": "Is the report finished? — Not yet. I'm ___ on it.",
+      "options": [
+        {
+          "text": "working",
+          "why": {
+            "en": "Right: I'm working on it = you are doing it now.",
+            "ja": "正解。I'm working on it は「今やっている」という意味です。",
+            "ja_en": "Correct. I'm working on it means you are doing it now.",
+            "ms": "Betul: I'm working on it = anda sedang membuatnya sekarang."
+          }
+        },
+        {
+          "text": "work",
+          "why": {
+            "en": "After \"I'm\", use -ing: I'm working.",
+            "ja": "\"I'm\" のあとは -ing 形：I'm working。",
+            "ja_en": "After \"I'm\" use the -ing form: I'm working.",
+            "ms": "Selepas \"I'm\", gunakan -ing: I'm working."
+          }
+        },
+        {
+          "text": "doing",
+          "why": {
+            "en": "We say \"working on it\", not \"doing on it\".",
+            "ja": "\"doing on it\" ではなく \"working on it\" と言います。",
+            "ja_en": "We say \"working on it\", not \"doing on it\".",
+            "ms": "Kita sebut \"working on it\", bukan \"doing on it\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "I'm working on it: not finished, in progress. I've finished it: done.",
+        "ja": "I'm working on it は「まだ終わっていない、進行中」。I've finished it は「終わった」。",
+        "ja_en": "I'm working on it: not finished, in progress. I've finished it: done.",
+        "ms": "I'm working on it: belum siap, sedang dibuat. I've finished it: sudah siap."
+      }
+    },
+    {
+      "id": "work-4",
+      "type": "choose",
+      "prompt": "___ the slides. Here they are.",
+      "options": [
+        {
+          "text": "I've finished",
+          "why": {
+            "en": "Right: I've finished = done now, so you can give them.",
+            "ja": "正解。I've finished は「今終わった」なので、渡せます。",
+            "ja_en": "Correct. I've finished means done now, so you can give them.",
+            "ms": "Betul: I've finished = sudah siap sekarang, jadi anda boleh memberikannya."
+          }
+        },
+        {
+          "text": "I finish",
+          "why": {
+            "en": "\"I finish\" is a habit. For \"done now\", say \"I've finished\".",
+            "ja": "\"I finish\" は習慣です。「今終わった」は \"I've finished\" と言います。",
+            "ja_en": "\"I finish\" is a habit. For \"done now\" say \"I've finished\".",
+            "ms": "\"I finish\" ialah tabiat. Untuk \"sudah siap sekarang\", sebut \"I've finished\"."
+          }
+        },
+        {
+          "text": "I'm finish",
+          "why": {
+            "en": "\"I'm finish\" is not English. Say \"I've finished\" or \"I'm done\".",
+            "ja": "\"I'm finish\" という言い方はありません。\"I've finished\" か \"I'm done\" と言います。",
+            "ja_en": "\"I'm finish\" is not English. Say \"I've finished\" or \"I'm done\".",
+            "ms": "\"I'm finish\" bukan bahasa Inggeris. Sebut \"I've finished\" atau \"I'm done\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "I've finished / I've sent it = done, and it matters now.",
+        "ja": "I've finished／I've sent it は「終わった、そして今それが大事」という意味です。",
+        "ja_en": "I've finished / I've sent it means done, and it matters now.",
+        "ms": "I've finished / I've sent it = sudah selesai, dan penting sekarang."
+      }
+    },
+    {
+      "id": "work-5",
+      "type": "build",
+      "target": "Do you need any help?",
+      "rule": {
+        "en": "Do you need + any help? Offer help to a colleague.",
+        "ja": "Do you need + any help? 同僚に手伝いを申し出ます。",
+        "ja_en": "Do you need + any help? You offer help to a colleague.",
+        "ms": "Do you need + any help? Tawarkan bantuan kepada rakan sekerja."
+      },
+      "distractors": [
+        "some"
+      ]
+    },
+    {
+      "id": "work-6",
+      "type": "build",
+      "target": "I'll finish it by Thursday.",
+      "rule": {
+        "en": "I'll + verb + by + day: a clear promise.",
+        "ja": "I'll + 動詞 + by + 曜日：はっきりした約束です。",
+        "ja_en": "I'll + verb + by + day: a clear promise.",
+        "ms": "I'll + kata kerja + by + hari: janji yang jelas."
+      }
+    },
+    {
+      "id": "work-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "I've finished it.",
+          "why": {
+            "en": "I've finished = done.",
+            "ja": "I've finished は「終わった」。",
+            "ja_en": "I've finished means done.",
+            "ms": "I've finished = sudah siap."
+          }
+        },
+        {
+          "text": "I'm working on it.",
+          "why": {
+            "en": "I'm working on it = doing it now.",
+            "ja": "I'm working on it は「今やっている」。",
+            "ja_en": "I'm working on it means doing it now.",
+            "ms": "I'm working on it = sedang membuatnya sekarang."
+          }
+        },
+        {
+          "text": "I'll do it later.",
+          "why": {
+            "en": "I'll do it later = not started yet.",
+            "ja": "I'll do it later は「あとでやる（まだ始めていない）」。",
+            "ja_en": "I'll do it later means not started yet.",
+            "ms": "I'll do it later = belum mula lagi."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Done, doing now, or later? Listen for finished, working or later.",
+        "ja": "終わった、今やっている、あとで？ finished、working、later を聞き分けましょう。",
+        "ja_en": "Done, doing now, or later? Listen for finished, working, later.",
+        "ms": "Sudah siap, sedang buat, atau nanti? Dengar finished, working atau later."
+      }
+    },
+    {
+      "id": "work-8",
+      "type": "say",
+      "text": "Could you check this, please? I'll send it to the client by Friday.",
+      "focus": [
+        "Could",
+        "please",
+        "client",
+        "Friday"
+      ],
+      "rule": {
+        "en": "Keep your voice soft on \"Could you … please?\" Say \"client\" with a clear L.",
+        "ja": "\"Could you … please?\" はやわらかい声で。\"client\" の L ははっきりと。",
+        "ja_en": "Use a soft voice for \"Could you … please?\" Say the L in \"client\" clearly.",
+        "ms": "Gunakan suara lembut pada \"Could you … please?\" Sebut \"client\" dengan L yang jelas."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Your manager asks about a task. Say what you have finished, what you are working on, and when you will finish. Then ask for one thing you need, politely.",
+      "ja": "上司が仕事についてたずねます。終わったこと、今やっていること、いつ終わるかを言いましょう。それから、必要なものを一つ丁寧に頼みます。",
+      "ja_en": "Your boss asks about the work. Say what is done, what you are doing now and when you will finish. Then politely ask for one thing you need.",
+      "ms": "Pengurus anda bertanya tentang satu tugasan. Sebut apa yang sudah siap, apa yang sedang anda buat dan bila akan siap. Kemudian minta satu perkara yang anda perlukan dengan sopan."
+    },
+    "phrases": [
+      "I've finished …",
+      "I'm working on …",
+      "I'll … by …",
+      "Could you …, please?"
+    ],
+    "models": [
+      "I've finished the slides. I'm working on the report now. I'll finish it by Thursday. Could you send me the sales figures, please?",
+      "I've sent the email to the client. I'm working on the price list. I'll finish it by Friday afternoon. Could you check it, please?"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "report_deadline"
+    },
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "standup_update"
+    },
+    {
+      "kind": "focus",
+      "pack": "softening",
+      "topic": "requests"
+    }
+  ]
+}

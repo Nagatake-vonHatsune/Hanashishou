@@ -1,0 +1,485 @@
+{
+  "id": "food",
+  "order": 6,
+  "icon": "🍜",
+  "title": {
+    "en": "Ordering food and drinks",
+    "ja": "食べ物と飲み物の注文",
+    "ja_en": "Ordering food and drinks",
+    "ms": "Memesan makanan dan minuman"
+  },
+  "summary": {
+    "en": "Order at a café or restaurant, say what you want and pay.",
+    "ja": "カフェやレストランで注文し、ほしいものを言って支払います。",
+    "ja_en": "You order at a café or restaurant, say what you want, and pay.",
+    "ms": "Membuat pesanan di kafe atau restoran, sebut apa yang anda mahu dan bayar."
+  },
+  "goal": {
+    "en": "You can order food and drinks politely, answer the staff's questions, and ask for the bill.",
+    "ja": "丁寧に食べ物や飲み物を注文し、店員の質問に答え、お会計を頼めます。",
+    "ja_en": "You can order food and drinks politely, answer the staff's questions, and ask for the bill.",
+    "ms": "Anda boleh memesan makanan dan minuman dengan sopan, menjawab soalan pekerja dan meminta bil."
+  },
+  "phrases": [
+    {
+      "text": "I'd like a coffee, please.",
+      "gloss": {
+        "en": "Polite ordering: I'd like = I would like.",
+        "ja": "コーヒーをお願いします。",
+        "ms": "Saya nak secawan kopi."
+      }
+    },
+    {
+      "text": "Can I have the chicken rice, please?",
+      "gloss": {
+        "en": "Another polite way to order.",
+        "ja": "チキンライスをいただけますか？",
+        "ms": "Boleh saya dapatkan nasi ayam?"
+      }
+    },
+    {
+      "text": "For here or takeaway?",
+      "gloss": {
+        "en": "The staff ask if you eat in the shop or take it with you.",
+        "ja": "店内で召し上がりますか、お持ち帰りですか？",
+        "ms": "Makan sini atau bungkus?"
+      }
+    },
+    {
+      "text": "Takeaway, please.",
+      "gloss": {
+        "en": "You take the food with you.",
+        "ja": "持ち帰りでお願いします。",
+        "ms": "Bungkus."
+      }
+    },
+    {
+      "text": "Less sweet, please.",
+      "gloss": {
+        "en": "In Malaysia, drinks are often sweet. Ask for less sugar.",
+        "ja": "甘さ控えめでお願いします。",
+        "ms": "Kurang manis."
+      }
+    },
+    {
+      "text": "No ice, please.",
+      "gloss": {
+        "en": "A drink without ice.",
+        "ja": "氷なしでお願いします。",
+        "ms": "Tak nak ais."
+      }
+    },
+    {
+      "text": "Not spicy, please.",
+      "gloss": {
+        "en": "Ask for food without chilli.",
+        "ja": "辛くしないでください。",
+        "ms": "Tak nak pedas."
+      }
+    },
+    {
+      "text": "I'm allergic to peanuts.",
+      "gloss": {
+        "en": "Say this clearly if a food is dangerous for you.",
+        "ja": "ピーナッツのアレルギーがあります。",
+        "ms": "Saya alah kepada kacang tanah."
+      }
+    },
+    {
+      "text": "Can I have the bill, please?",
+      "gloss": {
+        "en": "Ask to pay at the end of the meal.",
+        "ja": "お会計をお願いします。",
+        "ms": "Boleh saya dapatkan bil?"
+      }
+    },
+    {
+      "text": "It was delicious, thank you!",
+      "gloss": {
+        "en": "A kind thing to say when you leave.",
+        "ja": "とてもおいしかったです、ありがとう！",
+        "ms": "Sedap sangat, terima kasih!"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "I'd like ___, please.",
+      "examples": [
+        "I'd like a coffee, please.",
+        "I'd like an orange juice, please.",
+        "I'd like the fried noodles, please."
+      ],
+      "note": {
+        "en": "a/an + one thing (a coffee, an iced tea); the + one dish from the menu.",
+        "ja": "a/an + 一つのもの（a coffee、an iced tea）、the + メニューの料理。",
+        "ja_en": "a/an for one thing (a coffee, an iced tea); the for a dish from the menu.",
+        "ms": "a/an + satu benda (a coffee, an iced tea); the + satu hidangan daripada menu."
+      }
+    },
+    {
+      "frame": "Can I have ___, please?",
+      "examples": [
+        "Can I have some water, please?",
+        "Can I have the bill, please?"
+      ],
+      "note": {
+        "en": "\"Can I have …?\" is polite and common. Use \"some\" with water, rice and other things you do not count.",
+        "ja": "\"Can I have …?\" は丁寧でよく使います。water や rice など数えないものには \"some\" を使います。",
+        "ja_en": "\"Can I have …?\" is polite and common. For things you do not count, like water or rice, use \"some\".",
+        "ms": "\"Can I have …?\" sopan dan biasa digunakan. Gunakan \"some\" dengan water, rice dan benda lain yang tidak dibilang."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "Ordering at a busy mamak restaurant.",
+      "ja": "にぎやかなママックレストランで注文。",
+      "ja_en": "Ordering at a busy mamak restaurant.",
+      "ms": "Membuat pesanan di restoran mamak yang sibuk."
+    },
+    "lines": [
+      {
+        "speaker": "Waiter",
+        "text": "Hello, boss. What would you like?",
+        "gloss": {
+          "ja": "いらっしゃい。何にしますか？",
+          "ms": "Hello, boss. Nak makan apa?"
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "I'd like a roti canai and a teh tarik, please.",
+        "gloss": {
+          "ja": "ロティチャナイとテタレをお願いします。",
+          "ms": "Saya nak roti canai dan teh tarik."
+        }
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Teh tarik hot or iced?",
+        "gloss": {
+          "ja": "テタレはホット、それともアイス？",
+          "ms": "Teh tarik panas atau ais?"
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Hot, please. Less sweet.",
+        "gloss": {
+          "ja": "ホットで。甘さ控えめで。",
+          "ms": "Panas. Kurang manis."
+        }
+      },
+      {
+        "speaker": "Waiter",
+        "text": "For here or takeaway?",
+        "gloss": {
+          "ja": "店内ですか、持ち帰りですか？",
+          "ms": "Makan sini atau bungkus?"
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "For here, thank you.",
+        "gloss": {
+          "ja": "店内で、ありがとう。",
+          "ms": "Makan sini, terima kasih."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Excuse me, can I have the bill, please?",
+        "gloss": {
+          "ja": "すみません、お会計をお願いします。",
+          "ms": "Maaf, boleh saya dapatkan bil?"
+        }
+      },
+      {
+        "speaker": "Waiter",
+        "text": "Six ringgit fifty.",
+        "gloss": {
+          "ja": "6リンギット50セン。",
+          "ms": "Enam ringgit lima puluh."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "food-1",
+      "type": "choose",
+      "prompt": "I'd like ___ orange juice, please.",
+      "options": [
+        {
+          "text": "an",
+          "why": {
+            "en": "Right: \"orange\" starts with a vowel sound, so \"an\".",
+            "ja": "正解。\"orange\" は母音の音で始まるので \"an\"。",
+            "ja_en": "Correct. \"orange\" begins with a vowel sound, so \"an\".",
+            "ms": "Betul: \"orange\" bermula dengan bunyi vokal, jadi \"an\"."
+          }
+        },
+        {
+          "text": "a",
+          "why": {
+            "en": "Before a vowel sound, use \"an\": an orange juice.",
+            "ja": "母音の音の前は \"an\"：an orange juice。",
+            "ja_en": "Before a vowel sound use \"an\": an orange juice.",
+            "ms": "Sebelum bunyi vokal, gunakan \"an\": an orange juice."
+          }
+        },
+        {
+          "text": "the",
+          "why": {
+            "en": "\"the\" is for something already known. For a new order, say \"a\" or \"an\".",
+            "ja": "\"the\" はすでにわかっているものに使います。新しく注文するときは \"a\" か \"an\"。",
+            "ja_en": "\"the\" is for something known. For a new order it is \"a\" or \"an\".",
+            "ms": "\"the\" untuk benda yang sudah diketahui. Untuk pesanan baharu, sebut \"a\" atau \"an\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "One drink: a coffee, a tea, an orange juice, an iced latte.",
+        "ja": "飲み物一つ：a coffee、a tea、an orange juice、an iced latte。",
+        "ja_en": "One drink: a coffee, a tea, an orange juice, an iced latte.",
+        "ms": "Satu minuman: a coffee, a tea, an orange juice, an iced latte."
+      }
+    },
+    {
+      "id": "food-2",
+      "type": "choose",
+      "prompt": "___ the bill, please?",
+      "options": [
+        {
+          "text": "Can I have",
+          "why": {
+            "en": "Right: a polite way to ask for something.",
+            "ja": "正解。何かを頼む丁寧な言い方です。",
+            "ja_en": "Correct. A polite way to ask for something.",
+            "ms": "Betul: cara sopan untuk meminta sesuatu."
+          }
+        },
+        {
+          "text": "Give me",
+          "why": {
+            "en": "\"Give me the bill\" sounds like an order. Ask: \"Can I have …?\"",
+            "ja": "\"Give me the bill\" は命令のように聞こえます。\"Can I have …?\" と頼みましょう。",
+            "ja_en": "\"Give me the bill\" sounds like a command. Ask \"Can I have …?\"",
+            "ms": "\"Give me the bill\" kedengaran seperti arahan. Tanya: \"Can I have …?\""
+          }
+        },
+        {
+          "text": "I want",
+          "why": {
+            "en": "\"I want the bill\" is too direct for a restaurant.",
+            "ja": "\"I want the bill\" はレストランでは直接すぎます。",
+            "ja_en": "\"I want the bill\" is too direct in a restaurant.",
+            "ms": "\"I want the bill\" terlalu terus terang untuk restoran."
+          }
+        }
+      ],
+      "rule": {
+        "en": "In shops and restaurants: \"Can I have …?\" or \"I'd like …\". Avoid \"I want\" and \"Give me\".",
+        "ja": "お店やレストランでは \"Can I have …?\" か \"I'd like …\"。\"I want\" や \"Give me\" は避けましょう。",
+        "ja_en": "In shops and restaurants use \"Can I have …?\" or \"I'd like …\". Avoid \"I want\" and \"Give me\".",
+        "ms": "Di kedai dan restoran: \"Can I have …?\" atau \"I'd like …\". Elakkan \"I want\" dan \"Give me\"."
+      }
+    },
+    {
+      "id": "food-3",
+      "type": "choose",
+      "prompt": "For here or takeaway? — ___",
+      "options": [
+        {
+          "text": "Takeaway, please.",
+          "why": {
+            "en": "Right: you take the food with you.",
+            "ja": "正解。持ち帰りです。",
+            "ja_en": "Correct. You take it home.",
+            "ms": "Betul: anda bawa makanan pulang."
+          }
+        },
+        {
+          "text": "Yes, please.",
+          "why": {
+            "en": "It is a choice of two: answer \"For here\" or \"Takeaway\".",
+            "ja": "二つから選ぶ質問です。\"For here\" か \"Takeaway\" で答えます。",
+            "ja_en": "It is a choice between two. Answer \"For here\" or \"Takeaway\".",
+            "ms": "Ini pilihan dua: jawab \"For here\" atau \"Takeaway\"."
+          }
+        },
+        {
+          "text": "I'm here.",
+          "why": {
+            "en": "\"For here\" means you eat in the shop. \"I'm here\" means you have arrived.",
+            "ja": "\"For here\" は店内で食べること。\"I'm here\" は「着きました」の意味です。",
+            "ja_en": "\"For here\" means eating in the shop. \"I'm here\" means \"I have arrived\".",
+            "ms": "\"For here\" bermaksud makan di kedai. \"I'm here\" bermaksud anda sudah sampai."
+          }
+        }
+      ],
+      "rule": {
+        "en": "A question with \"or\" is answered with one of the choices, not \"yes\".",
+        "ja": "\"or\" の質問には、\"yes\" ではなく選択肢の一つで答えます。",
+        "ja_en": "A question with \"or\" is answered with one of the choices, not \"yes\".",
+        "ms": "Soalan dengan \"or\" dijawab dengan salah satu pilihan, bukan \"yes\"."
+      }
+    },
+    {
+      "id": "food-4",
+      "type": "choose",
+      "prompt": "Can I have some ___, please?",
+      "options": [
+        {
+          "text": "water",
+          "why": {
+            "en": "Right: \"water\" has no -s; use \"some water\".",
+            "ja": "正解。\"water\" に -s はつけず、\"some water\" と言います。",
+            "ja_en": "Correct. \"water\" has no -s; you say \"some water\".",
+            "ms": "Betul: \"water\" tiada -s; gunakan \"some water\"."
+          }
+        },
+        {
+          "text": "waters",
+          "why": {
+            "en": "We do not count water: \"some water\", not \"waters\".",
+            "ja": "water は数えません：\"waters\" ではなく \"some water\"。",
+            "ja_en": "We do not count water: not \"waters\" but \"some water\".",
+            "ms": "Kita tidak membilang air: \"some water\", bukan \"waters\"."
+          }
+        },
+        {
+          "text": "a water",
+          "why": {
+            "en": "Say \"some water\" or \"a glass of water\".",
+            "ja": "\"some water\" か \"a glass of water\" と言います。",
+            "ja_en": "Say \"some water\" or \"a glass of water\".",
+            "ms": "Sebut \"some water\" atau \"a glass of water\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Things we do not count (water, rice, sugar): some water, a glass of water.",
+        "ja": "数えないもの（water、rice、sugar）：some water、a glass of water。",
+        "ja_en": "Things we do not count (water, rice, sugar): some water, a glass of water.",
+        "ms": "Benda yang tidak dibilang (water, rice, sugar): some water, a glass of water."
+      }
+    },
+    {
+      "id": "food-5",
+      "type": "build",
+      "target": "I'd like a coffee, please.",
+      "rule": {
+        "en": "I'd like + a/an + thing + please.",
+        "ja": "I'd like + a/an + もの + please。",
+        "ja_en": "I'd like + a/an + thing + please.",
+        "ms": "I'd like + a/an + benda + please."
+      },
+      "distractors": [
+        "want"
+      ]
+    },
+    {
+      "id": "food-6",
+      "type": "build",
+      "target": "I'm allergic to peanuts.",
+      "rule": {
+        "en": "I'm allergic to + food. Say it clearly and early.",
+        "ja": "I'm allergic to + 食べ物。はっきり、早めに伝えましょう。",
+        "ja_en": "I'm allergic to + food. Say it clearly and early.",
+        "ms": "I'm allergic to + makanan. Sebut dengan jelas dan awal."
+      }
+    },
+    {
+      "id": "food-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "Hot, please.",
+          "why": {
+            "en": "hot = a warm drink.",
+            "ja": "hot は温かい飲み物です。",
+            "ja_en": "hot is a warm drink.",
+            "ms": "hot = minuman panas."
+          }
+        },
+        {
+          "text": "Iced, please.",
+          "why": {
+            "en": "iced = a cold drink with ice.",
+            "ja": "iced は氷入りの冷たい飲み物です。",
+            "ja_en": "iced is a cold drink with ice.",
+            "ms": "iced = minuman sejuk dengan ais."
+          }
+        },
+        {
+          "text": "No ice, please.",
+          "why": {
+            "en": "no ice = a drink without ice.",
+            "ja": "no ice は氷なしの飲み物です。",
+            "ja_en": "no ice is a drink without ice.",
+            "ms": "no ice = minuman tanpa ais."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Listen for hot, iced or no ice.",
+        "ja": "hot、iced、no ice を聞き分けましょう。",
+        "ja_en": "Listen for hot, iced, no ice.",
+        "ms": "Dengar hot, iced atau no ice."
+      }
+    },
+    {
+      "id": "food-8",
+      "type": "say",
+      "text": "I'd like a teh tarik, please. Less sweet, and no ice.",
+      "focus": [
+        "I'd",
+        "less",
+        "ice"
+      ],
+      "rule": {
+        "en": "I'd: a short \"d\" after \"I\". Less: the L touches behind your top teeth.",
+        "ja": "I'd は I のあとに短い「d」。less の L は舌先を上の歯の裏に。",
+        "ja_en": "I'd has a short \"d\" after I. For the L in less, put the tip of your tongue behind your top teeth.",
+        "ms": "I'd: bunyi \"d\" pendek selepas \"I\". Less: hujung lidah menyentuh belakang gigi atas."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "Order a drink and one dish at a café. Ask for it less sweet or not spicy, say if it is for here or takeaway, then ask for the bill.",
+      "ja": "カフェで飲み物と料理を一つずつ注文しましょう。甘さ控えめか辛くしないように頼み、店内か持ち帰りかを言って、お会計を頼みます。",
+      "ja_en": "At a café, order one drink and one dish. Ask for less sweet or not spicy, say for here or takeaway, then ask for the bill.",
+      "ms": "Pesan satu minuman dan satu hidangan di kafe. Minta kurang manis atau tidak pedas, sebut makan sini atau bungkus, kemudian minta bil."
+    },
+    "phrases": [
+      "I'd like …, please.",
+      "Less sweet, please.",
+      "For here, please.",
+      "Can I have the bill, please?"
+    ],
+    "models": [
+      "I'd like a mee goreng and an iced lemon tea, please. Not spicy, and less sweet. For here, please. … Can I have the bill, please?",
+      "Can I have a chicken rice and a hot coffee, please? No sugar. Takeaway, please. Can I pay by card?"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "mamak_order"
+    },
+    {
+      "kind": "episode",
+      "pack": "office",
+      "episode": "team_dinner"
+    },
+    {
+      "kind": "focus",
+      "pack": "countables",
+      "topic": "unc"
+    }
+  ]
+}

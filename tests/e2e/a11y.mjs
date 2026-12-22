@@ -47,6 +47,8 @@ const SCREENS = [
   ['exam', '#/exam'],
   ['exam-reading', '#/exam/7?mode=practice'],
   ['exam-timed', '#/exam/6?mode=timed'],
+  ['primer', '#/primer'],
+  ['primer-chapter', '#/primer/hello'],
   ['settings', '#/settings'],
   ['voice', '#/voice'],
 ];

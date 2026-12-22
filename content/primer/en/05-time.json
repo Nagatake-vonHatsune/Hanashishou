@@ -1,0 +1,469 @@
+{
+  "id": "time",
+  "order": 5,
+  "icon": "🕒",
+  "title": {
+    "en": "Time and days",
+    "ja": "時間と曜日",
+    "ja_en": "Time and days of the week",
+    "ms": "Masa dan hari"
+  },
+  "summary": {
+    "en": "Ask and tell the time, and make a time with someone.",
+    "ja": "時間をたずね、答え、人と時間を決めます。",
+    "ja_en": "You ask and tell the time, and fix a time with someone.",
+    "ms": "Bertanya dan memberitahu masa, serta menetapkan masa dengan seseorang."
+  },
+  "goal": {
+    "en": "You can say the time and a day, and agree a time with someone.",
+    "ja": "時刻と曜日が言え、人と時間を決められます。",
+    "ja_en": "You can say the time and day and decide a time with someone.",
+    "ms": "Anda boleh menyebut masa dan hari, serta bersetuju tentang masa dengan seseorang."
+  },
+  "phrases": [
+    {
+      "text": "What time is it?",
+      "gloss": {
+        "en": "Ask the time now.",
+        "ja": "今何時ですか？",
+        "ms": "Pukul berapa sekarang?"
+      }
+    },
+    {
+      "text": "It's three o'clock.",
+      "gloss": {
+        "en": "Exactly on the hour.",
+        "ja": "3時です。",
+        "ms": "Sekarang pukul tiga."
+      }
+    },
+    {
+      "text": "It's half past three.",
+      "gloss": {
+        "en": "3:30. You can also say \"three thirty\".",
+        "ja": "3時半です。",
+        "ms": "Sekarang pukul tiga setengah."
+      }
+    },
+    {
+      "text": "It's a quarter past nine.",
+      "gloss": {
+        "en": "9:15. A quarter = 15 minutes.",
+        "ja": "9時15分です。",
+        "ms": "Sekarang pukul sembilan suku."
+      }
+    },
+    {
+      "text": "at 10 a.m.",
+      "gloss": {
+        "en": "a.m. = morning (before 12 noon), p.m. = after 12 noon.",
+        "ja": "午前10時に",
+        "ms": "pada pukul 10 pagi"
+      }
+    },
+    {
+      "text": "on Monday",
+      "gloss": {
+        "en": "Days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+        "ja": "月曜日に",
+        "ms": "pada hari Isnin"
+      }
+    },
+    {
+      "text": "this Friday / next Friday",
+      "gloss": {
+        "en": "this Friday = the Friday of this week; next Friday = the Friday of next week.",
+        "ja": "今週の金曜日／来週の金曜日",
+        "ms": "Jumaat ini / Jumaat depan"
+      }
+    },
+    {
+      "text": "What time is the meeting?",
+      "gloss": {
+        "en": "Ask when something starts.",
+        "ja": "会議は何時ですか？",
+        "ms": "Mesyuarat pukul berapa?"
+      }
+    },
+    {
+      "text": "Are you free on Tuesday?",
+      "gloss": {
+        "en": "Ask if someone has time.",
+        "ja": "火曜日は空いていますか？",
+        "ms": "Anda lapang pada hari Selasa?"
+      }
+    },
+    {
+      "text": "Sorry, I'm busy. How about Wednesday?",
+      "gloss": {
+        "en": "Say no and give another day.",
+        "ja": "すみません、忙しいです。水曜日はどうですか？",
+        "ms": "Maaf, saya sibuk. Bagaimana dengan hari Rabu?"
+      }
+    },
+    {
+      "text": "I'm running late.",
+      "gloss": {
+        "en": "You will arrive a little late.",
+        "ja": "少し遅れています。",
+        "ms": "Saya agak lewat."
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "Let's meet ___.",
+      "examples": [
+        "Let's meet at 3 p.m.",
+        "Let's meet on Friday.",
+        "Let's meet in the morning."
+      ],
+      "note": {
+        "en": "at + a clock time, on + a day, in + the morning, afternoon or evening.",
+        "ja": "時刻には at、曜日には on、朝・午後・夕方には in を使います。",
+        "ja_en": "at for clock times, on for days, in for morning, afternoon or evening.",
+        "ms": "at + masa jam, on + hari, in + the morning, afternoon atau evening."
+      }
+    },
+    {
+      "frame": "How about ___?",
+      "examples": [
+        "How about Wednesday?",
+        "How about 4 p.m.?",
+        "How about tomorrow?"
+      ],
+      "note": {
+        "en": "Suggest another time. No \"on\" or \"at\" before \"tomorrow\" or \"next week\".",
+        "ja": "別の時間を提案します。\"tomorrow\" や \"next week\" の前には \"on\" や \"at\" をつけません。",
+        "ja_en": "You suggest another time. No \"on\" or \"at\" before \"tomorrow\" or \"next week\".",
+        "ms": "Cadangkan masa lain. Tiada \"on\" atau \"at\" sebelum \"tomorrow\" atau \"next week\"."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "A colleague wants to have a short meeting with you.",
+      "ja": "同僚が短い打ち合わせをしたいと言っています。",
+      "ja_en": "A colleague wants to have a short meeting with you.",
+      "ms": "Seorang rakan sekerja mahu mengadakan mesyuarat ringkas dengan anda."
+    },
+    "lines": [
+      {
+        "speaker": "Daniel",
+        "text": "Hi Ken. Are you free on Tuesday?",
+        "gloss": {
+          "ja": "やあ、ケン。火曜日は空いてる？",
+          "ms": "Hai Ken. Anda lapang pada hari Selasa?"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "Sorry, I'm busy on Tuesday. How about Wednesday?",
+        "gloss": {
+          "ja": "すみません、火曜日は忙しいです。水曜日はどうですか？",
+          "ms": "Maaf, saya sibuk pada hari Selasa. Bagaimana dengan hari Rabu?"
+        }
+      },
+      {
+        "speaker": "Daniel",
+        "text": "Wednesday is fine. What time?",
+        "gloss": {
+          "ja": "水曜日でいいよ。何時？",
+          "ms": "Hari Rabu boleh. Pukul berapa?"
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "At ten in the morning?",
+        "gloss": {
+          "ja": "朝の10時はどうですか？",
+          "ms": "Pukul sepuluh pagi?"
+        }
+      },
+      {
+        "speaker": "Daniel",
+        "text": "Perfect. Ten a.m. on Wednesday, in Room B.",
+        "gloss": {
+          "ja": "ばっちり。水曜日の午前10時、B会議室で。",
+          "ms": "Bagus. Pukul 10 pagi hari Rabu, di Bilik B."
+        }
+      },
+      {
+        "speaker": "Ken",
+        "text": "Great. See you on Wednesday!",
+        "gloss": {
+          "ja": "よかった。じゃあ水曜日に！",
+          "ms": "Baik. Jumpa hari Rabu!"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "time-1",
+      "type": "choose",
+      "prompt": "The meeting is ___ Monday.",
+      "options": [
+        {
+          "text": "on",
+          "why": {
+            "en": "Right: on + a day.",
+            "ja": "正解。曜日には on。",
+            "ja_en": "Correct. on for days.",
+            "ms": "Betul: on + hari."
+          }
+        },
+        {
+          "text": "at",
+          "why": {
+            "en": "\"at\" is for a clock time: at 3 p.m.",
+            "ja": "\"at\" は時刻に使います：at 3 p.m.。",
+            "ja_en": "\"at\" is for clock times: at 3 p.m.",
+            "ms": "\"at\" untuk masa jam: at 3 p.m."
+          }
+        },
+        {
+          "text": "in",
+          "why": {
+            "en": "\"in\" is for months and parts of the day: in May, in the morning.",
+            "ja": "\"in\" は月や一日の時間帯に使います：in May、in the morning。",
+            "ja_en": "\"in\" is for months and parts of the day: in May, in the morning.",
+            "ms": "\"in\" untuk bulan dan bahagian hari: in May, in the morning."
+          }
+        }
+      ],
+      "rule": {
+        "en": "at 3 p.m. — on Monday — in the morning, in May.",
+        "ja": "at 3 p.m.／on Monday／in the morning、in May。",
+        "ja_en": "at 3 p.m. / on Monday / in the morning, in May.",
+        "ms": "at 3 p.m. — on Monday — in the morning, in May."
+      }
+    },
+    {
+      "id": "time-2",
+      "type": "choose",
+      "prompt": "Let's meet ___ 4 p.m.",
+      "options": [
+        {
+          "text": "at",
+          "why": {
+            "en": "Right: at + a clock time.",
+            "ja": "正解。時刻には at。",
+            "ja_en": "Correct. at for clock times.",
+            "ms": "Betul: at + masa jam."
+          }
+        },
+        {
+          "text": "on",
+          "why": {
+            "en": "\"on\" is for days and dates.",
+            "ja": "\"on\" は曜日や日付に使います。",
+            "ja_en": "\"on\" is for days and dates.",
+            "ms": "\"on\" untuk hari dan tarikh."
+          }
+        },
+        {
+          "text": "in",
+          "why": {
+            "en": "\"in\" is not used before a clock time.",
+            "ja": "時刻の前に \"in\" は使いません。",
+            "ja_en": "\"in\" is not used before a clock time.",
+            "ms": "\"in\" tidak digunakan sebelum masa jam."
+          }
+        }
+      ],
+      "rule": {
+        "en": "at + clock time: at 9, at noon, at 4 p.m.",
+        "ja": "時刻には at：at 9、at noon、at 4 p.m.。",
+        "ja_en": "at for clock times: at 9, at noon, at 4 p.m.",
+        "ms": "at + masa jam: at 9, at noon, at 4 p.m."
+      }
+    },
+    {
+      "id": "time-3",
+      "type": "choose",
+      "prompt": "(3:30) It's ___ three.",
+      "options": [
+        {
+          "text": "half past",
+          "why": {
+            "en": "Right: 3:30 = half past three.",
+            "ja": "正解。3:30 は half past three です。",
+            "ja_en": "Correct. 3:30 is half past three.",
+            "ms": "Betul: 3:30 = half past three."
+          }
+        },
+        {
+          "text": "quarter past",
+          "why": {
+            "en": "A quarter past three = 3:15.",
+            "ja": "a quarter past three は 3:15 です。",
+            "ja_en": "A quarter past three is 3:15.",
+            "ms": "A quarter past three = 3:15."
+          }
+        },
+        {
+          "text": "half to",
+          "why": {
+            "en": "We say \"half past\", not \"half to\".",
+            "ja": "\"half to\" とは言わず、\"half past\" と言います。",
+            "ja_en": "We do not say \"half to\"; we say \"half past\".",
+            "ms": "Kita sebut \"half past\", bukan \"half to\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "past = after the hour: a quarter past (15), half past (30). Or just say the numbers: three thirty.",
+        "ja": "past は「〜時過ぎ」：a quarter past（15分）、half past（30分）。数字だけで three thirty と言ってもOKです。",
+        "ja_en": "past means after the hour: a quarter past (15 minutes), half past (30 minutes). You can also just say the numbers: three thirty.",
+        "ms": "past = selepas jam: a quarter past (15), half past (30). Atau sebut nombornya sahaja: three thirty."
+      }
+    },
+    {
+      "id": "time-4",
+      "type": "choose",
+      "prompt": "See you ___.",
+      "options": [
+        {
+          "text": "tomorrow",
+          "why": {
+            "en": "Right: no preposition before \"tomorrow\".",
+            "ja": "正解。\"tomorrow\" の前に前置詞はつけません。",
+            "ja_en": "Correct. No preposition before \"tomorrow\".",
+            "ms": "Betul: tiada kata depan sebelum \"tomorrow\"."
+          }
+        },
+        {
+          "text": "on tomorrow",
+          "why": {
+            "en": "Do not use \"on\" before \"tomorrow\".",
+            "ja": "\"tomorrow\" の前に \"on\" はつけません。",
+            "ja_en": "Do not put \"on\" before \"tomorrow\".",
+            "ms": "Jangan gunakan \"on\" sebelum \"tomorrow\"."
+          }
+        },
+        {
+          "text": "at tomorrow",
+          "why": {
+            "en": "Do not use \"at\" before \"tomorrow\".",
+            "ja": "\"tomorrow\" の前に \"at\" はつけません。",
+            "ja_en": "Do not put \"at\" before \"tomorrow\".",
+            "ms": "Jangan gunakan \"at\" sebelum \"tomorrow\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "No at, on or in before tomorrow, today, tonight, this week or next week.",
+        "ja": "tomorrow、today、tonight、this week、next week の前には at・on・in をつけません。",
+        "ja_en": "No at, on, in before tomorrow, today, tonight, this week, next week.",
+        "ms": "Tiada at, on atau in sebelum tomorrow, today, tonight, this week atau next week."
+      }
+    },
+    {
+      "id": "time-5",
+      "type": "listen",
+      "options": [
+        {
+          "text": "Tuesday",
+          "why": {
+            "en": "Tuesday: starts with a \"t\" sound, TUES-day.",
+            "ja": "Tuesday：「t」の音で始まります、TUES-day。",
+            "ja_en": "Tuesday begins with a \"t\" sound, TUES-day.",
+            "ms": "Tuesday: bermula dengan bunyi \"t\", TUES-day."
+          }
+        },
+        {
+          "text": "Thursday",
+          "why": {
+            "en": "Thursday: starts with \"th\" (tongue between your teeth), THURS-day.",
+            "ja": "Thursday：「th」で始まります（舌を歯の間に）、THURS-day。",
+            "ja_en": "Thursday begins with \"th\" (tongue between the teeth), THURS-day.",
+            "ms": "Thursday: bermula dengan \"th\" (lidah di antara gigi), THURS-day."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Tuesday and Thursday sound close. Listen to the first sound: \"t\" or \"th\"?",
+        "ja": "Tuesday と Thursday は似ています。最初の音を聞きましょう：「t」ですか、「th」ですか？",
+        "ja_en": "Tuesday and Thursday sound similar. Listen to the first sound: \"t\" or \"th\"?",
+        "ms": "Tuesday dan Thursday hampir sama bunyinya. Dengar bunyi pertama: \"t\" atau \"th\"?"
+      },
+      "frame": "Let's meet on ___."
+    },
+    {
+      "id": "time-6",
+      "type": "build",
+      "target": "Are you free on Friday?",
+      "rule": {
+        "en": "Are you free + on + day? Ask if someone has time.",
+        "ja": "Are you free + on + 曜日？ 時間があるか聞きます。",
+        "ja_en": "Are you free + on + day? You ask if someone has time.",
+        "ms": "Are you free + on + hari? Tanya jika seseorang lapang."
+      },
+      "distractors": [
+        "at"
+      ]
+    },
+    {
+      "id": "time-7",
+      "type": "build",
+      "target": "Let's meet at ten in the morning.",
+      "rule": {
+        "en": "Let's meet + at + time + in the morning.",
+        "ja": "Let's meet + at + 時刻 + in the morning。",
+        "ja_en": "Let's meet + at + time + in the morning.",
+        "ms": "Let's meet + at + masa + in the morning."
+      }
+    },
+    {
+      "id": "time-8",
+      "type": "say",
+      "text": "Sorry, I'm busy on Thursday. How about Friday?",
+      "focus": [
+        "Thursday",
+        "Friday"
+      ],
+      "rule": {
+        "en": "Thursday: put your tongue between your teeth for \"th\". Smile when you say \"How about Friday?\"",
+        "ja": "Thursday の「th」は舌を歯の間に。\"How about Friday?\" は笑顔で。",
+        "ja_en": "For \"th\" in Thursday put your tongue between your teeth. Say \"How about Friday?\" with a smile.",
+        "ms": "Thursday: letakkan lidah di antara gigi untuk \"th\". Senyum semasa menyebut \"How about Friday?\""
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "A friend asks you to meet on Saturday at 2 p.m. You are busy then. Say sorry, suggest another day and time, and agree.",
+      "ja": "友だちが土曜日の午後2時に会おうと言います。その時間は忙しいです。謝って、別の日と時間を提案し、決めましょう。",
+      "ja_en": "A friend says let's meet on Saturday at 2 p.m. You are busy then. Apologise, suggest another day and time, and decide.",
+      "ms": "Seorang kawan mengajak berjumpa pada hari Sabtu pukul 2 petang. Anda sibuk pada masa itu. Minta maaf, cadangkan hari dan masa lain, kemudian bersetuju."
+    },
+    "phrases": [
+      "Sorry, I'm busy.",
+      "How about …?",
+      "at … / on …",
+      "See you on …!"
+    ],
+    "models": [
+      "Sorry, I'm busy on Saturday. How about Sunday at three? … Great. See you on Sunday!",
+      "Saturday at two? Sorry, I'm busy then. Are you free on Sunday morning? How about ten o'clock? … OK, see you on Sunday!"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "health",
+      "episode": "dentist_booking"
+    },
+    {
+      "kind": "episode",
+      "pack": "social",
+      "episode": "weekend_plans"
+    },
+    {
+      "kind": "focus",
+      "pack": "in-on-at",
+      "topic": "time"
+    }
+  ]
+}
