@@ -1,9 +1,11 @@
-// Feedback sheet: pick a type, optionally a line, write a message; copy or share the generated text.
+// Feedback sheet (⚑): the screen is captured when it opens; pick who you are, a type, optionally a line, add a note, Send.
+// Send goes to the teacher's sheet (sheet.ts); copy or share the same text is still there under «Or copy the text».
 
 import { useMemo, useRef, useState } from 'preact/hooks';
 import { t } from '../i18n';
 import { currentTarget, getProfile } from '../store';
-import { buildFeedback, FEEDBACK_TYPES, type FeedbackContext, type FeedbackLine, type FeedbackType } from '.';
+import { buildFeedback, buildReport, FEEDBACK_TYPES, type FeedbackContext, type FeedbackLine, type FeedbackType } from '.';
+import { lastWho, rememberWho, screenText, sendReport, typedText, type Who } from './sheet';
 
 export function feedbackContext(extra: Partial<FeedbackContext> & { screen: string }): FeedbackContext {
   const p = getProfile();
@@ -17,7 +19,20 @@ export function feedbackContext(extra: Partial<FeedbackContext> & { screen: stri
   };
 }
 
-export function FeedbackSheet({ context, lines = [], onClose }: { context: FeedbackContext; lines?: FeedbackLine[]; onClose: () => void }) {
+export interface Snapshot {
+  screen: string;
+  typed: string;
+}
+
+/** What is on screen right now (call before the sheet opens, so the sheet itself is not in it). */
+export function takeSnapshot(): Snapshot {
+  return { screen: screenText(), typed: typedText() };
+}
+
+export function FeedbackSheet({ context, lines = [], snapshot, onClose }: { context: FeedbackContext; lines?: FeedbackLine[]; snapshot?: Snapshot; onClose: () => void }) {
+  const [snap] = useState<Snapshot>(() => snapshot ?? takeSnapshot());
+  const [who, setWho] = useState<Who>(() => lastWho() ?? 'Student');
+  const [sent, setSent] = useState<'sending' | 'sent' | 'queued' | 'saved' | null>(null);
   const [type, setType] = useState<FeedbackType>(lines.length ? 'wording' : 'idea');
   const [lineIdx, setLineIdx] = useState(lines.length ? lines.length - 1 : -1);
   const [message, setMessage] = useState('');
@@ -35,6 +50,11 @@ export function FeedbackSheet({ context, lines = [], onClose }: { context: Feedb
       setStatus(document.execCommand?.('copy') ? 'copied' : 'failed');
     }
   };
+  const send = async () => {
+    setSent('sending');
+    rememberWho(who);
+    setSent(await sendReport(buildReport(context, type, message, lines[lineIdx], who, snap)));
+  };
   const share = async () => {
     try {
       await navigator.share({ title: 'Hanashishou feedback', text });
@@ -51,6 +71,13 @@ export function FeedbackSheet({ context, lines = [], onClose }: { context: Feedb
           <button type="button" class="icon-btn" aria-label={t('common.close')} onClick={onClose}>✕</button>
         </div>
         <p class="muted small">{t('fb.intro')}</p>
+        <div class="chips" role="radiogroup" aria-label={t('fb.who')}>
+          {(['Student', 'Teacher'] as const).map((w) => (
+            <button key={w} type="button" role="radio" class={`chip${who === w ? ' on' : ''}`} aria-checked={who === w} onClick={() => setWho(w)} data-testid={`feedback-who-${w.toLowerCase()}`}>
+              {t(`fb.who.${w.toLowerCase()}`)}
+            </button>
+          ))}
+        </div>
         <div class="chips" role="group" aria-label={t('fb.type')}>
           {FEEDBACK_TYPES.map((k) => (
             <button key={k} type="button" class={`chip${type === k ? ' on' : ''}`} aria-pressed={type === k} onClick={() => setType(k)}>
@@ -73,15 +100,22 @@ export function FeedbackSheet({ context, lines = [], onClose }: { context: Feedb
           <span class="small">{t('fb.message')}</span>
           <textarea rows={3} value={message} placeholder={t('fb.message.ph')} onInput={(e) => setMessage((e.target as HTMLTextAreaElement).value)} data-testid="feedback-message" />
         </label>
-        <label class="field">
-          <span class="small">{t('fb.preview')}</span>
-          <textarea ref={area} class="feedback-preview" rows={6} readOnly value={text} data-testid="feedback-text" />
-        </label>
         <div class="row wrap">
-          <button type="button" class="btn primary" onClick={() => void copy()} data-testid="feedback-copy">📋 {t('fb.copy')}</button>
-          {canShare && <button type="button" class="btn" onClick={() => void share()}>📤 {t('fb.share')}</button>}
+          <button type="button" class="btn primary" disabled={sent === 'sending' || sent === 'sent'} onClick={() => void send()} data-testid="feedback-send">⚑ {t('fb.send')}</button>
         </div>
-        {status && <p class={`small ${status === 'copied' ? 'good-text' : 'bad-text'}`} role="status">{t(status === 'copied' ? 'fb.copied' : 'fb.copyFail')}</p>}
+        {sent && sent !== 'sending' && <p class="small good-text" role="status" data-testid="feedback-sent">{t(`fb.sent.${sent}`)}</p>}
+        <details class="more-options" data-testid="feedback-copy-box">
+          <summary>{t('fb.orCopy')}</summary>
+          <label class="field">
+            <span class="small">{t('fb.preview')}</span>
+            <textarea ref={area} class="feedback-preview" rows={6} readOnly value={text} data-testid="feedback-text" />
+          </label>
+          <div class="row wrap">
+            <button type="button" class="btn" onClick={() => void copy()} data-testid="feedback-copy">📋 {t('fb.copy')}</button>
+            {canShare && <button type="button" class="btn" onClick={() => void share()}>📤 {t('fb.share')}</button>}
+          </div>
+          {status && <p class={`small ${status === 'copied' ? 'good-text' : 'bad-text'}`} role="status">{t(status === 'copied' ? 'fb.copied' : 'fb.copyFail')}</p>}
+        </details>
       </div>
     </div>
   );

@@ -70,3 +70,26 @@ export function buildFeedback(ctx: FeedbackContext, type: FeedbackType, message:
   );
   return out.join('\n');
 }
+
+/** The ⚑ report for the teacher's sheet (src/feedback/sheet.ts): the same facts as the text above, one per column. */
+export function buildReport(
+  ctx: FeedbackContext,
+  type: FeedbackType,
+  message: string,
+  line: FeedbackLine | undefined,
+  who: 'Teacher' | 'Student',
+  snap: { screen: string; typed: string },
+): Record<'who' | 'app' | 'where' | 'screen' | 'typed' | 'note', string> {
+  const where = ctx.packId ? `${ctx.packId} / ${ctx.episodeId ?? '-'} / ${ctx.sceneId ?? '-'}` : `${ctx.screen}${ctx.resultId ? ` (${ctx.resultId})` : ''}`;
+  const lineText = line
+    ? `${line.kind === 'choice' ? 'Choice' : line.kind === 'question' ? 'Question' : line.speaker ? `Line (${line.speaker})` : 'Line'}: "${line.text}"${line.ladder ? ` [ladder ${line.ladder}, level ${line.lvl ?? '?'}]` : ''}\n`
+    : '';
+  return {
+    who,
+    app: `Hanashishou v${ctx.version}`,
+    where: `${refCode(ctx, line)} · ${where} · learning ${ctx.target} · interface ${ctx.uiLang} · explanations ${ctx.supportLang} · band ${ctx.band}`,
+    screen: lineText + snap.screen,
+    typed: snap.typed,
+    note: `[${TYPE_LABEL[type]}] ${message.trim() || '(no note)'}`,
+  };
+}
