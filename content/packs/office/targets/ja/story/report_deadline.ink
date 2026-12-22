@@ -20,7 +20,7 @@ VAR rel_priya = 0
 * {band >= 3} [木曜日の会議の前に、資料を送っていただけないでしょうか。事前に目を通しておきたいので。 #tone: warm #lvl: 3 #ladder: ask_file #speak #vocab: 目を通す]
   ~ rel_priya += 1
   佐々木：はい。第3四半期の売上データですよね？ #explain: ja_yone
-* {band == 4} [お忙しいところ恐れ入りますが、木曜日までに資料をお送りいただけますでしょうか。会議の前に気になる点を確認しておきたいと思いまして。 #tone: warm #lvl: 4 #ladder: ask_file #speak]
+* {band == 4} [月末ですもんね、お疲れさまです。今日じゃなくて大丈夫なので、木曜までに資料をもらえると助かります。 #tone: warm #lvl: 4 #ladder: ask_file #speak]
   ~ rel_priya += 1
   佐々木：はい、それがいいですね。第3四半期の売上データですよね？ #explain: ja_yone
 * [今すぐ資料が必要です。 #tone: blunt #lvl: 1]

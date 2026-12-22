@@ -10,7 +10,7 @@ Receptionist: Good morning. Is this your first visit?
 * {band <= 2} [Yes. My first visit. #tone: neutral #lvl: 1 #ladder: say_first_visit #speak #vocab: first visit]
 * {band <= 3} [Yes, it's my first visit. Do I need to fill in a form? #tone: warm #lvl: 2 #ladder: say_first_visit #speak #vocab: fill in]
 * {band >= 3} [Yes, it's my first visit here. Is there a form I need to fill in? #tone: warm #lvl: 3 #ladder: say_first_visit #speak #vocab: fill in]
-* {band == 4} [Yes, this is my first visit; is there a registration form I should fill in first? #tone: warm #lvl: 4 #ladder: say_first_visit #speak #vocab: fill in]
+* {band == 4} [Yes, first time here. What do you need from me? #tone: warm #lvl: 4 #ladder: say_first_visit #speak]
 * [Yes. Doctor. #tone: blunt #lvl: 1]
   ~ rel_clinic -= 1
   Receptionist: Yes, you'll see the doctor. But first I need your details. #explain: register_first
@@ -35,7 +35,7 @@ Receptionist: Good morning. Is this your first visit?
   -> numbered
 + {band >= 2} [Sure, here's my passport. I don't have an IC. Is that OK? #tone: warm #lvl: 3 #ladder: hand_id #speak #vocab: passport]
   -> numbered
-+ {band >= 3} [Of course, here's my passport. I don't have an IC, as I'm not Malaysian; I hope that's all right? #tone: warm #lvl: 4 #ladder: hand_id #speak #vocab: passport]
++ {band >= 3} [Here's my passport. I don't have an IC, I'm afraid. #tone: warm #lvl: 4 #ladder: hand_id #speak #vocab: passport]
   -> numbered
 
 = numbered

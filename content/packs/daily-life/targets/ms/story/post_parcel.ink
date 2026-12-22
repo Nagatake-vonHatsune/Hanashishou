@@ -15,7 +15,7 @@ Kerani: Seterusnya! Nak pos bungkusan? Ke mana? #vocab: bungkusan
   ~ rel_post += 1
 * {band >= 3} [Hai, saya nak hantar ini ke Jepun. Isinya makanan ringan dan buku. #tone: warm #lvl: 3 #ladder: send_parcel #speak #vocab: isi]
   ~ rel_post += 1
-* {band == 4} [Hai, saya ingin menghantar bungkusan ini ke Osaka, Jepun. Isinya hanya makanan ringan dan beberapa buah buku, tiada barang yang mudah pecah. #tone: warm #lvl: 4 #ladder: send_parcel #speak #vocab: mudah pecah]
+* {band == 4} [Ke Osaka, Jepun. Makanan ringan dengan buku saja, tak ada barang pecah. #tone: warm #lvl: 4 #ladder: send_parcel #speak #vocab: mudah pecah]
   ~ rel_post += 1
 * [Jepun. Cepat. #tone: blunt #lvl: 1]
   ~ rel_post -= 1
@@ -43,7 +43,7 @@ Kerani: Pos udara atau pos laut? Pos udara kira-kira seminggu, RM98. Pos laut ki
   -> form
 + {band >= 2} [Saya pilih pos udara. Makanan ringan itu mungkin tamat tempoh kalau ambil masa dua bulan. #tone: warm #lvl: 3 #ladder: choose_speed #speak #vocab: tamat tempoh]
   -> form
-+ {band >= 3} [Pos udara, ya. Dua bulan agak lama; sesetengah makanan ringan itu akan tamat tempoh pada masa itu. #tone: warm #lvl: 4 #ladder: choose_speed #speak #vocab: tamat tempoh]
++ {band >= 3} [Udaralah. Dua bulan nanti, keropok pun dah masuk angin. #tone: warm #lvl: 4 #ladder: choose_speed #speak]
   -> form
 
 = form
@@ -59,7 +59,7 @@ Kerani: Pos Malaysia, selamat pagi. Boleh saya bantu?
 * {band <= 2} [Bungkusan saya belum sampai. #tone: neutral #lvl: 1 #ladder: follow_up #speak]
 * {band <= 3} [Helo, saya hantar bungkusan ke Jepun, tapi belum sampai lagi. #tone: warm #lvl: 2 #ladder: follow_up #speak]
 * {band >= 3} [Hai, saya menghantar bungkusan ke Jepun melalui pos udara sepuluh hari lalu, tetapi masih belum sampai. Boleh tolong semak di mana bungkusan itu? #tone: warm #lvl: 3 #ladder: follow_up #speak]
-* {band == 4} [Hai, saya ingin membuat susulan tentang bungkusan yang saya hantar ke Jepun melalui pos udara sepuluh hari lalu. Bungkusan itu masih belum sampai. Bolehkah tolong semak statusnya? #tone: warm #lvl: 4 #ladder: follow_up #speak #vocab: status]
+* {band == 4} [Selamat pagi. Bungkusan saya ke Jepun, pos udara, dah sepuluh hari tak sampai-sampai. Boleh semak statusnya? Nombor penjejakan ada dengan saya. #tone: warm #lvl: 4 #ladder: follow_up #speak #vocab: status]
 -
 -> tracking_check
 

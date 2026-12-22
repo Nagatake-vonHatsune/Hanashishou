@@ -10,7 +10,7 @@ VAR rel_cook = 0
 * {band <= 2} [ねぎを三本ください。いくらですか。 #tone: neutral #lvl: 1 #ladder: buy_veg #speak]
 * {band <= 3} [ねぎを三本ください。おいくらですか。 #tone: warm #lvl: 2 #ladder: buy_veg #speak]
 * {band >= 3} [こんにちは。ねぎを三本お願いします。できれば太いのを。おいくらですか。 #tone: warm #lvl: 3 #ladder: buy_veg #speak]
-* {band == 4} [こんにちは。鍋に使うので、ねぎを三本いただけますか。立派なのがあればそれで。おいくらになりますか。 #tone: warm #lvl: 4 #ladder: buy_veg #speak]
+* {band == 4} [こんにちは！ねぎ三本、太いところをお願いします。今日は鍋なんです。 #tone: warm #lvl: 4 #ladder: buy_veg #speak]
 * [ねぎ。 #tone: blunt #lvl: 1]
   八百屋：何本？ #explain: one_word_answers
 -
@@ -34,7 +34,7 @@ VAR rel_cook = 0
   -> paid
 + {band >= 2} [ちょうどよかった。しいたけも一パックお願いします。それで全部です。 #tone: warm #lvl: 3 #ladder: add_item #speak]
   -> paid
-+ {band >= 3} [ちょうどリストに入っていました。しいたけも一パックいただけますか。以上でお願いします。 #tone: warm #lvl: 4 #ladder: add_item #speak #vocab: 以上]
++ {band >= 3} [あ、そうだ、しいたけ！忘れるところでした。一パックください。それで全部です。 #tone: warm #lvl: 4 #ladder: add_item #speak #vocab: 以上]
   -> paid
 
 = paid

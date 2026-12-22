@@ -10,7 +10,7 @@ VAR rel_ong = 0
 * {band <= 2} [すみません、その汚れは前からありました。 #tone: warm #lvl: 1 #ladder: dispute_marks #speak]
 * {band <= 3} [すみません、岡田さん、その汚れは入居したときからあったんですが。 #tone: warm #lvl: 2 #ladder: dispute_marks #speak #vocab: 入居]
 * {band >= 3} [おっしゃることはわかるんですが、その汚れは入居したときにはもうあったと思うんです。 #tone: warm #lvl: 3 #ladder: dispute_marks #speak]
-* {band == 4} [そうお考えになるのもわかりますが、実はその汚れは入居時からございまして。お見せできるものがあると思います。 #tone: warm #lvl: 4 #ladder: dispute_marks #speak]
+* {band == 4} [そう思われるのもわかります。でも、入居したときからあったんです。写真、お見せしましょうか。 #tone: warm #lvl: 4 #ladder: dispute_marks #speak]
 * [それはおかしいです！ #tone: blunt #lvl: 1]
   ~ rel_ong -= 1
   岡田：おかしい？うちの壁ですよ。 #explain: deposit_deductions
@@ -34,7 +34,7 @@ VAR rel_ong = 0
   -> agreed
 + {band >= 2} [入居日に撮った写真があるんです。こちらです。同じ汚れがあって、日付も入っています。 #tone: warm #lvl: 3 #ladder: show_photos #speak]
   -> agreed
-+ {band >= 3} [実は入居日に写真を撮っておりまして。こちらをご覧ください。同じ汚れが写っていて、日付も入っております。ですので、この分のご負担はご容赦いただけないでしょうか。 #tone: warm #lvl: 4 #ladder: show_photos #speak]
++ {band >= 3} [これ、入居した日の写真です。ほら、同じ汚れで、日付も入ってます。 #tone: warm #lvl: 4 #ladder: show_photos #speak]
   -> agreed
 
 = agreed
@@ -64,7 +64,7 @@ VAR rel_ong = 0
 * {band <= 2} [ありがとうございます。メッセージで送ってもらえますか。 #tone: warm #lvl: 1 #ladder: confirm_refund #speak]
 * {band <= 3} [ありがとうございます。念のため、今の内容をメッセージで送っていただけますか。 #tone: warm #lvl: 2 #ladder: confirm_refund #speak]
 * {band >= 3} [ありがとうございます。お互いに記録が残るように、今の内容をメッセージでいただけますか。 #tone: warm #lvl: 3 #ladder: confirm_refund #speak]
-* {band == 4} [ありがとうございます。お手数ですが、双方の記録として、今の内容をメッセージでお送りいただけますでしょうか。 #tone: warm #lvl: 4 #ladder: confirm_refund #speak]
+* {band == 4} [よかったです、ありがとうございます。あとで金額と日にちをメッセージしますね。「OK」だけ返してもらえれば。 #tone: warm #lvl: 4 #ladder: confirm_refund #speak]
 -
 岡田：もちろんです。新しいおうちでもお元気でね！
 金額と期限をまとめて、文字で残してもらうよう頼みました。 #pattern: negotiation #framework: summarise_and_check

@@ -16,7 +16,7 @@ Sifu: Let's start simply. Say hello to me. #explain: tut_lines
 * {band <= 2} [Hello. Nice to meet you. #tone: neutral #lvl: 1 #ladder: tut_greet #speak]
 * {band <= 3} [Hello! Nice to meet you. I'm new here. #tone: warm #lvl: 2 #ladder: tut_greet #speak]
 * {band >= 3} [Hi, nice to meet you! I've just started using Hanashishou. #tone: warm #lvl: 3 #ladder: tut_greet #speak]
-* {band == 4} [Hi, it's a pleasure to meet you. I've just started, so I'm looking forward to the tour. #tone: warm #lvl: 4 #ladder: tut_greet #speak #vocab: pleasure]
+* {band == 4} [Hi, good to meet you. It's my first day here, so go easy on me! #tone: warm #lvl: 4 #ladder: tut_greet #speak]
 * [Yeah, hi. #tone: blunt #lvl: 1]
   Sifu: Hmm. Short, and a little cold. Watch the tone labels! #explain: tut_tone
 -
@@ -41,7 +41,7 @@ Sifu: Now, remember this: my favourite tea is jasmine tea. #note: tea=jasmine te
   -> asked
 + {band >= 2} [What do you enjoy most about teaching? #tone: warm #lvl: 3 #ladder: tut_ask_back #speak]
   -> asked
-+ {band >= 3} [I'm curious: what do you enjoy most about teaching, and how long have you been doing it? #tone: warm #lvl: 4 #ladder: tut_ask_back #speak #vocab: curious]
++ {band >= 3} [Jasmine? I'd have guessed something stronger. Now I'm curious: what got you into teaching? #tone: warm #lvl: 4 #ladder: tut_ask_back #speak #vocab: curious]
   -> asked
 
 = asked
@@ -72,7 +72,7 @@ Sifu: After every scene, the Evaluator shows your level and a next step. From Ho
 * {band <= 2} [Thank you. That was helpful. #tone: warm #lvl: 1 #ladder: tut_thanks #speak #vocab: helpful]
 * {band <= 3} [Thank you! That was really helpful. #tone: warm #lvl: 2 #ladder: tut_thanks #speak #vocab: helpful]
 * {band >= 3} [Thanks so much. That was really clear, and I feel ready to try a real scene. #tone: warm #lvl: 3 #ladder: tut_thanks #speak]
-* {band == 4} [Thank you, that was a really clear introduction. I feel ready to jump into a real scene now. #tone: warm #lvl: 4 #ladder: tut_thanks #speak #vocab: jump into]
+* {band == 4} [Thanks, that was just what I needed. Right, what do I jump into first? #tone: warm #lvl: 4 #ladder: tut_thanks #speak #vocab: jump into]
 -
 Sifu: One more thing: on the next screen, try the Level check. It takes about ten minutes, and I'll suggest the best level for you to start. #explain: tut_levelcheck
 Sifu: You're ready. Go and practise, and remember: mistakes are how we learn.

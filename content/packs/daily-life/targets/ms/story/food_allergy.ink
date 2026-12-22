@@ -9,7 +9,7 @@ Pelayan Restoran: Sudah sedia untuk pesan?
 * {band <= 2} [Ya. Saya tak boleh makan kacang. Makanan mana yang tiada kacang? #tone: neutral #lvl: 1 #ladder: say_allergy #speak]
 * {band <= 3} [Ya, tapi saya alah kacang tanah. Hidangan mana yang tiada kacang? #tone: warm #lvl: 2 #ladder: say_allergy #speak]
 * {band >= 3} [Sebelum saya pesan, saya nak beritahu saya alah kepada kacang tanah. Hidangan mana yang selamat untuk saya? #tone: warm #lvl: 3 #ladder: say_allergy #speak #vocab: hidangan]
-* {band == 4} [Sebelum saya membuat pesanan, saya ingin memaklumkan bahawa saya mempunyai alahan kacang tanah yang agak serius. Hidangan manakah yang selamat? #tone: warm #lvl: 4 #ladder: say_allergy #speak #vocab: hidangan]
+* {band == 4} [Sebelum tu, saya alah kacang tanah, teruk juga. Yang mana selamat untuk saya? #tone: warm #lvl: 4 #ladder: say_allergy #speak]
 * [Tak nak kacang. #tone: blunt #lvl: 1]
   Pelayan Restoran: Tak nak kacang... dalam apa? #explain: one_word_answers
 -
@@ -62,7 +62,7 @@ Sebelum cakap apa-apa, semak: apa anda pesan? #recall: safe
 * {band <= 2} [Maaf. Ini ada kacang. Saya tak boleh makan. #tone: warm #lvl: 1 #ladder: send_back #speak]
 * {band <= 3} [Maaf, tapi ada kacang di atas ini. Saya sudah cakap pasal alahan saya. #tone: warm #lvl: 2 #ladder: send_back #speak]
 * {band >= 3} [Maaf mengganggu, tapi ada kacang tumbuk di atas nasi ini, dan saya sudah beritahu tentang alahan saya. #tone: warm #lvl: 3 #ladder: send_back #speak]
-* {band == 4} [Maaf menyusahkan, tetapi ada kacang tumbuk ditabur di atasnya, sedangkan saya sudah memaklumkan tentang alahan saya semasa membuat pesanan. #tone: warm #lvl: 4 #ladder: send_back #speak]
+* {band == 4} [Maaf, yang ini saya tak boleh sentuh, ada kacang. Boleh buat yang baru, guna kuali bersih? #tone: warm #lvl: 4 #ladder: send_back #speak]
 -
 Pelayan Restoran: Alamak, maaf sangat! Dapur memang selalu letak.
 Minta yang baharu. Bina ayat satu demi satu perkataan. #game: sentence_builder:allergy_new_front

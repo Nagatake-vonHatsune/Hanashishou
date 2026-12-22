@@ -27,7 +27,7 @@ VAR rel_chair = 0
   -> answered
 + {band >= 2} [現在は営業で、主に中小企業のお客様を担当しています。その前の3年間は小売業で働き、お客様の気持ちを読む力がつきました。今後はチームを率いる立場に挑戦したいと考えています。 #tone: warm #lvl: 3 #ladder: about_me #speak]
   -> answered
-+ {band >= 3} [現在は営業職として、中小企業のお客様を担当しております。以前は3年間小売業に携わり、相手の要望をすばやくつかむ力を身につけました。今後はチームを率いる立場でさらに貢献したいと考え、御社を志望いたしました。 #tone: warm #lvl: 4 #ladder: about_me #speak #vocab: 携わる]
++ {band >= 3} [今は営業で、中小企業のお客様を担当しています。その前の3年間は販売員でした。毎日、買わない理由を聞いていました。その経験を、次はチームのために使いたいです。 #tone: warm #lvl: 4 #ladder: about_me #speak #vocab: 携わる]
   -> answered
 
 = answered
@@ -60,7 +60,7 @@ VAR rel_chair = 0
 * {band <= 2} [ときどき、一人で仕事をしすぎます。今は早めにチームに相談しています。 #tone: warm #lvl: 1 #ladder: weakness #speak]
 * {band <= 3} [何でも自分でやろうとしてしまうところです。今は、早めに助けを求めるようにしています。 #tone: warm #lvl: 2 #ladder: weakness #speak]
 * {band >= 3} [仕事を一人で抱え込みがちなところです。最近はプロジェクトの早い段階で仕事を分担するようにしていて、締め切り前にあせることが減りました。 #tone: warm #lvl: 3 #ladder: weakness #speak #vocab: 抱え込む]
-* {band == 4} [何でも自分で抱え込んでしまう傾向があります。改善のため、早い段階で業務を割り振り、こまめにチームと共有するよう心がけており、締め切り管理に大きな効果が出ております。 #tone: warm #lvl: 4 #ladder: weakness #speak #vocab: 傾向]
+* {band == 4} [つい一人で抱え込むんです。今は、始めた日に「どこを頼むか」を決めています。この半年、徹夜はゼロです。 #tone: warm #lvl: 4 #ladder: weakness #speak #vocab: 傾向]
 * [完璧主義なところです。 #tone: neutral #lvl: 1]
   高橋部長：みんなそう言うの。面接官はうんざりよ。 #explain: weakness_answer
 -

@@ -19,13 +19,11 @@ export interface BuilderState {
 
 export const newBuilder = (n: number): BuilderState => ({ slots: Array(n).fill(null), marks: Array(n).fill(null), checks: 0, mistakes: [], solved: false, revealed: false });
 
-/** Put a tile in the next free slot (from the front, or from the back when building backwards). */
-export function place(s: BuilderState, tileId: number, back = false): BuilderState {
+/** Put a tile in the next free slot, from the front (Sam, 22 Dec 2026: sentences are built front to back only). */
+export function place(s: BuilderState, tileId: number): BuilderState {
   if (s.solved || s.slots.includes(tileId)) return s;
-  const order = s.slots.map((_, i) => i);
-  if (back) order.reverse();
-  const free = order.find((i) => s.slots[i] === null);
-  if (free === undefined) return s;
+  const free = s.slots.findIndex((x) => x === null);
+  if (free < 0) return s;
   const slots = [...s.slots];
   slots[free] = tileId;
   const marks = [...s.marks];

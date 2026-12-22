@@ -10,7 +10,7 @@ VAR rel_guard = 0
 * {band <= 2} [土曜日に両親が来ます。車をとめてもいいですか。 #tone: neutral #lvl: 1 #ladder: register_visitor #speak]
 * {band <= 3} [土曜日に両親が来るんですが、来客用の駐車場を使えますか。 #tone: warm #lvl: 2 #ladder: register_visitor #speak #vocab: 来客用]
 * {band >= 3} [土曜日に両親が車で来るので、来客用駐車場の登録をお願いしたいんですが。 #tone: warm #lvl: 3 #ladder: register_visitor #speak #vocab: 登録]
-* {band == 4} [今週の土曜日に両親が車で参りますので、来客用駐車場を事前に登録させていただけますか。 #tone: warm #lvl: 4 #ladder: register_visitor #speak]
+* {band == 4} [土曜に両親が車で来るんですが、来客用って先に登録がいりますか。 #tone: warm #lvl: 4 #ladder: register_visitor #speak]
 * [駐車場。土曜日。 #tone: blunt #lvl: 1]
   管理人：ええと、どなたの車ですか。 #explain: one_word_answers
 -
@@ -64,7 +64,7 @@ VAR rel_guard = 0
 * {band <= 2} [土曜日はありがとうございました。 #tone: warm #lvl: 1 #ladder: thank_guard #speak]
 * {band <= 3} [車の登録、ありがとうございました。両親もすぐ駐車場がわかりました。 #tone: warm #lvl: 2 #ladder: thank_guard #speak]
 * {band >= 3} [駐車場の件、ありがとうございました。両親も来客用の場所がすぐわかって、助かりました。 #tone: warm #lvl: 3 #ladder: thank_guard #speak]
-* {band == 4} [土曜日は駐車場の件でお世話になりました。おかげさまで、両親もすぐに場所がわかり、とても助かりました。 #tone: warm #lvl: 4 #ladder: thank_guard #speak]
+* {band == 4} [土曜はありがとうございました。両親、すんなり停められたって喜んでました。 #tone: warm #lvl: 4 #ladder: thank_guard #speak]
 -
 あいさつしましょう。言葉を順番に並べてください。 #game: sentence_builder:guard_thanks_front
 {rel_guard >= 1: 管理人：いえいえ、いつでもどうぞ！|管理人：はい。}

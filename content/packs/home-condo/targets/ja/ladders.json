@@ -51,11 +51,10 @@
       ]
     },
     "4": {
-      "text": "申し訳ないのですが、18時までは仕事でして。その後か、もしそちらのほうがよろしければ、土曜日の午前中にお願いすることは可能でしょうか。",
+      "text": "明日は18時まで仕事なんです。そのあとか、土曜の午前中ならいつでも。",
       "features": [
-        "precise_detail",
-        "considers_other_side",
-        "cushion_word"
+        "offers_options",
+        "says_less"
       ]
     }
   },
@@ -80,10 +79,10 @@
       ]
     },
     "4": {
-      "text": "念のため確認させてください。今後2日間はこの浴室の使用を控えて、管理会社から上の階の方にご連絡いただく、ということでよろしいでしょうか。",
+      "text": "2日間はここを使わない。上の階には管理会社から。それで、終わったらまた見に来てもらえるんですね。",
       "features": [
-        "full_summary",
-        "humble_keigo"
+        "says_less",
+        "adds_second_point"
       ]
     }
   },
@@ -169,10 +168,10 @@
       ]
     },
     "4": {
-      "text": "はい、先週1203号室に越してまいりましたリーと申します。まだ慣れないことばかりですが、どうぞよろしくお願いいたします。",
+      "text": "はい、先週越してきたリーです。まだエレベーターの場所も間違えるくらいで。よろしくお願いします。",
       "features": [
-        "humble_keigo",
-        "adds_detail"
+        "light_touch",
+        "says_less"
       ]
     }
   },
@@ -226,10 +225,10 @@
       ]
     },
     "4": {
-      "text": "夜分にすみません。まだこのマンションのことがよくわからなくて。ごみの置き場所と、分別のルールを教えていただけないでしょうか。",
+      "text": "助かります。実はごみの出し方が全然わからなくて。資源ごみの日って、いつですか。",
       "features": [
-        "explains_why",
-        "indirect_request"
+        "picks_up",
+        "precise_detail"
       ]
     }
   },
@@ -254,11 +253,10 @@
       ]
     },
     "4": {
-      "text": "おかげさまで、少しずつですが。以前の住まいよりはるかに静かで、本当にありがたいです。",
+      "text": "おかげさまで。静かで、もう前の家には戻れないです。",
       "features": [
-        "appreciation_verb",
-        "contrast",
-        "humble_keigo"
+        "light_touch",
+        "says_less"
       ]
     }
   },
@@ -315,12 +313,10 @@
       ]
     },
     "4": {
-      "text": "わざわざ保管してくださり、本当にありがとうございました。あのままでは紛失していたかもしれません。ささやかですが、のちほどお礼にお菓子をお届けします。",
+      "text": "よかった、助かりました！預かってくださって、ありがとうございます。あとでお菓子、持っていきますね。",
       "features": [
-        "appreciation_verb",
-        "explains_effect",
-        "offers_own_action",
-        "humble_keigo"
+        "impact_statement",
+        "offers_own_action"
       ]
     }
   },
@@ -346,11 +342,10 @@
       ]
     },
     "4": {
-      "text": "今週の土曜日に両親が車で参りますので、来客用駐車場を事前に登録させていただけますか。",
+      "text": "土曜に両親が車で来るんですが、来客用って先に登録がいりますか。",
       "features": [
-        "possibility_question",
-        "precise_noun",
-        "humble_keigo"
+        "checks_guess",
+        "right_weight"
       ]
     }
   },
@@ -403,11 +398,10 @@
       ]
     },
     "4": {
-      "text": "土曜日は駐車場の件でお世話になりました。おかげさまで、両親もすぐに場所がわかり、とても助かりました。",
+      "text": "土曜はありがとうございました。両親、すんなり停められたって喜んでました。",
       "features": [
-        "appreciation_verb",
-        "explains_effect",
-        "humble_keigo"
+        "impact_statement",
+        "natural_idiom"
       ]
     }
   },
@@ -435,12 +429,10 @@
       ]
     },
     "4": {
-      "text": "そうお考えになるのもわかりますが、実はその汚れは入居時からございまして。お見せできるものがあると思います。",
+      "text": "そう思われるのもわかります。でも、入居したときからあったんです。写真、お見せしましょうか。",
       "features": [
-        "considers_other_side",
-        "contrast",
-        "offers_own_action",
-        "humble_keigo"
+        "shows_proof",
+        "next_step"
       ]
     }
   },
@@ -466,12 +458,10 @@
       ]
     },
     "4": {
-      "text": "実は入居日に写真を撮っておりまして。こちらをご覧ください。同じ汚れが写っていて、日付も入っております。ですので、この分のご負担はご容赦いただけないでしょうか。",
+      "text": "これ、入居した日の写真です。ほら、同じ汚れで、日付も入ってます。",
       "features": [
         "shows_proof",
-        "precise_detail",
-        "softened_refusal",
-        "humble_keigo"
+        "says_less"
       ]
     }
   },
@@ -497,12 +487,10 @@
       ]
     },
     "4": {
-      "text": "ありがとうございます。お手数ですが、双方の記録として、今の内容をメッセージでお送りいただけますでしょうか。",
+      "text": "よかったです、ありがとうございます。あとで金額と日にちをメッセージしますね。「OK」だけ返してもらえれば。",
       "features": [
-        "softer_modal",
-        "natural_idiom",
-        "purpose_clause",
-        "humble_keigo"
+        "offers_own_action",
+        "right_weight"
       ]
     }
   },
@@ -530,12 +518,10 @@
       ]
     },
     "4": {
-      "text": "予算より少々高めでして。恐れ入りますが、2万5千円の内訳をお聞かせいただけますでしょうか。",
+      "text": "あー、けっこうしますね。それぞれ、おいくらですか。",
       "features": [
         "natural_idiom",
-        "softer_modal",
-        "phrasal_verb",
-        "humble_keigo"
+        "says_less"
       ]
     }
   },
@@ -562,12 +548,10 @@
       ]
     },
     "4": {
-      "text": "適正な金額だとは思います。ただ、お願いする前に、内訳を確認させていただければと思いまして。",
+      "text": "ええ、疑ってるわけじゃないんです。一つずつの値段がわかると、選びやすいので。",
       "features": [
-        "reassurance",
-        "phrasal_verb",
-        "conditional_softener",
-        "humble_keigo"
+        "shows_empathy",
+        "purpose_clause"
       ]
     }
   },
@@ -595,12 +579,10 @@
       ]
     },
     "4": {
-      "text": "それでは、まずクリーニングと排水部品の交換、計1万5千円でお願いし、それでも冷えが悪いようでしたら、改めてガスの補充をお願いするという形でいかがでしょうか。",
+      "text": "じゃあ、まずクリーニングと部品で1万5千円。ガスは、それでも冷えなかったら、でどうですか。",
       "features": [
-        "possibility_question",
-        "phrasal_verb",
-        "condition_clause",
-        "humble_keigo"
+        "two_step_plan",
+        "says_less"
       ]
     }
   },
@@ -629,12 +611,10 @@
       ]
     },
     "4": {
-      "text": "誠に申し訳ございません、中島さん。完全にわたしの不注意です。荷物を運んでいるうちに、すっかり時間を忘れてしまいました。ただちに移動いたします。",
+      "text": "すみません、わたしのです！すぐ動かします！",
       "features": [
-        "apology_opener",
-        "face_saving",
-        "natural_idiom",
-        "humble_keigo"
+        "takes_blame",
+        "fits_moment"
       ]
     }
   },
@@ -663,12 +643,10 @@
       ]
     },
     "4": {
-      "text": "おっしゃるとおりです。会議に遅れるようなご迷惑をおかけし、申し訳ございません。二度とこのようなことがないようにいたします。すぐ移動します。",
+      "text": "本当にすみません。今出します。10秒で通れます！",
       "features": [
-        "intensifier",
-        "explains_effect",
-        "offers_own_action",
-        "humble_keigo"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -697,12 +675,10 @@
       ]
     },
     "4": {
-      "text": "中島さん、今朝は大変失礼いたしました。9時の会議に間に合われたでしょうか。ほんのおわびのしるしですが、よろしければお召し上がりください。",
+      "text": "中島さん、今朝は本当にすみませんでした。会議、間に合いましたか。これ、よかったら。",
       "features": [
-        "apology_opener",
-        "shows_empathy",
-        "natural_idiom",
-        "humble_keigo"
+        "takes_blame",
+        "says_less"
       ]
     }
   },
@@ -796,12 +772,10 @@
       ]
     },
     "4": {
-      "text": "大はしゃぎでしたよ。午後は見違えるほど静かで、ペットシッターさんの効果は大きかったと思います。早速ご対応いただき、本当にありがとうございました。",
+      "text": "もう大はしゃぎでした！午後はずっと静かで、逆にちょっとさびしかったくらいです。",
       "features": [
-        "natural_idiom",
-        "explains_effect",
-        "specific_praise",
-        "humble_keigo"
+        "light_touch",
+        "impact_statement"
       ]
     }
   },
@@ -830,12 +804,10 @@
       ]
     },
     "4": {
-      "text": "おはようございます。今週土曜日の夜、集会室は空いておりますでしょうか。ささやかな誕生日の集まりのために、お借りできればと思いまして。",
+      "text": "今週の土曜の夜、集会室は空いてますか。小さな誕生日会をしたくて。",
       "features": [
-        "polite_opener",
-        "indirect_request",
-        "purpose_clause",
-        "humble_keigo"
+        "right_weight",
+        "gives_reason"
       ]
     }
   },
@@ -864,12 +836,10 @@
       ]
     },
     "4": {
-      "text": "15名ほどで、18時から、遅くとも21時までには片付けて退室いたします。",
+      "text": "15人くらいで、6時から9時までです。片付けもその時間に入ってます。",
       "features": [
-        "hedge",
-        "natural_idiom",
-        "considers_others",
-        "humble_keigo"
+        "precise_detail",
+        "considers_others"
       ]
     }
   },
@@ -898,13 +868,10 @@
       ]
     },
     "4": {
-      "text": "おはようございます。保証金3,000円の返金をお願いしたく伺いました。9時までに片付けを済ませ、念のため写真も撮っております。",
+      "text": "おはようございます。集会室の保証金、3,000円をいただきに来ました。片付けた後の写真もあります。",
       "features": [
-        "polite_opener",
-        "precise_detail",
         "shows_proof",
-        "natural_idiom",
-        "humble_keigo"
+        "right_weight"
       ]
     }
   },
@@ -933,13 +900,10 @@
       ]
     },
     "4": {
-      "text": "夜分に失礼いたします。こちらで荷物を預かっていただいているとの通知をいただきまして、受け取りに伺いました。",
+      "text": "こんばんは。荷物が届いたって通知が来たんですけど。",
       "features": [
-        "polite_opener",
-        "explains_why",
-        "softer_modal",
-        "phrasal_verb",
-        "humble_keigo"
+        "implied_request",
+        "says_less"
       ]
     }
   },
@@ -965,12 +929,10 @@
       ]
     },
     "4": {
-      "text": "B棟1203号室で届いているかと思います。12階の3号室です。",
+      "text": "Bの1203、リーです。",
       "features": [
-        "hedge",
-        "precise_detail",
-        "adds_detail",
-        "humble_keigo"
+        "says_less",
+        "fits_moment"
       ]
     }
   },
@@ -999,13 +961,10 @@
       ]
     },
     "4": {
-      "text": "恐れ入ります、念のための確認ですが、大きい箱のほかに、小さいお荷物ももう一つあったかと思うのですが。",
+      "text": "あれ、もう一つ、小さいのがありませんでしたか。",
       "features": [
-        "apology_opener",
-        "check_opener",
-        "hedge",
-        "precise_detail",
-        "humble_keigo"
+        "says_less",
+        "natural_idiom"
       ]
     }
   },
@@ -1034,13 +993,10 @@
       ]
     },
     "4": {
-      "text": "今朝8時ごろから自宅の回線がつながらない状態でして、ルーターのランプが赤く点滅し続けております。",
+      "text": "朝の8時から、うちのネットが全然つながらないんです。ルーターは赤く点滅してます。",
       "features": [
-        "polite_opener",
-        "duration",
         "precise_detail",
-        "phrasal_verb",
-        "humble_keigo"
+        "says_less"
       ]
     }
   },
@@ -1068,13 +1024,10 @@
       ]
     },
     "4": {
-      "text": "はい、試しました。電源を1分ほど抜いてから2回再起動いたしましたが、ランプは赤く点滅したままです。",
+      "text": "2回やりました。1分抜いて入れ直しても、赤いままです。",
       "features": [
-        "positive_agreement",
-        "precise_detail",
-        "phrasal_verb",
-        "contrast",
-        "humble_keigo"
+        "says_less",
+        "precise_detail"
       ]
     }
   },
@@ -1102,12 +1055,10 @@
       ]
     },
     "4": {
-      "text": "ぜひお願いいたします。明日14時から16時で結構です。恐れ入りますが、事前に30分ほど前にお電話をいただくことは可能でしょうか。",
+      "text": "14時から16時、家にいます。来る30分前に電話をもらえると助かります。",
       "features": [
         "positive_agreement",
-        "indirect_request",
-        "time_estimate",
-        "humble_keigo"
+        "right_weight"
       ]
     }
   }

@@ -42,7 +42,7 @@ Pemandu: Awak dari mana? Kali pertama datang KL? #explain: driver_small_talk
   -> turned
 + {band >= 2} [Maaf mencelah, tapi bangunan biru itu betul-betul selepas stesen minyak. Boleh ikut lorong kiri? #tone: warm #lvl: 3 #ladder: direct_turn #speak #vocab: mencelah]
   -> turned
-+ {band >= 3} [Maaf, sekejap ya! Pejabat saya di menara biru sejurus selepas stesen minyak, jadi jika encik boleh mengambil lorong kiri, itu sangat membantu. #tone: warm #lvl: 4 #ladder: direct_turn #speak #vocab: sejurus]
++ {band >= 3} [Maaf, encik, kiri depan tu, ya! Lepas stesen minyak terus nampak. #tone: warm #lvl: 4 #ladder: direct_turn #speak #vocab: sejurus]
   -> turned
 
 = turned
@@ -72,7 +72,7 @@ Minta dia stop. Bina ayat perkataan demi perkataan. #game: sentence_builder:ride
 * {band <= 2} [Terima kasih! Selamat pergi ke Osaka! #tone: warm #lvl: 1 #ladder: end_ride #speak]
 * {band <= 3} [Terima kasih! Semoga seronok di Osaka. Jangan lupa beli jaket tebal! #tone: warm #lvl: 2 #ladder: end_ride #speak]
 * {band >= 3} [Terima kasih banyak, seronok berbual dengan encik. Kirim salam kepada anak encik, dan jangan lupa jaket tebal untuk musim sejuk! #tone: warm #lvl: 3 #ladder: end_ride #speak]
-* {band == 4} [Terima kasih, saya seronok berbual. Semoga perjalanan encik menyeronokkan, dan bawalah jaket yang betul-betul tebal; musim sejuk Osaka bukan main-main. #tone: warm #lvl: 4 #ladder: end_ride #speak]
+* {band == 4} [Terima kasih, encik, seronok berbual. Kirim salam pada anak, dan bawa jaket tebal. Osaka sejuk betul! #tone: warm #lvl: 4 #ladder: end_ride #speak]
 * [Bye. #tone: neutral #lvl: 1]
   Pemandu: Okey, bye.
 -

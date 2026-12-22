@@ -1,8 +1,9 @@
 // Content packs: fetched on demand from /content/ (precached by the service worker, so this works offline).
 // Packs and their strings are per target language (the language being learnt): /content/<target>/...
 
+import { addSceneReadings } from '../app/readings';
 import { currentTarget } from '../store';
-import type { BuyTimePhrase, CheckBank, ContentIndex, PackData, Strings } from './types';
+import type { BuyTimePhrase, CheckBank, ContentIndex, Furigana, PackData, Strings } from './types';
 
 const base = import.meta.env.BASE_URL + 'content/';
 const cache = new Map<string, Promise<unknown>>();
@@ -23,13 +24,20 @@ function fetchJson<T>(path: string): Promise<T> {
 /** The content index, with `packs` set to the packs available for the language being learnt. */
 export const loadIndex = (target: string = currentTarget()) =>
   fetchJson<ContentIndex>('index.json').then((i) => ({ ...i, packs: i.byTarget[target]?.packs ?? [] }));
-export const loadPack = (packId: string, target: string = currentTarget()) => fetchJson<PackData>(`${target}/packs/${packId}.json`);
+export const loadPack = (packId: string, target: string = currentTarget()) =>
+  fetchJson<PackData>(`${target}/packs/${packId}.json`).then((p) => {
+    addSceneReadings(p.furigana);
+    return p;
+  });
 export const loadPackStrings = (packId: string, lang: string, target: string = currentTarget()) =>
   fetchJson<Strings>(`${target}/packs/${packId}.${lang}.json`).catch(() => ({}) as Strings);
 export const loadSharedStrings = (lang: string, target: string = currentTarget()) =>
   fetchJson<Strings>(`${target}/shared.${lang}.json`).catch(() => ({}) as Strings);
 export const loadCheckBank = (target: string = currentTarget()) => fetchJson<CheckBank>(`${target}/levelcheck.json`);
 export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phrases: BuyTimePhrase[] }>(`${target}/buytime.json`).catch(() => ({ phrases: [] as BuyTimePhrase[] }));
+
+/** Small kana for the Japanese shown outside the scenes (src/app/readings.tsx). Without them the kanji are simply plain. */
+export const loadReadings = () => fetchJson<Furigana>('ja/furigana.json').catch(() => ({}) as Furigana);
 
 // Focus packs: public/content/focus/index.json and focus/<pack>.json for English learners, focus/<lang>/... for the others.
 /** Each learnt language has its own Focus: English at focus/, Malay and Japanese at focus/<lang>/. */
@@ -45,3 +53,5 @@ export const loadExamBank = () => fetchJson<import('../exam/types').ExamBank>('e
 /** The English primer (English learners only): the chapter list and one chapter, written by scripts/primer-content.ts. */
 export const loadPrimerIndex = () => fetchJson<import('../primer/types').PrimerIndex>('primer/en/index.json');
 export const loadPrimerChapter = (id: string) => fetchJson<import('../primer/types').PrimerChapterOut>(`primer/en/${encodeURIComponent(id)}.json`);
+/** An English pack's episodes on paper, for the class booklets (scripts/paper-content.ts). */
+export const loadPaper = (packId: string) => fetchJson<import('../classlesson/paper').PaperPack>(`paper/${encodeURIComponent(packId)}.json`);

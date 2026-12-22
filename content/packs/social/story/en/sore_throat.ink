@@ -42,7 +42,7 @@ Pharmacist: Good morning. How can I help?
 * {band <= 2} [My colleague has a sore throat. Do you have medicine? #tone: neutral #lvl: 1 #ladder: describe_symptoms #speak]
 * {band <= 3} [Hi. My colleague has a sore throat since last night. She has no fever. What do you recommend? #tone: warm #lvl: 2 #ladder: describe_symptoms #speak]
 * {band >= 3} [Hi, I'm buying for a colleague. She's had a sore throat since last night, no fever. She's a singer, so she needs her voice tomorrow. #tone: warm #lvl: 3 #ladder: describe_symptoms #speak]
-* {band == 4} [Morning. I'm here on behalf of a colleague: she's had a sore throat since last night, no fever, and she has to sing tomorrow. What would you suggest? #tone: warm #lvl: 4 #ladder: describe_symptoms #speak #vocab: on behalf of]
+* {band == 4} [Morning. It's for a colleague, actually: sore throat since last night, no fever, and she's singing tomorrow. What would you give her? #tone: warm #lvl: 4 #ladder: describe_symptoms #speak]
 * [Throat medicine. #tone: blunt #lvl: 1]
   Pharmacist: For you? Can you tell me a bit more? #explain: describe_for_someone
 -

@@ -64,7 +64,7 @@ Aini: Juruteknik kami boleh datang esok, antara pukul 2 hingga 5 petang. Boleh k
 + {band >= 2} [Maaf, saya berada di tempat kerja masa itu. Bolehkah datang selepas pukul 6 petang, atau pada pagi Sabtu? #tone: warm #lvl: 3 #ladder: decline_slot #speak #vocab: tempat kerja #vocab: bolehkah]
   ~ rel_office += 1
   -> saturday
-+ {band >= 3} [Malangnya, saya bekerja sehingga pukul 6. Bolehkah juruteknik dihantar selepas itu, atau pada pagi Sabtu kalau itu lebih mudah? #tone: warm #lvl: 4 #ladder: decline_slot #speak #vocab: malangnya]
++ {band >= 3} [Esok petang saya kerja, pukul 6 baru balik. Lepas tu boleh? Kalau tak, Sabtu pagi. #tone: warm #lvl: 4 #ladder: decline_slot #speak #vocab: malangnya]
   ~ rel_office += 1
   -> saturday
 
@@ -101,7 +101,7 @@ Encik Raju: Pihak pengurusan akan maklumkan kepada pemilik. Jangan guna bilik ai
   Encik Raju: Betul, dua hari.
 * {band >= 3} [Saya hendak pastikan: saya tidak boleh guna bilik air ini selama dua hari, dan pejabat akan menghubungi pemilik unit atas? #tone: warm #lvl: 3 #ladder: check_understanding #speak #vocab: menghubungi]
   Encik Raju: Betul, kedua-duanya.
-* {band == 4} [Supaya saya lebih jelas: saya perlu mengelak daripada menggunakan bilik air ini selama dua hari, dan pejabat pengurusan akan menghubungi pemilik unit di atas. Betul begitu? #tone: warm #lvl: 4 #ladder: check_understanding #speak #vocab: mengelak]
+* {band == 4} [Dua hari tak boleh guna bilik air, pejabat uruskan dengan orang atas. Lepas tu encik datang semula? #tone: warm #lvl: 4 #ladder: check_understanding #speak #vocab: mengelak]
   Encik Raju: Ya, tepat sekali.
 * [Dua hari? Lama sangat. #tone: blunt #lvl: 1]
   Encik Raju: Maaf, bos. Siling perlu masa untuk kering.

@@ -10,7 +10,7 @@ Mr Raju: OK, boss. Full service plus gas top-up plus new part. Total 450 ringgit
 * {band <= 2} [450 is a lot. What is it for? #tone: neutral #lvl: 1 #ladder: ask_breakdown #speak]
 * {band <= 3} [Hmm, that's quite a lot. Can you tell me what the 450 includes? #tone: warm #lvl: 2 #ladder: ask_breakdown #speak]
 * {band >= 3} [That's a bit more than I expected. Could you break down what the 450 covers? #tone: warm #lvl: 3 #ladder: ask_breakdown #speak #vocab: break down]
-* {band == 4} [That's a fair bit more than I'd budgeted for. Would you mind breaking down what the 450 covers? #tone: warm #lvl: 4 #ladder: ask_breakdown #speak #vocab: break down]
+* {band == 4} [Hmm, that's more than I was expecting. Can you talk me through it? #tone: warm #lvl: 4 #ladder: ask_breakdown #speak]
 * [Too expensive! #tone: blunt #lvl: 1]
   ~ rel_raju -= 1
   Mr Raju: Expensive? This is standard price, boss. #explain: ask_whats_included

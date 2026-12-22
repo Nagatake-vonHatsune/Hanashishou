@@ -10,7 +10,7 @@ Penyanyi: Boleh tolong beli air? Untuk saya, teh susu gula perang, kurang manis,
 * {band <= 2} [Okey! Teh susu gula perang. Kurang manis, tanpa ais. #tone: warm #lvl: 1 #ladder: repeat_order #speak #vocab: gula perang]
 * {band <= 3} [Boleh! Teh susu gula perang, kurang manis, tanpa ais, kan? #tone: warm #lvl: 2 #ladder: repeat_order #speak #vocab: tanpa ais]
 * {band >= 3} [Boleh sangat! Jadi, teh susu gula perang yang kurang manis dan tanpa ais? #tone: warm #lvl: 3 #ladder: repeat_order #speak #vocab: gula perang]
-* {band == 4} [Dengan senang hati! Jadi, satu teh susu gula perang, kurang manis dan tanpa ais langsung, betul? #tone: warm #lvl: 4 #ladder: repeat_order #speak #vocab: tanpa ais]
+* {band == 4} [Okey! Teh susu gula perang, kurang manis, tanpa ais. Jaga suara, kan? Tunggu, ya. #tone: warm #lvl: 4 #ladder: repeat_order #speak #vocab: tanpa ais]
 * [Okey. #tone: blunt #lvl: 1]
   ~ rel_singer -= 1
   Penyanyi: Erm... awak ingat, kan? #explain: repeat_an_order
@@ -35,7 +35,7 @@ Di kedai bubble tea, barisan panjang. Akhirnya tiba giliran anda.
   -> ordered
 + {band >= 2} [Boleh saya dapatkan satu teh susu gula perang? Kurang manis dan tanpa ais. #tone: warm #lvl: 3 #ladder: order_drink #speak]
   -> ordered
-+ {band >= 3} [Saya mahu memesan satu teh susu gula perang. Gula suku sahaja, dan tanpa ais langsung. #tone: warm #lvl: 4 #ladder: order_drink #speak]
++ {band >= 3} [Teh susu gula perang satu. Gula suku, tanpa ais. #tone: warm #lvl: 4 #ladder: order_drink #speak]
   -> ordered
 
 = ordered
@@ -64,7 +64,7 @@ Apa yang penyanyi itu minta? #recall: singer_drink
 * {band <= 2} [Yang ini! Kurang manis, tanpa ais. #tone: warm #lvl: 1 #ladder: hand_over #speak]
 * {band <= 3} [Yang ini awak punya. Kurang manis dan tanpa ais. #tone: warm #lvl: 2 #ladder: hand_over #speak]
 * {band >= 3} [Nah: kurang manis, tanpa ais, macam yang awak suka. #tone: warm #lvl: 3 #ladder: hand_over #speak]
-* {band == 4} [Inilah dia: kurang manis, tanpa ais, tepat seperti yang dipesan. Suara awak selamat! #tone: warm #lvl: 4 #ladder: hand_over #speak]
+* {band == 4} [Nah! Kurang manis, tanpa ais. Suara emas selamat. #tone: warm #lvl: 4 #ladder: hand_over #speak]
 * [Ambil. #tone: blunt #lvl: 1]
   Penyanyi: Oh... terima kasih?
 -

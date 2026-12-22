@@ -16,7 +16,7 @@ Encik Hassan: Eh, helo! Awak yang baru pindah ke 12-3A, kan? #explain: ms_kan
   ~ rel_hassan += 1
 * {band >= 3} [Hai, ya, betul. Saya Kenji. Saya berpindah ke 12-3A minggu lepas. Gembira dapat berkenalan. #tone: warm #lvl: 3 #ladder: introduce_self #speak #vocab: berkenalan]
   ~ rel_hassan += 1
-* {band == 4} [Hai, ya, saya Kenji. Saya berpindah ke 12-3A minggu lepas, jadi saya masih menyesuaikan diri di sini. Gembira dapat berkenalan dengan encik. #tone: warm #lvl: 4 #ladder: introduce_self #speak #vocab: menyesuaikan diri]
+* {band == 4} [Ya, saya Kenji. Baru seminggu, encik, lif mana ke parkir pun masih tersalah lagi. Encik tinggal tingkat ni juga? #tone: warm #lvl: 4 #ladder: introduce_self #speak #vocab: menyesuaikan diri]
   ~ rel_hassan += 1
 * [Ya. #tone: blunt #lvl: 1]
   ~ rel_hassan -= 1
@@ -57,7 +57,7 @@ Encik Hassan: Hai Kenji! Ada apa?
 + {band >= 2} [Maaf mengganggu. Boleh encik beritahu di mana saya perlu membuang sampah, dan bagaimana dengan kitar semula? #tone: warm #lvl: 3 #ladder: ask_rules #speak]
   ~ rel_hassan += 1
   -> rules
-+ {band >= 3} [Maaf mengganggu. Saya masih belum biasa dengan bangunan ini: di mana sampah perlu dibuang, dan adakah hari khusus untuk kitar semula? #tone: warm #lvl: 4 #ladder: ask_rules #speak]
++ {band >= 3} [Encik, sampah di sini buang di mana, ya? Yang kitar semula tu kena asing ke? #tone: warm #lvl: 4 #ladder: ask_rules #speak]
   ~ rel_hassan += 1
   -> rules
 

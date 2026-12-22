@@ -12,7 +12,7 @@ Pelayan: Nah, boss!
 * {band <= 2} [Maaf, saya pesan nasi goreng. #tone: neutral #lvl: 1 #ladder: point_out_mistake #speak]
 * {band <= 3} [Maaf, saya rasa ini bukan pesanan saya. Saya pesan nasi goreng, tak pedas. #tone: warm #lvl: 2 #ladder: point_out_mistake #speak]
 * {band >= 3} [Maaf, saya rasa ada tersilap. Saya pesan nasi goreng kampung, tanpa cili. #tone: warm #lvl: 3 #ladder: point_out_mistake #speak #vocab: tersilap]
-* {band == 4} [Maaf mengganggu, tetapi saya rasa pesanan ini tersilap: saya memesan nasi goreng kampung, tanpa cili. Mungkin ini untuk meja lain? #tone: warm #lvl: 4 #ladder: point_out_mistake #speak #vocab: tersilap]
+* {band == 4} [Bos, maaf, ni bukan saya punya kot. Saya pesan nasi goreng kampung, tak nak cili. #tone: warm #lvl: 4 #ladder: point_out_mistake #speak]
 * [Salah! Ini salah. #tone: blunt #lvl: 1]
   ~ rel_waiter -= 1
   Pelayan: Aiyo, tak payah jerit, boss... #explain: point_out_politely
@@ -37,7 +37,7 @@ Pelayan: Nah, boss!
   -> fixed
 + {band >= 2} [Tak apa, saya tunggu nasi goreng itu. Boleh pastikan tiada cili? Saya tak boleh makan pedas. #tone: warm #lvl: 3 #ladder: pick_fix #speak #vocab: pastikan]
   -> fixed
-+ {band >= 3} [Tak mengapa, saya tidak kisah menunggu. Bolehkah tolong pastikan ia tanpa cili? Saya memang tidak tahan makanan pedas. #tone: warm #lvl: 4 #ladder: pick_fix #speak #vocab: pastikan]
++ {band >= 3} [Saya tunggu, bos, tak apa. Tapi betul-betul tanpa cili, ya. Nanti saya menangis di sini. #tone: warm #lvl: 4 #ladder: pick_fix #speak]
   -> fixed
 
 = fixed
@@ -65,7 +65,7 @@ Apa yang anda pesan? #recall: my_order
 * {band <= 2} [Maaf, bil ini ada dua hidangan. Saya makan satu saja. #tone: warm #lvl: 1 #ladder: check_bill #speak]
 * {band <= 3} [Maaf, saya rasa bil ini ada mee goreng juga. Saya makan nasi goreng saja. #tone: warm #lvl: 2 #ladder: check_bill #speak]
 * {band >= 3} [Maaf, saya rasa mee goreng tadi tersilap masuk dalam bil saya. Saya makan nasi goreng sahaja. #tone: warm #lvl: 3 #ladder: check_bill #speak #vocab: tersilap]
-* {band == 4} [Maaf, satu perkara sahaja: nampaknya mee goreng tadi termasuk dalam bil saya secara tidak sengaja. Saya hanya makan nasi goreng. #tone: warm #lvl: 4 #ladder: check_bill #speak #vocab: tidak sengaja]
+* {band == 4} [Bos, tolong tengok sekejap. Mee goreng tadi masuk dalam bil saya. Saya makan nasi goreng saja. #tone: warm #lvl: 4 #ladder: check_bill #speak #vocab: tidak sengaja]
 * [Bil ini salah. Cepat tukar. #tone: blunt #lvl: 1]
   Pelayan: Okey, okey... saya tengok. #explain: check_the_bill
 -

@@ -76,9 +76,22 @@ export interface LadderStep {
 }
 export type Ladder = Record<'1' | '2' | '3' | '4', LadderStep>;
 
+/** What is wrong with a wrong reply. The first four are for bands 1 and 2, the rest for bands 3 and 4. */
+export type TrapKind = 'meaning' | 'grammar' | 'rude' | 'unclear' | 'register' | 'face' | 'implication' | 'timing' | 'overdone' | 'literal' | 'stance';
+
+/** A wrong reply shown beside the graded right ones at a key moment (traps.json, by ladder key). Never read aloud. */
+export interface Trap {
+  text: string; // in the language being learnt
+  bands: Band[];
+  tone: string; // how it sounds on the surface (the tone label), which is not always how it lands
+  kind: TrapKind;
+  why: Record<string, string>; // the reason, by support language
+}
+
 export interface SentenceBuilderData {
   type: 'sentence_builder';
-  direction: 'front' | 'back';
+  /** Optional; the only direction is from the front (Sam, 22 Dec 2026: no backwards building). */
+  direction?: 'front';
   target: string;
   distractors?: string[];
 }
@@ -123,6 +136,7 @@ export interface PackData {
   minigames: Record<string, MinigameData>;
   vocab: Record<string, VocabCard>;
   furigana?: Furigana; // Japanese only: kanji readings for each line shown on screen
+  traps?: Record<string, Trap[]>; // ladder key → wrong replies for that moment
   openers?: Record<string, Opener>; // episodeId → the passage read (or heard) before the conversation starts
 }
 

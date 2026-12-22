@@ -9,7 +9,7 @@ Pengerusi: Ada soalan? Jangan malu. Saya tak gigit. Biasanya. #explain: town_hal
 * {band <= 2} [Selamat pagi. Saya ada soalan tentang kerja dari rumah. #tone: neutral #lvl: 1 #ladder: ask_chair #speak]
 * {band <= 3} [Selamat pagi, Puan Pengerusi. Saya dari Pemasaran. Boleh saya tanya tentang polisi kerja jarak jauh? #tone: warm #lvl: 2 #ladder: ask_chair #speak]
 * {band >= 3} [Selamat pagi, Puan Pengerusi. Saya dari bahagian Pemasaran. Bolehkah puan terangkan sedikit lagi tentang polisi kerja jarak jauh yang baharu? #tone: warm #lvl: 3 #ladder: ask_chair #speak]
-* {band == 4} [Selamat pagi, Puan Pengerusi, dan terima kasih atas taklimat tadi. Saya dari bahagian Pemasaran; saya ingin memohon penjelasan lanjut tentang polisi kerja jarak jauh. #tone: warm #lvl: 4 #ladder: ask_chair #speak]
+* {band == 4} [Selamat pagi, Puan Pengerusi. Terima kasih atas taklimat tadi. Boleh puan kongsi sedikit, siapa yang mula dulu bekerja dari rumah? #tone: warm #lvl: 4 #ladder: ask_chair #speak]
 * [Kerja dari rumah macam mana? #tone: blunt #lvl: 1]
   ~ rel_chair -= 1
   Pengerusi: Dan awak ini...? #explain: town_hall_questions
@@ -33,7 +33,7 @@ Pengerusi: Ada soalan? Jangan malu. Saya tak gigit. Biasanya. #explain: town_hal
   -> answered
 + {band >= 2} [Baik. Secara khusus: bila ia bermula, dan adakah ia untuk semua pasukan atau sebahagian sahaja? #tone: warm #lvl: 3 #ladder: narrow_question #speak]
   -> answered
-+ {band >= 3} [Wajar. Dua perkara, kalau begitu: bila ia berkuat kuasa, dan adakah ia akan dilaksanakan secara menyeluruh atau hanya untuk pasukan tertentu? #tone: warm #lvl: 4 #ladder: narrow_question #speak #vocab: berkuat kuasa]
++ {band >= 3} [Baik, puan. Dua saja: bila mula, dan semua pasukan ke atau sebahagian dulu? #tone: warm #lvl: 4 #ladder: narrow_question #speak #vocab: berkuat kuasa]
   -> answered
 
 = answered

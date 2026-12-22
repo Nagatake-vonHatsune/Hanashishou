@@ -10,12 +10,13 @@ content/
   packs/<setting>/pack.json             chapters → episodes → scenes, characters
   packs/<setting>/story/en/<story>.ink  the scenes, one knot per scene
   packs/<setting>/ladders.json          Level Ladder entries (all four bands)
+  packs/<setting>/traps.json            wrong replies for each key moment, with reasons (see "Wrong replies")
   packs/<setting>/minigames.json        minigame data
   packs/<setting>/vocab.json            vocabulary cards
   packs/<setting>/lang/<lang>.json      titles, explainers, note labels, feature notes...
   packs/<setting>/targets/<t>/          the same pack for learners of Japanese (ja) or Malay (ms):
-                                        story/*.ink, characters.json, ladders.json, minigames.json,
-                                        vocab.json, lang/en.json + lang/<support>.json
+                                        story/*.ink, characters.json, ladders.json, traps.json,
+                                        minigames.json, vocab.json, lang/en.json + lang/<support>.json
   packs/<setting>/targets/ms/course.json  Malay only: the course chapter each linked episode suits (see below)
   targets/<t>/<lang>.json               shared strings for that learnt language: feature labels with
                                         examples in that language, explainer overrides, framework examples
@@ -99,7 +100,7 @@ Every episode also has a `level`: `"starter"`, `"core"` or `"stretch"` (the buil
 - **Core:** everyday work and life with a problem to fix or a detail to check.
 - **Stretch:** more at stake, people who push back, longer replies (negotiation, disagreement, senior people).
 
-Mix the minigames: use `phrase_fit` and `vocab_quiz` as well as `sentence_builder` (and both `front` and `back` directions).
+Mix the minigames: use `phrase_fit` and `vocab_quiz` as well as `sentence_builder`.
 - They show at the top of each scene, in Browse, on Home and in Random.
 - They are visual support only, so screen readers skip them.
 - Keep them language-neutral (the same strip serves English, Japanese and Malay) and literal: place, objects, mood.
@@ -139,7 +140,12 @@ The opener shows only when the episode starts at its first scene (not on resume 
 - Malay: standard forms in notices, emails and announcements; Malaysian, not Indonesian; no «set», «lupakan» or «fon»
   (the build checks these and the Indonesian forms listed under Malay content). Malay and Japanese openers are drafts
   for native review. Japanese openers get furigana like the stories: run `node scripts/furigana.mjs` after changing
-  one (a unit test fails when a part with kanji has no readings).
+  one (a unit test fails when a part with kanji has no readings). The same command writes the readings for everything
+  outside the scenes (Focus packs, lessons, emails, talk cards, the Level Check, the word deck, ladders, warm-ups, and the
+  Japanese quoted in English and Malay notes) to `content/targets/ja/furigana.json`; `src/app/readings.tsx` draws them
+  on every screen, so a new screen needs nothing. Correct a wrong reading in `OVERRIDES` or `COUNTERS` in the script,
+  never in the JSON. New Japanese content in a new file: add the file to `jaFiles` in `scripts/ja-texts.mjs`.
+  The readings come from a tool and were read through once by Claude; they are drafts for native review.
 - The build checks that each opener belongs to an episode, has a kind, text and a check with three or four different
   options, and warns when only some of a pack's episodes have one.
 
@@ -182,7 +188,7 @@ Line tags go at the end of the line. **Choice tags go inside the brackets**:
 | `#loop: key` | line | Marks a loop pass (shown as ↻ again) |
 | `#game: type:id` | line | Launches a minigame from `minigames.json`; the line text is the instruction |
 | `#pattern: type` + `#framework: key` | last line of a scene | Pattern card naming the framework |
-| `#vocab: word` | line or choice | Adds the word to the student's deck (card in `vocab.json`) |
+| `#vocab: word` | line or choice | Adds the word to the student's deck (card in `vocab.json`). On a spoken band 4 reply it may name the formal twin of what the reply says |
 | `#speaker: Name` | line | Optional; overrides the `Name:` prefix |
 
 ## Minigames (`minigames.json`)
@@ -193,7 +199,7 @@ Line tags go at the end of the line. **Choice tags go inside the brackets**:
 "office_words":     { "type": "vocab_quiz", "words": ["deadline", "draft", "revert"], "count": 3 }
 ```
 
-- `direction`: `front` builds from the first word, `back` from the last word.
+- `direction`: optional, and only `front` (build from the first word). Building from the back was dropped on 22 Dec 2026 (Sam); the build rejects `back`.
 - Phrase Fit roles: `opener`, `request`, `reason`, `softener`, `detail`, `time`, `condition`, `check` (shown as slot labels).
 - A hint line can be added as `game.<id>.hint` in the pack's language files.
 
@@ -243,6 +249,39 @@ note's value). Aim for every episode to end on a concrete outcome: an agreed tim
   sticky `+` choices that exit, so the loop always resolves. Vary the wording with `{stopping: ...}`.
 - **No fail state.** Wrong recall answers explain and divert back for another try.
 - Keep key choices (with ladders) to a few per scene: each needs all four bands written.
+
+## Graded replies
+
+What makes band 4 advanced is set out, with sources, in [`ADVANCED-REPLIES.md`](ADVANCED-REPLIES.md). In short, a band 4 reply must
+beat band 3 on at least one of these and fail none: it fits this person and moment; the softening matches the size of the
+request; it is as sure as it should be; it says less and trusts the listener; it is shaped and timed like a real turn; its
+words are plain and natural. If the only difference is a rarer word or one more clause, it is still band 3. Shorter is fine.
+
+## Wrong replies
+
+`traps.json` (next to `ladders.json`, in every learnt language) holds wrong replies by ladder key. One is mixed in with the
+choices whenever a moment carries that `#ladder`, in a random place. Nothing goes in the ink file.
+
+```json
+"ask_file": [
+  { "text": "Can you send me file?", "bands": [1, 2], "tone": "neutral", "kind": "grammar",
+    "why": { "en": "...", "ja": "...", "ms": "..." } },
+  { "text": "...", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": { "en": "...", "ja": "...", "ms": "..." } }
+]
+```
+
+- **Bands 1 and 2, plainly wrong:** `meaning`, `grammar`, `rude`, `unclear`.
+- **Bands 3 and 4, correct language and still wrong:** `register` (formality), `face` (hurts or corners the listener),
+  `implication` (says more than you mean), `timing`, `overdone`, `literal` (word for word from another language), `stance`
+  (too sure, or not sure enough). No grammar slips here: the language itself must be right.
+- The reason says what the listener would hear, then what to do instead, in 28 words of English or fewer. Give it in every
+  support language (English always; for Malay add `ja`, for Japanese add `ms`).
+- Only one reply on screen may be wrong in a way nobody could defend. If you can argue for it, it is not a trap.
+- `tone` is how it sounds on the surface, so the label does not give it away.
+- Vary the length: at band 4 the trap must not usually be the shortest or the longest (`tests/unit/traps.test.ts`).
+- Write Malay and Japanese ones from how people go wrong *in that language*, not as translations of the English.
+- Never add `#speak`: wrong replies are not read aloud. More than one per level is welcome; one is drawn each time.
+- The tutorial has none.
 
 ## Learnt languages (English, Japanese, Malay)
 
@@ -324,7 +363,7 @@ concept at least 6 different questions; `tests/unit/variety.test.ts` fails below
 |---|---|---|
 | `choose` | `prompt` with one `___`, `options` (3 or 4) | **The first option is right**; the screen shuffles them. Every option has a one-line `why`. The build fails if the right option is the longest (or the shortest) in more than 40% of a pack's choose items. |
 | `fix` | `sentence` with one `[wrong part]`, `options` (3 or 4), `corrected` | The learner taps the wrong part, then picks the correction. The first option is right; an empty `text` means "delete it". The build checks that the first option turns `sentence` into `corrected`. |
-| `build` | `target`, `distractors`, `direction` (`front`/`back`), optional `hint` | Played with the Sentence Builder minigame. |
+| `build` | `target`, `distractors`, optional `direction` (`front` only), optional `hint` | Played with the Sentence Builder minigame. |
 | `listen` | `options` (2 to 4, a minimal set), optional `frame` with one `___` | Practice packs only. The device voice says one option, drawn at random each showing (inside `frame` if given); the learner taps the one they heard. Every option is a real word with a `meaning`, and its `why` is the tip on making its sound. Not in the length-bias check. |
 | `say` | `text`, `focus` (the words with the sound, each in `text`) | Practice packs only. Listen (normal or slow), say it aloud, then rate it (clear, nearly, needs more practice: 1, 0.5, 0). Nothing is recorded or uploaded; the `rule` is the tip. |
 

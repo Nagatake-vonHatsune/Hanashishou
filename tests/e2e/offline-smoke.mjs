@@ -95,6 +95,21 @@ try {
           await page.getByTestId('guide-more').waitFor({ timeout: 2000 });
         }
         if (!taken.has(`choices-${packId}`)) { taken.add(`choices-${packId}`); await shot(`03-choices-${packId}`); }
+        // The first wrong reply on screen: picking it shows why, says nothing aloud, and leaves the other replies open.
+        const trap = page.locator('.choice[data-trap]');
+        if (!taken.has('trap') && (await trap.count())) {
+          taken.add('trap');
+          const before = await page.locator('.choice').count();
+          await trap.click();
+          await page.getByTestId('trap-tried').waitFor({ timeout: 3000 });
+          if ((await page.locator('.choice').count()) !== before - 1) throw new Error('the other replies should stay open after a wrong one');
+          if (await page.locator('[data-trap]').count()) throw new Error('the wrong reply can be picked twice');
+          await shot('05b-wrong-reply-tried');
+          const works = await page.locator('.choice').count();
+          await page.locator('.choice').nth(works > 1 ? 1 : 0).click();
+          taken.add('trap-open');
+          continue;
+        }
         await page.locator('.choice').first().click();
         continue;
       }
@@ -224,7 +239,7 @@ try {
   const episodes = index.packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
   if (episodes.length < 3) throw new Error(`expected 3-4 sample episodes, found ${episodes.length}`);
   for (const [packId, episodeId] of episodes) await playEpisode(packId, episodeId);
-  for (const k of ['weak-card', 'reply-done', 'weak-again', 'step-down']) if (!taken.has(k)) throw new Error(`never saw: ${k}`);
+  for (const k of ['trap', 'weak-card', 'reply-done', 'weak-again', 'step-down']) if (!taken.has(k)) throw new Error(`never saw: ${k}`);
   console.log('  ✓ weak replies explained and practised (at the reply and at scene end); step-down suggestion offered once');
   await page.screenshot({ path: 'test-results/05-evaluator.png', fullPage: true });
   await checkCallback('social', 'monday_catchup', 'Bukit Gasing');
@@ -391,7 +406,7 @@ try {
   await page.getByTestId('buy-time-option').first().click();
   await page.getByTestId('buy-time-result').waitFor();
   const bought = await page.locator('.buy-time.good').count();
-  await page.locator('.choice').first().click();
+  await page.locator('.choice:not([data-trap])').first().click();
   if (!bought) await page.locator('.late-tag').first().waitFor();
   console.log(`  ✓ timer nudges, buy-time event works (${bought ? 'good phrase: no late mark' : 'weak phrase explained, late reply marked'}), spoilers and listen-first hide help`);
 
@@ -435,6 +450,11 @@ try {
     const eps = index.byTarget[target].packs.flatMap((p) => p.chapters.flatMap((c) => c.episodes.map((e) => [p.id, e.id])));
     for (const [packId, episodeId] of eps) await playEpisode(packId, episodeId);
     await shot(`13-evaluator-${target}`);
+    if (target === 'ja') {
+      // the run below finds words by their text, so without the small kana (they are checked in 10b)
+      await page.evaluate(() => (location.hash = '#/settings'));
+      await page.locator('[data-option=furigana] button').nth(2).click();
+    }
     if ((await runCheck(target, 'all')) !== 'C1') throw new Error(`level check (${target}): all-correct run is not C1`);
     if (target === 'ja' && !(await page.getByTestId('lc-jlpt').innerText()).includes('N1')) throw new Error('level check: JLPT guide missing');
   }
@@ -554,6 +574,21 @@ try {
   }
   if (!(await page.locator('.chat ruby rt').count())) throw new Error('furigana not shown over Japanese kanji');
   await shot('21-furigana');
+  // The same small kana outside the scenes: a grammar round and the Level Check words (src/app/readings.tsx).
+  const kanaShown = async (hash, name) => {
+    await page.locator('.app-main ruby rt').first().waitFor({ timeout: 5000 }).catch(() => { throw new Error(`furigana not shown on ${hash}`); });
+    if (await page.locator('ruby ruby').count()) throw new Error(`furigana inside furigana on ${hash}`);
+    await shot(name);
+  };
+  await page.evaluate(() => (location.hash = '#/focus/ja-polite?mode=mix'));
+  await kanaShown('a grammar round', '21b-furigana-focus');
+  await page.evaluate(() => (location.hash = '#/check'));
+  await page.getByTestId('lc-start').click();
+  await page.getByTestId('lc-warmup').waitFor({ timeout: 5000 });
+  await kanaShown('the Level Check', '21c-furigana-levelcheck');
+  // A word stays in one piece in its button: the kanji and the kana after it on one line, side by side.
+  const gap = await page.getByTestId('lc-word').filter({ has: page.locator('ruby') }).first().evaluate((el) => el.querySelectorAll(':scope > ruby').length);
+  if (gap) throw new Error('furigana: a button lays out the parts of a word separately');
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.locator('[data-option=furigana] button').nth(0).click();
   await page.locator('[data-option=targetLang] button').nth(0).click();

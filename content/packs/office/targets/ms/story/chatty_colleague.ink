@@ -15,7 +15,7 @@ Rabu, pukul 4.15 petang. Borang cuti anda perlu tandatangan ketua pasukan, Mei L
 * {band <= 2} [Hai! Ya, sedap. Boleh tandatangan borang cuti saya? #tone: neutral #lvl: 1 #ladder: ask_signature #speak]
 * {band <= 3} [Hai! Sedap sangat. Maaf, saya nak cepat. Boleh tandatangan borang cuti saya? HR nak hari ini. #tone: warm #lvl: 2 #ladder: ask_signature #speak]
 * {band >= 3} [Memang sedap! Maaf kerana terus ke pokok persoalan, boleh tandatangan borang cuti saya? HR perlukannya sebelum pukul lima hari ini. #tone: warm #lvl: 3 #ladder: ask_signature #speak]
-* {band == 4} [Memang sedap! Saya ingin berbual lama, tetapi saya sedang berkejar dengan masa: boleh tandatangani borang cuti saya? HR menutup penerimaan pada pukul lima. #tone: warm #lvl: 4 #ladder: ask_signature #speak]
+* {band == 4} [Memang sedap! Nak borak panjang, tapi HR tutup pukul lima. Boleh tandatangan borang cuti ni dulu? #tone: warm #lvl: 4 #ladder: ask_signature #speak]
 -
 Mei Ling: Boleh, boleh, bagi sini. Oh! Saya ada cerita tak, bulan depan saya nak pergi Jepun? #explain: diversions
 -> drift
@@ -43,7 +43,7 @@ Mei Ling: Boleh, boleh, bagi sini. Oh! Saya ada cerita tak, bulan depan saya nak
   -> signed
 + {band >= 2} [Bunyinya sangat menarik; cerita semua masa makan tengah hari nanti? Sebelum saya terlupa, boleh tandatangan borang ini? HR perlukannya sebelum pukul lima. #tone: warm #lvl: 3 #ladder: steer_back #speak #vocab: sebelum saya terlupa]
   -> signed
-+ {band >= 3} [Saya mahu dengar tentang semua kedai ramen itu, mungkin semasa makan tengah hari esok? Supaya saya tidak terlepas tarikh tutup HR pukul lima, boleh tandatangani borang ini dahulu? #tone: warm #lvl: 4 #ladder: steer_back #speak]
++ {band >= 3} [Semua sekali? Gila! Esok masa makan cerita habis-habis, ya. Ni tandatangan dulu, HR nak tutup dah. #tone: warm #lvl: 4 #ladder: steer_back #speak]
   -> signed
 
 = signed
@@ -73,7 +73,7 @@ Kemudian, Mei Ling hantar mesej: "Maaf pasal cerita percutian tadi 😅". Susun 
 * {band <= 2} [Tak apa! Cerita pasal Jepun masa makan tengah hari esok. #tone: warm #lvl: 1 #ladder: offer_later #speak]
 * {band <= 3} [Tak apa langsung! Saya memang nak dengar cerita Jepun. Makan tengah hari esok? #tone: warm #lvl: 2 #ladder: offer_later #speak]
 * {band >= 3} [Jangan minta maaf, saya memang berminat! Makan tengah hari esok? Saya nak tengok senarai ramen itu. #tone: warm #lvl: 3 #ladder: offer_later #speak]
-* {band == 4} [Tidak mengapa, saya cuma tergesa-gesa kerana HR. Makan tengah hari esok? Saya menantikan taklimat penuh tentang senarai ramen itu. #tone: warm #lvl: 4 #ladder: offer_later #speak #vocab: taklimat]
+* {band == 4} [Eh, tak ada salah pun! HR punya pasal. Esok kita makan, bawa sekali senarai ramen tu. #tone: warm #lvl: 4 #ladder: offer_later #speak #vocab: taklimat]
 -
 {rel_meiling >= 1: Mei Ling: Setuju! Saya bawa senarai itu. 😄|Mei Ling: Okey, nanti la.}
 Anda kembali ke topiknya kemudian, jadi tukar topik tadi tidak rasa macam awak tak peduli. #pattern: steer_back #framework: acknowledge_bridge_return
