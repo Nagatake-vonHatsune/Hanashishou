@@ -99,7 +99,8 @@ export function ClassLessonScreen({ id, print }: { id?: string; print?: string }
     );
   if (!index) return <div class="screen center">{t('common.loading')}</div>;
   const lesson = id ? lessons.find((l) => l.id === id) : undefined;
-  if (lesson && print !== undefined) return <ClassPrint lesson={lesson} arg={print || undefined} uiLang={uiLang} />;
+  // The booklet's episode scripts are made from the English stories only (scripts/paper-content.ts).
+  if (lesson && print !== undefined && english) return <ClassPrint lesson={lesson} arg={print || undefined} uiLang={uiLang} />;
   if (lesson) return <LessonRun lesson={lesson} labels={labels} uiLang={uiLang} classView={profile.settings.focusView === 'class'} />;
   const place = loadClassPlace();
   const resume = place && lessons.find((l) => l.id === place.id);
@@ -218,7 +219,7 @@ function LessonRun({ lesson, labels, uiLang, classView }: { lesson: ClassLesson;
       </footer>
       <p class="muted small">{t('classlesson.keys')}</p>
       <p class="muted small">{t('classlesson.recordNote')}</p>
-      <a class="btn" href={href.classPrint(lesson.id)} data-testid="class-print-link">🖨 {t('classprint.open')}</a>
+      {currentTarget() === 'en' && <a class="btn" href={href.classPrint(lesson.id)} data-testid="class-print-link">🖨 {t('classprint.open')}</a>}
     </div>
   );
 }
