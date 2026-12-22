@@ -116,9 +116,9 @@ function KanaSetRun({ bank, set }: { bank: KanaBank; set: KanaSet }) {
               const label = sound ? c.r : t(c.r === '(stop)' ? 'kana.stop' : 'kana.long');
               return (
                 <li key={c.c}>
-                  <button type="button" class="kana-cell" disabled={!sound} onClick={() => say(kanji ? c.r.split('・')[0] : c.c)} aria-label={`${c.c}: ${label}${kanji ? `, ${gloss(c)}` : ''}`}>
-                    <span class="kana-char" lang="ja">{c.c}</span>
-                    {romaji && <span class="kana-sound" lang={kanji ? 'ja' : undefined}>{label}</span>}
+                  <button type="button" class="kana-cell" disabled={!sound} onClick={() => say(kanji ? c.r.split('・')[0] : c.c)}>
+                    <span class="kana-char" lang="ja">{c.c}</span>{' '}
+                    {romaji && <span class="kana-sound" lang={kanji ? 'ja' : undefined}>{label}</span>}{' '}
                     {kanji && <span class="kana-gloss">{gloss(c)}</span>}
                   </button>
                 </li>
