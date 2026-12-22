@@ -143,7 +143,8 @@ The opener shows only when the episode starts at its first scene (not on resume 
   outside the scenes (Focus packs, lessons, emails, talk cards, the Level Check, the word deck, ladders, warm-ups, and the
   Japanese quoted in English and Malay notes) to `content/targets/ja/furigana.json`; `src/app/readings.tsx` draws them
   on every screen, so a new screen needs nothing. Correct a wrong reading in `OVERRIDES` or `COUNTERS` in the script,
-  never in the JSON. New Japanese content in a new file: add the file to `jaFiles` in `scripts/ja-texts.mjs`.
+  never in the JSON. The one exception is the five Japanese trouble-spot packs (`ja-forms`, `ja-pairs`, `ja-counters`,
+  `ja-giving`, `ja-sounds`): their readings are written by hand and the script keeps them. New Japanese content in a new file: add the file to `jaFiles` in `scripts/ja-texts.mjs`.
   The readings come from a tool and were read through once by Claude; they are drafts for native review.
 - The build checks that each opener belongs to an episode, has a kind, text and a check with three or four different
   options, and warns when only some of a pack's episodes have one.

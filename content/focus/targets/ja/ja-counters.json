@@ -43,10 +43,10 @@
       "band": 2,
       "topic": "things",
       "context": "At the printer",
-      "prompt": "この資料を三___コピーしてください。",
+      "prompt": "この資料を___コピーしてください。",
       "options": [
         {
-          "text": "枚",
+          "text": "三枚",
           "meaning": {
             "en": "枚 = sheets; flat, thin things",
             "ms": "枚 = helai, keping; benda nipis"
@@ -57,7 +57,7 @@
           }
         },
         {
-          "text": "本",
+          "text": "三本",
           "meaning": {
             "en": "本 = long, thin things: pens, bottles, umbrellas",
             "ms": "本 = batang; benda panjang: pen, botol, payung"
@@ -68,7 +68,7 @@
           }
         },
         {
-          "text": "台",
+          "text": "三台",
           "meaning": {
             "en": "台 = machines and vehicles",
             "ms": "台 = buah; mesin dan kenderaan"
@@ -90,10 +90,10 @@
       "band": 2,
       "topic": "things",
       "context": "Ordering for a meeting",
-      "prompt": "ペットボトルのお茶を十___お願いします。",
+      "prompt": "ペットボトルのお茶を___お願いします。",
       "options": [
         {
-          "text": "本",
+          "text": "十本",
           "meaning": {
             "en": "本 = bottles and other long things; here じゅっぽん",
             "ms": "本 = botol dan benda panjang; di sini じゅっぽん"
@@ -104,7 +104,7 @@
           }
         },
         {
-          "text": "杯",
+          "text": "十杯",
           "meaning": {
             "en": "杯 = cups and glasses of a drink",
             "ms": "杯 = cawan atau gelas minuman"
@@ -115,7 +115,7 @@
           }
         },
         {
-          "text": "冊",
+          "text": "十冊",
           "meaning": {
             "en": "冊 = books and notebooks",
             "ms": "冊 = buku dan buku nota"
@@ -137,10 +137,10 @@
       "band": 2,
       "topic": "things",
       "context": "Telling a client about your office",
-      "prompt": "会社にはバンが二___あります。",
+      "prompt": "会社にはバンが___あります。",
       "options": [
         {
-          "text": "台",
+          "text": "二台",
           "meaning": {
             "en": "台 = cars, machines, computers",
             "ms": "台 = buah; kereta, mesin, komputer"
@@ -151,7 +151,7 @@
           }
         },
         {
-          "text": "個",
+          "text": "二個",
           "meaning": {
             "en": "個 = small lumps: boxes, sweets, parts",
             "ms": "個 = biji, buah; benda kecil: kotak, gula-gula, alat ganti"
@@ -162,7 +162,7 @@
           }
         },
         {
-          "text": "匹",
+          "text": "二匹",
           "meaning": {
             "en": "匹 = small animals: cats, dogs, fish",
             "ms": "匹 = ekor; haiwan kecil: kucing, anjing, ikan"
@@ -232,10 +232,10 @@
       "band": 2,
       "topic": "things",
       "context": "Ordering at a café with guests",
-      "prompt": "ホットコーヒーを三___ください。",
+      "prompt": "ホットコーヒーを___ください。",
       "options": [
         {
-          "text": "つ",
+          "text": "三つ",
           "meaning": {
             "en": "つ = the general counter; 三つ (みっつ)",
             "ms": "つ = penjodoh umum; 三つ (みっつ)"
@@ -246,7 +246,7 @@
           }
         },
         {
-          "text": "本",
+          "text": "三本",
           "meaning": {
             "en": "本 = long things such as bottles",
             "ms": "本 = benda panjang seperti botol"
@@ -257,7 +257,7 @@
           }
         },
         {
-          "text": "枚",
+          "text": "三枚",
           "meaning": {
             "en": "枚 = flat things such as paper",
             "ms": "枚 = benda nipis seperti kertas"
@@ -342,10 +342,10 @@
       "band": 2,
       "topic": "people_days",
       "context": "Talking about your family",
-      "prompt": "子どもが二___います。",
+      "prompt": "子どもが___います。",
       "options": [
         {
-          "text": "人",
+          "text": "二人",
           "meaning": {
             "en": "人 = people; 二人 is read ふたり",
             "ms": "人 = orang; 二人 dibaca ふたり"
@@ -356,7 +356,7 @@
           }
         },
         {
-          "text": "匹",
+          "text": "二匹",
           "meaning": {
             "en": "匹 = small animals",
             "ms": "匹 = ekor; haiwan kecil"
@@ -367,7 +367,7 @@
           }
         },
         {
-          "text": "つ",
+          "text": "二つ",
           "meaning": {
             "en": "つ = things; with children 二つ is their age",
             "ms": "つ = benda; bagi anak, 二つ ialah umurnya"
@@ -500,10 +500,10 @@
       "band": 2,
       "topic": "time_money",
       "context": "Telling a visitor about the trip",
-      "prompt": "空港からホテルまで一___かかります。",
+      "prompt": "空港からホテルまで___かかります。",
       "options": [
         {
-          "text": "時間",
+          "text": "一時間",
           "meaning": {
             "en": "時間 = hours; a length of time",
             "ms": "時間 = jam; tempoh"
@@ -514,7 +514,7 @@
           }
         },
         {
-          "text": "時",
+          "text": "一時",
           "meaning": {
             "en": "時 = o'clock; a point in time",
             "ms": "時 = pukul; titik masa"
@@ -525,7 +525,7 @@
           }
         },
         {
-          "text": "時半",
+          "text": "一時半",
           "meaning": {
             "en": "時半 = half past",
             "ms": "時半 = pukul ... setengah"
@@ -705,10 +705,10 @@
       "band": 3,
       "topic": "things",
       "context": "Reporting stock in the warehouse",
-      "prompt": "倉庫に段ボール箱が二十___残っています。",
+      "prompt": "倉庫に段ボール箱が___残っています。",
       "options": [
         {
-          "text": "個",
+          "text": "二十個",
           "meaning": {
             "en": "個 = boxes, parts and other compact things",
             "ms": "個 = kotak, alat ganti dan benda padat"
@@ -719,7 +719,7 @@
           }
         },
         {
-          "text": "枚",
+          "text": "二十枚",
           "meaning": {
             "en": "枚 = flat things; 段ボール二十枚 would be flat sheets",
             "ms": "枚 = benda nipis; 段ボール二十枚 ialah kepingan leper"
@@ -730,7 +730,7 @@
           }
         },
         {
-          "text": "軒",
+          "text": "二十軒",
           "meaning": {
             "en": "軒 = houses and shops",
             "ms": "軒 = rumah dan kedai"
@@ -752,10 +752,10 @@
       "band": 3,
       "topic": "things",
       "context": "Describing a building",
-      "prompt": "弊社のオフィスは、このビルの三___にあります。",
+      "prompt": "弊社のオフィスは、このビルの___にあります。",
       "options": [
         {
-          "text": "階",
+          "text": "三階",
           "meaning": {
             "en": "階 = floors; 三階 is read さんがい",
             "ms": "階 = tingkat; 三階 dibaca さんがい"
@@ -766,7 +766,7 @@
           }
         },
         {
-          "text": "段",
+          "text": "三段",
           "meaning": {
             "en": "段 = steps, shelves",
             "ms": "段 = anak tangga, rak"
@@ -777,7 +777,7 @@
           }
         },
         {
-          "text": "番",
+          "text": "三番",
           "meaning": {
             "en": "番 = number, turn",
             "ms": "番 = nombor, giliran"
@@ -799,10 +799,10 @@
       "band": 3,
       "topic": "things",
       "context": "Ordering name cards",
-      "prompt": "名刺を三百___注文しておきました。",
+      "prompt": "名刺を___注文しておきました。",
       "options": [
         {
-          "text": "枚",
+          "text": "三百枚",
           "meaning": {
             "en": "枚 = cards, sheets",
             "ms": "枚 = keping"
@@ -813,7 +813,7 @@
           }
         },
         {
-          "text": "冊",
+          "text": "三百冊",
           "meaning": {
             "en": "冊 = books",
             "ms": "冊 = buku berjilid"
@@ -824,7 +824,7 @@
           }
         },
         {
-          "text": "通",
+          "text": "三百通",
           "meaning": {
             "en": "通 = letters, emails, documents",
             "ms": "通 = surat, emel, dokumen"
@@ -1051,10 +1051,10 @@
       "band": 3,
       "topic": "time_money",
       "context": "Talking about a contract period",
-      "prompt": "契約の期間は二___です。",
+      "prompt": "契約の期間は___です。",
       "options": [
         {
-          "text": "年間",
+          "text": "二年間",
           "meaning": {
             "en": "年間 = for (two) years",
             "ms": "年間 = selama (dua) tahun"
@@ -1065,7 +1065,7 @@
           }
         },
         {
-          "text": "年生",
+          "text": "二年生",
           "meaning": {
             "en": "年生 = a student in year (two)",
             "ms": "年生 = pelajar tahun (dua)"
@@ -1076,7 +1076,7 @@
           }
         },
         {
-          "text": "年目",
+          "text": "二年目",
           "meaning": {
             "en": "年目 = the (second) year",
             "ms": "年目 = tahun (kedua)"
@@ -1351,10 +1351,10 @@
       "band": 4,
       "topic": "things",
       "context": "Reporting bookings to the manager",
-      "prompt": "本日の新規のお問い合わせは十二___でした。",
+      "prompt": "本日の新規のお問い合わせは___でした。",
       "options": [
         {
-          "text": "件",
+          "text": "十二件",
           "meaning": {
             "en": "件 = cases, enquiries, bookings, contracts",
             "ms": "件 = kes, pertanyaan, tempahan, kontrak"
@@ -1365,7 +1365,7 @@
           }
         },
         {
-          "text": "個",
+          "text": "十二個",
           "meaning": {
             "en": "個 = small solid things",
             "ms": "個 = benda kecil dan padat"
@@ -1376,7 +1376,7 @@
           }
         },
         {
-          "text": "本",
+          "text": "十二本",
           "meaning": {
             "en": "本 = long things; also calls and films",
             "ms": "本 = benda panjang; juga panggilan dan filem"
@@ -1398,10 +1398,10 @@
       "band": 4,
       "topic": "things",
       "context": "Requesting handouts for a seminar",
-      "prompt": "恐れ入りますが、三ページの配布資料を五十___ご用意いただけますでしょうか。",
+      "prompt": "恐れ入りますが、三ページの配布資料を___ご用意いただけますでしょうか。",
       "options": [
         {
-          "text": "部",
+          "text": "五十部",
           "meaning": {
             "en": "部 = copies of a document or a set",
             "ms": "部 = salinan dokumen atau set"
@@ -1412,7 +1412,7 @@
           }
         },
         {
-          "text": "枚",
+          "text": "五十枚",
           "meaning": {
             "en": "枚 = single sheets",
             "ms": "枚 = helaian"
@@ -1423,7 +1423,7 @@
           }
         },
         {
-          "text": "点",
+          "text": "五十点",
           "meaning": {
             "en": "点 = items, points",
             "ms": "点 = item, perkara"
@@ -1761,10 +1761,10 @@
       "band": 4,
       "topic": "things",
       "context": "Reporting on a tender",
-      "prompt": "今回の入札には、五___が参加しました。",
+      "prompt": "今回の入札には、___が参加しました。",
       "options": [
         {
-          "text": "社",
+          "text": "五社",
           "meaning": {
             "en": "社 = companies; 五社 (ごしゃ)",
             "ms": "社 = syarikat; 五社 (ごしゃ)"
@@ -1775,7 +1775,7 @@
           }
         },
         {
-          "text": "件",
+          "text": "五件",
           "meaning": {
             "en": "件 = cases, orders, contracts",
             "ms": "件 = kes, pesanan, kontrak"
@@ -1786,7 +1786,7 @@
           }
         },
         {
-          "text": "部",
+          "text": "五部",
           "meaning": {
             "en": "部 = copies of a document",
             "ms": "部 = salinan dokumen"
@@ -1808,10 +1808,10 @@
       "band": 4,
       "topic": "things",
       "context": "Opening the main part of a presentation",
-      "prompt": "本日は、改善策を三___に絞ってご説明いたします。",
+      "prompt": "本日は、改善策を___に絞ってご説明いたします。",
       "options": [
         {
-          "text": "点",
+          "text": "三点",
           "meaning": {
             "en": "点 = points to discuss; 三点 (さんてん)",
             "ms": "点 = perkara untuk dibincangkan; 三点 (さんてん)"
@@ -1822,7 +1822,7 @@
           }
         },
         {
-          "text": "回",
+          "text": "三回",
           "meaning": {
             "en": "回 = times",
             "ms": "回 = kali"
@@ -1833,7 +1833,7 @@
           }
         },
         {
-          "text": "本",
+          "text": "三本",
           "meaning": {
             "en": "本 = long things, films, articles",
             "ms": "本 = benda panjang, filem, artikel"
