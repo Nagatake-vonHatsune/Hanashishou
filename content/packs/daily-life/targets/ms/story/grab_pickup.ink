@@ -63,7 +63,7 @@ Pemandu: Sori bos, Pintu A jalan sehala. Saya tak boleh berhenti situ, nanti pen
 + {band >= 2} [Tiada masalah, saya jalan ke Pintu B. Boleh tolong tunggu dekat tempat menunggu teksi? #tone: warm #lvl: 3 #ladder: meeting_point #speak]
   ~ rel_driver += 1
   -> agreed
-+ {band >= 3} [Baiklah, saya datang ke Pintu B. Kalau encik tidak keberatan, tunggu di tempat menunggu teksi, ya? Saya sampai dalam tiga minit. #tone: warm #lvl: 4 #ladder: meeting_point #speak]
++ {band >= 3} [Tak apa, saya jalan ke Pintu B. Encik tunggu dekat tempat teksi, ya? Tiga minit saya sampai. #tone: warm #lvl: 4 #ladder: meeting_point #speak]
   ~ rel_driver += 1
   -> agreed
 
@@ -100,7 +100,7 @@ Pemandu: Sori ya, sana tak boleh berhenti. Kesian bos jalan jauh.
 * {band >= 3} [Maaf atas salah faham tadi, dan terima kasih kerana menunggu. #tone: warm #lvl: 3 #ladder: apologise_thank #speak #vocab: salah faham]
   ~ rel_driver += 1
   Pemandu: Alah, tak apa. Hari-hari jadi macam ni kat sini.
-* {band == 4} [Maaf atas salah faham tentang pintu tadi. Saya sangat menghargai encik sudi menunggu. #tone: warm #lvl: 4 #ladder: apologise_thank #speak #vocab: menghargai]
+* {band == 4} [Maaf ya, encik, pusing jauh dah dibuatnya. Terima kasih sebab tunggu. #tone: warm #lvl: 4 #ladder: apologise_thank #speak #vocab: menghargai]
   ~ rel_driver += 1
   Pemandu: Alah, tak payah berterima kasih. Hari-hari jadi macam ni kat sini.
 * [Maaf sangat-sangat. Saya betul-betul minta maaf. Maaf, saya buat susah. #tone: formal #lvl: 1]

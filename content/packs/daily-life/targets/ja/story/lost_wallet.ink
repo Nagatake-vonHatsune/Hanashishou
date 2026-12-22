@@ -10,7 +10,7 @@ VAR rel_staff = 0
 * {band <= 2} [今朝、電車に財布を忘れました。 #tone: neutral #lvl: 1 #ladder: report_lost #speak]
 * {band <= 3} [すみません、今朝8時15分ごろの電車に、財布を忘れてしまったんですが。 #tone: warm #lvl: 2 #ladder: report_lost #speak]
 * {band >= 3} [すみません、今朝8時15分ごろの渋谷行きの電車に財布を忘れてしまって。届いていないでしょうか。 #tone: warm #lvl: 3 #ladder: report_lost #speak]
-* {band == 4} [恐れ入ります。今朝8時15分ごろの渋谷行きの電車に、財布を置き忘れてしまいまして。もしかして届いていないかと思いまして。 #tone: warm #lvl: 4 #ladder: report_lost #speak]
+* {band == 4} [すみません、今朝8時15分ごろの渋谷行きに財布を忘れたみたいなんですが、届いていませんか。 #tone: warm #lvl: 4 #ladder: report_lost #speak]
 * [財布がない！ #tone: blunt #lvl: 1]
   駅員：落ち着いてください。どちらでなくされましたか。 #explain: one_word_answers
 -
@@ -63,7 +63,7 @@ VAR rel_staff = 0
 * {band <= 2} [ありがとうございます！いつ行ってもいいですか。 #tone: warm #lvl: 1 #ladder: arrange_pickup #speak]
 * {band <= 3} [本当にありがとうございます！いつ取りに行けばいいですか。 #tone: warm #lvl: 2 #ladder: arrange_pickup #speak]
 * {band >= 3} [よかった、ありがとうございます！窓口は何時まで開いていますか。仕事のあとに寄りたいんですが。 #tone: warm #lvl: 3 #ladder: arrange_pickup #speak #vocab: 寄る]
-* {band == 4} [ああ、ほっとしました。お電話いただき、ありがとうございます。仕事のあとに受け取りに伺ってもよろしいでしょうか。 #tone: warm #lvl: 4 #ladder: arrange_pickup #speak]
+* {band == 4} [よかった、ほっとしました！ありがとうございます。仕事帰りに寄りますね。6時ごろでも大丈夫ですか。 #tone: warm #lvl: 4 #ladder: arrange_pickup #speak]
 -
 駅員：夜10時まで開いています。身分証を…あ、財布の中でしたね。お名前のわかるものを何か持ってきてください。
 いつ行くか伝えましょう。言葉を順番に並べてください。 #game: sentence_builder:pickup_time_front

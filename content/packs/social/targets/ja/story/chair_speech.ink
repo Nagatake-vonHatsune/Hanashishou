@@ -15,7 +15,7 @@ VAR rel_chair = 0
   ~ rel_chair += 1
 * {band >= 3} [構成がすばらしくて、出だしも力強いです。ひとつだけ言うと、話すのがかなり速いので、少しゆっくりにすると聞き手がついていきやすいと思います。 #tone: warm #lvl: 3 #ladder: give_feedback #speak #vocab: 構成]
   ~ rel_chair += 1
-* {band == 4} [これまで聞いた中でいちばん説得力のある主張だと思います。特に出だしです。ひとつ提案するなら、要点のあとで少しゆっくり、間を取ってみてはどうでしょう。聞き手が内容をのみこむ時間ができますから。 #tone: warm #lvl: 4 #ladder: give_feedback #speak #vocab: 間を取る]
+* {band == 4} [出だしが力強いです。直すなら一点、要点のあとに間を。聞き手がのみこめます。 #tone: warm #lvl: 4 #ladder: give_feedback #speak #vocab: 間を取る]
   ~ rel_chair += 1
 * [完璧です！ #tone: neutral #lvl: 1]
   会長：完璧なものなど存在しないわ。お世辞ね。ちゃんと言い直しなさい。 #explain: empty_praise
@@ -77,7 +77,7 @@ VAR rel_chair = 0
   ~ rel_chair += 1
 * {band >= 3} [本当にすばらしかったです。いちばん大事な点のあとの間が、とても力強かったです。 #tone: warm #lvl: 3 #ladder: praise_specific #speak]
   ~ rel_chair += 1
-* {band == 4} [見事でした。要点のあとの間で、言葉がしっかり届いていました。会場全体が引き込まれていたのがわかりました。 #tone: warm #lvl: 4 #ladder: praise_specific #speak]
+* {band == 4} [あの間、会場がしんとなりました。鳥肌が立ちました。 #tone: warm #lvl: 4 #ladder: praise_specific #speak]
   ~ rel_chair += 1
 -
 {rel_chair >= 2: 会長：…ありがとう。本当に。あなたの助言は役に立ったわ。めったに言わないから、覚えておきなさい。|会長：ふん。ありがとう。}

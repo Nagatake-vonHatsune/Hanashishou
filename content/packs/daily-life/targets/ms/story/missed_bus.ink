@@ -9,7 +9,7 @@ Kaunter Tiket: Seterusnya.
 * {band <= 2} [Hai. Saya terlepas bas. Bas pukul 10 ke Pulau Pinang. #tone: neutral #lvl: 1 #ladder: explain_missed #speak #vocab: terlepas]
 * {band <= 3} [Hai, maaf, saya terlepas bas pukul 10 ke Pulau Pinang. Jalan sesak sangat. #tone: warm #lvl: 2 #ladder: explain_missed #speak #vocab: terlepas]
 * {band >= 3} [Hai, saya baru terlepas bas pukul 10 ke Pulau Pinang; saya tersekat dalam kesesakan. Apa pilihan yang ada? #tone: warm #lvl: 3 #ladder: explain_missed #speak]
-* {band == 4} [Hai, saya baru sahaja terlepas bas pukul 10 ke Pulau Pinang kerana kesesakan yang teruk. Adakah apa-apa yang boleh dilakukan? #tone: warm #lvl: 4 #ladder: explain_missed #speak]
+* {band == 4} [Alamak, saya terlepas bas pukul 10 ke Penang, jalan sesak teruk. Boleh tolong saya tak? #tone: warm #lvl: 4 #ladder: explain_missed #speak]
 * [Bas awak tinggal saya! #tone: blunt #lvl: 1]
   ~ rel_clerk -= 1
   Kaunter Tiket: Bas bertolak ikut masa. #explain: change_not_refund
@@ -33,7 +33,7 @@ Kaunter Tiket: Seterusnya.
   -> changed
 + {band >= 2} [Adil. Kalau begitu, boleh saya pindahkan tiket ke bas seterusnya? Saya sanggup bayar caj kecil. #tone: warm #lvl: 3 #ladder: ask_change #speak]
   -> changed
-+ {band >= 3} [Saya faham, saya pun tidak mengharapkannya. Bolehkah tiket saya dipindahkan ke perjalanan seterusnya, walaupun dikenakan caj? #tone: warm #lvl: 4 #ladder: ask_change #speak]
++ {band >= 3} [Saya faham, salah saya pun. Kalau tukar ke bas berikutnya boleh? Caj sikit tak apa. #tone: warm #lvl: 4 #ladder: ask_change #speak]
   -> changed
 
 = changed
@@ -64,7 +64,7 @@ Kaunter Tiket: Platform 7. Boleh naik 15 minit sebelum.
 * {band <= 2} [Platform 7. Terima kasih banyak! #tone: warm #lvl: 1 #ladder: thank_clerk #speak]
 * {band <= 3} [Platform 7, 15 minit sebelum. Terima kasih sebab tolong! #tone: warm #lvl: 2 #ladder: thank_clerk #speak]
 * {band >= 3} [Platform 7, naik pukul 11.15. Terima kasih banyak kerana uruskan. #tone: warm #lvl: 3 #ladder: thank_clerk #speak]
-* {band == 4} [Platform 7, menaiki bas mulai 11.15. Terima kasih kerana begitu memahami; anda telah menyelamatkan perjalanan saya. #tone: warm #lvl: 4 #ladder: thank_clerk #speak]
+* {band == 4} [Platform 7, 11.15. Terima kasih banyak, puan. Selamat saya hari ini! #tone: warm #lvl: 4 #ladder: thank_clerk #speak]
 -
 Kaunter Tiket: Sama-sama. Selamat jalan!
 Anda tegur dengan sopan, tanya satu soalan yang jelas, dan ucap terima kasih. #pattern: thanks #framework: excuse_ask_thank

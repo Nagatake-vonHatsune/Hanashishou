@@ -28,7 +28,7 @@ Puan Tan: Ini rancangannya. Saya buat kajian, penulisan, reka bentuk dan pembent
   -> split
 + {band >= 2} [Saya tahu puan mahu ia sempurna, saya pun sama. Bagaimana kalau puan ketuai kajian, saya sediakan slaid, dan kita bentangkan separuh setiap seorang? #tone: warm #lvl: 3 #ladder: propose_split #speak #vocab: ketuai]
   -> split
-+ {band >= 3} [Jelas puan mahu hasilnya tepat, dan saya juga begitu. Apa kata puan menerajui kajian, saya menguruskan slaid, dan kita membahagikan pembentangan? Dengan itu, pelanggan nampak kerja seluruh pasukan. #tone: warm #lvl: 4 #ladder: propose_split #speak #vocab: menerajui]
++ {band >= 3} [Puan nak ia kemas, saya pun. Puan pegang kajian, saya slaid, bentang sama-sama. Baru pelanggan nampak kita satu pasukan. #tone: warm #lvl: 4 #ladder: propose_split #speak #vocab: menerajui]
   -> split
 
 = split
@@ -60,7 +60,7 @@ Puan Tan: Ini lemah. Betulkan.
   -> specifics
 + {band >= 2} [Betul juga. Boleh puan beritahu slaid mana yang paling lemah, dan kenapa? Barulah saya boleh betulkan perkara yang betul. #tone: warm #lvl: 3 #ladder: ask_specifics #speak]
   -> specifics
-+ {band >= 3} [Adil juga, lebih baik saya dengar sekarang daripada hari Jumaat. Boleh tunjukkan slaid yang paling lemah dan apa yang kurang? Dengan itu, saya tidak membuang masa membetulkan perkara yang salah. #tone: warm #lvl: 4 #ladder: ask_specifics #speak #vocab: membuang masa]
++ {band >= 3} [Lagi baik dengar sekarang daripada hari Jumaat. Slaid mana paling lemah, puan, dan apa yang kurang? #tone: warm #lvl: 4 #ladder: ask_specifics #speak #vocab: membuang masa]
   -> specifics
 
 = specifics

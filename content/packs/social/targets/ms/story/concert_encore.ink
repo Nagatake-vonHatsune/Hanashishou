@@ -47,7 +47,7 @@ Penyanyi: Tapi saya masih tak dapat pilih: encore patut lagu laju atau lagu perl
 + {band >= 2} [Saya pilih lagu laju. Di akhir konsert, semua orang mesti nak menyanyi bersama. Awak rasa macam mana? #tone: warm #lvl: 3 #ladder: give_opinion #speak]
   ~ rel_singer += 1
   -> decided
-+ {band >= 3} [Pada pendapat saya, lebih baik ditutup dengan lagu laju: penonton akan pulang dengan gembira, mengingati saat menyanyi bersama. Tapi ini konsert awak; mana yang awak rasa paling sesuai? #tone: warm #lvl: 4 #ladder: give_opinion #speak #vocab: pada pendapat saya]
++ {band >= 3} [Kalau saya, laju. Biar orang balik dengan suara serak. Tapi ini konsert awak, awak rasa yang mana? #tone: warm #lvl: 4 #ladder: give_opinion #speak #vocab: pada pendapat saya]
   ~ rel_singer += 1
   -> decided
 
@@ -79,7 +79,7 @@ Penyanyi: Awak nampak? Semua orang nyanyi encore dengan saya! Terima kasih sebab
 * {band <= 2} [Konsert yang hebat! #tone: warm #lvl: 1 #ladder: compliment_show #speak]
 * {band <= 3} [Konsert itu hebat. Encore itu bahagian yang paling saya suka. #tone: warm #lvl: 2 #ladder: compliment_show #speak]
 * {band >= 3} [Sangat mengagumkan. Bila seluruh dewan menyanyi encore dengan awak, itulah bahagian terbaik! #tone: warm #lvl: 3 #ladder: compliment_show #speak]
-* {band == 4} [Sungguh luar biasa. Menutup dengan lagu laju telah menyatukan seluruh dewan; saya rasa tiada siapa akan melupakannya. #tone: warm #lvl: 4 #ladder: compliment_show #speak]
+* {band == 4} [Meremang bulu roma saya masa encore tu. Pandai awak pilih lagu akhir! #tone: warm #lvl: 4 #ladder: compliment_show #speak]
 -
 {rel_singer >= 2: Penyanyi: Hehe, awak pun tolong jadikannya berlaku! Datang lagi lain kali, okey? Saya simpan tempat dekat pentas untuk awak!|Penyanyi: Terima kasih! Jumpa lagi!}
 Anda ucap terima kasih dengan sesuatu yang khusus, jadi lebih ada makna. #pattern: thanks #framework: thank_specific_impact

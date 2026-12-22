@@ -17,7 +17,7 @@ Isnin pagi. Anda dalam barisan untuk beli kopi dekat pejabat. Ada orang tepuk ba
   ~ rel_aisyah += 1
 * {band >= 3} [Seronok sangat, terima kasih! Pemandangannya berbaloi, walaupun kaki saya masih lenguh hari ini. Awak pula? #tone: warm #lvl: 3 #ladder: share_weekend #speak #vocab: lenguh]
   ~ rel_aisyah += 1
-* {band == 4} [Saya sangat menikmatinya. Pendakian itu hampir membuatkan saya menyerah, tetapi pemandangannya berbaloi. Awak pula? Ada apa-apa yang seronok? #tone: warm #lvl: 4 #ladder: share_weekend #speak #vocab: berbaloi]
+* {band == 4} [Seronok! Separuh jalan tu nak menangis juga, tapi bila sampai atas, terus lupa. Awak pula? #tone: warm #lvl: 4 #ladder: share_weekend #speak #vocab: berbaloi]
   ~ rel_aisyah += 1
 * [Biasa. #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1
@@ -44,7 +44,7 @@ Aisyah: Saya pergi kenduri kahwin sepupu saya di Melaka. Ada satu meja penuh kui
   -> warm_up
 + {band >= 2} [Seronoknya! Kuih apa yang paling sedap? Saya baru pernah cuba kuih lapis. #tone: warm #lvl: 3 #ladder: follow_up_q #speak]
   -> warm_up
-+ {band >= 3} [Itulah jenis kenduri yang terbaik! Kuih mana yang paling memikat hati awak? Saya masih menerokai senarai kuih. #tone: warm #lvl: 4 #ladder: follow_up_q #speak #vocab: memikat hati]
++ {band >= 3} [Macam tu baru kenduri! Banyak-banyak kuih tu, yang mana awak ambil dua kali? #tone: warm #lvl: 4 #ladder: follow_up_q #speak #vocab: memikat hati]
   -> warm_up
 
 = warm_up
@@ -75,7 +75,7 @@ Mula-mula, bina satu cadangan perkataan demi perkataan. #game: sentence_builder:
 * {band <= 2} [Jom pergi Melaka sama-sama bulan depan! #tone: warm #lvl: 1 #ladder: next_plan #speak]
 * {band <= 3} [Apa kata kita pergi Melaka bulan depan? Awak boleh tunjuk kuih yang paling sedap. #tone: warm #lvl: 2 #ladder: next_plan #speak]
 * {band >= 3} [Bagaimana kalau kita ke Melaka bulan depan, pergi dan balik hari? Awak boleh jadi pemandu pelancong kuih saya. #tone: warm #lvl: 3 #ladder: next_plan #speak]
-* {band == 4} [Apa kata kita berkunjung ke Melaka bulan depan? Awak pasti pemandu pelancong kuih yang hebat, dan saya akan memandu. #tone: warm #lvl: 4 #ladder: next_plan #speak]
+* {band == 4} [Bulan depan Melaka, jom? Saya pandu, awak tunjuk kuih mana yang betul-betul sedap. #tone: warm #lvl: 4 #ladder: next_plan #speak]
 * [Mungkin. #tone: neutral #lvl: 1]
   Aisyah: Mungkin? Susahnya nak buat rancangan dengan awak! #explain: one_word_answers
 -

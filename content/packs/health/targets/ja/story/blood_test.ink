@@ -10,7 +10,7 @@ VAR rel_nurse = 0
 * {band <= 2} [すみません。今朝、砂糖入りのコーヒーを飲みました。 #tone: warm #lvl: 1 #ladder: admit_coffee #speak]
 * {band <= 3} [実は、すみません、今朝砂糖入りのコーヒーを飲んでしまったんです。忘れていて。 #tone: warm #lvl: 2 #ladder: admit_coffee #speak]
 * {band >= 3} [申し訳ありません、実は今朝、うっかり砂糖入りのコーヒーを飲んでしまいまして。問題ありますか。 #tone: warm #lvl: 3 #ladder: admit_coffee #speak #vocab: うっかり]
-* {band == 4} [正直に申し上げますと、今朝、無意識に甘いコーヒーを飲んでしまいました。検査結果に影響はございますか。 #tone: warm #lvl: 4 #ladder: admit_coffee #speak]
+* {band == 4} [あっ、すみません！つい、いつもの甘いコーヒーを飲んじゃいました。まずいですか。 #tone: warm #lvl: 4 #ladder: admit_coffee #speak]
 * [はい。 #tone: blunt #lvl: 1]
   「はい」と言いましたが、本当ではありません。結果がまちがってしまうかもしれません。 #explain: be_honest_with_staff
 -
@@ -34,7 +34,7 @@ VAR rel_nurse = 0
   -> rebooked
 + {band >= 2} [正確な結果のほうがいいので、明日の朝に変更していただくことはできますか。 #tone: warm #lvl: 3 #ladder: ask_rebook #speak]
   -> rebooked
-+ {band >= 3} [結果に影響が出るのは避けたいので、恐れ入りますが、明日の朝一番に予約を取り直していただけますでしょうか。 #tone: warm #lvl: 4 #ladder: ask_rebook #speak]
++ {band >= 3} [じゃあ、ちゃんと出直します。明日の朝一番って空いてますか。 #tone: warm #lvl: 4 #ladder: ask_rebook #speak]
   -> rebooked
 
 = rebooked
@@ -64,7 +64,7 @@ VAR rel_nurse = 0
 * {band <= 2} [ありがとうございます。悪いですか。何をしたらいいですか。 #tone: warm #lvl: 1 #ladder: ask_results #speak]
 * {band <= 3} [お電話ありがとうございます。何か重い病気ですか。薬は必要ですか。 #tone: warm #lvl: 2 #ladder: ask_results #speak]
 * {band >= 3} [ご連絡ありがとうございます。薬が必要なほど高いのでしょうか。それとも、今は食事に気をつければいいということですか。 #tone: warm #lvl: 3 #ladder: ask_results #speak]
-* {band == 4} [ご連絡ありがとうございます。確認させていただきたいのですが、境界域ということでしょうか、それとも注意が必要な数値でしょうか。また、現段階で服薬は必要でしょうか。 #tone: warm #lvl: 4 #ladder: ask_results #speak #vocab: 境界域]
+* {band == 4} [高めっていうのは、食事で何とかなるくらいですか。それとも、もう薬ですか。 #tone: warm #lvl: 4 #ladder: ask_results #speak #vocab: 境界域]
 -
 看護師：心配いりませんよ。今はお薬なしで大丈夫です。まずは食事と運動からですね。
 結果をメールで送ってもらいましょう。言葉を順番に並べてください。 #game: sentence_builder:results_email_front

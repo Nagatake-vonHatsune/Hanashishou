@@ -9,7 +9,7 @@ Ahli Farmasi: Hai, boleh saya bantu?
 * {band <= 2} [Saya batuk dan hidung sumbat. Sudah tiga hari. #tone: neutral #lvl: 1 #vocab: hidung sumbat #ladder: describe_cold #speak]
 * {band <= 3} [Hai. Saya batuk dan hidung sumbat sejak tiga hari. Ada ubat untuk itu? #tone: warm #lvl: 2 #ladder: describe_cold #speak]
 * {band >= 3} [Hai. Hidung saya tersumbat dan saya batuk kering sejak tiga hari lalu. Boleh cadangkan sesuatu? #tone: warm #lvl: 3 #ladder: describe_cold #speak #vocab: batuk kering]
-* {band == 4} [Hai. Sejak tiga hari lalu, hidung saya tersumbat dan batuk kering saya tidak berhenti-henti, lebih teruk pada waktu malam. Apakah yang anda cadangkan? #tone: warm #lvl: 4 #ladder: describe_cold #speak #vocab: batuk kering]
+* {band == 4} [Hidung sumbat, batuk kering, dah tiga hari. Malam lagi teruk, tak boleh tidur. Ada ubat apa yang elok? #tone: warm #lvl: 4 #ladder: describe_cold #speak #vocab: batuk kering]
 * [Ubat. #tone: blunt #lvl: 1]
   Ahli Farmasi: Ubat untuk apa, ya? #explain: one_word_answers
 -
@@ -33,7 +33,7 @@ Ahli Farmasi: Ubat ini bagus. Satu biji, tiga kali sehari, selepas makan. #note:
   -> swapped
 + {band >= 2} [Ah, saya memandu untuk kerja, jadi saya tak boleh mengantuk. Ada versi yang tidak menyebabkan rasa mengantuk? #tone: warm #lvl: 3 #ladder: ask_non_drowsy #speak]
   -> swapped
-+ {band >= 3} [Terima kasih kerana memberitahu. Saya memandu sebagai pekerjaan, jadi mengantuk bukan pilihan. Adakah alternatif yang tidak menyebabkan rasa mengantuk? #tone: warm #lvl: 4 #ladder: ask_non_drowsy #speak]
++ {band >= 3} [Oh, nasib baik cakap. Saya memandu untuk cari makan, tak boleh mengantuk langsung. Ada yang lain? #tone: warm #lvl: 4 #ladder: ask_non_drowsy #speak]
   -> swapped
 
 = swapped
@@ -62,7 +62,7 @@ Ulang dos untuk semak. Berapa kali anda makan ubat ini? #recall: dose
 * {band <= 2} [Jadi, satu biji, tiga kali sehari, lepas makan? #tone: warm #lvl: 1 #ladder: read_back_dose #speak]
 * {band <= 3} [Saya nak semak: satu biji tiga kali sehari, selepas makan, betul? #tone: warm #lvl: 2 #ladder: read_back_dose #speak]
 * {band >= 3} [Biar saya pastikan: satu biji tiga kali sehari selepas makan, dan ini jenis yang tidak menyebabkan mengantuk. #tone: warm #lvl: 3 #ladder: read_back_dose #speak]
-* {band == 4} [Untuk memastikan saya faham: satu biji tiga kali sehari selepas makan, dan jika tiada perubahan dalam seminggu, saya perlu berjumpa doktor? #tone: warm #lvl: 4 #ladder: read_back_dose #speak]
+* {band == 4} [Satu biji, tiga kali sehari, lepas makan. Kalau seminggu tak kebah, saya jumpa doktor. Betul? #tone: warm #lvl: 4 #ladder: read_back_dose #speak]
 -
 Ahli Farmasi: Betul. Dan kalau tak baik dalam seminggu, jumpa doktor.
 Minta dia tulis di kotak. Bina ayat satu demi satu perkataan. #game: sentence_builder:pharmacy_write_front

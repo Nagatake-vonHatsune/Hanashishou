@@ -13,7 +13,7 @@ VAR rel_aisyah = 0
   ~ rel_aisyah += 1
 * {band >= 3} [行きたいんだけど、日曜の朝は家族と電話する約束があって。土曜日じゃだめかな？ #tone: warm #lvl: 3 #ladder: counter_offer #speak]
   ~ rel_aisyah += 1
-* {band == 4} [いいね、行きたい！ただ、あいにく日曜の朝は家族とビデオ通話の予定が入ってて。もしよかったら、土曜日にできないかな？一日空いてるから。 #tone: warm #lvl: 4 #ladder: counter_offer #speak]
+* {band == 4} [行きたい！でも日曜の朝は、家族と電話の日なんだ。土曜じゃだめ？ #tone: warm #lvl: 4 #ladder: counter_offer #speak]
   ~ rel_aisyah += 1
 * [無理。日曜はだめ。 #tone: blunt #lvl: 1]
   ~ rel_aisyah -= 1
@@ -38,7 +38,7 @@ VAR rel_aisyah = 0
   -> agreed
 + {band >= 2} [7時半はどうかな？混む前に登れるし、下りたらお昼にそばも食べられるよ。 #tone: warm #lvl: 3 #ladder: suggest_time #speak]
   -> agreed
-+ {band >= 3} [じゃあ、7時半に待ち合わせるのはどう？それなら混雑を避けられるし、下山したらふもとでそばでも食べようよ。 #tone: warm #lvl: 4 #ladder: suggest_time #speak #vocab: 混雑]
++ {band >= 3} [7時半は？空いてるうちに登って、下りたら、ふもとのそば！ #tone: warm #lvl: 4 #ladder: suggest_time #speak #vocab: 混雑]
   -> agreed
 
 = agreed

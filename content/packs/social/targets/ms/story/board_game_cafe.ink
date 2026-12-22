@@ -27,7 +27,7 @@ Rina: Bosan! Peraturan baru. Peraturan saya. Satu: dapat enam, baling lagi. Dua:
   -> agreed
 + {band >= 2} [Biar saya semak: enam bermaksud baling sekali lagi, berhenti di petak awak bermaksud konfeti, dan yang kalah membuat bertih jagung. Itu sahaja? #tone: warm #lvl: 3 #ladder: sum_up_rules #speak]
   -> agreed
-+ {band >= 3} [Baik, kesimpulannya: enam memberi balingan bonus, berhenti di petak awak mencetuskan konfeti, dan yang kalah bertugas membuat bertih jagung. Ada yang saya tertinggal? #tone: warm #lvl: 4 #ladder: sum_up_rules #speak #vocab: kesimpulannya]
++ {band >= 3} [Enam, baling lagi. Petak awak, konfeti. Kalah, masuk dapur buat bertih jagung. Ada lagi? #tone: warm #lvl: 4 #ladder: sum_up_rules #speak #vocab: kesimpulannya]
   -> agreed
 
 = agreed
@@ -58,7 +58,7 @@ Dah hampir tengah malam, dan esok anda kerja.
 * {band <= 2} [Dah lewat. Kita main lagi esok. #tone: warm #lvl: 1 #ladder: rematch_offer #speak]
 * {band <= 3} [Dah lewat sekarang. Apa kata kita lawan semula esok malam? #tone: warm #lvl: 2 #ladder: rematch_offer #speak]
 * {band >= 3} [Sudah lewat, tapi saya memang mahu lawan semula. Masa yang sama esok? #tone: warm #lvl: 3 #ladder: rematch_offer #speak]
-* {band == 4} [Saya terima cabaran itu, tetapi sudah hampir tengah malam. Masa yang sama esok, dan yang kalah buat bertih jagung lagi? #tone: warm #lvl: 4 #ladder: rematch_offer #speak #vocab: terima cabaran]
+* {band == 4} [Boleh, tapi esok! Dah nak pukul dua belas ni. Yang kalah buat bertih jagung lagi, ya. #tone: warm #lvl: 4 #ladder: rematch_offer #speak #vocab: terima cabaran]
 * [Tak. Balik rumah. #tone: blunt #lvl: 1]
   ~ rel_inventor -= 1
   Rina: Wah. Okey. #explain: soften_no_friends

@@ -1,0 +1,86 @@
+{
+  "ask_clarify": [
+    {"text": "はい、わかりました。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "You didn't understand! Ask again: もう一度お願いします.", "ms": "Anda tidak faham! Tanya lagi: もう一度お願いします."}},
+    {"text": "あ、はい、問診票ですね。だいたいわかります。たぶん、大丈夫だと思います。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "だいたい and 大丈夫 hide that you're lost, and you'll get the form anyway. Asking at a desk is normal.", "ms": "だいたい dan 大丈夫 menyembunyikan bahawa anda tidak faham. Bertanya di kaunter ialah perkara biasa."}}
+  ],
+  "describe_symptoms": [
+    {"text": "熱がいます。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Things and conditions take あります: 熱があります.", "ms": "Benda dan keadaan menggunakan あります: 熱があります."}},
+    {"text": "いえ、大したことはないんです。ちょっと熱っぽいだけで。お忙しいのにすみません。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "大したことはない is modest with friends. A doctor may believe it. Give the facts.", "ms": "大したことはない ialah merendah diri dengan kawan. Doktor mungkin mempercayainya. Beri fakta."}}
+  ],
+  "ask_mc": [
+    {"text": "いいえ。今日は仕事に行きません。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "If you're off work, you do need one: はい、診断書をお願いします.", "ms": "Jika anda bercuti, anda memang perlukannya: はい、診断書をお願いします."}},
+    {"text": "お任せします。先生が三日と書いてくだされば、それはもう、喜んで休みます。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "A joke that tells him you want a holiday. Say how many days, and why.", "ms": "Gurauan ini memberitahu dia anda mahu bercuti. Sebut berapa hari, dan sebabnya."}}
+  ],
+  "confirm_instructions": [
+    {"text": "はい。1日1回、食後、3錠飲みます。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "It's one tablet, three times a day: 1日3回、1錠. Not three at once!", "ms": "Sebiji, tiga kali sehari: 1日3回、1錠. Bukan tiga sekali gus!"}},
+    {"text": "はい、だいたいわかりました。前の薬と同じ感じですよね。治ったら、やめてもいいですし。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "治ったらやめる is wrong for antibiotics. With medicine, say the dose back, not だいたい.", "ms": "治ったらやめる salah untuk antibiotik. Dengan ubat, ulang dosnya, bukan だいたい."}}
+  ],
+  "book_appt": [
+    {"text": "歯医者さんが診てもらいたいです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "The dentist does it for you: 歯医者さんに診てもらいたいです.", "ms": "Doktor gigi yang melakukannya: 歯医者さんに診てもらいたいです."}},
+    {"text": "クリーニングだけお願いしたいんですが。いえ、痛いところは特に…まあ、ないです。", "bands": [3, 4], "tone": "warm", "kind": "implication", "why": {"en": "The pause and まあ give you away. If you hide the sore tooth, they'll book too little time.", "ms": "Jeda dan まあ mendedahkan anda. Jika sakit itu disembunyikan, masa yang ditempah tidak cukup."}}
+  ],
+  "reschedule": [
+    {"text": "火曜日はだめです。ほかの日がありますか？どれも。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Ask ほかの日はありますか.", "ms": "Tanya ほかの日はありますか."}},
+    {"text": "火曜日なんですけど、もっと大事な用事ができまして。また今度、こちらから電話します。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "もっと大事な ranks them second, and また今度 leaves the slot empty. 用事が入って says enough.", "ms": "もっと大事な meletakkan mereka di tempat kedua, dan また今度 tidak pasti. 用事が入って sudah cukup."}}
+  ],
+  "ask_plans": [
+    {"text": "はい。1か月いくつですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "For a price, ask いくら: 1か月いくらですか.", "ms": "Untuk harga, tanya いくら: 1か月いくらですか."}},
+    {"text": "まあ、今日は見るだけです。向かいのジムのほうが安いみたいなんで。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "He'll defend his price before you know what's in it. Say when you can come, and let him match a plan.", "ms": "Dia akan mempertahankan harganya sebelum anda tahu isinya. Sebut bila anda boleh datang."}}
+  ],
+  "choose_plan": [
+    {"text": "19時からしか行けません。デイタイムをお願いします。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "デイタイム is for the daytime. After 19:00 you need レギュラー.", "ms": "デイタイム untuk waktu siang. Selepas 19:00, anda perlukan レギュラー."}},
+    {"text": "さっき、夜しか来られないって言いましたよね？", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "He forgot, and よね？ makes him small at his own desk. Give your hours again; the plan chooses itself.", "ms": "Dia terlupa, dan よね？ memalukan dia. Sebut semula masa anda; pelannya akan jelas sendiri."}}
+  ],
+  "pause_request": [
+    {"text": "6週間、出張に行きます。退会をお願いします。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "退会 ends your membership. To pause it, ask for 休会.", "ms": "退会 menamatkan keahlian. Untuk menangguhkannya, minta 休会."}},
+    {"text": "6週間日本にいないので、その間の会費は払いません。よろしくお願いします。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "You've decided for them, with a bow at the end. They may charge you, and be right. Ask about 休会.", "ms": "Anda memutuskan bagi pihak mereka. Mereka mungkin tetap mengenakan caj. Tanya tentang 休会."}}
+  ],
+  "describe_cold": [
+    {"text": "せきと鼻づまりがあります。3日後からです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "3日後 is three days from now. It started 3日前.", "ms": "3日後 ialah tiga hari lagi. Ia bermula 3日前."}},
+    {"text": "いちばん強い抗生物質をください。去年もこれで治ったので、間違いないです。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You've skipped the symptoms and chosen the drug. She can't sell it without a prescription; describe the cough.", "ms": "Anda melangkau simptom dan memilih ubat sendiri. Dia tidak boleh menjualnya tanpa preskripsi; terangkan batuk itu."}}
+  ],
+  "ask_non_drowsy": [
+    {"text": "はい、大丈夫です。仕事で運転します。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "If you drive, it isn't OK! Ask for 眠くならない薬.", "ms": "Jika anda memandu, itu tidak okey! Minta 眠くならない薬."}},
+    {"text": "あー、運転はしますけど、コーヒーを飲めば平気ですよ。もう慣れてますから。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "She warned you for a reason, and you drive for a living. This is no time for 平気です.", "ms": "Dia memberi amaran bersebab, dan anda memandu untuk mencari nafkah. Bukan masa untuk 平気です."}}
+  ],
+  "read_back_dose": [
+    {"text": "1回3錠、1日1回、食後ですね。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Swapped: one tablet, three times a day.", "ms": "Terbalik: sebiji, tiga kali sehari."}},
+    {"text": "1回1錠を1日3回。効かなかったら、2錠にしてもいいですよね？", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "いいですよね pushes her to agree to a double dose. Ask openly: 効かなかったら、どうすればいいですか.", "ms": "いいですよね mendesak dia bersetuju dengan dos berganda. Tanya terbuka: 効かなかったら、どうすればいいですか."}}
+  ],
+  "admit_coffee": [
+    {"text": "はい。今朝、コーヒーだけ飲みました。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "はい agrees that you had nothing. You did: すみません、コーヒーを飲みました.", "ms": "はい mengesahkan anda berpuasa. Tetapi anda minum: すみません、コーヒーを飲みました."}},
+    {"text": "ええ、まあ…「食べては」いないです。はい。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "食べては hides something, and she may not catch it. The result depends on that coffee; name it.", "ms": "食べては menyembunyikan sesuatu. Keputusan bergantung pada kopi itu; sebutkannya."}}
+  ],
+  "ask_rebook": [
+    {"text": "高い結果がほしいです。明日来てもいいですか。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "You want the correct result: 正しい結果. 高い is high.", "ms": "Anda mahu keputusan yang betul: 正しい結果. 高い bermaksud tinggi."}},
+    {"text": "せっかく来たので、このままお願いします。ちょっとくらい高くても気にしません。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "せっかく来たので is a good reason to stay for lunch, not to take a wrong test. She's offering you a better choice.", "ms": "せっかく来たので alasan yang baik untuk makan, bukan untuk ujian yang tidak tepat. Dia menawarkan pilihan yang lebih baik."}}
+  ],
+  "ask_results": [
+    {"text": "ありがとうございます。悪いですか。何がしたらいいですか。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "Ask 何をしたらいいですか.", "ms": "Tanya 何をしたらいいですか."}},
+    {"text": "それ、確かですか。すみませんが、できれば先生から直接聞きたいんですけど。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "You may ask for the doctor, but それ、確かですか doubts her first. Ask what it means; she'll say if you need him.", "ms": "Anda boleh minta doktor, tetapi それ、確かですか meraguinya dahulu. Tanya maksudnya; dia akan beritahu jika perlu."}}
+  ],
+  "describe_pain": [
+    {"text": "腰が痛いです。3週目です。夕方が痛いです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "For how long, say 3週間前から.", "ms": "Untuk tempoh, sebut 3週間前から."}},
+    {"text": "あちこちです。日によって違うし、年のせいですかね。", "bands": [3, 4], "tone": "neutral", "kind": "stance", "why": {"en": "You sound easy-going, but he can't treat あちこち. Tell him where, since when, and what makes it worse.", "ms": "Anda kedengaran santai, tetapi あちこち tidak boleh dirawat. Beritahu di mana, sejak bila, dan apa yang memburukkannya."}}
+  ],
+  "rate_pain": [
+    {"text": "5ぐらいです。座ると楽になります。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Sitting makes it worse. Walking helps: 歩くと楽になります.", "ms": "Duduk memburukkannya. Berjalan membantu: 歩くと楽になります."}},
+    {"text": "いやいや、1くらいです。もっと大変な方もいらっしゃいますし、我慢できますから。", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "我慢 is a virtue almost everywhere but here. A polite 1 gets you the wrong exercises.", "ms": "我慢 ialah sifat terpuji, tetapi bukan di sini. Angka 1 yang sopan membawa senaman yang salah."}}
+  ],
+  "check_exercise": [
+    {"text": "1日10回、2回ずつですね。", "bands": [1, 2], "tone": "neutral", "kind": "meaning", "why": {"en": "Swapped: 10 times each, twice a day.", "ms": "Terbalik: 10 kali setiap satu, dua kali sehari."}},
+    {"text": "わかりました。早く治したいので、毎日倍やります。多少痛くても、我慢して頑張ります！", "bands": [3, 4], "tone": "warm", "kind": "stance", "why": {"en": "頑張ります is admirable, but pain means stop. Ask where the limit is.", "ms": "頑張ります mengagumkan, tetapi sakit bermaksud berhenti. Tanya hadnya."}}
+  ],
+  "say_first_visit": [
+    {"text": "はい。初めです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "\"First time\" is 初めて: 初めてです.", "ms": "\"Kali pertama\" ialah 初めて: 初めてです."}},
+    {"text": "はい、初めてです。いつものところが休みだったので、仕方なく。", "bands": [3, 4], "tone": "neutral", "kind": "implication", "why": {"en": "仕方なく tells them they're second best. They only need to know you're new.", "ms": "仕方なく memberitahu mereka pilihan kedua. Mereka cuma perlu tahu anda baru."}}
+  ],
+  "hand_id": [
+    {"text": "はい、保険証があげます。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "To hand it over, just say はい、保険証です.", "ms": "Untuk menghulurkannya, sebut sahaja はい、保険証です."}},
+    {"text": "保険証ですけど。外国人だから、在留カードも見せろってことですよね。", "bands": [3, 4], "tone": "neutral", "kind": "face", "why": {"en": "見せろってこと puts words in her mouth. She asks every patient for the card. Offer the other one, or don't.", "ms": "見せろってこと meletakkan kata-kata di mulutnya. Dia minta kad itu daripada semua pesakit."}}
+  ],
+  "describe_symptom": [
+    {"text": "のどを痛いです。二日前からです。", "bands": [1, 2], "tone": "neutral", "kind": "grammar", "why": {"en": "What hurts takes が: のどが痛いです.", "ms": "Bahagian yang sakit menggunakan が: のどが痛いです."}},
+    {"text": "もう最悪です。こんなに痛いの、生まれて初めてで。何も食べられないし、もうだめです。", "bands": [3, 4], "tone": "neutral", "kind": "overdone", "why": {"en": "She's deciding how soon you're seen. 生まれて初めて for a sore throat makes her doubt the rest.", "ms": "Dia sedang menentukan giliran anda. 生まれて初めて untuk sakit tekak membuat dia meragui yang lain."}}
+  ]
+}

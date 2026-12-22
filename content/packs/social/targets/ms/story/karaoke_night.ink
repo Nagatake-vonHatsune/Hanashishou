@@ -14,7 +14,7 @@ Pekerja: Hai, selamat datang! Berapa orang, dan berapa jam? #explain: karaoke_bo
 * {band <= 2} [Dua orang, dua jam. #tone: neutral #lvl: 1 #ladder: book_room #speak]
 * {band <= 3} [Dua orang, dua jam, ya. Ada bilik kecil? #tone: warm #lvl: 2 #ladder: book_room #speak]
 * {band >= 3} [Hai, boleh kami dapatkan bilik untuk dua orang, selama dua jam? Bilik kecil pun tidak mengapa. #tone: warm #lvl: 3 #ladder: book_room #speak]
-* {band == 4} [Hai, ada bilik kosong untuk kami berdua? Dua jam sudah memadai, dan bilik kecil pun sesuai. #tone: warm #lvl: 4 #ladder: book_room #speak #vocab: memadai]
+* {band == 4} [Berdua saja, dua jam. Bilik paling kecil pun jadi. #tone: warm #lvl: 4 #ladder: book_room #speak #vocab: memadai]
 * [Bilik. Dua. #tone: blunt #lvl: 1]
   Pekerja: ...Dua orang? Okey. #explain: karaoke_booking
 -
@@ -39,7 +39,7 @@ Mira: Bilik 7! Saya dah buat senarai lima puluh lagu. Lima puluh!
   -> booked
 + {band >= 2} [Maaf, satu lagi: ada minuman panas? Rakan sekerja saya perlukan minuman panas untuk suaranya. #tone: warm #lvl: 3 #ladder: ask_drink #speak]
   -> booked
-+ {band >= 3} [Maaf, satu soalan lagi: adakah minuman percuma itu termasuk minuman panas? Rakan sekerja saya sedang menjaga suaranya untuk lagu-lagu besar. #tone: warm #lvl: 4 #ladder: ask_drink #speak #vocab: termasuk]
++ {band >= 3} [Bang, minuman percuma tu, yang panas ada? Kawan saya nak jaga suara. #tone: warm #lvl: 4 #ladder: ask_drink #speak #vocab: termasuk]
   -> booked
 
 = booked

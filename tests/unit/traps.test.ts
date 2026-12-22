@@ -51,7 +51,6 @@ describe('wrong replies in the content', () => {
   for (const target of index.targets) {
     const packs = index.byTarget[target].packs.map((p) => JSON.parse(fs.readFileSync(`public/content/${target}/packs/${p.id}.json`, 'utf8')) as PackData);
     const all = packs.flatMap((p) => Object.values(p.traps ?? {}).flat());
-    if (!all.length) continue; // Malay and Japanese follow in the next change
     it(`${target}: every key moment outside the tutorial has a plain one and a subtle one`, () => {
       for (const p of packs) for (const key of Object.keys(p.ladders)) {
         if (p.id === 'tutorial') { expect(p.traps?.[key]).toBeUndefined(); continue; }

@@ -16,7 +16,7 @@ VAR rel_hassan = 0
   ~ rel_hassan += 1
 * {band >= 3} [はい、そうです。先週1203号室に引っ越してきたリーと申します。どうぞよろしくお願いします。 #tone: warm #lvl: 3 #ladder: introduce_self #speak]
   ~ rel_hassan += 1
-* {band == 4} [はい、先週1203号室に越してまいりましたリーと申します。まだ慣れないことばかりですが、どうぞよろしくお願いいたします。 #tone: warm #lvl: 4 #ladder: introduce_self #speak #vocab: 慣れる]
+* {band == 4} [はい、先週越してきたリーです。まだエレベーターの場所も間違えるくらいで。よろしくお願いします。 #tone: warm #lvl: 4 #ladder: introduce_self #speak #vocab: 慣れる]
   ~ rel_hassan += 1
 * [はい。 #tone: blunt #lvl: 1]
   ~ rel_hassan -= 1
@@ -57,7 +57,7 @@ VAR rel_hassan = 0
 + {band >= 2} [お忙しいところすみません。ごみの出し方と、資源ごみの日を教えていただけますか。 #tone: warm #lvl: 3 #ladder: ask_rules #speak]
   ~ rel_hassan += 1
   -> rules
-+ {band >= 3} [夜分にすみません。まだこのマンションのことがよくわからなくて。ごみの置き場所と、分別のルールを教えていただけないでしょうか。 #tone: warm #lvl: 4 #ladder: ask_rules #speak #vocab: 分別]
++ {band >= 3} [助かります。実はごみの出し方が全然わからなくて。資源ごみの日って、いつですか。 #tone: warm #lvl: 4 #ladder: ask_rules #speak #vocab: 分別]
   ~ rel_hassan += 1
   -> rules
 

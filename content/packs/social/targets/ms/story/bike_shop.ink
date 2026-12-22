@@ -27,7 +27,7 @@ Siti: Ooh, projek baru! Apa masalahnya?
   -> quote
 + {band >= 2} [Ada bunyi klik yang kuat setiap kali saya menukar gear. Dengar ini. Boleh tolong periksa dan baiki? #tone: warm #lvl: 3 #ladder: describe_fault #speak]
   -> quote
-+ {band >= 3} [Ada bunyi klik yang kuat setiap kali gear ditukar. Biar saya tunjukkan. Saya cuba membaikinya di rumah, jadi bolehkah awak memeriksanya dengan teliti? #tone: warm #lvl: 4 #ladder: describe_fault #speak #vocab: dengan teliti]
++ {band >= 3} [Hon tu nanti dulu! Bila tukar gear, bunyi klik kuat. Saya ada kacau sikit di rumah, jadi tolong tengok betul-betul, ya. #tone: warm #lvl: 4 #ladder: describe_fault #speak #vocab: dengan teliti]
   -> quote
 
 = quote
@@ -59,7 +59,7 @@ Anda perlu basikal itu untuk satu perjalanan pagi Ahad.
 * {band <= 2} [Okey. Tapi tolong siapkan hari Sabtu. Saya nak guna hari Ahad. #tone: warm #lvl: 1 #ladder: agree_extra #speak]
 * {band <= 3} [Okey, tak apa. Boleh siap sebelum Sabtu? Saya nak guna pagi Ahad. #tone: warm #lvl: 2 #ladder: agree_extra #speak]
 * {band >= 3} [Tidak mengapa, teruskan. Asalkan siap sebelum Sabtu petang; saya perlukannya awal pagi Ahad. #tone: warm #lvl: 3 #ladder: agree_extra #speak #vocab: teruskan]
-* {band == 4} [Tiada masalah, sila teruskan dengan alat ganti itu. Cuma, saya perlukannya awal pagi Ahad, jadi bolehkah awak pastikan ia siap sebelum Sabtu petang? #tone: warm #lvl: 4 #ladder: agree_extra #speak #vocab: awal pagi]
+* {band == 4} [Okey, buat sajalah. Cuma petang Sabtu mesti siap, ya, Ahad pagi-pagi saya nak guna. #tone: warm #lvl: 4 #ladder: agree_extra #speak #vocab: awal pagi]
 * [Kenapa mahal sangat? #tone: blunt #lvl: 1]
   Siti: Sebab alat ganti, bukan sebab saya! Nak saya pesan atau tidak? #explain: yes_with_a_condition
 -

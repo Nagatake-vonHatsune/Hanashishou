@@ -10,7 +10,7 @@ Pengunjung: Hai. Benda ini buat apa?
 * {band <= 2} [Hai! Ini dron. Ia hantar barang kecil ke rumah. #tone: warm #lvl: 1 #ladder: explain_gadget #speak]
 * {band <= 3} [Hai! Ini dron kecil yang hantar bungkusan ke balkoni awak. #tone: warm #lvl: 2 #ladder: explain_gadget #speak #vocab: balkoni]
 * {band >= 3} [Hai! Ini dron penghantaran untuk bungkusan kecil. Ia letak terus di balkoni, jadi awak tak perlu turun ke pondok pengawal. #tone: warm #lvl: 3 #ladder: explain_gadget #speak #vocab: balkoni]
-* {band == 4} [Hai! Ringkasnya, ini dron penghantaran yang menghantar bungkusan kecil terus ke balkoni, jadi tidak perlu lagi turun ke pondok pengawal. #tone: warm #lvl: 4 #ladder: explain_gadget #speak]
+* {band == 4} [Dron hantar barang. Bungkusan sampai terus ke balkoni, tak payah lagi turun ambil pakai kain pelikat. #tone: warm #lvl: 4 #ladder: explain_gadget #speak]
 * [Tanya dia. #tone: blunt #lvl: 1]
   Pengunjung: Tanya... siapa? Meja? #explain: explain_simply
 -
@@ -33,7 +33,7 @@ Pengunjung: Hai. Benda ini buat apa?
   -> answered
 + {band >= 2} [Kerisauan yang wajar. Ia cuma terbang ikut laluan tetap atas bangunan, dan ia berhenti di udara jika mengesan orang di bawah. #tone: warm #lvl: 3 #ladder: answer_safety #speak #vocab: mengesan]
   -> answered
-+ {band >= 3} [Kebimbangan yang wajar. Ia hanya mengikut laluan tetap di atas bangunan, dan jika penderianya mengesan sesiapa di bawah, ia akan berlegar sehingga orang itu beralih. #tone: warm #lvl: 4 #ladder: answer_safety #speak #vocab: mengesan]
++ {band >= 3} [Patut pun risau. Laluannya tetap, atas bangunan saja. Kalau nampak orang di bawah, dia berhenti, tunggu orang tu lalu dulu. #tone: warm #lvl: 4 #ladder: answer_safety #speak]
   -> answered
 
 = answered
@@ -64,7 +64,7 @@ Pengunjung: Saya nak bincang lagi. Ada kad?
 * {band <= 2} [Ya! Ini kad dia. Terima kasih sebab datang! #tone: warm #lvl: 1 #ladder: close_politely #speak]
 * {band <= 3} [Mestilah! Ini kad dia. Terima kasih banyak sebab singgah! #tone: warm #lvl: 2 #ladder: close_politely #speak]
 * {band >= 3} [Tentu. Ini kad pengasasnya. Dia otak di sebalik semua ini, jadi dia boleh cerita semuanya. Terima kasih kerana singgah! #tone: warm #lvl: 3 #ladder: close_politely #speak #vocab: otak di sebalik]
-* {band == 4} [Sudah tentu; ini kad pengasasnya. Dialah otak di sebalik semua ini, jadi dia orang yang paling sesuai untuk dihubungi. Terima kasih banyak kerana singgah. #tone: warm #lvl: 4 #ladder: close_politely #speak #vocab: otak di sebalik]
+* {band == 4} [Ada, ini kad dia sendiri. Suka dia kalau dapat bincang. Nak saya beritahu encik akan telefon? #tone: warm #lvl: 4 #ladder: close_politely #speak]
 -
 Pereka: Pembantu. Gerai. Terbaik!
 Beritahu kawan anda berita baik itu. Bina ayat satu demi satu perkataan. #game: sentence_builder:investor_news_front

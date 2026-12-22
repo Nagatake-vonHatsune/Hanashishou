@@ -10,7 +10,7 @@ Farah: Okey, yang paling penting: invois Tan & Co mesti dihantar sebelum hari Kh
 * {band <= 2} [Okey. Invois dulu. Sebelum hari Khamis. #tone: neutral #lvl: 1 #ladder: confirm_priority #speak]
 * {band <= 3} [Okey, jadi invois itu paling penting. Mesti hantar sebelum hari Khamis, kan? #tone: warm #lvl: 2 #ladder: confirm_priority #speak]
 * {band >= 3} [Faham, jadi invois Tan & Co itu keutamaan, dan perlu dihantar sebelum hari Khamis. Betul? #tone: warm #lvl: 3 #ladder: confirm_priority #speak #vocab: keutamaan]
-* {band == 4} [Saya nak pastikan saya faham: invois Tan & Co menjadi keutamaan dan mesti dihantar sebelum hari Khamis, manakala yang lain boleh menunggu sehingga awak kembali? #tone: warm #lvl: 4 #ladder: confirm_priority #speak #vocab: keutamaan]
+* {band == 4} [Tan & Co dulu, sebelum Khamis. Yang lain tunggu awak balik. Beres! #tone: warm #lvl: 4 #ladder: confirm_priority #speak]
 * [Okey. Apa lagi? #tone: blunt #lvl: 1]
   ~ rel_farah -= 1
   Farah: Erm... ada. Saya lebih lega kalau awak ulang tarikh itu. #explain: handover_questions
@@ -34,7 +34,7 @@ Farah: Okey, yang paling penting: invois Tan & Co mesti dihantar sebelum hari Kh
   -> answered
 + {band >= 2} [Kalau timbul masalah dengan invois semasa awak cuti, siapa yang patut saya rujuk? #tone: warm #lvl: 3 #ladder: ask_backup #speak #vocab: timbul]
   -> answered
-+ {band >= 3} [Sekiranya timbul apa-apa masalah berkaitan invois semasa awak bercuti, siapakah orang yang paling sesuai untuk saya rujuk? #tone: warm #lvl: 4 #ladder: ask_backup #speak #vocab: timbul]
++ {band >= 3} [Kalau Tan & Co buat hal masa awak tak ada, saya cari siapa? #tone: warm #lvl: 4 #ladder: ask_backup #speak]
   -> answered
 
 = answered
@@ -63,7 +63,7 @@ Tiada diskaun dalam nota Farah. Anda patut semak dengan siapa? #recall: backup
 * {band <= 2} [Saya tak tahu tentang ini. Saya tanya Daniel dan telefon cik balik. #tone: warm #lvl: 1 #ladder: promise_callback #speak]
 * {band <= 3} [Saya tak pasti tentang diskaun itu. Saya semak dengan Daniel dan telefon cik balik hari ini. #tone: warm #lvl: 2 #ladder: promise_callback #speak]
 * {band >= 3} [Maaf, tiada nota tentang diskaun. Biar saya semak dengan Daniel di Kewangan, dan saya akan hubungi semula sebelum pukul 3. #tone: warm #lvl: 3 #ladder: promise_callback #speak #vocab: hubungi semula]
-* {band == 4} [Terima kasih kerana memaklumkan. Diskaun itu tiada dalam nota Farah, jadi izinkan saya menyemak dengan Daniel di Kewangan dan menghubungi cik semula sebelum pukul 3, sebelum invois dihantar. #tone: warm #lvl: 4 #ladder: promise_callback #speak]
+* {band == 4} [Terima kasih sebab beritahu. Diskaun tu tak ada dalam nota, jadi saya sahkan dulu dengan Kewangan. Sebelum pukul 3 saya telefon cik. #tone: warm #lvl: 4 #ladder: promise_callback #speak]
 * [Tak. Farah tak cakap apa-apa. #tone: blunt #lvl: 1]
   Cik Wong: Oh. Itu tak banyak membantu. #explain: dont_promise_unknown
 -

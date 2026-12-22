@@ -57,7 +57,7 @@ Dr Wong: Hai, silakan duduk. Jadi, apa masalahnya hari ini? #explain: apa_masala
   Dr Wong: Sejak semalam. Okey.
 * {band >= 3} [Saya demam sejak semalam, dan tekak saya agak sakit, terutamanya bila menelan. #tone: neutral #lvl: 3 #ladder: describe_symptoms #speak #vocab: menelan]
   Dr Wong: Sakit bila menelan. Okey.
-* {band == 4} [Saya demam sejak semalam, dan tekak saya sangat sakit, terutamanya semasa menelan. Saya juga berasa sangat letih. #tone: neutral #lvl: 4 #ladder: describe_symptoms #speak #vocab: letih]
+* {band == 4} [Demam dari semalam, doktor. Tekak pun perit, lagi-lagi bila telan air. Badan rasa lemah saja. #tone: neutral #lvl: 4 #ladder: describe_symptoms #speak #vocab: letih]
   Dr Wong: Sangat jelas, terima kasih.
 * [Sakit. #tone: blunt #lvl: 1]
   Dr Wong: Sakit macam mana? Demam? Batuk? Ceritakan lagi.
@@ -77,7 +77,7 @@ Dr Wong: Awak perlukan MC untuk kerja? #explain: msian_mc
 * {band <= 2} [Ya. Saya perlu MC. #tone: neutral #lvl: 1 #ladder: ask_mc #speak]
 * {band <= 3} [Ya, boleh saya dapat MC untuk hari ini? #tone: warm #lvl: 2 #ladder: ask_mc #speak]
 * {band >= 3} [Ya, tolong. Boleh saya dapatkan MC untuk hari ini? Rasanya saya tidak larat bekerja begini. #tone: warm #lvl: 3 #ladder: ask_mc #speak #vocab: larat]
-* {band == 4} [Kalau boleh, ya. Bolehkah saya dapatkan MC untuk hari ini dan esok? Saya tidak mahu menjangkiti rakan sekerja. #tone: warm #lvl: 4 #ladder: ask_mc #speak #vocab: menjangkiti]
+* {band == 4} [Ya, doktor. Kalau dapat sampai esok lagi baik, takut kawan-kawan di pejabat berjangkit pula. #tone: warm #lvl: 4 #ladder: ask_mc #speak #vocab: menjangkiti]
 * [Tak perlu, saya balik kerja. #tone: neutral #lvl: 1]
   Dr Wong: Kalau demam, lebih baik rehat. Saya tulis juga, untuk berjaga-jaga. #vocab: rehat
 -

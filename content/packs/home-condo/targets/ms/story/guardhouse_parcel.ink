@@ -10,7 +10,7 @@ Pengawal: Ya? Boleh saya tolong?
 * {band <= 2} [Helo. Barang saya ada di sini. Boleh saya ambil? #tone: warm #lvl: 1 #ladder: ask_parcel #speak #vocab: ambil]
 * {band <= 3} [Hai, saya rasa barang saya ada di sini. Boleh saya ambil? #tone: warm #lvl: 2 #ladder: ask_parcel #speak #vocab: ambil]
 * {band >= 3} [Hai, saya dapat notifikasi yang barang saya ditinggalkan di sini. Boleh saya ambil? #tone: warm #lvl: 3 #ladder: ask_parcel #speak #vocab: notifikasi]
-* {band == 4} [Hai, saya menerima notifikasi bahawa ada barang ditinggalkan untuk saya di sini. Bolehkah saya mengambilnya? #tone: warm #lvl: 4 #ladder: ask_parcel #speak #vocab: notifikasi]
+* {band == 4} [Bang, ada notifikasi masuk tadi. Barang saya dah sampai, ya? #tone: warm #lvl: 4 #ladder: ask_parcel #speak #vocab: notifikasi]
 * [Barang. Bagi saya. #tone: blunt #lvl: 1]
   ~ rel_guard -= 1
   Pengawal: Bagi apa? Barang siapa? #explain: give_your_unit
@@ -34,7 +34,7 @@ Pengawal: Ya? Boleh saya tolong?
   -> found
 + {band >= 2} [Untuk Unit B-12-3. Blok B, tingkat dua belas. #tone: warm #lvl: 3 #ladder: give_unit #speak #vocab: unit]
   -> found
-+ {band >= 3} [Sepatutnya atas nama Unit B-12-3; iaitu Blok B, tingkat dua belas, unit tiga. #tone: warm #lvl: 4 #ladder: give_unit #speak #vocab: unit]
++ {band >= 3} [B-12-3, bang. Nama Kenji. #tone: warm #lvl: 4 #ladder: give_unit #speak]
   -> found
 
 = found
@@ -62,7 +62,7 @@ Berapa kotak anda ada? #recall: parcels
 * {band <= 2} [Maaf. Saya ada dua kotak, kan? #tone: warm #lvl: 1 #ladder: ask_second #speak]
 * {band <= 3} [Maaf, saya rasa ada dua kotak. Yang kecil di mana? #tone: warm #lvl: 2 #ladder: ask_second #speak]
 * {band >= 3} [Maaf, saya rasa ada dua kotak untuk saya: satu besar dan satu kecil? #tone: warm #lvl: 3 #ladder: ask_second #speak]
-* {band == 4} [Maaf, sekadar memastikan: rasanya sepatutnya ada dua, kotak besar dan satu lagi yang lebih kecil? #tone: warm #lvl: 4 #ladder: ask_second #speak]
+* {band == 4} [Eh, bang, patut ada satu lagi. Kotak kecil. Ada terselit di mana-mana tak? #tone: warm #lvl: 4 #ladder: ask_second #speak]
 * [Mana satu lagi? #tone: blunt #lvl: 1]
   Pengawal: Aiyo, sabar, saya tengah cari.
 -
