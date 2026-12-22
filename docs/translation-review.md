@@ -1114,6 +1114,37 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `primer.next.pack` | More practice | もっと練習 | More practice | Latihan lagi |
 | `primer.nextChapter` | Next chapter | 次の章 | Next chapter | Bab seterusnya |
 | `primer.all` | All chapters | すべての章 | All chapters | Semua bab |
+| `classlesson.title` | Class lessons | 授業プラン |  | Pelajaran kelas |
+| `classlesson.home.sub` | A ready-made two-hour class | そのまま使える2時間の授業 |  | Kelas dua jam yang siap digunakan |
+| `classlesson.lead` | A ready-to-teach two-hour English class for each part of every chapter: two episodes with their openers, a Focus lesson on the same kind of situation, a warm-up, a trouble-spot round, a talk card and a short exam-style check. Open one on the TV and go through its seven parts. | 各章のパートごとに、そのまま教えられる2時間の英語の授業があります。導入文つきの2つのエピソード、同じ場面の集中練習レッスン、ウォームアップ、つまずきやすい点のラウンド、トークカード、短い試験形式の確認。テレビで開いて7つのパートを順に進めます。 |  | Kelas bahasa Inggeris dua jam yang sedia diajar untuk setiap bahagian setiap bab: dua episod dengan pengenalannya, pelajaran Fokus untuk situasi yang sama, aktiviti memanaskan badan, pusingan kesilapan lazim, kad perbualan dan semakan pendek gaya peperiksaan. Buka di TV dan ikut tujuh bahagiannya. |
+| `classlesson.englishOnly` | Class lessons are written for English classes. Set "I'm learning" to English in Settings to open them. | 授業プランは英語の授業用です。開くには設定で「学習する言語」を英語にしてください。 |  | Pelajaran kelas ditulis untuk kelas bahasa Inggeris. Tetapkan "Saya belajar" kepada bahasa Inggeris dalam Tetapan untuk membukanya. |
+| `classlesson.toSettings` | Open Settings | 設定を開く |  | Buka Tetapan |
+| `classlesson.continue` | Continue the lesson, part {stage} | 授業の続き（パート{stage}） |  | Sambung pelajaran, bahagian {stage} |
+| `classlesson.partOf` | part {n} of {total} | パート{n}／{total} |  | bahagian {n} daripada {total} |
+| `classlesson.minutes` | {n} min | {n}分 |  | {n} minit |
+| `classlesson.total` | {n} min in all | 合計{n}分 |  | {n} minit semuanya |
+| `classlesson.part` | Part {n} of {total} | パート{n}／{total} |  | Bahagian {n} daripada {total} |
+| `classlesson.prev` | Previous part | 前のパート |  | Bahagian sebelumnya |
+| `classlesson.next` | Next part | 次のパート |  | Bahagian seterusnya |
+| `classlesson.finish` | Finish the lesson | 授業を終える |  | Tamatkan pelajaran |
+| `classlesson.back` | Back to the class lesson | 授業プランに戻る |  | Kembali ke pelajaran kelas |
+| `classlesson.examPart` | Exam practice · Part {n} | 試験対策・Part {n} |  | Latihan peperiksaan · Bahagian {n} |
+| `classlesson.keys` | Keys: 1 to 4 open a step, → or the clicker moves to the next part. Each step's own keys work inside it. | キー：1〜4でステップを開く、→かクリッカーで次のパートへ。各ステップの中ではそのステップのキーが使えます。 |  | Kekunci: 1 hingga 4 membuka langkah, → atau pengklik pergi ke bahagian seterusnya. Kekunci setiap langkah berfungsi di dalamnya. |
+| `classlesson.recordNote` | Opening a lesson turns class view on, so the Focus steps record nothing. The episodes and the exam check still count for this device's learner. | 授業プランを開くとクラス表示になり、集中練習のステップは記録されません。エピソードと試験の確認は、この端末の学習者の記録に残ります。 |  | Membuka pelajaran menghidupkan paparan kelas, jadi langkah Fokus tidak merekodkan apa-apa. Episod dan semakan peperiksaan masih dikira untuk pelajar pada peranti ini. |
+| `classlesson.stage.warmup` | Warm-up | ウォームアップ |  | Memanaskan badan |
+| `classlesson.stage.episodeA` | Episode 1 | エピソード1 |  | Episod 1 |
+| `classlesson.stage.lesson` | Focus lesson | 集中練習レッスン |  | Pelajaran Fokus |
+| `classlesson.stage.episodeB` | Episode 2 | エピソード2 |  | Episod 2 |
+| `classlesson.stage.trouble` | Trouble spot | つまずきポイント |  | Kesilapan lazim |
+| `classlesson.stage.talk` | Free talk | フリートーク |  | Perbualan bebas |
+| `classlesson.stage.check` | Exit check | 確認テスト |  | Semakan akhir |
+| `classlesson.tip.warmup` | A quick grammar round in class view. Pairs agree on an answer before you reveal it. Keep it brisk: it gets everyone speaking English. | クラス表示で短い文法ラウンド。答えを出す前にペアで相談します。全員が英語を話し始めるよう、テンポよく。 |  | Pusingan tatabahasa yang pendek dalam paparan kelas. Pasangan bersetuju tentang jawapan sebelum anda mendedahkannya. Teruskan dengan rancak supaya semua orang mula bercakap bahasa Inggeris. |
+| `classlesson.tip.episodeA` | Read the opener together and ask the questions, then play the episode on the TV. At each choice the class votes; ask why before you tap. | 導入文を一緒に読んで設問に答えてから、テレビでエピソードを再生。選択肢ではクラスで投票し、タップする前に理由を聞きます。 |  | Baca pengenalan bersama-sama dan tanya soalannya, kemudian mainkan episod di TV. Pada setiap pilihan, kelas mengundi; tanya sebabnya sebelum anda mengetik. |
+| `classlesson.tip.lesson` | The Focus lesson's own five parts, teacher-led: Next reveals first and then moves on. Use its tips on each part's opening card. | 集中練習レッスンの5つのパートを先生主導で。Nextで答えを見せてから次へ。各パートの最初のカードのヒントを使ってください。 |  | Lima bahagian pelajaran Fokus itu sendiri, dipimpin oleh guru: Next mendedahkan jawapan dahulu, kemudian bergerak terus. Gunakan petua pada kad pembuka setiap bahagian. |
+| `classlesson.tip.episodeB` | Same as episode 1, but let a student read the lines aloud and choose. Point back to what the Focus lesson practised. | エピソード1と同じ流れで、今度は学習者にせりふを読ませて選ばせます。集中練習でやったことに結びつけます。 |  | Sama seperti episod 1, tetapi biar pelajar membaca dialog dengan kuat dan membuat pilihan. Kaitkan dengan apa yang dilatih dalam pelajaran Fokus. |
+| `classlesson.tip.trouble` | A round on a slip Japanese speakers often make. Ask the class why the wrong options are wrong. | 日本語話者がよく間違える点のラウンド。間違いの選択肢がなぜ違うのかをクラスに聞きます。 |  | Pusingan tentang kesilapan yang sering dibuat oleh penutur bahasa Jepun. Tanya kelas mengapa pilihan yang salah itu salah. |
+| `classlesson.tip.talk` | Pairs talk for 60 to 90 seconds using the card's questions and phrases, then listen to the model answers together. | カードの質問と表現を使ってペアで60〜90秒話し、そのあと一緒にモデル回答を聞きます。 |  | Pasangan bercakap selama 60 hingga 90 saat menggunakan soalan dan frasa pada kad, kemudian dengar jawapan model bersama-sama. |
+| `classlesson.tip.check` | Ten TOEIC-style sentence questions. Everyone writes an answer before you reveal; note what to go over next time. | TOEIC形式の文の問題10問。全員が答えを書いてから表示し、次回復習することをメモします。 |  | Sepuluh soalan ayat gaya TOEIC. Semua orang menulis jawapan sebelum anda mendedahkannya; catat apa yang perlu diulang kali seterusnya. |
 
 ## shared
 

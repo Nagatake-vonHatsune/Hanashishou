@@ -1,0 +1,119 @@
+// Class lessons (Sam, 22 Dec 2026), end to end on top of the built app, on a laptop-sized screen with keys only where a clicker
+// would do: Home has the tile; #/class lists lessons by setting; a lesson shows seven timed parts with a clock, turns class view
+// on, opens the episode from its step and the chip brings the teacher back to the same part; → moves on and marks the part done;
+// the Focus lesson step opens in class view; the last part offers to finish. Screenshots with SHOTS_DIR.
+// Usage: npm run build && node tests/e2e/class-lesson.mjs
+import { createRequire } from 'node:module';
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const PORT = 4183;
+const URL = `http://localhost:${PORT}/`;
+const SHOTS = process.env.SHOTS_DIR ?? 'test-results';
+fs.mkdirSync(SHOTS, { recursive: true });
+
+const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'pipe' });
+await new Promise((resolve, reject) => {
+  server.stdout.on('data', (d) => String(d).includes(String(PORT)) && resolve());
+  server.on('exit', (code) => reject(new Error(`preview exited ${code}`)));
+  setTimeout(() => reject(new Error('preview did not start')), 20000);
+});
+
+function initScript() {
+  window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
+  const voice = { voiceURI: 'fake', name: 'Fake', lang: 'en-GB', localService: true, default: true };
+  Object.defineProperty(window, 'speechSynthesis', {
+    configurable: true,
+    value: { getVoices: () => [voice], speaking: false, pending: false, cancel() {}, addEventListener() {}, removeEventListener() {}, speak() {} },
+  });
+}
+
+const failures = [];
+const check = (cond, msg) => {
+  if (!cond) {
+    failures.push(msg);
+    console.log(`  ✗ ${msg}`);
+  } else console.log(`  ✓ ${msg}`);
+};
+const vis = (loc) => loc.isVisible().catch(() => false);
+const hash = (page) => page.evaluate(() => location.hash);
+
+const browser = await chromium.launch();
+try {
+  const context = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 1280, height: 720 } });
+  await context.addInitScript(initScript);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto(URL);
+  await page.getByTestId('comfort').waitFor({ timeout: 8000 });
+  for (let i = 0; i < 8 && (await vis(page.getByTestId('comfort'))); i++) await page.getByTestId('comfort-next').click();
+  await page.getByTestId('onboarding-done').click();
+  await page.getByTestId('start-first').waitFor();
+
+  check(await vis(page.getByTestId('home-class')), 'Home has the Class lessons tile');
+  await page.getByTestId('home-class').click();
+  await page.getByTestId('class-lessons').waitFor();
+  const items = page.getByTestId('class-item');
+  await items.first().waitFor();
+  const n = await items.count();
+  check(n >= 20, `the list has a lesson for every part of every chapter (${n})`);
+  if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-list-1280x720.png') });
+
+  await page.locator('[data-testid=class-item][data-id="daily-life/eating-out/1"]').click();
+  await page.getByTestId('class-lesson').waitFor();
+  check((await page.locator('[data-testid=class-timeline] li').count()) === 7, 'seven parts on the timeline');
+  check(/⏱️ 0:0\d \/ 10:00/.test(await page.getByTestId('class-clock').innerText()), 'the clock counts the warm-up against its 10 minutes');
+  check((await page.getByTestId('class-lesson').getAttribute('data-stage')) === 'warmup', 'the lesson opens on the warm-up');
+  if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-lesson-warmup-1280x720.png') });
+
+  // → moves on to episode 1 and marks the warm-up done.
+  await page.keyboard.press('ArrowRight');
+  await page.locator('[data-testid=class-lesson][data-stage=episodeA]').waitFor();
+  check((await page.locator('[data-testid=class-timeline] li.past').count()) === 1, 'the warm-up is marked done');
+  // Its step opens the episode; the chip comes back to the same part.
+  await page.keyboard.press('1');
+  await page.waitForFunction(() => location.hash.startsWith('#/play/daily-life/mamak_order'));
+  await page.getByTestId('class-chip').waitFor();
+  check(true, 'episode 1 opens from its step, with a chip back to the lesson');
+  if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-episode-chip-1280x720.png') });
+  await page.getByTestId('class-chip').click();
+  await page.locator('[data-testid=class-lesson][data-stage=episodeA]').waitFor();
+  check((await hash(page)) === '#/class/daily-life/eating-out/1', 'the chip returns to the lesson, on episode 1');
+
+  // The Focus lesson step opens in class view.
+  await page.locator('[data-testid=class-timeline] button[data-stage=lesson]').click();
+  await page.locator('[data-testid=class-lesson][data-stage=lesson]').waitFor();
+  await page.getByTestId('class-step').first().click();
+  await page.getByTestId('lesson').waitFor({ timeout: 10000 });
+  check(await vis(page.getByTestId('class-bar')), 'the Focus lesson opens in class view');
+  await page.getByTestId('class-chip').click();
+  await page.getByTestId('class-lesson').waitFor();
+
+  // The last part offers to finish; finishing forgets the place.
+  await page.locator('[data-testid=class-timeline] button[data-stage=check]').click();
+  await page.getByTestId('class-finish').waitFor();
+  await page.getByTestId('class-finish').click();
+  await page.getByTestId('class-lessons').waitFor();
+  check(!(await vis(page.getByTestId('class-continue'))), 'after finishing, the list offers no lesson to continue');
+
+  // Phone held sideways.
+  await page.setViewportSize({ width: 844, height: 390 });
+  await page.locator('[data-testid=class-item]').nth(3).click();
+  await page.getByTestId('class-lesson').waitFor();
+  const wide = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1);
+  check(wide, 'nothing is wider than a phone held sideways');
+  if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-lesson-844x390.png') });
+
+  check(errors.length === 0, `no page errors (${errors.join(' | ')})`);
+} finally {
+  await browser.close();
+  server.kill();
+}
+if (failures.length) {
+  console.log(`\n${failures.length} failed`);
+  process.exit(1);
+}
+console.log('\nclass lessons: all passed');
