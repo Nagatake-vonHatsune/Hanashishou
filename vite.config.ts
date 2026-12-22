@@ -34,7 +34,7 @@ export default defineConfig({
       },
       workbox: {
         // Precache the whole app and every content pack so play works in airplane mode.
-        globPatterns: ['**/*.{js,css,html,json,png,svg}'],
+        globPatterns: ['**/*.{js,css,html,json,png,svg,webp}'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,

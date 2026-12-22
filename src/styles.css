@@ -974,6 +974,8 @@ mark.focus-sound { font-weight: 700; }
 
 /* Opener: the passage read or heard before an episode's conversation starts (src/nodes/OpenerCard.tsx). */
 .card.opener { margin-bottom: 10px; }
+.scene-image { margin: 8px 0 4px; }
+.scene-image img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--line); object-fit: cover; }
 .opener-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
 .opener-text p { margin: 6px 0; line-height: 1.55; }
 .opener-text .opener-heading { margin-top: 8px; }

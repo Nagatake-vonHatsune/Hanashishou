@@ -7,6 +7,7 @@ import { t } from '../i18n';
 import { getProfile } from '../store';
 import { PlayContext } from './context';
 import { Furi } from './Furigana';
+import { SceneImage } from './SceneImage';
 import type { Opener, OpenerCheck } from '../content/types';
 
 const KIND_ICON = { scene: '📖', message: '💬', notice: '📋', email: '✉️', announcement: '📢' } as const;
@@ -51,6 +52,7 @@ export function OpenerCard({ opener, onAnswer }: { opener: Opener; onAnswer: (co
         <span aria-hidden="true">{KIND_ICON[opener.kind]} </span>
         {t('opener.title')} · {t(`opener.kind.${opener.kind}`)}
       </div>
+      <SceneImage episodeId={ctx.episodeId} />
       {ctx.canSpeak && (
         <div class="opener-tools">
           <button type="button" class="btn small" onClick={() => listen()} data-testid="opener-listen">🔊 {t('opener.listen')}</button>
