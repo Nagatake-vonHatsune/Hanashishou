@@ -43,7 +43,7 @@
     }
    },
    "subject": "Pertanyaan: harga penghantaran satu kontena ke Yokohama",
-   "body": "{{open}}\n{{purpose}} Kami mahu hantar satu kontena 20 kaki dari Pelabuhan Klang ke Yokohama pada bulan Mac.\n{{request}}\n{{close}}\nYang benar,\nKenji Mori\nKenari Foods Sdn Bhd",
+   "body": "{{open}}\n{{purpose}} Kami mahu hantar satu kontena 20 kaki dari Pelabuhan Klang ke Yokohama pada bulan Mac.\n{{softener}} {{request}}\n{{close}}\nYang benar,\nKenji Mori\nKenari Foods Sdn Bhd",
    "gaps": [
     {
      "id": "open",
@@ -137,6 +137,54 @@
         "en": "Dengan segala hormatnya, memohon jasa baik and perihal pile up. The reader has to dig for the point.",
         "ja": "Dengan segala hormatnya, memohon jasa baik, perihal が重なり、読み手は要点を探さなければなりません。",
         "ja_en": "Dengan segala hormatnya, memohon jasa baik, perihal pile up, and the reader has to search for the point."
+       }
+      }
+     ]
+    },
+    {
+     "id": "softener",
+     "part": "softener",
+     "options": [
+      {
+       "text": "Maaf mengganggu Puan.",
+       "meaning": {
+        "en": "Maaf mengganggu = sorry to trouble you; a short, polite softener before a request.",
+        "ja": "Maaf mengganggu ＝ お手数をおかけします。依頼の前の短く丁寧なクッション言葉。",
+        "ja_en": "Maaf mengganggu = sorry for the trouble. A short polite cushion phrase before a request."
+       },
+       "register": "right",
+       "why": {
+        "en": "A short apology for the trouble, with Puan: polite and natural before you ask.",
+        "ja": "手間をかけることへの短いおわびに Puan を添えて。依頼の前に丁寧で自然です。",
+        "ja_en": "A short apology for the trouble, adding Puan. Polite and natural before a request."
+       }
+      },
+      {
+       "text": "Maaf kacau kejap.",
+       "meaning": {
+        "en": "kacau kejap = bother you a sec (spoken); chatty, fine with a friend, not a new supplier.",
+        "ja": "kacau kejap ＝ ちょっとじゃまする（話し言葉）。会話調で、友人ならよいが初めての取引先には不向き。",
+        "ja_en": "kacau kejap = bother you a moment (spoken). Chatty; fine for a friend, not for a new supplier."
+       },
+       "register": "casual",
+       "why": {
+        "en": "Kacau and kejap are chat words. In a first email to a shipping company they sound too casual.",
+        "ja": "kacau や kejap はチャットの言葉です。運送会社への最初のメールではくだけすぎに聞こえます。",
+        "ja_en": "kacau and kejap are chat words. In a first email to a shipping company they sound too casual."
+       }
+      },
+      {
+       "text": "Dengan rendah diri, saya memohon maaf kerana mengganggu urusan Puan yang amat penting.",
+       "meaning": {
+        "en": "dengan rendah diri = humbly; a long, ceremonial apology, far too heavy for a price question.",
+        "ja": "dengan rendah diri ＝ へりくだって。長く儀礼的なおわびで、料金の問い合わせには重すぎる。",
+        "ja_en": "dengan rendah diri = humbly. A long, ceremonial apology; far too heavy for a price inquiry."
+       },
+       "register": "stiff",
+       "why": {
+        "en": "Asking for a price is normal business. A humble, ceremonial apology sounds stiff.",
+        "ja": "料金をたずねるのは普通の取引です。へりくだった儀礼的なおわびは堅すぎます。",
+        "ja_en": "Asking a price is ordinary business. A humble, ceremonial apology is too stiff."
        }
       }
      ]

@@ -2495,6 +2495,129 @@
     "ja_en": "by + deadline. until is used for something that continues up to that time.",
     "ms": "by + tarikh akhir (by 5 p.m. on Friday); until untuk sesuatu yang berterusan hingga masa itu."
    }
+  },
+  {
+   "id": "pre-46",
+   "type": "choose",
+   "band": 3,
+   "topic": "place",
+   "context": "Email from Hoshizora Trading to a new customer",
+   "prompt": "You'll find the price list ___ page 12 of the catalogue.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = a page, a screen or a surface: on page 12.",
+      "ja": "on ＝ ページ、画面、表面：on page 12。",
+      "ja_en": "on = a page, screen, surface: on page 12.",
+      "ms": "on = halaman, skrin atau permukaan: on page 12."
+     },
+     "why": {
+      "en": "A page is a surface, so it takes on: on page 12, on the website.",
+      "ja": "ページは表面なので on を使います：on page 12, on the website。",
+      "ja_en": "A page is a surface, so on: on page 12, on the website.",
+      "ms": "Halaman ialah permukaan, jadi guna on: on page 12, on the website."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = inside the catalogue as a whole; a page number takes on.",
+      "ja": "in ＝ カタログ全体の中（in the catalogue）。ページ番号には on。",
+      "ja_en": "in = inside the whole catalogue (in the catalogue). Page numbers take on.",
+      "ms": "in = di dalam katalog secara keseluruhan; nombor halaman guna on."
+     },
+     "why": {
+      "en": "In the catalogue is fine, but a page takes on: on page 12.",
+      "ja": "in the catalogue は正しいですが、ページには on を使います：on page 12。",
+      "ja_en": "in the catalogue is correct, but pages take on: on page 12.",
+      "ms": "In the catalogue betul, tetapi halaman guna on: on page 12."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point or place where something happens; not a page.",
+      "ja": "at ＝ 地点や何かが起こる場所。ページには使わない。",
+      "ja_en": "at = a point or place where something happens. Not for pages.",
+      "ms": "at = satu titik atau tempat sesuatu berlaku; bukan untuk halaman."
+     },
+     "why": {
+      "en": "At page 12 is not English. Say on page 12.",
+      "ja": "at page 12 とは言いません。on page 12 です。",
+      "ja_en": "You don't say at page 12. It's on page 12.",
+      "ms": "At page 12 bukan bahasa Inggeris. Sebut on page 12."
+     }
+    }
+   ],
+   "rule": {
+    "en": "on + a page, a screen or a surface: on page 12, on the website, on the wall.",
+    "ja": "on ＋ ページ・画面・表面：on page 12, on the website, on the wall。",
+    "ja_en": "on + page, screen, surface: on page 12, on the website, on the wall.",
+    "ms": "on + halaman, skrin atau permukaan: on page 12, on the website, on the wall."
+   }
+  },
+  {
+   "id": "pre-47",
+   "type": "fix",
+   "band": 4,
+   "topic": "place",
+   "context": "Message to a new colleague at Mutiara Digital",
+   "sentence": "The printer is [in] the end of the corridor, next to the pantry.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point along a line: at the end of the corridor.",
+      "ja": "at ＝ 線上の一点：at the end of the corridor。",
+      "ja_en": "at = a point on a line: at the end of the corridor.",
+      "ms": "at = satu titik di sepanjang garisan: at the end of the corridor."
+     },
+     "why": {
+      "en": "The end of a corridor is a point, so at: at the end of the corridor.",
+      "ja": "廊下の端は一点なので at：at the end of the corridor。",
+      "ja_en": "The end of the corridor is a point, so at: at the end of the corridor.",
+      "ms": "Hujung koridor ialah satu titik, jadi at: at the end of the corridor."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = a surface or a floor: on the third floor; not the end of a corridor.",
+      "ja": "on ＝ 表面や階：on the third floor。廊下の端には使わない。",
+      "ja_en": "on = a surface or floor: on the third floor. Not for the end of a corridor.",
+      "ms": "on = permukaan atau tingkat: on the third floor; bukan hujung koridor."
+     },
+     "why": {
+      "en": "On would put the printer on top of something. A point takes at.",
+      "ja": "on だと何かの上に乗っている意味になります。地点には at を使います。",
+      "ja_en": "on means on top of something. A point takes at.",
+      "ms": "On meletakkan pencetak di atas sesuatu. Titik guna at."
+     }
+    },
+    {
+     "text": "into",
+     "meaning": {
+      "en": "into = movement to the inside; the printer is not moving.",
+      "ja": "into ＝ 中へ入る動き。プリンターは動いていない。",
+      "ja_en": "into = movement to the inside. The printer isn't moving.",
+      "ms": "into = pergerakan ke dalam; pencetak tidak bergerak."
+     },
+     "why": {
+      "en": "Into needs movement (walk into the room). For where a thing is, use at.",
+      "ja": "into には動きが必要です（walk into the room）。物の位置には at を使います。",
+      "ja_en": "into needs movement (walk into the room). For a thing's position, use at.",
+      "ms": "Into perlu pergerakan (walk into the room). Untuk lokasi benda, guna at."
+     }
+    }
+   ],
+   "corrected": "The printer is at the end of the corridor, next to the pantry.",
+   "rule": {
+    "en": "at + a point along a line: at the end of the corridor, at the corner. In the end means finally.",
+    "ja": "at ＋ 線上の一点：at the end of the corridor, at the corner。in the end は「結局」の意味。",
+    "ja_en": "at + a point on a line: at the end of the corridor, at the corner. in the end means \"in the end, finally\".",
+    "ms": "at + satu titik di sepanjang garisan: at the end of the corridor, at the corner. In the end bermaksud akhirnya."
+   }
   }
  ]
 }

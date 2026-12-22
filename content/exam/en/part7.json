@@ -949,6 +949,312 @@
           }
         }
       ]
+    },
+    {
+      "id": "p7-013",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "Kenari Foods: Canteen Upgrade",
+          "body": "The staff canteen on the ground floor will be closed from Monday 11 January to Friday 22 January for an upgrade.\n\nDuring this time, lunch boxes will be delivered to the meeting room on Level 2 at 12 noon each working day. Please order by 10 a.m. using the form on the intranet. Vegetarian and halal choices are available, and each box costs RM8, as before.\n\nWhen the canteen reopens, it will have more seats, a new drinks counter and cashless payment.\n\nWe are sorry for the inconvenience. Questions can be sent to Puan Rosnah in the Admin Department."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-013-q1",
+          "prompt": "What is the notice mainly about?",
+          "options": [
+            "A new menu in the canteen",
+            "A price increase for lunch boxes",
+            "The temporary closure of the canteen",
+            "A change in office working hours"
+          ],
+          "answer": 2,
+          "skill": "main-idea",
+          "why": {
+            "en": "The notice opens by saying the canteen \"will be closed\" for an upgrade, then explains lunch during that time.",
+            "ja": "冒頭で社員食堂が改装のため「閉鎖される」と述べ、その間の昼食について説明しています。"
+          }
+        },
+        {
+          "id": "p7-013-q2",
+          "prompt": "Where can staff get lunch while the work is going on?",
+          "options": [
+            "In the meeting room on Level 2",
+            "At a restaurant near the office",
+            "At the new drinks counter",
+            "In the Admin Department"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "Paragraph 2: lunch boxes \"will be delivered to the meeting room on Level 2\".",
+            "ja": "第2段落に、弁当は「2階の会議室に届けられる」とあります。"
+          }
+        },
+        {
+          "id": "p7-013-q3",
+          "prompt": "In paragraph 2, the word \"choices\" is closest in meaning to",
+          "options": [
+            "decisions",
+            "options",
+            "votes",
+            "changes"
+          ],
+          "answer": 1,
+          "skill": "synonym",
+          "why": {
+            "en": "\"Vegetarian and halal choices are available\" means there are options to pick from, so \"options\" is closest.",
+            "ja": "「ベジタリアンとハラールの choices がある」は選べる品があるという意味なので options が最も近いです。"
+          }
+        },
+        {
+          "id": "p7-013-q4",
+          "prompt": "What is NOT mentioned about the canteen after it reopens?",
+          "options": [
+            "It will have more seats.",
+            "It will have a drinks counter.",
+            "It will accept cashless payment.",
+            "It will open on weekends."
+          ],
+          "answer": 3,
+          "skill": "not-true",
+          "why": {
+            "en": "More seats, a new drinks counter and cashless payment are all listed. Weekend opening is never mentioned.",
+            "ja": "席の増加、新しいドリンクカウンター、キャッシュレス決済は書かれていますが、週末の営業については書かれていません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-014",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "From: Lim Wei Ling <wl.lim@mutiaradigital.example>",
+            "To: All project staff",
+            "Subject: New file-sharing system"
+          ],
+          "body": "Dear all,\n\nFrom 1 February, Mutiara Digital will move all project files from the old shared drive to CloudDesk. The old drive will become read-only on that date and will be switched off at the end of March.\n\nTraining sessions will be held in the training room on 25 and 27 January. Each session lasts one hour, and you only need to attend one. Please register with me by 20 January.\n\nIf you keep personal copies of project files on your laptop, please upload them to CloudDesk before the end of February.\n\nThank you for your cooperation.\n\nLim Wei Ling\nIT Support"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-014-q1",
+          "prompt": "What is the email mainly about?",
+          "options": [
+            "A change to the company's storage system for files",
+            "A new training room for staff",
+            "The purchase of new laptops",
+            "A delay to a client project"
+          ],
+          "answer": 0,
+          "skill": "main-idea",
+          "why": {
+            "en": "The email announces the move of \"all project files from the old shared drive to CloudDesk\" and explains what staff need to do.",
+            "ja": "メールは「すべてのプロジェクトファイルを旧共有ドライブから CloudDesk へ移す」ことを知らせ、社員がすべきことを説明しています。"
+          }
+        },
+        {
+          "id": "p7-014-q2",
+          "prompt": "In paragraph 2, the word \"attend\" is closest in meaning to",
+          "options": [
+            "look after",
+            "pay for",
+            "go to",
+            "write about"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "\"You only need to attend one\" session means you only need to go to one, so \"go to\" is closest.",
+            "ja": "「1回だけ attend すればよい」は1回だけ出席すればよいという意味なので go to が最も近いです。"
+          }
+        },
+        {
+          "id": "p7-014-q3",
+          "prompt": "By when must staff sign up for training?",
+          "options": [
+            "25 January",
+            "1 February",
+            "20 January",
+            "The end of March"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "Paragraph 2: \"Please register with me by 20 January.\"",
+            "ja": "第2段落に「1月20日までに私に登録してください」とあります。"
+          }
+        },
+        {
+          "id": "p7-014-q4",
+          "prompt": "What will most likely happen to the old shared drive in April?",
+          "options": [
+            "Staff will be trained to use it.",
+            "It will no longer be available.",
+            "It will be moved to CloudDesk.",
+            "It will become read-only."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "The old drive \"will be switched off at the end of March\", so by April it cannot be used. It becomes read-only earlier, on 1 February.",
+            "ja": "旧ドライブは「3月末に停止される」ので、4月には使えません。読み取り専用になるのはそれより前の2月1日です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-015",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Tsubame Components Wins Green Factory Award",
+          "body": "PENANG: Tsubame Components' plant in Bayan Lepas has won this year's Green Factory Award from the Penang Manufacturers' Association.\n\nThe judges praised the plant for cutting its electricity use by 18 percent in two years. Most of the savings came from solar panels on the roof and new cooling equipment installed last year.\n\nThe plant also recycles nearly all of its packaging waste. \"Our staff suggested many of these ideas themselves,\" said plant manager Ms Kavitha Raman.\n\nThe company now plans to add electric-vehicle charging points to the staff car park by the middle of next year."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-015-q1",
+          "prompt": "What is the article mainly about?",
+          "options": [
+            "A new factory opening in Penang",
+            "A prize given to a factory",
+            "A shortage of electricity in Penang",
+            "A company hiring more staff"
+          ],
+          "answer": 1,
+          "skill": "main-idea",
+          "why": {
+            "en": "The article reports that the plant \"has won this year's Green Factory Award\" and explains why.",
+            "ja": "記事は工場が「今年のグリーン工場賞を受賞した」ことを伝え、その理由を説明しています。"
+          }
+        },
+        {
+          "id": "p7-015-q2",
+          "prompt": "What is NOT given as a reason the plant uses less electricity?",
+          "options": [
+            "Solar panels",
+            "New cooling equipment",
+            "Shorter working hours",
+            "Changes made last year"
+          ],
+          "answer": 2,
+          "skill": "not-true",
+          "why": {
+            "en": "The savings came \"from solar panels on the roof and new cooling equipment installed last year\". Working hours are not mentioned.",
+            "ja": "節電は「屋根の太陽光パネルと昨年導入した新しい冷却設備」によるものです。勤務時間については書かれていません。"
+          }
+        },
+        {
+          "id": "p7-015-q3",
+          "prompt": "In paragraph 2, the word \"praised\" is closest in meaning to",
+          "options": [
+            "checked",
+            "spoke well of",
+            "paid",
+            "asked about"
+          ],
+          "answer": 1,
+          "skill": "synonym",
+          "why": {
+            "en": "Judges who \"praised the plant\" said good things about it, so \"spoke well of\" is closest.",
+            "ja": "審査員が工場を praised したとは、良く言った（褒めた）という意味なので spoke well of が最も近いです。"
+          }
+        },
+        {
+          "id": "p7-015-q4",
+          "prompt": "According to Ms Raman, where did many of the ideas come from?",
+          "options": [
+            "The judges",
+            "Other factories",
+            "Employees at the plant",
+            "The Penang government"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "Ms Raman says, \"Our staff suggested many of these ideas themselves.\"",
+            "ja": "Raman さんは「アイデアの多くは社員自身が提案した」と述べています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-016",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "memo",
+          "title": "MEMO",
+          "head": [
+            "To: Department heads",
+            "From: Hiroshi Kato, General Manager, Midori Engineering (M) Sdn Bhd",
+            "Date: 4 January",
+            "Subject: Travel budget for the first quarter"
+          ],
+          "body": "As you know, airfares to Japan have risen sharply since October. To stay within this year's budget, I am asking each department to review its travel plans for January to March.\n\nPlease postpone any trip that is not linked to a customer or to an urgent problem at a plant. Where possible, hold meetings with head office online instead. Trips that are already booked may go ahead.\n\nSend me a list of your planned trips, with the reason for each one, by 15 January. Finance will then confirm the budget for each department before the end of the month."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-016-q1",
+          "prompt": "What is the memo mainly about?",
+          "options": [
+            "Opening a new office in Japan",
+            "Reducing travel costs",
+            "Hiring finance staff",
+            "A meeting with a customer"
+          ],
+          "answer": 1,
+          "skill": "main-idea",
+          "why": {
+            "en": "The memo asks departments to review travel \"to stay within this year's budget\" because airfares have risen.",
+            "ja": "航空運賃の上昇を受け、「今年の予算内に収める」ため出張計画の見直しを求めるメモです。"
+          }
+        },
+        {
+          "id": "p7-016-q2",
+          "prompt": "Why did Mr Kato write the memo?",
+          "options": [
+            "To announce a new travel agent",
+            "To thank staff for a successful year",
+            "To report a problem at a plant",
+            "To ask managers to cut back on trips"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "He asks each department to \"postpone any trip that is not linked to a customer or to an urgent problem\" and to send a list of planned trips.",
+            "ja": "「顧客や緊急の問題に関係しない出張は延期する」よう各部署に求め、予定出張のリスト提出を依頼しています。"
+          }
+        },
+        {
+          "id": "p7-016-q3",
+          "prompt": "What can be inferred about a trip to visit a customer in Japan in February?",
+          "options": [
+            "It must be cancelled.",
+            "It may still take place.",
+            "It will be paid for by the customer.",
+            "It must be held online."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "Only trips \"not linked to a customer or to an urgent problem\" should be postponed, so a customer visit may still go ahead.",
+            "ja": "延期対象は「顧客や緊急の問題に関係しない出張」だけなので、顧客訪問はそのまま実施できると考えられます。"
+          }
+        }
+      ]
     }
   ]
 }

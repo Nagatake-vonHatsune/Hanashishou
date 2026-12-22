@@ -2544,6 +2544,392 @@
     "ja_en": "There are also expressions you just have to memorise: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity.",
     "ms": "Sesetengah frasa perlu dihafal: at night, at the end of, in the end, on TV, on leave, on track, on site, in stock, at full capacity."
    }
+  },
+  {
+   "id": "ioa-46",
+   "type": "choose",
+   "band": 2,
+   "topic": "zero",
+   "context": "Notice in the staff room at Kenari Foods",
+   "prompt": "The new canteen opens ___.",
+   "options": [
+    {
+     "text": "next Monday",
+     "meaning": {
+      "en": "next Monday = the Monday after this one; no in, on or at before next.",
+      "ja": "next Monday ＝ 来週の月曜日。next の前に in, on, at はつけない。",
+      "ja_en": "next Monday = Monday next week. Don't put in, on, at before next.",
+      "ms": "next Monday = Isnin minggu depan; tiada in, on atau at sebelum next."
+     },
+     "why": {
+      "en": "Next already places the day, so no preposition: opens next Monday.",
+      "ja": "next が日を示しているので前置詞は不要です：opens next Monday。",
+      "ja_en": "Since next shows the day, no preposition is needed: opens next Monday.",
+      "ms": "Next sudah menunjukkan hari, jadi tiada kata sendi: opens next Monday."
+     }
+    },
+    {
+     "text": "on next Monday",
+     "meaning": {
+      "en": "on next Monday = not used; with next, drop on.",
+      "ja": "on next Monday ＝ 使わない。next があれば on を取る。",
+      "ja_en": "on next Monday = not used. If there is next, remove on.",
+      "ms": "on next Monday = tidak digunakan; dengan next, buang on."
+     },
+     "why": {
+      "en": "On goes with a day (on Monday), but not when next comes first.",
+      "ja": "曜日には on を使います（on Monday）が、next がつくと使いません。",
+      "ja_en": "Days take on (on Monday), but not when next is attached.",
+      "ms": "On digunakan dengan hari (on Monday), tetapi tidak apabila ada next."
+     }
+    },
+    {
+     "text": "at Monday",
+     "meaning": {
+      "en": "at Monday = wrong; days take on, and next Monday takes nothing.",
+      "ja": "at Monday ＝ 誤り。曜日は on、next Monday には何もつけない。",
+      "ja_en": "at Monday = wrong. Days take on, and next Monday takes nothing.",
+      "ms": "at Monday = salah; hari guna on, dan next Monday tanpa apa-apa."
+     },
+     "why": {
+      "en": "At is for clock times (at 9 a.m.). A day takes on, and next Monday takes none.",
+      "ja": "at は時刻に使います（at 9 a.m.）。曜日は on、next Monday には前置詞をつけません。",
+      "ja_en": "at is used for clock times (at 9 a.m.). Days are on, and no preposition on next Monday.",
+      "ms": "At untuk waktu jam (at 9 a.m.). Hari guna on, dan next Monday tanpa kata sendi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "No in, on or at before next, last, this, every, today or tomorrow: see you next Tuesday.",
+    "ja": "next, last, this, every, today, tomorrow の前には in, on, at をつけません：see you next Tuesday。",
+    "ja_en": "Don't attach in, on, at before next, last, this, every, today, tomorrow: see you next Tuesday.",
+    "ms": "Tiada in, on atau at sebelum next, last, this, every, today atau tomorrow: see you next Tuesday."
+   }
+  },
+  {
+   "id": "ioa-47",
+   "type": "choose",
+   "band": 3,
+   "topic": "zero",
+   "context": "Email to a supplier at Tsubame Components",
+   "prompt": "We placed the order ___, so it should arrive soon.",
+   "options": [
+    {
+     "text": "last Tuesday",
+     "meaning": {
+      "en": "last Tuesday = the most recent Tuesday; no preposition before last.",
+      "ja": "last Tuesday ＝ この前の火曜日。last の前に前置詞はつけない。",
+      "ja_en": "last Tuesday = the most recent Tuesday. No preposition before last.",
+      "ms": "last Tuesday = Selasa lepas; tiada kata sendi sebelum last."
+     },
+     "why": {
+      "en": "Last places the day already: we placed it last Tuesday.",
+      "ja": "last がすでに日を示しています：we placed it last Tuesday。",
+      "ja_en": "last already shows the day: we placed it last Tuesday.",
+      "ms": "Last sudah menunjukkan hari: we placed it last Tuesday."
+     }
+    },
+    {
+     "text": "on last Tuesday",
+     "meaning": {
+      "en": "on last Tuesday = not used; last takes no preposition.",
+      "ja": "on last Tuesday ＝ 使わない。last には前置詞をつけない。",
+      "ja_en": "on last Tuesday = not used. last takes no preposition.",
+      "ms": "on last Tuesday = tidak digunakan; last tanpa kata sendi."
+     },
+     "why": {
+      "en": "A Japanese speaker often adds on because of 先週の火曜日に. English drops it with last.",
+      "ja": "「先週の火曜日に」の「に」につられて on を足しがちですが、last があれば不要です。",
+      "ja_en": "People tend to add on, influenced by \"ni\" in senshū no kayōbi ni, but with last it is unnecessary.",
+      "ms": "Penutur Jepun sering tambah on kerana に dalam 先週の火曜日に. Bahasa Inggeris buang on dengan last."
+     }
+    },
+    {
+     "text": "in Tuesday",
+     "meaning": {
+      "en": "in Tuesday = wrong; days take on, never in.",
+      "ja": "in Tuesday ＝ 誤り。曜日は on で、in は使わない。",
+      "ja_en": "in Tuesday = wrong. Days take on, never in.",
+      "ms": "in Tuesday = salah; hari guna on, bukan in."
+     },
+     "why": {
+      "en": "In is for months and years (in May, in 2026). A day takes on, and last Tuesday takes none.",
+      "ja": "in は月や年に使います（in May, in 2026）。曜日は on、last Tuesday には何もつけません。",
+      "ja_en": "in is used for months and years (in May, in 2026). Days take on, last Tuesday takes nothing.",
+      "ms": "In untuk bulan dan tahun (in May, in 2026). Hari guna on, dan last Tuesday tanpa apa-apa."
+     }
+    }
+   ],
+   "rule": {
+    "en": "No in, on or at before next, last, this, every, today or tomorrow: see you next Tuesday.",
+    "ja": "next, last, this, every, today, tomorrow の前には in, on, at をつけません：see you next Tuesday。",
+    "ja_en": "Don't attach in, on, at before next, last, this, every, today, tomorrow: see you next Tuesday.",
+    "ms": "Tiada in, on atau at sebelum next, last, this, every, today atau tomorrow: see you next Tuesday."
+   }
+  },
+  {
+   "id": "ioa-48",
+   "type": "choose",
+   "band": 4,
+   "topic": "zero",
+   "context": "Planning call with Midori Engineering",
+   "prompt": "The audit team visits our plant ___ quarter.",
+   "options": [
+    {
+     "text": "every",
+     "meaning": {
+      "en": "every = each one, again and again; every quarter takes no preposition.",
+      "ja": "every ＝ 毎回。every quarter には前置詞をつけない。",
+      "ja_en": "every = each time. No preposition on every quarter.",
+      "ms": "every = setiap; every quarter tanpa kata sendi."
+     },
+     "why": {
+      "en": "Time words with every take no in, on or at: every quarter, every Friday.",
+      "ja": "every のついた時の語には in, on, at をつけません：every quarter, every Friday。",
+      "ja_en": "Time words with every take no in, on, at: every quarter, every Friday.",
+      "ms": "Perkataan masa dengan every tanpa in, on atau at: every quarter, every Friday."
+     }
+    },
+    {
+     "text": "in every",
+     "meaning": {
+      "en": "in every = not used with time words; say every quarter.",
+      "ja": "in every ＝ 時の語には使わない。every quarter と言う。",
+      "ja_en": "in every = not used for time words. Say every quarter.",
+      "ms": "in every = tidak digunakan untuk masa; sebut every quarter."
+     },
+     "why": {
+      "en": "Drop in before every: every quarter. In fits in the first quarter.",
+      "ja": "every の前の in は取ります：every quarter。in は in the first quarter なら使えます。",
+      "ja_en": "Remove in before every: every quarter. in works in in the first quarter.",
+      "ms": "Buang in sebelum every: every quarter. In sesuai untuk in the first quarter."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = days and dates (on Friday); a quarter is not a day.",
+      "ja": "on ＝ 曜日や日付（on Friday）。quarter は日ではない。",
+      "ja_en": "on = days and dates (on Friday). A quarter is not a day.",
+      "ms": "on = hari dan tarikh (on Friday); suku tahun bukan hari."
+     },
+     "why": {
+      "en": "On quarter is not English. To say how often, use every: every quarter.",
+      "ja": "on quarter とは言いません。頻度は every で：every quarter。",
+      "ja_en": "You don't say on quarter. For frequency use every: every quarter.",
+      "ms": "On quarter bukan bahasa Inggeris. Untuk kekerapan, guna every: every quarter."
+     }
+    }
+   ],
+   "rule": {
+    "en": "No in, on or at before next, last, this, every, today or tomorrow: see you next Tuesday.",
+    "ja": "next, last, this, every, today, tomorrow の前には in, on, at をつけません：see you next Tuesday。",
+    "ja_en": "Don't attach in, on, at before next, last, this, every, today, tomorrow: see you next Tuesday.",
+    "ms": "Tiada in, on atau at sebelum next, last, this, every, today atau tomorrow: see you next Tuesday."
+   }
+  },
+  {
+   "id": "ioa-49",
+   "type": "fix",
+   "band": 3,
+   "topic": "zero",
+   "context": "Message to a colleague",
+   "sentence": "I'll send you the slides [in] tomorrow morning.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "no preposition = before today, tomorrow and yesterday: tomorrow morning.",
+      "ja": "前置詞なし ＝ today, tomorrow, yesterday の前：tomorrow morning。",
+      "ja_en": "No preposition = before today, tomorrow, yesterday: tomorrow morning.",
+      "ms": "tiada kata sendi = sebelum today, tomorrow dan yesterday: tomorrow morning."
+     },
+     "why": {
+      "en": "Tomorrow works like next: no in, on or at. Send them tomorrow morning.",
+      "ja": "tomorrow は next と同じく in, on, at をつけません：tomorrow morning。",
+      "ja_en": "tomorrow, like next, takes no in, on, at: tomorrow morning.",
+      "ms": "Tomorrow sama seperti next: tiada in, on atau at. Send them tomorrow morning."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = not used before tomorrow.",
+      "ja": "on ＝ tomorrow の前には使わない。",
+      "ja_en": "on = not used before tomorrow.",
+      "ms": "on = tidak digunakan sebelum tomorrow."
+     },
+     "why": {
+      "en": "Not on tomorrow morning: tomorrow already places the time.",
+      "ja": "on tomorrow morning とは言いません。tomorrow が時を示しています。",
+      "ja_en": "You don't say on tomorrow morning; tomorrow shows the time.",
+      "ms": "Bukan on tomorrow morning: tomorrow sudah menunjukkan masa."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = clock times (at 9); not before tomorrow.",
+      "ja": "at ＝ 時刻（at 9）。tomorrow の前には使わない。",
+      "ja_en": "at = clock times (at 9). Not before tomorrow.",
+      "ms": "at = waktu jam (at 9); bukan sebelum tomorrow."
+     },
+     "why": {
+      "en": "At fits a clock time: tomorrow at 9. Before tomorrow, use nothing.",
+      "ja": "at は時刻に使います：tomorrow at 9。tomorrow の前には何もつけません。",
+      "ja_en": "at is for clock times: tomorrow at 9. Put nothing before tomorrow.",
+      "ms": "At sesuai untuk waktu jam: tomorrow at 9. Sebelum tomorrow, tiada apa-apa."
+     }
+    }
+   ],
+   "corrected": "I'll send you the slides tomorrow morning.",
+   "rule": {
+    "en": "No in, on or at before next, last, this, every, today or tomorrow: see you next Tuesday.",
+    "ja": "next, last, this, every, today, tomorrow の前には in, on, at をつけません：see you next Tuesday。",
+    "ja_en": "Don't attach in, on, at before next, last, this, every, today, tomorrow: see you next Tuesday.",
+    "ms": "Tiada in, on atau at sebelum next, last, this, every, today atau tomorrow: see you next Tuesday."
+   }
+  },
+  {
+   "id": "ioa-50",
+   "type": "build",
+   "band": 4,
+   "topic": "zero",
+   "context": "Update to the sales team at Hoshizora Trading",
+   "target": "We moved the launch to this Thursday.",
+   "distractors": [
+    "on"
+   ],
+   "direction": "back",
+   "rule": {
+    "en": "No in, on or at before next, last, this, every, today or tomorrow: see you next Tuesday.",
+    "ja": "next, last, this, every, today, tomorrow の前には in, on, at をつけません：see you next Tuesday。",
+    "ja_en": "Don't attach in, on, at before next, last, this, every, today, tomorrow: see you next Tuesday.",
+    "ms": "Tiada in, on atau at sebelum next, last, this, every, today atau tomorrow: see you next Tuesday."
+   }
+  },
+  {
+   "id": "ioa-51",
+   "type": "choose",
+   "band": 2,
+   "topic": "transport",
+   "context": "Message to the office manager",
+   "prompt": "I think I left my umbrella ___ the bus this morning.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = buses, trains and planes, where you can stand or walk: on the bus.",
+      "ja": "on ＝ バス、電車、飛行機など立ったり歩いたりできる乗り物：on the bus。",
+      "ja_en": "on = vehicles you can stand or walk in, like buses, trains, planes: on the bus.",
+      "ms": "on = bas, kereta api dan kapal terbang, tempat anda boleh berdiri atau berjalan: on the bus."
+     },
+     "why": {
+      "en": "A bus takes on: you leave things on the bus, not in it.",
+      "ja": "バスには on を使います：on the bus。",
+      "ja_en": "Buses take on: on the bus.",
+      "ms": "Bas guna on: tinggal barang on the bus."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = for cars and taxis; a bus takes on.",
+      "ja": "in ＝ 車やタクシー用。バスには on。",
+      "ja_en": "in = for cars and taxis. A bus takes on.",
+      "ms": "in = untuk kereta dan teksi; bas guna on."
+     },
+     "why": {
+      "en": "In is for cars and taxis. Big public transport takes on: on the bus.",
+      "ja": "in は車やタクシーに使います。大きな公共交通機関は on です：on the bus。",
+      "ja_en": "in is used for cars and taxis. Large public transport is on: on the bus.",
+      "ms": "In untuk kereta dan teksi. Pengangkutan awam besar guna on: on the bus."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point, like at the bus stop; inside the bus, say on the bus.",
+      "ja": "at ＝ at the bus stop のような地点。バスの中なら on the bus。",
+      "ja_en": "at = a point like at the bus stop. Inside the bus, on the bus.",
+      "ms": "at = satu titik, seperti at the bus stop; di dalam bas, sebut on the bus."
+     },
+     "why": {
+      "en": "At the bus would mean next to it. You were riding it: on the bus.",
+      "ja": "at the bus だとバスのそばの意味になります。乗っていたなら on the bus。",
+      "ja_en": "at the bus means beside it. If you were riding, on the bus.",
+      "ms": "At the bus bermaksud di sebelahnya. Anda menaikinya: on the bus."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Transport: on a bus, train or plane (you can walk inside); in a car or taxi (you only sit).",
+    "ja": "乗り物：バス・電車・飛行機は on（中を歩ける）、車・タクシーは in（座るだけ）。",
+    "ja_en": "Vehicles: bus, train, plane are on (can walk inside), car, taxi are in (only sit).",
+    "ms": "Pengangkutan: on a bus, train atau plane (boleh berjalan di dalam); in a car atau taxi (hanya duduk)."
+   }
+  },
+  {
+   "id": "ioa-52",
+   "type": "fix",
+   "band": 4,
+   "topic": "transport",
+   "context": "Report after a site visit for Seri Mas Logistics",
+   "sentence": "We went over the plan [on] the client's car on the way to the plant.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = cars and taxis, where you sit and can't stand: in the client's car.",
+      "ja": "in ＝ 車やタクシーなど座るだけの乗り物：in the client's car。",
+      "ja_en": "in = vehicles where you only sit, like cars and taxis: in the client's car.",
+      "ms": "in = kereta dan teksi, tempat anda duduk sahaja: in the client's car."
+     },
+     "why": {
+      "en": "A car takes in: we talked in the client's car.",
+      "ja": "車には in を使います：in the client's car。",
+      "ja_en": "Cars take in: in the client's car.",
+      "ms": "Kereta guna in: in the client's car."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point, like at the car park; inside a car, say in.",
+      "ja": "at ＝ at the car park のような地点。車の中なら in。",
+      "ja_en": "at = a point like at the car park. Inside a car, in.",
+      "ms": "at = satu titik, seperti at the car park; di dalam kereta, sebut in."
+     },
+     "why": {
+      "en": "At the car would mean beside it, not inside it.",
+      "ja": "at the car だと車の中ではなく、そばの意味になります。",
+      "ja_en": "at the car means beside it, not inside.",
+      "ms": "At the car bermaksud di sebelahnya, bukan di dalamnya."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = how you travel, with no article: by car; not by the client's car.",
+      "ja": "by ＝ 移動手段（冠詞なし）：by car。by the client's car とは言わない。",
+      "ja_en": "by = means of travel (no article): by car. You don't say by the client's car.",
+      "ms": "by = cara perjalanan, tanpa artikel: by car; bukan by the client's car."
+     },
+     "why": {
+      "en": "By car says how you travel. Here the car is a place where you talked: in the client's car.",
+      "ja": "by car は移動手段です。ここは話した場所なので in the client's car。",
+      "ja_en": "by car is the means of travel. Here it is the place you talked, so in the client's car.",
+      "ms": "By car menyatakan cara perjalanan. Di sini kereta ialah tempat bercakap: in the client's car."
+     }
+    }
+   ],
+   "corrected": "We went over the plan in the client's car on the way to the plant.",
+   "rule": {
+    "en": "Transport: on a bus, train or plane (you can walk inside); in a car or taxi (you only sit).",
+    "ja": "乗り物：バス・電車・飛行機は on（中を歩ける）、車・タクシーは in（座るだけ）。",
+    "ja_en": "Vehicles: bus, train, plane are on (can walk inside), car, taxi are in (only sit).",
+    "ms": "Pengangkutan: on a bus, train atau plane (boleh berjalan di dalam); in a car atau taxi (hanya duduk)."
+   }
   }
  ]
 }
