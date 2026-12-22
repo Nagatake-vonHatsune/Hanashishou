@@ -142,7 +142,7 @@ Each minigame is a self-contained module with a standard interface (input: promp
 
 **MVP minigames:**
 
-1. **Sentence Builder:** assemble a sentence from word tiles. Variants: build from the front, or build from the back (start with the end of the sentence).
+1. **Sentence Builder:** assemble a sentence from word tiles, front to back (the first word first). The build-from-the-back variant was dropped on 22 December 2026 (Sam: "Only have it front to back").
 2. **Phrase Fit:** fit phrase chunks together to complete a longer sentence (for example opener + request + reason + softener).
 
 3. **Vocabulary Trainer:** see section 8.1. Runs both as a standalone mode from Home and as a short minigame inside scenes.

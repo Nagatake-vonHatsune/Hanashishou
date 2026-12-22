@@ -453,8 +453,6 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `ladder.yours` | your choice | あなたの選択 |  | pilihan anda |
 | `pattern.title` | Pattern | 会話の型 |  | Corak |
 | `game.sentence_builder` | Sentence Builder | 文づくり |  | Bina Ayat |
-| `game.sentence_builder.front` | build from the front | 前から組み立てる |  | bina dari depan |
-| `game.sentence_builder.back` | build from the back: start with the last word | 後ろから組み立てる：最後の単語から始めよう |  | bina dari belakang: mulakan dengan perkataan terakhir |
 | `game.done.perfect` | Perfect build! | 完璧！ |  | Sempurna! |
 | `game.done.mistakes` | Built it, with {n} wrong tap(s). | 完成！ 間違ったタップ {n} 回。 |  | Siap, dengan {n} ketukan salah. |
 | `game.result` | Sentence built · {pct}% | 文が完成 ・ {pct}% |  | Ayat siap · {pct}% |
