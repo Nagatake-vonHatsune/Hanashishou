@@ -7,25 +7,33 @@
       "name": "Aisyah (friend)",
       "avatar": "🥾"
     },
-    "Miku": {
-      "name": "Hatsune Miku",
+    "Singer": {
+      "name": "Singer",
       "avatar": "🎤"
+    },
+    "Cook": {
+      "name": "Crew cook",
+      "avatar": "🍲"
     },
     "Lighting crew": {
       "name": "Lighting crew",
       "avatar": "💡"
     },
-    "Jinx": {
-      "name": "Jinx",
+    "Inventor": {
+      "name": "Inventor",
+      "avatar": "🔧"
+    },
+    "Fireworks maker": {
+      "name": "Fireworks maker",
       "avatar": "🎆"
     },
     "Guest": {
       "name": "Party guest",
       "avatar": "🥳"
     },
-    "Azula": {
-      "name": "Azula",
-      "avatar": "🔥"
+    "Chairperson": {
+      "name": "Chairperson",
+      "avatar": "💼"
     },
     "Staff": {
       "name": "Karaoke staff",
@@ -202,8 +210,8 @@
       "id": "special-guests",
       "episodes": [
         {
-          "id": "miku_encore",
-          "story": "miku_encore",
+          "id": "concert_encore",
+          "story": "concert_encore",
           "minutes": 8,
           "scenes": [
             {
@@ -221,8 +229,8 @@
           "level": "core"
         },
         {
-          "id": "jinx_fireworks",
-          "story": "jinx_fireworks",
+          "id": "rooftop_fireworks",
+          "story": "rooftop_fireworks",
           "minutes": 7,
           "scenes": [
             {
@@ -240,8 +248,8 @@
           "level": "core"
         },
         {
-          "id": "azula_speech",
-          "story": "azula_speech",
+          "id": "chair_speech",
+          "story": "chair_speech",
           "minutes": 8,
           "scenes": [
             {
@@ -310,11 +318,11 @@
       ]
     },
     {
-      "id": "special-guests-miku",
+      "id": "on-stage",
       "episodes": [
         {
-          "id": "miku_karaoke",
-          "story": "miku_karaoke",
+          "id": "karaoke_night",
+          "story": "karaoke_night",
           "minutes": 7,
           "scenes": [
             {
@@ -332,8 +340,8 @@
           "level": "starter"
         },
         {
-          "id": "miku_sore_throat",
-          "story": "miku_sore_throat",
+          "id": "sore_throat",
+          "story": "sore_throat",
           "minutes": 7,
           "scenes": [
             {
@@ -351,8 +359,8 @@
           "level": "core"
         },
         {
-          "id": "miku_market",
-          "story": "miku_market",
+          "id": "hotpot_market",
+          "story": "hotpot_market",
           "minutes": 7,
           "scenes": [
             {
@@ -370,8 +378,8 @@
           "level": "starter"
         },
         {
-          "id": "miku_drinks_run",
-          "story": "miku_drinks_run",
+          "id": "drinks_run",
+          "story": "drinks_run",
           "minutes": 6,
           "scenes": [
             {
@@ -391,11 +399,11 @@
       ]
     },
     {
-      "id": "special-guests-jinx",
+      "id": "fix-it-days",
       "episodes": [
         {
-          "id": "jinx_library",
-          "story": "jinx_library",
+          "id": "quiet_library",
+          "story": "quiet_library",
           "minutes": 7,
           "scenes": [
             {
@@ -413,8 +421,8 @@
           "level": "starter"
         },
         {
-          "id": "jinx_board_game",
-          "story": "jinx_board_game",
+          "id": "board_game_cafe",
+          "story": "board_game_cafe",
           "minutes": 7,
           "scenes": [
             {
@@ -432,8 +440,8 @@
           "level": "core"
         },
         {
-          "id": "jinx_bike_shop",
-          "story": "jinx_bike_shop",
+          "id": "bike_shop",
+          "story": "bike_shop",
           "minutes": 7,
           "scenes": [
             {
@@ -451,8 +459,8 @@
           "level": "core"
         },
         {
-          "id": "jinx_demo_day",
-          "story": "jinx_demo_day",
+          "id": "demo_day",
+          "story": "demo_day",
           "minutes": 7,
           "scenes": [
             {
@@ -470,8 +478,8 @@
           "level": "stretch"
         },
         {
-          "id": "jinx_late_parts",
-          "story": "jinx_late_parts",
+          "id": "late_parts",
+          "story": "late_parts",
           "minutes": 7,
           "scenes": [
             {
@@ -491,11 +499,11 @@
       ]
     },
     {
-      "id": "special-guests-azula",
+      "id": "under-pressure",
       "episodes": [
         {
-          "id": "azula_restaurant",
-          "story": "azula_restaurant",
+          "id": "client_dinner",
+          "story": "client_dinner",
           "minutes": 7,
           "scenes": [
             {
@@ -513,8 +521,8 @@
           "level": "core"
         },
         {
-          "id": "azula_group_project",
-          "story": "azula_group_project",
+          "id": "group_project",
+          "story": "group_project",
           "minutes": 8,
           "scenes": [
             {
@@ -532,8 +540,8 @@
           "level": "stretch"
         },
         {
-          "id": "azula_interview",
-          "story": "azula_interview",
+          "id": "mock_interview",
+          "story": "mock_interview",
           "minutes": 8,
           "scenes": [
             {

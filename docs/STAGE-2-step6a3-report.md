@@ -24,7 +24,7 @@ Recorded in this report and in [AUTHORING.md](AUTHORING.md#course-chapter-tags-m
 
 | Scene | Before | After |
 | --- | --- | --- |
-| `social/jinx_bike_shop` (narration, end of `bk1_the_fault`) | Anda cakap apa yang rosak, tunjuk buktinya, dan minta **satu baikan** yang jelas. | Anda cakap apa yang rosak, tunjuk buktinya, dan minta **kerja baik pulih** yang jelas. |
+| `social/bike_shop` (narration, end of `bk1_the_fault`) | Anda cakap apa yang rosak, tunjuk buktinya, dan minta **satu baikan** yang jelas. | Anda cakap apa yang rosak, tunjuk buktinya, dan minta **kerja baik pulih** yang jelas. |
 | `health/blood_test` (Jururawat) | …Doktor cadangkan kurangkan makanan **bergoreng**, lebih bersenam… | …Doktor cadangkan kurangkan makanan **goreng**, lebih bersenam… |
 | `social/trio_road_trip` (Jess, after "Puan Tan betul.") | Mestilah awak **sebelahkan** DIA. | Mestilah awak **duduk sebelah** DIA. |
 
@@ -51,9 +51,9 @@ The rule change and the line fixes were applied together. With the old rule, the
 | `noisy_renovation` (home-condo; planned 16) | **18 → 17** | «hidup» | | practice-pool rule (now held by «kan», «ni», «setuju», ch 17) |
 | `standup_update` (office) | **18 → 17** | «giliran» | | practice-pool rule (now held by «balas», ch 17) |
 | `mamak_lepak` (social) | **18 → 17** | «giliran» | | practice-pool rule (now held by «belanja», «lain kali», «ni», «set», ch 17) |
-| `miku_karaoke` (social) | **18 → 17** | «giliran» | | practice-pool rule (now held by «lain kali», ch 17) |
-| `miku_drinks_run` (social) | **18 → 17** | «giliran» | | practice-pool rule (now held by «kan», ch 17) |
-| `jinx_bike_shop` (social) | 17 → 17 | «pulih» | «baikan» | line fix («baik» is placed, «pulih» has no ledger row) |
+| `karaoke_night` (social) | **18 → 17** | «giliran» | | practice-pool rule (now held by «lain kali», ch 17) |
+| `drinks_run` (social) | **18 → 17** | «giliran» | | practice-pool rule (now held by «kan», ch 17) |
+| `bike_shop` (social) | 17 → 17 | «pulih» | «baikan» | line fix («baik» is placed, «pulih» has no ledger row) |
 | `trio_road_trip` (social) | 17 → 17 | | «sebelahkan» | line fix («duduk», «sebelah» are placed) |
 | `trio_movie_night` (social) | **18 → 14** | «giliran» | | practice-pool rule (now held by «janji», «pilihan», ch 14) |
 

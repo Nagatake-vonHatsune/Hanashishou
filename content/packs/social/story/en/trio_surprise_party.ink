@@ -53,7 +53,7 @@ Baker: Lovely. You can pick it up on Saturday from 1pm. What name should we writ
 - Baker: Sorry, Mina? Nira? #loop: name #stretch #explain: spell_names
 - Baker: Sorry, the line's bad. How do you spell that? #loop: name #stretch
 }
-* [Mira! MIKU! #tone: blunt #lvl: 1]
+* [Mira! MIRA! #tone: blunt #lvl: 1]
   Baker: Mi... Mila? #explain: spell_names
   -> name_loop
 * [It's a name. #tone: neutral #lvl: 1]
@@ -65,7 +65,7 @@ Baker: Lovely. You can pick it up on Saturday from 1pm. What name should we writ
   -> spelled
 + {band >= 2} [It's Mira: M for Mike, I for India, R for Romeo, A for Alpha. "Happy Birthday Mira", please. #tone: warm #lvl: 3 #ladder: spell_name #speak]
   -> spelled
-+ {band >= 3} [Sure, it's Mira, spelt M-I-R-A: M for Mike, I for India, R for Romeo, A for Alpha. Could you write "Happy Birthday Mira" in teal, if that's possible? #tone: warm #lvl: 4 #ladder: spell_name #speak #vocab: spelt]
++ {band >= 3} [Sure, it's Mira, spelt M-I-R-A: M for Mike, I for India, R for Romeo, A for Alpha. Could you write "Happy Birthday Mira" in gold, if that's possible? #tone: warm #lvl: 4 #ladder: spell_name #speak #vocab: spelt]
   -> spelled
 
 = spelled
@@ -86,6 +86,6 @@ Ms Tan texts: "What time can we pick up the cake? Exact time." #recall: pickup
 
 = confirm
 Confirm the order with the baker. Build it word by word. #game: sentence_builder:cake_confirm_front
-{rel_family >= 1: On Saturday, Mira walks in at exactly 3.00. Confetti. Balloons. A teal "Happy Birthday Mira". She bursts into tears, then into song.|Saturday comes. The cake is perfect. Mira is very surprised.}
+{rel_family >= 1: On Saturday, Mira walks in at exactly 3.00. Confetti. Balloons. A gold "Happy Birthday Mira". She bursts into tears, then into song.|Saturday comes. The cake is perfect. Mira is very surprised.}
 You spelled the name letter by letter, using words for the hard letters. #pattern: clarification #framework: spell_it_out
 -> DONE

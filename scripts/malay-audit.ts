@@ -57,7 +57,7 @@ for (const r of live) {
 // ---------- names and non-words (Sam's list in the step 6a-2 report, "Names skipped") ----------
 const NAMES = new Set(
   `aini aisyah arif daniel faiz farah hassan jess jie ken kenji kumar lee lily lim ling mila mina mira nira ong priya raju rina siti tan tanaka wei wong
-   azula jinx miku gasing ipoh kl kyoto lrt malaysia melaka melbourne osaka pinang sabah sentral tokyo
+   gasing ipoh kl kyoto lrt malaysia melaka melbourne osaka pinang sabah sentral tokyo
    bakery co dental grab hanashishou mynet myvi parts skybox smile sunny unlimited seri melayu thai pad mochi
    alpha kilo tango victor whiskey vbk vkb wva em me my jx aa end rm shishi-ou`.split(/\s+/),
 );

@@ -5,7 +5,7 @@
 ## Summary
 
 - **Task 0:** `AGENTS.md` now holds the project rules (Phase 1 marked as history, the two git workflows, a "Malay content" section). `CLAUDE.md` points to it.
-- **Task 1:** the audit reads the ledger copy first and treats ⚡ rows ("ChN (extension)") as unplaced, like practice-pool rows. Unit test added. **No chapter rose.** 33 of 75 tags changed: 2 chapters fell (`standup_update` 17 → 15, `azula_speech` 17 → 16) and 31 changed only their `firstMet` lists. Without the fix, the refreshed ledger would have raised 12 tags (list below).
+- **Task 1:** the audit reads the ledger copy first and treats ⚡ rows ("ChN (extension)") as unplaced, like practice-pool rows. Unit test added. **No chapter rose.** 33 of 75 tags changed: 2 chapters fell (`standup_update` 17 → 15, `chair_speech` 17 → 16) and 31 changed only their `firstMet` lists. Without the fix, the refreshed ledger would have raised 12 tags (list below).
 - **Task 2:** 46 «haribulan» in the stories, ladders and minigames became «hari bulan», plus 4 `firstMet` entries rewritten by the audit (50 in all). No alternatives were added, because no code compares a learner's spoken or typed answer with a target (details below).
 - **Task 3:** `docs/STAGE-3-alignment-words.csv`: 933 `firstMet` words. Routes: Jambatan 502, ⚡ 357, no row 74, core 0, practice pool 0.
 - **Task 4:** 44 casual-form occurrences in the Malay stories (plus 37 in ladders, minigames, vocabulary cards and explainers). **22 band 1 lines in 9 episodes** are flagged under rule 1. **No casual form is in a formal scene.**
@@ -57,16 +57,16 @@
 | `annual_leave` (office) | 16 → 16 | «hari bulan», «putus asa» | «asa», «haribulan», «putus» |
 | `meeting_disagree` (office) | 17 → 17 |  | «baharu» |
 | `standup_update` (office) | **17 → 15** | «lembaga pengarah», «maklum balas» | «lembaga», «maklum», «pengarah» |
-| `azula_town_hall` (office) | 14 → 14 |  | «baharu» |
+| `town_hall` (office) | 14 → 14 |  | «baharu» |
 | `borrowed_money` (social) | 17 → 17 |  | «baharu» |
-| `azula_speech` (social) | **17 → 16** | «maklum balas» | «maklum» |
+| `chair_speech` (social) | **17 → 16** | «maklum balas» | «maklum» |
 | `family_dinner` (social) | 17 → 17 | «masuk akal», «pemetik api», «pencuci mulut» | «akal», «pemetik», «pencuci» |
-| `miku_market` (social) | 17 → 17 | «bawang perai», «daun bawang» | «daun», «perai» |
-| `jinx_board_game` (social) | 14 → 14 | «bertih jagung» | «bertih», «jagung» |
-| `jinx_bike_shop` (social) | 17 → 17 | «baik pulih» | «pulih» |
-| `jinx_demo_day` (social) | 17 → 17 | «pemutar skru» | «pemutar», «skru» |
-| `jinx_late_parts` (social) | 17 → 17 | «hari bulan» | «haribulan» |
-| `azula_interview` (social) | 14 → 14 | «kenaikan pangkat», «penemu duga», «temu duga» | «duga», «kenaikan», «pangkat», «penemu», «temu» |
+| `hotpot_market` (social) | 17 → 17 | «bawang perai», «daun bawang» | «daun», «perai» |
+| `board_game_cafe` (social) | 14 → 14 | «bertih jagung» | «bertih», «jagung» |
+| `bike_shop` (social) | 17 → 17 | «baik pulih» | «pulih» |
+| `demo_day` (social) | 17 → 17 | «pemutar skru» | «pemutar», «skru» |
+| `late_parts` (social) | 17 → 17 | «hari bulan» | «haribulan» |
+| `mock_interview` (social) | 14 → 14 | «kenaikan pangkat», «penemu duga», «temu duga» | «duga», «kenaikan», «pangkat», «penemu», «temu» |
 | `trio_movie_night` (social) | 14 → 14 | «bertih jagung» | «bertih», «jagung» |
 | `how_to_play` (tutorial) | 14 → 14 | «kosa kata» | «kosa» |
 
@@ -74,10 +74,10 @@
 
 1. **Multi-word rows in the refreshed ledger (23 episodes).** The audit matches the longest ledger phrase first, so a new chunk row replaces its parts in `firstMet`: «pusat beli-belah», «nasib baik», «perhentian bas», «kacang tanah», «pasar raya», «pembesar suara», «penghawa dingin», «putus asa», «khidmat pelanggan», «berbesar hati», «lembaga pengarah», «maklum balas», «masuk akal», «pemetik api», «pencuci mulut», «bawang perai», «daun bawang», «bertih jagung», «baik pulih», «pemutar skru», «kenaikan pangkat», «penemu duga», «temu duga», «kosa kata» (Jambatan rows), and «tak ada hal» (a ⚡ Ch17 row, L-1816).
 2. **«baharu» (15 episodes).** L-0195 is now «baru / baharu» (Ch4; Ch6), the spelling alias you approved on 14 Nov, so «baharu» is placed and leaves every list. It never sets a tag: chapter 4 is below every episode's chapter.
-3. **«hari bulan» (4 episodes, task 2).** `phone_plan`, `dentist_booking`, `annual_leave`, `jinx_late_parts`: «haribulan» out, «hari bulan» (L-1410, Jambatan · Daily life) in.
-4. **The two chapters that fell.** `standup_update` (17 → 15, now held by «seperti», Ch15) and `azula_speech` (17 → 16, now held by «masalah», Ch16). Both were held at 17 by «balas» (L-1302, Ch17). In both stories «balas» only appears inside «maklum balas», which now has its own Jambatan row (L-1818), so the standalone «balas» row no longer matches. This is the longest-match rule working as designed; if you would rather «maklum balas» still counted «balas» as taught in Ch17, that needs a rule change (a question for you, below).
+3. **«hari bulan» (4 episodes, task 2).** `phone_plan`, `dentist_booking`, `annual_leave`, `late_parts`: «haribulan» out, «hari bulan» (L-1410, Jambatan · Daily life) in.
+4. **The two chapters that fell.** `standup_update` (17 → 15, now held by «seperti», Ch15) and `chair_speech` (17 → 16, now held by «masalah», Ch16). Both were held at 17 by «balas» (L-1302, Ch17). In both stories «balas» only appears inside «maklum balas», which now has its own Jambatan row (L-1818), so the standalone «balas» row no longer matches. This is the longest-match rule working as designed; if you would rather «maklum balas» still counted «balas» as taught in Ch17, that needs a rule change (a question for you, below).
 
-**What the ⚡ fix prevented.** With the old parser and the refreshed ledger, 12 tags would have risen, each driven by a ⚡ word read as core: `lost_wallet` 16 → 17 («punya»), `phone_plan` 14 → 17 («tau»), `airport_checkin` 15 → 16 («tertulis»), `pharmacy_advice` 16 → 17 («mengantuk», «ngantuk»), `physio_session` 14 → 16, `feedback_junior` 14 → 16 (both «teruk»), `annual_leave` 16 → 17 («seronok-seronok»), `azula_town_hall` 14 → 16 («gigit»), `miku_sore_throat` 14 → 15 («apa-apa»), `azula_interview` 14 → 17 («merepek»), `trio_movie_night` 14 → 17 («sebelah-sebelah»), `how_to_play` 14 → 15 («sesuatu»). Hundreds of ⚡ words would also have dropped out of `firstMet`.
+**What the ⚡ fix prevented.** With the old parser and the refreshed ledger, 12 tags would have risen, each driven by a ⚡ word read as core: `lost_wallet` 16 → 17 («punya»), `phone_plan` 14 → 17 («tau»), `airport_checkin` 15 → 16 («tertulis»), `pharmacy_advice` 16 → 17 («mengantuk», «ngantuk»), `physio_session` 14 → 16, `feedback_junior` 14 → 16 (both «teruk»), `annual_leave` 16 → 17 («seronok-seronok»), `town_hall` 14 → 16 («gigit»), `sore_throat` 14 → 15 («apa-apa»), `mock_interview` 14 → 17 («merepek»), `trio_movie_night` 14 → 17 («sebelah-sebelah»), `how_to_play` 14 → 15 («sesuatu»). Hundreds of ⚡ words would also have dropped out of `firstMet`.
 
 **Docs.** `docs/AUTHORING.md` ("Course chapter tags (Malay)"): ⚡ rows are unplaced like practice-pool rows; `firstMet` words are pre-taught in Kata-Kata through either a Jambatan card (ledger place "Jambatan · …") or a ⚡ card (place "ChN (extension)"); the default ledger path and the new `--status-out` option; the step 6a-2 reproduction claim is now tied to the step 6a-2 ledger.
 
@@ -90,7 +90,7 @@ Every «haribulan» was already number first («1 haribulan», «20 haribulan»)
 | `daily-life/targets/ms/story/phone_plan.ink` (one `#note` value included) | 6 |
 | `health/targets/ms/story/dentist_booking.ink` (one `#note` value included) | 7 |
 | `office/targets/ms/story/annual_leave.ink` (one `#note` value included) | 15 |
-| `social/targets/ms/story/jinx_late_parts.ink` (one `#note` value included) | 6 |
+| `social/targets/ms/story/late_parts.ink` (one `#note` value included) | 6 |
 | `office/targets/ms/ladders.json` (`ask_leave`, `propose_cover`) | 8 |
 | `social/targets/ms/ladders.json` (`pin_down_date`) | 2 |
 | `office/targets/ms/minigames.json` (two Phrase Fit chunks) | 2 |
@@ -100,7 +100,7 @@ Every «haribulan» was already number first («1 haribulan», «20 haribulan»)
 
 - **Alternatives: none accepted, because nothing compares a free answer.** The app has no speech recognition and no typed-answer field in play. The minigames are tap-the-tile games whose tiles come from the content itself: Sentence Builder splits the target at spaces (so «hari» and «bulan» become two tiles, checked by tile text, so the two «bulan» tiles in "18 hari bulan bulan depan" are interchangeable), and Phrase Fit uses whole chunks. Ladders show the model sentence for the chosen band. The `#note` values change with their lines, so the notepad and the recall checks still match.
 - **Language files:** no English or Japanese key quotes «haribulan», so none changed. `npm run lang:review` regenerated `docs/translation-review.md` (the date line and the three ladder rows that quote the Malay).
-- **Left as written:** «17hb» (the abbreviation, in `jinx_late_parts`' `brief_jinx` choices and ladder). For the native reviewer: "dari 14 hingga 18 hari bulan bulan depan" (`annual_leave`) is correct but «bulan bulan» may read better with a comma ("18 hari bulan, bulan depan"); I did not add one.
+- **Left as written:** «17hb» (the abbreviation, in `late_parts`' `brief_inventor` choices and ladder). For the native reviewer: "dari 14 hingga 18 hari bulan bulan depan" (`annual_leave`) is correct but «bulan bulan» may read better with a comma ("18 hari bulan, bulan depan"); I did not add one.
 - **On devices:** a line a learner already starred keeps its old spelling in their Phrasebook (saved phrases store the text). Nothing breaks.
 - **Source:** the DBP ruling is the one quoted in ledger row L-1410's notes (DBP Khidmat Nasihat, 5 Jan 2015, citing Kamus Dewan Edisi Keempat). I did not check it against DBP myself [UNVERIFIED].
 
@@ -144,11 +144,11 @@ Scope: the Malay episodes (`content/packs/*/targets/ms/`: stories, ladders, mini
 | `wedding_invite` | «mak» (3: Aisyah, learner choices at levels 1-2) | «emak» | |
 | `mamak_lepak` | «je» (4: a learner choice, Wei Jie, Arif) | «sahaja» | «saja» does appear (Wei Jie: «"Biasa je" saja?») |
 
-**Rule 2 flags (a casual form in a formal scene: a letter, an announcement, a manager's formal email): none.** The Malay stories with written or announced texts (`airport_checkin`, `blood_test`, `blocked_car`, `extra_task`, `standup_update`, `azula_town_hall`, `azula_coffee`, `sick_day`, `annual_leave`) contain none of the eleven casual forms, apart from `blocked_car`'s «takkan», which is the learner's spoken apology to a neighbour, not a written text.
+**Rule 2 flags (a casual form in a formal scene: a letter, an announcement, a manager's formal email): none.** The Malay stories with written or announced texts (`airport_checkin`, `blood_test`, `blocked_car`, `extra_task`, `standup_update`, `town_hall`, `chair_coffee`, `sick_day`, `annual_leave`) contain none of the eleven casual forms, apart from `blocked_car`'s «takkan», which is the learner's spoken apology to a neighbour, not a written text.
 
 **Not flagged, on purpose:**
 
-- **«motor» in `jinx_late_parts` (7 story lines, 5 ladder rows, 3 card lines)** means the drones' electric motors ("Two hundred tiny motors for her drones"), not a motorcycle, so the «motor» / «motosikal» pair does not apply. A literal rule-1 check would have flagged 5 band 1 lines.
+- **«motor» in `late_parts` (7 story lines, 5 ladder rows, 3 card lines)** means the drones' electric motors ("Two hundred tiny motors for her drones"), not a motorcycle, so the «motor» / «motosikal» pair does not apply. A literal rule-1 check would have flagged 5 band 1 lines.
 - **«takkan»** (no Kata-Kata row, your choice): 4 story lines, all bands 2-4 (`blocked_car` level 3, next to «tidak akan» at level 4; `wedding_invite` levels 3-4; `mamak_lepak` level 4, where «Takkan saya nak lepaskan peluang!» is the rhetorical "no way would I…" sense). None is band 1. Texts left as they are.
 - **Pairs done well, for reference:** `grab_pickup` («kejap» with «sekejap»), `pharmacy_advice` («ngantuk» with «mengantuk» and an explainer), `ceiling_leak` (the learner's band 4 «semakin teruk», echoed by Aini's «makin teruk»), `blocked_car` («takkan» / «tidak akan»).
 - **Outside the Malay episodes:** «makin» appears in three Malay UI strings (`content/lang/ms/ui.json`: `lc.intro`, `lc.tooHard`, `lc.tooHard.last`) and once in each of two Malay explainers for the English and Japanese packs (`daily-life/lang/ms.json`, `daily-life/targets/ja/lang/ms.json`); «je», «motor» and «takkan» appear in a few Malay support-language explainers for the English and Japanese packs. These are interface and support text, not scenes; listed only so you know.
@@ -194,13 +194,13 @@ Scope: the Malay episodes (`content/packs/*/targets/ms/`: stories, ladders, mini
 | 35 | `social/targets/ms/story/mamak_lepak.ink:32` | «je» | Wei Jie | 1,2,3,4 | casual (friends at the mamak) | «sahaja»: no («saja» yes) | rule 1 |
 | 36 | `social/targets/ms/story/mamak_lepak.ink:36` | «je» | Arif | 1,2,3,4 | casual (friends at the mamak) | «sahaja»: no («saja» yes) | rule 1 |
 | 37 | `social/targets/ms/story/mamak_lepak.ink:72` | «je» | Arif | 1,2,3,4 | casual (friends at the mamak) | «sahaja»: no («saja» yes) | rule 1 |
-| 38 | `social/targets/ms/story/jinx_late_parts.ink:8` | «motor» | narration | 1,2,3,4 | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
-| 39 | `social/targets/ms/story/jinx_late_parts.ink:35` | «motor» | You (choice) | 1,2 (#lvl 2) | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
-| 40 | `social/targets/ms/story/jinx_late_parts.ink:37` | «motor» | You (choice) | 2,3,4 (#lvl 3) | spoken business call (supplier) | «motosikal»: no |  |
-| 41 | `social/targets/ms/story/jinx_late_parts.ink:53` | «motor» | narration | 1,2,3,4 | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
-| 42 | `social/targets/ms/story/jinx_late_parts.ink:65` | «motor» | You (choice) | 1,2 (#lvl 1) | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
-| 43 | `social/targets/ms/story/jinx_late_parts.ink:66` | «motor» | You (choice) | 1,2,3 (#lvl 2) | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
-| 44 | `social/targets/ms/story/jinx_late_parts.ink:67` | «motor» | You (choice) | 3,4 (#lvl 3) | spoken business call (supplier) | «motosikal»: no |  |
+| 38 | `social/targets/ms/story/late_parts.ink:8` | «motor» | narration | 1,2,3,4 | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
+| 39 | `social/targets/ms/story/late_parts.ink:35` | «motor» | You (choice) | 1,2 (#lvl 2) | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
+| 40 | `social/targets/ms/story/late_parts.ink:37` | «motor» | You (choice) | 2,3,4 (#lvl 3) | spoken business call (supplier) | «motosikal»: no |  |
+| 41 | `social/targets/ms/story/late_parts.ink:53` | «motor» | narration | 1,2,3,4 | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
+| 42 | `social/targets/ms/story/late_parts.ink:65` | «motor» | You (choice) | 1,2 (#lvl 1) | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
+| 43 | `social/targets/ms/story/late_parts.ink:66` | «motor» | You (choice) | 1,2,3 (#lvl 2) | spoken business call (supplier) | «motosikal»: no | no: not the motosikal sense |
+| 44 | `social/targets/ms/story/late_parts.ink:67` | «motor» | You (choice) | 3,4 (#lvl 3) | spoken business call (supplier) | «motosikal»: no |  |
 
 ### Occurrences in ladders, minigames, vocabulary cards and explainers (37)
 
@@ -270,7 +270,7 @@ Scope: the Malay episodes (`content/packs/*/targets/ms/`: stories, ladders, mini
  .../packs/office/targets/ms/story/annual_leave.ink |  26 +-
  content/packs/social/targets/ms/course.json        |  36 +-
  content/packs/social/targets/ms/ladders.json       |   4 +-
- .../social/targets/ms/story/jinx_late_parts.ink    |  10 +-
+ .../social/targets/ms/story/late_parts.ink    |  10 +-
  content/packs/tutorial/targets/ms/course.json      |   2 +-
  docs/AUTHORING.md                                  |  10 +-
  docs/STAGE-3-alignment-report.md                   | 303 +++++++
@@ -289,7 +289,7 @@ Outside `content/packs/*/targets/ms/`, `scripts/`, `docs/`, `AGENTS.md` and `CLA
 
 ## Questions for you
 
-1. **«maklum balas» and «balas».** Should a chunk row stop its parts from counting? Today it does (longest match), which moved `standup_update` 17 → 15 and `azula_speech` 17 → 16. If «maklum balas» should still imply «balas» (Ch17), both go back to 17.
+1. **«maklum balas» and «balas».** Should a chunk row stop its parts from counting? Today it does (longest match), which moved `standup_update` 17 → 15 and `chair_speech` 17 → 16. If «maklum balas» should still imply «balas» (Ch17), both go back to 17.
 2. **The 74 "no row" words** (list above): which, if any, get a Kata-Kata row or an alias?
 3. **The 22 rule 1 lines:** keep as they are (casual speech is intentional), or add the standard form somewhere in those 9 episodes (an explainer, or a line at bands 3-4)? Two are narration (`grab_ride_chat` «makin», `missed_bus` «bisnes»), which you may want to treat differently from characters' speech.
 4. **«saudari»** in `report_deadline.ink:104` (formal closing, level 2): change to «Cik» or «Puan» under the new address rule?

@@ -13,7 +13,7 @@ Farah: Hai... Saya Farah. Saya baru.
 * [Hai. #tone: blunt #lvl: 1]
   Farah: ...Hai. #explain: one_word_answers
 -
-Farah: Terima kasih. Pengerusi syarikat, Puan Azula, beri ucapan alu-aluan masa orientasi. Dia... sangat tegas. #explain: welcome_new_joiner
+Farah: Terima kasih. Pengerusi syarikat beri ucapan alu-aluan masa orientasi. Dia... sangat tegas. #explain: welcome_new_joiner
 -> chat_loop
 
 = chat_loop

@@ -43,7 +43,7 @@ Anda kata ya untuk apa yang anda boleh, beri syaratnya, dan kekal mesra. #patter
 -> DONE
 
 === wi2_the_table ===
-Sabtu malam. Dewan penuh dengan bunga. Anda duduk sebelah tetamu yang anda tak kenal. Kumpulan muzik sedang main lagu Miku, dan separuh dewan ikut nyanyi.
+Sabtu malam. Dewan penuh dengan bunga. Anda duduk sebelah tetamu yang anda tak kenal. Kumpulan muzik sedang main sebuah lagu pop terkenal, dan separuh dewan ikut nyanyi.
 -> dinner_check
 
 = dinner_check
