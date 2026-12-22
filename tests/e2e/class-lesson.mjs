@@ -107,6 +107,31 @@ try {
   check(wide, 'nothing is wider than a phone held sideways');
   if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-lesson-844x390.png') });
 
+  // Malay and Japanese: the same lessons on their own content, with a grammar round for the exit check (no English exam).
+  await page.setViewportSize({ width: 1280, height: 720 });
+  for (const [target, talk] of [['ms', 'ms-talk-food-stall'], ['ja', 'ja-talk-food']]) {
+    await page.evaluate(() => (location.hash = '#/settings'));
+    await page.locator('[data-option=targetLang] button').nth(target === 'ja' ? 1 : 2).click();
+    await page.evaluate(() => (location.hash = '#/class/daily-life/eating-out/1'));
+    await page.getByTestId('class-lesson').waitFor();
+    await page.locator('[data-testid=class-timeline] button[data-stage=talk]').click();
+    await page.waitForFunction(() => /[^\s🗣️]/u.test((document.querySelector('[data-testid=class-step][data-kind=talk]')?.textContent ?? '').replace(/^\s*1/, '')));
+    check((await page.getByTestId('class-step').first().getAttribute('href')) === `#/focus/${target}-talk/${talk}`, `[${target}] the talk card is ${talk}, with its name`);
+    await page.getByTestId('class-step').first().click();
+    await page.getByTestId('focus-talk').waitFor({ timeout: 10000 });
+    await page.getByTestId('class-chip').click();
+    await page.locator('[data-testid=class-timeline] button[data-stage=check]').click();
+    await page.locator('[data-testid=class-lesson][data-stage=check]').waitFor();
+    const step = page.getByTestId('class-step').first();
+    check((await step.getAttribute('data-kind')) === 'grammar', `[${target}] the exit check is a grammar round`);
+    await step.click();
+    await page.locator('[data-testid^=focus-item-]').waitFor({ timeout: 10000 });
+    check(true, `[${target}] and it opens`);
+    await page.getByTestId('class-chip').click();
+    await page.getByTestId('class-lesson').waitFor();
+    if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, `class-lesson-${target}.png`) });
+  }
+
   check(errors.length === 0, `no page errors (${errors.join(' | ')})`);
 } finally {
   await browser.close();

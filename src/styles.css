@@ -1072,6 +1072,8 @@ mark.focus-sound { font-weight: 700; }
 .rp-way { margin: 0; font-size: 1.1em; font-weight: 600; }
 .rp-aid summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
 .rp-next { display: grid; gap: 8px; margin: 10px 0; }
+.roleplay .aid-picker + .card-kicker { margin-top: 14px; }
+.screen.focus-class.roleplay .scene-image img { max-height: 38vh; }
 .screen.focus-class .rp-name { font-size: 0.7em; }
 .screen.focus-class .rp-them.live .bubble { font-size: 1.35em; }
 .screen.focus-class .rp-goal p { font-size: 1.15em; }

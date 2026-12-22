@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
-import { CHAPTER_FIT, CLASS_STAGES, CLASS_STAGE_MINUTES, chunkEpisodes, classLessons, DEFAULT_FIT, goStage, parsePlace, placeFor, ROLEPLAY_PACKS, stepHref, TROUBLE_PACKS, WARMUP_PACKS } from '../../src/classlesson/plan';
+import { CHAPTER_FIT, CLASS_FIT, CLASS_STAGES, CLASS_STAGE_MINUTES, chunkEpisodes, classLessons, DEFAULT_FIT, goStage, parsePlace, placeFor, ROLEPLAY_PACKS, stepHref, TROUBLE_PACKS, WARMUP_PACKS } from '../../src/classlesson/plan';
 import { href, parseRoute } from '../../src/app/hooks';
 import type { PackMeta } from '../../src/content/types';
 
@@ -74,6 +74,34 @@ describe('class lessons', () => {
       for (const x of played) {
         expect(has, x.id).toContain(x.id);
         expect(x.before).toMatchObject({ kind: 'episode', episodeId: x.id });
+      }
+    }
+  });
+  it('Malay and Japanese have the same lessons, on their own packs, lessons and talk cards, and no English exam', () => {
+    for (const target of ['ms', 'ja'] as const) {
+      const dir = `focus/targets/${target}`;
+      const talk: string[] = json(`${dir}/${target}-talk.json`).cards.map((c: { id: string }) => c.id);
+      const ls = classLessons(packs, target);
+      expect(ls.map((l) => [l.id, l.episodes, l.minutes])).toEqual(lessons.map((l) => [l.id, l.episodes, l.minutes]));
+      expect(Object.keys(CLASS_FIT[target].chapters)).toEqual(Object.keys(CHAPTER_FIT));
+      for (const l of ls) {
+        const grammar: string[] = [];
+        for (const step of l.stages.flatMap((s) => s.steps)) {
+          expect(step.kind, l.id).not.toBe('exam');
+          if (step.kind === 'episode') expect(fs.existsSync(path.join(CONTENT, 'packs', step.packId, 'targets', target, 'story', `${step.episodeId}.ink`)), step.episodeId).toBe(true);
+          if (step.kind === 'roleplay') expect(json(`roleplays/${step.packId}.json`)[step.episodeId].targets[target], step.episodeId).toBeTruthy();
+          if (step.kind === 'lesson') expect(fs.existsSync(path.join(CONTENT, dir, 'lessons', `${step.id}.json`)), step.id).toBe(true);
+          if (step.kind === 'talk') {
+            expect(talk, l.id).toContain(step.id);
+            expect(parseRoute(stepHref(step))).toMatchObject({ name: 'focus', pack: `${target}-talk`, unit: step.id });
+          }
+          if (step.kind === 'grammar') {
+            expect(json(`${dir}/${step.pack}.json`).kind, step.pack).toBe('grammar');
+            grammar.push(step.pack);
+          }
+        }
+        // The warm-up, the trouble spot and the exit check are three different rounds.
+        expect(new Set(grammar).size, l.id).toBe(3);
       }
     }
   });
