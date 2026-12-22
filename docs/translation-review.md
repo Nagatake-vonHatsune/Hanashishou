@@ -1081,6 +1081,40 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `exam.home` | Exam practice | 試験対策へ |  | Latihan peperiksaan |
 | `exam.again` | Try another set | 別の問題に挑戦 |  | Cuba set lain |
 | `exam.tryTimed` | When you feel ready, try timed mode. | 慣れてきたら、時間制限モードに挑戦しましょう。 |  | Apabila sudah bersedia, cuba mod bermasa. |
+| `exam.kind.mixed` | Mixed test | ミックステスト |  | Ujian campuran |
+| `exam.mixed.heading` | Mixed test: find your weak spots | ミックステスト：苦手を見つける |  | Ujian campuran: cari titik lemah anda |
+| `exam.mixed.intro` | Grammar and reading questions on every idea, timed like a real test, with no answers until the end. Your results show which ideas to work on next. | 文法と読解の問題をすべての項目から出題します。本番と同じように時間を計り、答えは最後に表示します。結果で、次に練習すべき項目が分かります。 |  | Soalan tatabahasa dan bacaan tentang setiap idea, bermasa seperti ujian sebenar, tanpa jawapan sehingga tamat. Keputusan menunjukkan idea yang perlu anda latih seterusnya. |
+| `exam.mixed.size` | {n} questions | {n}問 |  | {n} soalan |
+| `exam.mixed.minutes` | {min} minutes | {min}分 |  | {min} minit |
+| `exam.mixed.history` | Mixed test ({n}) | ミックステスト（{n}問） |  | Ujian campuran ({n}) |
+| `exam.mixed.progress` | Question {n} of {total} | {total}問中{n}問目 |  | Soalan {n} daripada {total} |
+| `exam.mixed.answered` | {n} of {total} answered | {total}問中{n}問回答済み |  | {n} daripada {total} dijawab |
+| `exam.mixed.choose` | Choose the word or phrase that best completes the sentence. | 文を完成させるのに最も適切な語句を選んでください。 |  | Pilih perkataan atau frasa yang paling sesuai untuk melengkapkan ayat. |
+| `exam.mixed.fix` | The underlined part has a mistake. Choose the best correction. | 下線部にまちがいがあります。最も適切な直し方を選んでください。 |  | Bahagian bergaris ada kesilapan. Pilih pembetulan yang paling sesuai. |
+| `exam.mixed.blankWarn` | {n} questions are still blank. Blank questions count as not right. Use Back to answer them. | まだ{n}問が未回答です。未回答の問題は不正解になります。「戻る」で答えられます。 |  | {n} soalan masih kosong. Soalan kosong dikira tidak betul. Tekan Kembali untuk menjawabnya. |
+| `exam.mixed.classNote` | Class view: this test records nothing for this device's learner. | クラス表示：このテストは、この端末の学習者の記録に残りません。 |  | Paparan kelas: ujian ini tidak merekodkan apa-apa untuk pelajar peranti ini. |
+| `exam.mixed.timeUp` | Time is up. Questions left blank count as not right. | 時間切れです。未回答の問題は不正解になります。 |  | Masa tamat. Soalan yang dibiarkan kosong dikira tidak betul. |
+| `exam.mixed.time` | Time used: {time} of {limit} | 使った時間：{time}／{limit} |  | Masa digunakan: {time} daripada {limit} |
+| `exam.mixed.byIdea` | By idea | 項目別 |  | Mengikut idea |
+| `exam.mixed.byIdea.hint` | Right answers for each idea, weakest first. | 項目ごとの正解数です。苦手な項目から順に並んでいます。 |  | Jawapan betul bagi setiap idea, yang paling lemah dahulu. |
+| `exam.mixed.redoHint` | Missed ideas wait there, with new questions on the same idea. | まちがえた項目が、同じ項目の新しい問題で待っています。 |  | Idea yang tersilap menunggu di sana, dengan soalan baharu tentang idea yang sama. |
+| `exam.mixed.again` | Take another test | もう一度テストを受ける |  | Ambil ujian lain |
+| `exam.skill.word-form` | Word forms (noun, verb, adjective, adverb) | 語形（名詞・動詞・形容詞・副詞） |  | Bentuk kata (kata nama, kata kerja, adjektif, adverba) |
+| `exam.skill.tense` | Verb tenses | 動詞の時制 |  | Kala kata kerja |
+| `exam.skill.agreement` | Subject and verb agreement | 主語と動詞の一致 |  | Persetujuan subjek dan kata kerja |
+| `exam.skill.preposition` | Prepositions | 前置詞 |  | Kata sendi nama |
+| `exam.skill.conjunction` | Linking words (because, although, unless...) | つなぎの言葉（because, although, unless など） |  | Kata penghubung (because, although, unless...) |
+| `exam.skill.pronoun` | Pronouns | 代名詞 |  | Kata ganti nama |
+| `exam.skill.vocabulary` | Vocabulary in context | 文脈に合う語彙 |  | Kosa kata dalam konteks |
+| `exam.skill.comparison` | Comparisons (more, most, -er, -est) | 比較（more, most, -er, -est） |  | Perbandingan (more, most, -er, -est) |
+| `exam.skill.insert` | The sentence that fits the text | 文章に合う一文 |  | Ayat yang sesuai dengan teks |
+| `exam.skill.main-idea` | The main idea of a text | 文章の主旨 |  | Idea utama teks |
+| `exam.skill.detail` | Finding details | 細かい情報を探す |  | Mencari butiran |
+| `exam.skill.inference` | Reading between the lines | 文章から推測する |  | Membuat inferens |
+| `exam.skill.not-true` | What is NOT true | 正しくないものを選ぶ |  | Yang TIDAK benar |
+| `exam.skill.synonym` | Word meaning in the text | 文中の語の意味 |  | Maksud perkataan dalam teks |
+| `exam.skill.purpose` | Why a text was written | 文章の目的 |  | Tujuan teks ditulis |
+| `exam.skill.cross-reference` | Linking two texts | 二つの文章を結びつける |  | Menghubungkan dua teks |
 | `primer.title` | First steps | はじめての英語 | First-time English | Langkah pertama |
 | `primer.home.sub` | Beginner English in 10 short chapters | 10の短い章で学ぶ初級英語 | Beginner English learned in 10 short chapters | Bahasa Inggeris asas dalam 10 bab pendek |
 | `primer.englishOnly` | First steps is for English. Switch the language you are learning to English to use it. | 「はじめての英語」は英語用です。使うには、学習中の言語を英語に切り替えてください。 | 'First-time English' is for English. To use it, please switch the language you are studying to English. | Langkah pertama untuk bahasa Inggeris. Tukar bahasa yang anda pelajari kepada bahasa Inggeris untuk menggunakannya. |

@@ -120,7 +120,10 @@ export interface PrimerRecord {
  *  played, so a session takes sets the learner has not seen first. English only for now. */
 export interface ExamRun {
   at: number;
-  kind: 5 | 6 | 7 | 'mini';
+  kind: 5 | 6 | 7 | 'mini' | 'mixed'; // 'mixed': the mixed test (src/exam/mixed.ts), always timed
+  size?: number; // mixed test: 20 or 40 questions
+  /** Mixed test: right and total for each concept asked (src/concepts). */
+  byConcept?: Record<string, { right: number; total: number }>;
   mode: 'practice' | 'timed';
   right: number;
   total: number;
@@ -130,6 +133,8 @@ export interface ExamRun {
 export interface ExamProgress {
   runs: ExamRun[];
   seen: Record<string, number>;
+  /** Question ids of the last mixed test, so the next one avoids them where it can. */
+  lastMixed?: string[];
 }
 export const MAX_EXAM_RUNS = 30;
 

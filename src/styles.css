@@ -1006,6 +1006,12 @@ mark.focus-sound { font-weight: 700; }
 .exam-score { font-size: 1.4rem; font-weight: 700; margin: 0 0 4px; }
 .exam-parts, .exam-history { margin: 6px 0; padding-left: 1.2em; }
 .exam-miss { border-top: 1px solid var(--line, rgba(127,127,127,0.25)); padding-top: 8px; margin-top: 8px; }
+.mixed-ideas { list-style: none; padding: 0; margin: 6px 0; display: flex; flex-direction: column; gap: 4px; }
+.mixed-idea { display: flex; gap: 10px; align-items: baseline; line-height: 1.4; }
+.mixed-idea-score { font-variant-numeric: tabular-nums; font-weight: 700; min-width: 3.2em; }
+.mixed-idea.good .mixed-idea-score { color: var(--good); }
+.mixed-idea.miss .mixed-idea-score { color: var(--miss); }
+.mixed-wrong { text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 600; }
 /* English primer (src/screens/Primer.tsx) */
 .primer-list { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-direction: column; gap: 8px; }
 .primer-chapter { display: flex; gap: 12px; align-items: center; color: inherit; text-decoration: none; }
