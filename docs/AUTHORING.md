@@ -157,6 +157,8 @@ Canva folder "Teaching apps visuals (Kata-Kata, Hanashishou)".
 - What a good picture is: no text, letters, numbers or logos; people that suit Japanese working adults in Malaysia; no
   recognisable real people, brands or known characters (so the cameo episodes get none).
 - Kata-Kata has the same set-up for its chapter readings (`content/visuals/bacaan.json` there).
+- Batch 1 (22 Dec 2026), in and ready: grab_pickup, mamak_order, airport_checkin, clinic_visit, team_dinner,
+  pantry_banter. Made from Canva's full-size image, checked for stray text, cropped 16:9, WebP quality 80 (17 to 95 KB).
 
 ## Tags
 
