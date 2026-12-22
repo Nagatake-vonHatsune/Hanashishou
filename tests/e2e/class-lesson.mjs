@@ -108,6 +108,7 @@ try {
   check((await page.locator('.cp-section').count()) === 7, 'the student booklet has a section for each of the seven parts');
   check((await page.locator('.cp-right').count()) === 0 && (await page.getByTestId('classprint-key').count()) === 0, 'the student booklet has no answers and no key');
   check((await page.locator('.cp-script .cp-turn').count()) > 3, 'the episodes are printed as scripts with reply turns');
+  check((await page.locator('.cp-roleplay').count()) > 0 && (await page.locator('.cp-roleplay').count()) === (await page.locator('.cp-episode').count()), 'each episode is followed by its role-play on paper');
   check((await page.locator('.cp-name .cp-field').count()) === 3, 'the student booklet has name, class and date lines');
   const studentQs = await page.locator('.cp-q').allInnerTexts();
   if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-print-student-1280x720.png'), fullPage: true });

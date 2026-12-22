@@ -30,6 +30,8 @@ export type Route =
   | { name: 'focus'; pack?: string; unit?: string; mode?: string; target?: LinkTarget; topic?: string }
   | { name: 'exam'; kind?: string; mode?: string }
   | { name: 'primer'; chapter?: string }
+  /** Role-plays: #/roleplay, or #/roleplay/<pack>/<episode> (src/roleplay). */
+  | { name: 'roleplay'; packId?: string; episodeId?: string }
   | { name: 'kana'; set?: string }
   /** The free talk arena: #/arena, #/arena/<place>/<partner>, and #/arena/prompt (the prompt builder; `from` presets it). */
   | { name: 'arena'; place?: string; partner?: string; from?: string }
@@ -89,6 +91,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'exam', kind: parts[1], mode: q.get('mode') ?? undefined };
     case 'primer':
       return { name: 'primer', chapter: parts[1] };
+    case 'roleplay':
+      return { name: 'roleplay', packId: parts[1], episodeId: parts[2] ? currentEpisodeId(parts[2]) : undefined };
     case 'kana':
       return { name: 'kana', set: parts[1] };
     case 'arena':
@@ -137,6 +141,8 @@ export const href = {
   kana: (set: string) => `#/kana/${encodeURIComponent(set)}`,
   /** First steps: #/primer, or #/primer/<chapter id>. */
   primer: (chapter?: string) => `#/primer${chapter ? `/${encodeURIComponent(chapter)}` : ''}`,
+  /** Role-plays: #/roleplay (the list), or one episode's. */
+  rolePlay: (packId?: string, episodeId?: string) => `#/roleplay${packId && episodeId ? `/${encodeURIComponent(packId)}/${encodeURIComponent(episodeId)}` : ''}`,
   /** The free talk arena: the places, or one partner. */
   arena: (place?: string, partner?: string) => `#/arena${place && partner ? `/${encodeURIComponent(place)}/${encodeURIComponent(partner)}` : ''}`,
   /** Its prompt builder, optionally set to «<place>/<partner>». */

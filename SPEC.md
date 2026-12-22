@@ -279,6 +279,19 @@ Role-plays and free talk share three help levels, picked before a round and chan
 
 What to say always stays, because the other person's next line depends on it. With no usable voice, the other person's words are always written.
 
+## 8.7 Role-plays after each scene (Sam's request of 22 December 2026)
+
+After an episode, the learner plays the same kind of situation again, aloud, with new details, so the words have to be used and not repeated (Sam: "scenario play where it can be guided in class or solo play with the student given full aid some aid or no aid"). Route `#/roleplay` (Home tile "Role-play"; the list shows the least help each was finished with) and `#/roleplay/<pack>/<episode>`; the results screen invites the learner to it, and a class lesson has it as the step after each episode. All three learnt languages. Screen: `src/screens/RolePlay.tsx`; rules: `src/roleplay`; content: `content/roleplays/<pack>.json` (docs/AUTHORING.md, "Role-plays").
+
+- **Flow:** the situation, the help level (8.6) and who plays the other person; then four to six turns; one listening question on what the other person said; then what to try next.
+- **A turn:** the other person speaks (device voice, started inside the tap); the learner says their part aloud and taps "I said it". Below full aid a way to say it then shows, to compare, before the talk goes on. "Help me with this one" gives one more step of help for that turn only.
+- **Why each turn has a goal:** the app does not listen (principle 5), so the turn says what to get across and the other person's next line follows from that, whatever words the learner chose. Below full aid the goal shows in the support language alone, so its English does not give the line away.
+- **Two model lines:** easy (bands 1 and 2) and full (bands 3 and 4). The full line is better judged, not simply longer: it reads the other person, softens, gives a reason or leaves room to say no. A unit test caps how much longer it may be on average.
+- **Listening question:** the talk so far is hidden until it is answered, since the answer is in it.
+- **Solo or guided:** phone view for solo play. Class view (the Focus switch) is for the teacher: big text, only the turn in hand on screen, both model lines for a mixed class, a teacher tip, and the Focus keys (→ shows a line, then moves on; ← back; P plays the voice; R shows the words; 1 to 3 answer). "A classmate or teacher" plays the other person instead of the voice: the app stays silent and shows the line to read out.
+- **Practice only:** no level signal, nothing for Redo my mistakes. A finished round is kept on the device (`focus.roleplays`: least help, times, date), counted at the most help picked during it. A class run records nothing unless the Record switch is on.
+- **Tests:** `tests/unit/roleplay.test.ts`, `tests/unit/aid.test.ts`, `tests/e2e/roleplay.mjs`.
+
 ## 8.8 Free talk arena (フリートーク道場; Sam's request of 22 December 2026)
 
 The learner picks a place and who is there, then has a conversation with no fixed route (Sam: "they can enter an arena per se and start a conversation ... Say they pick free talk mamak and then their 相手 is the staff or a stranger or a colleague or friend"). It works offline and uses no AI (Sam: "Let's keep that offline for now"). Routes: `#/arena` (Home tile), `#/arena/<place>/<partner>`, `#/arena/prompt?from=<place>/<partner>`. Screens: `src/screens/FreeTalk.tsx`, `src/screens/FreeTalkPrompt.tsx`; the rest is in `src/freetalk` (pure).

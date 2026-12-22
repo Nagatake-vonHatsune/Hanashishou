@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
-import { CHAPTER_FIT, CLASS_FIT, CLASS_STAGES, CLASS_STAGE_MINUTES, chunkEpisodes, classLessons, DEFAULT_FIT, goStage, parsePlace, placeFor, stepHref, TROUBLE_PACKS, WARMUP_PACKS } from '../../src/classlesson/plan';
+import { CHAPTER_FIT, CLASS_FIT, CLASS_STAGES, CLASS_STAGE_MINUTES, chunkEpisodes, classLessons, DEFAULT_FIT, goStage, parsePlace, placeFor, ROLEPLAY_PACKS, stepHref, TROUBLE_PACKS, WARMUP_PACKS } from '../../src/classlesson/plan';
 import { href, parseRoute } from '../../src/app/hooks';
 import type { PackMeta } from '../../src/content/types';
 
@@ -57,11 +57,25 @@ describe('class lessons', () => {
         for (const step of s.steps) {
           const route = parseRoute(stepHref(step));
           if (step.kind === 'episode') expect(route).toMatchObject({ name: 'play', packId: step.packId, episodeId: step.episodeId });
+          if (step.kind === 'roleplay') expect(route).toMatchObject({ name: 'roleplay', packId: step.packId, episodeId: step.episodeId });
           if (step.kind === 'lesson') expect(route).toMatchObject({ name: 'focus', pack: 'lesson', unit: step.id });
           if (step.kind === 'grammar') expect(route).toMatchObject({ name: 'focus', pack: step.pack, mode: 'mix' });
           if (step.kind === 'talk') expect(route).toMatchObject({ name: 'focus', pack: 'talk', unit: step.id });
           if (step.kind === 'exam') expect(route).toMatchObject({ name: 'exam', kind: '5', mode: 'practice' });
         }
+  });
+  it('every episode of a setting with role-plays is followed by its role-play, and each one exists', () => {
+    expect([...ROLEPLAY_PACKS].sort()).toEqual(fs.readdirSync(path.join(CONTENT, 'roleplays')).map((f) => f.replace('.json', '')).filter((id) => id !== 'tutorial').sort());
+    for (const id of ROLEPLAY_PACKS) {
+      const has = Object.keys(json(`roleplays/${id}.json`));
+      const steps = lessons.filter((l) => l.packId === id).flatMap((l) => l.stages.flatMap((s) => s.steps));
+      const played = steps.flatMap((s, i) => (s.kind === 'roleplay' ? [{ id: s.episodeId, before: steps[i - 1] }] : []));
+      expect(played.map((x) => x.id)).toEqual(steps.flatMap((s) => (s.kind === 'episode' ? [s.episodeId] : [])));
+      for (const x of played) {
+        expect(has, x.id).toContain(x.id);
+        expect(x.before).toMatchObject({ kind: 'episode', episodeId: x.id });
+      }
+    }
   });
   it('Malay and Japanese have the same lessons, on their own packs, lessons and talk cards, and no English exam', () => {
     for (const target of ['ms', 'ja'] as const) {
@@ -75,6 +89,7 @@ describe('class lessons', () => {
         for (const step of l.stages.flatMap((s) => s.steps)) {
           expect(step.kind, l.id).not.toBe('exam');
           if (step.kind === 'episode') expect(fs.existsSync(path.join(CONTENT, 'packs', step.packId, 'targets', target, 'story', `${step.episodeId}.ink`)), step.episodeId).toBe(true);
+          if (step.kind === 'roleplay') expect(json(`roleplays/${step.packId}.json`)[step.episodeId].targets[target], step.episodeId).toBeTruthy();
           if (step.kind === 'lesson') expect(fs.existsSync(path.join(CONTENT, dir, 'lessons', `${step.id}.json`)), step.id).toBe(true);
           if (step.kind === 'talk') {
             expect(talk, l.id).toContain(step.id);

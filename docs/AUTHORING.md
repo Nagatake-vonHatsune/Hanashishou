@@ -150,6 +150,29 @@ The opener shows only when the episode starts at its first scene (not on resume 
 - The build checks that each opener belongs to an episode, has a kind, text and a check with three or four different
   options, and warns when only some of a pack's episodes have one.
 
+## Role-plays (`content/roleplays/<pack>.json`; Sam, 22 Dec 2026)
+
+After an episode the learner plays the same kind of situation again, aloud (SPEC 8.7). One file per pack, keyed by episode
+id, holding every learnt language, because the situation and the goals are shared.
+
+- **Fields:** `setup` (who you are, what has happened, what you want) and `goals` (one per turn), each with `en`, `ja` and
+  `ms`; `targets.<en|ms|ja>` with `who` (a character key of that language's pack), `turns` (`them`, `keys`, `easy`,
+  `full`), `end` (the other person's last line) and `catch` (`q` and three `options`, the right one first).
+- A language whose version is set elsewhere gives its own `setup`, or `goals` for single turns (`"3": {...}`), in the two
+  other languages.
+- **New details, same skill.** Another evening at the mamak, a different lost item, the next problem with the same
+  neighbour. Never copy a line from the scene (a unit test checks the ladder sentences).
+- **The app cannot hear.** The other person's next line must make sense after any reply that meets the goal, so the goal
+  fixes every choice that line depends on ("Say half past seven, and why"), and the line repeats it back.
+- **`easy` and `full`:** the full line is not a longer easy line. It does something a skilled speaker does: reads the
+  other person, softens, gives a reason, offers a way out, or says less. Keep both sayable in one breath.
+- **`keys`:** two to four words or chunks that carry the meaning, taken from the easy line where possible.
+- **`catch`:** asks for a detail the other person said, usually in `end`, that is in no goal and no learner line.
+- Only the first turn may have no `them`: then the learner speaks first.
+- Malay: the learner's lines are everyday standard Malay, the other person's may be colloquial. Malay and Japanese are
+  drafts for native review (`npm run lang:review`). After changing Japanese, run `node scripts/furigana.mjs`.
+- The build (`scripts/roleplay-content.ts`) checks all of the above that a script can.
+
 ## Scene pictures (`content/visuals/scenes.json`; Sam, 22 Dec 2026)
 
 A text-free picture can sit at the top of an episode's opener card, to set the scene before the passage. Sam's rule: Canva

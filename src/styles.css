@@ -1060,6 +1060,44 @@ mark.focus-sound { font-weight: 700; }
 .class-list .class-item { width: 100%; }
 .class-chip { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60; padding: 10px 14px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; box-shadow: 0 2px 10px rgb(0 0 0 / 25%); }
 
+/* role-plays (src/screens/RolePlay.tsx) and the help-level picker (src/aid) */
+.aid-picker { display: grid; gap: 6px; }
+.roleplay .chips { margin: 4px 0; }
+.rp-pack h2 { margin: 0.8em 0 0.3em; font-size: 1.05em; }
+.rp-log, .rp-now { display: flex; flex-direction: column; gap: 10px; }
+.rp-past { display: flex; flex-direction: column; gap: 8px; opacity: 0.85; }
+.roleplay .msg { flex-direction: column; gap: 2px; }
+.roleplay .msg.me { align-items: flex-end; }
+.roleplay .msg .bubble { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.roleplay .msg .link-btn { margin: 0; padding: 4px 0; min-height: 32px; color: var(--text); }
+.roleplay .speech-controls { margin-left: 0; }
+.rp-name { font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+.rp-them.live .bubble { border-color: var(--accent); font-size: 1.1em; }
+.rp-count { margin: 0; }
+.rp-you { display: grid; gap: 10px; border-color: var(--accent); }
+.rp-goal p { margin: 0; font-size: 1.05em; }
+.rp-keys { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.rp-keys li { padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--text); font-weight: 600; }
+.rp-line { display: grid; gap: 4px; border-left: 3px solid var(--accent); padding-left: 10px; }
+.rp-way { margin: 0; font-size: 1.1em; font-weight: 600; }
+.rp-aid summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.rp-next { display: grid; gap: 8px; margin: 10px 0; }
+.roleplay .aid-picker + .card-kicker { margin-top: 14px; }
+.screen.focus-class.roleplay .scene-image img { max-height: 38vh; }
+.screen.focus-class .rp-name { font-size: 0.7em; }
+.screen.focus-class .rp-them.live .bubble { font-size: 1.35em; }
+.screen.focus-class .rp-goal p { font-size: 1.15em; }
+.screen.focus-class .rp-goal .support { font-size: 0.9em; }
+.screen.focus-class .rp-way { font-size: 1.15em; }
+.screen.focus-class .rp-aid summary { font-size: 0.8em; min-height: max(44px, 2em); }
+/* class view: only the talk in hand stays on the screen, so the line and the buttons fit without scrolling */
+.screen.focus-class .rp-log { display: none; }
+@media (min-width: 700px) {
+  .screen.focus-class .rp-now { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 0.6em 1.2em; align-items: start; }
+  .screen.focus-class .rp-now > .rp-aid { grid-column: 1; }
+  .screen.focus-class .rp-now > .card { grid-column: 2; grid-row: 1 / span 3; }
+}
+
 /* Kana and first kanji (src/screens/Kana.tsx), and the Japanese beginner chapters */
 .kana-shelves h2, .kana-shelf h3 { margin: 10px 0 2px; }
 .kana-shelves h2 { font-size: 1.1rem; }
