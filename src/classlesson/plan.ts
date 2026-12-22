@@ -1,8 +1,9 @@
 // Class lessons (Sam, 22 Dec 2026: «run a full class just using the content built into this system»). A ready-to-teach two-hour
-// English class for each part of a chapter: two episodes of a setting, with their openers, a Focus lesson on the same kind of
-// situation, a warm-up and a trouble-spot round in class view, a talk card and a short exam-style check. The steps are screens the
-// app already has; this module only plans them. Pure: no DOM, no state (the screen is src/screens/ClassLesson.tsx).
-import type { PackMeta } from '../content/types';
+// class for each part of a chapter, in each learnt language (English, Malay, Japanese): two episodes of a setting, with their
+// openers, a Focus lesson on the same kind of situation, a warm-up and a trouble-spot round in class view, a talk card and a short
+// exit check (exam-style for English, a grammar round for the others). The steps are screens the app already has; this module only
+// plans them. Pure: no DOM, no state (the screen is src/screens/ClassLesson.tsx).
+import type { PackMeta, TargetLang } from '../content/types';
 
 export type ClassStageId = 'warmup' | 'episodeA' | 'lesson' | 'episodeB' | 'trouble' | 'talk' | 'check';
 export const CLASS_STAGES: ClassStageId[] = ['warmup', 'episodeA', 'lesson', 'episodeB', 'trouble', 'talk', 'check'];
@@ -16,7 +17,7 @@ export type ClassStep =
   | { kind: 'roleplay'; packId: string; episodeId: string }
   | { kind: 'lesson'; id: string }
   | { kind: 'grammar'; pack: string }
-  | { kind: 'talk'; id: string }
+  | { kind: 'talk'; pack: string; id: string }
   | { kind: 'exam'; part: 5 };
 
 export interface ClassStage {
@@ -41,7 +42,7 @@ export interface ClassLesson {
 /** Packs with no class lessons: the tutorial teaches the app, not English. */
 export const NO_LESSONS = new Set(['tutorial']);
 /** Settings whose episodes have role-plays (content/roleplays); their class lessons offer them. A test keeps this in step. */
-export const ROLEPLAY_PACKS = new Set(['daily-life']);
+export const ROLEPLAY_PACKS = new Set(['daily-life', 'home-condo', 'health', 'office', 'social']);
 /** Episodes per lesson; a chapter's odd last episode joins the lesson before it (stage B then has two). */
 export const EPISODES_PER_LESSON = 2;
 
@@ -66,6 +67,75 @@ export const DEFAULT_FIT = { lessons: ['daily-social', 'softening-lesson'], talk
 export const WARMUP_PACKS = ['tenses', 'prepositions', 'softening'];
 export const TROUBLE_PACKS = ['articles', 'countables', 'in-on-at', 'present-perfect', 'sounds'];
 
+type Fit = { lessons: string[]; talk: string[] };
+/** What a learnt language's class lessons draw on. `check: null` is exam practice Part 5 (English only); a list is grammar packs. */
+export interface ClassFit {
+  chapters: Record<string, Fit>;
+  other: Fit;
+  warmup: string[];
+  trouble: string[];
+  /** The Focus pack of the talk cards. */
+  talkPack: string;
+  check: string[] | null;
+}
+
+/** The Malay and Japanese lessons are the English ones ported as "<lang>-<id>"; their core packs differ by language. */
+const ported = (lang: 'ms' | 'ja', ids: string[]) => ids.map((id) => `${lang}-${CORE_LESSON[lang][id] ?? id}`);
+const CORE_LESSON: Record<'ms' | 'ja', Record<string, string>> = {
+  ms: { 'tenses-lesson': 'aspect-lesson', 'prepositions-lesson': 'prepositions-lesson', 'softening-lesson': 'polite-lesson' },
+  ja: { 'tenses-lesson': 'aspect-lesson', 'prepositions-lesson': 'particles-lesson', 'softening-lesson': 'polite-lesson' },
+};
+/** The talk cards are each language's own, so they are matched to the chapters by hand. */
+const TALK: Record<'ms' | 'ja', Record<string, string[]>> = {
+  ms: {
+    'getting-around': ['directions', 'delivery-problem'],
+    'eating-out': ['food-stall', 'team-lunch'],
+    shopping: ['complaint-handled', 'food-stall'],
+    errands: ['delivery-problem', 'complaint-handled'],
+    travel: ['hometown', 'directions'],
+    'seeing-a-doctor': ['delivery-problem', 'weekend'],
+    'staying-well': ['weekend', 'team-lunch'],
+    'living-in-a-condo': ['complaint-handled', 'delivery-problem', 'hometown'],
+    'working-with-colleagues': ['project-update', 'delay-supplier', 'team-lunch', 'change-at-work'],
+    meetings: ['project-update', 'delay-supplier', 'change-at-work'],
+    'small-talk': ['weekend', 'intro-company'],
+    '': ['festival', 'weekend', 'hometown'],
+  },
+  ja: {
+    'getting-around': ['kl-tour', 'japan-trip'],
+    'eating-out': ['food', 'holidays'],
+    shopping: ['delivery-problem', 'food'],
+    errands: ['delivery-problem', 'mistake'],
+    travel: ['japan-trip', 'kl-tour'],
+    'seeing-a-doctor': ['delivery-problem', 'weekend'],
+    'staying-well': ['weekend', 'suggestion'],
+    'living-in-a-condo': ['delivery-problem', 'suggestion', 'weekend'],
+    'working-with-colleagues': ['project-update', 'delay', 'mistake', 'career'],
+    meetings: ['suggestion', 'project-update', 'delay'],
+    'small-talk': ['jikoshoukai', 'holidays'],
+    '': ['holidays', 'weekend', 'food'],
+  },
+};
+const portedFit = (lang: 'ms' | 'ja', warmup: string[], trouble: string[]): ClassFit => {
+  const talk = (ch: string) => TALK[lang][ch].map((id) => `${lang}-talk-${id}`);
+  return {
+    chapters: Object.fromEntries(Object.entries(CHAPTER_FIT).map(([ch, f]) => [ch, { lessons: ported(lang, f.lessons), talk: talk(ch) }])),
+    other: { lessons: ported(lang, DEFAULT_FIT.lessons), talk: talk('') },
+    warmup,
+    trouble,
+    talkPack: `${lang}-talk`,
+    check: warmup,
+  };
+};
+const MS_CORE = ['ms-aspect', 'ms-prepositions', 'ms-polite'];
+const JA_CORE = ['ja-aspect', 'ja-particles', 'ja-polite'];
+/** The trouble-spot round falls back on a core pack (never the lesson's warm-up) where a language has no trouble-spot packs. */
+export const CLASS_FIT: Record<TargetLang, ClassFit> = {
+  en: { chapters: CHAPTER_FIT, other: DEFAULT_FIT, warmup: WARMUP_PACKS, trouble: TROUBLE_PACKS, talkPack: 'talk', check: null },
+  ms: portedFit('ms', MS_CORE, []),
+  ja: portedFit('ja', JA_CORE, []),
+};
+
 const pickIn = <T,>(xs: T[], i: number): T => xs[i % xs.length];
 
 /** Split a chapter's episodes into lessons of two; a lone last episode joins the lesson before it. */
@@ -76,15 +146,16 @@ export function chunkEpisodes(ids: string[]): string[][] {
   return out;
 }
 
-/** Every class lesson, pack by pack in the packs' order, chapter by chapter. */
-export function classLessons(packs: PackMeta[]): ClassLesson[] {
+/** Every class lesson of a learnt language, pack by pack in the packs' order, chapter by chapter. */
+export function classLessons(packs: PackMeta[], target: TargetLang = 'en'): ClassLesson[] {
+  const plan = CLASS_FIT[target];
   const out: ClassLesson[] = [];
   let n = 0;
   for (const pack of [...packs].sort((a, b) => a.order - b.order)) {
     if (NO_LESSONS.has(pack.id)) continue;
     for (const ch of pack.chapters) {
       const groups = chunkEpisodes(ch.episodes.map((e) => e.id));
-      const fit = CHAPTER_FIT[ch.id] ?? DEFAULT_FIT;
+      const fit = plan.chapters[ch.id] ?? plan.other;
       groups.forEach((eps, i) => {
         // Each episode, then its role-play: the same kind of situation again, spoken (src/roleplay).
         const ep = (id: string): ClassStep[] => [
@@ -92,13 +163,14 @@ export function classLessons(packs: PackMeta[]): ClassLesson[] {
           ...(ROLEPLAY_PACKS.has(pack.id) ? [{ kind: 'roleplay' as const, packId: pack.id, episodeId: id }] : []),
         ];
         const steps: Record<ClassStageId, ClassStep[]> = {
-          warmup: [{ kind: 'grammar', pack: pickIn(WARMUP_PACKS, n) }],
+          warmup: [{ kind: 'grammar', pack: pickIn(plan.warmup, n) }],
           episodeA: ep(eps[0]),
           lesson: [{ kind: 'lesson', id: pickIn(fit.lessons, i) }],
           episodeB: eps.slice(1).flatMap(ep),
-          trouble: [{ kind: 'grammar', pack: pickIn(TROUBLE_PACKS, n) }],
-          talk: [{ kind: 'talk', id: pickIn(fit.talk, i) }],
-          check: [{ kind: 'exam', part: 5 }],
+          trouble: [{ kind: 'grammar', pack: plan.trouble.length ? pickIn(plan.trouble, n) : pickIn(plan.warmup, n + 1) }],
+          talk: [{ kind: 'talk', pack: plan.talkPack, id: pickIn(fit.talk, i) }],
+          // The exit check looks back on the lesson: a grammar round from a core pack other than the warm-up's.
+          check: [plan.check ? { kind: 'grammar', pack: pickIn(plan.check, n + 2) } : { kind: 'exam', part: 5 }],
         };
         const stages = CLASS_STAGES.filter((s) => steps[s].length).map((s) => ({ id: s, minutes: CLASS_STAGE_MINUTES[s], steps: steps[s] }));
         out.push({ id: `${pack.id}/${ch.id}/${i + 1}`, packId: pack.id, chapterId: ch.id, part: i + 1, parts: groups.length, episodes: eps, stages, minutes: stages.reduce((a, s) => a + s.minutes, 0) });
@@ -121,7 +193,7 @@ export function stepHref(step: ClassStep): string {
     case 'grammar':
       return `#/focus/${encodeURIComponent(step.pack)}?mode=mix`;
     case 'talk':
-      return `#/focus/talk/${encodeURIComponent(step.id)}`;
+      return `#/focus/${encodeURIComponent(step.pack)}/${encodeURIComponent(step.id)}`;
     case 'exam':
       return `#/exam/${step.part}?mode=practice`;
   }

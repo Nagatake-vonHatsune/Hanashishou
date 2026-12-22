@@ -1,0 +1,3247 @@
+{
+ "report_deadline": {
+  "setup": {
+   "en": "You need a price list from a colleague before you call a client tomorrow. Your colleague is busy today.",
+   "ja": "明日、お客さんに電話します。その前に、同僚から価格表をもらう必要があります。同僚は今日忙しいです。",
+   "ms": "Anda perlukan senarai harga daripada rakan sekerja sebelum menelefon pelanggan esok. Hari ini dia sibuk."
+  },
+  "goals": [
+   {
+    "en": "Ask for the new price list.",
+    "ja": "新しい価格表を頼む。",
+    "ms": "Minta senarai harga yang baharu."
+   },
+   {
+    "en": "Say you have a client call tomorrow at 2.",
+    "ja": "明日2時にお客さんに電話すると言う。",
+    "ms": "Kata anda akan menelefon pelanggan esok pukul 2."
+   },
+   {
+    "en": "Say noon tomorrow is fine, but not later.",
+    "ja": "明日の12時までなら大丈夫、それより後は困ると言う。",
+    "ms": "Kata sebelum pukul 12 esok boleh, tetapi jangan lebih lewat."
+   },
+   {
+    "en": "Say page 3 is enough for now.",
+    "ja": "とりあえず3ページ目だけで十分だと言う。",
+    "ms": "Kata buat masa ini muka surat 3 sudah cukup."
+   },
+   {
+    "en": "Say thank you, and offer to check the numbers.",
+    "ja": "お礼を言って、数字の確認を手伝うと言う。",
+    "ms": "Ucapkan terima kasih, dan tawarkan diri untuk menyemak angkanya."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Priya",
+    "turns": [
+     {
+      "them": "Hi! It's a crazy day here. What do you need?",
+      "keys": [
+       "new price list",
+       "send me"
+      ],
+      "easy": "Hi. Can you send me the new price list?",
+      "full": "Sorry to catch you on a busy day. Could you send me the new price list?"
+     },
+     {
+      "them": "The new one isn't ready yet. When do you need it?",
+      "keys": [
+       "client call",
+       "tomorrow at 2"
+      ],
+      "easy": "I have a client call tomorrow at 2.",
+      "full": "I'm calling a client tomorrow at 2, and they'll ask about prices."
+     },
+     {
+      "them": "Tomorrow! That's tight. Can I send it in the morning?",
+      "keys": [
+       "by noon",
+       "not later"
+      ],
+      "easy": "Yes, before 12 is OK. But not later, please.",
+      "full": "Any time before noon works. After that, I won't have time to read it."
+     },
+     {
+      "them": "OK. It has ten pages, though. I may not finish all of them.",
+      "keys": [
+       "page 3",
+       "enough"
+      ],
+      "easy": "Page 3 is enough for now.",
+      "full": "I really only need page 3 for this call. The rest can wait."
+     },
+     {
+      "them": "Oh, that helps a lot! Page 3 is almost done.",
+      "keys": [
+       "thank you",
+       "check the numbers"
+      ],
+      "easy": "Thank you! I can check the numbers for you.",
+      "full": "You're a lifesaver. If it helps, I can check the numbers before you send it out."
+     }
+    ],
+    "end": "Yes, please! I'll send you page 3 at 10, and the rest on Friday.",
+    "catch": {
+     "q": "When will you get the rest of the price list?",
+     "options": [
+      "On Friday",
+      "Tomorrow at 10",
+      "Tomorrow at 2"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Priya",
+    "turns": [
+     {
+      "them": "Hai! Hari ini memang huru-hara. Awak nak apa?",
+      "keys": [
+       "senarai harga",
+       "baharu",
+       "hantar"
+      ],
+      "easy": "Hai. Boleh hantar senarai harga yang baharu?",
+      "full": "Maaf kacau masa awak tengah sibuk. Boleh tolong hantar senarai harga yang baharu?"
+     },
+     {
+      "them": "Yang baharu belum siap lagi. Bila awak perlu?",
+      "keys": [
+       "telefon pelanggan",
+       "esok",
+       "pukul 2"
+      ],
+      "easy": "Saya telefon pelanggan esok, pukul 2.",
+      "full": "Esok pukul 2 saya nak telefon pelanggan, dan dia mesti tanya pasal harga."
+     },
+     {
+      "them": "Esok! Suntuknya masa. Kalau saya hantar pagi esok, boleh?",
+      "keys": [
+       "sebelum pukul 12",
+       "jangan lewat"
+      ],
+      "easy": "Boleh, sebelum pukul 12. Tolong jangan lewat, ya.",
+      "full": "Bila-bila masa sebelum pukul 12 pun boleh. Kalau lewat lagi, saya tak sempat baca."
+     },
+     {
+      "them": "Okey. Tapi ada sepuluh muka surat. Takut tak siap semuanya.",
+      "keys": [
+       "muka surat 3",
+       "cukup"
+      ],
+      "easy": "Muka surat 3 saja pun sudah cukup.",
+      "full": "Sebenarnya saya cuma perlu muka surat 3 untuk esok. Yang lain boleh tunggu."
+     },
+     {
+      "them": "Oh, lega saya! Muka surat 3 dah hampir siap.",
+      "keys": [
+       "terima kasih",
+       "semak angka"
+      ],
+      "easy": "Terima kasih! Saya boleh tolong semak angka.",
+      "full": "Terima kasih banyak. Kalau nak, saya boleh tolong semak angkanya sebelum awak edarkan."
+     }
+    ],
+    "end": "Boleh sangat! Muka surat 3 saya hantar pukul 10, yang lain hari Jumaat.",
+    "catch": {
+     "q": "Bila anda akan dapat muka surat yang lain?",
+     "options": [
+      "Hari Jumaat",
+      "Esok pukul 10",
+      "Esok pukul 2"
+     ]
+    }
+   },
+   "ja": {
+    "who": "佐々木",
+    "turns": [
+     {
+      "them": "お疲れさまです。今日はばたばたしていて。どうしました？",
+      "keys": [
+       "新しい価格表",
+       "送って"
+      ],
+      "easy": "お疲れさまです。新しい価格表を送ってもらえますか。",
+      "full": "お忙しいところすみません。新しい価格表を送っていただけないでしょうか。"
+     },
+     {
+      "them": "新しいのはまだできていないんです。いつ必要ですか。",
+      "keys": [
+       "明日の2時",
+       "お客さん",
+       "電話"
+      ],
+      "easy": "明日の2時に、お客さんに電話します。",
+      "full": "明日の2時にお客さんに電話するんですが、きっと値段の話になると思うんです。"
+     },
+     {
+      "them": "明日ですか。急ですね。明日の朝でもいいですか。",
+      "keys": [
+       "12時まで",
+       "遅くなると"
+      ],
+      "easy": "はい、12時までなら大丈夫です。遅くなると困ります。",
+      "full": "12時までにいただければ助かります。それより後だと、読む時間がなくて。"
+     },
+     {
+      "them": "わかりました。でも、10ページあるので、全部は終わらないかもしれません。",
+      "keys": [
+       "3ページ目だけ",
+       "十分です"
+      ],
+      "easy": "3ページ目だけで十分です。",
+      "full": "とりあえず3ページ目だけあれば大丈夫です。残りは急ぎません。"
+     },
+     {
+      "them": "ああ、それなら助かります。3ページ目はもうすぐできますよ。",
+      "keys": [
+       "ありがとうございます",
+       "数字",
+       "確認"
+      ],
+      "easy": "ありがとうございます。数字の確認を手伝います。",
+      "full": "本当に助かります。よかったら、みなさんに送る前に、数字の確認を手伝いましょうか。"
+     }
+    ],
+    "end": "ぜひお願いします。3ページ目は10時に、残りは金曜日に送りますね。",
+    "catch": {
+     "q": "残りのページはいつもらえますか。",
+     "options": [
+      "金曜日",
+      "明日の10時",
+      "明日の2時"
+     ]
+    }
+   }
+  }
+ },
+ "extra_task": {
+  "setup": {
+   "en": "A colleague asks you to translate a document today. You can't, but you want to help in another way.",
+   "ja": "同僚に、今日中に書類を翻訳してほしいと頼まれます。それはできませんが、別の形で手伝いたいです。",
+   "ms": "Rakan sekerja minta anda terjemahkan satu dokumen hari ini. Anda tidak dapat, tetapi mahu bantu dengan cara lain."
+  },
+  "goals": [
+   {
+    "en": "Ask how long the document is.",
+    "ja": "書類がどのくらいの長さか聞く。",
+    "ms": "Tanya dokumen itu panjang mana."
+   },
+   {
+    "en": "Say sorry. You must finish your own slides by 5.",
+    "ja": "謝る。5時までに自分の資料を終わらせなければならない。",
+    "ms": "Minta maaf. Anda mesti siapkan slaid sendiri sebelum pukul 5."
+   },
+   {
+    "en": "Offer to check it tomorrow morning.",
+    "ja": "明日の朝なら確認できると言う。",
+    "ms": "Tawarkan diri untuk menyemaknya pagi esok."
+   },
+   {
+    "en": "Suggest using last year's translation to start.",
+    "ja": "去年の翻訳を使って始めることをすすめる。",
+    "ms": "Cadangkan guna terjemahan tahun lepas sebagai permulaan."
+   },
+   {
+    "en": "Agree on a time: 9 o'clock at your desk.",
+    "ja": "時間を決める（9時、あなたの席で）。",
+    "ms": "Tetapkan masa: pukul 9 di meja anda."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Daniel",
+    "turns": [
+     {
+      "them": "Hey, are you free? I need this translated into Japanese today.",
+      "keys": [
+       "how long"
+      ],
+      "easy": "How long is it?",
+      "full": "Let me see. How long is the document?"
+     },
+     {
+      "them": "Six pages. The client wants it tomorrow.",
+      "keys": [
+       "sorry",
+       "my slides",
+       "by 5"
+      ],
+      "easy": "Sorry, I can't. I have to finish my slides by 5.",
+      "full": "I'm sorry, I can't take it on today. I've got slides to finish by 5."
+     },
+     {
+      "them": "Oh no. I'm really stuck, then.",
+      "keys": [
+       "check it",
+       "tomorrow morning"
+      ],
+      "easy": "I can check it tomorrow morning.",
+      "full": "I can't write it for you, but I could check it first thing tomorrow."
+     },
+     {
+      "them": "That would be great. But I don't even know where to begin!",
+      "keys": [
+       "use",
+       "last year's translation"
+      ],
+      "easy": "You can use last year's translation.",
+      "full": "Why don't you start from last year's translation? A lot of it is probably the same."
+     },
+     {
+      "them": "Good idea! I still have that file. So, when can we meet tomorrow?",
+      "keys": [
+       "9 o'clock",
+       "my desk"
+      ],
+      "easy": "At 9 o'clock, at my desk.",
+      "full": "Let's say 9 at my desk. That gives us time before it goes out."
+     }
+    ],
+    "end": "Done. I'll bring two printed copies, and the coffee's on me.",
+    "catch": {
+     "q": "What will your colleague bring tomorrow?",
+     "options": [
+      "Two printed copies and coffee",
+      "A new laptop",
+      "Last year's slides"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Daniel",
+    "turns": [
+     {
+      "them": "Eh, awak senang tak? Saya nak dokumen ni diterjemahkan ke bahasa Melayu hari ini.",
+      "keys": [
+       "panjang mana"
+      ],
+      "easy": "Dokumen ini panjang mana?",
+      "full": "Biar saya tengok dulu. Berapa muka surat semuanya?"
+     },
+     {
+      "them": "Enam muka surat. Pelanggan nak esok.",
+      "keys": [
+       "maaf",
+       "slaid",
+       "sebelum pukul 5"
+      ],
+      "easy": "Maaf, tak boleh. Saya kena siapkan slaid sebelum pukul 5.",
+      "full": "Maaf, hari ini saya memang tak sempat. Slaid saya sendiri kena siap sebelum pukul 5."
+     },
+     {
+      "them": "Alamak. Habislah saya.",
+      "keys": [
+       "tolong semak",
+       "pagi esok"
+      ],
+      "easy": "Saya boleh tolong semak pagi esok.",
+      "full": "Nak terjemahkan memang tak sempat, tapi pagi esok saya boleh tolong semak."
+     },
+     {
+      "them": "Bagus juga tu. Tapi saya tak tahu nak mula dari mana!",
+      "keys": [
+       "guna",
+       "terjemahan tahun lepas"
+      ],
+      "easy": "Awak boleh guna terjemahan tahun lepas.",
+      "full": "Apa kata awak mula dengan terjemahan tahun lepas? Rasanya banyak bahagian yang sama."
+     },
+     {
+      "them": "Betul juga! Fail tu masih ada. Jadi, esok kita jumpa pukul berapa?",
+      "keys": [
+       "pukul 9",
+       "meja saya"
+      ],
+      "easy": "Pukul 9, di meja saya.",
+      "full": "Kita jumpa pukul 9 di meja saya, ya. Sempatlah sebelum awak hantar."
+     }
+    ],
+    "end": "Jadi! Saya bawa dua salinan bercetak, dan kopi saya belanja.",
+    "catch": {
+     "q": "Apa yang rakan sekerja anda akan bawa esok?",
+     "options": [
+      "Dua salinan bercetak dan kopi",
+      "Komputer riba baharu",
+      "Slaid tahun lepas"
+     ]
+    }
+   },
+   "ja": {
+    "who": "中村",
+    "turns": [
+     {
+      "them": "ちょっといいですか。これ、今日中に英語に翻訳してほしいんですけど。",
+      "keys": [
+       "どのくらい",
+       "長さ"
+      ],
+      "easy": "どのくらいの長さですか。",
+      "full": "ちょっと見せてください。全部で何ページぐらいありますか。"
+     },
+     {
+      "them": "6ページです。お客さんが明日ほしいそうで。",
+      "keys": [
+       "すみません",
+       "5時まで",
+       "資料"
+      ],
+      "easy": "すみません、できません。5時までに資料を作らなければなりません。",
+      "full": "申し訳ないんですが、今日はちょっと難しいです。自分の資料が5時までなんです。"
+     },
+     {
+      "them": "そうですか。困ったなあ。",
+      "keys": [
+       "明日の朝",
+       "確認"
+      ],
+      "easy": "明日の朝なら、確認できます。",
+      "full": "翻訳は無理ですけど、明日の朝一番に確認するくらいならできますよ。"
+     },
+     {
+      "them": "それは助かります。でも、どこから始めたらいいか…。",
+      "keys": [
+       "去年の翻訳",
+       "使う"
+      ],
+      "easy": "去年の翻訳を使ったらどうですか。",
+      "full": "去年の翻訳をもとにしてみたらどうですか。同じところが多いと思いますよ。"
+     },
+     {
+      "them": "なるほど！あのファイル、まだあります。じゃあ、明日は何時にしましょうか。",
+      "keys": [
+       "9時",
+       "私の席"
+      ],
+      "easy": "9時に、私の席でお願いします。",
+      "full": "9時に私の席でどうですか。それなら、送る前に十分間に合いますよ。"
+     }
+    ],
+    "end": "了解です。印刷したものを二部持っていきます。コーヒーはおごりますよ。",
+    "catch": {
+     "q": "同僚は明日、何を持ってきますか。",
+     "options": [
+      "印刷した書類とコーヒー",
+      "新しいパソコン",
+      "去年の資料"
+     ]
+    }
+   }
+  }
+ },
+ "team_dinner": {
+  "setup": {
+   "en": "Your team is planning a lunch for a colleague who is moving to another branch. You help choose the place.",
+   "ja": "同僚が別の支店に移ります。チームで送別のランチを計画しています。あなたは店を選ぶのを手伝います。",
+   "ms": "Pasukan anda merancang makan tengah hari untuk rakan yang akan bertukar cawangan. Anda bantu pilih tempat."
+  },
+  "goals": [
+   {
+    "en": "Say you can come, and ask which day.",
+    "ja": "行けると言って、何曜日か聞く。",
+    "ms": "Kata anda boleh datang, dan tanya hari apa."
+   },
+   {
+    "en": "Say Thursday is better. You are out on Wednesday.",
+    "ja": "木曜日のほうがいいと言う。水曜日は外出している。",
+    "ms": "Kata hari Khamis lebih sesuai. Hari Rabu anda di luar."
+   },
+   {
+    "en": "Say you don't eat seafood. Other food is fine.",
+    "ja": "海の物は食べないと言う。ほかは大丈夫。",
+    "ms": "Kata anda tidak makan makanan laut. Yang lain tidak mengapa."
+   },
+   {
+    "en": "Suggest the noodle place near the station.",
+    "ja": "駅の近くの麺の店をすすめる。",
+    "ms": "Cadangkan kedai mi dekat stesen."
+   },
+   {
+    "en": "Offer to buy a card for everyone to sign.",
+    "ja": "みんなで書くカードを買うと言う。",
+    "ms": "Tawarkan diri untuk membeli kad supaya semua boleh tulis ucapan."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Mei Ling",
+    "turns": [
+     {
+      "them": "We're planning a farewell lunch for Ben next week. Are you in?",
+      "keys": [
+       "I can come",
+       "which day"
+      ],
+      "easy": "Yes, I can come. Which day is it?",
+      "full": "Count me in! Have you picked a day yet?"
+     },
+     {
+      "them": "Wednesday or Thursday. What suits you?",
+      "keys": [
+       "Thursday",
+       "out on Wednesday"
+      ],
+      "easy": "Thursday is better. I'm out on Wednesday.",
+      "full": "Thursday, if possible. I'm out of the office all day on Wednesday."
+     },
+     {
+      "them": "Thursday it is. Is there anything you don't eat?",
+      "keys": [
+       "no seafood",
+       "other food OK"
+      ],
+      "easy": "I don't eat seafood. Other food is OK.",
+      "full": "Just seafood. Apart from that, I'll eat anything you put in front of me."
+     },
+     {
+      "them": "No crab restaurant, then! Do you know a good place?",
+      "keys": [
+       "noodle place",
+       "near the station"
+      ],
+      "easy": "The noodle place near the station is good.",
+      "full": "How about the noodle place near the station? It's quick, and there's something for everyone."
+     },
+     {
+      "them": "Oh, Ben loves that place! Now, what about a present?",
+      "keys": [
+       "buy a card",
+       "everyone can sign"
+      ],
+      "easy": "I can buy a card. Everyone can sign it.",
+      "full": "Leave the card to me. I'll pass it around so that everyone can write something."
+     }
+    ],
+    "end": "Lovely. Keep it a secret, though. Ben thinks it's just a normal lunch!",
+    "catch": {
+     "q": "What does Ben think?",
+     "options": [
+      "It's a normal lunch",
+      "It's his birthday",
+      "Lunch is cancelled"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Mei Ling",
+    "turns": [
+     {
+      "them": "Minggu depan kami nak buat makan tengah hari perpisahan untuk Ben. Nak ikut?",
+      "keys": [
+       "boleh datang",
+       "hari apa"
+      ],
+      "easy": "Boleh, saya datang. Hari apa?",
+      "full": "Mestilah saya ikut! Dah tetapkan hari apa?"
+     },
+     {
+      "them": "Rabu atau Khamis. Awak senang hari apa?",
+      "keys": [
+       "Khamis",
+       "Rabu",
+       "di luar"
+      ],
+      "easy": "Khamis lebih sesuai. Hari Rabu saya di luar.",
+      "full": "Kalau boleh, Khamis. Hari Rabu saya kerja luar sepanjang hari."
+     },
+     {
+      "them": "Okey, Khamis. Ada apa-apa yang awak tak makan?",
+      "keys": [
+       "tak makan",
+       "makanan laut"
+      ],
+      "easy": "Saya tak makan makanan laut. Yang lain boleh.",
+      "full": "Makanan laut saja. Selain itu, apa-apa pun saya makan."
+     },
+     {
+      "them": "Jadi, kedai ketam tak bolehlah! Awak tahu tempat yang sedap?",
+      "keys": [
+       "kedai mi",
+       "dekat stesen"
+      ],
+      "easy": "Kedai mi dekat stesen sedap.",
+      "full": "Apa kata kedai mi dekat stesen tu? Cepat, dan semua orang ada pilihan."
+     },
+     {
+      "them": "Oh, Ben memang suka kedai tu! Hadiah pula macam mana?",
+      "keys": [
+       "beli kad",
+       "semua orang",
+       "tulis"
+      ],
+      "easy": "Saya boleh beli kad. Semua orang boleh tulis ucapan.",
+      "full": "Kad biar saya uruskan. Nanti saya edarkan supaya semua sempat tulis ucapan."
+     }
+    ],
+    "end": "Bagus. Tapi rahsiakan, ya. Ben ingat kita makan macam biasa saja!",
+    "catch": {
+     "q": "Apa yang Ben sangka?",
+     "options": [
+      "Makan tengah hari biasa saja",
+      "Hari itu hari jadinya",
+      "Makan tengah hari dibatalkan"
+     ]
+    }
+   },
+   "ja": {
+    "who": "山田",
+    "turns": [
+     {
+      "them": "来週、石井さんの送別ランチをするんですけど、来られますか。",
+      "keys": [
+       "行けます",
+       "何曜日"
+      ],
+      "easy": "はい、行けます。何曜日ですか。",
+      "full": "もちろん行きます。何曜日か、もう決まっていますか。"
+     },
+     {
+      "them": "水曜日か木曜日です。どちらがいいですか。",
+      "keys": [
+       "木曜日",
+       "水曜日",
+       "外出"
+      ],
+      "easy": "木曜日のほうがいいです。水曜日は外出しています。",
+      "full": "できれば木曜日がいいです。水曜日は一日中外回りなんです。"
+     },
+     {
+      "them": "じゃあ、木曜日にしましょう。食べられない物はありますか。",
+      "keys": [
+       "海の物",
+       "食べません"
+      ],
+      "easy": "海の物は食べません。ほかは大丈夫です。",
+      "full": "海の物だけ、ちょっと苦手で。それ以外なら何でも食べます。"
+     },
+     {
+      "them": "じゃあ、かにの店はだめですね。どこかいい店、知りませんか。",
+      "keys": [
+       "駅の近く",
+       "麺の店"
+      ],
+      "easy": "駅の近くの麺の店がいいです。",
+      "full": "駅の近くの麺の店はどうですか。早いし、種類も多いですよ。"
+     },
+     {
+      "them": "あ、石井さん、あの店大好きですよ。あとは、プレゼントですね。",
+      "keys": [
+       "カード",
+       "みんなで書く"
+      ],
+      "easy": "私がカードを買います。みんなで書きましょう。",
+      "full": "カードは任せてください。みんなに一言ずつ書いてもらいますね。"
+     }
+    ],
+    "end": "いいですね。でも、内緒ですよ。石井さんは、普通のランチだと思っていますから。",
+    "catch": {
+     "q": "石井さんは何だと思っていますか。",
+     "options": [
+      "普通のランチ",
+      "誕生日の会",
+      "ランチは中止"
+     ]
+    }
+   }
+  }
+ },
+ "sick_day": {
+  "setup": {
+   "en": "Your child is ill, so you can't go to the office today. You call your manager in the morning.",
+   "ja": "子どもが病気で、今日は会社に行けません。朝、上司に電話をします。",
+   "ms": "Anak anda sakit, jadi hari ini anda tidak dapat ke pejabat. Pagi itu anda telefon pengurus anda."
+  },
+  "goals": [
+   {
+    "en": "Say your son has a fever, so you can't come in.",
+    "ja": "息子に熱があって、出社できないと言う。",
+    "ms": "Kata anak lelaki anda demam, jadi anda tidak dapat datang."
+   },
+   {
+    "en": "Say you can answer emails after lunch.",
+    "ja": "昼から、メールの返事はできると言う。",
+    "ms": "Kata anda boleh balas e-mel selepas tengah hari."
+   },
+   {
+    "en": "Say the 11 o'clock meeting is the problem.",
+    "ja": "11時の会議が問題だと言う。",
+    "ms": "Kata masalahnya mesyuarat pukul 11."
+   },
+   {
+    "en": "Ask if the meeting can move to tomorrow.",
+    "ja": "会議を明日にできるか聞く。",
+    "ms": "Tanya sama ada mesyuarat boleh ditukar ke esok."
+   },
+   {
+    "en": "Say thank you, and that you will call this evening.",
+    "ja": "お礼を言って、夕方電話すると言う。",
+    "ms": "Ucapkan terima kasih, dan kata anda akan telefon petang ini."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Mr Lim",
+    "turns": [
+     {
+      "them": "Good morning. You're calling early. Is everything all right?",
+      "keys": [
+       "my son",
+       "fever",
+       "can't come in"
+      ],
+      "easy": "Good morning. My son has a fever. I can't come in today.",
+      "full": "Morning. I'm afraid my son's got a fever, so I won't be able to come in today."
+     },
+     {
+      "them": "Oh, I'm sorry to hear that. Of course, stay with him.",
+      "keys": [
+       "answer emails",
+       "after lunch"
+      ],
+      "easy": "Thank you. I can answer emails after lunch.",
+      "full": "Thanks. I'm seeing the doctor with him now, but I can answer emails after lunch."
+     },
+     {
+      "them": "Only if he's asleep. Is there anything urgent today?",
+      "keys": [
+       "the 11 o'clock meeting"
+      ],
+      "easy": "Yes. I have a meeting at 11 o'clock.",
+      "full": "Just one thing: I'm supposed to be in a meeting with a supplier at 11."
+     },
+     {
+      "them": "Right. I can't join that one. I'm out all morning.",
+      "keys": [
+       "move the meeting",
+       "tomorrow"
+      ],
+      "easy": "Can we move the meeting to tomorrow?",
+      "full": "In that case, would it be all right to move it to tomorrow?"
+     },
+     {
+      "them": "Yes, I think they'll understand. I'll ask Priya to call them.",
+      "keys": [
+       "thank you",
+       "call this evening"
+      ],
+      "easy": "Thank you. I'll call you this evening.",
+      "full": "I really appreciate that. I'll give you a call this evening and tell you how he is."
+     }
+    ],
+    "end": "No rush. And if he's still ill tomorrow, just work from home.",
+    "catch": {
+     "q": "What can you do if he's still ill tomorrow?",
+     "options": [
+      "Work from home",
+      "Go to the meeting alone",
+      "Take the week off"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Encik Lim",
+    "turns": [
+     {
+      "them": "Selamat pagi. Awalnya telefon. Semuanya okey?",
+      "keys": [
+       "anak saya",
+       "demam",
+       "tak dapat datang"
+      ],
+      "easy": "Selamat pagi, Encik Lim. Anak saya demam. Saya tak dapat datang hari ini.",
+      "full": "Selamat pagi, Encik Lim. Maaf, anak lelaki saya demam, jadi saya tak dapat masuk pejabat hari ini."
+     },
+     {
+      "them": "Oh, kasihannya. Tak apa, jagalah dia dulu.",
+      "keys": [
+       "balas e-mel",
+       "selepas tengah hari"
+      ],
+      "easy": "Terima kasih. Saya boleh balas e-mel selepas tengah hari.",
+      "full": "Terima kasih, Encik Lim. Sekarang saya nak bawa dia ke klinik, tapi lepas tengah hari saya boleh balas e-mel."
+     },
+     {
+      "them": "Kalau dia dah tidur saja, ya. Ada apa-apa yang penting hari ini?",
+      "keys": [
+       "mesyuarat",
+       "pukul 11"
+      ],
+      "easy": "Ada. Saya ada mesyuarat pukul 11.",
+      "full": "Satu saja: pukul 11 nanti saya sepatutnya bermesyuarat dengan pembekal."
+     },
+     {
+      "them": "Hmm. Saya pun tak dapat ganti. Pagi ini saya di luar.",
+      "keys": [
+       "tukar",
+       "mesyuarat",
+       "esok"
+      ],
+      "easy": "Boleh tukar mesyuarat itu ke esok?",
+      "full": "Kalau begitu, boleh tak kita tukar mesyuarat itu ke hari esok?"
+     },
+     {
+      "them": "Boleh, saya rasa mereka faham. Nanti saya minta Priya telefon mereka.",
+      "keys": [
+       "terima kasih",
+       "telefon",
+       "petang ini"
+      ],
+      "easy": "Terima kasih, Encik Lim. Petang ini saya telefon.",
+      "full": "Terima kasih banyak, Encik Lim. Petang nanti saya telefon untuk beritahu keadaan dia."
+     }
+    ],
+    "end": "Tak perlu tergesa-gesa. Kalau esok dia belum sihat, kerja dari rumah saja.",
+    "catch": {
+     "q": "Kalau esok anak anda belum sihat, apa yang boleh dibuat?",
+     "options": [
+      "Kerja dari rumah",
+      "Pergi mesyuarat seorang diri",
+      "Cuti seminggu"
+     ]
+    }
+   },
+   "ja": {
+    "who": "林課長",
+    "turns": [
+     {
+      "them": "おはよう。早いね。どうした？",
+      "keys": [
+       "息子",
+       "熱",
+       "行けません"
+      ],
+      "easy": "おはようございます。息子に熱があります。今日は会社に行けません。",
+      "full": "おはようございます。朝早くすみません。息子が熱を出しまして、今日はお休みをいただけないでしょうか。"
+     },
+     {
+      "them": "それは大変だ。もちろん、そばにいてあげて。",
+      "keys": [
+       "昼から",
+       "メール",
+       "返事"
+      ],
+      "easy": "ありがとうございます。昼から、メールの返事はできます。",
+      "full": "ありがとうございます。これから病院に行きますが、昼からはメールの返事ができると思います。"
+     },
+     {
+      "them": "無理しなくていいよ。今日、何か急ぎの仕事はある？",
+      "keys": [
+       "11時",
+       "会議"
+      ],
+      "easy": "はい。11時に会議があります。",
+      "full": "一つだけ、11時に取引先との会議が入っているんです。"
+     },
+     {
+      "them": "そうか。私も午前中は外出で、代われないな。",
+      "keys": [
+       "会議",
+       "明日"
+      ],
+      "easy": "会議を明日にしてもいいですか。",
+      "full": "それでしたら、会議を明日に変えていただくことはできるでしょうか。"
+     },
+     {
+      "them": "うん、わかってくれるだろう。佐々木さんに電話してもらうよ。",
+      "keys": [
+       "ありがとうございます",
+       "夕方",
+       "電話"
+      ],
+      "easy": "ありがとうございます。夕方、電話します。",
+      "full": "ご迷惑をおかけします。夕方、様子をお電話でお知らせします。"
+     }
+    ],
+    "end": "急がなくていいよ。明日もまだ熱があったら、家で仕事をすればいい。",
+    "catch": {
+     "q": "明日もまだ熱があったら、どうすればいいですか。",
+     "options": [
+      "家で仕事をする",
+      "一人で会議に出る",
+      "一週間休む"
+     ]
+    }
+   }
+  }
+ },
+ "new_joiner": {
+  "setup": {
+   "en": "It's a new colleague's second week. She looks lost near the lifts, so you stop to help.",
+   "ja": "新しい同僚の二週目です。エレベーターの近くで困っているようなので、声をかけます。",
+   "ms": "Minggu kedua rakan sekerja baharu. Dia nampak keliru dekat lif, jadi anda berhenti untuk membantu."
+  },
+  "goals": [
+   {
+    "en": "Say hello, and ask if she needs help.",
+    "ja": "挨拶をして、困っていないか聞く。",
+    "ms": "Tegur dia, dan tanya sama ada dia perlukan bantuan."
+   },
+   {
+    "en": "Say the training room is on Level 8.",
+    "ja": "研修室は8階だと言う。",
+    "ms": "Kata bilik latihan di Tingkat 8."
+   },
+   {
+    "en": "Say you can go together. You're going to Level 9.",
+    "ja": "一緒に行けると言う。あなたは9階に行く。",
+    "ms": "Kata boleh pergi bersama. Anda hendak ke Tingkat 9."
+   },
+   {
+    "en": "Ask how her first week was.",
+    "ja": "最初の週はどうだったか聞く。",
+    "ms": "Tanya bagaimana minggu pertamanya."
+   },
+   {
+    "en": "Say you forgot names too, and tell her about the photo list.",
+    "ja": "あなたも名前を忘れたと言い、写真入りの名簿のことを教える。",
+    "ms": "Kata anda pun dulu lupa nama, dan beritahu tentang senarai nama bergambar."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Farah",
+    "turns": [
+     {
+      "them": "Hmm... Level 6, Level 7... oh, no.",
+      "keys": [
+       "hello",
+       "need help"
+      ],
+      "easy": "Hello, Farah. Do you need help?",
+      "full": "Hi, Farah! You look a bit lost. Can I help?"
+     },
+     {
+      "them": "Yes, please! My training starts in five minutes, and I can't find the room.",
+      "keys": [
+       "training room",
+       "Level 8"
+      ],
+      "easy": "The training room is on Level 8.",
+      "full": "Ah, the training room moved last month. It's up on Level 8 now."
+     },
+     {
+      "them": "Level 8! No wonder. The email said Level 6.",
+      "keys": [
+       "go together",
+       "Level 9"
+      ],
+      "easy": "Let's go together. I'm going to Level 9.",
+      "full": "Come on, I'll take you. I'm on my way up to Level 9 anyway."
+     },
+     {
+      "them": "Oh, thank you! That's so kind.",
+      "keys": [
+       "your first week",
+       "how"
+      ],
+      "easy": "How was your first week?",
+      "full": "So, how did your first week go?"
+     },
+     {
+      "them": "Good, but tiring! I can't remember anyone's name.",
+      "keys": [
+       "me too",
+       "list with photos"
+      ],
+      "easy": "I forgot names too. There's a list with photos.",
+      "full": "It was the same for me! There's a staff list with photos on the office website. It saved me."
+     }
+    ],
+    "end": "That's perfect! Oh, here's my floor. Let me buy you a coffee after three.",
+    "catch": {
+     "q": "When does she want to have coffee?",
+     "options": [
+      "After three",
+      "Tomorrow morning",
+      "Before the training"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Farah",
+    "turns": [
+     {
+      "them": "Hmm... Tingkat 6, Tingkat 7... alamak.",
+      "keys": [
+       "hai",
+       "perlu bantuan"
+      ],
+      "easy": "Hai, Farah. Perlu bantuan?",
+      "full": "Hai, Farah! Macam tengah cari sesuatu saja. Boleh saya bantu?"
+     },
+     {
+      "them": "Boleh, tolonglah! Latihan saya mula lima minit lagi, tapi biliknya saya tak jumpa.",
+      "keys": [
+       "bilik latihan",
+       "Tingkat 8"
+      ],
+      "easy": "Bilik latihan di Tingkat 8.",
+      "full": "Oh, bilik latihan dah pindah bulan lepas. Sekarang di Tingkat 8."
+     },
+     {
+      "them": "Tingkat 8! Patutlah. Dalam e-mel ditulis Tingkat 6.",
+      "keys": [
+       "pergi sama-sama",
+       "Tingkat 9"
+      ],
+      "easy": "Jom pergi sama-sama. Saya nak ke Tingkat 9.",
+      "full": "Jom, saya tunjukkan. Lagipun saya memang nak naik ke Tingkat 9."
+     },
+     {
+      "them": "Terima kasih! Baiknya awak.",
+      "keys": [
+       "minggu pertama",
+       "macam mana"
+      ],
+      "easy": "Macam mana minggu pertama awak?",
+      "full": "Jadi, macam mana minggu pertama di sini? Seronok?"
+     },
+     {
+      "them": "Seronok, tapi penat! Nama orang pun saya tak ingat.",
+      "keys": [
+       "saya pun",
+       "senarai nama",
+       "gambar"
+      ],
+      "easy": "Saya pun dulu lupa nama. Ada senarai nama dengan gambar.",
+      "full": "Dulu saya pun sama! Di laman web pejabat ada senarai staf dengan gambar. Memang membantu."
+     }
+    ],
+    "end": "Bagusnya! Eh, dah sampai tingkat saya. Lepas pukul tiga nanti, saya belanja kopi, ya.",
+    "catch": {
+     "q": "Bila dia mahu belanja anda kopi?",
+     "options": [
+      "Lepas pukul tiga",
+      "Pagi esok",
+      "Sebelum latihan"
+     ]
+    }
+   },
+   "ja": {
+    "who": "小川",
+    "turns": [
+     {
+      "them": "ええと、6階、7階…。あれ？",
+      "keys": [
+       "こんにちは",
+       "手伝う"
+      ],
+      "easy": "小川さん、こんにちは。何か手伝いましょうか。",
+      "full": "小川さん、こんにちは。どこかお探しですか。"
+     },
+     {
+      "them": "あ、はい！五分後に研修が始まるんですが、部屋が見つからなくて。",
+      "keys": [
+       "研修室",
+       "8階"
+      ],
+      "easy": "研修室は8階です。",
+      "full": "ああ、研修室は先月移ったんですよ。今は8階です。"
+     },
+     {
+      "them": "8階！どうりで。メールには6階と書いてあったんです。",
+      "keys": [
+       "一緒に",
+       "9階"
+      ],
+      "easy": "一緒に行きましょう。私は9階に行きます。",
+      "full": "よかったら、ご案内しますよ。私もちょうど9階に行くところなので。"
+     },
+     {
+      "them": "わあ、ありがとうございます。助かります。",
+      "keys": [
+       "最初の一週間",
+       "どう"
+      ],
+      "easy": "最初の一週間はどうでしたか。",
+      "full": "入って一週間ですね。少しは慣れましたか。"
+     },
+     {
+      "them": "楽しいですけど、疲れました。みなさんのお名前が覚えられなくて。",
+      "keys": [
+       "私も",
+       "写真",
+       "名簿"
+      ],
+      "easy": "私も名前を忘れました。写真の名簿がありますよ。",
+      "full": "私も最初はそうでしたよ。会社のサイトに写真入りの名簿があって、とても便利です。"
+     }
+    ],
+    "end": "それは助かります！あ、着きました。三時過ぎに、コーヒーをごちそうさせてください。",
+    "catch": {
+     "q": "いつコーヒーを飲もうと言っていますか。",
+     "options": [
+      "三時過ぎ",
+      "明日の朝",
+      "研修の前"
+     ]
+    }
+   }
+  }
+ },
+ "feedback_junior": {
+  "setup": {
+   "en": "A junior colleague wrote her first email to a big client. She asks you to read it before she sends it.",
+   "ja": "後輩が、大切なお客さんに初めてメールを書きました。送る前に読んでほしいと頼まれます。",
+   "ms": "Rakan sekerja junior menulis e-mel pertamanya kepada pelanggan besar. Dia minta anda baca sebelum dihantar."
+  },
+  "goals": [
+   {
+    "en": "Say the email is clear and polite.",
+    "ja": "メールはわかりやすくて丁寧だと言う。",
+    "ms": "Kata e-mel itu jelas dan sopan."
+   },
+   {
+    "en": "Say one thing: the date should come first.",
+    "ja": "一つだけ言う（日にちは最初に書くほうがいい）。",
+    "ms": "Sebut satu perkara: tarikh patut diletakkan di awal."
+   },
+   {
+    "en": "Give the reason: clients are busy and read only the top.",
+    "ja": "理由を言う（お客さんは忙しくて、上しか読まない）。",
+    "ms": "Beri sebab: pelanggan sibuk dan baca bahagian atas sahaja."
+   },
+   {
+    "en": "Say she should keep the last line. It's friendly.",
+    "ja": "最後の文はそのままがいいと言う。感じがいい。",
+    "ms": "Kata ayat terakhir patut dikekalkan. Ayat itu mesra."
+   },
+   {
+    "en": "Say it's ready to send, and that she did well.",
+    "ja": "もう送っても大丈夫、よくできたと言う。",
+    "ms": "Kata e-mel itu sudah boleh dihantar, dan dia buat dengan baik."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Farah",
+    "turns": [
+     {
+      "them": "This is my first email to a big client. Is it terrible?",
+      "keys": [
+       "clear",
+       "polite"
+      ],
+      "easy": "No! It's clear and polite.",
+      "full": "Not at all! It's easy to follow, and the tone is just right."
+     },
+     {
+      "them": "Really? But something feels wrong, and I don't know what.",
+      "keys": [
+       "the date",
+       "first"
+      ],
+      "easy": "Just one thing. Put the date first.",
+      "full": "I'd only change one thing: I'd move the meeting date up to the top."
+     },
+     {
+      "them": "Oh? I put it at the end. Does it matter?",
+      "keys": [
+       "busy",
+       "read the top"
+      ],
+      "easy": "Yes. Clients are busy. They only read the top.",
+      "full": "It does, a bit. Busy clients often read the first two lines and stop there."
+     },
+     {
+      "them": "That makes sense. And is my last line too friendly?",
+      "keys": [
+       "keep it",
+       "friendly"
+      ],
+      "easy": "No, keep it. It's nice and friendly.",
+      "full": "Oh, I'd keep that one. It sounds like you, and clients remember that."
+     },
+     {
+      "them": "OK! I've moved the date. How does it look now?",
+      "keys": [
+       "ready",
+       "well done"
+      ],
+      "easy": "It's ready. Send it. Well done!",
+      "full": "It's good to go. Honestly, my first one wasn't nearly this good."
+     }
+    ],
+    "end": "Thank you! I'll send it after lunch, when the client is back from Osaka.",
+    "catch": {
+     "q": "When will she send the email?",
+     "options": [
+      "After lunch",
+      "Right now",
+      "Next week"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Farah",
+    "turns": [
+     {
+      "them": "Ini e-mel pertama saya kepada pelanggan besar. Teruk sangat ke?",
+      "keys": [
+       "jelas",
+       "sopan"
+      ],
+      "easy": "Tak! E-mel ini jelas dan sopan.",
+      "full": "Mana ada! Senang difahami, dan bahasanya pun kena."
+     },
+     {
+      "them": "Betul? Tapi saya rasa ada yang tak kena. Entah apa.",
+      "keys": [
+       "tarikh",
+       "letak di awal"
+      ],
+      "easy": "Satu perkara saja. Letak tarikh di awal.",
+      "full": "Kalau saya, satu saja yang saya ubah: tarikh mesyuarat tu saya letak di atas sekali."
+     },
+     {
+      "them": "Oh? Saya letak di hujung. Penting ke?",
+      "keys": [
+       "sibuk",
+       "baca bahagian atas"
+      ],
+      "easy": "Ya. Pelanggan sibuk. Mereka baca bahagian atas saja.",
+      "full": "Penting juga. Pelanggan yang sibuk selalunya baca dua baris pertama, lepas itu berhenti."
+     },
+     {
+      "them": "Betul juga. Ayat terakhir saya pula, mesra sangat tak?",
+      "keys": [
+       "kekalkan",
+       "mesra"
+      ],
+      "easy": "Tak, kekalkan. Ayat itu mesra.",
+      "full": "Yang itu jangan ubah. Nampak ikhlas, dan pelanggan suka yang macam itu."
+     },
+     {
+      "them": "Okey! Tarikh dah saya alihkan. Macam mana sekarang?",
+      "keys": [
+       "boleh hantar",
+       "bagus"
+      ],
+      "easy": "Dah boleh hantar. Bagus!",
+      "full": "Dah elok, hantar saja. E-mel pertama saya dulu tak sebagus ini."
+     }
+    ],
+    "end": "Terima kasih! Saya hantar lepas makan tengah hari, bila pelanggan dah balik dari Osaka.",
+    "catch": {
+     "q": "Bila dia akan menghantar e-mel itu?",
+     "options": [
+      "Lepas makan tengah hari",
+      "Sekarang juga",
+      "Minggu depan"
+     ]
+    }
+   },
+   "ja": {
+    "who": "小川",
+    "turns": [
+     {
+      "them": "大きなお客さんへの初めてのメールなんです。ひどくないですか。",
+      "keys": [
+       "わかりやすい",
+       "丁寧"
+      ],
+      "easy": "いいえ、わかりやすくて丁寧ですよ。",
+      "full": "全然。読みやすいし、言葉づかいもちょうどいいですよ。"
+     },
+     {
+      "them": "本当ですか。でも、何か変な気がするんです。",
+      "keys": [
+       "日にち",
+       "最初"
+      ],
+      "easy": "一つだけ。日にちを最初に書いてください。",
+      "full": "直すなら一つだけですね。会議の日にちは、一番上に持ってきたほうがいいと思います。"
+     },
+     {
+      "them": "え、最後に書いちゃいました。大事ですか。",
+      "keys": [
+       "忙しい",
+       "上だけ"
+      ],
+      "easy": "はい。お客さんは忙しいです。上だけ読みます。",
+      "full": "そうですね。忙しい方は、最初の二行しか読まないことが多いんです。"
+     },
+     {
+      "them": "なるほど。じゃあ、最後の文はどうですか。なれなれしいですか。",
+      "keys": [
+       "そのまま",
+       "感じがいい"
+      ],
+      "easy": "いいえ、そのままがいいです。感じがいいですよ。",
+      "full": "そこは変えないほうがいいですよ。小川さんらしくて、印象に残ります。"
+     },
+     {
+      "them": "はい！日にちを上に移しました。どうでしょう。",
+      "keys": [
+       "送っても",
+       "よくできました"
+      ],
+      "easy": "もう送っても大丈夫です。よくできました。",
+      "full": "ばっちりです。私の最初のメールより、ずっといいですよ。"
+     }
+    ],
+    "end": "ありがとうございます！お客さんが大阪から戻るので、お昼の後に送ります。",
+    "catch": {
+     "q": "小川さんはいつメールを送りますか。",
+     "options": [
+      "お昼の後",
+      "今すぐ",
+      "来週"
+     ]
+    }
+   }
+  }
+ },
+ "annual_leave": {
+  "setup": {
+   "en": "You want two days off to help your parents move house. You ask your manager.",
+   "ja": "両親の引っ越しを手伝うために、二日休みたいです。上司にお願いします。",
+   "ms": "Anda mahu cuti dua hari untuk membantu ibu bapa berpindah rumah. Anda bertanya kepada pengurus."
+  },
+  "goals": [
+   {
+    "en": "Ask if you can take two days off next month.",
+    "ja": "来月、二日休めるか聞く。",
+    "ms": "Tanya sama ada boleh bercuti dua hari bulan depan."
+   },
+   {
+    "en": "Give the reason: your parents are moving house.",
+    "ja": "理由を言う（両親が引っ越す）。",
+    "ms": "Beri sebab: ibu bapa anda berpindah rumah."
+   },
+   {
+    "en": "Suggest the 20th and 21st.",
+    "ja": "20日と21日はどうかと言う。",
+    "ms": "Cadangkan 20 dan 21 hari bulan."
+   },
+   {
+    "en": "Say you will finish the monthly report before you go.",
+    "ja": "休む前に月の報告書を終わらせると言う。",
+    "ms": "Kata anda akan siapkan laporan bulanan sebelum bercuti."
+   },
+   {
+    "en": "Say a colleague will answer your phone, and say thank you.",
+    "ja": "同僚が電話に出ると言って、お礼を言う。",
+    "ms": "Kata rakan sekerja akan jawab telefon anda, dan ucapkan terima kasih."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Mr Lim",
+    "turns": [
+     {
+      "them": "Come in, come in. What can I do for you?",
+      "keys": [
+       "two days off",
+       "next month"
+      ],
+      "easy": "Can I take two days off next month?",
+      "full": "I wanted to ask you something. Would it be possible to take two days off next month?"
+     },
+     {
+      "them": "Next month? It depends. Is it a holiday?",
+      "keys": [
+       "my parents",
+       "moving house"
+      ],
+      "easy": "No. My parents are moving house.",
+      "full": "Not exactly! My parents are moving house, and they can't do it on their own."
+     },
+     {
+      "them": "Ah, I see. That's hard work. Which days?",
+      "keys": [
+       "the 20th and the 21st"
+      ],
+      "easy": "The 20th and the 21st, if that's OK.",
+      "full": "I was thinking of the 20th and 21st, but I can be flexible."
+     },
+     {
+      "them": "Hmm, that's a Thursday and a Friday. The monthly report is due that week.",
+      "keys": [
+       "finish the report",
+       "before"
+      ],
+      "easy": "I'll finish the report before I go.",
+      "full": "I know. I'll have the report on your desk by the 19th, before I go."
+     },
+     {
+      "them": "Good. And if a client calls while you're away?",
+      "keys": [
+       "a colleague",
+       "answer my phone",
+       "thank you"
+      ],
+      "easy": "Daniel will answer my phone. Thank you!",
+      "full": "Daniel's agreed to take my calls. Thank you so much for this."
+     }
+    ],
+    "end": "Then it's fine with me. Put it in the system by Friday, please. And don't hurt your back!",
+    "catch": {
+     "q": "What do you need to do by Friday?",
+     "options": [
+      "Put the leave in the system",
+      "Finish the report",
+      "Call the client"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Encik Lim",
+    "turns": [
+     {
+      "them": "Masuk, masuk. Ada apa?",
+      "keys": [
+       "cuti dua hari",
+       "bulan depan"
+      ],
+      "easy": "Boleh saya cuti dua hari bulan depan?",
+      "full": "Saya nak minta sesuatu, Encik Lim. Boleh tak kalau saya ambil cuti dua hari bulan depan?"
+     },
+     {
+      "them": "Bulan depan? Tengok dulu. Nak pergi bercuti?",
+      "keys": [
+       "ibu bapa",
+       "pindah rumah"
+      ],
+      "easy": "Tak. Ibu bapa saya nak pindah rumah.",
+      "full": "Bukan bercuti pun! Ibu bapa saya nak pindah rumah, dan mereka tak larat buat berdua."
+     },
+     {
+      "them": "Oh, begitu. Penat kerja tu. Hari apa?",
+      "keys": [
+       "20 hari bulan",
+       "21 hari bulan"
+      ],
+      "easy": "20 dan 21 hari bulan, kalau boleh.",
+      "full": "Saya ingat nak ambil 20 dan 21 hari bulan, tapi kalau perlu tukar pun boleh."
+     },
+     {
+      "them": "Hmm, itu hari Khamis dan Jumaat. Laporan bulanan kena siap minggu itu.",
+      "keys": [
+       "siapkan laporan",
+       "sebelum cuti"
+      ],
+      "easy": "Saya siapkan laporan sebelum cuti.",
+      "full": "Ya, saya tahu. Sebelum 19 hari bulan, laporan itu dah ada di meja Encik Lim."
+     },
+     {
+      "them": "Bagus. Kalau pelanggan telefon masa awak tak ada?",
+      "keys": [
+       "rakan sekerja",
+       "jawab telefon",
+       "terima kasih"
+      ],
+      "easy": "Daniel akan jawab telefon saya. Terima kasih!",
+      "full": "Daniel dah setuju nak jawab panggilan saya. Terima kasih banyak, Encik Lim."
+     }
+    ],
+    "end": "Kalau begitu, saya tak ada masalah. Masukkan dalam sistem sebelum hari Jumaat, ya. Jaga pinggang tu!",
+    "catch": {
+     "q": "Apa yang perlu dibuat sebelum hari Jumaat?",
+     "options": [
+      "Masukkan cuti dalam sistem",
+      "Siapkan laporan",
+      "Telefon pelanggan"
+     ]
+    }
+   },
+   "ja": {
+    "who": "林課長",
+    "turns": [
+     {
+      "them": "どうぞ、入って。何かな。",
+      "keys": [
+       "来月",
+       "二日",
+       "休み"
+      ],
+      "easy": "来月、二日休んでもいいですか。",
+      "full": "ご相談があるんですが、来月、二日ほどお休みをいただけないでしょうか。"
+     },
+     {
+      "them": "来月か。日によるね。旅行？",
+      "keys": [
+       "両親",
+       "引っ越し"
+      ],
+      "easy": "いいえ、両親が引っ越します。",
+      "full": "いえ、旅行ではないんです。両親が引っ越すので、手伝いに行きたいんです。"
+     },
+     {
+      "them": "ああ、それは大変だ。いつ？",
+      "keys": [
+       "20日",
+       "21日"
+      ],
+      "easy": "20日と21日です。大丈夫ですか。",
+      "full": "20日と21日を考えていますが、ご都合が悪ければ変えられます。"
+     },
+     {
+      "them": "木曜と金曜か。その週は、月の報告書の締め切りだよね。",
+      "keys": [
+       "報告書",
+       "休む前に"
+      ],
+      "easy": "報告書は、休む前に終わらせます。",
+      "full": "はい、承知しています。報告書は19日までにお出しします。"
+     },
+     {
+      "them": "よし。休んでいる間に、お客さんから電話が来たら？",
+      "keys": [
+       "中村さん",
+       "電話",
+       "ありがとうございます"
+      ],
+      "easy": "中村さんが電話に出ます。ありがとうございます。",
+      "full": "中村さんが代わりに出てくれることになっています。ご迷惑をおかけしますが、よろしくお願いします。"
+     }
+    ],
+    "end": "それなら問題ないよ。金曜日までに申請を出しておいて。腰に気をつけてね。",
+    "catch": {
+     "q": "金曜日までに何をしますか。",
+     "options": [
+      "休みの申請を出す",
+      "報告書を終わらせる",
+      "お客さんに電話する"
+     ]
+    }
+   }
+  }
+ },
+ "handover_notes": {
+  "setup": {
+   "en": "A client calls while your colleague is away. You take the message carefully.",
+   "ja": "同僚がいない間に、お客さんから電話が来ます。伝言を正確に聞きます。",
+   "ms": "Pelanggan menelefon semasa rakan sekerja anda tiada. Anda ambil pesanan dengan teliti."
+  },
+  "goals": [
+   {
+    "en": "Say your colleague is away until Monday, and offer to take a message.",
+    "ja": "同僚は月曜日までいないと言って、伝言を聞くと申し出る。",
+    "ms": "Kata rakan sekerja anda tiada sehingga hari Isnin, dan tawarkan untuk ambil pesanan."
+   },
+   {
+    "en": "Ask her to say the order number again.",
+    "ja": "注文番号をもう一度言ってもらう。",
+    "ms": "Minta dia ulang nombor pesanan."
+   },
+   {
+    "en": "Repeat it back: 4170, and 50 boxes, not 15.",
+    "ja": "繰り返す（4170番、15箱ではなく50箱）。",
+    "ms": "Ulang semula: 4170, dan 50 kotak, bukan 15."
+   },
+   {
+    "en": "Say you can't promise Friday, but you will check.",
+    "ja": "金曜日とは約束できないが、確認すると言う。",
+    "ms": "Kata anda tidak boleh janji hari Jumaat, tetapi akan semak."
+   },
+   {
+    "en": "Say you will call back before 4 today.",
+    "ja": "今日の4時までに電話すると言う。",
+    "ms": "Kata anda akan telefon semula sebelum pukul 4 hari ini."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Ms Wong",
+    "turns": [
+     {
+      "them": "Hello, this is Ms Wong from Tan & Co. Is Farah there, please?",
+      "keys": [
+       "away until Monday",
+       "take a message"
+      ],
+      "easy": "Farah is away until Monday. Can I take a message?",
+      "full": "I'm afraid Farah's away until Monday. Can I help, or shall I take a message?"
+     },
+     {
+      "them": "Yes, please. It's about order 4170. We need to change it.",
+      "keys": [
+       "order number",
+       "again"
+      ],
+      "easy": "Sorry, can you say the order number again?",
+      "full": "Let me write that down. Could you repeat the order number for me?"
+     },
+     {
+      "them": "Sure, 4-1-7-0. It should be 50 boxes, not 15.",
+      "keys": [
+       "4170",
+       "50 boxes, not 15"
+      ],
+      "easy": "So, order 4170: 50 boxes, not 15.",
+      "full": "Let me check I've got that. Order 4170, five-zero boxes, not one-five. Is that right?"
+     },
+     {
+      "them": "Exactly. And we need them by Friday. Can you promise that?",
+      "keys": [
+       "can't promise",
+       "check"
+      ],
+      "easy": "I can't promise, but I will check.",
+      "full": "I don't want to promise before I've checked with the warehouse, but I'll find out."
+     },
+     {
+      "them": "All right. When will I hear from you?",
+      "keys": [
+       "call you back",
+       "before 4"
+      ],
+      "easy": "I'll call you back before 4 today.",
+      "full": "I'll call you back by 4 this afternoon, even if I don't have the full answer."
+     }
+    ],
+    "end": "Thank you, that's very clear. Please use my mobile. I'm not in the office today.",
+    "catch": {
+     "q": "How should you call Ms Wong back?",
+     "options": [
+      "On her mobile",
+      "At her office",
+      "By email"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Cik Wong",
+    "turns": [
+     {
+      "them": "Helo, saya Cik Wong dari Tan & Co. Farah ada?",
+      "keys": [
+       "tiada",
+       "hari Isnin",
+       "pesanan"
+      ],
+      "easy": "Farah tiada sehingga hari Isnin. Nak tinggalkan pesanan?",
+      "full": "Maaf, Farah bercuti sehingga hari Isnin. Boleh saya bantu, atau Cik Wong nak tinggalkan pesanan?"
+     },
+     {
+      "them": "Boleh juga. Ini pasal pesanan 4170. Kami nak ubah.",
+      "keys": [
+       "nombor pesanan",
+       "sekali lagi"
+      ],
+      "easy": "Maaf, boleh ulang nombor pesanan sekali lagi?",
+      "full": "Sekejap, saya tulis. Boleh sebut nombor pesanan itu sekali lagi?"
+     },
+     {
+      "them": "Boleh, empat satu tujuh kosong. Patutnya 50 kotak, bukan 15.",
+      "keys": [
+       "4170",
+       "50 kotak, bukan 15"
+      ],
+      "easy": "Pesanan 4170, 50 kotak, bukan 15. Betul?",
+      "full": "Saya ulang, ya. Pesanan 4170, lima puluh kotak, bukan lima belas. Betul tak?"
+     },
+     {
+      "them": "Tepat sekali. Dan kami perlu sebelum hari Jumaat. Boleh janji?",
+      "keys": [
+       "tak boleh janji",
+       "semak"
+      ],
+      "easy": "Saya tak boleh janji, tapi saya akan semak.",
+      "full": "Saya tak berani janji sebelum tanya pihak gudang, tapi saya akan semak dulu."
+     },
+     {
+      "them": "Baiklah. Bila saya boleh dapat jawapan?",
+      "keys": [
+       "telefon semula",
+       "sebelum pukul 4"
+      ],
+      "easy": "Saya telefon semula sebelum pukul 4 hari ini.",
+      "full": "Sebelum pukul 4 petang ini saya telefon semula, walaupun belum ada jawapan penuh."
+     }
+    ],
+    "end": "Terima kasih, jelas sekali. Tolong telefon nombor bimbit saya, ya. Hari ini saya tak di pejabat.",
+    "catch": {
+     "q": "Macam mana anda perlu menghubungi Cik Wong?",
+     "options": [
+      "Telefon nombor bimbitnya",
+      "Telefon pejabatnya",
+      "Hantar e-mel"
+     ]
+    }
+   },
+   "ja": {
+    "who": "和田",
+    "turns": [
+     {
+      "them": "お世話になっております。タン商事の和田ですが、小川さんはいらっしゃいますか。",
+      "keys": [
+       "月曜日まで",
+       "休み",
+       "伝言"
+      ],
+      "easy": "小川は月曜日まで休みです。伝言はありますか。",
+      "full": "申し訳ございません。小川は月曜日まで休みをいただいております。よろしければ、ご伝言を承ります。"
+     },
+     {
+      "them": "では、お願いします。注文4170番のことで、変更したいんです。",
+      "keys": [
+       "注文番号",
+       "もう一度"
+      ],
+      "easy": "すみません、注文番号をもう一度お願いします。",
+      "full": "恐れ入りますが、注文番号をもう一度おっしゃっていただけますか。"
+     },
+     {
+      "them": "はい、4、1、7、0です。数は15箱ではなくて、50箱です。",
+      "keys": [
+       "4170番",
+       "50箱"
+      ],
+      "easy": "注文4170番、15箱ではなくて、50箱ですね。",
+      "full": "確認いたします。ご注文は4170番で、数は五十箱、十五箱ではない、ということでよろしいでしょうか。"
+     },
+     {
+      "them": "はい、その通りです。金曜日までに必要なんですが、約束していただけますか。",
+      "keys": [
+       "約束",
+       "確認します"
+      ],
+      "easy": "約束はできませんが、確認します。",
+      "full": "今ここでお約束はできかねますが、倉庫に確認いたします。"
+     },
+     {
+      "them": "わかりました。お返事はいつになりますか。",
+      "keys": [
+       "今日の4時まで",
+       "電話"
+      ],
+      "easy": "今日の4時までに、お電話します。",
+      "full": "わかったところまでで構いませんので、本日4時までに一度お電話いたします。"
+     }
+    ],
+    "end": "ありがとうございます。今日は会社にいないので、携帯にお願いします。",
+    "catch": {
+     "q": "和田さんにどうやって連絡しますか。",
+     "options": [
+      "携帯に電話する",
+      "会社に電話する",
+      "メールを送る"
+     ]
+    }
+   }
+  }
+ },
+ "meeting_disagree": {
+  "setup": {
+   "en": "In a meeting, your manager wants to stop the weekly team meeting. You don't fully agree.",
+   "ja": "会議で、上司が毎週のミーティングをやめたいと言います。あなたは全部には賛成できません。",
+   "ms": "Dalam mesyuarat, pengurus anda mahu hentikan mesyuarat mingguan pasukan. Anda tidak setuju sepenuhnya."
+  },
+  "goals": [
+   {
+    "en": "Say you understand. The meeting is too long.",
+    "ja": "気持ちはわかる、ミーティングは長すぎると言う。",
+    "ms": "Kata anda faham. Mesyuarat itu memang terlalu panjang."
+   },
+   {
+    "en": "But say new staff need it to ask questions.",
+    "ja": "でも、新しい人には質問する場が必要だと言う。",
+    "ms": "Tetapi kata pekerja baharu perlukannya untuk bertanya."
+   },
+   {
+    "en": "Suggest 15 minutes, standing up.",
+    "ja": "15分だけ、立ったままですることを提案する。",
+    "ms": "Cadangkan 15 minit sahaja, sambil berdiri."
+   },
+   {
+    "en": "Suggest trying it for one month first.",
+    "ja": "まず一か月試すことを提案する。",
+    "ms": "Cadangkan cuba selama sebulan dahulu."
+   },
+   {
+    "en": "Offer to keep the time yourself.",
+    "ja": "自分が時間を計ると申し出る。",
+    "ms": "Tawarkan diri untuk menjaga masa."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Mr Lim",
+    "turns": [
+     {
+      "them": "I'd like to stop our weekly meeting. It takes a whole hour. Any thoughts?",
+      "keys": [
+       "understand",
+       "too long"
+      ],
+      "easy": "I understand. The meeting is too long.",
+      "full": "I see what you mean. An hour is a long time for all of us."
+     },
+     {
+      "them": "Exactly! So, shall we drop it?",
+      "keys": [
+       "but",
+       "new staff",
+       "ask questions"
+      ],
+      "easy": "But new staff need it. They ask questions there.",
+      "full": "I'm not sure about dropping it, though. It's the one place where new staff ask questions."
+     },
+     {
+      "them": "Hmm. I hadn't thought of that. What do you suggest?",
+      "keys": [
+       "15 minutes",
+       "standing up"
+      ],
+      "easy": "Maybe 15 minutes, standing up.",
+      "full": "What if we kept it to 15 minutes and did it standing up?"
+     },
+     {
+      "them": "Fifteen minutes? This team? I don't believe it!",
+      "keys": [
+       "try",
+       "one month"
+      ],
+      "easy": "Let's try it for one month.",
+      "full": "We could try it for a month. If it doesn't work, we can still stop it."
+     },
+     {
+      "them": "That's fair. But someone has to stop people talking. Including me.",
+      "keys": [
+       "I can",
+       "keep the time"
+      ],
+      "easy": "I can keep the time.",
+      "full": "I'm happy to be the timekeeper. I'll be strict, even with you!"
+     }
+    ],
+    "end": "Ha! Deal. We'll start next Monday, at 9.30, by the window.",
+    "catch": {
+     "q": "Where will the new meeting be?",
+     "options": [
+      "By the window",
+      "In the big meeting room",
+      "Online"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Encik Lim",
+    "turns": [
+     {
+      "them": "Saya nak hentikan mesyuarat mingguan kita. Sejam habis begitu saja. Ada pendapat?",
+      "keys": [
+       "faham",
+       "terlalu panjang"
+      ],
+      "easy": "Saya faham. Mesyuarat itu terlalu panjang.",
+      "full": "Saya faham maksud Encik Lim. Sejam memang lama untuk kita semua."
+     },
+     {
+      "them": "Betul! Jadi, kita hentikan saja?",
+      "keys": [
+       "tapi",
+       "pekerja baharu",
+       "tanya"
+      ],
+      "easy": "Tapi pekerja baharu perlu. Mereka tanya soalan di situ.",
+      "full": "Cuma saya kurang pasti kalau dihentikan terus. Di situlah pekerja baharu berani bertanya."
+     },
+     {
+      "them": "Hmm. Tak terfikir pula saya. Apa cadangan awak?",
+      "keys": [
+       "15 minit",
+       "berdiri"
+      ],
+      "easy": "Mungkin 15 minit saja, sambil berdiri.",
+      "full": "Apa kata kita hadkan kepada 15 minit, dan buat sambil berdiri?"
+     },
+     {
+      "them": "Lima belas minit? Pasukan kita ni? Tak percaya saya!",
+      "keys": [
+       "cuba",
+       "sebulan"
+      ],
+      "easy": "Kita cuba sebulan dulu.",
+      "full": "Kita cuba sebulan dulu, nak? Kalau tak jadi, baru kita hentikan."
+     },
+     {
+      "them": "Munasabah juga. Tapi kena ada orang yang hentikan kita bercakap. Termasuk saya.",
+      "keys": [
+       "saya boleh",
+       "jaga masa"
+      ],
+      "easy": "Saya boleh jaga masa.",
+      "full": "Biar saya yang jaga masa. Saya akan tegas, dengan Encik Lim pun sama!"
+     }
+    ],
+    "end": "Ha! Setuju. Kita mula Isnin depan, pukul 9.30, di tepi tingkap.",
+    "catch": {
+     "q": "Di mana mesyuarat baharu itu akan dibuat?",
+     "options": [
+      "Di tepi tingkap",
+      "Di bilik mesyuarat besar",
+      "Dalam talian"
+     ]
+    }
+   },
+   "ja": {
+    "who": "林課長",
+    "turns": [
+     {
+      "them": "毎週のミーティング、やめたいと思うんだ。一時間もかかるからね。意見はある？",
+      "keys": [
+       "わかります",
+       "長すぎます"
+      ],
+      "easy": "わかります。長すぎますね。",
+      "full": "おっしゃることはよくわかります。全員で一時間は、確かに長いですね。"
+     },
+     {
+      "them": "そうだろう？じゃあ、やめようか。",
+      "keys": [
+       "でも",
+       "新しい人",
+       "質問"
+      ],
+      "easy": "でも、新しい人には必要です。そこで質問ができます。",
+      "full": "ただ、なくしてしまうのは少し心配です。新しい人が質問できる場は、あそこだけなので。"
+     },
+     {
+      "them": "なるほど。それは考えていなかったな。どうしたらいいと思う？",
+      "keys": [
+       "15分",
+       "立ったまま"
+      ],
+      "easy": "15分だけ、立ったままでどうですか。",
+      "full": "たとえば、15分に決めて、立ったままするというのはいかがでしょうか。"
+     },
+     {
+      "them": "15分？このチームで？信じられないな。",
+      "keys": [
+       "一か月",
+       "試す"
+      ],
+      "easy": "一か月、試してみませんか。",
+      "full": "まず一か月だけ試してみて、だめならやめる、というのはどうでしょうか。"
+     },
+     {
+      "them": "それならいいね。でも、誰かが話を止めないと。私の話もね。",
+      "keys": [
+       "私",
+       "時間",
+       "計ります"
+      ],
+      "easy": "私が時間を計ります。",
+      "full": "時間は私が計ります。課長のお話でも、遠慮なく止めますよ。"
+     }
+    ],
+    "end": "はは、頼むよ。来週の月曜日、9時半に、窓のそばで始めよう。",
+    "catch": {
+     "q": "新しいミーティングはどこでしますか。",
+     "options": [
+      "窓のそば",
+      "大きい会議室",
+      "オンライン"
+     ]
+    }
+   }
+  }
+ },
+ "standup_update": {
+  "setup": {
+   "en": "It's your turn at the short morning meeting. You are preparing a training day for new staff.",
+   "ja": "朝の短いミーティングで、あなたの番です。新入社員の研修の日を準備しています。",
+   "ms": "Giliran anda dalam mesyuarat ringkas pagi. Anda sedang menyediakan hari latihan untuk pekerja baharu."
+  },
+  "goals": [
+   {
+    "en": "Say what's done: the room is booked, and 20 people are coming.",
+    "ja": "終わったことを言う（部屋の予約、20人が参加）。",
+    "ms": "Kata apa yang sudah siap: bilik sudah ditempah, dan 20 orang akan datang."
+   },
+   {
+    "en": "Say what you are doing now: the handouts.",
+    "ja": "今していることを言う（配る資料）。",
+    "ms": "Kata apa yang sedang dibuat: bahan edaran."
+   },
+   {
+    "en": "Say the problem: the speaker hasn't answered.",
+    "ja": "問題を言う（講師から返事がない）。",
+    "ms": "Kata masalahnya: penceramah belum menjawab."
+   },
+   {
+    "en": "Ask your manager to call the speaker.",
+    "ja": "上司に、講師に電話してほしいと頼む。",
+    "ms": "Minta pengurus anda telefon penceramah itu."
+   },
+   {
+    "en": "Say you will finish the handouts by Wednesday.",
+    "ja": "水曜日までに資料を終わらせると言う。",
+    "ms": "Kata anda akan siapkan bahan itu sebelum hari Rabu."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Mr Lim",
+    "turns": [
+     {
+      "them": "Your turn. How is the training day going?",
+      "keys": [
+       "room is booked",
+       "20 people"
+      ],
+      "easy": "The room is booked. 20 people are coming.",
+      "full": "Pretty well. The room is booked, and 20 people have signed up so far."
+     },
+     {
+      "them": "Twenty! Good. What are you working on now?",
+      "keys": [
+       "handouts",
+       "now"
+      ],
+      "easy": "I'm making the handouts now.",
+      "full": "Right now I'm putting the handouts together."
+     },
+     {
+      "them": "Good. Is anything slowing you down?",
+      "keys": [
+       "speaker",
+       "no answer"
+      ],
+      "easy": "Yes. The speaker hasn't answered my email.",
+      "full": "One thing, yes. I've emailed the speaker twice, and I still haven't heard back."
+     },
+     {
+      "them": "Dr Rao? She never reads her email.",
+      "keys": [
+       "can you call"
+      ],
+      "easy": "Can you call her, please?",
+      "full": "You know her well, don't you? Could you give her a quick call?"
+     },
+     {
+      "them": "Sure, I'll call her today. When will the handouts be ready?",
+      "keys": [
+       "finish",
+       "by Wednesday"
+      ],
+      "easy": "I'll finish them by Wednesday.",
+      "full": "They'll be done by Wednesday, so there's a day left for printing."
+     }
+    ],
+    "end": "Great. Print 25 copies, please. People always come at the last minute.",
+    "catch": {
+     "q": "How many copies does your manager want?",
+     "options": [
+      "25",
+      "20",
+      "15"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Encik Lim",
+    "turns": [
+     {
+      "them": "Giliran awak. Macam mana persediaan hari latihan?",
+      "keys": [
+       "bilik",
+       "ditempah",
+       "20 orang"
+      ],
+      "easy": "Bilik dah ditempah. 20 orang akan datang.",
+      "full": "Setakat ini lancar. Bilik dah ditempah, dan 20 orang dah daftar."
+     },
+     {
+      "them": "Dua puluh! Bagus. Sekarang awak tengah buat apa?",
+      "keys": [
+       "bahan edaran",
+       "sekarang"
+      ],
+      "easy": "Sekarang saya buat bahan edaran.",
+      "full": "Sekarang saya tengah susun bahan edaran untuk peserta."
+     },
+     {
+      "them": "Bagus. Ada apa-apa yang melambatkan kerja?",
+      "keys": [
+       "penceramah",
+       "belum jawab"
+      ],
+      "easy": "Ada. Penceramah belum jawab e-mel saya.",
+      "full": "Ada satu. Dah dua kali saya hantar e-mel kepada penceramah, tapi belum ada jawapan."
+     },
+     {
+      "them": "Dr. Rao? Dia memang jarang baca e-mel.",
+      "keys": [
+       "boleh telefon"
+      ],
+      "easy": "Boleh Encik Lim telefon dia?",
+      "full": "Encik Lim kenal baik dengan dia, kan? Boleh tolong telefon dia sekejap?"
+     },
+     {
+      "them": "Boleh, hari ini saya telefon. Bahan edaran bila siap?",
+      "keys": [
+       "siap",
+       "sebelum hari Rabu"
+      ],
+      "easy": "Saya siapkan sebelum hari Rabu.",
+      "full": "Sebelum hari Rabu mesti siap, jadi ada masa sehari untuk mencetak."
+     }
+    ],
+    "end": "Bagus. Cetak 25 salinan, ya. Selalunya ada yang datang saat akhir.",
+    "catch": {
+     "q": "Berapa salinan yang pengurus anda mahu?",
+     "options": [
+      "25",
+      "20",
+      "15"
+     ]
+    }
+   },
+   "ja": {
+    "who": "林課長",
+    "turns": [
+     {
+      "them": "次は君だね。研修の準備はどう？",
+      "keys": [
+       "部屋",
+       "予約",
+       "20人"
+      ],
+      "easy": "部屋を予約しました。20人が来ます。",
+      "full": "順調です。部屋の予約は済んで、今のところ20人が申し込んでいます。"
+     },
+     {
+      "them": "20人か。いいね。今は何をしているの？",
+      "keys": [
+       "今",
+       "資料",
+       "作って"
+      ],
+      "easy": "今、配る資料を作っています。",
+      "full": "今は、当日配る資料をまとめているところです。"
+     },
+     {
+      "them": "うん。何か困っていることは？",
+      "keys": [
+       "講師",
+       "返事がない"
+      ],
+      "easy": "あります。講師の先生から返事がありません。",
+      "full": "一つあります。講師の先生に二回メールをしたんですが、まだお返事がないんです。"
+     },
+     {
+      "them": "ラオ先生？あの人はメールを読まないからね。",
+      "keys": [
+       "電話",
+       "していただけますか"
+      ],
+      "easy": "電話をしていただけますか。",
+      "full": "課長は先生とお親しいですよね。一度お電話していただけないでしょうか。"
+     },
+     {
+      "them": "いいよ、今日電話しておく。資料はいつできる？",
+      "keys": [
+       "水曜日まで",
+       "終わらせます"
+      ],
+      "easy": "水曜日までに終わらせます。",
+      "full": "水曜日までに仕上げます。そうすれば、印刷に一日使えます。"
+     }
+    ],
+    "end": "よし。25部印刷しておいて。いつも急に来る人がいるから。",
+    "catch": {
+     "q": "上司は何部印刷してほしいですか。",
+     "options": [
+      "25部",
+      "20部",
+      "15部"
+     ]
+    }
+   }
+  }
+ },
+ "town_hall": {
+  "setup": {
+   "en": "At the yearly staff meeting, you ask the chairperson about the staff canteen.",
+   "ja": "年に一度の全社会議で、社員食堂について会長に質問します。",
+   "ms": "Dalam perjumpaan tahunan staf, anda bertanya kepada pengerusi tentang kantin staf."
+  },
+  "goals": [
+   {
+    "en": "Say your name and team, and thank her for the talk.",
+    "ja": "名前とチームを言って、お話のお礼を言う。",
+    "ms": "Sebut nama dan pasukan anda, dan ucapkan terima kasih atas ucapannya."
+   },
+   {
+    "en": "Ask when the new canteen will open.",
+    "ja": "新しい食堂がいつ開くか聞く。",
+    "ms": "Tanya bila kantin baharu akan dibuka."
+   },
+   {
+    "en": "Ask if there will be food for people who don't eat meat.",
+    "ja": "肉を食べない人のための料理があるか聞く。",
+    "ms": "Tanya sama ada akan ada makanan untuk orang yang tidak makan daging."
+   },
+   {
+    "en": "Offer to ask your team what they want.",
+    "ja": "チームの希望を聞いてみると申し出る。",
+    "ms": "Tawarkan diri untuk bertanya apa yang pasukan anda mahu."
+   },
+   {
+    "en": "Repeat what she wants: a list, by Friday.",
+    "ja": "会長の希望を繰り返す（リストを金曜日までに）。",
+    "ms": "Ulang permintaannya: satu senarai, sebelum hari Jumaat."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Chairperson",
+    "turns": [
+     {
+      "them": "Yes, you at the back. A question?",
+      "keys": [
+       "my name",
+       "my team",
+       "thank you"
+      ],
+      "easy": "Yes. I'm Ken, from the design team. Thank you for your talk.",
+      "full": "Thank you for the talk. I'm Ken, from the design team, and I have a quick question."
+     },
+     {
+      "them": "Good. Short is good. Go ahead.",
+      "keys": [
+       "new canteen",
+       "when",
+       "open"
+      ],
+      "easy": "When will the new canteen open?",
+      "full": "It's about the new canteen. Do we know when it's going to open?"
+     },
+     {
+      "them": "In April, after the building work. Is that all?",
+      "keys": [
+       "food",
+       "no meat"
+      ],
+      "easy": "Will there be food for people who don't eat meat?",
+      "full": "One more thing, if I may. Will there be enough choice for people who don't eat meat?"
+     },
+     {
+      "them": "A fair point. Honestly, nobody has asked me that before.",
+      "keys": [
+       "ask my team",
+       "what they want"
+      ],
+      "easy": "I can ask my team what they want.",
+      "full": "I could ask around in my team, if that would help. I'm sure they'd have ideas."
+     },
+     {
+      "them": "Do that. Send me a list. One page. By Friday.",
+      "keys": [
+       "a list",
+       "one page",
+       "by Friday"
+      ],
+      "easy": "A list, one page, by Friday. Yes.",
+      "full": "One page, by Friday. You'll have it, and I'll keep it short."
+     }
+    ],
+    "end": "Good. And if your list is useful, you will help us taste the food in March.",
+    "catch": {
+     "q": "What might you do in March?",
+     "options": [
+      "Taste the food",
+      "Open the canteen",
+      "Give a talk"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Pengerusi",
+    "turns": [
+     {
+      "them": "Ya, yang di belakang. Ada soalan?",
+      "keys": [
+       "nama saya",
+       "pasukan",
+       "terima kasih"
+      ],
+      "easy": "Ya. Saya Ken, dari pasukan reka bentuk. Terima kasih atas ucapan tadi.",
+      "full": "Terima kasih atas ucapan Puan tadi. Saya Ken dari pasukan reka bentuk, dan saya ada satu soalan ringkas."
+     },
+     {
+      "them": "Bagus. Ringkas itu bagus. Silakan.",
+      "keys": [
+       "kantin baharu",
+       "bila",
+       "dibuka"
+      ],
+      "easy": "Bila kantin baharu akan dibuka?",
+      "full": "Soalan saya tentang kantin baharu. Bila agaknya kantin itu akan dibuka?"
+     },
+     {
+      "them": "Bulan April, selepas kerja pembinaan siap. Itu saja?",
+      "keys": [
+       "makanan",
+       "tak makan daging"
+      ],
+      "easy": "Ada makanan untuk orang yang tak makan daging?",
+      "full": "Satu lagi, Puan. Bagi yang tak makan daging, ada cukup pilihan tak nanti?"
+     },
+     {
+      "them": "Soalan yang baik. Terus terang, belum pernah ada orang tanya saya.",
+      "keys": [
+       "tanya pasukan",
+       "apa yang mereka mahu"
+      ],
+      "easy": "Saya boleh tanya pasukan saya apa yang mereka mahu.",
+      "full": "Kalau boleh membantu, saya boleh kumpulkan pendapat pasukan saya. Mesti banyak idea."
+     },
+     {
+      "them": "Buatlah. Hantar satu senarai. Satu muka surat. Sebelum hari Jumaat.",
+      "keys": [
+       "senarai",
+       "satu muka surat",
+       "sebelum Jumaat"
+      ],
+      "easy": "Satu senarai, satu muka surat, sebelum hari Jumaat. Baik, Puan.",
+      "full": "Baik, Puan. Satu muka surat sebelum hari Jumaat, dan saya akan pastikan ringkas."
+     }
+    ],
+    "end": "Bagus. Kalau senarai awak berguna, bulan Mac nanti awak tolong kami rasa makanannya.",
+    "catch": {
+     "q": "Apa yang mungkin anda buat pada bulan Mac?",
+     "options": [
+      "Rasa makanan",
+      "Buka kantin",
+      "Beri ucapan"
+     ]
+    }
+   },
+   "ja": {
+    "who": "会長",
+    "turns": [
+     {
+      "them": "はい、後ろの方。質問ですか。",
+      "keys": [
+       "名前",
+       "チーム",
+       "ありがとうございました"
+      ],
+      "easy": "はい。デザインチームのケンです。お話、ありがとうございました。",
+      "full": "貴重なお話をありがとうございました。デザインチームのケンと申します。一つだけ質問させてください。"
+     },
+     {
+      "them": "よろしい。短いのはいいことです。どうぞ。",
+      "keys": [
+       "新しい食堂",
+       "いつ"
+      ],
+      "easy": "新しい食堂は、いつ開きますか。",
+      "full": "新しい社員食堂のことですが、いつごろ始まる予定でしょうか。"
+     },
+     {
+      "them": "工事が終わって、四月です。それだけですか。",
+      "keys": [
+       "肉",
+       "食べない人",
+       "料理"
+      ],
+      "easy": "肉を食べない人の料理もありますか。",
+      "full": "もう一つよろしいでしょうか。肉を食べない人も、選べる料理がありますか。"
+     },
+     {
+      "them": "いい点ですね。正直、誰にも聞かれたことがありません。",
+      "keys": [
+       "チーム",
+       "聞いてみます"
+      ],
+      "easy": "チームのみんなに、希望を聞いてみます。",
+      "full": "もしお役に立つようでしたら、チームの意見を集めてみましょうか。"
+     },
+     {
+      "them": "お願いします。リストを一枚で。金曜日までに。",
+      "keys": [
+       "リスト",
+       "一枚",
+       "金曜日まで"
+      ],
+      "easy": "リストを一枚、金曜日までですね。わかりました。",
+      "full": "承知しました。金曜日までに、一枚にまとめてお送りします。"
+     }
+    ],
+    "end": "よろしい。いいリストなら、三月の試食を手伝ってもらいます。",
+    "catch": {
+     "q": "三月に何をするかもしれませんか。",
+     "options": [
+      "料理の試食",
+      "食堂を開く",
+      "スピーチ"
+     ]
+    }
+   }
+  }
+ },
+ "meeting_room": {
+  "setup": {
+   "en": "You need a room for a client in ten minutes. A colleague is alone in the big one.",
+   "ja": "十分後にお客さんが来るので、部屋が必要です。大きい部屋に同僚が一人でいます。",
+   "ms": "Pelanggan sampai sepuluh minit lagi dan anda perlukan bilik. Rakan sekerja anda seorang diri di bilik besar."
+  },
+  "goals": [
+   {
+    "en": "Say sorry, and ask if he is using the room for long.",
+    "ja": "謝って、まだ長く使うか聞く。",
+    "ms": "Minta maaf, dan tanya sama ada dia akan guna bilik itu lama lagi."
+   },
+   {
+    "en": "Say a client is coming at 3, and there are five of you.",
+    "ja": "3時にお客さんが来て、五人になると言う。",
+    "ms": "Kata pelanggan datang pukul 3, dan kamu semua berlima."
+   },
+   {
+    "en": "Suggest that he uses the small room next door.",
+    "ja": "隣の小さい部屋を使ってもらえないか提案する。",
+    "ms": "Cadangkan dia guna bilik kecil di sebelah."
+   },
+   {
+    "en": "Offer to help him carry his things.",
+    "ja": "荷物を運ぶのを手伝うと言う。",
+    "ms": "Tawarkan bantuan untuk membawa barangnya."
+   },
+   {
+    "en": "Say thank you, and that you owe him a coffee.",
+    "ja": "お礼を言って、今度コーヒーをごちそうすると言う。",
+    "ms": "Ucapkan terima kasih, dan kata lain kali anda belanja kopi."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Daniel",
+    "turns": [
+     {
+      "them": "Oh, hello. Are you looking for someone?",
+      "keys": [
+       "sorry",
+       "using this room",
+       "long"
+      ],
+      "easy": "Sorry. Are you using this room for long?",
+      "full": "Sorry to disturb you. Will you need this room much longer?"
+     },
+     {
+      "them": "Maybe another hour. It's so quiet here! Why?",
+      "keys": [
+       "client at 3",
+       "five of us"
+      ],
+      "easy": "A client is coming at 3. There are five of us.",
+      "full": "I've got a client arriving at 3. There'll be five of us, and every other big room is full."
+     },
+     {
+      "them": "Ah. And I'm sitting in here alone. But I still need a quiet place to work.",
+      "keys": [
+       "small room",
+       "next door"
+      ],
+      "easy": "Can you use the small room next door?",
+      "full": "The small room next door is free. Would you mind moving there?"
+     },
+     {
+      "them": "Is it? I didn't know. But look at all my papers!",
+      "keys": [
+       "help you",
+       "carry"
+      ],
+      "easy": "I can help you carry them.",
+      "full": "I'll give you a hand. If we carry them together, it'll take one minute."
+     },
+     {
+      "them": "Great. You take these, and I'll take the laptop.",
+      "keys": [
+       "thank you",
+       "owe you a coffee"
+      ],
+      "easy": "Thank you! I owe you a coffee.",
+      "full": "Thanks for being so nice about it. I owe you a coffee."
+     }
+    ],
+    "end": "Any time. Oh, the projector is broken. Ask Mei Ling for the other one.",
+    "catch": {
+     "q": "What's wrong with the big room?",
+     "options": [
+      "The projector is broken",
+      "The lights don't work",
+      "It's too noisy"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Daniel",
+    "turns": [
+     {
+      "them": "Oh, hai. Cari orang ke?",
+      "keys": [
+       "maaf",
+       "guna bilik",
+       "lama lagi"
+      ],
+      "easy": "Maaf. Awak guna bilik ini lama lagi?",
+      "full": "Maaf mengganggu. Agak-agak lama lagi awak perlu bilik ini?"
+     },
+     {
+      "them": "Mungkin sejam lagi. Senyap betul kat sini! Kenapa?",
+      "keys": [
+       "pelanggan",
+       "pukul 3",
+       "lima orang"
+      ],
+      "easy": "Pelanggan datang pukul 3. Kami lima orang.",
+      "full": "Pukul 3 nanti pelanggan saya sampai. Kami berlima, dan bilik besar lain semua penuh."
+     },
+     {
+      "them": "Oh. Saya pula duduk seorang diri. Tapi saya pun perlu tempat yang senyap.",
+      "keys": [
+       "bilik kecil",
+       "sebelah"
+      ],
+      "easy": "Boleh awak guna bilik kecil di sebelah?",
+      "full": "Bilik kecil di sebelah kosong. Kalau awak pindah ke situ, boleh tak?"
+     },
+     {
+      "them": "Kosong ke? Tak tahu pula. Tapi tengoklah, banyaknya kertas saya!",
+      "keys": [
+       "tolong",
+       "bawa"
+      ],
+      "easy": "Saya boleh tolong bawa.",
+      "full": "Tak apa, saya tolong. Kalau angkat berdua, sekejap saja siap."
+     },
+     {
+      "them": "Bagus. Awak ambil yang ini, komputer riba biar saya bawa.",
+      "keys": [
+       "terima kasih",
+       "belanja kopi"
+      ],
+      "easy": "Terima kasih! Nanti saya belanja kopi.",
+      "full": "Terima kasih, awak memang baik. Lain kali kopi saya belanja, ya."
+     }
+    ],
+    "end": "Tak ada hal. Oh ya, projektor rosak. Minta yang satu lagi daripada Mei Ling.",
+    "catch": {
+     "q": "Apa masalah bilik besar itu?",
+     "options": [
+      "Projektornya rosak",
+      "Lampunya tak menyala",
+      "Terlalu bising"
+     ]
+    }
+   },
+   "ja": {
+    "who": "中村",
+    "turns": [
+     {
+      "them": "あ、どうも。誰か探していますか。",
+      "keys": [
+       "すみません",
+       "部屋",
+       "まだ使いますか"
+      ],
+      "easy": "すみません。この部屋、まだ使いますか。",
+      "full": "お仕事中すみません。この部屋、まだしばらくお使いですか。"
+     },
+     {
+      "them": "あと一時間ぐらいかな。ここ、静かなんですよ。どうして？",
+      "keys": [
+       "3時",
+       "お客さん",
+       "五人"
+      ],
+      "easy": "3時にお客さんが来ます。五人です。",
+      "full": "実は3時にお客さんが来るんです。五人なんですが、ほかの大きい部屋が空いていなくて。"
+     },
+     {
+      "them": "ああ、僕は一人ですもんね。でも、静かな所で仕事がしたいんです。",
+      "keys": [
+       "隣",
+       "小さい部屋"
+      ],
+      "easy": "隣の小さい部屋を使ってもらえますか。",
+      "full": "隣の小さい部屋が空いているんです。そちらに移っていただいてもいいですか。"
+     },
+     {
+      "them": "え、空いているんですか。でも、この書類の山ですよ。",
+      "keys": [
+       "運ぶ",
+       "手伝います"
+      ],
+      "easy": "運ぶのを手伝います。",
+      "full": "私も運びますよ。二人なら、すぐ終わります。"
+     },
+     {
+      "them": "助かります。じゃあ、これをお願いします。パソコンは自分で持ちます。",
+      "keys": [
+       "ありがとうございます",
+       "今度",
+       "コーヒー"
+      ],
+      "easy": "ありがとうございます。今度コーヒーをごちそうします。",
+      "full": "無理を言ってすみません。今度、コーヒーをごちそうさせてください。"
+     }
+    ],
+    "end": "いえいえ。あ、プロジェクターが壊れていますよ。山田さんに別のを借りてください。",
+    "catch": {
+     "q": "大きい部屋の問題は何ですか。",
+     "options": [
+      "プロジェクターが壊れている",
+      "電気がつかない",
+      "うるさい"
+     ]
+    }
+   }
+  }
+ },
+ "chatty_colleague": {
+  "setup": {
+   "en": "You must leave at 5.30 to catch your bus. A friendly colleague starts to chat at 5.20.",
+   "ja": "バスに乗るため、5時半に会社を出ます。5時20分に、話好きな同僚が話しかけてきます。",
+   "ms": "Anda mesti keluar pukul 5.30 untuk naik bas. Pada pukul 5.20, rakan sekerja yang peramah mula berbual."
+  },
+  "goals": [
+   {
+    "en": "Answer: you had a good day, but a busy one.",
+    "ja": "答える（いい一日だったが、忙しかった）。",
+    "ms": "Jawab: hari ini bagus, tetapi sibuk."
+   },
+   {
+    "en": "Show interest: ask what the kitten looks like.",
+    "ja": "興味を見せる（どんな子猫か聞く）。",
+    "ms": "Tunjukkan minat: tanya anak kucing itu macam mana rupanya."
+   },
+   {
+    "en": "Say you would love to see the photos, but you have a bus at 5.40.",
+    "ja": "写真は見たいが、5時40分のバスに乗ると言う。",
+    "ms": "Kata anda teringin tengok gambar, tetapi bas anda pukul 5.40."
+   },
+   {
+    "en": "Suggest lunch together tomorrow.",
+    "ja": "明日、一緒に昼ご飯を食べようと誘う。",
+    "ms": "Ajak makan tengah hari bersama esok."
+   },
+   {
+    "en": "Say goodbye, and that you want to see all the photos.",
+    "ja": "別れの挨拶をして、写真を全部見せてと言う。",
+    "ms": "Ucapkan selamat tinggal, dan kata anda mahu tengok semua gambar."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Mei Ling",
+    "turns": [
+     {
+      "them": "Hey, you! How was your day?",
+      "keys": [
+       "good",
+       "busy"
+      ],
+      "easy": "It was good, but busy.",
+      "full": "Not bad, thanks! Pretty busy, but I got everything done."
+     },
+     {
+      "them": "Lucky you! Guess what? My sister gave me a kitten!",
+      "keys": [
+       "kitten",
+       "look like"
+      ],
+      "easy": "Wow! What does it look like?",
+      "full": "A kitten? How lovely! What does it look like?"
+     },
+     {
+      "them": "She's grey, with white feet. I have about a hundred photos. Sit down!",
+      "keys": [
+       "love to see",
+       "bus at 5.40"
+      ],
+      "easy": "I'd love to see them, but my bus is at 5.40.",
+      "full": "I really want to see them, but my bus leaves at 5.40 and I can't miss it."
+     },
+     {
+      "them": "Oh no, just two minutes! This one is so funny.",
+      "keys": [
+       "lunch",
+       "tomorrow"
+      ],
+      "easy": "Let's have lunch tomorrow. You can show me then.",
+      "full": "Tell you what: let's have lunch tomorrow, and you can tell me the whole story."
+     },
+     {
+      "them": "Lunch! Yes! Twelve o'clock, at the usual place?",
+      "keys": [
+       "see you",
+       "all the photos"
+      ],
+      "easy": "OK! See you tomorrow. I want to see all the photos.",
+      "full": "Perfect. I have to run, but I want to see every single photo tomorrow!"
+     }
+    ],
+    "end": "Go, go! Oh, and think of a name for her. She still doesn't have one!",
+    "catch": {
+     "q": "What does she want you to think of?",
+     "options": [
+      "A name for the kitten",
+      "A place for lunch",
+      "A present for her sister"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Mei Ling",
+    "turns": [
+     {
+      "them": "Hei! Macam mana hari ini?",
+      "keys": [
+       "bagus",
+       "sibuk"
+      ],
+      "easy": "Bagus, tapi sibuk.",
+      "full": "Boleh tahan! Sibuk juga, tapi semua kerja dah siap."
+     },
+     {
+      "them": "Untunglah! Eh, teka apa? Kakak saya bagi saya anak kucing!",
+      "keys": [
+       "anak kucing",
+       "macam mana rupanya"
+      ],
+      "easy": "Wah! Macam mana rupanya?",
+      "full": "Anak kucing? Comelnya! Macam mana rupa dia?"
+     },
+     {
+      "them": "Warna kelabu, kakinya putih. Gambar saya ada dalam seratus keping. Duduk dulu!",
+      "keys": [
+       "nak tengok",
+       "bas",
+       "pukul 5.40"
+      ],
+      "easy": "Saya nak tengok, tapi bas saya pukul 5.40.",
+      "full": "Teringin sangat nak tengok, tapi bas saya pukul 5.40, tak boleh terlepas."
+     },
+     {
+      "them": "Alah, dua minit saja! Yang ini kelakar sangat.",
+      "keys": [
+       "makan tengah hari",
+       "esok"
+      ],
+      "easy": "Esok jom makan tengah hari. Masa itu tunjuk gambar, ya.",
+      "full": "Macam inilah, esok kita makan tengah hari sama-sama, dan awak ceritakan semuanya."
+     },
+     {
+      "them": "Makan tengah hari! Boleh! Pukul dua belas, tempat biasa?",
+      "keys": [
+       "jumpa esok",
+       "semua gambar"
+      ],
+      "easy": "Okey! Jumpa esok. Saya nak tengok semua gambar.",
+      "full": "Jadi! Saya kena pergi dulu, tapi esok saya nak tengok setiap keping gambar itu."
+     }
+    ],
+    "end": "Pergi, pergi cepat! Oh ya, fikirkan nama untuk dia. Sampai sekarang belum ada nama!",
+    "catch": {
+     "q": "Apa yang dia minta anda fikirkan?",
+     "options": [
+      "Nama untuk anak kucing",
+      "Tempat makan",
+      "Hadiah untuk kakaknya"
+     ]
+    }
+   },
+   "ja": {
+    "who": "山田",
+    "turns": [
+     {
+      "them": "お疲れさまです。今日はどうでした？",
+      "keys": [
+       "よかった",
+       "忙しかった"
+      ],
+      "easy": "いい一日でした。でも、忙しかったです。",
+      "full": "おかげさまで。ばたばたしましたけど、なんとか全部終わりました。"
+     },
+     {
+      "them": "いいなあ。ねえ、聞いてください。姉が子猫をくれたんです！",
+      "keys": [
+       "子猫",
+       "どんな"
+      ],
+      "easy": "わあ、どんな猫ですか。",
+      "full": "子猫ですか。いいですねえ。どんな子なんですか。"
+     },
+     {
+      "them": "グレーで、足だけ白いんです。写真が百枚くらいありますよ。まあ、座って！",
+      "keys": [
+       "見たい",
+       "5時40分",
+       "バス"
+      ],
+      "easy": "見たいですけど、5時40分のバスに乗ります。",
+      "full": "すごく見たいんですけど、5時40分のバスに乗らないといけないんです。"
+     },
+     {
+      "them": "えー、二分だけ！これ、すごくおもしろいんですよ。",
+      "keys": [
+       "明日",
+       "昼ご飯",
+       "一緒に"
+      ],
+      "easy": "明日、一緒に昼ご飯を食べましょう。その時、見せてください。",
+      "full": "じゃあ、明日お昼を一緒にどうですか。その時、ゆっくり聞かせてください。"
+     },
+     {
+      "them": "お昼！いいですね。十二時に、いつもの店で？",
+      "keys": [
+       "また明日",
+       "写真",
+       "全部"
+      ],
+      "easy": "はい。また明日。写真、全部見せてくださいね。",
+      "full": "はい、いつもの店で。お先に失礼します。写真、一枚残らず見せてくださいね。"
+     }
+    ],
+    "end": "急いで、急いで！あ、名前を考えておいてください。まだないんです。",
+    "catch": {
+     "q": "何を考えてほしいと言っていますか。",
+     "options": [
+      "子猫の名前",
+      "昼ご飯の店",
+      "お姉さんへのプレゼント"
+     ]
+    }
+   }
+  }
+ },
+ "chair_coffee": {
+  "setup": {
+   "en": "You are in the lift with the chairperson. It's a slow lift. She speaks first.",
+   "ja": "会長とエレベーターで二人になります。ゆっくりしたエレベーターです。会長が先に話しかけます。",
+   "ms": "Anda berdua dengan pengerusi dalam lif. Lif itu perlahan. Dia yang bercakap dahulu."
+  },
+  "goals": [
+   {
+    "en": "Say good morning, and ask which floor she wants.",
+    "ja": "おはようございますと言って、何階か聞く。",
+    "ms": "Ucapkan selamat pagi, dan tanya dia hendak ke tingkat berapa."
+   },
+   {
+    "en": "Say you work on the customer app.",
+    "ja": "お客さま用アプリの仕事をしていると言う。",
+    "ms": "Kata anda bekerja untuk aplikasi pelanggan."
+   },
+   {
+    "en": "Give one good result: 500 new users last week.",
+    "ja": "いい結果を一つ言う（先週、新しい利用者が500人）。",
+    "ms": "Sebut satu hasil yang baik: 500 pengguna baharu minggu lepas."
+   },
+   {
+    "en": "Say what's hard: older customers find it difficult.",
+    "ja": "難しい点を言う（お年寄りには使いにくい）。",
+    "ms": "Kata apa yang sukar: pelanggan yang lebih tua rasa susah."
+   },
+   {
+    "en": "Say yes: you can show her on Thursday.",
+    "ja": "「はい」と言う（木曜日にお見せできる）。",
+    "ms": "Kata ya: anda boleh tunjukkan pada hari Khamis."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Chairperson",
+    "turns": [
+     {
+      "them": "Good morning. My hands are full, as you can see.",
+      "keys": [
+       "good morning",
+       "which floor"
+      ],
+      "easy": "Good morning. Which floor, please?",
+      "full": "Good morning! Let me get that. Which floor would you like?"
+     },
+     {
+      "them": "Twenty. Thank you. And what do you do here?",
+      "keys": [
+       "work on",
+       "customer app"
+      ],
+      "easy": "I work on the customer app.",
+      "full": "I'm on the team that builds our customer app."
+     },
+     {
+      "them": "The app. I hear many opinions about it. Give me a fact.",
+      "keys": [
+       "500 new users",
+       "last week"
+      ],
+      "easy": "We got 500 new users last week.",
+      "full": "Here's a good one: 500 new people started using it last week alone."
+     },
+     {
+      "them": "Not bad. Now tell me something that isn't going well.",
+      "keys": [
+       "older customers",
+       "difficult"
+      ],
+      "easy": "It's difficult for older customers.",
+      "full": "Older customers tell us it's hard to use. We're making the text bigger."
+     },
+     {
+      "them": "My mother says exactly the same. I'd like to see the new version. This week?",
+      "keys": [
+       "yes",
+       "Thursday",
+       "show you"
+      ],
+      "easy": "Yes. I can show you on Thursday.",
+      "full": "I'd be glad to. I could show you on Thursday, if that suits you."
+     }
+    ],
+    "end": "Thursday, then. Ten minutes. And I'll bring my mother.",
+    "catch": {
+     "q": "Who will the chairperson bring?",
+     "options": [
+      "Her mother",
+      "Her manager",
+      "A customer"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Pengerusi",
+    "turns": [
+     {
+      "them": "Selamat pagi. Tangan saya penuh, macam yang awak nampak.",
+      "keys": [
+       "selamat pagi",
+       "tingkat berapa"
+      ],
+      "easy": "Selamat pagi, Puan. Tingkat berapa?",
+      "full": "Selamat pagi, Puan. Biar saya tekankan. Puan nak ke tingkat berapa?"
+     },
+     {
+      "them": "Dua puluh. Terima kasih. Awak buat kerja apa di sini?",
+      "keys": [
+       "aplikasi pelanggan"
+      ],
+      "easy": "Saya buat aplikasi pelanggan.",
+      "full": "Saya dalam pasukan yang membangunkan aplikasi pelanggan kita."
+     },
+     {
+      "them": "Aplikasi itu. Banyak pendapat yang saya dengar. Beri saya satu fakta.",
+      "keys": [
+       "500 pengguna baharu",
+       "minggu lepas"
+      ],
+      "easy": "Minggu lepas ada 500 pengguna baharu.",
+      "full": "Yang ini saya bangga, Puan: minggu lepas saja, 500 orang baharu mula menggunakannya."
+     },
+     {
+      "them": "Boleh tahan. Sekarang, ceritakan apa yang belum elok.",
+      "keys": [
+       "pelanggan tua",
+       "susah"
+      ],
+      "easy": "Aplikasi itu susah untuk pelanggan yang tua.",
+      "full": "Pelanggan yang lebih berumur kata susah nak guna. Sekarang kami tengah besarkan tulisannya."
+     },
+     {
+      "them": "Ibu saya pun kata begitu. Saya nak tengok versi baharu. Minggu ini?",
+      "keys": [
+       "ya",
+       "hari Khamis",
+       "tunjukkan"
+      ],
+      "easy": "Boleh, Puan. Saya boleh tunjukkan hari Khamis.",
+      "full": "Boleh, Puan, dengan senang hati. Kalau Puan lapang, hari Khamis saya tunjukkan."
+     }
+    ],
+    "end": "Baik, Khamis. Sepuluh minit. Saya akan bawa ibu saya sekali.",
+    "catch": {
+     "q": "Siapa yang akan dibawa oleh pengerusi?",
+     "options": [
+      "Ibunya",
+      "Pengurusnya",
+      "Seorang pelanggan"
+     ]
+    }
+   },
+   "ja": {
+    "who": "会長",
+    "turns": [
+     {
+      "them": "おはようございます。見ての通り、両手がふさがっていて。",
+      "keys": [
+       "おはようございます",
+       "何階"
+      ],
+      "easy": "おはようございます。何階ですか。",
+      "full": "おはようございます。私が押します。何階にいらっしゃいますか。"
+     },
+     {
+      "them": "二十階。ありがとう。あなたは、どんなお仕事をしているの。",
+      "keys": [
+       "お客さま用",
+       "アプリ"
+      ],
+      "easy": "お客さま用のアプリを作っています。",
+      "full": "お客さま用のアプリを開発するチームにおります。"
+     },
+     {
+      "them": "アプリね。いろいろな意見を聞きます。事実を一つ、教えて。",
+      "keys": [
+       "先週",
+       "新しい利用者",
+       "500人"
+      ],
+      "easy": "先週、新しい利用者が500人増えました。",
+      "full": "うれしいことに、先週だけで500人の方が新しく使い始めてくださいました。"
+     },
+     {
+      "them": "悪くないわね。では、うまくいっていないことは？",
+      "keys": [
+       "お年寄り",
+       "使いにくい"
+      ],
+      "easy": "お年寄りには、使いにくいです。",
+      "full": "お年を召したお客さまから、使いにくいという声があります。今、文字を大きくしているところです。"
+     },
+     {
+      "them": "母も同じことを言っています。新しいのを見てみたいわ。今週はどう？",
+      "keys": [
+       "はい",
+       "木曜日",
+       "お見せします"
+      ],
+      "easy": "はい。木曜日にお見せします。",
+      "full": "ぜひご覧ください。ご都合がよろしければ、木曜日にお見せできます。"
+     }
+    ],
+    "end": "では、木曜日に十分だけ。母も連れていきます。",
+    "catch": {
+     "q": "会長は誰を連れてきますか。",
+     "options": [
+      "お母さん",
+      "課長",
+      "お客さん"
+     ]
+    }
+   }
+  }
+ },
+ "pantry_banter": {
+  "setup": {
+   "en": "You brought a home-made cake to the office. It looks strange, and a colleague teases you.",
+   "ja": "手作りのケーキを会社に持ってきました。形が変で、同僚にからかわれます。",
+   "ms": "Anda bawa kek buatan sendiri ke pejabat. Rupanya pelik, dan rakan sekerja mengusik anda."
+  },
+  "goals": [
+   {
+    "en": "Laugh and say yes, you made it last night.",
+    "ja": "笑って、昨日の夜作ったと言う。",
+    "ms": "Ketawa dan kata ya, anda buat malam tadi."
+   },
+   {
+    "en": "Joke back: it's modern art.",
+    "ja": "冗談で返す（これは芸術だ）。",
+    "ms": "Balas dengan gurauan: ini seni moden."
+   },
+   {
+    "en": "Tell him to try a piece. It tastes better than it looks.",
+    "ja": "一切れすすめる。見た目よりおいしい。",
+    "ms": "Suruh dia cuba sepotong. Rasanya lebih baik daripada rupanya."
+   },
+   {
+    "en": "Tease him: ask if he can make a cake.",
+    "ja": "からかい返す（ケーキを作れるのかと聞く）。",
+    "ms": "Usik dia: tanya sama ada dia pandai buat kek."
+   },
+   {
+    "en": "Say yes to the bet, and that you can't wait.",
+    "ja": "その勝負を受けて、楽しみだと言う。",
+    "ms": "Terima cabaran itu, dan kata anda tidak sabar."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Daniel",
+    "turns": [
+     {
+      "them": "Whoa. What is that? Did you sit on it?",
+      "keys": [
+       "ha ha",
+       "made it",
+       "last night"
+      ],
+      "easy": "Ha ha! It's a cake. I made it last night.",
+      "full": "Very funny! It's a cake, and I'll have you know I made it myself last night."
+     },
+     {
+      "them": "A cake! Why is it leaning to one side?",
+      "keys": [
+       "modern art"
+      ],
+      "easy": "It's not a mistake. It's modern art!",
+      "full": "That's on purpose. You just don't understand modern art."
+     },
+     {
+      "them": "Of course. How silly of me. And is it safe to eat?",
+      "keys": [
+       "try a piece",
+       "tastes better"
+      ],
+      "easy": "Try a piece. It tastes better than it looks.",
+      "full": "Go on, try a piece. I promise it tastes better than it looks."
+     },
+     {
+      "them": "Mmm... Hey, this is really good! I take it all back.",
+      "keys": [
+       "can you",
+       "make a cake"
+      ],
+      "easy": "Thank you! Can you make a cake?",
+      "full": "I accept your apology! And when did you last make a cake, by the way?"
+     },
+     {
+      "them": "Me? Easy! I'll make one next Friday, and it'll beat yours.",
+      "keys": [
+       "deal",
+       "can't wait"
+      ],
+      "easy": "Deal! I can't wait.",
+      "full": "You're on! I can't wait to see this."
+     }
+    ],
+    "end": "The loser washes all the plates. Mei Ling will be the judge!",
+    "catch": {
+     "q": "What does the loser have to do?",
+     "options": [
+      "Wash all the plates",
+      "Buy lunch",
+      "Make another cake"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Daniel",
+    "turns": [
+     {
+      "them": "Amboi. Apa benda ni? Awak terduduk atasnya ke?",
+      "keys": [
+       "haha",
+       "buat",
+       "malam tadi"
+      ],
+      "easy": "Haha! Ini kek. Saya buat malam tadi.",
+      "full": "Kelakarlah sangat! Ini kek, tau. Saya sendiri yang buat malam tadi."
+     },
+     {
+      "them": "Kek! Kenapa senget sebelah?",
+      "keys": [
+       "seni moden"
+      ],
+      "easy": "Bukan silap. Ini seni moden!",
+      "full": "Memang sengaja. Awak saja yang tak faham seni moden."
+     },
+     {
+      "them": "Oh, yalah. Salah saya. Selamat ke nak makan ni?",
+      "keys": [
+       "cuba sepotong",
+       "rasa lebih sedap"
+      ],
+      "easy": "Cubalah sepotong. Rasanya lebih sedap daripada rupanya.",
+      "full": "Cubalah dulu sepotong. Rupa saja begitu, rasanya saya jamin sedap."
+     },
+     {
+      "them": "Hmm... Eh, sedaplah! Saya tarik balik semua cakap saya tadi.",
+      "keys": [
+       "pandai",
+       "buat kek"
+      ],
+      "easy": "Terima kasih! Awak pandai buat kek?",
+      "full": "Permohonan maaf diterima! Awak pula, bila kali terakhir buat kek?"
+     },
+     {
+      "them": "Saya? Senang saja! Jumaat depan saya buat, mesti lagi hebat.",
+      "keys": [
+       "jadi",
+       "tak sabar"
+      ],
+      "easy": "Jadi! Saya tak sabar.",
+      "full": "Saya sahut cabaran itu! Tak sabar nak tengok hasilnya."
+     }
+    ],
+    "end": "Siapa kalah, basuh semua pinggan. Mei Ling jadi hakim!",
+    "catch": {
+     "q": "Apa yang perlu dibuat oleh orang yang kalah?",
+     "options": [
+      "Basuh semua pinggan",
+      "Belanja makan tengah hari",
+      "Buat kek lagi"
+     ]
+    }
+   },
+   "ja": {
+    "who": "中村",
+    "turns": [
+     {
+      "them": "うわ、何これ。上に座っちゃった？",
+      "keys": [
+       "ケーキ",
+       "昨日の夜",
+       "作りました"
+      ],
+      "easy": "はは、ケーキですよ。昨日の夜、作りました。",
+      "full": "ひどいなあ、ケーキですよ。昨日の夜、一生懸命作ったんですから。"
+     },
+     {
+      "them": "ケーキ！どうして斜めなの？",
+      "keys": [
+       "失敗",
+       "芸術"
+      ],
+      "easy": "失敗じゃありません。芸術です。",
+      "full": "わざとですよ。中村さんには、この芸術がわからないんですね。"
+     },
+     {
+      "them": "これは失礼しました。で、食べても大丈夫？",
+      "keys": [
+       "一切れ",
+       "見た目より",
+       "おいしい"
+      ],
+      "easy": "一切れどうぞ。見た目よりおいしいですよ。",
+      "full": "まあ、だまされたと思って一切れ食べてみてください。味には自信があるんです。"
+     },
+     {
+      "them": "うーん…。え、おいしい！さっきのは取り消します。",
+      "keys": [
+       "ケーキ",
+       "作れますか"
+      ],
+      "easy": "ありがとうございます。中村さんは、ケーキを作れますか。",
+      "full": "許してあげます。ところで、中村さんが最後にケーキを作ったのはいつですか。"
+     },
+     {
+      "them": "僕？簡単だよ！来週の金曜日に作ってくる。絶対に勝つからね。",
+      "keys": [
+       "いいですよ",
+       "楽しみ"
+      ],
+      "easy": "いいですよ。楽しみです。",
+      "full": "受けて立ちましょう。今から楽しみです。"
+     }
+    ],
+    "end": "負けた人は、お皿を全部洗うんだよ。審査員は山田さん！",
+    "catch": {
+     "q": "負けた人は何をしますか。",
+     "options": [
+      "お皿を全部洗う",
+      "昼ご飯をごちそうする",
+      "もう一つケーキを作る"
+     ]
+    }
+   }
+  }
+ }
+}
