@@ -254,6 +254,18 @@ A ready-to-teach two-hour class for each part of every chapter, in each learnt l
 - **Recording:** opening a lesson turns class view on (setting `focusView`), so its Focus steps record nothing unless the Record switch is on. Episodes and the exam check are the normal screens and count for the device's learner. The teacher's place in the lesson is kept in the tab's session storage only.
 - **Tests:** `tests/unit/class-lesson.test.ts` (every episode in exactly one lesson, timings, every step names content that exists, route round trip, place handling), `tests/e2e/class-lesson.mjs` (in the `check` workflow).
 
+## 8.6 Help levels for speaking practice (Sam's request of 22 December 2026)
+
+Role-plays and free talk share three help levels, picked before a round and changed at any time (Sam: "guided in class or solo play with the student given full aid some aid or no aid"). Code: `src/aid` (pure), picker `src/aid/AidPicker.tsx`, last choice in `settings.aid`; the first time, bands 1 and 2 start on Full and bands 3 and 4 on Some.
+
+| Level | The other person's words | The learner's turn |
+|---|---|---|
+| Full aid | heard and written | what to say, key words, a whole line to read out |
+| Some aid | heard; text on a tap | what to say, key words |
+| No aid | heard; text on a tap | what to say only |
+
+What to say always stays, because the other person's next line depends on it. With no usable voice, the other person's words are always written.
+
 # 9. Pattern cards and Framework Library
 
 - Every scene is tagged with its exchange type: request, refusal, complaint, small talk, negotiation, apology, clarification, and so on.
