@@ -21,13 +21,13 @@ Exam practice gives English learners TOEIC-style reading practice in the layout 
 { "id": "p7-009", "part": 7, "band": 3,
   "docs": [{ "kind": "email", "title": "…", "head": ["From: …", "To: …"], "body": "Paragraph one.\n\nParagraph two." }],
   "questions": [{ "id": "p7-009-q1", "prompt": "Why did …?", "options": ["…", "…", "…", "…"], "answer": 2,
-                  "skill": "purpose", "why": { "en": "…", "ja": "…" } }] }
+                  "skill": "purpose", "why": { "en": "…", "ja": "…", "ms": "…" } }] }
 ```
 
 - `band` 2 to 4 (about B1 to C1), as elsewhere in the app.
 - `docs[].kind`: email, notice, ad, article, chat, schedule, form, letter, memo, review, invoice, web. Paragraphs are split by a blank line.
 - `skill`: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference. The skill is the question's concept (`exam:<skill>`, src/concepts): a wrong answer goes to Redo my mistakes, which asks another question of the same skill, so keep at least 6 questions per skill (`tests/unit/variety.test.ts`, `docs/variety.md`). An optional `concept` on a question overrides it.
-- `why`: English is required; add Japanese (Malay falls back to English). Explain the rule or point to the line in the text, in a sentence or two.
+- `why`: write English, Japanese and Malay (a unit test checks all three; Japanese and Malay are drafts for native review). In Malay, keep quoted English in English, with its meaning in brackets where it is long. Explain the rule or point to the line in the text, in a sentence or two.
 
 ## Rules the build checks
 

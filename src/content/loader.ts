@@ -2,7 +2,7 @@
 // Packs and their strings are per target language (the language being learnt): /content/<target>/...
 
 import { currentTarget } from '../store';
-import type { BuyTimePhrase, CheckBank, ContentIndex, PackData, Strings } from './types';
+import type { BuyTimePhrase, CheckBank, ContentIndex, Furigana, PackData, Strings } from './types';
 
 const base = import.meta.env.BASE_URL + 'content/';
 const cache = new Map<string, Promise<unknown>>();
@@ -31,6 +31,9 @@ export const loadSharedStrings = (lang: string, target: string = currentTarget()
 export const loadCheckBank = (target: string = currentTarget()) => fetchJson<CheckBank>(`${target}/levelcheck.json`);
 export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phrases: BuyTimePhrase[] }>(`${target}/buytime.json`).catch(() => ({ phrases: [] as BuyTimePhrase[] }));
 
+/** Small kana for the Japanese shown outside the scenes (src/app/readings.tsx). Without them the kanji are simply plain. */
+export const loadReadings = () => fetchJson<Furigana>('ja/furigana.json').catch(() => ({}) as Furigana);
+
 // Focus packs: public/content/focus/index.json and focus/<pack>.json for English learners, focus/<lang>/... for the others.
 /** Each learnt language has its own Focus: English at focus/, Malay and Japanese at focus/<lang>/. */
 export const focusBase = (target: string = currentTarget()) => (target === 'en' ? 'focus' : `focus/${target}`);
@@ -45,6 +48,8 @@ export const loadExamBank = () => fetchJson<import('../exam/types').ExamBank>('e
 /** The English primer (English learners only): the chapter list and one chapter, written by scripts/primer-content.ts. */
 export const loadPrimerIndex = () => fetchJson<import('../primer/types').PrimerIndex>('primer/en/index.json');
 export const loadPrimerChapter = (id: string) => fetchJson<import('../primer/types').PrimerChapterOut>(`primer/en/${encodeURIComponent(id)}.json`);
+/** An English pack's episodes on paper, for the class booklets (scripts/paper-content.ts). */
+export const loadPaper = (packId: string) => fetchJson<import('../classlesson/paper').PaperPack>(`paper/${encodeURIComponent(packId)}.json`);
 
 /** The free talk arena: every place and partner for the language being learnt, written by scripts/freetalk-content.ts
  *  (an empty list for a language that has none yet). */

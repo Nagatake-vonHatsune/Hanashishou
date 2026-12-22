@@ -9,6 +9,7 @@
 //   public/content/packs/<pack>.json      compiled stories, ladders, minigames, vocab
 //   public/content/packs/<pack>.<lang>.json
 //   public/content/shared.<lang>.json
+//   public/content/ja/furigana.json          from content/targets/ja/furigana.json (small kana outside the scenes)
 //   public/content/<target>/levelcheck.json  from content/levelcheck/<target>.json (Level Check questions)
 //
 // The linter fails the build on broken references so writers find mistakes before players do.
@@ -23,6 +24,7 @@ import { buildExam } from './exam-content';
 import { checkVisuals } from './visuals-check';
 import { buildPrimer } from './primer-content';
 import { buildFreeTalk } from './freetalk-content';
+import { buildPaper } from './paper-content';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
 import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, OPENER_KINDS, type CheckBank } from '../src/content/types';
@@ -494,6 +496,9 @@ for (const target of TARGETS) {
 }
 
 index.packs = index.byTarget.en?.packs ?? [];
+// Small kana for the Japanese outside the scenes, written by scripts/furigana.mjs. The unit test reports any text without them.
+writeJson(path.join(OUT, 'ja', 'furigana.json'), JSON.parse(fs.readFileSync(path.join(SRC, 'targets', 'ja', 'furigana.json'), 'utf8')));
+
 writeJson(path.join(OUT, 'index.json'), index);
 
 // Focus packs (English only): grammar, finish the email, free talk.
@@ -505,6 +510,8 @@ const primer = buildPrimer({ src: SRC, out: OUT, supportLangs: languages.filter(
 
 // The free talk arena: places, partners and their topics (English learners first; the format takes any language).
 const freetalk = buildFreeTalk({ src: SRC, out: OUT, languages, err, warn });
+// Episodes on paper for the class booklets (English episodes; src/classlesson/paper.ts).
+const paper = buildPaper({ src: SRC, out: OUT, err });
 
 // Scene pictures (content/visuals/scenes.json): ready entries need both files and alt text in every interface language.
 const visuals = checkVisuals({ root: ROOT, src: SRC, err, warn });
@@ -520,4 +527,4 @@ const summary = TARGETS.map((t) => {
   const eps = packs.reduce((n, p) => n + p.chapters.reduce((m, c) => m + c.episodes.length, 0), 0);
   return `${t}: ${eps} episode(s)`;
 }).join(', ');
-console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); ${primer.chapters} primer chapter(s) with ${primer.tasks} task(s); ${freetalk.places} free talk place(s) with ${freetalk.partners} partner(s) and ${freetalk.lines} idea(s); ${visuals.ready} of ${visuals.total} scene picture(s) ready; support languages: ${languages.join(', ')}.`);
+console.log(`Content built: ${summary}; ${vocabTotal} vocabulary card(s) in total; ${focus.packs} Focus pack(s) with ${focus.units} item(s) and ${focus.lessons} lesson(s); ${exam.sets} exam set(s) with ${exam.questions} question(s); ${primer.chapters} primer chapter(s) with ${primer.tasks} task(s); ${freetalk.places} free talk place(s) with ${freetalk.partners} partner(s) and ${freetalk.lines} idea(s); ${paper.episodes} episode script(s) on paper; ${visuals.ready} of ${visuals.total} scene picture(s) ready; support languages: ${languages.join(', ')}.`);

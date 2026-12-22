@@ -1,7 +1,8 @@
 // Class lessons (Sam, 22 Dec 2026), end to end on top of the built app, on a laptop-sized screen with keys only where a clicker
 // would do: Home has the tile; #/class lists lessons by setting; a lesson shows seven timed parts with a clock, turns class view
 // on, opens the episode from its step and the chip brings the teacher back to the same part; → moves on and marks the part done;
-// the Focus lesson step opens in class view; the last part offers to finish. Screenshots with SHOTS_DIR.
+// the Focus lesson step opens in class view; the last part offers to finish; the booklet prints a student copy without answers and
+// a teacher copy of the same version with them. Screenshots with SHOTS_DIR.
 // Usage: npm run build && node tests/e2e/class-lesson.mjs
 import { createRequire } from 'node:module';
 import { spawn } from 'node:child_process';
@@ -99,6 +100,32 @@ try {
   await page.getByTestId('class-lessons').waitFor();
   check(!(await vis(page.getByTestId('class-continue'))), 'after finishing, the list offers no lesson to continue');
 
+  // The booklet (Sam, 22 Dec 2026: «print out the lesson ala Cikgu Sensai»): a student copy without answers, a teacher copy of the
+  // same version with the answers and the key, version B another paper.
+  await page.goto(`${URL}#/class/daily-life/eating-out/1/print`);
+  await page.getByTestId('class-print').waitFor();
+  await page.locator('.cp-section').first().waitFor({ timeout: 10000 });
+  check((await page.locator('.cp-section').count()) === 7, 'the student booklet has a section for each of the seven parts');
+  check((await page.locator('.cp-right').count()) === 0 && (await page.getByTestId('classprint-key').count()) === 0, 'the student booklet has no answers and no key');
+  check((await page.locator('.cp-script .cp-turn').count()) > 3, 'the episodes are printed as scripts with reply turns');
+  check((await page.locator('.cp-name .cp-field').count()) === 3, 'the student booklet has name, class and date lines');
+  const studentQs = await page.locator('.cp-q').allInnerTexts();
+  if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-print-student-1280x720.png'), fullPage: true });
+  await page.locator('.cp-controls button[data-kind=teacher]').click();
+  await page.getByTestId('classprint-key').waitFor();
+  check((await page.locator('.cp-right').count()) > 0, 'the teacher booklet marks the answers');
+  check(JSON.stringify(await page.locator('.cp-q').allInnerTexts()) === JSON.stringify(studentQs), 'the teacher booklet asks the same questions as the student copy');
+  check((await hash(page)) === '#/class/daily-life/eating-out/1/print/teacher', 'the teacher booklet has its own address');
+  if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-print-teacher-1280x720.png'), fullPage: true });
+  await page.locator('.cp-controls button[data-version=B]').click();
+  await page.locator('.cp-paper[data-version=B] .cp-section').first().waitFor();
+  check(JSON.stringify(await page.locator('.cp-q').allInnerTexts()) !== JSON.stringify(studentQs), 'version B is another paper');
+  await page.goto(`${URL}#/class/daily-life/eating-out/1`);
+  await page.getByTestId('class-lesson').waitFor();
+  check(await vis(page.getByTestId('class-print-link')), 'a lesson links to its booklet');
+  await page.goto(`${URL}#/class`);
+  await page.getByTestId('class-lessons').waitFor();
+
   // Phone held sideways.
   await page.setViewportSize({ width: 844, height: 390 });
   await page.locator('[data-testid=class-item]').nth(3).click();
@@ -106,6 +133,31 @@ try {
   const wide = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1);
   check(wide, 'nothing is wider than a phone held sideways');
   if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-lesson-844x390.png') });
+
+  // Malay and Japanese: the same lessons on their own content, with a grammar round for the exit check (no English exam).
+  await page.setViewportSize({ width: 1280, height: 720 });
+  for (const [target, talk] of [['ms', 'ms-talk-food-stall'], ['ja', 'ja-talk-food']]) {
+    await page.evaluate(() => (location.hash = '#/settings'));
+    await page.locator('[data-option=targetLang] button').nth(target === 'ja' ? 1 : 2).click();
+    await page.evaluate(() => (location.hash = '#/class/daily-life/eating-out/1'));
+    await page.getByTestId('class-lesson').waitFor();
+    await page.locator('[data-testid=class-timeline] button[data-stage=talk]').click();
+    await page.waitForFunction(() => /[^\s🗣️]/u.test((document.querySelector('[data-testid=class-step][data-kind=talk]')?.textContent ?? '').replace(/^\s*1/, '')));
+    check((await page.getByTestId('class-step').first().getAttribute('href')) === `#/focus/${target}-talk/${talk}`, `[${target}] the talk card is ${talk}, with its name`);
+    await page.getByTestId('class-step').first().click();
+    await page.getByTestId('focus-talk').waitFor({ timeout: 10000 });
+    await page.getByTestId('class-chip').click();
+    await page.locator('[data-testid=class-timeline] button[data-stage=check]').click();
+    await page.locator('[data-testid=class-lesson][data-stage=check]').waitFor();
+    const step = page.getByTestId('class-step').first();
+    check((await step.getAttribute('data-kind')) === 'grammar', `[${target}] the exit check is a grammar round`);
+    await step.click();
+    await page.locator('[data-testid^=focus-item-]').waitFor({ timeout: 10000 });
+    check(true, `[${target}] and it opens`);
+    await page.getByTestId('class-chip').click();
+    await page.getByTestId('class-lesson').waitFor();
+    if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, `class-lesson-${target}.png`) });
+  }
 
   check(errors.length === 0, `no page errors (${errors.join(' | ')})`);
 } finally {
