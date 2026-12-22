@@ -78,8 +78,8 @@ export function phraseTiles(text: string, target: TargetLang): string[] | null {
 }
 
 /** A Sentence Builder puzzle for a saved phrase. Multi-word English/Malay tiles keep their inner spaces with a no-break space. */
-export function phrasePuzzle(p: SavedPhrase, back = false): SentenceBuilderData | null {
+export function phrasePuzzle(p: SavedPhrase): SentenceBuilderData | null {
   const parts = phraseTiles(p.text, p.target);
   if (!parts) return null;
-  return { type: 'sentence_builder', direction: back ? 'back' : 'front', target: parts.map((x) => x.replace(/ /g, ' ')).join(' '), distractors: [] };
+  return { type: 'sentence_builder', direction: 'front', target: parts.map((x) => x.replace(/ /g, ' ')).join(' '), distractors: [] };
 }

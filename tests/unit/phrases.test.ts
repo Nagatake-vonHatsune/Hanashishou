@@ -19,6 +19,7 @@ describe('phrase tiles', () => {
   it('keeps multi-word tiles together in the puzzle', () => {
     const p = phrasePuzzle({ target: 'en', text: 'I really wish I could, but it is a work thing I cannot get out of.', mine: true, packId: 'x', episodeId: 'e', sceneId: 's', savedAt: 0 })!;
     expect(tiles(p.target).length).toBe(MAX_TILES);
+    expect(p.direction).toBe('front');
   });
 });
 

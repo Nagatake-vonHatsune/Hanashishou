@@ -109,7 +109,7 @@ export interface BuildItem extends ItemBase {
   type: 'build';
   target: string;
   distractors?: string[];
-  direction?: 'front' | 'back';
+  direction?: 'front';
   hint?: Text3;
 }
 
