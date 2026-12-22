@@ -97,6 +97,13 @@ export interface FocusProgress {
   drafts: Record<string, string>;
   /** Lesson mode: where the learner is in each lesson, so a reload resumes at the start of the current part. */
   lessons?: Record<string, { stage: number; scores: Record<string, number>; recorded: string[]; at: number }>;
+  /** The English primer (src/primer): each finished chapter's best practice score and when it was last finished. */
+  primer?: Record<string, PrimerRecord>;
+}
+export interface PrimerRecord {
+  best: number; // practice tasks right first time, best run
+  total: number;
+  at: number;
 }
 
 /** Exam practice (src/exam): finished sessions, newest first (at most MAX_EXAM_RUNS), and when each set was last

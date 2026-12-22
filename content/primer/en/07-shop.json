@@ -1,0 +1,486 @@
+{
+  "id": "shop",
+  "order": 7,
+  "icon": "🛍️",
+  "title": {
+    "en": "Shopping",
+    "ja": "買い物",
+    "ja_en": "Shopping",
+    "ms": "Membeli-belah"
+  },
+  "summary": {
+    "en": "Ask for things in a shop: sizes, colours, trying on, paying.",
+    "ja": "お店でものを頼みます：サイズ、色、試着、支払い。",
+    "ja_en": "You ask for things in a shop: size, colour, trying on, payment.",
+    "ms": "Meminta barang di kedai: saiz, warna, mencuba dan membayar."
+  },
+  "goal": {
+    "en": "You can find what you want, ask for another size or colour, and pay.",
+    "ja": "ほしいものを探し、別のサイズや色を頼み、支払いができます。",
+    "ja_en": "You can look for what you want, ask for another size or colour, and pay.",
+    "ms": "Anda boleh mencari barang yang anda mahu, meminta saiz atau warna lain, dan membayar."
+  },
+  "phrases": [
+    {
+      "text": "I'm looking for a jacket.",
+      "gloss": {
+        "en": "Tell the staff what you want.",
+        "ja": "ジャケットを探しています。",
+        "ms": "Saya sedang mencari jaket."
+      }
+    },
+    {
+      "text": "I'm just looking, thanks.",
+      "gloss": {
+        "en": "You do not need help now.",
+        "ja": "見ているだけです、ありがとう。",
+        "ms": "Saya tengok-tengok saja, terima kasih."
+      }
+    },
+    {
+      "text": "Do you have this in a bigger size?",
+      "gloss": {
+        "en": "Ask for another size.",
+        "ja": "これのもっと大きいサイズはありますか？",
+        "ms": "Ada saiz yang lebih besar untuk ini?"
+      }
+    },
+    {
+      "text": "Do you have it in black?",
+      "gloss": {
+        "en": "Ask for another colour.",
+        "ja": "これの黒はありますか？",
+        "ms": "Ada warna hitam?"
+      }
+    },
+    {
+      "text": "Can I try it on?",
+      "gloss": {
+        "en": "Ask to wear clothes or shoes before you buy.",
+        "ja": "試着してもいいですか？",
+        "ms": "Boleh saya cuba?"
+      }
+    },
+    {
+      "text": "It's too small.",
+      "gloss": {
+        "en": "too small / too big / too long / too expensive.",
+        "ja": "小さすぎます。",
+        "ms": "Terlalu kecil."
+      }
+    },
+    {
+      "text": "It's perfect. I'll take it.",
+      "gloss": {
+        "en": "You decide to buy it.",
+        "ja": "ぴったりです。これにします。",
+        "ms": "Ini sesuai sangat. Saya ambil yang ini."
+      }
+    },
+    {
+      "text": "Where is the fitting room?",
+      "gloss": {
+        "en": "The room where you try on clothes.",
+        "ja": "試着室はどこですか？",
+        "ms": "Di mana bilik persalinan?"
+      }
+    },
+    {
+      "text": "Can I get a bag, please?",
+      "gloss": {
+        "en": "Ask for a shopping bag (sometimes it costs a little).",
+        "ja": "袋をもらえますか？",
+        "ms": "Boleh saya dapatkan beg plastik?"
+      }
+    },
+    {
+      "text": "Can I return it?",
+      "gloss": {
+        "en": "Ask if you can bring it back later.",
+        "ja": "返品できますか？",
+        "ms": "Boleh saya pulangkan barang ini?"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "Do you have this in ___?",
+      "examples": [
+        "Do you have this in a smaller size?",
+        "Do you have this in blue?",
+        "Do you have this in size 42?"
+      ],
+      "note": {
+        "en": "in + a size or a colour. \"Do you have …?\" is the usual way to ask in a shop.",
+        "ja": "in のあとにサイズや色を言います。お店では \"Do you have …?\" がふつうの聞き方です。",
+        "ja_en": "After in you say a size or colour. In shops \"Do you have …?\" is the usual way to ask.",
+        "ms": "in + saiz atau warna. \"Do you have …?\" ialah cara biasa bertanya di kedai."
+      }
+    },
+    {
+      "frame": "It's too ___.",
+      "examples": [
+        "It's too small.",
+        "It's too big.",
+        "It's too expensive."
+      ],
+      "note": {
+        "en": "too = more than you want, so it is a problem. \"It's very nice\" is good; \"It's too nice\" is strange.",
+        "ja": "too は「〜すぎる」で、問題があるという意味です。\"It's very nice\" は良い意味ですが、\"It's too nice\" は変です。",
+        "ja_en": "too means more than you want, so there is a problem. \"It's very nice\" is good; \"It's too nice\" is strange.",
+        "ms": "too = lebih daripada yang anda mahu, jadi ia satu masalah. \"It's very nice\" baik; \"It's too nice\" pelik."
+      }
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "en": "In a shoe shop at a mall.",
+      "ja": "モールの靴屋で。",
+      "ja_en": "At a shoe shop in a mall.",
+      "ms": "Di kedai kasut di pusat beli-belah."
+    },
+    "lines": [
+      {
+        "speaker": "Staff",
+        "text": "Hi! Can I help you?",
+        "gloss": {
+          "ja": "いらっしゃいませ！何かお探しですか？",
+          "ms": "Hai! Boleh saya bantu?"
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Yes, I'm looking for running shoes.",
+        "gloss": {
+          "ja": "はい、ランニングシューズを探しています。",
+          "ms": "Ya, saya sedang mencari kasut lari."
+        }
+      },
+      {
+        "speaker": "Staff",
+        "text": "What size are you?",
+        "gloss": {
+          "ja": "サイズはいくつですか？",
+          "ms": "Saiz berapa?"
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Size 42. Can I try these on?",
+        "gloss": {
+          "ja": "42です。これを試してもいいですか？",
+          "ms": "Saiz 42. Boleh saya cuba yang ini?"
+        }
+      },
+      {
+        "speaker": "Staff",
+        "text": "Sure. How are they?",
+        "gloss": {
+          "ja": "どうぞ。いかがですか？",
+          "ms": "Boleh. Macam mana?"
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "They are too small. Do you have them in 43?",
+        "gloss": {
+          "ja": "小さすぎます。43はありますか？",
+          "ms": "Terlalu kecil. Ada saiz 43?"
+        }
+      },
+      {
+        "speaker": "Staff",
+        "text": "Yes, but only in blue.",
+        "gloss": {
+          "ja": "はい、でも青だけです。",
+          "ms": "Ada, tetapi warna biru sahaja."
+        }
+      },
+      {
+        "speaker": "You",
+        "text": "Blue is fine. They're perfect. I'll take them!",
+        "gloss": {
+          "ja": "青でいいです。ぴったりです。これにします！",
+          "ms": "Biru pun boleh. Sesuai sangat. Saya ambil!"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "shop-1",
+      "type": "choose",
+      "prompt": "Can I help you? — No, thanks. I'm just ___.",
+      "options": [
+        {
+          "text": "looking",
+          "why": {
+            "en": "Right: I'm just looking = you do not need help now.",
+            "ja": "正解。I'm just looking は「見ているだけ」という意味です。",
+            "ja_en": "Correct. I'm just looking means you are only looking.",
+            "ms": "Betul: I'm just looking = anda tidak perlukan bantuan sekarang."
+          }
+        },
+        {
+          "text": "seeing",
+          "why": {
+            "en": "We say \"just looking\", not \"just seeing\".",
+            "ja": "\"just seeing\" ではなく \"just looking\" と言います。",
+            "ja_en": "We say \"just looking\", not \"just seeing\".",
+            "ms": "Kita sebut \"just looking\", bukan \"just seeing\"."
+          }
+        },
+        {
+          "text": "look",
+          "why": {
+            "en": "After \"I'm\", use -ing: I'm looking.",
+            "ja": "\"I'm\" のあとは -ing 形：I'm looking。",
+            "ja_en": "After \"I'm\" use the -ing form: I'm looking.",
+            "ms": "Selepas \"I'm\", gunakan -ing: I'm looking."
+          }
+        }
+      ],
+      "rule": {
+        "en": "I'm just looking, thanks: a polite way to say you do not need help yet.",
+        "ja": "I'm just looking, thanks は、まだ手伝いがいらないことを丁寧に伝える言い方です。",
+        "ja_en": "I'm just looking, thanks is a polite way to say you do not need help yet.",
+        "ms": "I'm just looking, thanks: cara sopan untuk berkata anda belum perlukan bantuan."
+      }
+    },
+    {
+      "id": "shop-2",
+      "type": "choose",
+      "prompt": "Do you have this ___ a bigger size?",
+      "options": [
+        {
+          "text": "in",
+          "why": {
+            "en": "Right: in + size or colour.",
+            "ja": "正解。サイズや色には in。",
+            "ja_en": "Correct. in for size or colour.",
+            "ms": "Betul: in + saiz atau warna."
+          }
+        },
+        {
+          "text": "with",
+          "why": {
+            "en": "We say \"in a bigger size\", not \"with\".",
+            "ja": "\"with\" ではなく \"in a bigger size\" と言います。",
+            "ja_en": "We say \"in a bigger size\", not \"with\".",
+            "ms": "Kita sebut \"in a bigger size\", bukan \"with\"."
+          }
+        },
+        {
+          "text": "at",
+          "why": {
+            "en": "\"at\" is not used with sizes or colours.",
+            "ja": "サイズや色に \"at\" は使いません。",
+            "ja_en": "\"at\" is not used with sizes or colours.",
+            "ms": "\"at\" tidak digunakan dengan saiz atau warna."
+          }
+        }
+      ],
+      "rule": {
+        "en": "in a size, in a colour: in size M, in red.",
+        "ja": "サイズや色は in：in size M、in red。",
+        "ja_en": "Sizes and colours take in: in size M, in red.",
+        "ms": "in saiz, in warna: in size M, in red."
+      }
+    },
+    {
+      "id": "shop-3",
+      "type": "choose",
+      "prompt": "This shirt is ___ big. I need a smaller one.",
+      "options": [
+        {
+          "text": "too",
+          "why": {
+            "en": "Right: too big = bigger than you want, a problem.",
+            "ja": "正解。too big は「大きすぎる」で、問題があるという意味です。",
+            "ja_en": "Correct. too big means bigger than you want; a problem.",
+            "ms": "Betul: too big = lebih besar daripada yang anda mahu, satu masalah."
+          }
+        },
+        {
+          "text": "very",
+          "why": {
+            "en": "\"very big\" is only a fact. \"too big\" says it is a problem.",
+            "ja": "\"very big\" は事実だけです。\"too big\" は問題があることを表します。",
+            "ja_en": "\"very big\" is only a fact. \"too big\" shows there is a problem.",
+            "ms": "\"very big\" hanya fakta. \"too big\" menunjukkan ia satu masalah."
+          }
+        },
+        {
+          "text": "so",
+          "why": {
+            "en": "\"so big\" is possible but does not say it is a problem. Use \"too\".",
+            "ja": "\"so big\" も言えますが、問題があるという意味にはなりません。\"too\" を使います。",
+            "ja_en": "\"so big\" is possible but does not mean a problem. Use \"too\".",
+            "ms": "\"so big\" boleh, tetapi tidak menunjukkan masalah. Gunakan \"too\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "too + adjective = more than you want: too big, too small, too expensive.",
+        "ja": "too + 形容詞は「〜すぎる」：too big、too small、too expensive。",
+        "ja_en": "too + adjective means more than you want: too big, too small, too expensive.",
+        "ms": "too + kata adjektif = lebih daripada yang anda mahu: too big, too small, too expensive."
+      }
+    },
+    {
+      "id": "shop-4",
+      "type": "choose",
+      "prompt": "They're perfect. I'll ___ them.",
+      "options": [
+        {
+          "text": "take",
+          "why": {
+            "en": "Right: I'll take it/them = I will buy it.",
+            "ja": "正解。I'll take it/them は「これを買います」という意味です。",
+            "ja_en": "Correct. I'll take it/them means I will buy it.",
+            "ms": "Betul: I'll take it/them = saya akan membelinya."
+          }
+        },
+        {
+          "text": "get on",
+          "why": {
+            "en": "\"get on\" is for a bus or a train.",
+            "ja": "\"get on\" はバスや電車に乗ることです。",
+            "ja_en": "\"get on\" is for getting on a bus or train.",
+            "ms": "\"get on\" untuk bas atau kereta api."
+          }
+        },
+        {
+          "text": "try",
+          "why": {
+            "en": "\"try on\" is before you buy. To buy, say \"I'll take them.\"",
+            "ja": "\"try on\" は買う前の試着です。買うときは \"I'll take them.\" と言います。",
+            "ja_en": "\"try on\" is trying before buying. To buy, say \"I'll take them.\"",
+            "ms": "\"try on\" sebelum membeli. Untuk membeli, sebut \"I'll take them.\""
+          }
+        }
+      ],
+      "rule": {
+        "en": "In a shop, \"I'll take it\" means you will buy it. Shoes and trousers are plural: \"I'll take them.\"",
+        "ja": "お店で \"I'll take it\" は「買います」という意味です。靴やズボンは複数形なので \"I'll take them.\"",
+        "ja_en": "In a shop \"I'll take it\" means you will buy it. Shoes and trousers are plural: \"I'll take them.\"",
+        "ms": "Di kedai, \"I'll take it\" bermaksud anda akan membelinya. Kasut dan seluar ialah jamak: \"I'll take them.\""
+      }
+    },
+    {
+      "id": "shop-5",
+      "type": "build",
+      "target": "Can I try it on?",
+      "rule": {
+        "en": "try on = wear before you buy. \"it\" goes between: try it on.",
+        "ja": "try on は「試着する」。\"it\" は間に入ります：try it on。",
+        "ja_en": "try on means to wear before buying. \"it\" goes in the middle: try it on.",
+        "ms": "try on = cuba pakai sebelum membeli. \"it\" diletakkan di tengah: try it on."
+      }
+    },
+    {
+      "id": "shop-6",
+      "type": "build",
+      "target": "Do you have it in black?",
+      "rule": {
+        "en": "Do you have it + in + colour?",
+        "ja": "Do you have it + in + 色？",
+        "ja_en": "Do you have it + in + colour?",
+        "ms": "Do you have it + in + warna?"
+      },
+      "distractors": [
+        "with"
+      ]
+    },
+    {
+      "id": "shop-7",
+      "type": "listen",
+      "options": [
+        {
+          "text": "It's too small.",
+          "why": {
+            "en": "too small: you need a bigger one.",
+            "ja": "too small：もっと大きいものが必要です。",
+            "ja_en": "too small: you need a bigger one.",
+            "ms": "too small: anda perlukan yang lebih besar."
+          }
+        },
+        {
+          "text": "It's too big.",
+          "why": {
+            "en": "too big: you need a smaller one.",
+            "ja": "too big：もっと小さいものが必要です。",
+            "ja_en": "too big: you need a smaller one.",
+            "ms": "too big: anda perlukan yang lebih kecil."
+          }
+        },
+        {
+          "text": "It's too long.",
+          "why": {
+            "en": "too long: for trousers or a dress.",
+            "ja": "too long：ズボンやワンピースに。",
+            "ja_en": "too long: for trousers or a dress.",
+            "ms": "too long: untuk seluar atau gaun."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Listen for the last word: small, big or long.",
+        "ja": "最後の単語を聞きましょう：small、big、long。",
+        "ja_en": "Listen for the last word: small, big, long.",
+        "ms": "Dengar perkataan terakhir: small, big atau long."
+      }
+    },
+    {
+      "id": "shop-8",
+      "type": "say",
+      "text": "Excuse me, I'm looking for a light jacket. Do you have it in grey?",
+      "focus": [
+        "looking",
+        "light",
+        "grey"
+      ],
+      "rule": {
+        "en": "light starts with L (tongue up behind your teeth); grey has an R (tongue does not touch).",
+        "ja": "light は L（舌を上の歯の裏に）、grey は R（舌はどこにもつけない）です。",
+        "ja_en": "light begins with L (tongue behind the top teeth); grey has R (the tongue touches nothing).",
+        "ms": "light bermula dengan L (lidah di belakang gigi atas); grey ada R (lidah tidak menyentuh)."
+      }
+    }
+  ],
+  "talk": {
+    "task": {
+      "en": "In a clothes shop: say what you are looking for, ask to try it on, ask for another size, then say you will take it.",
+      "ja": "洋服店で：探しているものを言い、試着を頼み、別のサイズを頼んで、買うと伝えましょう。",
+      "ja_en": "In a clothes shop: say what you are looking for, ask to try it on, ask for another size, and say you will buy it.",
+      "ms": "Di kedai pakaian: sebut apa yang anda cari, minta untuk mencubanya, minta saiz lain, kemudian beritahu anda akan mengambilnya."
+    },
+    "phrases": [
+      "I'm looking for …",
+      "Can I try it on?",
+      "Do you have this in …?",
+      "I'll take it."
+    ],
+    "models": [
+      "Hi, I'm looking for a white shirt. Can I try it on? … It's too small. Do you have it in a bigger size? … It's perfect. I'll take it.",
+      "Excuse me, do you have this jacket in black? Can I try it on? … It's a bit long. Do you have a smaller size? … Great, I'll take it. Can I pay by card?"
+    ]
+  },
+  "next": [
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "shoe_size"
+    },
+    {
+      "kind": "episode",
+      "pack": "daily-life",
+      "episode": "return_item"
+    },
+    {
+      "kind": "focus",
+      "pack": "countables",
+      "topic": "plural"
+    }
+  ]
+}

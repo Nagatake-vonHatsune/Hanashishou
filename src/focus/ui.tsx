@@ -53,6 +53,18 @@ export function useFocusView() {
   };
 }
 
+/** Phone or class view (Focus home, the English primer). */
+export function ViewToggle() {
+  const { view } = useFocusView();
+  const set = (v: 'personal' | 'class') => update('settings', (s) => ({ ...s, focusView: v }));
+  return (
+    <div class="chips" role="group" aria-label={t('focus.view')}>
+      <button type="button" class={`chip${view === 'personal' ? ' on' : ''}`} aria-pressed={view === 'personal'} onClick={() => set('personal')} data-testid="focus-view-personal">📱 {t('focus.view.personal')}</button>
+      <button type="button" class={`chip${view === 'class' ? ' on' : ''}`} aria-pressed={view === 'class'} onClick={() => set('class')} data-testid="focus-view-class">📺 {t('focus.view.class')}</button>
+    </div>
+  );
+}
+
 export const toggleSupport = () => update('settings', (s) => ({ ...s, focusHideSupport: !s.focusHideSupport }));
 
 export function FocusHeader({ title, back }: { title: string; back: string }) {

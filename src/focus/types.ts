@@ -130,6 +130,11 @@ export interface SayItem extends ItemBase {
 }
 
 export type GrammarItem = ChooseItem | FixItem | BuildItem | ListenItem | SayItem;
+/** A grammar item without the pack's labels (band, topic, work context): the task itself, as the English primer uses it
+ *  (src/primer). Every GrammarItem is a TaskItem. */
+type DistOmit<T, K extends PropertyKey> = T extends unknown ? Omit<T, K> : never;
+export type TaskItem = DistOmit<GrammarItem, 'band' | 'topic' | 'context'>;
+export type TaskOf<K extends GrammarItem['type']> = Extract<TaskItem, { type: K }>;
 /** Item types whose options are tapped (choose, fix, listen). */
 export const hasOptions = (it: GrammarItem): it is ChooseItem | FixItem | ListenItem => it.type === 'choose' || it.type === 'fix' || it.type === 'listen';
 /** Self-ratings after a say-it item and their scores (Again goes to Redo my mistakes). */
