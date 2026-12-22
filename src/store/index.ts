@@ -8,6 +8,7 @@ import type { Note, NotepadMode } from '../notepad';
 import type { Band, CheckSkill, TargetLang } from '../content/types';
 import type { LevelIndex } from '../levelcheck';
 import type { SrsState } from '../vocab/scheduler';
+import { migrateIds, RENAMED_EPISODES } from '../content/renamed';
 
 export type SupportLang = 'en' | 'ja' | 'ms';
 export const SUPPORT_LANGS: SupportLang[] = ['en', 'ja', 'ms'];
@@ -240,9 +241,29 @@ export async function loadProfile(): Promise<Profile> {
     base.levels = { ...base.levels, en: legacy as LevelState };
     await set('levels', base.levels, db);
   }
+  await renameOldIds(base);
   profile = withDerived(base);
   emit();
   return profile;
+}
+
+/** Episodes and games renamed on 22 Dec 2026 (src/content/renamed.ts): saved progress moves to the new IDs. A saved
+ *  scene in a renamed episode is dropped, since its ink state uses the old variable names; the scene starts again. */
+export function renameOldIdsIn(p: Profile): (typeof SECTIONS)[number][] {
+  const changed: (typeof SECTIONS)[number][] = [];
+  const scenes = migrateIds(p.scenes, true);
+  if (scenes !== p.scenes) { p.scenes = scenes; changed.push('scenes'); }
+  for (const s of ['history', 'phrases', 'mistakes'] as const) {
+    const next = migrateIds(p[s]);
+    if (next !== p[s]) { (p as unknown as Record<string, unknown>)[s] = next; changed.push(s); }
+  }
+  if (p.save && RENAMED_EPISODES[p.save.episodeId]) { p.save = null; changed.push('save'); }
+  return changed;
+}
+
+async function renameOldIds(p: Profile): Promise<void> {
+  const changed = renameOldIdsIn(p);
+  if (db && changed.length) await Promise.all(changed.map((s) => set(s, (p as unknown as Record<string, unknown>)[s], db)));
 }
 
 export const getProfile = () => profile;
@@ -302,6 +323,7 @@ export async function importBackup(b: Backup): Promise<void> {
   if (!merged.mistakes) merged.mistakes = [];
   if (!merged.focus) merged.focus = { units: {}, drafts: {} };
   if (!merged.exam) merged.exam = { runs: [], seen: {} };
+  renameOldIdsIn(merged);
   if (db) {
     await clear(db);
     await Promise.all(SECTIONS.map((s) => set(s, (merged as unknown as Record<string, unknown>)[s], db)));

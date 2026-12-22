@@ -44,7 +44,7 @@ You said yes to what you could do, gave the condition, and stayed warm. #pattern
 -> DONE
 
 === wi2_the_table ===
-Saturday night. The hall is full of flowers. You're seated next to a guest you don't know. The band is playing a Miku song, and half the room is singing along.
+Saturday night. The hall is full of flowers. You're seated next to a guest you don't know. The band is playing a famous pop song, and half the room is singing along.
 -> dinner_check
 
 = dinner_check

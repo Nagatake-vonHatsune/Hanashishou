@@ -105,20 +105,20 @@
     "check": { "q": "Apakah perkara pertama dalam agenda?", "options": ["Tarikh pelancaran aplikasi", "Perkembangan ujian", "Makan tengah hari pasukan"] },
     "alts": [{ "q": "Bila mesyuarat itu?", "options": ["Hari Isnin", "Hari Rabu", "Hari Jumaat"] }, { "q": "Apakah perkara kedua dalam agenda?", "options": ["Ujian", "Tarikh pelancaran aplikasi", "Makan tengah hari pasukan"] }]
   },
-  "azula_coffee": {
+  "chair_coffee": {
     "kind": "scene",
-    "easy": "Kebanyakan orang hanya nampak pengerusi, Puan Azula, dalam majlis besar. Hari ini anda di pantri pejabat. Anda mahu minum kopi.",
-    "text": "Kebanyakan kakitangan hanya pernah melihat pengerusi, Puan Azula, dalam majlis besar syarikat. Petang ini anda perlukan kopi, jadi anda berjalan ke pantri pejabat.",
-    "check": { "q": "Di mana kebanyakan kakitangan biasanya melihat Puan Azula?", "options": ["Dalam majlis besar syarikat", "Di pantri", "Dalam mesyuarat pasukan"] },
-    "alts": [{ "q": "Ke mana anda pergi?", "options": ["Ke pantri pejabat", "Ke dewan utama", "Ke kedai kopi di luar"] }, { "q": "Siapa Puan Azula?", "options": ["Pengerusi syarikat", "Pengurus anda", "Rakan sekerja baharu"] }]
+    "easy": "Kebanyakan orang hanya nampak pengerusi syarikat dalam majlis besar. Hari ini anda di pantri pejabat. Anda mahu minum kopi.",
+    "text": "Kebanyakan kakitangan hanya pernah melihat pengerusi syarikat dalam majlis besar syarikat. Petang ini anda perlukan kopi, jadi anda berjalan ke pantri pejabat.",
+    "check": { "q": "Di mana kebanyakan kakitangan biasanya melihat pengerusi?", "options": ["Dalam majlis besar syarikat", "Di pantri", "Dalam mesyuarat pasukan"] },
+    "alts": [{ "q": "Ke mana anda pergi?", "options": ["Ke pantri pejabat", "Ke dewan utama", "Ke kedai kopi di luar"] }, { "q": "Apa jawatan dia?", "options": ["Pengerusi syarikat", "Pengurus anda", "Rakan sekerja baharu"] }]
   },
-  "azula_town_hall": {
+  "town_hall": {
     "kind": "announcement",
     "from": "Pejabat Pengerusi",
     "title": "Majlis town hall tahunan",
-    "easy": "Majlis town hall tahunan diadakan minggu ini di dewan utama. Puan Azula akan berucap. Anda boleh bertanya soalan pada akhirnya.",
-    "text": "Majlis town hall tahunan syarikat akan diadakan minggu ini di dewan utama. Pengerusi, Puan Azula, akan berkongsi rancangan syarikat untuk tahun depan. Ada masa untuk soalan pada akhir majlis.",
+    "easy": "Majlis town hall tahunan diadakan minggu ini di dewan utama. Pengerusi akan berucap. Anda boleh bertanya soalan pada akhirnya.",
+    "text": "Majlis town hall tahunan syarikat akan diadakan minggu ini di dewan utama. Pengerusi syarikat akan berkongsi rancangan syarikat untuk tahun depan. Ada masa untuk soalan pada akhir majlis.",
     "check": { "q": "Bila kakitangan boleh bertanya soalan?", "options": ["Pada akhir majlis", "Sebelum ucapan", "Melalui e-mel sahaja"] },
-    "alts": [{ "q": "Di mana majlis itu diadakan?", "options": ["Di dewan utama", "Di bilik mesyuarat kecil", "Di sebuah hotel"] }, { "q": "Siapa yang akan berucap?", "options": ["Puan Azula", "Encik Lim", "Ketua Sumber Manusia"] }]
+    "alts": [{ "q": "Di mana majlis itu diadakan?", "options": ["Di dewan utama", "Di bilik mesyuarat kecil", "Di sebuah hotel"] }, { "q": "Siapa yang akan berucap?", "options": ["Pengerusi syarikat", "Encik Lim", "Ketua Sumber Manusia"] }]
   }
 }

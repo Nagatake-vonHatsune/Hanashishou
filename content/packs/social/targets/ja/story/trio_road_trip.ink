@@ -36,7 +36,7 @@ VAR rel_family = 0
 ~ rel_family += 1
 高橋部長：2回。まあいいわ。
 彩花：大仏は1回に数えるからね！
-ミウ：やった！道中ずっとミクのベスト盤ね！🎶
+ミウ：やった！道中ずっと私のカラオケ曲ね！🎶
 それぞれの希望をまとめて、一つの案を出し、みんなが賛成か確認しました。 #pattern: negotiation #framework: summarise_propose_check
 -> DONE
 

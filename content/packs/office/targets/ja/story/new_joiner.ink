@@ -14,7 +14,7 @@ VAR rel_farah = 0
 * [どうも。 #tone: blunt #lvl: 1]
   小川：…どうも。 #explain: one_word_answers
 -
-小川：ありがとうございます。入社式でアズーラ会長のお話があったんですけど…すごく迫力がありました。 #explain: welcome_new_joiner
+小川：ありがとうございます。入社式で会長のお話があったんですけど…すごく迫力がありました。 #explain: welcome_new_joiner
 -> chat_loop
 
 = chat_loop
