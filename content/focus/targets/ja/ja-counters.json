@@ -1,0 +1,1964 @@
+{
+  "id": "ja-counters",
+  "kind": "grammar",
+  "icon": "🔢",
+  "order": 8,
+  "group": "trouble",
+  "title": {
+    "en": "Counting things, people and time",
+    "ja": "数え方：もの・人・時間",
+    "ms": "Mengira benda, orang dan masa"
+  },
+  "summary": {
+    "en": "枚, 本, 台, 人 and friends, with their sound changes, days and hours. Malay has orang, ekor and buah too, but the groups and the word order differ.",
+    "ja": "枚・本・台・人など、音の変化、日にちと時間。マレー語にも orang・ekor・buah がありますが、分け方と語順がちがいます。",
+    "ms": "枚, 本, 台, 人 dan lain-lain, dengan perubahan bunyi, hari dan jam. Bahasa Melayu juga ada orang, ekor dan buah, tetapi kumpulan dan susunannya berbeza."
+  },
+  "topics": {
+    "things": {
+      "en": "Which counter? 枚・本・台・冊・個",
+      "ja": "どの助数詞？ 枚・本・台・冊・個",
+      "ms": "Penjodoh yang mana? 枚・本・台・冊・個"
+    },
+    "people_days": {
+      "en": "People, days and dates",
+      "ja": "人・日にち・日付",
+      "ms": "Orang, hari dan tarikh"
+    },
+    "time_money": {
+      "en": "Length of time, times and money",
+      "ja": "時間の長さ・回数・お金",
+      "ms": "Tempoh, kekerapan dan wang"
+    },
+    "order": {
+      "en": "Where the number goes, and \"about\", \"only\", \"each\"",
+      "ja": "数の位置と「ぐらい・だけ・ずつ」",
+      "ms": "Kedudukan nombor, serta \"kira-kira\", \"sahaja\", \"setiap\""
+    }
+  },
+  "items": [
+    {
+      "id": "ja-cnt-01",
+      "type": "choose",
+      "band": 2,
+      "topic": "things",
+      "context": "At the printer",
+      "prompt": "この資料を三___コピーしてください。",
+      "options": [
+        {
+          "text": "枚",
+          "meaning": {
+            "en": "枚 = sheets; flat, thin things",
+            "ms": "枚 = helai, keping; benda nipis"
+          },
+          "why": {
+            "en": "Paper, tickets, shirts and plates take 枚.",
+            "ms": "Kertas, tiket, baju dan pinggan menggunakan 枚."
+          }
+        },
+        {
+          "text": "本",
+          "meaning": {
+            "en": "本 = long, thin things: pens, bottles, umbrellas",
+            "ms": "本 = batang; benda panjang: pen, botol, payung"
+          },
+          "why": {
+            "en": "本 also means \"book\", but it does not count sheets or books.",
+            "ms": "本 juga bermaksud \"buku\", tetapi ia tidak mengira kertas atau buku."
+          }
+        },
+        {
+          "text": "台",
+          "meaning": {
+            "en": "台 = machines and vehicles",
+            "ms": "台 = buah; mesin dan kenderaan"
+          },
+          "why": {
+            "en": "The printer is 一台, the paper is 三枚.",
+            "ms": "Pencetak ialah 一台, kertas 三枚."
+          }
+        }
+      ],
+      "rule": {
+        "en": "枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine.",
+        "ms": "枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan."
+      }
+    },
+    {
+      "id": "ja-cnt-02",
+      "type": "choose",
+      "band": 2,
+      "topic": "things",
+      "context": "Ordering for a meeting",
+      "prompt": "ペットボトルのお茶を十___お願いします。",
+      "options": [
+        {
+          "text": "本",
+          "meaning": {
+            "en": "本 = bottles and other long things; here じゅっぽん",
+            "ms": "本 = botol dan benda panjang; di sini じゅっぽん"
+          },
+          "why": {
+            "en": "Bottles, pens, umbrellas and trains take 本.",
+            "ms": "Botol, pen, payung dan kereta api menggunakan 本."
+          }
+        },
+        {
+          "text": "杯",
+          "meaning": {
+            "en": "杯 = cups and glasses of a drink",
+            "ms": "杯 = cawan atau gelas minuman"
+          },
+          "why": {
+            "en": "杯 counts what is poured in a cup. These are closed bottles.",
+            "ms": "杯 mengira minuman dalam cawan. Ini botol bertutup."
+          }
+        },
+        {
+          "text": "冊",
+          "meaning": {
+            "en": "冊 = books and notebooks",
+            "ms": "冊 = buku dan buku nota"
+          },
+          "why": {
+            "en": "冊 is only for bound books.",
+            "ms": "冊 hanya untuk buku berjilid."
+          }
+        }
+      ],
+      "rule": {
+        "en": "枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine.",
+        "ms": "枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan."
+      }
+    },
+    {
+      "id": "ja-cnt-03",
+      "type": "choose",
+      "band": 2,
+      "topic": "things",
+      "context": "Telling a client about your office",
+      "prompt": "会社にはバンが二___あります。",
+      "options": [
+        {
+          "text": "台",
+          "meaning": {
+            "en": "台 = cars, machines, computers",
+            "ms": "台 = buah; kereta, mesin, komputer"
+          },
+          "why": {
+            "en": "Malay \"buah\" is wide. Japanese uses 台 for vehicles and machines.",
+            "ms": "\"Buah\" luas penggunaannya. Bahasa Jepun guna 台 untuk kenderaan dan mesin."
+          }
+        },
+        {
+          "text": "個",
+          "meaning": {
+            "en": "個 = small lumps: boxes, sweets, parts",
+            "ms": "個 = biji, buah; benda kecil: kotak, gula-gula, alat ganti"
+          },
+          "why": {
+            "en": "Malay \"buah\" can tempt you to use 個 for everything.",
+            "ms": "\"Buah\" menyebabkan anda mahu guna 個 untuk semua benda."
+          }
+        },
+        {
+          "text": "匹",
+          "meaning": {
+            "en": "匹 = small animals: cats, dogs, fish",
+            "ms": "匹 = ekor; haiwan kecil: kucing, anjing, ikan"
+          },
+          "why": {
+            "en": "匹 is for animals, not cars.",
+            "ms": "匹 untuk haiwan, bukan kereta."
+          }
+        }
+      ],
+      "rule": {
+        "en": "枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine.",
+        "ms": "枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan."
+      }
+    },
+    {
+      "id": "ja-cnt-04",
+      "type": "fix",
+      "band": 2,
+      "topic": "things",
+      "context": "Talking about a visit to the bookshop",
+      "sentence": "日本語の 本を 二 [本] 買いました。",
+      "options": [
+        {
+          "text": "冊",
+          "meaning": {
+            "en": "冊 = books, notebooks, magazines",
+            "ms": "冊 = naskhah; buku, buku nota, majalah"
+          },
+          "why": {
+            "en": "Books are counted with 冊: 二冊.",
+            "ms": "Buku dikira dengan 冊: 二冊."
+          }
+        },
+        {
+          "text": "枚",
+          "meaning": {
+            "en": "枚 = flat, thin things",
+            "ms": "枚 = benda nipis"
+          },
+          "why": {
+            "en": "A page is 一枚, a book is 一冊.",
+            "ms": "Sehelai kertas 一枚, sebuah buku 一冊."
+          }
+        },
+        {
+          "text": "部屋",
+          "meaning": {
+            "en": "部屋 = rooms",
+            "ms": "部屋 = bilik"
+          },
+          "why": {
+            "en": "二部屋 is two rooms.",
+            "ms": "二部屋 ialah dua bilik."
+          }
+        }
+      ],
+      "corrected": "日本語の 本を 二 冊 買いました。",
+      "rule": {
+        "en": "枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine.",
+        "ms": "枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan."
+      }
+    },
+    {
+      "id": "ja-cnt-05",
+      "type": "choose",
+      "band": 2,
+      "topic": "things",
+      "context": "Ordering at a café with guests",
+      "prompt": "ホットコーヒーを三___ください。",
+      "options": [
+        {
+          "text": "つ",
+          "meaning": {
+            "en": "つ = the general counter; 三つ (みっつ)",
+            "ms": "つ = penjodoh umum; 三つ (みっつ)"
+          },
+          "why": {
+            "en": "When ordering, 一つ, 二つ, 三つ is the easy, natural way.",
+            "ms": "Semasa memesan, 一つ, 二つ, 三つ ialah cara mudah dan semula jadi."
+          }
+        },
+        {
+          "text": "本",
+          "meaning": {
+            "en": "本 = long things such as bottles",
+            "ms": "本 = benda panjang seperti botol"
+          },
+          "why": {
+            "en": "Hot coffee comes in a cup, not a bottle.",
+            "ms": "Kopi panas dalam cawan, bukan botol."
+          }
+        },
+        {
+          "text": "枚",
+          "meaning": {
+            "en": "枚 = flat things such as paper",
+            "ms": "枚 = benda nipis seperti kertas"
+          },
+          "why": {
+            "en": "三枚 would be three sheets.",
+            "ms": "三枚 ialah tiga helai."
+          }
+        }
+      ],
+      "rule": {
+        "en": "枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine.",
+        "ms": "枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan."
+      }
+    },
+    {
+      "id": "ja-cnt-06",
+      "type": "build",
+      "band": 2,
+      "topic": "things",
+      "context": "Asking for supplies",
+      "target": "青い ペンを 二本 買って きて ください。",
+      "distractors": [
+        "二枚"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine.",
+        "ms": "枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan."
+      }
+    },
+    {
+      "id": "ja-cnt-07",
+      "type": "choose",
+      "band": 2,
+      "topic": "people_days",
+      "context": "Booking a table by phone",
+      "prompt": "A：何名様ですか。\nB：___です。",
+      "options": [
+        {
+          "text": "四人",
+          "meaning": {
+            "en": "四人 = four people; read よにん",
+            "ms": "四人 = empat orang; dibaca よにん"
+          },
+          "why": {
+            "en": "People take 人: 四人 is よにん, never よんにん.",
+            "ms": "Orang menggunakan 人: 四人 ialah よにん, bukan よんにん."
+          }
+        },
+        {
+          "text": "四つ",
+          "meaning": {
+            "en": "四つ = four things; read よっつ",
+            "ms": "四つ = empat benda; dibaca よっつ"
+          },
+          "why": {
+            "en": "つ counts things, never people.",
+            "ms": "つ mengira benda, bukan orang."
+          }
+        },
+        {
+          "text": "四名様",
+          "meaning": {
+            "en": "四名様 = four guests; what the restaurant says",
+            "ms": "四名様 = empat tetamu; yang disebut oleh restoran"
+          },
+          "why": {
+            "en": "Do not use 様 for your own group.",
+            "ms": "Jangan guna 様 untuk kumpulan sendiri."
+          }
+        }
+      ],
+      "rule": {
+        "en": "People: 一人 (ひとり), 二人 (ふたり), then 三人 (さんにん), 四人 (よにん). Polite for guests: 名様.",
+        "ms": "Orang: 一人 (ひとり), 二人 (ふたり), kemudian 三人 (さんにん), 四人 (よにん). Sopan untuk tetamu: 名様."
+      }
+    },
+    {
+      "id": "ja-cnt-08",
+      "type": "choose",
+      "band": 2,
+      "topic": "people_days",
+      "context": "Talking about your family",
+      "prompt": "子どもが二___います。",
+      "options": [
+        {
+          "text": "人",
+          "meaning": {
+            "en": "人 = people; 二人 is read ふたり",
+            "ms": "人 = orang; 二人 dibaca ふたり"
+          },
+          "why": {
+            "en": "Children are people: 二人 (ふたり).",
+            "ms": "Anak ialah orang: 二人 (ふたり)."
+          }
+        },
+        {
+          "text": "匹",
+          "meaning": {
+            "en": "匹 = small animals",
+            "ms": "匹 = ekor; haiwan kecil"
+          },
+          "why": {
+            "en": "匹 is only for animals.",
+            "ms": "匹 hanya untuk haiwan."
+          }
+        },
+        {
+          "text": "つ",
+          "meaning": {
+            "en": "つ = things; with children 二つ is their age",
+            "ms": "つ = benda; bagi anak, 二つ ialah umurnya"
+          },
+          "why": {
+            "en": "子どもは二つです means the child is two years old.",
+            "ms": "子どもは二つです bermaksud anak itu berumur dua tahun."
+          }
+        }
+      ],
+      "rule": {
+        "en": "People: 一人 (ひとり), 二人 (ふたり), then 三人 (さんにん), 四人 (よにん). Polite for guests: 名様.",
+        "ms": "Orang: 一人 (ひとり), 二人 (ふたり), kemudian 三人 (さんにん), 四人 (よにん). Sopan untuk tetamu: 名様."
+      }
+    },
+    {
+      "id": "ja-cnt-09",
+      "type": "choose",
+      "band": 2,
+      "topic": "people_days",
+      "context": "Saying when the holiday starts",
+      "prompt": "休みは来月の___からです。",
+      "options": [
+        {
+          "text": "三日",
+          "meaning": {
+            "en": "三日 = the third; also three days; read みっか",
+            "ms": "三日 = tiga hari bulan; juga tiga hari; dibaca みっか"
+          },
+          "why": {
+            "en": "The date 3 is 三日 (みっか).",
+            "ms": "Tarikh 3 ialah 三日 (みっか)."
+          }
+        },
+        {
+          "text": "三つ",
+          "meaning": {
+            "en": "三つ = three things",
+            "ms": "三つ = tiga benda"
+          },
+          "why": {
+            "en": "つ never counts days.",
+            "ms": "つ tidak mengira hari."
+          }
+        },
+        {
+          "text": "三日間",
+          "meaning": {
+            "en": "三日間 = for three days; a length",
+            "ms": "三日間 = selama tiga hari; tempoh"
+          },
+          "why": {
+            "en": "から needs a starting date, not a length.",
+            "ms": "から memerlukan tarikh mula, bukan tempoh."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Days 1 to 10 have their own words: 一日 (ついたち), 二日 (ふつか), 三日 (みっか) ... 十日 (とおか), and also 二十日 (はつか).",
+        "ms": "Hari 1 hingga 10 ada perkataan sendiri: 一日 (ついたち), 二日 (ふつか), 三日 (みっか) ... 十日 (とおか), dan juga 二十日 (はつか)."
+      }
+    },
+    {
+      "id": "ja-cnt-10",
+      "type": "fix",
+      "band": 2,
+      "topic": "people_days",
+      "context": "Telling a colleague about a trip",
+      "sentence": "京都に [二つ] 泊まります。",
+      "options": [
+        {
+          "text": "二泊",
+          "meaning": {
+            "en": "二泊 = two nights; read にはく",
+            "ms": "二泊 = dua malam; dibaca にはく"
+          },
+          "why": {
+            "en": "Nights away are counted with 泊.",
+            "ms": "Malam menginap dikira dengan 泊."
+          }
+        },
+        {
+          "text": "二本",
+          "meaning": {
+            "en": "二本 = two long things",
+            "ms": "二本 = dua batang"
+          },
+          "why": {
+            "en": "本 is for bottles and pens.",
+            "ms": "本 untuk botol dan pen."
+          }
+        },
+        {
+          "text": "二日に",
+          "meaning": {
+            "en": "二日に = on the second; a date",
+            "ms": "二日に = pada dua hari bulan; tarikh"
+          },
+          "why": {
+            "en": "That is one date, not how long you stay.",
+            "ms": "Itu tarikh, bukan tempoh menginap."
+          }
+        }
+      ],
+      "corrected": "京都に 二泊 泊まります。",
+      "rule": {
+        "en": "Trips: 二泊三日 = \"3 hari 2 malam\". Japanese says the nights first.",
+        "ms": "Perjalanan: 二泊三日 = \"3 hari 2 malam\". Bahasa Jepun menyebut malam dahulu."
+      }
+    },
+    {
+      "id": "ja-cnt-11",
+      "type": "build",
+      "band": 2,
+      "topic": "people_days",
+      "context": "Talking about the team",
+      "target": "今 この 部屋には 社員が 三人 います。",
+      "distractors": [
+        "三つ"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "People and animals are います, things are あります. The number comes just before the verb.",
+        "ms": "Orang dan haiwan います, benda あります. Nombor betul-betul sebelum kata kerja."
+      }
+    },
+    {
+      "id": "ja-cnt-12",
+      "type": "choose",
+      "band": 2,
+      "topic": "time_money",
+      "context": "Telling a visitor about the trip",
+      "prompt": "空港からホテルまで一___かかります。",
+      "options": [
+        {
+          "text": "時間",
+          "meaning": {
+            "en": "時間 = hours; a length of time",
+            "ms": "時間 = jam; tempoh"
+          },
+          "why": {
+            "en": "How long: 一時間.",
+            "ms": "Berapa lama: 一時間."
+          }
+        },
+        {
+          "text": "時",
+          "meaning": {
+            "en": "時 = o'clock; a point in time",
+            "ms": "時 = pukul; titik masa"
+          },
+          "why": {
+            "en": "一時 is \"one o'clock\".",
+            "ms": "一時 ialah \"pukul satu\"."
+          }
+        },
+        {
+          "text": "時半",
+          "meaning": {
+            "en": "時半 = half past",
+            "ms": "時半 = pukul ... setengah"
+          },
+          "why": {
+            "en": "一時半 is half past one. For a length: 一時間半.",
+            "ms": "一時半 ialah pukul satu setengah. Untuk tempoh: 一時間半."
+          }
+        }
+      ],
+      "rule": {
+        "en": "A point: 三時, 三月. A length: 三時間, 三か月. Malay \"jam tiga\" and \"tiga jam\" differ by order. Japanese adds 間 or か.",
+        "ms": "Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. \"Jam tiga\" dan \"tiga jam\" berbeza susunan. Bahasa Jepun menambah 間 atau か."
+      }
+    },
+    {
+      "id": "ja-cnt-13",
+      "type": "choose",
+      "band": 2,
+      "topic": "time_money",
+      "context": "Saying how long you have studied",
+      "prompt": "日本語を___勉強しています。",
+      "options": [
+        {
+          "text": "六か月",
+          "meaning": {
+            "en": "六か月 = six months; a length",
+            "ms": "六か月 = enam bulan; tempoh"
+          },
+          "why": {
+            "en": "Months as a length take か月: 六か月 (ろっかげつ).",
+            "ms": "Bulan sebagai tempoh menggunakan か月: 六か月 (ろっかげつ)."
+          }
+        },
+        {
+          "text": "六月",
+          "meaning": {
+            "en": "六月 = June; read ろくがつ",
+            "ms": "六月 = Jun; dibaca ろくがつ"
+          },
+          "why": {
+            "en": "六月 is the name of a month.",
+            "ms": "六月 ialah nama bulan."
+          }
+        },
+        {
+          "text": "六つ月",
+          "meaning": {
+            "en": "六つ月 = not a form",
+            "ms": "六つ月 = bukan bentuk yang wujud"
+          },
+          "why": {
+            "en": "つ never joins 月 like this.",
+            "ms": "つ tidak bergabung dengan 月 begini."
+          }
+        }
+      ],
+      "rule": {
+        "en": "A point: 三時, 三月. A length: 三時間, 三か月. Malay \"jam tiga\" and \"tiga jam\" differ by order. Japanese adds 間 or か.",
+        "ms": "Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. \"Jam tiga\" dan \"tiga jam\" berbeza susunan. Bahasa Jepun menambah 間 atau か."
+      }
+    },
+    {
+      "id": "ja-cnt-14",
+      "type": "fix",
+      "band": 2,
+      "topic": "time_money",
+      "context": "Talking about exercise",
+      "sentence": "一週間に [三時] ぐらい ジムに 行きます。",
+      "options": [
+        {
+          "text": "三回",
+          "meaning": {
+            "en": "三回 = three times",
+            "ms": "三回 = tiga kali"
+          },
+          "why": {
+            "en": "Malay \"kali\" is 回.",
+            "ms": "\"Kali\" ialah 回."
+          }
+        },
+        {
+          "text": "三番",
+          "meaning": {
+            "en": "三番 = number three",
+            "ms": "三番 = nombor tiga"
+          },
+          "why": {
+            "en": "番 is for order and numbers, not how often.",
+            "ms": "番 untuk urutan dan nombor, bukan kekerapan."
+          }
+        },
+        {
+          "text": "三度目",
+          "meaning": {
+            "en": "三度目 = the third time",
+            "ms": "三度目 = kali ketiga"
+          },
+          "why": {
+            "en": "目 makes it \"the third\", not \"three times\".",
+            "ms": "目 menjadikannya \"ketiga\", bukan \"tiga kali\"."
+          }
+        }
+      ],
+      "corrected": "一週間に 三回 ぐらい ジムに 行きます。",
+      "rule": {
+        "en": "How often: 一週間に三回. に after the period, then the number of times.",
+        "ms": "Kekerapan: 一週間に三回. に selepas tempoh, kemudian bilangan kali."
+      }
+    },
+    {
+      "id": "ja-cnt-15",
+      "type": "choose",
+      "band": 2,
+      "topic": "order",
+      "context": "Asking for one more",
+      "prompt": "すみません、お皿を___ください。",
+      "options": [
+        {
+          "text": "もう一枚",
+          "meaning": {
+            "en": "もう一枚 = one more (plate)",
+            "ms": "もう一枚 = satu lagi (pinggan)"
+          },
+          "why": {
+            "en": "\"Lagi\" comes first in Japanese: もう + number.",
+            "ms": "\"Lagi\" berada di hadapan dalam bahasa Jepun: もう + nombor."
+          }
+        },
+        {
+          "text": "一枚もう",
+          "meaning": {
+            "en": "一枚もう = the Malay order \"satu lagi\"",
+            "ms": "一枚もう = susunan Melayu \"satu lagi\""
+          },
+          "why": {
+            "en": "Malay says \"satu lagi\". Japanese turns it round: もう一枚.",
+            "ms": "Bahasa Melayu sebut \"satu lagi\". Bahasa Jepun terbalik: もう一枚."
+          }
+        },
+        {
+          "text": "また一枚",
+          "meaning": {
+            "en": "また一枚 = yet another one, again",
+            "ms": "また一枚 = satu lagi, berulang"
+          },
+          "why": {
+            "en": "また says it keeps happening. It is not how you ask for more.",
+            "ms": "また menunjukkan ia berulang. Bukan cara meminta tambahan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "もう + number + counter = one more, two more: もう一枚, もう二つ, もう少し.",
+        "ms": "もう + nombor + penjodoh = lagi: もう一枚, もう二つ, もう少し."
+      }
+    },
+    {
+      "id": "ja-cnt-16",
+      "type": "build",
+      "band": 2,
+      "topic": "order",
+      "context": "Buying train tickets",
+      "target": "京都までの 切符を 二枚 お願いします。",
+      "distractors": [
+        "二枚の"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "The number usually goes after the thing and its particle: 切符を二枚買う. Malay puts it before: \"beli dua keping tiket\".",
+        "ms": "Nombor biasanya selepas benda dan partikelnya: 切符を二枚買う. Bahasa Melayu meletakkannya sebelum: \"beli dua keping tiket\"."
+      }
+    },
+    {
+      "id": "ja-cnt-17",
+      "type": "choose",
+      "band": 3,
+      "topic": "things",
+      "context": "Reporting stock in the warehouse",
+      "prompt": "倉庫に段ボール箱が二十___残っています。",
+      "options": [
+        {
+          "text": "個",
+          "meaning": {
+            "en": "個 = boxes, parts and other compact things",
+            "ms": "個 = kotak, alat ganti dan benda padat"
+          },
+          "why": {
+            "en": "Packed boxes are 個 (or 箱).",
+            "ms": "Kotak berisi dikira 個 (atau 箱)."
+          }
+        },
+        {
+          "text": "枚",
+          "meaning": {
+            "en": "枚 = flat things; 段ボール二十枚 would be flat sheets",
+            "ms": "枚 = benda nipis; 段ボール二十枚 ialah kepingan leper"
+          },
+          "why": {
+            "en": "Flat cardboard is 枚, but these are boxes.",
+            "ms": "Kadbod leper 枚, tetapi ini kotak."
+          }
+        },
+        {
+          "text": "軒",
+          "meaning": {
+            "en": "軒 = houses and shops",
+            "ms": "軒 = rumah dan kedai"
+          },
+          "why": {
+            "en": "軒 counts buildings.",
+            "ms": "軒 mengira bangunan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine.",
+        "ms": "枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan."
+      }
+    },
+    {
+      "id": "ja-cnt-18",
+      "type": "choose",
+      "band": 3,
+      "topic": "things",
+      "context": "Describing a building",
+      "prompt": "弊社のオフィスは、このビルの三___にあります。",
+      "options": [
+        {
+          "text": "階",
+          "meaning": {
+            "en": "階 = floors; 三階 is read さんがい",
+            "ms": "階 = tingkat; 三階 dibaca さんがい"
+          },
+          "why": {
+            "en": "Floors take 階, and 三階 is さんがい.",
+            "ms": "Tingkat menggunakan 階, dan 三階 ialah さんがい."
+          }
+        },
+        {
+          "text": "段",
+          "meaning": {
+            "en": "段 = steps, shelves",
+            "ms": "段 = anak tangga, rak"
+          },
+          "why": {
+            "en": "段 is one step of the stairs.",
+            "ms": "段 ialah satu anak tangga."
+          }
+        },
+        {
+          "text": "番",
+          "meaning": {
+            "en": "番 = number, turn",
+            "ms": "番 = nombor, giliran"
+          },
+          "why": {
+            "en": "番 is for numbers in order, not floors.",
+            "ms": "番 untuk nombor urutan, bukan tingkat."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Floors: 一階 (いっかい), 三階 (さんがい), 六階 (ろっかい), 八階 (はっかい). In Japan 一階 is the ground floor.",
+        "ms": "Tingkat: 一階 (いっかい), 三階 (さんがい), 六階 (ろっかい), 八階 (はっかい). Di Jepun 一階 ialah tingkat bawah."
+      }
+    },
+    {
+      "id": "ja-cnt-19",
+      "type": "choose",
+      "band": 3,
+      "topic": "things",
+      "context": "Ordering name cards",
+      "prompt": "名刺を三百___注文しておきました。",
+      "options": [
+        {
+          "text": "枚",
+          "meaning": {
+            "en": "枚 = cards, sheets",
+            "ms": "枚 = keping"
+          },
+          "why": {
+            "en": "Cards are flat: 三百枚.",
+            "ms": "Kad itu nipis: 三百枚."
+          }
+        },
+        {
+          "text": "冊",
+          "meaning": {
+            "en": "冊 = books",
+            "ms": "冊 = buku berjilid"
+          },
+          "why": {
+            "en": "Name cards are not bound.",
+            "ms": "Kad nama tidak berjilid."
+          }
+        },
+        {
+          "text": "通",
+          "meaning": {
+            "en": "通 = letters, emails, documents",
+            "ms": "通 = surat, emel, dokumen"
+          },
+          "why": {
+            "en": "通 counts messages that you send.",
+            "ms": "通 mengira mesej yang dihantar."
+          }
+        }
+      ],
+      "rule": {
+        "en": "枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine.",
+        "ms": "枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan."
+      }
+    },
+    {
+      "id": "ja-cnt-20",
+      "type": "fix",
+      "band": 3,
+      "topic": "things",
+      "context": "Talking about the mail",
+      "sentence": "今朝、 お客様から メールが 五 [枚] 届きました。",
+      "options": [
+        {
+          "text": "通",
+          "meaning": {
+            "en": "通 = letters and emails; 五通",
+            "ms": "通 = pucuk; surat dan emel; 五通"
+          },
+          "why": {
+            "en": "Letters and emails: 通. In speech 五件 is also heard.",
+            "ms": "Surat dan emel: 通. Dalam pertuturan 五件 juga didengar."
+          }
+        },
+        {
+          "text": "冊",
+          "meaning": {
+            "en": "冊 = books",
+            "ms": "冊 = buku"
+          },
+          "why": {
+            "en": "冊 needs a bound book.",
+            "ms": "冊 memerlukan buku berjilid."
+          }
+        },
+        {
+          "text": "台",
+          "meaning": {
+            "en": "台 = machines",
+            "ms": "台 = mesin"
+          },
+          "why": {
+            "en": "台 counts the computers, not the emails.",
+            "ms": "台 mengira komputer, bukan emel."
+          }
+        }
+      ],
+      "corrected": "今朝、 お客様から メールが 五 通 届きました。",
+      "rule": {
+        "en": "Letters, emails: 通. Tasks, cases, bookings: 件. Shops and houses: 軒. Shoes and socks: 足.",
+        "ms": "Surat, emel: 通. Tugasan, kes, tempahan: 件. Kedai dan rumah: 軒. Kasut dan stoking: 足."
+      }
+    },
+    {
+      "id": "ja-cnt-21",
+      "type": "choose",
+      "band": 3,
+      "topic": "people_days",
+      "context": "Greeting guests at a restaurant",
+      "prompt": "いらっしゃいませ。何___でいらっしゃいますか。",
+      "options": [
+        {
+          "text": "名様",
+          "meaning": {
+            "en": "名様 = guests; the polite word for people",
+            "ms": "名様 = tetamu; kata sopan bagi orang"
+          },
+          "why": {
+            "en": "To customers use 名様, not 人.",
+            "ms": "Kepada pelanggan guna 名様, bukan 人."
+          }
+        },
+        {
+          "text": "人様",
+          "meaning": {
+            "en": "人様 = \"other people\"; read ひとさま",
+            "ms": "人様 = \"orang lain\"; dibaca ひとさま"
+          },
+          "why": {
+            "en": "何人様 is heard, but 何名様 is the standard polite form.",
+            "ms": "何人様 kadang-kadang didengar, tetapi 何名様 ialah bentuk sopan yang biasa."
+          }
+        },
+        {
+          "text": "者",
+          "meaning": {
+            "en": "者 = a person (humble)",
+            "ms": "者 = orang (merendah diri)"
+          },
+          "why": {
+            "en": "者 is for your own side: 担当の者.",
+            "ms": "者 untuk pihak sendiri: 担当の者."
+          }
+        }
+      ],
+      "rule": {
+        "en": "People: 一人 (ひとり), 二人 (ふたり), then 三人 (さんにん), 四人 (よにん). Polite for guests: 名様.",
+        "ms": "Orang: 一人 (ひとり), 二人 (ふたり), kemudian 三人 (さんにん), 四人 (よにん). Sopan untuk tetamu: 名様."
+      }
+    },
+    {
+      "id": "ja-cnt-22",
+      "type": "choose",
+      "band": 3,
+      "topic": "people_days",
+      "context": "Saying how long the work will take",
+      "prompt": "修理には___ほどかかる見込みです。",
+      "options": [
+        {
+          "text": "十日",
+          "meaning": {
+            "en": "十日 = ten days, or the tenth; read とおか",
+            "ms": "十日 = sepuluh hari, atau sepuluh hari bulan; dibaca とおか"
+          },
+          "why": {
+            "en": "For days, 十日 is both the date and the length.",
+            "ms": "Bagi hari, 十日 ialah tarikh dan juga tempoh."
+          }
+        },
+        {
+          "text": "十日目",
+          "meaning": {
+            "en": "十日目 = the tenth day",
+            "ms": "十日目 = hari kesepuluh"
+          },
+          "why": {
+            "en": "目 makes it \"the tenth day\" in order.",
+            "ms": "目 menjadikannya \"hari kesepuluh\"."
+          }
+        },
+        {
+          "text": "十曜日",
+          "meaning": {
+            "en": "十曜日 = not a word",
+            "ms": "十曜日 = bukan perkataan"
+          },
+          "why": {
+            "en": "曜日 is for the names of the week.",
+            "ms": "曜日 untuk nama hari dalam minggu."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Days 1 to 10 have their own words: 一日 (ついたち), 二日 (ふつか), 三日 (みっか) ... 十日 (とおか), and also 二十日 (はつか).",
+        "ms": "Hari 1 hingga 10 ada perkataan sendiri: 一日 (ついたち), 二日 (ふつか), 三日 (みっか) ... 十日 (とおか), dan juga 二十日 (はつか)."
+      }
+    },
+    {
+      "id": "ja-cnt-23",
+      "type": "choose",
+      "band": 3,
+      "topic": "people_days",
+      "context": "Giving an age politely",
+      "prompt": "A：お子さんはおいくつですか。\nB：上の子が___です。",
+      "options": [
+        {
+          "text": "八歳",
+          "meaning": {
+            "en": "八歳 = eight years old; read はっさい",
+            "ms": "八歳 = lapan tahun; dibaca はっさい"
+          },
+          "why": {
+            "en": "Age takes 歳, and 八歳 is はっさい.",
+            "ms": "Umur menggunakan 歳, dan 八歳 ialah はっさい."
+          }
+        },
+        {
+          "text": "八年",
+          "meaning": {
+            "en": "八年 = eight years, or year 8",
+            "ms": "八年 = lapan tahun (tempoh), atau tahun 8"
+          },
+          "why": {
+            "en": "Malay \"lapan tahun\" does for both. Japanese splits age (歳) and years (年).",
+            "ms": "\"Lapan tahun\" boleh untuk kedua-duanya. Bahasa Jepun membezakan umur (歳) dan tempoh (年)."
+          }
+        },
+        {
+          "text": "八人",
+          "meaning": {
+            "en": "八人 = eight people",
+            "ms": "八人 = lapan orang"
+          },
+          "why": {
+            "en": "That is eight children.",
+            "ms": "Itu lapan orang anak."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Age: 歳. Length in years: 年 or 年間. 二十歳 is read はたち.",
+        "ms": "Umur: 歳. Tempoh dalam tahun: 年 atau 年間. 二十歳 dibaca はたち."
+      }
+    },
+    {
+      "id": "ja-cnt-24",
+      "type": "build",
+      "band": 3,
+      "topic": "people_days",
+      "context": "Confirming a group visit",
+      "target": "来週の 二十日に、 本社から 四名 参ります。",
+      "distractors": [
+        "四つ"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "二十日 is はつか. For your own side, say 四名 or 四人, never 四名様.",
+        "ms": "二十日 ialah はつか. Bagi pihak sendiri, sebut 四名 atau 四人, bukan 四名様."
+      }
+    },
+    {
+      "id": "ja-cnt-25",
+      "type": "choose",
+      "band": 3,
+      "topic": "time_money",
+      "context": "Talking about a contract period",
+      "prompt": "契約の期間は二___です。",
+      "options": [
+        {
+          "text": "年間",
+          "meaning": {
+            "en": "年間 = for (two) years",
+            "ms": "年間 = selama (dua) tahun"
+          },
+          "why": {
+            "en": "年間 makes the length clear.",
+            "ms": "年間 menjelaskan tempoh."
+          }
+        },
+        {
+          "text": "年生",
+          "meaning": {
+            "en": "年生 = a student in year (two)",
+            "ms": "年生 = pelajar tahun (dua)"
+          },
+          "why": {
+            "en": "二年生 is a second-year pupil.",
+            "ms": "二年生 ialah pelajar tahun dua."
+          }
+        },
+        {
+          "text": "年目",
+          "meaning": {
+            "en": "年目 = the (second) year",
+            "ms": "年目 = tahun (kedua)"
+          },
+          "why": {
+            "en": "二年目 is \"in its second year\".",
+            "ms": "二年目 ialah \"tahun kedua\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "A point: 三時, 三月. A length: 三時間, 三か月. Malay \"jam tiga\" and \"tiga jam\" differ by order. Japanese adds 間 or か.",
+        "ms": "Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. \"Jam tiga\" dan \"tiga jam\" berbeza susunan. Bahasa Jepun menambah 間 atau か."
+      }
+    },
+    {
+      "id": "ja-cnt-26",
+      "type": "choose",
+      "band": 3,
+      "topic": "time_money",
+      "context": "Checking the price for a group",
+      "prompt": "参加費は一人___五十リンギットです。",
+      "options": [
+        {
+          "text": "あたり",
+          "meaning": {
+            "en": "あたり = per",
+            "ms": "あたり = bagi setiap"
+          },
+          "why": {
+            "en": "一人あたり = \"seorang\", per person.",
+            "ms": "一人あたり = \"bagi setiap orang\"."
+          }
+        },
+        {
+          "text": "おき",
+          "meaning": {
+            "en": "おき = every other, at intervals of",
+            "ms": "おき = selang"
+          },
+          "why": {
+            "en": "一日おき is every other day.",
+            "ms": "一日おき ialah selang sehari."
+          }
+        },
+        {
+          "text": "ぶり",
+          "meaning": {
+            "en": "ぶり = for the first time in",
+            "ms": "ぶり = pertama kali dalam"
+          },
+          "why": {
+            "en": "一年ぶり is \"after one year\".",
+            "ms": "一年ぶり ialah \"selepas setahun\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "一人あたり = per person. 一日おき = every other day. 五分ごと = every five minutes. 三年ぶり = after three years.",
+        "ms": "一人あたり = bagi setiap orang. 一日おき = selang sehari. 五分ごと = setiap lima minit. 三年ぶり = selepas tiga tahun."
+      }
+    },
+    {
+      "id": "ja-cnt-27",
+      "type": "fix",
+      "band": 3,
+      "topic": "time_money",
+      "context": "Explaining the shuttle bus",
+      "sentence": "シャトルバスは 十五分 [まで] 出て います。",
+      "options": [
+        {
+          "text": "ごとに",
+          "meaning": {
+            "en": "ごとに = every (fifteen minutes)",
+            "ms": "ごとに = setiap (lima belas minit)"
+          },
+          "why": {
+            "en": "十五分ごとに = \"setiap 15 minit\".",
+            "ms": "十五分ごとに = \"setiap 15 minit\"."
+          }
+        },
+        {
+          "text": "ずつ",
+          "meaning": {
+            "en": "ずつ = each, at a time",
+            "ms": "ずつ = setiap satu, sedikit demi sedikit"
+          },
+          "why": {
+            "en": "二人ずつ is \"two at a time\".",
+            "ms": "二人ずつ ialah \"dua orang setiap kali\"."
+          }
+        },
+        {
+          "text": "ほど",
+          "meaning": {
+            "en": "ほど = about",
+            "ms": "ほど = kira-kira"
+          },
+          "why": {
+            "en": "十五分ほど is \"for about 15 minutes\".",
+            "ms": "十五分ほど ialah \"kira-kira 15 minit\"."
+          }
+        }
+      ],
+      "corrected": "シャトルバスは 十五分 ごとに 出て います。",
+      "rule": {
+        "en": "A point: 三時, 三月. A length: 三時間, 三か月. Malay \"jam tiga\" and \"tiga jam\" differ by order. Japanese adds 間 or か.",
+        "ms": "Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. \"Jam tiga\" dan \"tiga jam\" berbeza susunan. Bahasa Jepun menambah 間 atau か."
+      }
+    },
+    {
+      "id": "ja-cnt-28",
+      "type": "build",
+      "band": 3,
+      "topic": "time_money",
+      "context": "Explaining a break rule",
+      "target": "二時間ごとに 十分 休憩を 取って ください。",
+      "distractors": [
+        "二時に"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "A point: 三時, 三月. A length: 三時間, 三か月. Malay \"jam tiga\" and \"tiga jam\" differ by order. Japanese adds 間 or か.",
+        "ms": "Titik masa: 三時, 三月. Tempoh: 三時間, 三か月. \"Jam tiga\" dan \"tiga jam\" berbeza susunan. Bahasa Jepun menambah 間 atau か."
+      }
+    },
+    {
+      "id": "ja-cnt-29",
+      "type": "choose",
+      "band": 3,
+      "topic": "order",
+      "context": "Handing out samples",
+      "prompt": "サンプルは一人二つ___取ってください。",
+      "options": [
+        {
+          "text": "ずつ",
+          "meaning": {
+            "en": "ずつ = each",
+            "ms": "ずつ = setiap seorang"
+          },
+          "why": {
+            "en": "一人二つずつ = \"dua setiap seorang\".",
+            "ms": "一人二つずつ = \"dua setiap seorang\"."
+          }
+        },
+        {
+          "text": "しか",
+          "meaning": {
+            "en": "しか = only; needs a negative verb",
+            "ms": "しか = hanya; perlukan kata kerja nafi"
+          },
+          "why": {
+            "en": "しか goes with ない: 二つしかありません.",
+            "ms": "しか digunakan dengan ない: 二つしかありません."
+          }
+        },
+        {
+          "text": "目",
+          "meaning": {
+            "en": "目 = makes an order number",
+            "ms": "目 = menjadikan nombor urutan"
+          },
+          "why": {
+            "en": "二つ目 is \"the second one\".",
+            "ms": "二つ目 ialah \"yang kedua\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Number + ずつ = each or at a time: 一人二つずつ, 少しずつ.",
+        "ms": "Nombor + ずつ = setiap seorang atau setiap kali: 一人二つずつ, 少しずつ."
+      }
+    },
+    {
+      "id": "ja-cnt-30",
+      "type": "choose",
+      "band": 3,
+      "topic": "order",
+      "context": "Worried about the stock",
+      "prompt": "在庫がもう三台___ありません。早めに注文しましょう。",
+      "options": [
+        {
+          "text": "しか",
+          "meaning": {
+            "en": "しか = only, no more than; with ありません",
+            "ms": "しか = hanya; dengan ありません"
+          },
+          "why": {
+            "en": "しか + negative = only, and it feels too few.",
+            "ms": "しか + nafi = hanya, dan terasa terlalu sedikit."
+          }
+        },
+        {
+          "text": "だけ",
+          "meaning": {
+            "en": "だけ = only; with a positive verb",
+            "ms": "だけ = sahaja; dengan kata kerja positif"
+          },
+          "why": {
+            "en": "三台だけあります is right. だけありません would say something else.",
+            "ms": "三台だけあります betul. だけありません membawa maksud lain."
+          }
+        },
+        {
+          "text": "まで",
+          "meaning": {
+            "en": "まで = until, up to",
+            "ms": "まで = sehingga"
+          },
+          "why": {
+            "en": "三台まで sets a limit: up to three.",
+            "ms": "三台まで menetapkan had: sehingga tiga."
+          }
+        }
+      ],
+      "rule": {
+        "en": "だけ + あります = \"ada tiga sahaja\". しか + ありません = \"cuma ada tiga\" (too few).",
+        "ms": "だけ + あります = \"ada tiga sahaja\". しか + ありません = \"cuma ada tiga\" (terlalu sedikit)."
+      }
+    },
+    {
+      "id": "ja-cnt-31",
+      "type": "fix",
+      "band": 3,
+      "topic": "order",
+      "context": "Telling a colleague what you bought",
+      "sentence": "駅で お弁当を [三つの] 買って きました。",
+      "options": [
+        {
+          "text": "三つ",
+          "meaning": {
+            "en": "三つ = three; it stands alone before the verb",
+            "ms": "三つ = tiga; berdiri sendiri sebelum kata kerja"
+          },
+          "why": {
+            "en": "After を the number needs no particle: お弁当を三つ買う.",
+            "ms": "Selepas を, nombor tidak memerlukan partikel: お弁当を三つ買う."
+          }
+        },
+        {
+          "text": "三",
+          "meaning": {
+            "en": "三 = the bare number three",
+            "ms": "三 = nombor tiga sahaja"
+          },
+          "why": {
+            "en": "Things need a counter: 三つ or 三個. Malay \"tiga\" can stand alone more easily.",
+            "ms": "Benda memerlukan penjodoh: 三つ atau 三個. \"Tiga\" lebih mudah berdiri sendiri."
+          }
+        },
+        {
+          "text": "三つを",
+          "meaning": {
+            "en": "三つを = three + を, a second を",
+            "ms": "三つを = tiga + を, を kedua"
+          },
+          "why": {
+            "en": "お弁当を already has を. One is enough.",
+            "ms": "お弁当を sudah ada を. Satu sudah cukup."
+          }
+        }
+      ],
+      "corrected": "駅で お弁当を 三つ 買って きました。",
+      "rule": {
+        "en": "The number usually goes after the thing and its particle: 切符を二枚買う. Malay puts it before: \"beli dua keping tiket\".",
+        "ms": "Nombor biasanya selepas benda dan partikelnya: 切符を二枚買う. Bahasa Melayu meletakkannya sebelum: \"beli dua keping tiket\"."
+      }
+    },
+    {
+      "id": "ja-cnt-32",
+      "type": "choose",
+      "band": 4,
+      "topic": "things",
+      "context": "Reporting bookings to the manager",
+      "prompt": "本日の新規のお問い合わせは十二___でした。",
+      "options": [
+        {
+          "text": "件",
+          "meaning": {
+            "en": "件 = cases, enquiries, bookings, contracts",
+            "ms": "件 = kes, pertanyaan, tempahan, kontrak"
+          },
+          "why": {
+            "en": "Matters of business are counted with 件.",
+            "ms": "Urusan perniagaan dikira dengan 件."
+          }
+        },
+        {
+          "text": "個",
+          "meaning": {
+            "en": "個 = small solid things",
+            "ms": "個 = benda kecil dan padat"
+          },
+          "why": {
+            "en": "An enquiry is not an object.",
+            "ms": "Pertanyaan bukan benda."
+          }
+        },
+        {
+          "text": "本",
+          "meaning": {
+            "en": "本 = long things; also calls and films",
+            "ms": "本 = benda panjang; juga panggilan dan filem"
+          },
+          "why": {
+            "en": "電話二本 is fine for calls, but not for enquiries as cases.",
+            "ms": "電話二本 boleh untuk panggilan, tetapi bukan untuk kes pertanyaan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Work counters: 件 (cases, contracts), 社 (companies), 点 (items, points), 部 (copies), 通 (letters).",
+        "ms": "Penjodoh di tempat kerja: 件 (kes, kontrak), 社 (syarikat), 点 (item, perkara), 部 (salinan), 通 (surat)."
+      }
+    },
+    {
+      "id": "ja-cnt-33",
+      "type": "choose",
+      "band": 4,
+      "topic": "things",
+      "context": "Requesting handouts for a seminar",
+      "prompt": "恐れ入りますが、三ページの配布資料を五十___ご用意いただけますでしょうか。",
+      "options": [
+        {
+          "text": "部",
+          "meaning": {
+            "en": "部 = copies of a document or a set",
+            "ms": "部 = salinan dokumen atau set"
+          },
+          "why": {
+            "en": "A set of pages handed out is 一部.",
+            "ms": "Satu set halaman yang diedarkan ialah 一部."
+          }
+        },
+        {
+          "text": "枚",
+          "meaning": {
+            "en": "枚 = single sheets",
+            "ms": "枚 = helaian"
+          },
+          "why": {
+            "en": "五十枚 is fifty sheets, not fifty sets.",
+            "ms": "五十枚 ialah lima puluh helai, bukan lima puluh set."
+          }
+        },
+        {
+          "text": "点",
+          "meaning": {
+            "en": "点 = items, points",
+            "ms": "点 = item, perkara"
+          },
+          "why": {
+            "en": "点 counts goods and points to discuss.",
+            "ms": "点 mengira barang dan perkara untuk dibincangkan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "枚 flat things, 本 long things, 台 machines and cars, 冊 books, 個 small lumps, 杯 cups. つ (一つ, 二つ) works for most things up to nine.",
+        "ms": "枚 benda nipis, 本 benda panjang, 台 mesin dan kereta, 冊 buku, 個 benda kecil, 杯 cawan. つ (一つ, 二つ) boleh untuk kebanyakan benda hingga sembilan."
+      }
+    },
+    {
+      "id": "ja-cnt-34",
+      "type": "fix",
+      "band": 4,
+      "topic": "things",
+      "context": "Summary for the board",
+      "sentence": "現在、 三 [人] の 企業様と 交渉を 進めて おります。",
+      "options": [
+        {
+          "text": "社",
+          "meaning": {
+            "en": "社 = companies",
+            "ms": "社 = syarikat"
+          },
+          "why": {
+            "en": "Companies are counted with 社: 三社 (さんしゃ).",
+            "ms": "Syarikat dikira dengan 社: 三社 (さんしゃ)."
+          }
+        },
+        {
+          "text": "店",
+          "meaning": {
+            "en": "店 = shops, branches",
+            "ms": "店 = kedai, cawangan"
+          },
+          "why": {
+            "en": "三店 is three shops.",
+            "ms": "三店 ialah tiga kedai."
+          }
+        },
+        {
+          "text": "名様",
+          "meaning": {
+            "en": "名様 = guests",
+            "ms": "名様 = tetamu"
+          },
+          "why": {
+            "en": "名様 is for people, not firms.",
+            "ms": "名様 untuk orang, bukan syarikat."
+          }
+        }
+      ],
+      "corrected": "現在、 三 社 の 企業様と 交渉を 進めて おります。",
+      "rule": {
+        "en": "Work counters: 件 (cases, contracts), 社 (companies), 点 (items, points), 部 (copies), 通 (letters).",
+        "ms": "Penjodoh di tempat kerja: 件 (kes, kontrak), 社 (syarikat), 点 (item, perkara), 部 (salinan), 通 (surat)."
+      }
+    },
+    {
+      "id": "ja-cnt-35",
+      "type": "choose",
+      "band": 4,
+      "topic": "people_days",
+      "context": "Setting a deadline in an email",
+      "prompt": "ご返信は、本メール受信後三営業日___にお願いいたします。",
+      "options": [
+        {
+          "text": "以内",
+          "meaning": {
+            "en": "以内 = within",
+            "ms": "以内 = dalam tempoh"
+          },
+          "why": {
+            "en": "三営業日以内 = \"dalam tiga hari bekerja\".",
+            "ms": "三営業日以内 = \"dalam tiga hari bekerja\"."
+          }
+        },
+        {
+          "text": "以降",
+          "meaning": {
+            "en": "以降 = from then on",
+            "ms": "以降 = mulai, selepas itu"
+          },
+          "why": {
+            "en": "以降 asks them to reply after that day.",
+            "ms": "以降 meminta mereka membalas selepas hari itu."
+          }
+        },
+        {
+          "text": "以上",
+          "meaning": {
+            "en": "以上 = or more",
+            "ms": "以上 = atau lebih"
+          },
+          "why": {
+            "en": "三日以上 is three days or longer.",
+            "ms": "三日以上 ialah tiga hari atau lebih."
+          }
+        }
+      ],
+      "rule": {
+        "en": "以内 = within (included). 以降 = from then on. 以上 = or more. 未満 = less than.",
+        "ms": "以内 = dalam tempoh (termasuk). 以降 = mulai itu. 以上 = atau lebih. 未満 = kurang daripada."
+      }
+    },
+    {
+      "id": "ja-cnt-36",
+      "type": "choose",
+      "band": 4,
+      "topic": "people_days",
+      "context": "Thanking a client after a long gap",
+      "prompt": "御社を訪問させていただくのは、実に五年___でございます。",
+      "options": [
+        {
+          "text": "ぶり",
+          "meaning": {
+            "en": "ぶり = for the first time in",
+            "ms": "ぶり = kali pertama dalam"
+          },
+          "why": {
+            "en": "五年ぶり = after a gap of five years.",
+            "ms": "五年ぶり = selepas lima tahun."
+          }
+        },
+        {
+          "text": "おき",
+          "meaning": {
+            "en": "おき = every (fifth) year in between",
+            "ms": "おき = selang"
+          },
+          "why": {
+            "en": "五年おき is a regular pattern.",
+            "ms": "五年おき ialah pola tetap."
+          }
+        },
+        {
+          "text": "ごと",
+          "meaning": {
+            "en": "ごと = every (five years)",
+            "ms": "ごと = setiap (lima tahun)"
+          },
+          "why": {
+            "en": "五年ごと repeats. This is one happy return.",
+            "ms": "五年ごと berulang. Ini satu pertemuan semula."
+          }
+        }
+      ],
+      "rule": {
+        "en": "一人あたり = per person. 一日おき = every other day. 五分ごと = every five minutes. 三年ぶり = after three years.",
+        "ms": "一人あたり = bagi setiap orang. 一日おき = selang sehari. 五分ごと = setiap lima minit. 三年ぶり = selepas tiga tahun."
+      }
+    },
+    {
+      "id": "ja-cnt-37",
+      "type": "build",
+      "band": 4,
+      "topic": "people_days",
+      "context": "Announcing dates in a formal notice",
+      "target": "総会は 四月 八日 午前 十時より 開催いたします。",
+      "distractors": [
+        "八つ"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "Dates go from big to small: month, day, time. Malay goes the other way: \"10 pagi, 8 April\". 八日 is ようか.",
+        "ms": "Tarikh dari besar ke kecil: bulan, hari, masa. Bahasa Melayu sebaliknya: \"10 pagi, 8 April\". 八日 ialah ようか."
+      }
+    },
+    {
+      "id": "ja-cnt-38",
+      "type": "choose",
+      "band": 4,
+      "topic": "time_money",
+      "context": "Presenting sales figures",
+      "prompt": "売り上げは前年に比べて約一・五___に伸びました。",
+      "options": [
+        {
+          "text": "倍",
+          "meaning": {
+            "en": "倍 = times (as much)",
+            "ms": "倍 = kali ganda"
+          },
+          "why": {
+            "en": "一・五倍に伸びる = grow to 1.5 times.",
+            "ms": "一・五倍に伸びる = meningkat kepada 1.5 kali ganda."
+          }
+        },
+        {
+          "text": "回",
+          "meaning": {
+            "en": "回 = times (how often)",
+            "ms": "回 = kali (kekerapan)"
+          },
+          "why": {
+            "en": "Malay \"kali\" covers both. Japanese splits 回 (how often) and 倍 (how much bigger).",
+            "ms": "\"Kali\" meliputi kedua-duanya. Bahasa Jepun membezakan 回 (kekerapan) dan 倍 (ganda)."
+          }
+        },
+        {
+          "text": "割",
+          "meaning": {
+            "en": "割 = tenths; 一割 is 10%",
+            "ms": "割 = sepersepuluh; 一割 ialah 10%"
+          },
+          "why": {
+            "en": "一・五割 is only 15%.",
+            "ms": "一・五割 hanya 15%."
+          }
+        }
+      ],
+      "rule": {
+        "en": "回 = how many times it happens. 倍 = how many times as big. 割 = 10%.",
+        "ms": "回 = berapa kali berlaku. 倍 = berapa kali ganda. 割 = 10%."
+      }
+    },
+    {
+      "id": "ja-cnt-39",
+      "type": "fix",
+      "band": 4,
+      "topic": "time_money",
+      "context": "Reporting a cost cut",
+      "sentence": "経費を 昨年より 二 [倍] 削減いたしました。",
+      "options": [
+        {
+          "text": "割",
+          "meaning": {
+            "en": "割 = tenths; 二割 is 20%",
+            "ms": "割 = sepersepuluh; 二割 ialah 20%"
+          },
+          "why": {
+            "en": "You can cut 二割 (20%), not 二倍.",
+            "ms": "Anda boleh mengurangkan 二割 (20%), bukan 二倍."
+          }
+        },
+        {
+          "text": "回",
+          "meaning": {
+            "en": "回 = times (how often)",
+            "ms": "回 = kali (kekerapan)"
+          },
+          "why": {
+            "en": "二回削減 means you cut on two occasions. It does not say how much.",
+            "ms": "二回削減 bermaksud mengurangkan dua kali. Ia tidak menyatakan berapa banyak."
+          }
+        },
+        {
+          "text": "番",
+          "meaning": {
+            "en": "番 = number",
+            "ms": "番 = nombor"
+          },
+          "why": {
+            "en": "二番 is \"number two\".",
+            "ms": "二番 ialah \"nombor dua\"."
+          }
+        }
+      ],
+      "corrected": "経費を 昨年より 二 割 削減いたしました。",
+      "rule": {
+        "en": "回 = how many times it happens. 倍 = how many times as big. 割 = 10%.",
+        "ms": "回 = berapa kali berlaku. 倍 = berapa kali ganda. 割 = 10%."
+      }
+    },
+    {
+      "id": "ja-cnt-40",
+      "type": "choose",
+      "band": 4,
+      "topic": "order",
+      "context": "Giving a careful estimate",
+      "prompt": "ご参加の方は、多く___三十名程度かと存じます。",
+      "options": [
+        {
+          "text": "ても",
+          "meaning": {
+            "en": "ても = even if; 多くても is \"at most\"",
+            "ms": "ても = walaupun; 多くても ialah \"paling banyak\""
+          },
+          "why": {
+            "en": "多くても = \"paling banyak\".",
+            "ms": "多くても = \"paling banyak\"."
+          }
+        },
+        {
+          "text": "なく",
+          "meaning": {
+            "en": "なく = not, and; 多くなく is \"not many, and\"",
+            "ms": "なく = tidak, dan; 多くなく ialah \"tidak ramai, dan\""
+          },
+          "why": {
+            "en": "It only says there are not many. It does not set a limit.",
+            "ms": "Ia hanya menyatakan tidak ramai. Ia tidak menetapkan had."
+          }
+        },
+        {
+          "text": "ては",
+          "meaning": {
+            "en": "ては = if (with a bad result)",
+            "ms": "ては = jika (dengan akibat buruk)"
+          },
+          "why": {
+            "en": "多くては would say that many people is a problem.",
+            "ms": "多くては bermaksud ramai itu satu masalah."
+          }
+        }
+      ],
+      "rule": {
+        "en": "多くても (formal 多くとも) = at most. 少なくとも = at least. 程度 and ほど = about, more formal than ぐらい.",
+        "ms": "多くても (formal 多くとも) = paling banyak. 少なくとも = sekurang-kurangnya. 程度 dan ほど = kira-kira, lebih formal daripada ぐらい."
+      }
+    },
+    {
+      "id": "ja-cnt-41",
+      "type": "build",
+      "band": 4,
+      "topic": "order",
+      "context": "Writing an order to a supplier",
+      "target": "下記の 商品を 各 二十個ずつ 発注いたします。",
+      "distractors": [
+        "二十台ずつ"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "各 + number + ずつ = that many of each item. Lists of orders use 個, 点 or 台.",
+        "ms": "各 + nombor + ずつ = sebanyak itu bagi setiap item. Senarai pesanan guna 個, 点 atau 台."
+      }
+    },
+    {
+      "id": "ja-cnt-42",
+      "type": "choose",
+      "band": 4,
+      "topic": "things",
+      "context": "Reporting on a tender",
+      "prompt": "今回の入札には、五___が参加しました。",
+      "options": [
+        {
+          "text": "社",
+          "meaning": {
+            "en": "社 = companies; 五社 (ごしゃ)",
+            "ms": "社 = syarikat; 五社 (ごしゃ)"
+          },
+          "why": {
+            "en": "Bidders are companies: 五社.",
+            "ms": "Pembida ialah syarikat: 五社."
+          }
+        },
+        {
+          "text": "件",
+          "meaning": {
+            "en": "件 = cases, orders, contracts",
+            "ms": "件 = kes, pesanan, kontrak"
+          },
+          "why": {
+            "en": "五件 is five tenders, not five bidders.",
+            "ms": "五件 ialah lima tender, bukan lima pembida."
+          }
+        },
+        {
+          "text": "部",
+          "meaning": {
+            "en": "部 = copies of a document",
+            "ms": "部 = salinan dokumen"
+          },
+          "why": {
+            "en": "五部 is five copies.",
+            "ms": "五部 ialah lima salinan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Work counters: 件 (cases, contracts), 社 (companies), 点 (items, points), 部 (copies), 通 (letters).",
+        "ms": "Penjodoh di tempat kerja: 件 (kes, kontrak), 社 (syarikat), 点 (item, perkara), 部 (salinan), 通 (surat)."
+      }
+    },
+    {
+      "id": "ja-cnt-43",
+      "type": "choose",
+      "band": 4,
+      "topic": "things",
+      "context": "Opening the main part of a presentation",
+      "prompt": "本日は、改善策を三___に絞ってご説明いたします。",
+      "options": [
+        {
+          "text": "点",
+          "meaning": {
+            "en": "点 = points to discuss; 三点 (さんてん)",
+            "ms": "点 = perkara untuk dibincangkan; 三点 (さんてん)"
+          },
+          "why": {
+            "en": "Points in a talk are 点: 三点ございます.",
+            "ms": "Perkara dalam pembentangan ialah 点: 三点ございます."
+          }
+        },
+        {
+          "text": "回",
+          "meaning": {
+            "en": "回 = times",
+            "ms": "回 = kali"
+          },
+          "why": {
+            "en": "三回 is explaining three times over.",
+            "ms": "三回 ialah menerangkan tiga kali."
+          }
+        },
+        {
+          "text": "本",
+          "meaning": {
+            "en": "本 = long things, films, articles",
+            "ms": "本 = benda panjang, filem, artikel"
+          },
+          "why": {
+            "en": "Measures and ideas are not 本.",
+            "ms": "Langkah dan idea bukan 本."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Signpost with 点: 三点ございます。一点目は…、二点目は….",
+        "ms": "Beri petunjuk dengan 点: 三点ございます。一点目は…、二点目は…."
+      }
+    },
+    {
+      "id": "ja-cnt-44",
+      "type": "choose",
+      "band": 4,
+      "topic": "time_money",
+      "context": "Explaining a delivery term",
+      "prompt": "納品は、ご注文から二週間___を予定しております。",
+      "options": [
+        {
+          "text": "前後",
+          "meaning": {
+            "en": "前後 = around, give or take",
+            "ms": "前後 = lebih kurang"
+          },
+          "why": {
+            "en": "二週間前後 = about two weeks, a little more or less.",
+            "ms": "二週間前後 = lebih kurang dua minggu."
+          }
+        },
+        {
+          "text": "途中",
+          "meaning": {
+            "en": "途中 = on the way, in the middle of",
+            "ms": "途中 = dalam perjalanan, di tengah-tengah"
+          },
+          "why": {
+            "en": "途中 does not follow a length to mean \"about\".",
+            "ms": "途中 tidak mengikuti tempoh untuk bermaksud \"kira-kira\"."
+          }
+        },
+        {
+          "text": "以来",
+          "meaning": {
+            "en": "以来 = ever since",
+            "ms": "以来 = sejak itu"
+          },
+          "why": {
+            "en": "以来 looks back to a point in the past.",
+            "ms": "以来 merujuk kepada titik masa lampau."
+          }
+        }
+      ],
+      "rule": {
+        "en": "前後 = around. 程度 = about. 弱 = a little under. 強 = a little over (二週間強).",
+        "ms": "前後 = lebih kurang. 程度 = kira-kira. 弱 = kurang sedikit. 強 = lebih sedikit (二週間強)."
+      }
+    },
+    {
+      "id": "ja-cnt-45",
+      "type": "fix",
+      "band": 4,
+      "topic": "order",
+      "context": "Reporting costs to head office",
+      "sentence": "経費は 一人 [ずつ] 約 三万円 かかっております。",
+      "options": [
+        {
+          "text": "あたり",
+          "meaning": {
+            "en": "あたり = per",
+            "ms": "あたり = bagi setiap"
+          },
+          "why": {
+            "en": "一人あたり = per person, for rates and averages.",
+            "ms": "一人あたり = bagi setiap orang, untuk kadar dan purata."
+          }
+        },
+        {
+          "text": "おきに",
+          "meaning": {
+            "en": "おきに = at intervals of",
+            "ms": "おきに = selang"
+          },
+          "why": {
+            "en": "一人おきに is \"every other person\".",
+            "ms": "一人おきに ialah \"selang seorang\"."
+          }
+        },
+        {
+          "text": "以上",
+          "meaning": {
+            "en": "以上 = or more",
+            "ms": "以上 = atau lebih"
+          },
+          "why": {
+            "en": "一人以上 is \"one person or more\".",
+            "ms": "一人以上 ialah \"seorang atau lebih\"."
+          }
+        }
+      ],
+      "corrected": "経費は 一人 あたり 約 三万円 かかっております。",
+      "rule": {
+        "en": "ずつ shares things out (一人二つずつ取る). あたり gives a rate (一人あたり三万円).",
+        "ms": "ずつ membahagikan (一人二つずつ取る). あたり memberi kadar (一人あたり三万円)."
+      }
+    },
+    {
+      "id": "ja-cnt-46",
+      "type": "build",
+      "band": 4,
+      "topic": "order",
+      "context": "Announcing a limit on places",
+      "target": "定員は 二十名と なっており、 先着順で 受け付けます。",
+      "distractors": [
+        "二十個"
+      ],
+      "direction": "front",
+      "rule": {
+        "en": "定員 (the limit) takes 名. 先着順 = first come, first served.",
+        "ms": "定員 (had bilangan) menggunakan 名. 先着順 = siapa cepat dia dapat."
+      }
+    }
+  ]
+}

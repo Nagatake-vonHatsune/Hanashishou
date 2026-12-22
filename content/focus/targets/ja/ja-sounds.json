@@ -1,0 +1,1475 @@
+{
+  "id": "ja-sounds",
+  "kind": "grammar",
+  "icon": "👂",
+  "order": 10,
+  "group": "trouble",
+  "practice": true,
+  "title": {
+    "en": "Long sounds, small っ and ん",
+    "ja": "長い音・小さい「っ」・「ん」",
+    "ms": "Bunyi panjang, っ kecil dan ん"
+  },
+  "summary": {
+    "en": "Hear the difference (おばさん or おばあさん, きて or きって) with your device's voice, then say it yourself. Practice only.",
+    "ja": "端末の音声で違い（おばさん か おばあさん か、きて か きって か）を聞き分け、自分でも言ってみます。練習専用です。",
+    "ms": "Dengar beza (おばさん atau おばあさん, きて atau きって) dengan suara peranti, kemudian sebut sendiri. Latihan sahaja."
+  },
+  "topics": {
+    "long": {
+      "en": "Long and short vowels",
+      "ja": "長い母音と短い母音",
+      "ms": "Vokal panjang dan pendek"
+    },
+    "small_tsu": {
+      "en": "Small っ: one silent beat",
+      "ja": "小さい「っ」：1拍止める",
+      "ms": "っ kecil: satu ketukan senyap"
+    },
+    "n_yo": {
+      "en": "ん, and small ゃ・ゅ・ょ",
+      "ja": "「ん」と小さい「ゃ・ゅ・ょ」",
+      "ms": "ん, serta ゃ・ゅ・ょ kecil"
+    },
+    "tsu": {
+      "en": "つ, す and ちゅ",
+      "ja": "「つ」と「す」と「ちゅ」",
+      "ms": "つ, す dan ちゅ"
+    }
+  },
+  "items": [
+    {
+      "id": "ja-snd-01",
+      "type": "listen",
+      "band": 2,
+      "topic": "long",
+      "context": "Talking about a family photo",
+      "options": [
+        {
+          "text": "おばさん",
+          "meaning": {
+            "en": "おばさん = aunt, or a middle-aged woman",
+            "ms": "おばさん = mak cik"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "おばあさん",
+          "meaning": {
+            "en": "おばあさん = grandmother, or an old woman",
+            "ms": "おばあさん = nenek"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-02",
+      "type": "listen",
+      "band": 2,
+      "topic": "long",
+      "context": "Talking about a family photo",
+      "options": [
+        {
+          "text": "おじさん",
+          "meaning": {
+            "en": "おじさん = uncle, or a middle-aged man",
+            "ms": "おじさん = pak cik"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "おじいさん",
+          "meaning": {
+            "en": "おじいさん = grandfather, or an old man",
+            "ms": "おじいさん = datuk"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-03",
+      "type": "listen",
+      "band": 2,
+      "topic": "long",
+      "context": "Meeting someone in town",
+      "options": [
+        {
+          "text": "ビル",
+          "meaning": {
+            "en": "ビル = a building",
+            "ms": "ビル = bangunan"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "ビール",
+          "meaning": {
+            "en": "ビール = beer",
+            "ms": "ビール = bir"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "frame": "___の前で会いましょう。",
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-04",
+      "type": "listen",
+      "band": 2,
+      "topic": "long",
+      "context": "Asking what someone is holding",
+      "options": [
+        {
+          "text": "ちず",
+          "meaning": {
+            "en": "ちず = a map (地図)",
+            "ms": "ちず = peta (地図)"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "チーズ",
+          "meaning": {
+            "en": "チーズ = cheese",
+            "ms": "チーズ = keju"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-05",
+      "type": "listen",
+      "band": 2,
+      "topic": "long",
+      "context": "Talking about the weather and people",
+      "options": [
+        {
+          "text": "ゆき",
+          "meaning": {
+            "en": "ゆき = snow (雪)",
+            "ms": "ゆき = salji (雪)"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "ゆうき",
+          "meaning": {
+            "en": "ゆうき = courage (勇気)",
+            "ms": "ゆうき = keberanian (勇気)"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-06",
+      "type": "listen",
+      "band": 2,
+      "topic": "small_tsu",
+      "context": "At the post office",
+      "options": [
+        {
+          "text": "きて",
+          "meaning": {
+            "en": "きて = come, or wear, and ... (来て・着て)",
+            "ms": "きて = datang, atau pakai (来て・着て)"
+          },
+          "why": {
+            "en": "No stop: the sounds follow straight on, one beat each.",
+            "ms": "Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu."
+          }
+        },
+        {
+          "text": "きって",
+          "meaning": {
+            "en": "きって = a stamp (切手), or cut (切って)",
+            "ms": "きって = setem (切手), atau potong (切って)"
+          },
+          "why": {
+            "en": "Stop for one silent beat before the next sound, like the catch at the end of Malay \"tak\".",
+            "ms": "Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung \"tak\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-07",
+      "type": "listen",
+      "band": 2,
+      "topic": "small_tsu",
+      "context": "Listening at home",
+      "options": [
+        {
+          "text": "おと",
+          "meaning": {
+            "en": "おと = a sound (音)",
+            "ms": "おと = bunyi (音)"
+          },
+          "why": {
+            "en": "No stop: the sounds follow straight on, one beat each.",
+            "ms": "Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu."
+          }
+        },
+        {
+          "text": "おっと",
+          "meaning": {
+            "en": "おっと = a husband (夫)",
+            "ms": "おっと = suami (夫)"
+          },
+          "why": {
+            "en": "Stop for one silent beat before the next sound, like the catch at the end of Malay \"tak\".",
+            "ms": "Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung \"tak\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-08",
+      "type": "listen",
+      "band": 2,
+      "topic": "small_tsu",
+      "context": "Asking for more",
+      "options": [
+        {
+          "text": "もと",
+          "meaning": {
+            "en": "もと = the origin; before (元)",
+            "ms": "もと = asal; dahulu (元)"
+          },
+          "why": {
+            "en": "No stop: the sounds follow straight on, one beat each.",
+            "ms": "Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu."
+          }
+        },
+        {
+          "text": "もっと",
+          "meaning": {
+            "en": "もっと = more",
+            "ms": "もっと = lagi, lebih"
+          },
+          "why": {
+            "en": "Stop for one silent beat before the next sound, like the catch at the end of Malay \"tak\".",
+            "ms": "Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung \"tak\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-09",
+      "type": "listen",
+      "band": 2,
+      "topic": "n_yo",
+      "context": "Making an appointment",
+      "options": [
+        {
+          "text": "びょういん",
+          "meaning": {
+            "en": "びょういん = a hospital (病院)",
+            "ms": "びょういん = hospital (病院)"
+          },
+          "why": {
+            "en": "One beat: glide straight into the vowel, like \"ny\" in Malay \"nyanyi\".",
+            "ms": "Satu ketukan: terus ke vokal, seperti \"ny\" dalam \"nyanyi\"."
+          }
+        },
+        {
+          "text": "びよういん",
+          "meaning": {
+            "en": "びよういん = a hair salon (美容院)",
+            "ms": "びよういん = salun rambut (美容院)"
+          },
+          "why": {
+            "en": "Two beats: say the い sound first, then や, ゆ or よ.",
+            "ms": "Dua ketukan: sebut bunyi い dahulu, kemudian や, ゆ atau よ."
+          }
+        }
+      ],
+      "frame": "明日、___に行きます。",
+      "rule": {
+        "en": "Small ゃ, ゅ and ょ join the sound before into one beat: びょ. Big や, ゆ and よ are a beat of their own: びよ.",
+        "ms": "ゃ, ゅ dan ょ kecil bergabung menjadi satu ketukan: びょ. や, ゆ dan よ besar satu ketukan sendiri: びよ."
+      }
+    },
+    {
+      "id": "ja-snd-10",
+      "type": "listen",
+      "band": 2,
+      "topic": "n_yo",
+      "context": "Talking to a visitor",
+      "options": [
+        {
+          "text": "きゃく",
+          "meaning": {
+            "en": "きゃく = a guest, a customer (客)",
+            "ms": "きゃく = tetamu, pelanggan (客)"
+          },
+          "why": {
+            "en": "One beat: glide straight into the vowel, like \"ny\" in Malay \"nyanyi\".",
+            "ms": "Satu ketukan: terus ke vokal, seperti \"ny\" dalam \"nyanyi\"."
+          }
+        },
+        {
+          "text": "きやく",
+          "meaning": {
+            "en": "きやく = terms, rules (規約)",
+            "ms": "きやく = terma, peraturan (規約)"
+          },
+          "why": {
+            "en": "Two beats: say the い sound first, then や, ゆ or よ.",
+            "ms": "Dua ketukan: sebut bunyi い dahulu, kemudian や, ゆ atau よ."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small ゃ, ゅ and ょ join the sound before into one beat: びょ. Big や, ゆ and よ are a beat of their own: びよ.",
+        "ms": "ゃ, ゅ dan ょ kecil bergabung menjadi satu ketukan: びょ. や, ゆ dan よ besar satu ketukan sendiri: びよ."
+      }
+    },
+    {
+      "id": "ja-snd-11",
+      "type": "listen",
+      "band": 2,
+      "topic": "tsu",
+      "context": "Looking at the night sky",
+      "options": [
+        {
+          "text": "つき",
+          "meaning": {
+            "en": "つき = the moon (月)",
+            "ms": "つき = bulan (月)"
+          },
+          "why": {
+            "en": "つ: the tongue tip touches behind the top teeth, then lets go into \"s\".",
+            "ms": "つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi \"s\"."
+          }
+        },
+        {
+          "text": "すき",
+          "meaning": {
+            "en": "すき = liked, favourite (好き)",
+            "ms": "すき = suka (好き)"
+          },
+          "why": {
+            "en": "す: air flows all the time. The tongue never closes the way.",
+            "ms": "す: udara mengalir sepanjang masa. Lidah tidak menutup laluan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "つ starts with a quick stop, like \"ts\" at the end of \"cats\". す has no stop. Malay has no word that starts with \"ts\".",
+        "ms": "つ bermula dengan hentian pantas, seperti \"ts\" di hujung \"cats\". す tiada hentian. Tiada kata Melayu bermula dengan \"ts\"."
+      }
+    },
+    {
+      "id": "ja-snd-12",
+      "type": "listen",
+      "band": 2,
+      "topic": "tsu",
+      "context": "Asking about furniture and time",
+      "options": [
+        {
+          "text": "いつ",
+          "meaning": {
+            "en": "いつ = when",
+            "ms": "いつ = bila"
+          },
+          "why": {
+            "en": "つ: the tongue tip touches behind the top teeth, then lets go into \"s\".",
+            "ms": "つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi \"s\"."
+          }
+        },
+        {
+          "text": "いす",
+          "meaning": {
+            "en": "いす = a chair",
+            "ms": "いす = kerusi"
+          },
+          "why": {
+            "en": "す: air flows all the time. The tongue never closes the way.",
+            "ms": "す: udara mengalir sepanjang masa. Lidah tidak menutup laluan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "つ starts with a quick stop, like \"ts\" at the end of \"cats\". す has no stop. Malay has no word that starts with \"ts\".",
+        "ms": "つ bermula dengan hentian pantas, seperti \"ts\" di hujung \"cats\". す tiada hentian. Tiada kata Melayu bermula dengan \"ts\"."
+      }
+    },
+    {
+      "id": "ja-snd-13",
+      "type": "say",
+      "band": 2,
+      "topic": "long",
+      "context": "At a family party",
+      "text": "おばあさんはお元気ですか。",
+      "focus": [
+        "おばあさん"
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-14",
+      "type": "say",
+      "band": 2,
+      "topic": "small_tsu",
+      "context": "Asking someone to wait",
+      "text": "ちょっと待ってください。",
+      "focus": [
+        "ちょっと",
+        "待って"
+      ],
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-15",
+      "type": "say",
+      "band": 2,
+      "topic": "tsu",
+      "context": "Buying shoes",
+      "text": "この靴はいくらですか。",
+      "focus": [
+        "靴"
+      ],
+      "rule": {
+        "en": "靴 is くつ: two short beats, and the つ needs its little stop. くす is not a shoe.",
+        "ms": "靴 ialah くつ: dua ketukan pendek, dan つ memerlukan hentian kecil. くす bukan kasut."
+      }
+    },
+    {
+      "id": "ja-snd-16",
+      "type": "listen",
+      "band": 3,
+      "topic": "long",
+      "context": "Explaining where you studied",
+      "options": [
+        {
+          "text": "ここ",
+          "meaning": {
+            "en": "ここ = here",
+            "ms": "ここ = di sini"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "こうこう",
+          "meaning": {
+            "en": "こうこう = high school (高校)",
+            "ms": "こうこう = sekolah menengah atas (高校)"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-17",
+      "type": "listen",
+      "band": 3,
+      "topic": "long",
+      "context": "Directions and paying",
+      "options": [
+        {
+          "text": "かど",
+          "meaning": {
+            "en": "かど = a corner (角)",
+            "ms": "かど = selekoh, penjuru (角)"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "カード",
+          "meaning": {
+            "en": "カード = a card",
+            "ms": "カード = kad"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "frame": "次の___を見せてください。",
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-18",
+      "type": "listen",
+      "band": 3,
+      "topic": "long",
+      "context": "Talking about the road",
+      "options": [
+        {
+          "text": "とる",
+          "meaning": {
+            "en": "とる = to take (取る)",
+            "ms": "とる = ambil (取る)"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "とおる",
+          "meaning": {
+            "en": "とおる = to pass through (通る)",
+            "ms": "とおる = lalu (通る)"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-19",
+      "type": "listen",
+      "band": 3,
+      "topic": "long",
+      "context": "Booking a trip",
+      "options": [
+        {
+          "text": "りょこう",
+          "meaning": {
+            "en": "りょこう = a trip (旅行); short りょ, long こう",
+            "ms": "りょこう = perjalanan (旅行); りょ pendek, こう panjang"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "りょうこう",
+          "meaning": {
+            "en": "りょうこう = good, in good condition (良好)",
+            "ms": "りょうこう = baik, dalam keadaan baik (良好)"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-20",
+      "type": "listen",
+      "band": 3,
+      "topic": "small_tsu",
+      "context": "Talking about a news story",
+      "options": [
+        {
+          "text": "じけん",
+          "meaning": {
+            "en": "じけん = an incident, a case (事件)",
+            "ms": "じけん = kejadian, kes (事件)"
+          },
+          "why": {
+            "en": "No stop: the sounds follow straight on, one beat each.",
+            "ms": "Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu."
+          }
+        },
+        {
+          "text": "じっけん",
+          "meaning": {
+            "en": "じっけん = an experiment (実験)",
+            "ms": "じっけん = eksperimen (実験)"
+          },
+          "why": {
+            "en": "Stop for one silent beat before the next sound, like the catch at the end of Malay \"tak\".",
+            "ms": "Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung \"tak\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-21",
+      "type": "listen",
+      "band": 3,
+      "topic": "small_tsu",
+      "context": "Shopping for the office",
+      "options": [
+        {
+          "text": "せけん",
+          "meaning": {
+            "en": "せけん = society, the world (世間)",
+            "ms": "せけん = masyarakat (世間)"
+          },
+          "why": {
+            "en": "No stop: the sounds follow straight on, one beat each.",
+            "ms": "Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu."
+          }
+        },
+        {
+          "text": "せっけん",
+          "meaning": {
+            "en": "せっけん = soap (石けん)",
+            "ms": "せっけん = sabun (石けん)"
+          },
+          "why": {
+            "en": "Stop for one silent beat before the next sound, like the catch at the end of Malay \"tak\".",
+            "ms": "Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung \"tak\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-22",
+      "type": "listen",
+      "band": 3,
+      "topic": "small_tsu",
+      "context": "Talking about yesterday",
+      "options": [
+        {
+          "text": "いた",
+          "meaning": {
+            "en": "いた = was there",
+            "ms": "いた = ada di situ"
+          },
+          "why": {
+            "en": "No stop: the sounds follow straight on, one beat each.",
+            "ms": "Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu."
+          }
+        },
+        {
+          "text": "いった",
+          "meaning": {
+            "en": "いった = went (行った), or said (言った)",
+            "ms": "いった = pergi (行った), atau berkata (言った)"
+          },
+          "why": {
+            "en": "Stop for one silent beat before the next sound, like the catch at the end of Malay \"tak\".",
+            "ms": "Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung \"tak\"."
+          }
+        }
+      ],
+      "frame": "昨日、部長が___。",
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-23",
+      "type": "listen",
+      "band": 3,
+      "topic": "n_yo",
+      "context": "Reading a sign in a building",
+      "options": [
+        {
+          "text": "きんえん",
+          "meaning": {
+            "en": "きんえん = no smoking (禁煙)",
+            "ms": "きんえん = dilarang merokok (禁煙)"
+          },
+          "why": {
+            "en": "ん takes a full beat through the nose. Do not join it to the next vowel.",
+            "ms": "ん mengambil satu ketukan penuh melalui hidung. Jangan sambungkannya dengan vokal berikutnya."
+          }
+        },
+        {
+          "text": "きねん",
+          "meaning": {
+            "en": "きねん = a commemoration (記念)",
+            "ms": "きねん = peringatan (記念)"
+          },
+          "why": {
+            "en": "な行: the tongue touches behind the top teeth and goes straight into the vowel.",
+            "ms": "な行: lidah menyentuh belakang gigi atas dan terus ke vokal."
+          }
+        }
+      ],
+      "frame": "ここは___の場所です。",
+      "rule": {
+        "en": "ん is a beat of its own. Before a vowel or や行, the tongue touches nothing, so きんえん does not become きねん.",
+        "ms": "ん ialah satu ketukan sendiri. Sebelum vokal atau や行, lidah tidak menyentuh apa-apa, jadi きんえん tidak menjadi きねん."
+      }
+    },
+    {
+      "id": "ja-snd-24",
+      "type": "listen",
+      "band": 3,
+      "topic": "n_yo",
+      "context": "Talking about money and years",
+      "options": [
+        {
+          "text": "せんえん",
+          "meaning": {
+            "en": "せんえん = 1,000 yen (千円)",
+            "ms": "せんえん = 1,000 yen (千円)"
+          },
+          "why": {
+            "en": "ん takes a full beat through the nose. Do not join it to the next vowel.",
+            "ms": "ん mengambil satu ketukan penuh melalui hidung. Jangan sambungkannya dengan vokal berikutnya."
+          }
+        },
+        {
+          "text": "せんねん",
+          "meaning": {
+            "en": "せんねん = 1,000 years (千年)",
+            "ms": "せんねん = 1,000 tahun (千年)"
+          },
+          "why": {
+            "en": "な行: the tongue touches behind the top teeth and goes straight into the vowel.",
+            "ms": "な行: lidah menyentuh belakang gigi atas dan terus ke vokal."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ん is a beat of its own. Before a vowel or や行, the tongue touches nothing, so きんえん does not become きねん.",
+        "ms": "ん ialah satu ketukan sendiri. Sebelum vokal atau や行, lidah tidak menyentuh apa-apa, jadi きんえん tidak menjadi きねん."
+      }
+    },
+    {
+      "id": "ja-snd-25",
+      "type": "listen",
+      "band": 3,
+      "topic": "n_yo",
+      "context": "Talking about housing for staff",
+      "options": [
+        {
+          "text": "りょう",
+          "meaning": {
+            "en": "りょう = a dormitory (寮)",
+            "ms": "りょう = asrama (寮)"
+          },
+          "why": {
+            "en": "One beat: glide straight into the vowel, like \"ny\" in Malay \"nyanyi\".",
+            "ms": "Satu ketukan: terus ke vokal, seperti \"ny\" dalam \"nyanyi\"."
+          }
+        },
+        {
+          "text": "りよう",
+          "meaning": {
+            "en": "りよう = use (利用)",
+            "ms": "りよう = penggunaan (利用)"
+          },
+          "why": {
+            "en": "Two beats: say the い sound first, then や, ゆ or よ.",
+            "ms": "Dua ketukan: sebut bunyi い dahulu, kemudian や, ゆ atau よ."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small ゃ, ゅ and ょ join the sound before into one beat: びょ. Big や, ゆ and よ are a beat of their own: びよ.",
+        "ms": "ゃ, ゅ dan ょ kecil bergabung menjadi satu ketukan: びょ. や, ゆ dan よ besar satu ketukan sendiri: びよ."
+      }
+    },
+    {
+      "id": "ja-snd-26",
+      "type": "listen",
+      "band": 3,
+      "topic": "tsu",
+      "context": "Choosing a restaurant",
+      "options": [
+        {
+          "text": "つうか",
+          "meaning": {
+            "en": "つうか = a currency (通貨), or passing (通過)",
+            "ms": "つうか = mata wang (通貨), atau melalui (通過)"
+          },
+          "why": {
+            "en": "つ: the tongue tip touches behind the top teeth, then lets go into \"s\".",
+            "ms": "つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi \"s\"."
+          }
+        },
+        {
+          "text": "ちゅうか",
+          "meaning": {
+            "en": "ちゅうか = Chinese food (中華)",
+            "ms": "ちゅうか = masakan Cina (中華)"
+          },
+          "why": {
+            "en": "ちゅ: like Malay \"cu\", with the tongue further back than つ.",
+            "ms": "ちゅ: seperti \"cu\" dalam bahasa Melayu, lidah lebih ke belakang daripada つ."
+          }
+        }
+      ],
+      "rule": {
+        "en": "つ and ちゅ both start with a stop. For つ the tongue is at the teeth. For ちゅ it is further back, as in Malay \"cuti\".",
+        "ms": "つ dan ちゅ bermula dengan hentian. Bagi つ lidah di gigi. Bagi ちゅ lidah lebih ke belakang, seperti \"cuti\"."
+      }
+    },
+    {
+      "id": "ja-snd-27",
+      "type": "listen",
+      "band": 3,
+      "topic": "tsu",
+      "context": "Talking about sport and lending",
+      "options": [
+        {
+          "text": "かつ",
+          "meaning": {
+            "en": "かつ = to win (勝つ)",
+            "ms": "かつ = menang (勝つ)"
+          },
+          "why": {
+            "en": "つ: the tongue tip touches behind the top teeth, then lets go into \"s\".",
+            "ms": "つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi \"s\"."
+          }
+        },
+        {
+          "text": "かす",
+          "meaning": {
+            "en": "かす = to lend (貸す)",
+            "ms": "かす = meminjamkan (貸す)"
+          },
+          "why": {
+            "en": "す: air flows all the time. The tongue never closes the way.",
+            "ms": "す: udara mengalir sepanjang masa. Lidah tidak menutup laluan."
+          }
+        }
+      ],
+      "rule": {
+        "en": "つ starts with a quick stop, like \"ts\" at the end of \"cats\". す has no stop. Malay has no word that starts with \"ts\".",
+        "ms": "つ bermula dengan hentian pantas, seperti \"ts\" di hujung \"cats\". す tiada hentian. Tiada kata Melayu bermula dengan \"ts\"."
+      }
+    },
+    {
+      "id": "ja-snd-28",
+      "type": "say",
+      "band": 3,
+      "topic": "long",
+      "context": "Talking about school",
+      "text": "弟は高校で数学を教えています。",
+      "focus": [
+        "高校",
+        "数学"
+      ],
+      "rule": {
+        "en": "高校 is こうこう (four beats) and 数学 is すうがく (four beats). Hold both long vowels.",
+        "ms": "高校 ialah こうこう (empat ketukan) dan 数学 ialah すうがく (empat ketukan). Tahan kedua-dua vokal panjang."
+      }
+    },
+    {
+      "id": "ja-snd-29",
+      "type": "say",
+      "band": 3,
+      "topic": "small_tsu",
+      "context": "Telling someone about a delay",
+      "text": "切符をなくしてしまったので、もう一枚買いました。",
+      "focus": [
+        "切符",
+        "しまった"
+      ],
+      "rule": {
+        "en": "切符 is きっぷ: き, one silent beat, then ぷ. しまった has the same stop before た.",
+        "ms": "切符 ialah きっぷ: き, satu ketukan senyap, kemudian ぷ. しまった juga ada hentian sebelum た."
+      }
+    },
+    {
+      "id": "ja-snd-30",
+      "type": "say",
+      "band": 3,
+      "topic": "small_tsu",
+      "context": "Reporting on a test at work",
+      "text": "新しい部品の実験は三日間かかりました。",
+      "focus": [
+        "実験"
+      ],
+      "rule": {
+        "en": "実験 is じっけん (four beats). Without the stop it is 事件, an incident!",
+        "ms": "実験 ialah じっけん (empat ketukan). Tanpa hentian ia menjadi 事件, iaitu kejadian!"
+      }
+    },
+    {
+      "id": "ja-snd-31",
+      "type": "say",
+      "band": 3,
+      "topic": "n_yo",
+      "context": "Making an appointment",
+      "text": "予約の時間は三時から三時半までです。",
+      "focus": [
+        "三時半"
+      ],
+      "rule": {
+        "en": "三時半 is さんじはん. Give each ん its own beat through the nose.",
+        "ms": "三時半 ialah さんじはん. Beri setiap ん satu ketukan sendiri melalui hidung."
+      }
+    },
+    {
+      "id": "ja-snd-32",
+      "type": "say",
+      "band": 3,
+      "topic": "tsu",
+      "context": "Confirming a date",
+      "text": "二日か五日の午後なら空いています。",
+      "focus": [
+        "二日",
+        "五日"
+      ],
+      "rule": {
+        "en": "二日 is ふつか and 五日 is いつか. Both have つ, not す or ちゅ.",
+        "ms": "二日 ialah ふつか dan 五日 ialah いつか. Kedua-duanya ada つ, bukan す atau ちゅ."
+      }
+    },
+    {
+      "id": "ja-snd-33",
+      "type": "listen",
+      "band": 4,
+      "topic": "long",
+      "context": "Reading a business report",
+      "options": [
+        {
+          "text": "しょり",
+          "meaning": {
+            "en": "しょり = processing, handling (処理)",
+            "ms": "しょり = pemprosesan, pengendalian (処理)"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "しょうり",
+          "meaning": {
+            "en": "しょうり = a win, victory (勝利)",
+            "ms": "しょうり = kemenangan (勝利)"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-34",
+      "type": "listen",
+      "band": 4,
+      "topic": "long",
+      "context": "Talking about the company's plans",
+      "options": [
+        {
+          "text": "ほうしん",
+          "meaning": {
+            "en": "ほうしん = a policy, a direction (方針)",
+            "ms": "ほうしん = dasar, hala tuju (方針)"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        },
+        {
+          "text": "ほしん",
+          "meaning": {
+            "en": "ほしん = self-protection (保身)",
+            "ms": "ほしん = menjaga diri (保身)"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        }
+      ],
+      "frame": "来年の___を発表します。",
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-35",
+      "type": "listen",
+      "band": 4,
+      "topic": "long",
+      "context": "Explaining how a product is made",
+      "options": [
+        {
+          "text": "こうてい",
+          "meaning": {
+            "en": "こうてい = a step in making something (工程)",
+            "ms": "こうてい = langkah pengeluaran (工程)"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        },
+        {
+          "text": "こてい",
+          "meaning": {
+            "en": "こてい = fixing in place (固定)",
+            "ms": "こてい = menetapkan pada tempatnya (固定)"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-36",
+      "type": "listen",
+      "band": 4,
+      "topic": "small_tsu",
+      "context": "Reporting to a client",
+      "options": [
+        {
+          "text": "かき",
+          "meaning": {
+            "en": "かき = the following (下記), or summer (夏期)",
+            "ms": "かき = berikut (下記), atau musim panas (夏期)"
+          },
+          "why": {
+            "en": "No stop: the sounds follow straight on, one beat each.",
+            "ms": "Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu."
+          }
+        },
+        {
+          "text": "かっき",
+          "meaning": {
+            "en": "かっき = energy, life (活気)",
+            "ms": "かっき = semangat, kerancakan (活気)"
+          },
+          "why": {
+            "en": "Stop for one silent beat before the next sound, like the catch at the end of Malay \"tak\".",
+            "ms": "Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung \"tak\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-37",
+      "type": "listen",
+      "band": 4,
+      "topic": "small_tsu",
+      "context": "Talking about prices",
+      "options": [
+        {
+          "text": "ぶか",
+          "meaning": {
+            "en": "ぶか = someone who works under you (部下)",
+            "ms": "ぶか = orang bawahan (部下)"
+          },
+          "why": {
+            "en": "No stop: the sounds follow straight on, one beat each.",
+            "ms": "Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu."
+          }
+        },
+        {
+          "text": "ぶっか",
+          "meaning": {
+            "en": "ぶっか = prices, the cost of living (物価)",
+            "ms": "ぶっか = harga barang, kos sara hidup (物価)"
+          },
+          "why": {
+            "en": "Stop for one silent beat before the next sound, like the catch at the end of Malay \"tak\".",
+            "ms": "Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung \"tak\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-38",
+      "type": "listen",
+      "band": 4,
+      "topic": "small_tsu",
+      "context": "Talking about staff and findings",
+      "options": [
+        {
+          "text": "はけん",
+          "meaning": {
+            "en": "はけん = sending staff, a temp worker (派遣)",
+            "ms": "はけん = penghantaran pekerja, pekerja sementara (派遣)"
+          },
+          "why": {
+            "en": "No stop: the sounds follow straight on, one beat each.",
+            "ms": "Tiada hentian: bunyi bersambung terus, satu ketukan setiap satu."
+          }
+        },
+        {
+          "text": "はっけん",
+          "meaning": {
+            "en": "はっけん = a discovery (発見)",
+            "ms": "はっけん = penemuan (発見)"
+          },
+          "why": {
+            "en": "Stop for one silent beat before the next sound, like the catch at the end of Malay \"tak\".",
+            "ms": "Berhenti satu ketukan senyap sebelum bunyi berikutnya, seperti hentian di hujung \"tak\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Small っ is a full silent beat. Close your mouth for the next sound, wait one beat, then let go.",
+        "ms": "っ kecil ialah satu ketukan senyap. Sediakan mulut untuk bunyi berikutnya, tunggu satu ketukan, kemudian lepaskan."
+      }
+    },
+    {
+      "id": "ja-snd-39",
+      "type": "listen",
+      "band": 4,
+      "topic": "long",
+      "context": "Talking about work contracts",
+      "options": [
+        {
+          "text": "こよう",
+          "meaning": {
+            "en": "こよう = employment (雇用)",
+            "ms": "こよう = penggajian (雇用)"
+          },
+          "why": {
+            "en": "Short: one beat only. Say it and stop.",
+            "ms": "Pendek: satu ketukan sahaja. Sebut dan berhenti."
+          }
+        },
+        {
+          "text": "こうよう",
+          "meaning": {
+            "en": "こうよう = autumn leaves (紅葉), or public use (公用)",
+            "ms": "こうよう = daun musim luruh (紅葉), atau kegunaan awam (公用)"
+          },
+          "why": {
+            "en": "Long: hold the vowel for one more full beat, at the same height, with no break.",
+            "ms": "Panjang: tahan vokal satu ketukan lagi, tanpa henti."
+          }
+        }
+      ],
+      "frame": "___について説明します。",
+      "rule": {
+        "en": "Vowel length changes the word. Malay has no long vowels, so the second beat is easy to lose. Tap a beat for each kana.",
+        "ms": "Panjang vokal mengubah perkataan. Bahasa Melayu tiada vokal panjang, jadi ketukan kedua mudah hilang. Ketuk sekali bagi setiap kana."
+      }
+    },
+    {
+      "id": "ja-snd-40",
+      "type": "listen",
+      "band": 4,
+      "topic": "n_yo",
+      "context": "Talking about a machine and a contest",
+      "options": [
+        {
+          "text": "しょう",
+          "meaning": {
+            "en": "しょう = a prize (賞)",
+            "ms": "しょう = hadiah, anugerah (賞)"
+          },
+          "why": {
+            "en": "One beat: glide straight into the vowel, like \"ny\" in Malay \"nyanyi\".",
+            "ms": "Satu ketukan: terus ke vokal, seperti \"ny\" dalam \"nyanyi\"."
+          }
+        },
+        {
+          "text": "しよう",
+          "meaning": {
+            "en": "しよう = use (使用)",
+            "ms": "しよう = penggunaan (使用)"
+          },
+          "why": {
+            "en": "Two beats: say the い sound first, then や, ゆ or よ.",
+            "ms": "Dua ketukan: sebut bunyi い dahulu, kemudian や, ゆ atau よ."
+          }
+        }
+      ],
+      "frame": "___について聞きました。",
+      "rule": {
+        "en": "Small ゃ, ゅ and ょ join the sound before into one beat: びょ. Big や, ゆ and よ are a beat of their own: びよ.",
+        "ms": "ゃ, ゅ dan ょ kecil bergabung menjadi satu ketukan: びょ. や, ゆ dan よ besar satu ketukan sendiri: びよ."
+      }
+    },
+    {
+      "id": "ja-snd-41",
+      "type": "listen",
+      "band": 4,
+      "topic": "n_yo",
+      "context": "Talking about units and places",
+      "options": [
+        {
+          "text": "たんい",
+          "meaning": {
+            "en": "たんい = a unit, a course credit (単位)",
+            "ms": "たんい = unit, jam kredit (単位)"
+          },
+          "why": {
+            "en": "ん takes a full beat through the nose. Do not join it to the next vowel.",
+            "ms": "ん mengambil satu ketukan penuh melalui hidung. Jangan sambungkannya dengan vokal berikutnya."
+          }
+        },
+        {
+          "text": "たに",
+          "meaning": {
+            "en": "たに = a valley (谷)",
+            "ms": "たに = lembah (谷)"
+          },
+          "why": {
+            "en": "な行: the tongue touches behind the top teeth and goes straight into the vowel.",
+            "ms": "な行: lidah menyentuh belakang gigi atas dan terus ke vokal."
+          }
+        }
+      ],
+      "rule": {
+        "en": "ん is a beat of its own. Before a vowel or や行, the tongue touches nothing, so きんえん does not become きねん.",
+        "ms": "ん ialah satu ketukan sendiri. Sebelum vokal atau や行, lidah tidak menyentuh apa-apa, jadi きんえん tidak menjadi きねん."
+      }
+    },
+    {
+      "id": "ja-snd-42",
+      "type": "listen",
+      "band": 4,
+      "topic": "tsu",
+      "context": "Talking about networks and cities",
+      "options": [
+        {
+          "text": "つうしん",
+          "meaning": {
+            "en": "つうしん = communications (通信)",
+            "ms": "つうしん = komunikasi (通信)"
+          },
+          "why": {
+            "en": "つ: the tongue tip touches behind the top teeth, then lets go into \"s\".",
+            "ms": "つ: hujung lidah menyentuh belakang gigi atas, kemudian dilepaskan menjadi \"s\"."
+          }
+        },
+        {
+          "text": "ちゅうしん",
+          "meaning": {
+            "en": "ちゅうしん = the centre (中心)",
+            "ms": "ちゅうしん = pusat (中心)"
+          },
+          "why": {
+            "en": "ちゅ: like Malay \"cu\", with the tongue further back than つ.",
+            "ms": "ちゅ: seperti \"cu\" dalam bahasa Melayu, lidah lebih ke belakang daripada つ."
+          }
+        }
+      ],
+      "rule": {
+        "en": "つ and ちゅ both start with a stop. For つ the tongue is at the teeth. For ちゅ it is further back, as in Malay \"cuti\".",
+        "ms": "つ dan ちゅ bermula dengan hentian. Bagi つ lidah di gigi. Bagi ちゅ lidah lebih ke belakang, seperti \"cuti\"."
+      }
+    },
+    {
+      "id": "ja-snd-43",
+      "type": "say",
+      "band": 4,
+      "topic": "long",
+      "context": "Explaining the plan to head office",
+      "text": "来年度の方針をご報告いたします。",
+      "focus": [
+        "方針",
+        "ご報告"
+      ],
+      "rule": {
+        "en": "方針 is ほうしん and 報告 is ほうこく. A short ほ turns 方針 into 保身, \"protecting yourself\".",
+        "ms": "方針 ialah ほうしん dan 報告 ialah ほうこく. ほ yang pendek menjadikan 方針 sebagai 保身, \"menjaga diri\"."
+      }
+    },
+    {
+      "id": "ja-snd-44",
+      "type": "say",
+      "band": 4,
+      "topic": "small_tsu",
+      "context": "Apologising for a delay",
+      "text": "発送が遅れてしまい、誠に申し訳ございません。",
+      "focus": [
+        "発送"
+      ],
+      "rule": {
+        "en": "発送 is はっそう (four beats): は, a silent beat, then a long そう.",
+        "ms": "発送 ialah はっそう (empat ketukan): は, satu ketukan senyap, kemudian そう panjang."
+      }
+    },
+    {
+      "id": "ja-snd-45",
+      "type": "say",
+      "band": 4,
+      "topic": "small_tsu",
+      "context": "Presenting results",
+      "text": "結果を一つの冊子にまとめました。",
+      "focus": [
+        "結果",
+        "冊子"
+      ],
+      "rule": {
+        "en": "結果 is けっか and 冊子 is さっし. Each has three beats, and the middle one is silent.",
+        "ms": "結果 ialah けっか dan 冊子 ialah さっし. Setiap satu ada tiga ketukan, dan yang tengah senyap."
+      }
+    },
+    {
+      "id": "ja-snd-46",
+      "type": "say",
+      "band": 4,
+      "topic": "n_yo",
+      "context": "Announcing a rule",
+      "text": "会場は全館禁煙となっております。",
+      "focus": [
+        "全館",
+        "禁煙"
+      ],
+      "rule": {
+        "en": "禁煙 is きんえん. Keep the ん apart from the え, or it turns into 記念 (きねん).",
+        "ms": "禁煙 ialah きんえん. Asingkan ん daripada え, jika tidak ia menjadi 記念 (きねん)."
+      }
+    },
+    {
+      "id": "ja-snd-47",
+      "type": "say",
+      "band": 4,
+      "topic": "n_yo",
+      "context": "Talking about a medical check",
+      "text": "午前中は病院で手術の予定が入っております。",
+      "focus": [
+        "病院",
+        "手術"
+      ],
+      "rule": {
+        "en": "病院 is びょういん, not びよういん (hair salon). 手術 is しゅじゅつ: three short beats, slowly at first.",
+        "ms": "病院 ialah びょういん, bukan びよういん (salun rambut). 手術 ialah しゅじゅつ: tiga ketukan pendek, perlahan-lahan dahulu."
+      }
+    },
+    {
+      "id": "ja-snd-48",
+      "type": "say",
+      "band": 4,
+      "topic": "tsu",
+      "context": "Closing a phone call",
+      "text": "追って通知のメールをお送りいたします。",
+      "focus": [
+        "通知"
+      ],
+      "rule": {
+        "en": "通知 is つうち: つ with its little stop, held long, then ち.",
+        "ms": "通知 ialah つうち: つ dengan hentian kecil, panjang, kemudian ち."
+      }
+    },
+    {
+      "id": "ja-snd-49",
+      "type": "say",
+      "band": 4,
+      "topic": "tsu",
+      "context": "Leading a meeting",
+      "text": "次に、二つ目の議題に移ります。",
+      "focus": [
+        "次",
+        "二つ目",
+        "移ります"
+      ],
+      "rule": {
+        "en": "Three つ in one line: つぎ, ふたつめ, うつります. Keep the tongue tip at the teeth.",
+        "ms": "Tiga つ dalam satu ayat: つぎ, ふたつめ, うつります. Kekalkan hujung lidah di gigi."
+      }
+    }
+  ]
+}
