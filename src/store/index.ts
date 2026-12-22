@@ -115,9 +115,15 @@ export interface FocusProgress {
   primer?: Record<string, PrimerRecord>;
   /** Role-plays (src/roleplay): each finished one, by <language>:<pack>/<episode>. */
   roleplays?: Record<string, RolePlayRecord>;
+  /** The free talk arena (src/freetalk): talks finished with each partner, by <language>:<place>/<partner>. */
+  freetalk?: Record<string, FreeTalkRecord>;
 }
 export interface RolePlayRecord {
   aid: 'full' | 'some' | 'none'; // the least help it was finished with
+  times: number;
+  at: number;
+}
+export interface FreeTalkRecord {
   times: number;
   at: number;
 }

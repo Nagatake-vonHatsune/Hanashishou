@@ -53,6 +53,10 @@ const SCREENS = [
   ['roleplay', '#/roleplay'],
   ['roleplay-setup', '#/roleplay/daily-life/mamak_order'],
   ['roleplay-turn', '#/roleplay/daily-life/mamak_order', 'roleplay'],
+  ['arena', '#/arena'],
+  ['arena-setup', '#/arena/mamak/staff'],
+  ['arena-talk', '#/arena/mamak/staff', 'arena'],
+  ['arena-prompt', '#/arena/prompt'],
   ['settings', '#/settings'],
   ['voice', '#/voice'],
 ];
@@ -119,6 +123,12 @@ async function reach(page, hash, how) {
   if (how === 'roleplay') {
     await page.getByTestId('rp-start').click();
     await page.getByTestId('rp-turn').waitFor();
+    return;
+  }
+  if (how === 'arena') {
+    await page.getByTestId('arena-start').click();
+    await page.getByTestId('arena-idea').first().click();
+    await page.waitForTimeout(400);
     return;
   }
   if (how !== 'choice') return;

@@ -58,3 +58,7 @@ export const loadPrimerIndex = () => fetchJson<import('../primer/types').PrimerI
 export const loadPrimerChapter = (id: string) => fetchJson<import('../primer/types').PrimerChapterOut>(`primer/en/${encodeURIComponent(id)}.json`);
 /** An English pack's episodes on paper, for the class booklets (scripts/paper-content.ts). */
 export const loadPaper = (packId: string) => fetchJson<import('../classlesson/paper').PaperPack>(`paper/${encodeURIComponent(packId)}.json`);
+
+/** The free talk arena: every place and partner for the language being learnt, written by scripts/freetalk-content.ts
+ *  (an empty list for a language that has none yet). */
+export const loadFreeTalk = (target: string = currentTarget()) => fetchJson<import('../freetalk/types').FreeTalkIndex>(`freetalk/${target}/index.json`);

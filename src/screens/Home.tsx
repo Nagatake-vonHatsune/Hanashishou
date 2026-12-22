@@ -110,6 +110,7 @@ export function Home() {
           <a class="btn tile" href={href.browse()} data-testid="home-browse">📚 {t('home.browse')} <span class="sub">{t('home.browse.sub')}</span></a>
           <a class="btn tile" href={href.random()} data-testid="home-random">🎲 {t('home.random')}</a>
           <a class="btn tile" href={href.rolePlay()} data-testid="home-roleplay">🎭 {t('roleplay.title')} <span class="sub">{t('roleplay.home.sub')}</span></a>
+          <a class="btn tile" href={href.arena()} data-testid="home-arena">🗣️ {t('arena.title')} <span class="sub">{t('arena.home.sub')}</span></a>
         </div>
       </section>
 
