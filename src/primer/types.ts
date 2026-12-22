@@ -1,15 +1,24 @@
-// The English primer (はじめの英語; Sam's request of 22 December 2026): short chapters for the lowest-level English
-// learners, a gentle way into the scenarios. Each chapter: useful phrases, one or two sentence patterns, a short
+// First steps (Sam's request of 22 December 2026): short chapters for the lowest-level English learners (はじめての英語) and
+// Japanese learners (はじめての日本語), a gentle way into the scenarios. Malay beginners go to Kata-Kata (src/primer/katakata.ts). Each chapter: useful phrases, one or two sentence patterns, a short
 // dialogue, a few practice tasks (the Focus item types without band or topic), a speaking turn, then links on to a
-// real episode and a trouble-spot pack. Authored in content/primer/en/<NN>-<id>.json; the build checks the chapters,
-// adds the titles of the episodes and packs they link to, and writes public/content/primer/en/.
+// real episode and a Focus grammar pack. Authored in content/primer/<lang>/<NN>-<id>.json; the build checks the chapters,
+// adds the titles of the episodes and packs they link to, and writes public/content/primer/<lang>/. Japanese is written
+// with readings inline, {漢字|かんじ}; the build turns them into plain text and the chapter's `ruby` map.
 
+import type { Furigana } from '../content/types';
 import type { TaskItem, Text3 } from '../focus/types';
 
-/** A phrase card: the English, said by the device voice; its meaning in the support language (`gloss.en` is a plain
- *  English note on when to use it, shown when the support language is English); an optional tip. */
+/** The learnt languages with chapters here. */
+export const PRIMER_LANGS = ['en', 'ja'] as const;
+export type PrimerLang = (typeof PRIMER_LANGS)[number];
+export const hasPrimer = (target: string): target is PrimerLang => (PRIMER_LANGS as readonly string[]).includes(target);
+
+/** A phrase card: the phrase, said by the device voice; its meaning in the support language (for English learners
+ *  `gloss.en` is a plain note on when to use it, for the others it is the English meaning); an optional tip. `romaji`
+ *  (Japanese, the first chapters only) helps before the kana are learnt. */
 export interface PrimerPhrase {
   text: string;
+  romaji?: string;
   gloss: Text3;
   note?: Text3;
 }
@@ -21,12 +30,13 @@ export interface PrimerPattern {
   note: Text3;
 }
 
-/** A dialogue line's meaning in the support languages. No English needed: the line itself is the English. */
+/** A dialogue line's meaning in the support languages. English learners need no `en`: the line itself is the English. */
 export type SupportText = Omit<Text3, 'en'> & { en?: string };
 
 export interface PrimerLine {
   speaker: string;
   text: string;
+  romaji?: string;
   gloss: SupportText;
 }
 
@@ -50,8 +60,9 @@ export type PrimerNext =
 /** The same, with titles added by the build (en, ja, ms) and, for an episode, its setting's icon. */
 export type PrimerNextOut = PrimerNext & { title: Text3; icon: string; topicTitle?: Text3 };
 
-/** A practice task: a Focus grammar item without band, topic or work context (choose, fix, build, listen, say). */
-export type PrimerTask = TaskItem & { id: string };
+/** A practice task: a Focus grammar item without band, topic or work context (choose, fix, build, listen, say). `cue`: the
+ *  situation or the meaning to express, in the support language, shown above the task. */
+export type PrimerTask = TaskItem & { id: string; cue?: Text3 };
 
 export interface PrimerChapter {
   id: string;
@@ -68,9 +79,10 @@ export interface PrimerChapter {
   next: PrimerNext[];
 }
 
-export type PrimerChapterOut = Omit<PrimerChapter, 'next'> & { next: PrimerNextOut[] };
+/** `ruby`: readings for every Japanese text the chapter shows, keyed by the exact text (as in the stories' furigana). */
+export type PrimerChapterOut = Omit<PrimerChapter, 'next'> & { next: PrimerNextOut[]; ruby?: Furigana };
 
-/** One entry in public/content/primer/en/index.json. */
+/** One entry in public/content/primer/<lang>/index.json. */
 export interface PrimerMeta {
   id: string;
   order: number;

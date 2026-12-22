@@ -1,7 +1,7 @@
 // Evaluator results (SPEC 6.4). Laid out as one self-contained card so it can be exported or shared later (Phase 3).
 
 import { useEffect, useState } from 'preact/hooks';
-import { loadIndex } from '../content/loader';
+import { loadIndex, loadRolePlays } from '../content/loader';
 import type { EpisodeLink } from '../content/types';
 import { href, useProfile } from '../app/hooks';
 import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
@@ -17,6 +17,7 @@ export function Results({ id }: { id: string }) {
   const profile = useProfile();
   const [feedback, setFeedback] = useState(false);
   const [links, setLinks] = useState<EpisodeLink[]>([]);
+  const [rolePlay, setRolePlay] = useState(false);
   const resPack = profile.history.find((h) => h.id === id)?.packId;
   const resEp = profile.history.find((h) => h.id === id)?.episodeId;
   useEffect(() => {
@@ -24,6 +25,8 @@ export function Results({ id }: { id: string }) {
       const ep = idx.packs.find((p) => p.id === resPack)?.chapters.flatMap((c) => c.episodes).find((e) => e.id === resEp);
       setLinks(ep?.links ?? []);
     });
+    // Only for the language now being learnt: a role-play opens in that language.
+    if (resPack && resEp) void loadRolePlays(resPack).then((r) => setRolePlay(!!r[resEp]));
   }, [resPack, resEp]);
   const result = profile.history.find((h) => h.id === id);
   if (!result) {
@@ -90,6 +93,13 @@ export function Results({ id }: { id: string }) {
         {result.stretched && <p class="framing">🦁 {t('results.stretched')}</p>}
         {result.provisional && <p class="muted small">{t('results.provisional.hint')}</p>}
         <p class="honest">ℹ️ {t('results.honest')}</p>
+        {rolePlay && (result.target ?? 'en') === currentTarget() && (
+          <section class="card rp-invite no-print" data-testid="results-roleplay">
+            <h2>🎭 {t('roleplay.results.title')}</h2>
+            <p>{t('roleplay.results.text')}</p>
+            <a class="btn primary wide" href={href.rolePlay(result.packId, result.episodeId)}>▶ {t('roleplay.start')}</a>
+          </section>
+        )}
 
         <section>
           <h2>{t('results.samples')}</h2>

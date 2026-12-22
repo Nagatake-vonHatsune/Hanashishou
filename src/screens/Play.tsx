@@ -5,7 +5,7 @@ import { loadBuyTime, loadIndex, loadPack } from '../content/loader';
 import { BUY_TIME_SECONDS } from '../app/buytime';
 import { t, cl } from '../i18n';
 import { ChatItem } from '../nodes/ChatItem';
-import { InteractionBar, awaitingLines } from '../nodes/Interaction';
+import { InteractionBar, readNow } from '../nodes/Interaction';
 import { PlayContext, type PlayContextValue } from '../nodes/context';
 import { NotepadPanel } from '../notepad/NotepadPanel';
 import { getProfile } from '../store';
@@ -126,8 +126,8 @@ export function Play({ route }: { route: PlayRoute }) {
   if (!player || !ctx) return <div class="screen center">{t('common.loading')}</div>;
   if (pairMode && !pair) return <PairSetup onStart={setPair} />;
   const roles = pairNames(pair, player.sceneIndex);
-  // The lines waiting for the student's answer are outlined, so the question stands out from the rest of the chat.
-  const awaiting = new Set(awaitingLines(player).map((i) => i.id));
+  // What to read now is outlined: the lines waiting for the student's answer, or the line that has just appeared.
+  const awaiting = new Set(readNow(player, settings.guidance).map((i) => i.id));
 
   const finish = (early: boolean) => {
     const result = player.finish(early);
@@ -225,7 +225,7 @@ export function Play({ route }: { route: PlayRoute }) {
               <OptionRows rows={['audio', 'assist', 'timer', 'textSize']} compact />
               <details class="more-options" data-testid="more-options">
                 <summary>{t('play.moreOptions')}</summary>
-                <OptionRows rows={['guidance', 'notepad', 'lineText', 'autoRead', 'contrast', ...(settings.targetLang === 'ja' ? (['furigana'] as const) : [])]} compact />
+                <OptionRows rows={['guidance', 'nudge', 'notepad', 'lineText', 'autoRead', 'contrast', ...(settings.targetLang === 'ja' ? (['furigana'] as const) : [])]} compact />
               </details>
               <button type="button" class="btn ghost wide" data-testid="play-feedback" onClick={() => { setOptionsOpen(false); setFeedbackOpen(true); }}>
                 💬 {t('fb.scene')}

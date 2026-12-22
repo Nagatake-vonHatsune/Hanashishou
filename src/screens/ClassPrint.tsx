@@ -1,7 +1,7 @@
 // Class lesson booklets on A4 (Sam, 22 Dec 2026: «print out the lesson ala Cikgu Sensai»): #/class/<pack>/<chapter>/<part>/print,
 // with /teacher for the teacher copy and -b or -c for another version. The lesson's seven parts become Cikgu Sensai style worksheet
 // sections: grammar items with lettered options and writing lines, each episode's opener and script (at each choice, the replies the
-// app offers: the learner picks one and says it), the Focus lesson's steps, the talk card and Part 5 questions. Learner copies have
+// app offers: the learner picks one and says it) and role-play (say it, then write one way), the Focus lesson's steps, the talk card and Part 5 questions. Learner copies have
 // name, class and date lines and no answers; the teacher copy shows each reply's level and tone, marks the answers and ends with the
 // key. Printed through the browser's own print sheet (A4 portrait; a phone can save a PDF). Nothing is saved.
 import { useEffect, useState } from 'preact/hooks';
@@ -10,11 +10,12 @@ import { href } from '../app/hooks';
 import { letter, optionOrder, paperExam, paperGrammar, PAPER_EXAM, PAPER_GRAMMAR, parsePrintArg, printArg, printSeed, PRINT_KINDS, PRINT_VERSIONS, seeded, shuffled, boldRuns, unbracket, type PrintKind, type PrintVersion } from '../classlesson/booklet';
 import type { PaperLine, PaperOption, PaperPack } from '../classlesson/paper';
 import { CLASS_STAGE_MINUTES, type ClassLesson, type ClassStageId, type ClassStep } from '../classlesson/plan';
-import { loadExamBank, loadFocusLesson, loadFocusPack, loadPaper } from '../content/loader';
+import { loadExamBank, loadFocusLesson, loadFocusPack, loadPaper, loadRolePlays } from '../content/loader';
 import type { ExamBank, ExamQuestion } from '../exam/types';
 import { txIn } from '../focus/logic';
 import type { GrammarItem, GrammarPack, Lesson as FocusLesson, LessonStep, TalkCard, TalkPack, Text3 } from '../focus/types';
 import { cl, t } from '../i18n';
+import type { RolePlay, RolePlayPack } from '../roleplay/shape';
 
 interface Data {
   grammar: Record<string, GrammarPack>;
@@ -22,6 +23,7 @@ interface Data {
   lessons: Record<string, FocusLesson>;
   exam: ExamBank | null;
   paper: PaperPack | null;
+  roleplays: RolePlayPack;
 }
 
 /** A section's numbering and its key, filled while the section is drawn. */
@@ -234,6 +236,42 @@ function Episode({ sheet, data, packId, episodeId }: { sheet: Sheet; data: Data;
   );
 }
 
+// ---------------------------------------------------------------- role-plays
+
+/** The role-play after an episode: a partner reads the other person, the learner says and then writes their part. */
+function RolePlayBlock({ sheet, rp, who, title, ui }: { sheet: Sheet; rp: RolePlay; who: string; title: string; ui: string }) {
+  const turns = rp.turns.map((x) => ({ ...x, n: sheet.next(`${x.easy} / ${x.full}`) }));
+  const { order, answer } = optionOrder(rp.catch.options.length, sheet.rng);
+  const n = sheet.next(`${letter(answer)} · ${rp.catch.options[0]}`);
+  return (
+    <div class="cp-roleplay">
+      <h3 class="cp-block">🎭 {t('roleplay.title')}: {title}</h3>
+      <div class="cp-doc-box"><p>{txIn(rp.setup, ui)}</p></div>
+      <Instr k="classprint.do.roleplay" />
+      <ol class="cp-script">
+        {turns.map((x) => (
+          <>
+            {x.them && <li class="cp-say"><b>{who}:</b> {x.them}</li>}
+            <li class="cp-turn">
+              <span class="cp-num">{x.n}.</span> {txIn(x.goal, ui)} <span class="cp-small">({x.keys.join(', ')})</span>
+              <WriteOn sheet={sheet} answer={x.easy} />
+              {sheet.answers && <p class="cp-small">{x.full}</p>}
+            </li>
+          </>
+        ))}
+        {sheet.answers && <li class="cp-say"><b>{who}:</b> {rp.end}</li>}
+      </ol>
+      <ol class="cp-items">
+        <Item n={n}>
+          <p class="cp-small">{t('classprint.catch')}</p>
+          <p class="cp-q">{rp.catch.q}</p>
+          <Opts sheet={sheet} list={order.map((i) => rp.catch.options[i])} right={[answer]} />
+        </Item>
+      </ol>
+    </div>
+  );
+}
+
 // ---------------------------------------------------------------- the Focus lesson
 
 function lessonStep(sheet: Sheet, st: LessonStep, ui: string) {
@@ -341,6 +379,10 @@ function stepBlock(sheet: Sheet, step: ClassStep, data: Data, ui: string) {
     }
     case 'episode':
       return <Episode sheet={sheet} data={data} packId={step.packId} episodeId={step.episodeId} />;
+    case 'roleplay': {
+      const rp = data.roleplays[step.episodeId];
+      return rp ? <RolePlayBlock sheet={sheet} rp={rp} who={data.paper?.characters[rp.who] ?? rp.who} title={cl(`episode.${step.episodeId}.title`, step.packId)} ui={ui} /> : null;
+    }
     case 'lesson': {
       const l = data.lessons[step.id];
       return l ? <FocusLessonBlock sheet={sheet} lesson={l} ui={ui} /> : null;
@@ -367,13 +409,15 @@ export function ClassPrint({ lesson, arg, uiLang }: { lesson: ClassLesson; arg?:
       Promise.all(lessonIds.map((id) => soft(loadFocusLesson(id)))),
       soft(loadExamBank()),
       soft(loadPaper(lesson.packId)),
-    ]).then(([g, talk, ls, exam, paper]) =>
+      loadRolePlays(lesson.packId, 'en'),
+    ]).then(([g, talk, ls, exam, paper, roleplays]) =>
       setData({
         grammar: Object.fromEntries(g.flatMap((p): Array<[string, GrammarPack]> => (p ? [[p.id, p]] : []))),
         talk,
         lessons: Object.fromEntries(ls.flatMap((l): Array<[string, FocusLesson]> => (l ? [[l.id, l]] : []))),
         exam,
         paper,
+        roleplays,
       }),
     );
   }, [lesson.id]);

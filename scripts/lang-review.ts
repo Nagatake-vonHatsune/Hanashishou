@@ -112,6 +112,37 @@ if (fs.existsSync(primerDir)) {
   }
 }
 
+// ---------- First steps in Japanese and the kana sets: the Japanese is learnt, the explanations are English and Malay ----------
+const primerJa = path.join(C, 'primer', 'ja');
+if (fs.existsSync(primerJa)) {
+  type O = Record<string, unknown>;
+  const str = (v: unknown) => (typeof v === 'string' ? v : '');
+  /** Rows of [where, the Japanese (readings in brackets), English, Malay]. */
+  const rows = (v: unknown, key: string, out: [string, string, string, string][]) => {
+    if (Array.isArray(v)) return v.forEach((x, i) => rows(x, `${key}[${i + 1}]`, out));
+    if (!v || typeof v !== 'object') return;
+    const o = v as O;
+    const jp = str(o.text) || str(o.target) || str(o.sentence) || str(o.prompt) || str(o.frame) || str(o.t) || str(o.c);
+    const g = (o.gloss ?? o.why ?? o.rule ?? o.note ?? (typeof o.en === 'string' ? o : undefined)) as O | undefined;
+    if (jp || typeof o.en === 'string') out.push([key, o.r ? `${jp} (${str(o.r)})` : jp || str(o.ja), str(g?.en), str(g?.ms)]);
+    if (typeof o.en === 'string') return;
+    for (const [k, x] of Object.entries(o)) {
+      if (Array.isArray(x) && x.every((y) => typeof y === 'string')) x.forEach((y, i) => out.push([`${key}.${k}[${i + 1}]`, y as string, '', '']));
+      else if (!(jp && x === g)) rows(x, key ? `${key}.${k}` : k, out);
+    }
+  };
+  const read = (s: string) => s.replace(/\{([^{}|]+)\|([^{}|]+)\}/g, '$1($2)');
+  md += `# First steps in Japanese\n\nJapanese learners only (content/primer/ja/ and content/kana/ja.json). The Japanese is what learners practise, with its readings in brackets; check that it is natural and that the readings are right. The English and Malay columns are the meanings and explanations. Drafts for native review.\n\n`;
+  const files = [...fs.readdirSync(primerJa).filter((x) => x.endsWith('.json')).sort().map((x) => ['primer', 'ja', x]), ['kana', 'ja.json']];
+  for (const f of files) {
+    const out: [string, string, string, string][] = [];
+    rows(JSON.parse(fs.readFileSync(path.join(C, ...f), 'utf8')), '', out);
+    md += `## first steps: ${f.join('/').replace('.json', '')}\n\n| Key | 日本語 | English | Bahasa Melayu |\n|---|---|---|---|\n`;
+    for (const [k, j, e, m] of out) md += `| \`${k}\` | ${cell(read(j))} | ${cell(e)} | ${cell(m)} |\n`;
+    md += '\n';
+  }
+}
+
 // ---------- Free talk arena: partner lines, ideas and notes inline as { en, ja, ja_en, ms } ----------
 const talkRoot = path.join(C, 'freetalk');
 for (const lang of fs.existsSync(talkRoot) ? fs.readdirSync(talkRoot).sort() : []) {
@@ -173,6 +204,37 @@ for (const target of fs.existsSync(path.join(C, 'targets')) ? fs.readdirSync(pat
     if (Object.keys(traps).length) {
       md += `\nWrong replies (${info.name}; meant to be wrong, please check that each is wrong for the reason given):\n\n| Ladder | Bands | Wrong reply | Kind | ${['English', ...support.map((l) => LANG_NAMES[l])].join(' | ')} |\n|---|---|---|---|${['en', ...support].map(() => '---').join('|')}|\n`;
       for (const [k, list] of Object.entries(traps)) for (const x of list) md += `| \`${k}\` | ${x.bands.join(', ')} | ${cell(x.text)} | ${x.kind} | ${['en', ...support].map((l) => cell(x.why[l])).join(' | ')} |\n`;
+    }
+    md += '\n';
+  }
+}
+
+// ---------- Role-plays (content/roleplays/): the situation and goals, then the Malay and Japanese talk itself ----------
+const playsDir = path.join(C, 'roleplays');
+if (fs.existsSync(playsDir)) {
+  type T3 = { en?: string; ja?: string; ms?: string };
+  type Talk = { who: string; setup?: T3; goals?: Record<string, T3>; turns: { them?: string; keys: string[]; easy: string; full: string }[]; end: string; catch: { q: string; options: string[] } };
+  md += `# Role-plays\n\nAfter each episode (content/roleplays/). First the situation and what to say in each turn, then the talk in Malay and in Japanese: the other person's line, the easy line (bands 1 and 2) and the full line (bands 3 and 4). Drafts for native review.\n\n`;
+  for (const f of fs.readdirSync(playsDir).filter((x) => x.endsWith('.json')).sort()) {
+    const plays = JSON.parse(fs.readFileSync(path.join(playsDir, f), 'utf8')) as Record<string, { setup: T3; goals: T3[]; targets: Record<string, Talk> }>;
+    md += `## role-plays: ${f.replace('.json', '')}\n\n| Key | English | 日本語 | Bahasa Melayu |\n|---|---|---|---|\n`;
+    const row = (k: string, v?: T3) => v && (md += `| \`${k}\` | ${cell(v.en)} | ${cell(v.ja)} | ${cell(v.ms)} |\n`);
+    for (const [id, p] of Object.entries(plays)) {
+      row(`${id}.setup`, p.setup);
+      p.goals.forEach((g, n) => row(`${id}.${n + 1}`, g));
+      for (const [l, x] of Object.entries(p.targets)) {
+        row(`${id}.${l}.setup`, x.setup);
+        for (const [n, g] of Object.entries(x.goals ?? {})) row(`${id}.${l}.${n}`, g);
+      }
+    }
+    for (const l of ['ms', 'ja']) {
+      md += `\n### ${f.replace('.json', '')}: the talk in ${LANG_NAMES[l]}\n\n| Turn | Other person | Easy | Full | Key words |\n|---|---|---|---|---|\n`;
+      for (const [id, p] of Object.entries(plays)) {
+        const x = p.targets[l];
+        if (!x) continue;
+        x.turns.forEach((t, n) => (md += `| \`${id}.${n + 1}\` | ${cell(t.them)} | ${cell(t.easy)} | ${cell(t.full)} | ${cell(t.keys.join('; '))} |\n`));
+        md += `| \`${id}.end\` | ${cell(x.end)} | ${cell(x.catch.q)} | ${cell(x.catch.options.join(' / '))} | |\n`;
+      }
     }
     md += '\n';
   }

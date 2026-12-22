@@ -4,6 +4,7 @@
 import { useMemo, useState } from 'preact/hooks';
 import { t } from '../../i18n';
 import { BilingualText } from '../../nodes/BilingualText';
+import { ActionLine } from '../../nudge/ActionLine';
 import { builderScore, shuffle, tileSalt } from '../sentence-builder/logic';
 import { joinTiles } from '../../i18n/text';
 import type { MinigameModule, MinigameProps } from '../types';
@@ -30,6 +31,7 @@ function PhraseFit({ data, hint, onDone, say }: MinigameProps<PhraseFitData>) {
   return (
     <div class="game phrase-fit">
       <div class="game-title">{t('game.phrase_fit')}</div>
+      {!s.solved && <ActionLine kind="phrase" />}
       {hint && <BilingualText value={hint} class="game-hint" />}
       <ol class="pf-slots">
         {target.map((c, i) => {

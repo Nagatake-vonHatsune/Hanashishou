@@ -575,6 +575,49 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .guide-sit { font-size: 0.85rem; color: var(--muted); }
 .guide-more { font-size: 0.85rem; background: var(--accent-soft); border-radius: 8px; padding: 6px 8px; margin-top: 4px !important; }
 .guide-minimal { padding: 4px 8px; }
+/* The path of a turn: 1 scene, 2 their line, 3 your turn. */
+.guide-path { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 0.8rem; color: var(--muted); }
+.guide-path li { display: flex; align-items: center; gap: 4px; }
+.guide-path li + li::before { content: '›'; margin-right: 8px; }
+.guide-path .now { color: var(--text); font-weight: 700; }
+.guide-n { display: inline-grid; place-items: center; min-width: 1.35em; height: 1.35em; border-radius: 1em; border: 1px solid currentColor; font-size: 0.85em; line-height: 1; }
+.guide-path .now .guide-n { background: var(--text); color: var(--surface); border-color: var(--text); }
+.guide-quiet .guide-do { font-size: 0.85rem; }
+/* A phone held sideways: the path and the instruction share the line, and only the current step has its name. */
+@media (orientation: landscape) and (max-height: 519px) {
+  .guide-path { flex-wrap: nowrap; }
+  .guide-path li:not(.now) { font-size: 0; gap: 0; }
+  .guide-path li:not(.now) .guide-n { font-size: 0.7rem; }
+  .guide-path li + li::before { font-size: 0.8rem; margin-right: 6px; }
+  .guide { flex-direction: row; flex-wrap: wrap; align-items: center; column-gap: 10px; }
+  .guide-row { flex: 1; min-width: 60%; }
+  .guide-more { flex-basis: 100%; }
+}
+
+/* ---------- action line and gentle nudge (src/nudge) ---------- */
+.action-line { margin: 0; font-weight: 700; }
+/* In a scene the step guide already says it. */
+.action-bar > .game .action-line { display: none; }
+/* The nudge: a soft outline on the next step and a short tip. Three slow pulses (under five seconds, far below three
+   flashes a second), then the outline stays still; with reduced motion it never pulses. */
+.nudge-target { outline: 3px solid var(--accent); outline-offset: 5px; border-radius: 14px; animation: nudge-pulse 1.4s ease-in-out 3; }
+@keyframes nudge-pulse {
+  0%, 100% { box-shadow: 0 0 0 5px transparent; }
+  50% { box-shadow: 0 0 0 11px color-mix(in srgb, var(--accent) 45%, transparent); }
+}
+/* The action bar scrolls, and would cut an outline drawn outside its edges. */
+.action-bar .nudge-target { outline-offset: 2px; }
+.nudge-tip {
+  position: fixed; left: 50%; transform: translateX(-50%); z-index: 25; width: max-content; max-width: min(440px, calc(100% - 24px));
+  display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 14px; border-radius: 14px; background: var(--text); color: var(--surface); box-shadow: var(--shadow);
+}
+.nudge-tip[hidden] { display: none; }
+.nudge-tip[data-side='top'] { top: calc(64px + env(safe-area-inset-top)); }
+.nudge-close { flex: none; min-width: 44px; min-height: 44px; border: 0; border-radius: 10px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.nudge-close:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+.nudge-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .nudge-target { animation: none; } }
+@media print { .nudge-tip, .nudge-live { display: none; } }
 
 /* Why it was wrong, and the short practice branch */
 .quiz-why { display: flex; flex-direction: column; gap: 6px; }
@@ -718,6 +761,8 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 }
 
 /* the line(s) waiting for an answer: outlined, so the question stands out from the rest of the conversation */
+/* ... and, while Continue waits, the line or narration to read now */
+.narration.awaiting { outline: 2px solid color-mix(in srgb, var(--accent) 45%, transparent); outline-offset: 2px; border-radius: 10px; }
 .msg.awaiting .bubble { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent), var(--shadow); }
 
 /* ---------- Focus packs (集中練習) ---------- */
@@ -725,6 +770,9 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .focus-lesson-group { margin-top: 14px; }
 .focus-lesson-group > h3 { margin: 0 0 8px; }
 .focus-pack-group { margin-top: 18px; }
+[data-testid='focus-silap'] { margin-top: 10px; }
+.focus-silap { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 2px; }
+.focus-silap a { display: inline-block; padding: 6px 0; font-weight: 600; }
 .focus-pack-group > h2 { margin: 0 0 4px; }
 .focus-pack { display: flex; gap: 12px; align-items: flex-start; color: inherit; text-decoration: none; }
 .focus-pack-icon { font-size: 2rem; line-height: 1; }
@@ -946,7 +994,6 @@ mark.focus-sound { font-weight: 700; }
 .lesson-fix, .lesson-fixed { margin: 2px 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .lesson-fixed { font-weight: 600; }
 .lesson-spot-sentence { font-size: 1.15rem; margin: 0; padding: 8px 12px; border-radius: 12px; border: 2px dashed var(--miss); }
-.lesson-say-aloud { margin: 0; font-weight: 700; }
 .lesson-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .lesson-line { width: 100%; text-align: left; font: inherit; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
 .lesson-line.fine { color: var(--muted); border-style: dashed; }
@@ -1057,6 +1104,70 @@ mark.focus-sound { font-weight: 700; }
 .class-list .class-item { width: 100%; }
 .class-chip { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60; padding: 10px 14px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; box-shadow: 0 2px 10px rgb(0 0 0 / 25%); }
 
+/* role-plays (src/screens/RolePlay.tsx) and the help-level picker (src/aid) */
+.aid-picker { display: grid; gap: 6px; }
+.roleplay .chips { margin: 4px 0; }
+.rp-pack h2 { margin: 0.8em 0 0.3em; font-size: 1.05em; }
+.rp-log, .rp-now { display: flex; flex-direction: column; gap: 10px; }
+.rp-past { display: flex; flex-direction: column; gap: 8px; opacity: 0.85; }
+.roleplay .msg { flex-direction: column; gap: 2px; }
+.roleplay .msg.me { align-items: flex-end; }
+.roleplay .msg .bubble { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.roleplay .msg .link-btn { margin: 0; padding: 4px 0; min-height: 32px; color: var(--text); }
+.roleplay .speech-controls { margin-left: 0; }
+.rp-name { font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+.rp-them.live .bubble { border-color: var(--accent); font-size: 1.1em; }
+.rp-count { margin: 0; }
+.rp-you { display: grid; gap: 10px; border-color: var(--accent); }
+.rp-goal p { margin: 0; font-size: 1.05em; }
+.rp-keys { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.rp-keys li { padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--text); font-weight: 600; }
+.rp-line { display: grid; gap: 4px; border-left: 3px solid var(--accent); padding-left: 10px; }
+.rp-way { margin: 0; font-size: 1.1em; font-weight: 600; }
+.rp-aid summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.rp-next { display: grid; gap: 8px; margin: 10px 0; }
+.roleplay .aid-picker + .card-kicker { margin-top: 14px; }
+.screen.focus-class.roleplay .scene-image img { max-height: 38vh; }
+.screen.focus-class .rp-name { font-size: 0.7em; }
+.screen.focus-class .rp-them.live .bubble { font-size: 1.35em; }
+.screen.focus-class .rp-goal p { font-size: 1.15em; }
+.screen.focus-class .rp-goal .support { font-size: 0.9em; }
+.screen.focus-class .rp-way { font-size: 1.15em; }
+.screen.focus-class .rp-aid summary { font-size: 0.8em; min-height: max(44px, 2em); }
+/* class view: only the talk in hand stays on the screen, so the line and the buttons fit without scrolling */
+.screen.focus-class .rp-log { display: none; }
+@media (min-width: 700px) {
+  .screen.focus-class .rp-now { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 0.6em 1.2em; align-items: start; }
+  .screen.focus-class .rp-now > .rp-aid { grid-column: 1; }
+  .screen.focus-class .rp-now > .card { grid-column: 2; grid-row: 1 / span 3; }
+}
+
+/* Kana and first kanji (src/screens/Kana.tsx), and the Japanese beginner chapters */
+.kana-shelves h2, .kana-shelf h3 { margin: 10px 0 2px; }
+.kana-shelves h2 { font-size: 1.1rem; }
+.kana-shelf h3 { font-size: 0.95rem; }
+.kana-sets { list-style: none; padding: 0; margin: 6px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5em, 1fr)); gap: 8px; }
+.kana-sets .btn.tile { width: 100%; height: 100%; }
+.kana-set.next { border-color: var(--accent); }
+.kana-sample { display: block; font-size: 1.25em; letter-spacing: 0.04em; white-space: nowrap; }
+.kana-chart { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.kana-chart.kanji { grid-template-columns: repeat(auto-fill, minmax(6.5em, 1fr)); }
+.kana-cell { width: 100%; height: 100%; min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 6px 2px; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
+.kana-cell:disabled { cursor: default; opacity: 1; }
+.kana-char { font-size: 1.7em; line-height: 1.2; }
+.kana-sound { font-size: 0.8rem; color: var(--muted); }
+.kana-gloss { font-size: 0.8rem; text-align: center; overflow-wrap: anywhere; }
+.kana-words { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-direction: column; gap: 6px; text-align: left; }
+.kana-words li { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+.kana-word { font-size: 1.25em; }
+.kana-word-gloss { margin-left: auto; text-align: right; }
+.kana-prompt { font-size: 1.6em; text-align: center; margin: 8px 0; }
+.kana-prompt.jp { font-size: 2.6em; line-height: 1.2; }
+.kana-options .quiz-option { font-size: 1.15em; }
+.kana-entry strong { font-size: 1.3em; }
+.primer-romaji { margin: 0; }
+.primer-cue { display: flex; gap: 6px; align-items: flex-start; margin-bottom: 8px; }
+
 /* ---------- class lesson booklets (src/screens/ClassPrint.tsx; Sam, 22 Dec 2026: «print out the lesson ala Cikgu Sensai») ----------
    A paper preview on screen in every theme (the printout is black on white), A4 portrait on paper: Cikgu Sensai style worksheet
    sections, numbered items, lettered options (the right one ringed on the teacher copy), writing lines, the key on its own page. */
@@ -1116,7 +1227,7 @@ mark.focus-sound { font-weight: 700; }
 
 /* the free talk arena and its prompt builder (src/screens/FreeTalk.tsx, FreeTalkPrompt.tsx) */
 .arena h2 { margin: 6px 0 4px; font-size: 1.1rem; }
-.arena .card-kicker { margin: 10px 0 4px; }
+.arena .card-kicker { margin: 10px 0 4px; font-size: 0.85rem; }
 .arena-place .tiles { margin-top: 4px; }
 .arena-options { display: grid; gap: 6px; }
 .arena-log { display: flex; flex-direction: column; gap: 12px; margin: 10px 0; }

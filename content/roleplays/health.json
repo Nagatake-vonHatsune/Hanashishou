@@ -1,0 +1,1507 @@
+{
+ "clinic_visit": {
+  "setup": {
+   "en": "You hurt your ankle playing badminton. You see the doctor.",
+   "ja": "バドミントンで足首を痛めました。医者にみてもらいます。",
+   "ms": "Buku lali anda cedera semasa bermain badminton. Anda berjumpa doktor."
+  },
+  "goals": [
+   {
+    "en": "Say you hurt your ankle playing badminton last night.",
+    "ja": "昨日の夜、バドミントンで足首を痛めたと言う。",
+    "ms": "Kata buku lali anda cedera semasa main badminton malam tadi."
+   },
+   {
+    "en": "Say you can walk, but it hurts on the stairs.",
+    "ja": "歩けるが、階段で痛いと言う。",
+    "ms": "Kata anda boleh berjalan, tetapi sakit bila naik tangga."
+   },
+   {
+    "en": "Say you put ice on it, but took no medicine.",
+    "ja": "冷やしたが、薬は飲んでいないと言う。",
+    "ms": "Kata anda sudah letak ais, tetapi tidak makan ubat."
+   },
+   {
+    "en": "Ask when you can play again.",
+    "ja": "いつまたできるか聞く。",
+    "ms": "Tanya bila boleh main semula."
+   },
+   {
+    "en": "Repeat the advice: rest for two weeks, and keep the foot up.",
+    "ja": "アドバイスを繰り返す（2週間休む、足を高くする）。",
+    "ms": "Ulang nasihatnya: rehat dua minggu, dan letak kaki tinggi."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Dr Wong",
+    "turns": [
+     {
+      "them": "Hello, have a seat. What happened?",
+      "keys": [
+       "hurt my ankle",
+       "badminton",
+       "last night"
+      ],
+      "easy": "I hurt my ankle last night. I was playing badminton.",
+      "full": "I twisted my ankle playing badminton last night. I think I landed on it badly."
+     },
+     {
+      "them": "Ouch. Can you walk on it?",
+      "keys": [
+       "can walk",
+       "hurts",
+       "stairs"
+      ],
+      "easy": "I can walk, but it hurts on the stairs.",
+      "full": "I can get around all right, but going up and down stairs really hurts."
+     },
+     {
+      "them": "Have you done anything for it so far?",
+      "keys": [
+       "ice",
+       "no medicine"
+      ],
+      "easy": "I put ice on it. I didn't take any medicine.",
+      "full": "I iced it for a while last night, but I haven't taken anything for it."
+     },
+     {
+      "them": "Good, that was the right thing to do. Nothing is broken. It's a small sprain.",
+      "keys": [
+       "when",
+       "play again"
+      ],
+      "easy": "When can I play again?",
+      "full": "That's a relief. How long before I can get back on the court?"
+     },
+     {
+      "them": "Not yet! Rest it for two weeks, and keep your foot up when you sit.",
+      "keys": [
+       "two weeks",
+       "foot up"
+      ],
+      "easy": "Rest for two weeks, and keep my foot up. OK.",
+      "full": "So, two weeks off, and foot up whenever I'm sitting down. I'll be good, I promise."
+     }
+    ],
+    "end": "Good. If it's still swollen on Monday, come back and see me.",
+    "catch": {
+     "q": "When should you come back if it's still swollen?",
+     "options": [
+      "On Monday",
+      "In two weeks",
+      "Tomorrow"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Dr Wong",
+    "turns": [
+     {
+      "them": "Helo, sila duduk. Apa dah jadi?",
+      "keys": [
+       "buku lali",
+       "badminton",
+       "malam tadi"
+      ],
+      "easy": "Buku lali saya cedera malam tadi. Saya main badminton.",
+      "full": "Buku lali saya terseliuh masa main badminton malam tadi. Rasanya salah pijak."
+     },
+     {
+      "them": "Aduh. Boleh berjalan tak?",
+      "keys": [
+       "boleh berjalan",
+       "sakit",
+       "tangga"
+      ],
+      "easy": "Boleh berjalan, tapi sakit bila naik tangga.",
+      "full": "Berjalan boleh lagi, tapi bila naik turun tangga, memang sakit."
+     },
+     {
+      "them": "Dah buat apa-apa setakat ini?",
+      "keys": [
+       "letak ais",
+       "tak makan ubat"
+      ],
+      "easy": "Saya letak ais. Saya tak makan ubat.",
+      "full": "Malam tadi saya dah tuam dengan ais, tapi belum makan apa-apa ubat."
+     },
+     {
+      "them": "Bagus, memang betul begitu. Tulang tak patah. Terseliuh sikit saja.",
+      "keys": [
+       "bila",
+       "main semula"
+      ],
+      "easy": "Bila saya boleh main semula?",
+      "full": "Lega saya dengar. Agak-agak bila saya boleh turun gelanggang balik?"
+     },
+     {
+      "them": "Belum lagi! Rehat dua minggu, dan bila duduk, letak kaki tinggi sikit.",
+      "keys": [
+       "dua minggu",
+       "kaki tinggi"
+      ],
+      "easy": "Rehat dua minggu, dan letak kaki tinggi. Okey.",
+      "full": "Jadi, dua minggu rehat, dan bila duduk, kaki kena tinggi. Baik, saya ikut."
+     }
+    ],
+    "end": "Bagus. Kalau hari Isnin masih bengkak, datang jumpa saya semula.",
+    "catch": {
+     "q": "Kalau masih bengkak, bila perlu datang semula?",
+     "options": [
+      "Hari Isnin",
+      "Dua minggu lagi",
+      "Esok"
+     ]
+    }
+   },
+   "ja": {
+    "who": "渡辺先生",
+    "turns": [
+     {
+      "them": "こんにちは。どうぞおかけください。どうしましたか。",
+      "keys": [
+       "足首",
+       "痛めました",
+       "バドミントン"
+      ],
+      "easy": "昨日の夜、バドミントンで足首を痛めました。",
+      "full": "昨日の夜、バドミントンをしていて、足首をひねってしまったんです。"
+     },
+     {
+      "them": "それは痛いですね。歩けますか。",
+      "keys": [
+       "歩けます",
+       "階段",
+       "痛い"
+      ],
+      "easy": "歩けますが、階段で痛いです。",
+      "full": "普通に歩く分には大丈夫なんですが、階段の上り下りがつらくて…。"
+     },
+     {
+      "them": "何か手当てはしましたか。",
+      "keys": [
+       "冷やしました",
+       "薬は飲んでいません"
+      ],
+      "easy": "冷やしました。薬は飲んでいません。",
+      "full": "昨日の夜、しばらく冷やしました。薬はまだ何も飲んでいません。"
+     },
+     {
+      "them": "それでいいですよ。骨は大丈夫です。軽いねんざですね。",
+      "keys": [
+       "いつ",
+       "またできますか"
+      ],
+      "easy": "いつ、またバドミントンができますか。",
+      "full": "安心しました。どのくらいで、また運動できるようになりますか。"
+     },
+     {
+      "them": "まだですよ。二週間は休んで、座るときは足を高くしてください。",
+      "keys": [
+       "二週間",
+       "休む",
+       "足を高く"
+      ],
+      "easy": "二週間休んで、足を高くするんですね。わかりました。",
+      "full": "二週間は運動しないで、座るときは足を高く、ですね。気をつけます。"
+     }
+    ],
+    "end": "はい。もし月曜日にまだはれていたら、もう一度来てください。",
+    "catch": {
+     "q": "まだはれていたら、いつ来ますか。",
+     "options": [
+      "月曜日",
+      "二週間後",
+      "明日"
+     ]
+    }
+   }
+  }
+ },
+ "dentist_booking": {
+  "setup": {
+   "en": "A tooth has hurt since last night. You call the dentist and hope to be seen today.",
+   "ja": "昨日の夜から歯が痛いです。今日みてもらいたくて、歯医者に電話します。",
+   "ms": "Gigi anda sakit sejak malam tadi. Anda menelefon klinik gigi dan berharap dapat jumpa doktor hari ini."
+  },
+  "goals": [
+   {
+    "en": "Say you have toothache, and ask if they can see you today.",
+    "ja": "歯が痛いと言い、今日みてもらえるか聞く。",
+    "ms": "Kata anda sakit gigi, dan tanya sama ada boleh datang hari ini."
+   },
+   {
+    "en": "Say which tooth: at the back, on the left.",
+    "ja": "どの歯か言う（左の奥）。",
+    "ms": "Beritahu gigi yang mana: di belakang, sebelah kiri."
+   },
+   {
+    "en": "Say you can come at any time today.",
+    "ja": "今日なら何時でも行けると言う。",
+    "ms": "Kata anda boleh datang bila-bila masa hari ini."
+   },
+   {
+    "en": "Accept half past four, and ask about the price.",
+    "ja": "4時半でいいと言い、値段を聞く。",
+    "ms": "Setuju pukul empat setengah, dan tanya harganya."
+   },
+   {
+    "en": "Ask if you can eat before you come.",
+    "ja": "行く前に食べてもいいか聞く。",
+    "ms": "Tanya sama ada boleh makan sebelum datang."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Dental receptionist",
+    "turns": [
+     {
+      "them": "Smile Dental, good morning. How can I help?",
+      "keys": [
+       "toothache",
+       "today"
+      ],
+      "easy": "I have toothache. Can the dentist see me today?",
+      "full": "Hi, I've had bad toothache since last night. Is there any chance of being seen today?"
+     },
+     {
+      "them": "Oh dear. Which tooth is it?",
+      "keys": [
+       "at the back",
+       "on the left"
+      ],
+      "easy": "It's at the back, on the left.",
+      "full": "It's one of the back ones, on the left. I think it's the top, but it's hard to tell."
+     },
+     {
+      "them": "OK. We're quite full today, but let me look. When are you free?",
+      "keys": [
+       "any time",
+       "today"
+      ],
+      "easy": "I can come any time today.",
+      "full": "Any time that suits you. I can be there in twenty minutes, if that helps."
+     },
+     {
+      "them": "Someone has just cancelled. Half past four?",
+      "keys": [
+       "half past four",
+       "how much"
+      ],
+      "easy": "Half past four is good. How much is it?",
+      "full": "Half past four would be wonderful. Do you know roughly how much it might be?"
+     },
+     {
+      "them": "Sixty ringgit to have it checked. The dentist will tell you the rest.",
+      "keys": [
+       "eat",
+       "before I come"
+      ],
+      "easy": "OK. Can I eat before I come?",
+      "full": "That's fine. One last thing: is it all right to eat beforehand?"
+     }
+    ],
+    "end": "Yes, but only something soft. And please bring a list of any medicine you take.",
+    "catch": {
+     "q": "What should you bring?",
+     "options": [
+      "A list of your medicine",
+      "Your old X-rays",
+      "Your toothbrush"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Klinik Gigi",
+    "turns": [
+     {
+      "them": "Smile Dental, selamat pagi. Boleh saya bantu?",
+      "keys": [
+       "sakit gigi",
+       "hari ini"
+      ],
+      "easy": "Saya sakit gigi. Boleh jumpa doktor hari ini?",
+      "full": "Helo, gigi saya sakit teruk sejak malam tadi. Ada peluang tak nak jumpa doktor hari ini?"
+     },
+     {
+      "them": "Alamak. Gigi yang mana?",
+      "keys": [
+       "di belakang",
+       "sebelah kiri"
+      ],
+      "easy": "Di belakang, sebelah kiri.",
+      "full": "Gigi belakang, sebelah kiri. Rasanya yang atas, tapi susah nak pasti."
+     },
+     {
+      "them": "Okey. Hari ini agak penuh, tapi saya cuba tengok. Bila lapang?",
+      "keys": [
+       "bila-bila masa",
+       "hari ini"
+      ],
+      "easy": "Bila-bila masa hari ini boleh.",
+      "full": "Bila-bila pun boleh, ikut klinik. Kalau perlu, dua puluh minit lagi saya sampai."
+     },
+     {
+      "them": "Baru ada orang batalkan. Pukul empat setengah?",
+      "keys": [
+       "pukul empat setengah",
+       "berapa"
+      ],
+      "easy": "Pukul empat setengah boleh. Berapa harganya?",
+      "full": "Pukul empat setengah, elok sangat. Agak-agak berapa ya bayarannya?"
+     },
+     {
+      "them": "Enam puluh ringgit untuk pemeriksaan. Yang lain, nanti doktor beritahu.",
+      "keys": [
+       "makan",
+       "sebelum datang"
+      ],
+      "easy": "Okey. Boleh saya makan sebelum datang?",
+      "full": "Baik. Satu lagi, boleh tak saya makan dulu sebelum datang?"
+     }
+    ],
+    "end": "Boleh, tapi yang lembut saja. Dan tolong bawa senarai ubat yang anda makan.",
+    "catch": {
+     "q": "Apa yang perlu dibawa?",
+     "options": [
+      "Senarai ubat",
+      "Gambar X-ray lama",
+      "Berus gigi"
+     ]
+    }
+   },
+   "ja": {
+    "who": "受付",
+    "turns": [
+     {
+      "them": "おはようございます。スマイル歯科です。",
+      "keys": [
+       "歯が痛い",
+       "今日"
+      ],
+      "easy": "歯が痛いです。今日、みてもらえますか。",
+      "full": "昨日の夜から歯がひどく痛むんですが、今日みていただくことはできますか。"
+     },
+     {
+      "them": "それはおつらいですね。どちらの歯ですか。",
+      "keys": [
+       "左の",
+       "奥の歯"
+      ],
+      "easy": "左の奥の歯です。",
+      "full": "左の奥のほうです。たぶん上だと思うんですが、はっきりしなくて。"
+     },
+     {
+      "them": "わかりました。今日は混んでいるんですが、お調べしますね。ご都合のいい時間は？",
+      "keys": [
+       "今日",
+       "何時でも"
+      ],
+      "easy": "今日なら、何時でも大丈夫です。",
+      "full": "そちらに合わせます。二十分もあれば伺えますので。"
+     },
+     {
+      "them": "ちょうどキャンセルが出ました。四時半はいかがですか。",
+      "keys": [
+       "四時半",
+       "いくらぐらい"
+      ],
+      "easy": "四時半で大丈夫です。いくらぐらいかかりますか。",
+      "full": "四時半でお願いします。費用は、だいたいどのくらいでしょうか。"
+     },
+     {
+      "them": "保険が使えれば、初診は三千円ほどです。くわしくは先生からご説明します。",
+      "keys": [
+       "行く前に",
+       "食べてもいい"
+      ],
+      "easy": "わかりました。行く前に食べてもいいですか。",
+      "full": "わかりました。それから、行く前に食事をしても大丈夫でしょうか。"
+     }
+    ],
+    "end": "はい、やわらかい物なら大丈夫です。飲んでいるお薬があれば、お薬手帳をお持ちください。",
+    "catch": {
+     "q": "何を持っていきますか。",
+     "options": [
+      "お薬手帳",
+      "古いレントゲン写真",
+      "歯ブラシ"
+     ]
+    }
+   }
+  }
+ },
+ "pharmacy_advice": {
+  "setup": {
+   "en": "You have a rash on your arm after a day in the garden. You ask the pharmacist.",
+   "ja": "庭仕事をした後、腕がかゆくなり、赤くなりました。薬剤師に相談します。",
+   "ms": "Lengan anda ruam selepas seharian di kebun. Anda bertanya kepada ahli farmasi."
+  },
+  "goals": [
+   {
+    "en": "Show your arm, and say it is red and itchy.",
+    "ja": "腕を見せて、赤くてかゆいと言う。",
+    "ms": "Tunjukkan lengan anda, dan kata merah dan gatal."
+   },
+   {
+    "en": "Say it started this morning, after you worked in the garden yesterday.",
+    "ja": "昨日庭仕事をして、今朝からだと言う。",
+    "ms": "Kata ia bermula pagi ini, selepas berkebun semalam."
+   },
+   {
+    "en": "Say you have no allergies that you know of.",
+    "ja": "知っているアレルギーはないと言う。",
+    "ms": "Kata tiada alahan setakat yang anda tahu."
+   },
+   {
+    "en": "Ask how often you should use the cream.",
+    "ja": "クリームを1日何回ぬるか聞く。",
+    "ms": "Tanya berapa kerap krim itu perlu disapu."
+   },
+   {
+    "en": "Ask what to do if it doesn't get better.",
+    "ja": "よくならなかったらどうするか聞く。",
+    "ms": "Tanya apa perlu dibuat kalau tidak baik."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Pharmacist",
+    "turns": [
+     {
+      "them": "Hello there. How can I help?",
+      "keys": [
+       "my arm",
+       "red",
+       "itchy"
+      ],
+      "easy": "Look at my arm. It's red and itchy.",
+      "full": "Could you have a look at my arm? It's gone all red, and it's really itchy."
+     },
+     {
+      "them": "Hmm, I see. When did it start?",
+      "keys": [
+       "this morning",
+       "the garden",
+       "yesterday"
+      ],
+      "easy": "It started this morning. I worked in the garden yesterday.",
+      "full": "I noticed it this morning. I was in the garden all day yesterday, so it might be a plant."
+     },
+     {
+      "them": "That could be it. Do you have any allergies?",
+      "keys": [
+       "no allergies",
+       "I don't think so"
+      ],
+      "easy": "No, I don't think so.",
+      "full": "None that I know of. I've never had anything like this before."
+     },
+     {
+      "them": "OK. Then try this cream. It will stop the itching.",
+      "keys": [
+       "how often",
+       "use it"
+      ],
+      "easy": "How often should I use it?",
+      "full": "Thanks. How often should I put it on?"
+     },
+     {
+      "them": "Twice a day, morning and night, for three days.",
+      "keys": [
+       "doesn't get better",
+       "what should I do"
+      ],
+      "easy": "What should I do if it doesn't get better?",
+      "full": "And if it hasn't cleared up by then, should I see a doctor?"
+     }
+    ],
+    "end": "Yes, see a doctor then. And next time, wear long sleeves in the garden!",
+    "catch": {
+     "q": "What should you wear in the garden?",
+     "options": [
+      "Long sleeves",
+      "A big hat",
+      "Sunglasses"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Ahli Farmasi",
+    "turns": [
+     {
+      "them": "Helo. Boleh saya bantu?",
+      "keys": [
+       "lengan saya",
+       "merah",
+       "gatal"
+      ],
+      "easy": "Tengok lengan saya. Merah dan gatal.",
+      "full": "Boleh tolong tengok lengan saya? Tiba-tiba merah, gatal pula tu."
+     },
+     {
+      "them": "Hmm, nampak. Bila mula?",
+      "keys": [
+       "pagi ini",
+       "berkebun",
+       "semalam"
+      ],
+      "easy": "Mula pagi ini. Semalam saya berkebun.",
+      "full": "Pagi tadi baru perasan. Semalam seharian saya berkebun, mungkin kena pokok agaknya."
+     },
+     {
+      "them": "Mungkin juga. Ada alahan apa-apa?",
+      "keys": [
+       "tiada alahan",
+       "rasanya tak ada"
+      ],
+      "easy": "Rasanya tak ada.",
+      "full": "Setakat yang saya tahu, tak ada. Tak pernah jadi macam ini pun."
+     },
+     {
+      "them": "Okey. Kalau begitu, cuba krim ini. Hilang gatalnya nanti.",
+      "keys": [
+       "berapa kali",
+       "sapu"
+      ],
+      "easy": "Berapa kali sehari saya perlu sapu?",
+      "full": "Terima kasih. Krim ini kena sapu berapa kerap, ya?"
+     },
+     {
+      "them": "Dua kali sehari, pagi dan malam, selama tiga hari.",
+      "keys": [
+       "tak baik",
+       "apa patut buat"
+      ],
+      "easy": "Kalau tak baik, apa patut saya buat?",
+      "full": "Kalau lepas tiga hari masih tak baik, patut saya jumpa doktor ke?"
+     }
+    ],
+    "end": "Ya, masa itu jumpa doktor. Lain kali, pakai lengan panjang bila berkebun!",
+    "catch": {
+     "q": "Apa yang patut dipakai semasa berkebun?",
+     "options": [
+      "Baju lengan panjang",
+      "Topi besar",
+      "Cermin mata hitam"
+     ]
+    }
+   },
+   "ja": {
+    "who": "薬剤師",
+    "turns": [
+     {
+      "them": "こんにちは。どうなさいましたか。",
+      "keys": [
+       "腕",
+       "赤い",
+       "かゆい"
+      ],
+      "easy": "この腕を見てください。赤くて、かゆいです。",
+      "full": "ちょっと腕を見ていただけますか。赤くなって、とてもかゆいんです。"
+     },
+     {
+      "them": "ああ、これはかゆそうですね。いつからですか。",
+      "keys": [
+       "今朝から",
+       "昨日",
+       "庭"
+      ],
+      "easy": "今朝からです。昨日、庭で仕事をしました。",
+      "full": "今朝気がつきました。昨日一日中庭にいたので、何かの植物のせいかもしれません。"
+     },
+     {
+      "them": "そうかもしれませんね。アレルギーはありますか。",
+      "keys": [
+       "ない",
+       "と思います"
+      ],
+      "easy": "いいえ、ないと思います。",
+      "full": "知っている限りではありません。こんなふうになったのは初めてです。"
+     },
+     {
+      "them": "では、このクリームをぬってみてください。かゆみがおさまりますよ。",
+      "keys": [
+       "一日に",
+       "何回"
+      ],
+      "easy": "一日に何回ぬりますか。",
+      "full": "ありがとうございます。どのくらいの間隔でぬればいいですか。"
+     },
+     {
+      "them": "朝と夜の一日二回、三日間ぬってください。",
+      "keys": [
+       "よくならなかったら",
+       "どうすれば"
+      ],
+      "easy": "よくならなかったら、どうすればいいですか。",
+      "full": "三日たってもよくならなかったら、病院に行ったほうがいいでしょうか。"
+     }
+    ],
+    "end": "はい、その場合は皮膚科へ行ってください。次に庭に出るときは、長袖を着てくださいね。",
+    "catch": {
+     "q": "庭では何を着たほうがいいですか。",
+     "options": [
+      "長袖",
+      "帽子",
+      "サングラス"
+     ]
+    }
+   }
+  }
+ },
+ "clinic_registration": {
+  "setup": {
+   "en": "You take your friend to the clinic because your friend does not speak the language well. You speak at the front desk.",
+   "ja": "友だちは言葉があまり話せないので、一緒にクリニックに来ました。受付ではあなたが話します。",
+   "ms": "Anda membawa kawan ke klinik kerana dia kurang fasih berbahasa. Anda bercakap di kaunter."
+  },
+  "goals": [
+   {
+    "en": "Say your friend would like to see a doctor, and you're here to help.",
+    "ja": "友だちが医者にみてもらいたい、自分は手伝いだと言う。",
+    "ms": "Kata kawan anda mahu jumpa doktor, dan anda datang membantu."
+   },
+   {
+    "en": "Say your friend has had a stomach ache since last night.",
+    "ja": "友だちは昨日の夜からおなかが痛いと言う。",
+    "ms": "Kata kawan anda sakit perut sejak malam tadi."
+   },
+   {
+    "en": "Say it's the first visit, and your friend has a passport.",
+    "ja": "初めてで、パスポートがあると言う。",
+    "ms": "Kata ini kali pertama, dan kawan anda ada pasport."
+   },
+   {
+    "en": "Ask if you can go in with your friend.",
+    "ja": "一緒に部屋に入ってもいいか聞く。",
+    "ms": "Tanya sama ada anda boleh masuk bersama kawan anda."
+   },
+   {
+    "en": "Ask how long the wait is.",
+    "ja": "どのくらい待つか聞く。",
+    "ms": "Tanya berapa lama perlu tunggu."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Receptionist",
+    "turns": [
+     {
+      "them": "Good evening. Are you here to see a doctor?",
+      "keys": [
+       "my friend",
+       "see a doctor",
+       "help"
+      ],
+      "easy": "My friend wants to see a doctor. I'm here to help.",
+      "full": "It's for my friend, actually. I've come along to help with the language."
+     },
+     {
+      "them": "That's kind of you. What's the problem?",
+      "keys": [
+       "stomach ache",
+       "since last night"
+      ],
+      "easy": "My friend has a stomach ache, since last night.",
+      "full": "It's a bad stomach ache. It started last night, and it's not getting any better."
+     },
+     {
+      "them": "I see. Has your friend been here before?",
+      "keys": [
+       "first visit",
+       "passport"
+      ],
+      "easy": "No, it's the first visit. Here is the passport.",
+      "full": "No, this is the first time. We've brought a passport, if you need it."
+     },
+     {
+      "them": "Yes, please. Now, could your friend sign here?",
+      "keys": [
+       "go in",
+       "together"
+      ],
+      "easy": "Of course. Can I go in with my friend?",
+      "full": "Sure. Would it be all right if I went in too? It'd make things easier for everyone."
+     },
+     {
+      "them": "Yes, the doctor won't mind. Please take a seat.",
+      "keys": [
+       "how long",
+       "wait"
+      ],
+      "easy": "Thank you. How long do we have to wait?",
+      "full": "Thank you. Do you have any idea how long it might be?"
+     }
+    ],
+    "end": "About half an hour. There's warm water over there, if your friend would like some.",
+    "catch": {
+     "q": "What can your friend have while you wait?",
+     "options": [
+      "Warm water",
+      "Hot tea",
+      "Some biscuits"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Penyambut Tetamu",
+    "turns": [
+     {
+      "them": "Selamat malam. Nak jumpa doktor ke?",
+      "keys": [
+       "kawan saya",
+       "jumpa doktor",
+       "bantu"
+      ],
+      "easy": "Kawan saya nak jumpa doktor. Saya datang untuk bantu.",
+      "full": "Sebenarnya untuk kawan saya. Saya temankan sebab dia kurang fasih."
+     },
+     {
+      "them": "Baiknya. Apa masalahnya?",
+      "keys": [
+       "sakit perut",
+       "sejak malam tadi"
+      ],
+      "easy": "Kawan saya sakit perut sejak malam tadi.",
+      "full": "Perutnya sakit teruk. Mula malam tadi, sampai sekarang tak kurang-kurang."
+     },
+     {
+      "them": "Oh, begitu. Kawan awak pernah datang sini?",
+      "keys": [
+       "kali pertama",
+       "pasport"
+      ],
+      "easy": "Tak pernah, ini kali pertama. Ini pasportnya.",
+      "full": "Belum, ini kali pertama. Pasport ada kami bawa, kalau perlu."
+     },
+     {
+      "them": "Ya, minta pasport. Boleh kawan awak tandatangan di sini?",
+      "keys": [
+       "masuk",
+       "bersama"
+      ],
+      "easy": "Boleh. Saya boleh masuk bersama kawan saya?",
+      "full": "Boleh. Kalau saya masuk sekali, boleh tak? Senang sikit nak terangkan."
+     },
+     {
+      "them": "Boleh, doktor tak kisah. Sila duduk dulu.",
+      "keys": [
+       "berapa lama",
+       "tunggu"
+      ],
+      "easy": "Terima kasih. Berapa lama perlu tunggu?",
+      "full": "Terima kasih. Agak-agak lama lagi tak giliran kami?"
+     }
+    ],
+    "end": "Dalam setengah jam. Ada air suam kat sana, kalau kawan awak nak minum.",
+    "catch": {
+     "q": "Apa yang ada untuk diminum?",
+     "options": [
+      "Air suam",
+      "Teh panas",
+      "Air kosong sejuk"
+     ]
+    }
+   },
+   "ja": {
+    "who": "受付",
+    "turns": [
+     {
+      "them": "こんばんは。受診ですか。",
+      "keys": [
+       "友だち",
+       "みてもらいたい",
+       "手伝い"
+      ],
+      "easy": "友だちがみてもらいたいです。私は手伝いに来ました。",
+      "full": "友人のことなんです。日本語があまり話せないので、付き添いで来ました。"
+     },
+     {
+      "them": "そうですか。今日はどうなさいましたか。",
+      "keys": [
+       "昨日の夜から",
+       "おなかが痛い"
+      ],
+      "easy": "友だちは、昨日の夜からおなかが痛いです。",
+      "full": "昨日の夜からおなかがひどく痛むそうで、今もよくならないんです。"
+     },
+     {
+      "them": "わかりました。こちらは初めてですか。",
+      "keys": [
+       "初めて",
+       "パスポート"
+      ],
+      "easy": "はい、初めてです。パスポートがあります。",
+      "full": "はい、初めてです。身分証はパスポートでもよろしいですか。"
+     },
+     {
+      "them": "はい、お預かりします。ご本人に、こちらへサインをお願いできますか。",
+      "keys": [
+       "一緒に",
+       "入っても"
+      ],
+      "easy": "はい。私も一緒に入ってもいいですか。",
+      "full": "はい。説明もありますので、私も一緒に入ってかまいませんか。"
+     },
+     {
+      "them": "はい、大丈夫ですよ。おかけになってお待ちください。",
+      "keys": [
+       "どのくらい",
+       "待ちますか"
+      ],
+      "easy": "ありがとうございます。どのくらい待ちますか。",
+      "full": "ありがとうございます。だいたいどのくらいかかりそうですか。"
+     }
+    ],
+    "end": "三十分ほどです。よろしければ、あちらに温かいお水がございます。",
+    "catch": {
+     "q": "待っている間、何が飲めますか。",
+     "options": [
+      "温かい水",
+      "熱いお茶",
+      "冷たいジュース"
+     ]
+    }
+   }
+  }
+ },
+ "gym_membership": {
+  "setup": {
+   "en": "You want to try a swimming class at the gym. You have not swum for years.",
+   "ja": "ジムの水泳教室に入ってみたいです。何年も泳いでいません。",
+   "ms": "Anda mahu mencuba kelas renang di gim. Sudah bertahun-tahun anda tidak berenang."
+  },
+  "goals": [
+   {
+    "en": "Say you're interested in the swimming class for beginners.",
+    "ja": "初心者の水泳教室に興味があると言う。",
+    "ms": "Kata anda berminat dengan kelas renang untuk orang baru belajar."
+   },
+   {
+    "en": "Say you can swim a little, but you haven't for years.",
+    "ja": "少し泳げるが、何年も泳いでいないと言う。",
+    "ms": "Kata anda boleh berenang sedikit, tetapi sudah lama tidak berenang."
+   },
+   {
+    "en": "Say weekday evenings are best. Choose Tuesday.",
+    "ja": "平日の夜がいいと言い、火曜日を選ぶ。",
+    "ms": "Kata malam hari bekerja paling sesuai. Pilih hari Selasa."
+   },
+   {
+    "en": "Ask if you can try one class before you pay for a month.",
+    "ja": "1か月分払う前に、1回体験できるか聞く。",
+    "ms": "Tanya sama ada boleh cuba satu kelas sebelum bayar sebulan."
+   },
+   {
+    "en": "Say you'll come this Tuesday, and ask what to bring.",
+    "ja": "今週の火曜日に来ると言い、持ち物を聞く。",
+    "ms": "Kata anda akan datang Selasa ini, dan tanya apa perlu dibawa."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Gym staff",
+    "turns": [
+     {
+      "them": "Hi! Can I help you?",
+      "keys": [
+       "swimming class",
+       "beginners"
+      ],
+      "easy": "Hi. I'm interested in the swimming class for beginners.",
+      "full": "Hi. I've been thinking about the beginners' swimming class. Could you tell me a bit about it?"
+     },
+     {
+      "them": "Sure! Have you done any swimming before?",
+      "keys": [
+       "a little",
+       "not for years"
+      ],
+      "easy": "I can swim a little, but not for years.",
+      "full": "A little, but it's been years. I'd be happy just to make it to the other side."
+     },
+     {
+      "them": "Don't worry, that's what the class is for. It's on Tuesday and Thursday evenings, and Saturday mornings.",
+      "keys": [
+       "weekday evenings",
+       "Tuesday"
+      ],
+      "easy": "Weekday evenings are best for me. Tuesday, please.",
+      "full": "A weekday evening would suit me best. Shall we say Tuesdays?"
+     },
+     {
+      "them": "Tuesday at seven. It's a hundred and ten a month.",
+      "keys": [
+       "try one class",
+       "before I pay"
+      ],
+      "easy": "Can I try one class before I pay?",
+      "full": "That sounds reasonable. Is there any way I could try it once before I sign up for the month?"
+     },
+     {
+      "them": "Of course. The first class is free.",
+      "keys": [
+       "this Tuesday",
+       "bring"
+      ],
+      "easy": "Great! I'll come this Tuesday. What should I bring?",
+      "full": "Even better. I'll be there this Tuesday, then. Do I need to bring anything special?"
+     }
+    ],
+    "end": "Just a towel and a swimming cap. And come fifteen minutes early to meet the teacher.",
+    "catch": {
+     "q": "What do you need to bring?",
+     "options": [
+      "A towel and a swimming cap",
+      "A towel and some goggles",
+      "A lock and a towel"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Staf Gim",
+    "turns": [
+     {
+      "them": "Hai! Boleh saya bantu?",
+      "keys": [
+       "kelas renang",
+       "baru belajar"
+      ],
+      "easy": "Hai. Saya berminat dengan kelas renang untuk orang baru belajar.",
+      "full": "Hai. Dah lama saya terfikir nak masuk kelas renang. Boleh ceritakan sikit?"
+     },
+     {
+      "them": "Boleh! Pernah berenang sebelum ini?",
+      "keys": [
+       "sikit-sikit",
+       "dah lama tak berenang"
+      ],
+      "easy": "Boleh berenang sikit, tapi dah lama tak berenang.",
+      "full": "Sikit-sikit boleh, tapi dah bertahun-tahun. Kalau sampai ke seberang pun dah syukur."
+     },
+     {
+      "them": "Jangan risau, memang itu tujuan kelas ni. Ada malam Selasa dan Khamis, dan pagi Sabtu.",
+      "keys": [
+       "malam hari bekerja",
+       "Selasa"
+      ],
+      "easy": "Malam hari bekerja paling sesuai. Hari Selasa.",
+      "full": "Malam hari bekerja lebih senang untuk saya. Kita ambil hari Selasalah."
+     },
+     {
+      "them": "Selasa pukul tujuh. Seratus sepuluh sebulan.",
+      "keys": [
+       "cuba satu kelas",
+       "sebelum bayar"
+      ],
+      "easy": "Boleh saya cuba satu kelas sebelum bayar?",
+      "full": "Berpatutan juga. Kalau boleh, saya nak cuba sekali dulu sebelum daftar sebulan."
+     },
+     {
+      "them": "Boleh. Kelas pertama percuma.",
+      "keys": [
+       "Selasa ini",
+       "bawa apa"
+      ],
+      "easy": "Bagus! Saya datang Selasa ini. Perlu bawa apa?",
+      "full": "Lagi bagus. Kalau begitu, Selasa ini saya datang. Ada apa-apa yang perlu dibawa?"
+     }
+    ],
+    "end": "Tuala dan topi renang saja. Datang lima belas minit awal, ya, untuk jumpa jurulatih.",
+    "catch": {
+     "q": "Apa yang perlu dibawa?",
+     "options": [
+      "Tuala dan topi renang",
+      "Tuala dan cermin mata renang",
+      "Tuala dan mangga kunci"
+     ]
+    }
+   },
+   "ja": {
+    "who": "スタッフ",
+    "turns": [
+     {
+      "them": "こんにちは。ご案内しましょうか。",
+      "keys": [
+       "水泳教室",
+       "初心者"
+      ],
+      "easy": "こんにちは。初心者の水泳教室に興味があります。",
+      "full": "初心者向けの水泳教室が気になっているんですが、少し教えていただけますか。"
+     },
+     {
+      "them": "はい。これまでに泳いだことはありますか。",
+      "keys": [
+       "少し",
+       "何年も"
+      ],
+      "easy": "少し泳げますが、何年も泳いでいません。",
+      "full": "少しだけです。もう何年も泳いでいないので、まずは向こう側まで行けたらうれしいです。"
+     },
+     {
+      "them": "大丈夫ですよ、そういう方のためのクラスです。火曜と木曜の夜、土曜の朝にあります。",
+      "keys": [
+       "平日の夜",
+       "火曜日"
+      ],
+      "easy": "平日の夜がいいです。火曜日をお願いします。",
+      "full": "平日の夜のほうが通いやすいので、火曜日にします。"
+     },
+     {
+      "them": "火曜の七時ですね。月に八千円です。",
+      "keys": [
+       "払う前に",
+       "一回"
+      ],
+      "easy": "払う前に、一回やってみてもいいですか。",
+      "full": "続けられるか心配なので、申し込む前に一度体験できますか。"
+     },
+     {
+      "them": "もちろんです。初回は無料ですよ。",
+      "keys": [
+       "今週の火曜日",
+       "持ち物"
+      ],
+      "easy": "よかったです。今週の火曜日に来ます。何を持ってきますか。",
+      "full": "それはうれしいです。では、今週の火曜日に伺います。持ち物はありますか。"
+     }
+    ],
+    "end": "タオルと水泳帽だけで大丈夫です。先生にごあいさつするので、十五分前に来てください。",
+    "catch": {
+     "q": "何を持っていきますか。",
+     "options": [
+      "タオルと水泳帽",
+      "タオルとゴーグル",
+      "タオルと鍵"
+     ]
+    }
+   }
+  }
+ },
+ "blood_test": {
+  "setup": {
+   "en": "You are giving blood for the first time. You are a little nervous, and the nurse asks some questions.",
+   "ja": "初めて献血をします。少し緊張しています。看護師が質問をします。",
+   "ms": "Ini kali pertama anda menderma darah. Anda sedikit gementar, dan jururawat bertanya beberapa soalan."
+  },
+  "goals": [
+   {
+    "en": "Say it's your first time, and you're a bit nervous.",
+    "ja": "初めてで、少し緊張していると言う。",
+    "ms": "Kata ini kali pertama, dan anda gementar sedikit."
+   },
+   {
+    "en": "Say you slept well and had breakfast.",
+    "ja": "よく寝て、朝ごはんを食べたと言う。",
+    "ms": "Kata anda tidur cukup dan sudah sarapan."
+   },
+   {
+    "en": "Say you took medicine for a headache two days ago.",
+    "ja": "2日前に頭痛の薬を飲んだと言う。",
+    "ms": "Kata anda makan ubat sakit kepala dua hari lalu."
+   },
+   {
+    "en": "Ask how long it takes.",
+    "ja": "どのくらいかかるか聞く。",
+    "ms": "Tanya berapa lama prosesnya."
+   },
+   {
+    "en": "Say you feel fine, but ask to sit for a few minutes.",
+    "ja": "大丈夫だが、少し座っていたいと言う。",
+    "ms": "Kata anda rasa okey, tetapi minta duduk beberapa minit."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Nurse",
+    "turns": [
+     {
+      "them": "Hello, and thank you for coming. Have you given blood before?",
+      "keys": [
+       "first time",
+       "nervous"
+      ],
+      "easy": "No, it's my first time. I'm a bit nervous.",
+      "full": "No, this is my first time, so I'm a little nervous, to be honest."
+     },
+     {
+      "them": "That's normal. Did you sleep well? Have you eaten?",
+      "keys": [
+       "slept well",
+       "breakfast"
+      ],
+      "easy": "Yes. I slept well and I had breakfast.",
+      "full": "Yes, I got a good night's sleep and had a proper breakfast."
+     },
+     {
+      "them": "Perfect. Any medicine this week?",
+      "keys": [
+       "headache",
+       "two days ago"
+      ],
+      "easy": "I took medicine for a headache two days ago.",
+      "full": "Only something for a headache, two days ago. Does that matter?"
+     },
+     {
+      "them": "That's fine. Thank you for telling me. Ready?",
+      "keys": [
+       "how long"
+      ],
+      "easy": "Yes. How long does it take?",
+      "full": "As ready as I'll ever be! How long does it usually take?"
+     },
+     {
+      "them": "Only ten minutes... And there, all finished! How do you feel?",
+      "keys": [
+       "fine",
+       "sit for a few minutes"
+      ],
+      "easy": "I feel fine. Can I sit here for a few minutes?",
+      "full": "Not bad at all. I think I'll just sit for a few minutes, if that's OK."
+     }
+    ],
+    "end": "Please do. Have some juice, and no heavy lifting today.",
+    "catch": {
+     "q": "What should you not do today?",
+     "options": [
+      "Lift heavy things",
+      "Drink juice",
+      "Take a shower"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Jururawat",
+    "turns": [
+     {
+      "them": "Helo, terima kasih sebab datang. Pernah derma darah?",
+      "keys": [
+       "kali pertama",
+       "gementar"
+      ],
+      "easy": "Tak pernah, ini kali pertama. Saya gementar sikit.",
+      "full": "Belum, ini kali pertama. Terus terang, gementar juga sikit."
+     },
+     {
+      "them": "Biasalah tu. Tidur cukup tak? Dah makan?",
+      "keys": [
+       "tidur cukup",
+       "sarapan"
+      ],
+      "easy": "Ya. Saya tidur cukup dan dah sarapan.",
+      "full": "Ya, malam tadi tidur lena, dan pagi tadi dah sarapan."
+     },
+     {
+      "them": "Bagus. Minggu ini ada makan ubat?",
+      "keys": [
+       "sakit kepala",
+       "dua hari lalu"
+      ],
+      "easy": "Saya makan ubat sakit kepala dua hari lalu.",
+      "full": "Ada, ubat sakit kepala, dua hari lalu. Tak apa ke?"
+     },
+     {
+      "them": "Tak apa. Terima kasih sebab beritahu. Dah sedia?",
+      "keys": [
+       "berapa lama"
+      ],
+      "easy": "Ya. Berapa lama?",
+      "full": "Sedia tak sedia, jomlah! Selalunya berapa lama, ya?"
+     },
+     {
+      "them": "Sepuluh minit saja... Ha, dah siap! Macam mana rasa?",
+      "keys": [
+       "okey",
+       "duduk beberapa minit"
+      ],
+      "easy": "Saya okey. Boleh saya duduk di sini beberapa minit?",
+      "full": "Tak teruk pun rupanya. Saya nak duduk sekejap dulu, boleh?"
+     }
+    ],
+    "end": "Duduklah. Minum jus ini, dan hari ini jangan angkat barang berat, ya.",
+    "catch": {
+     "q": "Apa yang tidak boleh dibuat hari ini?",
+     "options": [
+      "Angkat barang berat",
+      "Minum jus",
+      "Mandi"
+     ]
+    }
+   },
+   "ja": {
+    "who": "看護師",
+    "turns": [
+     {
+      "them": "今日はご協力ありがとうございます。献血は初めてですか。",
+      "keys": [
+       "初めて",
+       "緊張しています"
+      ],
+      "easy": "はい、初めてです。少し緊張しています。",
+      "full": "はい、初めてなので、正直に言うと少し緊張しています。"
+     },
+     {
+      "them": "皆さんそうですよ。昨日はよく眠れましたか。お食事は？",
+      "keys": [
+       "よく寝ました",
+       "朝ごはん"
+      ],
+      "easy": "はい、よく寝ました。朝ごはんも食べました。",
+      "full": "はい、ぐっすり眠れましたし、朝もしっかり食べてきました。"
+     },
+     {
+      "them": "いいですね。今週、お薬は飲みましたか。",
+      "keys": [
+       "二日前",
+       "頭が痛くて"
+      ],
+      "easy": "二日前に、頭が痛くて薬を飲みました。",
+      "full": "二日前に頭痛の薬を飲んだんですが、大丈夫でしょうか。"
+     },
+     {
+      "them": "それなら大丈夫です。教えてくださって、ありがとうございます。では、始めてもいいですか。",
+      "keys": [
+       "どのくらい"
+      ],
+      "easy": "はい。どのくらいかかりますか。",
+      "full": "はい、お願いします。だいたいどのくらいで終わりますか。"
+     },
+     {
+      "them": "十分ぐらいです。…はい、終わりました。ご気分はいかがですか。",
+      "keys": [
+       "大丈夫です",
+       "少し座って"
+      ],
+      "easy": "大丈夫です。少し座っていてもいいですか。",
+      "full": "思ったより平気でした。念のため、少し座っていてもいいですか。"
+     }
+    ],
+    "end": "どうぞ、ジュースも飲んでくださいね。今日は、重い物を持たないようにしてください。",
+    "catch": {
+     "q": "今日、しないほうがいいことは何ですか。",
+     "options": [
+      "重い物を持つ",
+      "ジュースを飲む",
+      "座って休む"
+     ]
+    }
+   }
+  }
+ },
+ "physio_session": {
+  "setup": {
+   "en": "It is your third visit to the physiotherapist. Your back is better, but not after a long drive.",
+   "ja": "理学療法は3回目です。背中はよくなりましたが、長く運転した後はまだ痛みます。",
+   "ms": "Ini kali ketiga anda jumpa ahli fisioterapi. Belakang anda makin baik, tetapi tidak selepas memandu lama."
+  },
+  "goals": [
+   {
+    "en": "Say your back is much better than last time.",
+    "ja": "前回よりずっといいと言う。",
+    "ms": "Kata belakang anda jauh lebih baik daripada kali lepas."
+   },
+   {
+    "en": "Say it still hurts after a long drive.",
+    "ja": "長く運転した後はまだ痛いと言う。",
+    "ms": "Kata masih sakit selepas memandu lama."
+   },
+   {
+    "en": "Be honest: you did the exercises only three times this week.",
+    "ja": "正直に、今週は運動を3回しかしなかったと言う。",
+    "ms": "Berterus terang: minggu ini anda buat senaman tiga kali sahaja."
+   },
+   {
+    "en": "Ask for one exercise you can do at the office.",
+    "ja": "会社でできる運動を1つ教えてほしいと頼む。",
+    "ms": "Minta satu senaman yang boleh dibuat di pejabat."
+   },
+   {
+    "en": "Say you'll try it, and make a new appointment for next week.",
+    "ja": "やってみると言い、来週の予約を頼む。",
+    "ms": "Kata anda akan cuba, dan buat temu janji baharu minggu depan."
+   }
+  ],
+  "targets": {
+   "en": {
+    "who": "Physio",
+    "turns": [
+     {
+      "them": "Good to see you again. How's the back?",
+      "keys": [
+       "much better",
+       "than last time"
+      ],
+      "easy": "It's much better than last time.",
+      "full": "So much better than last time, thank you. I can finally sit through a meeting."
+     },
+     {
+      "them": "That's great! Any pain at all?",
+      "keys": [
+       "still hurts",
+       "long drive"
+      ],
+      "easy": "It still hurts after a long drive.",
+      "full": "Just one thing: if I drive for more than an hour, it starts to ache again."
+     },
+     {
+      "them": "I see. And how about your exercises? Every day?",
+      "keys": [
+       "only three times",
+       "this week"
+      ],
+      "easy": "No, sorry. Only three times this week.",
+      "full": "I'd love to say yes, but I only managed three times this week."
+     },
+     {
+      "them": "Thank you for being honest! Three is better than zero.",
+      "keys": [
+       "one exercise",
+       "at the office"
+      ],
+      "easy": "Can you show me one exercise for the office?",
+      "full": "I keep forgetting at home. Is there something simple I could do at my desk?"
+     },
+     {
+      "them": "Good idea. Stand up, put your hands on your back, and lean back slowly. Five times, every two hours.",
+      "keys": [
+       "try it",
+       "next week"
+      ],
+      "easy": "OK, I'll try it. Can I come again next week?",
+      "full": "Even I can manage that! Could I book in again for next week?"
+     }
+    ],
+    "end": "Of course. Same day, but at three o'clock. And stop for a walk on long drives!",
+    "catch": {
+     "q": "What time is your next visit?",
+     "options": [
+      "Three o'clock",
+      "Two o'clock",
+      "Five o'clock"
+     ]
+    }
+   },
+   "ms": {
+    "who": "Ahli Fisioterapi",
+    "turns": [
+     {
+      "them": "Jumpa lagi kita. Belakang macam mana?",
+      "keys": [
+       "jauh lebih baik",
+       "kali lepas"
+      ],
+      "easy": "Jauh lebih baik daripada kali lepas.",
+      "full": "Dah jauh lebih baik daripada kali lepas, terima kasih. Duduk mesyuarat lama pun dah tahan."
+     },
+     {
+      "them": "Baguslah! Ada sakit lagi tak?",
+      "keys": [
+       "masih sakit",
+       "memandu lama"
+      ],
+      "easy": "Masih sakit selepas memandu lama.",
+      "full": "Satu saja. Kalau memandu lebih daripada sejam, rasa lenguh balik."
+     },
+     {
+      "them": "Saya faham. Senaman macam mana? Buat setiap hari?",
+      "keys": [
+       "tiga kali saja",
+       "minggu ini"
+      ],
+      "easy": "Tak, maaf. Minggu ini tiga kali saja.",
+      "full": "Kalau boleh nak kata ya, tapi terus terang, minggu ini tiga kali saja."
+     },
+     {
+      "them": "Terima kasih sebab jujur! Tiga kali lebih baik daripada langsung tak buat.",
+      "keys": [
+       "satu senaman",
+       "di pejabat"
+      ],
+      "easy": "Boleh tunjukkan satu senaman untuk di pejabat?",
+      "full": "Di rumah saya selalu terlupa. Ada tak yang mudah, yang boleh dibuat di meja kerja?"
+     },
+     {
+      "them": "Bagus tu. Berdiri, letak tangan di belakang, dan condong ke belakang perlahan-lahan. Lima kali, setiap dua jam.",
+      "keys": [
+       "saya cuba",
+       "minggu depan"
+      ],
+      "easy": "Okey, saya cuba. Boleh saya datang lagi minggu depan?",
+      "full": "Yang itu saya pun boleh buat! Boleh saya buat temu janji untuk minggu depan terus?"
+     }
+    ],
+    "end": "Boleh. Hari yang sama, tapi pukul tiga. Kalau memandu jauh, berhenti berjalan sekejap, ya!",
+    "catch": {
+     "q": "Pukul berapa temu janji seterusnya?",
+     "options": [
+      "Pukul tiga",
+      "Pukul dua",
+      "Pukul lima"
+     ]
+    }
+   },
+   "ja": {
+    "who": "理学療法士",
+    "turns": [
+     {
+      "them": "こんにちは。背中の具合はいかがですか。",
+      "keys": [
+       "前より",
+       "ずっといい"
+      ],
+      "easy": "前よりずっといいです。",
+      "full": "おかげさまで、前回よりずっと楽になりました。長い会議も平気です。"
+     },
+     {
+      "them": "それはよかったです。まだ痛むことはありますか。",
+      "keys": [
+       "まだ痛い",
+       "長く運転した後"
+      ],
+      "easy": "長く運転した後は、まだ痛いです。",
+      "full": "一つだけ。一時間以上運転すると、また重くなってくるんです。"
+     },
+     {
+      "them": "そうですか。体操のほうは、毎日できましたか。",
+      "keys": [
+       "三回だけ",
+       "今週は"
+      ],
+      "easy": "すみません、今週は三回だけです。",
+      "full": "はいと言いたいところですが、正直、今週は三回しかできませんでした。"
+     },
+     {
+      "them": "正直に言ってくれて、ありがとうございます。三回でも立派ですよ。",
+      "keys": [
+       "会社で",
+       "一つ",
+       "教えて"
+      ],
+      "easy": "会社でできる体操を、一つ教えてもらえますか。",
+      "full": "家だと、つい忘れてしまって…。会社の机でできる簡単なものはありませんか。"
+     },
+     {
+      "them": "いいですね。立って、手を腰に当てて、ゆっくり後ろにそってください。二時間ごとに五回です。",
+      "keys": [
+       "やってみます",
+       "来週も"
+      ],
+      "easy": "はい、やってみます。来週も来ていいですか。",
+      "full": "それなら続けられそうです。来週の予約もお願いできますか。"
+     }
+    ],
+    "end": "はい。同じ曜日の三時にしましょう。長い運転の途中では、少し歩いてくださいね。",
+    "catch": {
+     "q": "次の予約は何時ですか。",
+     "options": [
+      "三時",
+      "二時",
+      "五時"
+     ]
+    }
+   }
+  }
+ }
+}

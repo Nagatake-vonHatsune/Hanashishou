@@ -5,7 +5,7 @@ import { checkPartner } from '../../scripts/freetalk-content';
 import { lineAbove, lineAt, nextSkill, review, ScriptedPartner, skillsUsed } from '../../src/freetalk/engine';
 import { isQuestion, normal, polarity } from '../../src/freetalk/match';
 import type { Move, Partner, Place } from '../../src/freetalk/types';
-import { buildPrompt, parseWords, wordsToPractise, type PromptChoice } from '../../src/freetalk/prompt';
+import { buildPrompt, ownName, parseWords, wordsToPractise, type PromptChoice } from '../../src/freetalk/prompt';
 import { keyWords, parts, spoken } from '../../src/freetalk/words';
 import type { VocabEntry } from '../../src/store';
 
@@ -259,6 +259,18 @@ describe('the practice prompt', () => {
     const bare = buildPrompt({ ...choice, words: [], situation: '' }, 'en');
     expect(bare).not.toContain('Words I am learning');
     expect(bare).not.toContain('Situation:');
+  });
+  it("says whose side the app's own descriptions are written from, so the AI app does not play the learner", () => {
+    const p = buildPrompt({ ...choice, notes: true, partner: 'A friend, Wei Jie. Teases everyone.', situation: 'You are late.' }, 'en');
+    const lines = p.split('\n');
+    const note = lines.findIndex((l) => l.includes('"you" in it means me'));
+    expect(note).toBeGreaterThan(0);
+    expect(lines[note + 1]).toContain('Wei Jie');
+    expect(lines[note + 2]).toContain('You are late.');
+    expect(buildPrompt({ ...choice, notes: true }, 'ja')).toContain('学習者の私');
+    expect(buildPrompt({ ...choice, notes: true }, 'ms')).toContain('bermaksud saya');
+    expect(buildPrompt({ ...choice, words: [] }, 'en')).not.toContain('my words');
+    expect([ownName('Wei Jie', 'A friend'), ownName('Waiter', 'The waiter'), ownName('Person at your table', 'A stranger')]).toEqual(['Wei Jie', '', '']);
   });
   it('reads typed words with any comma and drops repeats', () => {
     expect(parseWords('order, bill、 bill ;less sweet,,')).toEqual(['order', 'bill', 'less sweet']);

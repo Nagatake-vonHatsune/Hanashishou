@@ -10,6 +10,7 @@ import { currentTarget, type ExamRun } from '../store';
 import { tx, txIn, parseFix } from '../focus/logic';
 import { recordsFor } from '../focus/record';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import { conceptOf, dueMistakesFor, legacyQuestionId } from '../mistakes';
 import { clock, guideFor, LETTERS, percent } from '../exam/logic';
 import { buildMixedTest, focusWhy, MIXED_SIZES, mixedPool, pendingConcepts, scoreMixed, type MixedQuestion, type MixedScore, type MixedSize, type MixedSource } from '../exam/mixed';
@@ -153,7 +154,7 @@ function FocusQuestion({ q, n, chosen, onPick }: { q: MixedQuestion; n: number; 
   const source = q.source as Extract<MixedSource, { src: 'focus' }>;
   return (
     <section class="exam-q" aria-labelledby={`q-${q.id}`} data-testid="exam-question">
-      <p class="muted small">{t(source.item.type === 'fix' ? 'exam.mixed.fix' : 'exam.mixed.choose')}</p>
+      <ActionLine kind="pick" text={t(source.item.type === 'fix' ? 'exam.mixed.fix' : 'exam.mixed.choose')} />
       <p class="exam-q-prompt" id={`q-${q.id}`} lang="en">
         <strong>{n}.</strong> <FocusSentence source={source} />
       </p>

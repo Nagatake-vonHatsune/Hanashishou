@@ -1,0 +1,1625 @@
+{
+  "id": "ms-sounds",
+  "kind": "grammar",
+  "icon": "👂",
+  "order": 9,
+  "group": "trouble",
+  "practice": true,
+  "title": {
+    "en": "Sounds: l and r, e, and word endings",
+    "ja": "発音：L と R・あいまいな e・語の終わり",
+    "ja_en": "Pronunciation: L and R, vague e, word endings",
+    "ms": "Bunyi: l dan r, e pepet, hujung kata"
+  },
+  "summary": {
+    "en": "Hear the difference (lusa or rusa, simpan or simpang) with your device's voice, then say it yourself. Practice only.",
+    "ja": "端末の音声で違い（lusa か rusa か、simpan か simpang か）を聞き分け、自分でも言ってみます。練習専用です。",
+    "ja_en": "Hear the difference (lusa or rusa, simpan or simpang) with the device's voice, then say it yourself. Practice only.",
+    "ms": "Dengar beza (lusa atau rusa, simpan atau simpang) dengan suara peranti, kemudian sebut sendiri. Latihan sahaja."
+  },
+  "topics": {
+    "lr": {
+      "en": "l and r",
+      "ja": "l と r",
+      "ja_en": "l and r",
+      "ms": "l dan r"
+    },
+    "e_u": {
+      "en": "The weak e (beku) and u (buku)",
+      "ja": "あいまいな e（beku）と u（buku）",
+      "ja_en": "Vague e (beku) and u (buku)",
+      "ms": "e pepet (beku) dan u (buku)"
+    },
+    "ending": {
+      "en": "Word endings: -n -ng -m, -k -t -p, -h",
+      "ja": "語の終わり：-n -ng -m・-k -t -p・-h",
+      "ja_en": "Word endings: -n -ng -m, -k -t -p, -h",
+      "ms": "Hujung kata: -n -ng -m, -k -t -p, -h"
+    },
+    "katakana": {
+      "en": "Beyond katakana: ti, tu, ng and ngg",
+      "ja": "カタカナにない音：ti・tu・ng・ngg",
+      "ja_en": "Sounds not in katakana: ti, tu, ng, ngg",
+      "ms": "Bunyi yang tiada dalam katakana: ti, tu, ng, ngg"
+    }
+  },
+  "items": [
+    {
+      "id": "ms-snd-01",
+      "type": "listen",
+      "band": 2,
+      "topic": "lr",
+      "context": "Choosing a day to meet",
+      "options": [
+        {
+          "text": "lusa",
+          "meaning": {
+            "en": "lusa = the day after tomorrow",
+            "ja": "lusa＝あさって",
+            "ja_en": "lusa = the day after tomorrow"
+          },
+          "why": {
+            "en": "l: hold the tongue tip behind the top teeth and let the sound flow round the sides.",
+            "ja": "l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。",
+            "ja_en": "l: with the tongue tip kept behind the upper teeth, let the voice out from both sides."
+          }
+        },
+        {
+          "text": "rusa",
+          "meaning": {
+            "en": "rusa = a deer",
+            "ja": "rusa＝鹿",
+            "ja_en": "rusa = a deer"
+          },
+          "why": {
+            "en": "r: tap the ridge once, like ラ in the middle of a word, or roll it lightly.",
+            "ja": "r：語の中の「ら」のように一度はじくか、軽くふるわせます。",
+            "ja_en": "r: tap once like \"ra\" in the middle of a word, or trill lightly."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-02",
+      "type": "listen",
+      "band": 2,
+      "topic": "lr",
+      "context": "Shopping at the market",
+      "options": [
+        {
+          "text": "beras",
+          "meaning": {
+            "en": "beras = uncooked rice",
+            "ja": "beras＝米（炊く前）",
+            "ja_en": "beras = rice (uncooked)"
+          },
+          "why": {
+            "en": "r: tap the ridge once, like ラ in the middle of a word, or roll it lightly.",
+            "ja": "r：語の中の「ら」のように一度はじくか、軽くふるわせます。",
+            "ja_en": "r: tap once like \"ra\" in the middle of a word, or trill lightly."
+          }
+        },
+        {
+          "text": "belas",
+          "meaning": {
+            "en": "belas = teen, as in dua belas (12)",
+            "ja": "belas＝十いくつ（dua belas＝12）",
+            "ja_en": "belas = -teen (dua belas = 12)"
+          },
+          "why": {
+            "en": "l: hold the tongue tip behind the top teeth and let the sound flow round the sides.",
+            "ja": "l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。",
+            "ja_en": "l: with the tongue tip kept behind the upper teeth, let the voice out from both sides."
+          }
+        }
+      ],
+      "frame": "Saya hendak beli ___.",
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-03",
+      "type": "listen",
+      "band": 2,
+      "topic": "lr",
+      "context": "Talking about someone's mood",
+      "options": [
+        {
+          "text": "marah",
+          "meaning": {
+            "en": "marah = angry",
+            "ja": "marah＝怒っている",
+            "ja_en": "marah = angry"
+          },
+          "why": {
+            "en": "r: tap the ridge once, like ラ in the middle of a word, or roll it lightly.",
+            "ja": "r：語の中の「ら」のように一度はじくか、軽くふるわせます。",
+            "ja_en": "r: tap once like \"ra\" in the middle of a word, or trill lightly."
+          }
+        },
+        {
+          "text": "malah",
+          "meaning": {
+            "en": "malah = in fact, even",
+            "ja": "malah＝それどころか",
+            "ja_en": "malah = in fact, even"
+          },
+          "why": {
+            "en": "l: hold the tongue tip behind the top teeth and let the sound flow round the sides.",
+            "ja": "l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。",
+            "ja_en": "l: with the tongue tip kept behind the upper teeth, let the voice out from both sides."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-04",
+      "type": "listen",
+      "band": 2,
+      "topic": "e_u",
+      "context": "At the library",
+      "options": [
+        {
+          "text": "buku",
+          "meaning": {
+            "en": "buku = a book",
+            "ja": "buku＝本",
+            "ja_en": "buku = a book"
+          },
+          "why": {
+            "en": "u: round the lips and push them forward, more than Japanese ウ.",
+            "ja": "u：日本語の「ウ」より唇を丸めて前に出します。",
+            "ja_en": "u: round the lips and push forward more than Japanese u."
+          }
+        },
+        {
+          "text": "beku",
+          "meaning": {
+            "en": "beku = frozen",
+            "ja": "beku＝凍った",
+            "ja_en": "beku = frozen"
+          },
+          "why": {
+            "en": "Weak e: relax the lips and jaw. Do not round the lips.",
+            "ja": "あいまいな e：唇とあごの力を抜きます。唇は丸めません。",
+            "ja_en": "Vague e: relax lips and jaw. Do not round the lips."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é.",
+        "ja": "あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。",
+        "ja_en": "The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é."
+      }
+    },
+    {
+      "id": "ms-snd-05",
+      "type": "listen",
+      "band": 2,
+      "topic": "e_u",
+      "context": "Describing colours and faces",
+      "options": [
+        {
+          "text": "kuning",
+          "meaning": {
+            "en": "kuning = yellow",
+            "ja": "kuning＝黄色",
+            "ja_en": "kuning = yellow"
+          },
+          "why": {
+            "en": "u: round the lips and push them forward, more than Japanese ウ.",
+            "ja": "u：日本語の「ウ」より唇を丸めて前に出します。",
+            "ja_en": "u: round the lips and push forward more than Japanese u."
+          }
+        },
+        {
+          "text": "kening",
+          "meaning": {
+            "en": "kening = eyebrow",
+            "ja": "kening＝まゆ毛",
+            "ja_en": "kening = eyebrow"
+          },
+          "why": {
+            "en": "Weak e: relax the lips and jaw. Do not round the lips.",
+            "ja": "あいまいな e：唇とあごの力を抜きます。唇は丸めません。",
+            "ja_en": "Vague e: relax lips and jaw. Do not round the lips."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é.",
+        "ja": "あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。",
+        "ja_en": "The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é."
+      }
+    },
+    {
+      "id": "ms-snd-06",
+      "type": "listen",
+      "band": 2,
+      "topic": "ending",
+      "context": "Talking about money and nature",
+      "options": [
+        {
+          "text": "hutan",
+          "meaning": {
+            "en": "hutan = a forest",
+            "ja": "hutan＝森",
+            "ja_en": "hutan = a forest"
+          },
+          "why": {
+            "en": "-n: finish with the tongue tip on the ridge behind the top teeth.",
+            "ja": "-n：舌先を上の歯の裏につけて終わります。",
+            "ja_en": "-n: end with the tongue tip behind the upper teeth."
+          }
+        },
+        {
+          "text": "hutang",
+          "meaning": {
+            "en": "hutang = a debt",
+            "ja": "hutang＝借金",
+            "ja_en": "hutang = a debt"
+          },
+          "why": {
+            "en": "-ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ.",
+            "ja": "-ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。",
+            "ja_en": "-ng: end with the mouth open and the back of the tongue raised. The \"n\" in \"manga\". Do not add \"gu\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends.",
+        "ja": "日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。",
+        "ja_en": "Japanese \"n\" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth."
+      }
+    },
+    {
+      "id": "ms-snd-07",
+      "type": "listen",
+      "band": 2,
+      "topic": "ending",
+      "context": "Giving directions",
+      "options": [
+        {
+          "text": "simpang",
+          "meaning": {
+            "en": "simpang = a junction",
+            "ja": "simpang＝交差点、曲がり角",
+            "ja_en": "simpang = a junction"
+          },
+          "why": {
+            "en": "-ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ.",
+            "ja": "-ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。",
+            "ja_en": "-ng: end with the mouth open and the back of the tongue raised. The \"n\" in \"manga\". Do not add \"gu\"."
+          }
+        },
+        {
+          "text": "simpan",
+          "meaning": {
+            "en": "simpan = to keep, put away",
+            "ja": "simpan＝しまう、保管する",
+            "ja_en": "simpan = to keep, put away"
+          },
+          "why": {
+            "en": "-n: finish with the tongue tip on the ridge behind the top teeth.",
+            "ja": "-n：舌先を上の歯の裏につけて終わります。",
+            "ja_en": "-n: end with the tongue tip behind the upper teeth."
+          }
+        }
+      ],
+      "frame": "Tolong berhenti di ___ itu.",
+      "rule": {
+        "en": "Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends.",
+        "ja": "日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。",
+        "ja_en": "Japanese \"n\" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth."
+      }
+    },
+    {
+      "id": "ms-snd-08",
+      "type": "listen",
+      "band": 2,
+      "topic": "ending",
+      "context": "In the kitchen",
+      "options": [
+        {
+          "text": "pinggan",
+          "meaning": {
+            "en": "pinggan = a plate",
+            "ja": "pinggan＝皿",
+            "ja_en": "pinggan = a plate"
+          },
+          "why": {
+            "en": "-n: finish with the tongue tip on the ridge behind the top teeth.",
+            "ja": "-n：舌先を上の歯の裏につけて終わります。",
+            "ja_en": "-n: end with the tongue tip behind the upper teeth."
+          }
+        },
+        {
+          "text": "pinggang",
+          "meaning": {
+            "en": "pinggang = the waist",
+            "ja": "pinggang＝腰",
+            "ja_en": "pinggang = the waist"
+          },
+          "why": {
+            "en": "-ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ.",
+            "ja": "-ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。",
+            "ja_en": "-ng: end with the mouth open and the back of the tongue raised. The \"n\" in \"manga\". Do not add \"gu\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends.",
+        "ja": "日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。",
+        "ja_en": "Japanese \"n\" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth."
+      }
+    },
+    {
+      "id": "ms-snd-09",
+      "type": "listen",
+      "band": 2,
+      "topic": "ending",
+      "context": "Describing people and tasks",
+      "options": [
+        {
+          "text": "muda",
+          "meaning": {
+            "en": "muda = young",
+            "ja": "muda＝若い",
+            "ja_en": "muda = young"
+          },
+          "why": {
+            "en": "No stop at the end: the vowel stays open.",
+            "ja": "最後は止めません。母音のまま終わります。",
+            "ja_en": "No stop at the end. It ends with the vowel."
+          }
+        },
+        {
+          "text": "mudah",
+          "meaning": {
+            "en": "mudah = easy",
+            "ja": "mudah＝簡単な",
+            "ja_en": "mudah = easy"
+          },
+          "why": {
+            "en": "-h: let a little air out at the end, as if you breathe on glass.",
+            "ja": "-h：最後に、ガラスに息をかけるように少し息を出します。",
+            "ja_en": "-h: let out a little breath at the end as if breathing on glass."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Final -h is a real sound: muda (young) and mudah (easy) are two words.",
+        "ja": "語の終わりの -h も一つの音です。muda（若い）と mudah（簡単）は別の言葉です。",
+        "ja_en": "Final -h is also a sound. muda (young) and mudah (easy) are different words."
+      }
+    },
+    {
+      "id": "ms-snd-10",
+      "type": "listen",
+      "band": 2,
+      "topic": "ending",
+      "context": "Talking about lunch",
+      "options": [
+        {
+          "text": "masa",
+          "meaning": {
+            "en": "masa = time",
+            "ja": "masa＝時間",
+            "ja_en": "masa = time"
+          },
+          "why": {
+            "en": "No stop at the end: the vowel stays open.",
+            "ja": "最後は止めません。母音のまま終わります。",
+            "ja_en": "No stop at the end. It ends with the vowel."
+          }
+        },
+        {
+          "text": "masak",
+          "meaning": {
+            "en": "masak = to cook; ripe",
+            "ja": "masak＝料理する、熟した",
+            "ja_en": "masak = to cook, ripe"
+          },
+          "why": {
+            "en": "-k: stop the breath in the throat, like the small っ in 「あっ」.",
+            "ja": "-k：「あっ」の「っ」のように、のどで息を止めます。",
+            "ja_en": "-k: stop the breath at the throat, like the small tsu in \"a!\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them.",
+        "ja": "語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。",
+        "ja_en": "Final -k, -t, -p only stop the sound and are not released. Do not say \"ku, to, pu\"."
+      }
+    },
+    {
+      "id": "ms-snd-11",
+      "type": "say",
+      "band": 2,
+      "topic": "lr",
+      "context": "Planning the weekend",
+      "text": "Lusa kita pergi ke rumah Laila.",
+      "focus": [
+        "Lusa",
+        "rumah",
+        "Laila"
+      ],
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-12",
+      "type": "say",
+      "band": 2,
+      "topic": "e_u",
+      "context": "Saying how many",
+      "text": "Saya beli enam telur.",
+      "focus": [
+        "enam",
+        "telur"
+      ],
+      "rule": {
+        "en": "enam and telur start with the weak e: relaxed and short, not エ or ウ. End enam with closed lips.",
+        "ja": "enam と telur の e はあいまいな音です。「エ」でも「ウ」でもありません。enam は唇を閉じて終わります。",
+        "ja_en": "The e of enam and telur is vague. Neither \"e\" nor \"u\". End enam with the lips closed."
+      }
+    },
+    {
+      "id": "ms-snd-13",
+      "type": "say",
+      "band": 2,
+      "topic": "ending",
+      "context": "Ordering at a stall",
+      "text": "Ayam goreng dan nasi, tolong bungkus.",
+      "focus": [
+        "Ayam",
+        "goreng"
+      ],
+      "rule": {
+        "en": "ayam ends with the lips closed, goreng with the mouth open. No ム and no グ.",
+        "ja": "ayam は唇を閉じて、goreng は口を開けて終わります。「ム」「グ」と言いません。",
+        "ja_en": "ayam ends with lips closed, goreng with mouth open. Do not say \"mu\" or \"gu\"."
+      }
+    },
+    {
+      "id": "ms-snd-14",
+      "type": "say",
+      "band": 2,
+      "topic": "katakana",
+      "context": "Counting",
+      "text": "Satu, dua, tiga orang.",
+      "focus": [
+        "Satu",
+        "tiga"
+      ],
+      "rule": {
+        "en": "tu is t + u, not ツ. ti is t + i, not チ. Keep the tongue tip at the teeth.",
+        "ja": "tu は「ツ」ではなく t＋u（トゥ）、ti は「チ」ではなく t＋i（ティ）です。",
+        "ja_en": "tu is not \"tsu\" but t + u; ti is not \"chi\" but t + i."
+      }
+    },
+    {
+      "id": "ms-snd-15",
+      "type": "listen",
+      "band": 3,
+      "topic": "lr",
+      "context": "Talking about a trip",
+      "options": [
+        {
+          "text": "tali",
+          "meaning": {
+            "en": "tali = a rope, string",
+            "ja": "tali＝ひも、ロープ",
+            "ja_en": "tali = rope, string"
+          },
+          "why": {
+            "en": "l: hold the tongue tip behind the top teeth and let the sound flow round the sides.",
+            "ja": "l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。",
+            "ja_en": "l: with the tongue tip kept behind the upper teeth, let the voice out from both sides."
+          }
+        },
+        {
+          "text": "tari",
+          "meaning": {
+            "en": "tari = a dance",
+            "ja": "tari＝踊り",
+            "ja_en": "tari = a dance"
+          },
+          "why": {
+            "en": "r: tap the ridge once, like ラ in the middle of a word, or roll it lightly.",
+            "ja": "r：語の中の「ら」のように一度はじくか、軽くふるわせます。",
+            "ja_en": "r: tap once like \"ra\" in the middle of a word, or trill lightly."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-16",
+      "type": "listen",
+      "band": 3,
+      "topic": "lr",
+      "context": "Talking about news and people",
+      "options": [
+        {
+          "text": "balu",
+          "meaning": {
+            "en": "balu = a widow",
+            "ja": "balu＝未亡人",
+            "ja_en": "balu = a widow"
+          },
+          "why": {
+            "en": "l: hold the tongue tip behind the top teeth and let the sound flow round the sides.",
+            "ja": "l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。",
+            "ja_en": "l: with the tongue tip kept behind the upper teeth, let the voice out from both sides."
+          }
+        },
+        {
+          "text": "baru",
+          "meaning": {
+            "en": "baru = new; just now",
+            "ja": "baru＝新しい、〜したばかり",
+            "ja_en": "baru = new, just"
+          },
+          "why": {
+            "en": "r: tap the ridge once, like ラ in the middle of a word, or roll it lightly.",
+            "ja": "r：語の中の「ら」のように一度はじくか、軽くふるわせます。",
+            "ja_en": "r: tap once like \"ra\" in the middle of a word, or trill lightly."
+          }
+        }
+      ],
+      "frame": "Dia seorang ___.",
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-17",
+      "type": "listen",
+      "band": 3,
+      "topic": "lr",
+      "context": "Asking the way",
+      "options": [
+        {
+          "text": "arah",
+          "meaning": {
+            "en": "arah = a direction",
+            "ja": "arah＝方向",
+            "ja_en": "arah = a direction"
+          },
+          "why": {
+            "en": "r: tap the ridge once, like ラ in the middle of a word, or roll it lightly.",
+            "ja": "r：語の中の「ら」のように一度はじくか、軽くふるわせます。",
+            "ja_en": "r: tap once like \"ra\" in the middle of a word, or trill lightly."
+          }
+        },
+        {
+          "text": "alah",
+          "meaning": {
+            "en": "alah = allergic (to)",
+            "ja": "alah＝アレルギーがある",
+            "ja_en": "alah = allergic"
+          },
+          "why": {
+            "en": "l: hold the tongue tip behind the top teeth and let the sound flow round the sides.",
+            "ja": "l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。",
+            "ja_en": "l: with the tongue tip kept behind the upper teeth, let the voice out from both sides."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-18",
+      "type": "listen",
+      "band": 3,
+      "topic": "e_u",
+      "context": "Talking about growth and places",
+      "options": [
+        {
+          "text": "pesat",
+          "meaning": {
+            "en": "pesat = fast (growth)",
+            "ja": "pesat＝（発展が）急速な",
+            "ja_en": "pesat = rapid (growth)"
+          },
+          "why": {
+            "en": "Weak e: relax the lips and jaw. Do not round the lips.",
+            "ja": "あいまいな e：唇とあごの力を抜きます。唇は丸めません。",
+            "ja_en": "Vague e: relax lips and jaw. Do not round the lips."
+          }
+        },
+        {
+          "text": "pusat",
+          "meaning": {
+            "en": "pusat = a centre",
+            "ja": "pusat＝中心、センター",
+            "ja_en": "pusat = a centre"
+          },
+          "why": {
+            "en": "u: round the lips and push them forward, more than Japanese ウ.",
+            "ja": "u：日本語の「ウ」より唇を丸めて前に出します。",
+            "ja_en": "u: round the lips and push forward more than Japanese u."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é.",
+        "ja": "あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。",
+        "ja_en": "The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é."
+      }
+    },
+    {
+      "id": "ms-snd-19",
+      "type": "listen",
+      "band": 3,
+      "topic": "e_u",
+      "context": "Talking about hobbies",
+      "options": [
+        {
+          "text": "selam",
+          "meaning": {
+            "en": "selam = to dive",
+            "ja": "selam＝潜る",
+            "ja_en": "selam = to dive"
+          },
+          "why": {
+            "en": "Weak e: relax the lips and jaw. Do not round the lips.",
+            "ja": "あいまいな e：唇とあごの力を抜きます。唇は丸めません。",
+            "ja_en": "Vague e: relax lips and jaw. Do not round the lips."
+          }
+        },
+        {
+          "text": "sulam",
+          "meaning": {
+            "en": "sulam = embroidery",
+            "ja": "sulam＝刺しゅう",
+            "ja_en": "sulam = embroidery"
+          },
+          "why": {
+            "en": "u: round the lips and push them forward, more than Japanese ウ.",
+            "ja": "u：日本語の「ウ」より唇を丸めて前に出します。",
+            "ja_en": "u: round the lips and push forward more than Japanese u."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é.",
+        "ja": "あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。",
+        "ja_en": "The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é."
+      }
+    },
+    {
+      "id": "ms-snd-20",
+      "type": "listen",
+      "band": 3,
+      "topic": "e_u",
+      "context": "At the zoo",
+      "options": [
+        {
+          "text": "kera",
+          "meaning": {
+            "en": "kera = a monkey",
+            "ja": "kera＝猿",
+            "ja_en": "kera = a monkey"
+          },
+          "why": {
+            "en": "Weak e: relax the lips and jaw. Do not round the lips.",
+            "ja": "あいまいな e：唇とあごの力を抜きます。唇は丸めません。",
+            "ja_en": "Vague e: relax lips and jaw. Do not round the lips."
+          }
+        },
+        {
+          "text": "kura",
+          "meaning": {
+            "en": "kura = the spleen; also in kura-kura, a tortoise",
+            "ja": "kura＝脾臓。kura-kura＝亀",
+            "ja_en": "kura = the spleen. kura-kura = a tortoise"
+          },
+          "why": {
+            "en": "u: round the lips and push them forward, more than Japanese ウ.",
+            "ja": "u：日本語の「ウ」より唇を丸めて前に出します。",
+            "ja_en": "u: round the lips and push forward more than Japanese u."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é.",
+        "ja": "あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。",
+        "ja_en": "The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é."
+      }
+    },
+    {
+      "id": "ms-snd-21",
+      "type": "listen",
+      "band": 3,
+      "topic": "ending",
+      "context": "Talking about buildings",
+      "options": [
+        {
+          "text": "tingkat",
+          "meaning": {
+            "en": "tingkat = a floor, a level",
+            "ja": "tingkat＝階",
+            "ja_en": "tingkat = a floor"
+          },
+          "why": {
+            "en": "-t: stop with the tongue tip behind the top teeth. Do not let go.",
+            "ja": "-t：舌先を上の歯の裏につけて止めます。離しません。",
+            "ja_en": "-t: stop with the tongue tip behind the upper teeth. Do not release."
+          }
+        },
+        {
+          "text": "tingkap",
+          "meaning": {
+            "en": "tingkap = a window",
+            "ja": "tingkap＝窓",
+            "ja_en": "tingkap = a window"
+          },
+          "why": {
+            "en": "-p: stop with the lips closed. Do not let go.",
+            "ja": "-p：唇を閉じて止めます。離しません。",
+            "ja_en": "-p: stop with lips closed. Do not release."
+          }
+        }
+      ],
+      "frame": "Pejabat kami ada tiga ___.",
+      "rule": {
+        "en": "Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them.",
+        "ja": "語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。",
+        "ja_en": "Final -k, -t, -p only stop the sound and are not released. Do not say \"ku, to, pu\"."
+      }
+    },
+    {
+      "id": "ms-snd-22",
+      "type": "listen",
+      "band": 3,
+      "topic": "ending",
+      "context": "Talking about a person",
+      "options": [
+        {
+          "text": "sikap",
+          "meaning": {
+            "en": "sikap = attitude",
+            "ja": "sikap＝態度",
+            "ja_en": "sikap = attitude"
+          },
+          "why": {
+            "en": "-p: stop with the lips closed. Do not let go.",
+            "ja": "-p：唇を閉じて止めます。離しません。",
+            "ja_en": "-p: stop with lips closed. Do not release."
+          }
+        },
+        {
+          "text": "sikat",
+          "meaning": {
+            "en": "sikat = a comb",
+            "ja": "sikat＝くし",
+            "ja_en": "sikat = a comb"
+          },
+          "why": {
+            "en": "-t: stop with the tongue tip behind the top teeth. Do not let go.",
+            "ja": "-t：舌先を上の歯の裏につけて止めます。離しません。",
+            "ja_en": "-t: stop with the tongue tip behind the upper teeth. Do not release."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them.",
+        "ja": "語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。",
+        "ja_en": "Final -k, -t, -p only stop the sound and are not released. Do not say \"ku, to, pu\"."
+      }
+    },
+    {
+      "id": "ms-snd-23",
+      "type": "listen",
+      "band": 3,
+      "topic": "ending",
+      "context": "Talking about last night",
+      "options": [
+        {
+          "text": "malam",
+          "meaning": {
+            "en": "malam = night",
+            "ja": "malam＝夜",
+            "ja_en": "malam = night"
+          },
+          "why": {
+            "en": "-m: finish with the lips closed. Add no ム.",
+            "ja": "-m：唇を閉じて終わります。「ム」と言いません。",
+            "ja_en": "-m: end with lips closed. Do not say \"mu\"."
+          }
+        },
+        {
+          "text": "malang",
+          "meaning": {
+            "en": "malang = unlucky",
+            "ja": "malang＝不運な",
+            "ja_en": "malang = unlucky"
+          },
+          "why": {
+            "en": "-ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ.",
+            "ja": "-ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。",
+            "ja_en": "-ng: end with the mouth open and the back of the tongue raised. The \"n\" in \"manga\". Do not add \"gu\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends.",
+        "ja": "日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。",
+        "ja_en": "Japanese \"n\" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth."
+      }
+    },
+    {
+      "id": "ms-snd-24",
+      "type": "listen",
+      "band": 3,
+      "topic": "ending",
+      "context": "Asking someone for help",
+      "options": [
+        {
+          "text": "bawa",
+          "meaning": {
+            "en": "bawa = to bring, carry",
+            "ja": "bawa＝運ぶ、持って行く",
+            "ja_en": "bawa = to carry, take"
+          },
+          "why": {
+            "en": "No stop at the end: the vowel stays open.",
+            "ja": "最後は止めません。母音のまま終わります。",
+            "ja_en": "No stop at the end. It ends with the vowel."
+          }
+        },
+        {
+          "text": "bawah",
+          "meaning": {
+            "en": "bawah = below, under",
+            "ja": "bawah＝下",
+            "ja_en": "bawah = below"
+          },
+          "why": {
+            "en": "-h: let a little air out at the end, as if you breathe on glass.",
+            "ja": "-h：最後に、ガラスに息をかけるように少し息を出します。",
+            "ja_en": "-h: let out a little breath at the end as if breathing on glass."
+          }
+        }
+      ],
+      "frame": "Boleh tolong ___ kotak itu?",
+      "rule": {
+        "en": "Final -h is a real sound: bawa (carry) and bawah (below) are two words.",
+        "ja": "語の終わりの -h も一つの音です。bawa（運ぶ）と bawah（下）は別の言葉です。",
+        "ja_en": "Final -h is also a sound. bawa (carry) and bawah (below) are different words."
+      }
+    },
+    {
+      "id": "ms-snd-25",
+      "type": "listen",
+      "band": 3,
+      "topic": "katakana",
+      "context": "Writing a letter",
+      "options": [
+        {
+          "text": "tinta",
+          "meaning": {
+            "en": "tinta = printer ink",
+            "ja": "tinta＝（印刷用の）インク",
+            "ja_en": "tinta = (printing) ink"
+          },
+          "why": {
+            "en": "ti: t + i with the tongue tip at the teeth.",
+            "ja": "ti：舌先を歯の裏につけて「ティ」。",
+            "ja_en": "ti: tongue tip behind the teeth, \"ti\"."
+          }
+        },
+        {
+          "text": "cinta",
+          "meaning": {
+            "en": "cinta = love",
+            "ja": "cinta＝愛",
+            "ja_en": "cinta = love"
+          },
+          "why": {
+            "en": "ci: like チ.",
+            "ja": "ci：「チ」と同じです。",
+            "ja_en": "ci: the same as \"chi\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Katakana has チ but no ti of its own, so tinta (ink) turns into cinta (love). Practise ティ.",
+        "ja": "日本語にはもともと ti の音がないので、tinta（インク）が cinta（愛）になりがちです。「ティ」と言いましょう。",
+        "ja_en": "Japanese originally lacks \"ti\", so tinta (ink) tends to become cinta (love). Say \"ti\"."
+      }
+    },
+    {
+      "id": "ms-snd-26",
+      "type": "say",
+      "band": 3,
+      "topic": "lr",
+      "context": "Talking about the new office",
+      "text": "Pejabat baru kami lebih luas dan terang.",
+      "focus": [
+        "baru",
+        "lebih",
+        "luas",
+        "terang"
+      ],
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-27",
+      "type": "say",
+      "band": 3,
+      "topic": "e_u",
+      "context": "Asking for a break",
+      "text": "Penat betul. Kita berehat sebentar.",
+      "focus": [
+        "Penat",
+        "betul",
+        "sebentar"
+      ],
+      "rule": {
+        "en": "Every e here is weak. Say penat and sebentar with a relaxed mouth, not ペナット or スブンタル.",
+        "ja": "ここの e はどれもあいまいな音です。「ペナット」「スブンタル」にならないように、口の力を抜きます。",
+        "ja_en": "Every e here is vague. Relax the mouth so it does not become \"penatto\", \"subuntaru\"."
+      }
+    },
+    {
+      "id": "ms-snd-28",
+      "type": "say",
+      "band": 3,
+      "topic": "ending",
+      "context": "Reporting a problem",
+      "text": "Tingkap di tingkat tiga tidak boleh ditutup.",
+      "focus": [
+        "Tingkap",
+        "tingkat",
+        "ditutup"
+      ],
+      "rule": {
+        "en": "Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them.",
+        "ja": "語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。",
+        "ja_en": "Final -k, -t, -p only stop the sound and are not released. Do not say \"ku, to, pu\"."
+      }
+    },
+    {
+      "id": "ms-snd-29",
+      "type": "say",
+      "band": 3,
+      "topic": "katakana",
+      "context": "Asking someone to wait",
+      "text": "Tunggu sebentar, saya panggil doktor.",
+      "focus": [
+        "Tunggu",
+        "panggil"
+      ],
+      "rule": {
+        "en": "ngg = ng + g, as in 「まんが」 said with a clear ガ. ng alone (bunga, dengan) has no g after it.",
+        "ja": "ngg は「ん」＋はっきりした「グ・ガ」です。ng だけ（bunga, dengan）のときは、鼻にかかった「が」で、はっきりした「ガ」は入りません。",
+        "ja_en": "ngg is \"n\" + a clear \"g\". With ng alone (bunga, dengan) it is a nasal \"ga\" without a clear \"g\"."
+      }
+    },
+    {
+      "id": "ms-snd-30",
+      "type": "listen",
+      "band": 4,
+      "topic": "lr",
+      "context": "Discussing a contract",
+      "options": [
+        {
+          "text": "luas",
+          "meaning": {
+            "en": "luas = wide, spacious",
+            "ja": "luas＝広い",
+            "ja_en": "luas = wide"
+          },
+          "why": {
+            "en": "l: hold the tongue tip behind the top teeth and let the sound flow round the sides.",
+            "ja": "l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。",
+            "ja_en": "l: with the tongue tip kept behind the upper teeth, let the voice out from both sides."
+          }
+        },
+        {
+          "text": "ruas",
+          "meaning": {
+            "en": "ruas = a segment, a section",
+            "ja": "ruas＝（竹などの）節、区間",
+            "ja_en": "ruas = a joint (of bamboo), a section"
+          },
+          "why": {
+            "en": "r: tap the ridge once, like ラ in the middle of a word, or roll it lightly.",
+            "ja": "r：語の中の「ら」のように一度はじくか、軽くふるわせます。",
+            "ja_en": "r: tap once like \"ra\" in the middle of a word, or trill lightly."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-31",
+      "type": "listen",
+      "band": 4,
+      "topic": "lr",
+      "context": "Talking about profits",
+      "options": [
+        {
+          "text": "laba",
+          "meaning": {
+            "en": "laba = profit",
+            "ja": "laba＝利益",
+            "ja_en": "laba = profit"
+          },
+          "why": {
+            "en": "l: hold the tongue tip behind the top teeth and let the sound flow round the sides.",
+            "ja": "l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。",
+            "ja_en": "l: with the tongue tip kept behind the upper teeth, let the voice out from both sides."
+          }
+        },
+        {
+          "text": "raba",
+          "meaning": {
+            "en": "raba = to feel, grope",
+            "ja": "raba＝手さぐりする、触る",
+            "ja_en": "raba = to grope, touch"
+          },
+          "why": {
+            "en": "r: tap the ridge once, like ラ in the middle of a word, or roll it lightly.",
+            "ja": "r：語の中の「ら」のように一度はじくか、軽くふるわせます。",
+            "ja_en": "r: tap once like \"ra\" in the middle of a word, or trill lightly."
+          }
+        }
+      ],
+      "frame": "Syarikat itu mencari ___.",
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-32",
+      "type": "listen",
+      "band": 4,
+      "topic": "lr",
+      "context": "Talking about tools and barriers",
+      "options": [
+        {
+          "text": "palang",
+          "meaning": {
+            "en": "palang = a bar, a cross",
+            "ja": "palang＝横木、十字",
+            "ja_en": "palang = a bar, a cross"
+          },
+          "why": {
+            "en": "l: hold the tongue tip behind the top teeth and let the sound flow round the sides.",
+            "ja": "l：舌先を上の歯の裏につけたまま、舌の両側から声を出します。",
+            "ja_en": "l: with the tongue tip kept behind the upper teeth, let the voice out from both sides."
+          }
+        },
+        {
+          "text": "parang",
+          "meaning": {
+            "en": "parang = a machete",
+            "ja": "parang＝なた",
+            "ja_en": "parang = a machete"
+          },
+          "why": {
+            "en": "r: tap the ridge once, like ラ in the middle of a word, or roll it lightly.",
+            "ja": "r：語の中の「ら」のように一度はじくか、軽くふるわせます。",
+            "ja_en": "r: tap once like \"ra\" in the middle of a word, or trill lightly."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-33",
+      "type": "listen",
+      "band": 4,
+      "topic": "e_u",
+      "context": "Talking about a garden",
+      "options": [
+        {
+          "text": "petik",
+          "meaning": {
+            "en": "petik = to pick; to quote",
+            "ja": "petik＝摘む、引用する",
+            "ja_en": "petik = to pick, to quote"
+          },
+          "why": {
+            "en": "Weak e: relax the lips and jaw. Do not round the lips.",
+            "ja": "あいまいな e：唇とあごの力を抜きます。唇は丸めません。",
+            "ja_en": "Vague e: relax lips and jaw. Do not round the lips."
+          }
+        },
+        {
+          "text": "putik",
+          "meaning": {
+            "en": "putik = a young fruit",
+            "ja": "putik＝実になりかけた若い実",
+            "ja_en": "putik = a young fruit forming"
+          },
+          "why": {
+            "en": "u: round the lips and push them forward, more than Japanese ウ.",
+            "ja": "u：日本語の「ウ」より唇を丸めて前に出します。",
+            "ja_en": "u: round the lips and push forward more than Japanese u."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é.",
+        "ja": "あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。",
+        "ja_en": "The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é."
+      }
+    },
+    {
+      "id": "ms-snd-34",
+      "type": "listen",
+      "band": 4,
+      "topic": "e_u",
+      "context": "Asking the shop",
+      "options": [
+        {
+          "text": "beli",
+          "meaning": {
+            "en": "beli = to buy",
+            "ja": "beli＝買う",
+            "ja_en": "beli = to buy"
+          },
+          "why": {
+            "en": "Weak e: relax the lips and jaw. Do not round the lips.",
+            "ja": "あいまいな e：唇とあごの力を抜きます。唇は丸めません。",
+            "ja_en": "Vague e: relax lips and jaw. Do not round the lips."
+          }
+        },
+        {
+          "text": "buli",
+          "meaning": {
+            "en": "buli = to bully",
+            "ja": "buli＝いじめる",
+            "ja_en": "buli = to bully"
+          },
+          "why": {
+            "en": "u: round the lips and push them forward, more than Japanese ウ.",
+            "ja": "u：日本語の「ウ」より唇を丸めて前に出します。",
+            "ja_en": "u: round the lips and push forward more than Japanese u."
+          }
+        }
+      ],
+      "rule": {
+        "en": "The weak e is short, with the mouth half open and relaxed. Katakana writes it ウ or エ, and people then hear u or é.",
+        "ja": "あいまいな e は、口を半分開けて力を抜いた短い音です。カタカナの「ウ」「エ」で言うと、u や é に聞こえます。",
+        "ja_en": "The vague e is a short sound with the mouth half open and relaxed. Said as katakana u or e, it is heard as u or é."
+      }
+    },
+    {
+      "id": "ms-snd-35",
+      "type": "listen",
+      "band": 4,
+      "topic": "ending",
+      "context": "Talking about food and history",
+      "options": [
+        {
+          "text": "makan",
+          "meaning": {
+            "en": "makan = to eat",
+            "ja": "makan＝食べる",
+            "ja_en": "makan = to eat"
+          },
+          "why": {
+            "en": "-n: finish with the tongue tip on the ridge behind the top teeth.",
+            "ja": "-n：舌先を上の歯の裏につけて終わります。",
+            "ja_en": "-n: end with the tongue tip behind the upper teeth."
+          }
+        },
+        {
+          "text": "makam",
+          "meaning": {
+            "en": "makam = a royal tomb",
+            "ja": "makam＝（王などの）墓",
+            "ja_en": "makam = a (royal) tomb"
+          },
+          "why": {
+            "en": "-m: finish with the lips closed. Add no ム.",
+            "ja": "-m：唇を閉じて終わります。「ム」と言いません。",
+            "ja_en": "-m: end with lips closed. Do not say \"mu\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends.",
+        "ja": "日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。",
+        "ja_en": "Japanese \"n\" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth."
+      }
+    },
+    {
+      "id": "ms-snd-36",
+      "type": "listen",
+      "band": 4,
+      "topic": "ending",
+      "context": "Choosing the right match",
+      "options": [
+        {
+          "text": "padan",
+          "meaning": {
+            "en": "padan = to match, fit",
+            "ja": "padan＝合う",
+            "ja_en": "padan = to match"
+          },
+          "why": {
+            "en": "-n: finish with the tongue tip on the ridge behind the top teeth.",
+            "ja": "-n：舌先を上の歯の裏につけて終わります。",
+            "ja_en": "-n: end with the tongue tip behind the upper teeth."
+          }
+        },
+        {
+          "text": "padang",
+          "meaning": {
+            "en": "padang = a field",
+            "ja": "padang＝広場、運動場",
+            "ja_en": "padang = a field"
+          },
+          "why": {
+            "en": "-ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ.",
+            "ja": "-ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。",
+            "ja_en": "-ng: end with the mouth open and the back of the tongue raised. The \"n\" in \"manga\". Do not add \"gu\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends.",
+        "ja": "日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。",
+        "ja_en": "Japanese \"n\" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth."
+      }
+    },
+    {
+      "id": "ms-snd-37",
+      "type": "listen",
+      "band": 4,
+      "topic": "ending",
+      "context": "At a cultural show",
+      "options": [
+        {
+          "text": "dalam",
+          "meaning": {
+            "en": "dalam = in; deep",
+            "ja": "dalam＝中、深い",
+            "ja_en": "dalam = in, deep"
+          },
+          "why": {
+            "en": "-m: finish with the lips closed. Add no ム.",
+            "ja": "-m：唇を閉じて終わります。「ム」と言いません。",
+            "ja_en": "-m: end with lips closed. Do not say \"mu\"."
+          }
+        },
+        {
+          "text": "dalang",
+          "meaning": {
+            "en": "dalang = a shadow-play master; the one behind a plot",
+            "ja": "dalang＝影絵芝居の人形遣い、黒幕",
+            "ja_en": "dalang = a shadow puppeteer, a mastermind"
+          },
+          "why": {
+            "en": "-ng: finish with the back of the tongue up and the mouth open, like ん in 「まんが」. Add no グ.",
+            "ja": "-ng：口を開けたまま、舌の奥を上げて終わります。「まんが」の「ん」の音です。「グ」はつけません。",
+            "ja_en": "-ng: end with the mouth open and the back of the tongue raised. The \"n\" in \"manga\". Do not add \"gu\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Japanese ん changes with what follows, so -n, -ng and -m feel the same. In Malay they make different words. Mind where your mouth ends.",
+        "ja": "日本語の「ん」は一つですが、マレー語の -n・-ng・-m は別の音で、言葉が変わります。口の終わりの形に気をつけましょう。",
+        "ja_en": "Japanese \"n\" is one, but Malay -n, -ng, -m are different sounds and change the word. Mind the final shape of the mouth."
+      }
+    },
+    {
+      "id": "ms-snd-38",
+      "type": "listen",
+      "band": 4,
+      "topic": "ending",
+      "context": "Talking about words and nature",
+      "options": [
+        {
+          "text": "kata",
+          "meaning": {
+            "en": "kata = word; to say",
+            "ja": "kata＝言葉、言う",
+            "ja_en": "kata = word, to say"
+          },
+          "why": {
+            "en": "No stop at the end: the vowel stays open.",
+            "ja": "最後は止めません。母音のまま終わります。",
+            "ja_en": "No stop at the end. It ends with the vowel."
+          }
+        },
+        {
+          "text": "katak",
+          "meaning": {
+            "en": "katak = a frog",
+            "ja": "katak＝かえる",
+            "ja_en": "katak = a frog"
+          },
+          "why": {
+            "en": "-k: stop the breath in the throat, like the small っ in 「あっ」.",
+            "ja": "-k：「あっ」の「っ」のように、のどで息を止めます。",
+            "ja_en": "-k: stop the breath at the throat, like the small tsu in \"a!\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them.",
+        "ja": "語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。",
+        "ja_en": "Final -k, -t, -p only stop the sound and are not released. Do not say \"ku, to, pu\"."
+      }
+    },
+    {
+      "id": "ms-snd-39",
+      "type": "listen",
+      "band": 4,
+      "topic": "ending",
+      "context": "Describing light",
+      "options": [
+        {
+          "text": "kilat",
+          "meaning": {
+            "en": "kilat = lightning; express",
+            "ja": "kilat＝稲妻、速達の",
+            "ja_en": "kilat = lightning, express"
+          },
+          "why": {
+            "en": "-t: stop with the tongue tip behind the top teeth. Do not let go.",
+            "ja": "-t：舌先を上の歯の裏につけて止めます。離しません。",
+            "ja_en": "-t: stop with the tongue tip behind the upper teeth. Do not release."
+          }
+        },
+        {
+          "text": "kilap",
+          "meaning": {
+            "en": "kilap = a shine",
+            "ja": "kilap＝つや",
+            "ja_en": "kilap = a gloss"
+          },
+          "why": {
+            "en": "-p: stop with the lips closed. Do not let go.",
+            "ja": "-p：唇を閉じて止めます。離しません。",
+            "ja_en": "-p: stop with lips closed. Do not release."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them.",
+        "ja": "語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。",
+        "ja_en": "Final -k, -t, -p only stop the sound and are not released. Do not say \"ku, to, pu\"."
+      }
+    },
+    {
+      "id": "ms-snd-40",
+      "type": "listen",
+      "band": 4,
+      "topic": "katakana",
+      "context": "Discussing the terms of a deal",
+      "options": [
+        {
+          "text": "syarat",
+          "meaning": {
+            "en": "syarat = a condition",
+            "ja": "syarat＝条件",
+            "ja_en": "syarat = a condition"
+          },
+          "why": {
+            "en": "sy: like シャ.",
+            "ja": "sy：「シャ」の音です。",
+            "ja_en": "sy: the \"sha\" sound."
+          }
+        },
+        {
+          "text": "sarat",
+          "meaning": {
+            "en": "sarat = heavily loaded",
+            "ja": "sarat＝（荷物で）いっぱいの",
+            "ja_en": "sarat = heavily loaded"
+          },
+          "why": {
+            "en": "s: like サ, with no シャ in it.",
+            "ja": "s：「サ」の音です。",
+            "ja_en": "s: the \"sa\" sound."
+          }
+        }
+      ],
+      "rule": {
+        "en": "sy is シャ and s is サ. Take care with si, too: say スィ (siapa, sila), not シ.",
+        "ja": "sy は「シャ」、s は「サ」です。si にも注意：「シ」ではなく「スィ」（siapa, sila）。",
+        "ja_en": "sy is \"sha\", s is \"sa\". Also beware si: not \"shi\" but \"si\" (siapa, sila)."
+      }
+    },
+    {
+      "id": "ms-snd-41",
+      "type": "listen",
+      "band": 4,
+      "topic": "katakana",
+      "context": "Describing family and features",
+      "options": [
+        {
+          "text": "tiri",
+          "meaning": {
+            "en": "tiri = step-, as in ibu tiri",
+            "ja": "tiri＝継〜（ibu tiri＝継母）",
+            "ja_en": "tiri = step- (ibu tiri = stepmother)"
+          },
+          "why": {
+            "en": "ti: t + i with the tongue tip at the teeth.",
+            "ja": "ti：舌先を歯の裏につけて「ティ」。",
+            "ja_en": "ti: tongue tip behind the teeth, \"ti\"."
+          }
+        },
+        {
+          "text": "ciri",
+          "meaning": {
+            "en": "ciri = a feature",
+            "ja": "ciri＝特徴",
+            "ja_en": "ciri = a feature"
+          },
+          "why": {
+            "en": "ci: like チ.",
+            "ja": "ci：「チ」と同じです。",
+            "ja_en": "ci: the same as \"chi\"."
+          }
+        }
+      ],
+      "rule": {
+        "en": "Katakana has チ but no ti of its own, so tiri and ciri run together. Practise ティ.",
+        "ja": "日本語にはもともと ti の音がないので、tiri と ciri が同じになりがちです。「ティ」と言いましょう。",
+        "ja_en": "Japanese originally lacks \"ti\", so tiri and ciri tend to sound the same. Say \"ti\"."
+      }
+    },
+    {
+      "id": "ms-snd-42",
+      "type": "say",
+      "band": 4,
+      "topic": "lr",
+      "context": "Presenting the results",
+      "text": "Laba suku ketiga meningkat berbanding tahun lalu.",
+      "focus": [
+        "Laba",
+        "berbanding",
+        "lalu"
+      ],
+      "rule": {
+        "en": "Japanese ラ行 sits between l and r, so the other word may be heard. l: tongue tip stays on the ridge. r: a quick tap or a light roll.",
+        "ja": "日本語のラ行は l と r の間の音なので、別の言葉に聞こえることがあります。l は舌先を歯ぐきにつけたまま、r は軽くはじくか、ふるわせます。",
+        "ja_en": "Japanese ra-row is between l and r, so it may sound like another word. For l keep the tongue tip on the gum; for r tap lightly or trill."
+      }
+    },
+    {
+      "id": "ms-snd-43",
+      "type": "say",
+      "band": 4,
+      "topic": "e_u",
+      "context": "Welcoming guests to an event",
+      "text": "Selamat datang ke majlis perasmian kami.",
+      "focus": [
+        "Selamat",
+        "ke",
+        "perasmian"
+      ],
+      "rule": {
+        "en": "Selamat, ke and perasmian all have the weak e. Not セラマット.",
+        "ja": "Selamat, ke, perasmian の e はあいまいな音です。「セラマット」になりません。",
+        "ja_en": "The e of Selamat, ke, perasmian is vague. It does not become \"seramatto\"."
+      }
+    },
+    {
+      "id": "ms-snd-44",
+      "type": "say",
+      "band": 4,
+      "topic": "ending",
+      "context": "Leading a meeting",
+      "text": "Sidang akhbar akan diadakan di dewan tingkat empat.",
+      "focus": [
+        "Sidang",
+        "akan",
+        "dewan",
+        "tingkat",
+        "empat"
+      ],
+      "rule": {
+        "en": "Five endings in one line: -ng, -n, -n, -t, -t. Finish each one with no extra vowel.",
+        "ja": "1つの文に五つの語尾：-ng・-n・-n・-t・-t。どれも後に母音をつけずに終わります。",
+        "ja_en": "Five endings in one sentence: -ng, -n, -n, -t, -t. End each without adding a vowel."
+      }
+    },
+    {
+      "id": "ms-snd-45",
+      "type": "say",
+      "band": 4,
+      "topic": "ending",
+      "context": "Closing a phone call",
+      "text": "Baik, saya akan semak dan maklumkan semula secepat mungkin.",
+      "focus": [
+        "Baik",
+        "semak",
+        "secepat",
+        "mungkin"
+      ],
+      "rule": {
+        "en": "Final -k, -t and -p stop the sound without letting it go. No ク, ト or プ after them.",
+        "ja": "語の終わりの -k・-t・-p は、音を止めるだけで離しません。「ク・ト・プ」と言いません。",
+        "ja_en": "Final -k, -t, -p only stop the sound and are not released. Do not say \"ku, to, pu\"."
+      }
+    },
+    {
+      "id": "ms-snd-46",
+      "type": "say",
+      "band": 4,
+      "topic": "katakana",
+      "context": "Talking about the business district",
+      "text": "Bangunan tinggi itu terletak di tengah bandar.",
+      "focus": [
+        "Bangunan",
+        "tinggi",
+        "tengah"
+      ],
+      "rule": {
+        "en": "bangunan and tengah have ng with no clear g after it. tinggi has ng + g.",
+        "ja": "bangunan と tengah の ng の後に、はっきりした g はありません。tinggi は ng＋g です。",
+        "ja_en": "No clear g after the ng of bangunan and tengah. tinggi is ng + g."
+      }
+    },
+    {
+      "id": "ms-snd-47",
+      "type": "say",
+      "band": 4,
+      "topic": "katakana",
+      "context": "Asking for patience",
+      "text": "Situasi ini rumit, tetapi ada tiga penyelesaian.",
+      "focus": [
+        "Situasi",
+        "tiga"
+      ],
+      "rule": {
+        "en": "si is スィ and tu is トゥ: situasi, not シツアシ. tiga is ティガ, not チガ.",
+        "ja": "si は「スィ」、tu は「トゥ」：situasi は「シツアシ」ではありません。tiga は「チガ」ではなく「ティガ」です。",
+        "ja_en": "si is \"si\", tu is \"tu\": situasi is not \"shitsuashi\". tiga is not \"chiga\" but \"tiga\"."
+      }
+    }
+  ]
+}

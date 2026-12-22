@@ -19,9 +19,11 @@ import { TutorialIntro } from '../screens/TutorialIntro';
 import { WarmupGame } from '../screens/WarmupGame';
 import { Progress } from '../screens/Progress';
 import { FromKatakata } from '../screens/FromKatakata';
+import { Kana } from '../screens/Kana';
 import { Focus } from '../screens/Focus';
 import { Exam } from '../screens/Exam';
 import { Primer } from '../screens/Primer';
+import { RolePlayScreen } from '../screens/RolePlay';
 import { FreeTalkScreen } from '../screens/FreeTalk';
 import { loadIndex, loadReadings } from '../content/loader';
 import type { Furigana } from '../content/types';
@@ -31,6 +33,7 @@ import { TEXT_SCALE } from './options';
 import { loadProfile, update } from '../store';
 import { loadVoices } from '../speech';
 import { t } from '../i18n';
+import { watchForPauses } from '../nudge/steps';
 import { ClassLessonScreen, loadClassPlace } from '../screens/ClassLesson';
 
 export function App() {
@@ -78,7 +81,8 @@ export function App() {
 
   const { uiLang, theme, textSize, contrast } = profile.settings;
   setUiLang(uiLang);
-  setReadings(showFurigana(profile) ? readings : null);
+  // The kana sets ask for the reading, so nothing gives it away there.
+  setReadings(route.name !== 'kana' && showFurigana(profile) ? readings : null);
   useEffect(() => {
     const root = document.documentElement;
     root.lang = uiLang;
@@ -86,6 +90,9 @@ export function App() {
     root.style.fontSize = `${TEXT_SCALE[textSize] * 100}%`;
     root.dataset.contrast = contrast ?? 'normal';
   }, [uiLang, theme, textSize, contrast]);
+
+  // The gentle nudge: one clock for the whole app (src/nudge).
+  useEffect(() => (ready ? watchForPauses() : undefined), [ready]);
 
   // A new screen starts at its top (Home after the first-run check used to open scrolled to the bottom).
   const firstRunDone = profile.settings.firstRunDone;
@@ -167,6 +174,12 @@ export function App() {
         break;
       case 'primer':
         screen = <Primer chapter={route.chapter} key={route.chapter ?? ''} />;
+        break;
+      case 'roleplay':
+        screen = <RolePlayScreen packId={route.packId} episodeId={route.episodeId} key={`${route.packId ?? ''}/${route.episodeId ?? ''}`} />;
+        break;
+      case 'kana':
+        screen = <Kana set={route.set} key={route.set ?? ''} />;
         break;
       case 'arena':
         screen = <FreeTalkScreen placeId={route.place} partnerId={route.partner} from={route.from} />;

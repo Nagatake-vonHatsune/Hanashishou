@@ -14,6 +14,7 @@ export const CLASS_STAGE_MINUTES: Record<ClassStageId, number> = { warmup: 10, e
 /** A screen to open for a step. `kind` says what it is, for its label. */
 export type ClassStep =
   | { kind: 'episode'; packId: string; episodeId: string }
+  | { kind: 'roleplay'; packId: string; episodeId: string }
   | { kind: 'lesson'; id: string }
   | { kind: 'grammar'; pack: string }
   | { kind: 'talk'; pack: string; id: string }
@@ -40,6 +41,8 @@ export interface ClassLesson {
 
 /** Packs with no class lessons: the tutorial teaches the app, not English. */
 export const NO_LESSONS = new Set(['tutorial']);
+/** Settings whose episodes have role-plays (content/roleplays); their class lessons offer them. A test keeps this in step. */
+export const ROLEPLAY_PACKS = new Set(['daily-life', 'home-condo', 'health', 'office', 'social']);
 /** Episodes per lesson; a chapter's odd last episode joins the lesson before it (stage B then has two). */
 export const EPISODES_PER_LESSON = 2;
 
@@ -126,11 +129,13 @@ const portedFit = (lang: 'ms' | 'ja', warmup: string[], trouble: string[]): Clas
 };
 const MS_CORE = ['ms-aspect', 'ms-prepositions', 'ms-polite'];
 const JA_CORE = ['ja-aspect', 'ja-particles', 'ja-polite'];
+const MS_TROUBLE = ['ms-affixes', 'ms-passive', 'ms-linkers', 'ms-sounds'];
+const JA_TROUBLE = ['ja-forms', 'ja-pairs', 'ja-counters', 'ja-giving', 'ja-sounds'];
 /** The trouble-spot round falls back on a core pack (never the lesson's warm-up) where a language has no trouble-spot packs. */
 export const CLASS_FIT: Record<TargetLang, ClassFit> = {
   en: { chapters: CHAPTER_FIT, other: DEFAULT_FIT, warmup: WARMUP_PACKS, trouble: TROUBLE_PACKS, talkPack: 'talk', check: null },
-  ms: portedFit('ms', MS_CORE, []),
-  ja: portedFit('ja', JA_CORE, []),
+  ms: portedFit('ms', MS_CORE, MS_TROUBLE),
+  ja: portedFit('ja', JA_CORE, JA_TROUBLE),
 };
 
 const pickIn = <T,>(xs: T[], i: number): T => xs[i % xs.length];
@@ -154,12 +159,16 @@ export function classLessons(packs: PackMeta[], target: TargetLang = 'en'): Clas
       const groups = chunkEpisodes(ch.episodes.map((e) => e.id));
       const fit = plan.chapters[ch.id] ?? plan.other;
       groups.forEach((eps, i) => {
-        const ep = (id: string): ClassStep => ({ kind: 'episode', packId: pack.id, episodeId: id });
+        // Each episode, then its role-play: the same kind of situation again, spoken (src/roleplay).
+        const ep = (id: string): ClassStep[] => [
+          { kind: 'episode', packId: pack.id, episodeId: id },
+          ...(ROLEPLAY_PACKS.has(pack.id) ? [{ kind: 'roleplay' as const, packId: pack.id, episodeId: id }] : []),
+        ];
         const steps: Record<ClassStageId, ClassStep[]> = {
           warmup: [{ kind: 'grammar', pack: pickIn(plan.warmup, n) }],
-          episodeA: [ep(eps[0])],
+          episodeA: ep(eps[0]),
           lesson: [{ kind: 'lesson', id: pickIn(fit.lessons, i) }],
-          episodeB: eps.slice(1).map(ep),
+          episodeB: eps.slice(1).flatMap(ep),
           trouble: [{ kind: 'grammar', pack: plan.trouble.length ? pickIn(plan.trouble, n) : pickIn(plan.warmup, n + 1) }],
           talk: [{ kind: 'talk', pack: plan.talkPack, id: pickIn(fit.talk, i) }],
           // The exit check looks back on the lesson: a grammar round from a core pack other than the warm-up's.
@@ -179,6 +188,8 @@ export function stepHref(step: ClassStep): string {
   switch (step.kind) {
     case 'episode':
       return `#/play/${encodeURIComponent(step.packId)}/${encodeURIComponent(step.episodeId)}`;
+    case 'roleplay':
+      return `#/roleplay/${encodeURIComponent(step.packId)}/${encodeURIComponent(step.episodeId)}`;
     case 'lesson':
       return `#/focus/lesson/${encodeURIComponent(step.id)}`;
     case 'grammar':

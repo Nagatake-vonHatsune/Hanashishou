@@ -4,14 +4,14 @@
 // The plan is src/classlesson/plan.ts. The teacher's place is kept in the tab's session storage, never in the profile. Opening a
 // lesson turns class view on, so the Focus steps record nothing; episodes and the exam check still count for this device's learner.
 // …/print is the lesson's booklet on A4 (src/screens/ClassPrint.tsx).
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { CLASS_FIT, classLessons, goStage, parsePlace, placeFor, stepHref, type ClassLesson, type ClassPlace, type ClassStep } from '../classlesson/plan';
 import { loadFocusIndex, loadFocusPack, loadIndex } from '../content/loader';
 import type { ContentIndex } from '../content/types';
 import { txIn } from '../focus/logic';
 import type { FocusIndex, TalkPack } from '../focus/types';
-import { cl, t } from '../i18n';
+import { cl, t, tTarget } from '../i18n';
 import { ClassPrint } from './ClassPrint';
 import { currentTarget, update } from '../store';
 
@@ -47,11 +47,9 @@ function Head({ title, back }: { title: string; back: string }) {
   );
 }
 
-/** Text that differs by learnt language (the lead and some teacher tips): the English class's string is the base key, the others
- *  add ".ms" or ".ja". */
-const byTarget = (key: string) => (currentTarget() === 'en' ? t(key) : t(`${key}.${currentTarget()}`));
+/** Teacher tips that name the learnt language or its exam. */
 const TARGET_TIPS = new Set(['warmup', 'trouble', 'check']);
-const tip = (stage: string) => (TARGET_TIPS.has(stage) ? byTarget(`classlesson.tip.${stage}`) : t(`classlesson.tip.${stage}`));
+const tip = (stage: string) => (TARGET_TIPS.has(stage) ? tTarget(`classlesson.tip.${stage}`) : t(`classlesson.tip.${stage}`));
 
 interface Labels {
   focus: FocusIndex | null;
@@ -62,6 +60,8 @@ function stepLabel(step: ClassStep, labels: Labels, uiLang: string): string {
   switch (step.kind) {
     case 'episode':
       return `▶ ${cl(`episode.${step.episodeId}.title`, step.packId)}`;
+    case 'roleplay':
+      return `🎭 ${t('roleplay.title')}: ${cl(`episode.${step.episodeId}.title`, step.packId)}`;
     case 'lesson': {
       const l = labels.focus?.lessons?.find((x) => x.id === step.id);
       return `🎓 ${l ? txIn(l.title, uiLang) : step.id}`;
@@ -105,7 +105,7 @@ export function ClassLessonScreen({ id, print }: { id?: string; print?: string }
   return (
     <div class="screen class-lessons" data-testid="class-lessons">
       <Head title={`📋 ${t('classlesson.title')}`} back={href.home()} />
-      <p>{byTarget('classlesson.lead')}</p>
+      <p>{tTarget('classlesson.lead')}</p>
       {resume && (
         <a class="btn primary wide" href={href.classLesson(resume.id)} data-testid="class-continue">
           ▶ {t('classlesson.continue', { stage: place!.stage + 1 })}
@@ -152,7 +152,8 @@ function LessonRun({ lesson, labels, uiLang, classView }: { lesson: ClassLesson;
     return () => clearInterval(id);
   }, []);
   const go = (i: number) => setPlace((p) => goStage(p, i, lesson.stages.length, Date.now()));
-  useEffect(() => {
+  // Before the paint (as in focus/keys.ts): a key pressed the moment a part shows goes to that part, not the one before.
+  useLayoutEffect(() => {
     // Keys: 1 to 4 open a step, → / PageDown the next part, ← / PageUp the previous (a two-button clicker is enough).
     const onKey = (e: KeyboardEvent) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;

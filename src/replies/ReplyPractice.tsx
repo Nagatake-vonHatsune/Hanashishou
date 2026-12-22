@@ -5,6 +5,7 @@ import { cl, t } from '../i18n';
 import { getProfile } from '../store';
 import { PlayContext } from '../nodes/context';
 import { Furi } from '../nodes/Furigana';
+import { ActionLine } from '../nudge/ActionLine';
 import { replyQuestions } from './practice';
 import { trapWhy } from './traps';
 import type { WeakReply } from '../app/player';
@@ -69,6 +70,7 @@ export function ReplyPractice({ weak, onDone }: { weak: WeakReply[]; onDone: () 
         <span class="chip">🔁 {t('reply.round')}</span>
         <span class="muted small">{t('vocab.progress', { n: i + 1, total: qs.length })}</span>
       </div>
+      <ActionLine kind="pick" />
       <p class="quiz-prompt">{t(q.prompt.key, q.prompt.vars)}</p>
       <div class="quiz-options">
         {q.options.map((o, k) => (

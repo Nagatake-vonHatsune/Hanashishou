@@ -140,7 +140,8 @@ function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): 
           if (!g.practice) err(w, 'say items belong in a practice pack ("practice": true)');
           if (!it.text?.trim()) err(w, 'needs the sentence to say');
           if (!it.focus?.length) err(w, 'needs the focus words (the ones with the sound)');
-          for (const f of it.focus ?? []) if (!new RegExp(`\\b${f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(it.text)) err(w, `focus word "${f}" is not in the sentence`);
+          // Japanese has no word boundaries to match on.
+          for (const f of it.focus ?? []) if (target === 'ja' ? !it.text.includes(f) : !new RegExp(`\\b${f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(it.text)) err(w, `focus word "${f}" is not in the sentence`);
         }
         if (it.type === 'choose' || it.type === 'fix') {
           if (it.options.length < 3 || it.options.length > 4) err(w, 'needs 3 or 4 options');

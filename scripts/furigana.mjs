@@ -1,5 +1,5 @@
 // Furigana generator (authoring tool, not part of the app or the build).
-// Reads every Japanese story and opener, works out the text each line, choice and opener part shows on screen, and writes the kanji
+// Reads every Japanese story, opener and role-play, works out the text each line, choice and opener part shows on screen, and writes the kanji
 // readings to content/packs/<pack>/targets/ja/furigana.json as { "text": [[start, end, "reading"], ...] }.
 // The other Japanese a learner sees (Focus, lessons, Level Check, word deck, ladders, minigames, and the Japanese quoted in notes;
 // scripts/ja-texts.mjs) goes to content/targets/ja/furigana.json in the same form.
@@ -73,6 +73,18 @@ export function openerTexts(openers) {
   for (const o of Object.values(openers)) {
     const checks = [o.check, o.easyCheck, ...(o.alts ?? [])].filter(Boolean);
     const parts = [o.from, o.title, ...[o.easy, o.text].filter(Boolean).flatMap((t) => t.split('\n')), ...checks.flatMap((c) => [c.q, ...c.options])];
+    for (const t of parts) if (t && KANJI.test(t)) out.add(t);
+  }
+  return [...out];
+}
+
+/** The strings a pack's Japanese role-plays can put on screen (src/screens/RolePlay.tsx): both parts, key words, the listening question. */
+export function rolePlayTexts(plays) {
+  const out = new Set();
+  for (const p of Object.values(plays)) {
+    const ja = p.targets?.ja;
+    if (!ja) continue;
+    const parts = [...ja.turns.flatMap((t) => [t.them, ...t.keys, t.easy, t.full]), ja.end, ja.catch.q, ...ja.catch.options];
     for (const t of parts) if (t && KANJI.test(t)) out.add(t);
   }
   return [...out];
@@ -181,10 +193,68 @@ const OVERRIDES = {
   たいていの方: [['方', 'かた']],
   いらっしゃった方: [['方', 'かた']],
   番の方: [['番', 'ばん'], ['方', 'かた']],
+  // Role-plays (22 Dec 2026): clock times, counters and prices written in kanji
+  四時: [['四時', 'よじ']],
+  七時: [['七時', 'しちじ']],
+  九時: [['九時', 'くじ']],
+  何時に: [['何時', 'なんじ']],
+  三分: [['三分', 'さんぷん']],
+  十三分: [['十三分', 'じゅうさんぷん']],
+  十分ぐらい: [['十分', 'じゅっぷん']],
+  二十分: [['二十分', 'にじゅっぷん']],
+  三十分: [['三十分', 'さんじゅっぷん']],
+  四十分: [['四十分', 'よんじゅっぷん']],
+  五十分: [['五十分', 'ごじゅっぷん']],
+  三百: [['三百', 'さんびゃく']],
+  六百: [['六百', 'ろっぴゃく']],
+  八百円: [['八百', 'はっぴゃく'], ['円', 'えん']],
+  三千: [['三千', 'さんぜん']],
+  三日: [['三日', 'みっか']],
+  十三日: [['十三日', 'じゅうさんにち']],
+  一か月: [['一', 'いっ'], ['月', 'げつ']],
+  一つ上: [['一', 'ひと'], ['上', 'うえ']],
+  一時の間: [['一時', 'いちじ'], ['間', 'あいだ']],
+  今度行: [['今度', 'こんど'], ['行', 'い']],
+  角に: [['角', 'かど']],
+  辛いです: [['辛', 'から']],
+  辛いでしょ: [['辛', 'から']],
   隣の方: [['隣', 'となり'], ['方', 'かた']],
   作業員の方: [['作業員', 'さぎょういん'], ['方', 'かた']],
   お部屋の方: [['部屋', 'へや'], ['方', 'かた']],
   階の方: [['階', 'かい'], ['方', 'かた']],
+  忙しい方: [['忙', 'いそが'], ['方', 'かた']],
+  しまう方: [['方', 'かた']],
+  くれる方: [['方', 'かた']],
+  そういう方の: [['方', 'かた']],
+  十分間に: [['十分', 'じゅうぶん'], ['間', 'ま']],
+  十分だけ: [['十分', 'じゅっぷん']],
+  十分前: [['十分', 'じゅっぷん'], ['前', 'まえ']],
+  より後: [['後', 'あと']],
+  二十分前: [['二十分', 'にじゅっぷん'], ['前', 'まえ']],
+  三十分前: [['三十分', 'さんじゅっぷん'], ['前', 'まえ']],
+  十分から: [['十分', 'じゅっぷん']],
+  十分です: [['十分', 'じゅうぶん']],
+  四分: [['四分', 'よんぷん']],
+  後ろの方: [['後', 'うし'], ['方', 'かた']],
+  修理の方: [['修理', 'しゅうり'], ['方', 'かた']],
+  絶対行った: [['絶対', 'ぜったい'], ['行', 'い']],
+  昼の後: [['昼', 'ひる'], ['後', 'あと']],
+  仕事の後: [['仕事', 'しごと'], ['後', 'あと']],
+  映画の後: [['映画', 'えいが'], ['後', 'あと']],
+  引っ越しの後: [['引', 'ひ'], ['越', 'こ'], ['後', 'あと']],
+  運転した後: [['運転', 'うんてん'], ['後', 'あと']],
+  日による: [['日', 'ひ']],
+  でいる間: [['間', 'あいだ']],
+  ている間: [['間', 'あいだ']],
+  いつ開き: [['開', 'あ']],
+  食堂を開く: [['食堂', 'しょくどう'], ['開', 'ひら']],
+  まだ開いて: [['開', 'あ']],
+  遅くまで開いて: [['遅', 'おそ'], ['開', 'あ']],
+  ライトの下: [['下', 'した']],
+  どこか行った: [['行', 'い']],
+  週末の市: [['週末', 'しゅうまつ'], ['市', 'いち']],
+  空です: [['空', 'から']],
+  ほとんど空: [['空', 'から']],
   // Focus, lessons, Level Check and the word deck (22 Dec 2026)
   お手数: [['手数', 'てすう']],
   その間: [['間', 'あいだ']],
@@ -386,7 +456,7 @@ function applyCounters(text, spans) {
 const LONGEST_FIRST = Object.entries(OVERRIDES).sort(([a], [b]) => b.length - a.length);
 
 /** Words the app also shows with nothing round them, where the tokenizer has no context to go by. */
-const ALONE = { 開いています: ['開', 'あ'], 開いている: ['開', 'あ'], 泊: ['泊', 'はく'], 万: ['万', 'まん'], 千: ['千', 'せん'], 様: ['様', 'さま'], 名様: ['名様', 'めいさま'], 角: ['角', 'かど'], 端: ['端', 'はし'], 本: ['本', 'ほん'], 働: ['働', 'はたら'], 働ん: ['働', 'はたら'] };
+const ALONE = { 何時: ['何時', 'なんじ'], 開いています: ['開', 'あ'], 開いている: ['開', 'あ'], 泊: ['泊', 'はく'], 万: ['万', 'まん'], 千: ['千', 'せん'], 様: ['様', 'さま'], 名様: ['名様', 'めいさま'], 角: ['角', 'かど'], 端: ['端', 'はし'], 本: ['本', 'ほん'], 働: ['働', 'はたら'], 働ん: ['働', 'はたら'] };
 
 function applyOverrides(text, tokens) {
   const alone = Object.hasOwn(ALONE, text) && ALONE[text];
@@ -436,6 +506,13 @@ kuromoji.builder({ dicPath }).build((err, tokenizer) => {
         if (spans.length) map[text] = spans;
       }
     }
+    const playsFile = path.join(ROOT, 'content', 'roleplays', `${pack}.json`);
+    if (fs.existsSync(playsFile)) {
+      for (const text of rolePlayTexts(JSON.parse(fs.readFileSync(playsFile, 'utf8')))) {
+        const spans = applyOverrides(text, annotate(tokenizer, text));
+        if (spans.length) map[text] = spans;
+      }
+    }
     const sorted = Object.fromEntries(Object.entries(map).sort(([a], [b]) => a.localeCompare(b)));
     fs.writeFileSync(path.join(dir, 'furigana.json'), JSON.stringify(sorted, null, 0).replace(/\],"/g, '],\n"') + '\n');
     total += Object.keys(sorted).length;
@@ -465,6 +542,14 @@ kuromoji.builder({ dicPath }).build((err, tokenizer) => {
     if (best.spans.length) map[part] = best.spans;
     if (rest.length && process.env.VERBOSE) console.log(`two readings: ${part}\n   ${JSON.stringify(best.spans)}  ${best.from}\n   ${rest.map((r) => `${JSON.stringify(r.spans)}  ${r.from}`).join('\n   ')}`);
   }
+  // The trouble-spot packs are full of deliberately wrong forms and counters, which the tokenizer misreads. Their readings were
+  // written and read through by hand, so a text found only in those packs keeps the reading it has. Delete an entry to redo it.
+  const before = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/targets/ja/furigana.json'), 'utf8'));
+  const HAND = /ja-(forms|pairs|counters|giving|sounds)\.json$/;
+  const elsewhere = new Set();
+  const byHand = new Set();
+  for (const { full, parts, file } of jaTexts(ROOT)) for (const [a, b] of parts) (HAND.test(file) ? byHand : elsewhere).add(full.slice(a, b));
+  for (const part of byHand) if (!elsewhere.has(part) && before[part]) map[part] = before[part];
   fs.writeFileSync(path.join(ROOT, 'content/targets/ja/furigana.json'), JSON.stringify(map, null, 0).replace(/\],"/g, '],\n"') + '\n');
   console.log(`furigana for ${Object.keys(map).length} Japanese texts outside the scenes`);
 });

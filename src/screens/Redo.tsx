@@ -23,6 +23,7 @@ import { newSalt, shuffledIdx } from '../focus/shuffle';
 import { BriefList } from '../focus/EmailRun';
 import { Meaning } from '../focus/ui';
 import { BilingualText } from '../nodes/BilingualText';
+import { ActionLine } from '../nudge/ActionLine';
 import { errorKey, type Email, type EmailGap, type EmailPack, type FocusPack, type GrammarPack, type Lesson, type LessonItem } from '../focus/types';
 import { emailGapConcept, emailGapId, examConcept, gameTypeOfConcept, grammarConcept, lessonConcept, pickFresh, sceneGameConcept, type Fresh } from '../concepts';
 import { shuffleSessionOptions, singleQuestionSet } from '../exam/logic';
@@ -219,6 +220,7 @@ export function EmailGapQuestion({ email, gap, onDone }: { email: Email; gap: Em
   const last = tries.length ? gap.options[tries[tries.length - 1]] : undefined;
   return (
     <div class="card focus-item" data-testid="email-gap-redo">
+      <ActionLine kind="email" />
       <details class="focus-brief">
         <summary class="card-kicker">📋 {t('focus.email.brief')}</summary>
         <BriefList email={email} sl={sl} />
@@ -274,6 +276,7 @@ export function RecallRedo({ m, onDone }: { m: Of<'recall'>; onDone: Done }) {
   const why = bi(`note.${m.label}.why`, profile.settings.supportLang, m.packId);
   return (
     <div class="card recall-redo" data-testid="recall-redo">
+      <ActionLine kind="pick" />
       <p class="quiz-prompt" lang={m.target}>{m.prompt}</p>
       <div class="quiz-options" lang={m.target}>
         {order.map((o) => (

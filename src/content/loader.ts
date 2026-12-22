@@ -36,6 +36,9 @@ export const loadSharedStrings = (lang: string, target: string = currentTarget()
 export const loadCheckBank = (target: string = currentTarget()) => fetchJson<CheckBank>(`${target}/levelcheck.json`);
 export const loadBuyTime = (target: string = currentTarget()) => fetchJson<{ phrases: BuyTimePhrase[] }>(`${target}/buytime.json`).catch(() => ({ phrases: [] as BuyTimePhrase[] }));
 
+/** Role-plays of a pack (src/roleplay): the scene's situation again, spoken. Empty when the pack has none. */
+export const loadRolePlays = (packId: string, target: string = currentTarget()) =>
+  fetchJson<import('../roleplay').RolePlayPack>(`${target}/roleplays/${encodeURIComponent(packId)}.json`).catch(() => ({}) as import('../roleplay').RolePlayPack);
 /** Small kana for the Japanese shown outside the scenes (src/app/readings.tsx). Without them the kanji are simply plain. */
 export const loadReadings = () => fetchJson<Furigana>('ja/furigana.json').catch(() => ({}) as Furigana);
 
@@ -50,9 +53,12 @@ export const loadFocusPack = <P extends import('../focus/types').FocusPack = imp
 /** Exam practice (English learners only for now): every set in one file, written by scripts/exam-content.ts. */
 export const loadExamBank = () => fetchJson<import('../exam/types').ExamBank>('exam/en/reading.json');
 
-/** The English primer (English learners only): the chapter list and one chapter, written by scripts/primer-content.ts. */
-export const loadPrimerIndex = () => fetchJson<import('../primer/types').PrimerIndex>('primer/en/index.json');
-export const loadPrimerChapter = (id: string) => fetchJson<import('../primer/types').PrimerChapterOut>(`primer/en/${encodeURIComponent(id)}.json`);
+/** First steps (English and Japanese learners): the chapter list and one chapter, written by scripts/primer-content.ts. */
+export const loadPrimerIndex = (target: string = currentTarget()) => fetchJson<import('../primer/types').PrimerIndex>(`primer/${target}/index.json`);
+export const loadPrimerChapter = (id: string, target: string = currentTarget()) =>
+  fetchJson<import('../primer/types').PrimerChapterOut>(`primer/${target}/${encodeURIComponent(id)}.json`);
+/** The kana and first-kanji sets (Japanese learners), written by scripts/kana-content.ts. */
+export const loadKana = () => fetchJson<import('../kana/types').KanaBank>('kana/ja.json');
 /** An English pack's episodes on paper, for the class booklets (scripts/paper-content.ts). */
 export const loadPaper = (packId: string) => fetchJson<import('../classlesson/paper').PaperPack>(`paper/${encodeURIComponent(packId)}.json`);
 

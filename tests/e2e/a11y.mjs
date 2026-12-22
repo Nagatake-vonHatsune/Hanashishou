@@ -50,6 +50,9 @@ const SCREENS = [
   ['exam-mixed', '#/exam/mixed-20'],
   ['primer', '#/primer'],
   ['primer-chapter', '#/primer/hello'],
+  ['roleplay', '#/roleplay'],
+  ['roleplay-setup', '#/roleplay/daily-life/mamak_order'],
+  ['roleplay-turn', '#/roleplay/daily-life/mamak_order', 'roleplay'],
   ['arena', '#/arena'],
   ['arena-setup', '#/arena/mamak/staff'],
   ['arena-talk', '#/arena/mamak/staff', 'arena'],
@@ -58,11 +61,19 @@ const SCREENS = [
   ['voice', '#/voice'],
 ];
 
+// Screens only learners of Japanese or Malay see.
+const JA_SCREENS = [['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2']];
+const MS_SCREENS = [['primer', '#/primer'], ['class', '#/class'], ['focus', '#/focus']];
+
 const CONFIGS = [];
 for (const scheme of ['light', 'dark']) for (const theme of ['lion', 'teal', 'neon', 'flame']) CONFIGS.push({ scheme, theme, uiLang: 'en', contrast: 'normal' });
 for (const scheme of ['light', 'dark']) CONFIGS.push({ scheme, theme: 'lion', uiLang: 'en', contrast: 'high' });
 for (const uiLang of ['ja', 'ms']) CONFIGS.push({ scheme: 'light', theme: 'lion', uiLang, contrast: 'normal' });
-const label = (c) => `${c.theme}-${c.scheme}${c.contrast === 'high' ? '-high' : ''}${c.uiLang !== 'en' ? `-${c.uiLang}` : ''}`;
+for (const scheme of ['light', 'dark']) {
+  CONFIGS.push({ scheme, theme: 'lion', uiLang: 'en', contrast: 'normal', targetLang: 'ja', screens: JA_SCREENS });
+  CONFIGS.push({ scheme, theme: 'lion', uiLang: 'en', contrast: 'normal', targetLang: 'ms', screens: MS_SCREENS });
+}
+const label = (c) => `${c.targetLang ? `learning-${c.targetLang}-` : ''}${c.theme}-${c.scheme}${c.contrast === 'high' ? '-high' : ''}${c.uiLang !== 'en' ? `-${c.uiLang}` : ''}`;
 
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
 const rules = new Map(); // rule id -> { impact, help, wcag, nodes, where:Set, samples:[] }
@@ -117,6 +128,11 @@ const putSettings = (page, patch) =>
 async function reach(page, hash, how) {
   await page.evaluate((h) => (location.hash = h), hash);
   await page.waitForTimeout(600);
+  if (how === 'roleplay') {
+    await page.getByTestId('rp-start').click();
+    await page.getByTestId('rp-turn').waitFor();
+    return;
+  }
   if (how === 'arena') {
     await page.getByTestId('arena-start').click();
     await page.getByTestId('arena-idea').first().click();
@@ -157,10 +173,11 @@ try {
     page.on('pageerror', (e) => pageErrors.push(`${label(cfg)}: ${e.message}`));
     await page.goto(URL);
     await page.getByTestId('comfort').waitFor({ timeout: 10000 });
-    await putSettings(page, { firstRunDone: true, theme: cfg.theme, uiLang: cfg.uiLang, contrast: cfg.contrast });
+    await putSettings(page, { firstRunDone: true, theme: cfg.theme, uiLang: cfg.uiLang, contrast: cfg.contrast, ...(cfg.targetLang ? { targetLang: cfg.targetLang } : {}) });
     await page.reload();
     await page.waitForTimeout(800);
-    for (const [name, hash, how] of SCREENS) {
+    const screens = cfg.screens ?? SCREENS;
+    for (const [name, hash, how] of screens) {
       try {
         await reach(page, hash, how);
         await audit(page, `${name}@${label(cfg)}`);
@@ -168,7 +185,7 @@ try {
         errors.push(`${name}@${label(cfg)}: ${e.message.split('\n')[0]}`);
       }
     }
-    console.log(`audited ${SCREENS.length} screens: ${label(cfg)}`);
+    console.log(`audited ${screens.length} screens: ${label(cfg)}`);
     await context.close();
   }
 } finally {
