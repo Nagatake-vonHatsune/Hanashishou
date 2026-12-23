@@ -240,7 +240,7 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
       <div class={`${cls} arena`} data-testid="arena-setup">
         {header}
         <section class="card">
-          <h2 class="card-kicker"><span aria-hidden="true">{partner.avatar} </span>{partner.name} · {who}</h2>
+          <h2 class="card-kicker"><span aria-hidden="true">{partner.avatar} </span>{partner.name}{partner.name !== who && <> · {who}</>}</h2>
           <BilingualText value={tx(partner.about, s.supportLang)} />
           <div class="focus-rule">
             <span class="card-kicker">🤝 {t('arena.style')}</span>

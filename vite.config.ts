@@ -33,6 +33,8 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // A new name drops every file kept so far (23 Dec 2026: some phones had kept the page itself in place of a file).
+        cacheId: 'hanashishou-2',
         // Precache the whole app and every content pack so play works in airplane mode.
         globPatterns: ['**/*.{js,css,html,json,png,svg,webp}'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,

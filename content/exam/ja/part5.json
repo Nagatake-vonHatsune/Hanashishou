@@ -1103,6 +1103,742 @@
           }
         }
       ]
+    },
+    {
+      "id": "ja-p5-049",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-049-q1",
+          "prompt": "わたしは毎朝、公園___散歩します。",
+          "options": [
+            "に",
+            "を",
+            "と",
+            "へ"
+          ],
+          "answer": 1,
+          "skill": "particle",
+          "why": {
+            "en": "Moving through a place takes を: 公園を散歩します.",
+            "ms": "Bergerak melalui sesuatu tempat menggunakan を: 公園を散歩します."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-050",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-050-q1",
+          "prompt": "弟は父___背が高いです。",
+          "options": [
+            "より",
+            "まで",
+            "から",
+            "ほど"
+          ],
+          "answer": 0,
+          "skill": "particle",
+          "why": {
+            "en": "AよりBが… compares: taller than my father. ほど needs a negative.",
+            "ms": "より digunakan untuk perbandingan: lebih tinggi daripada ayah. ほど memerlukan bentuk negatif."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-051",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-051-q1",
+          "prompt": "このケーキは、卵と牛乳___作ります。",
+          "options": [
+            "に",
+            "が",
+            "を",
+            "で"
+          ],
+          "answer": 3,
+          "skill": "particle",
+          "why": {
+            "en": "Materials and ingredients take で.",
+            "ms": "Bahan yang digunakan mengambil で."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-052",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-052-q1",
+          "prompt": "雨なのに、公園には子ども___大人までいた。",
+          "options": [
+            "ばかり",
+            "しか",
+            "から",
+            "だけ"
+          ],
+          "answer": 2,
+          "skill": "particle",
+          "why": {
+            "en": "AからBまで: from children to adults. Only から pairs with まで.",
+            "ms": "AからBまで: daripada kanak-kanak hingga orang dewasa. Hanya から berpasangan dengan まで."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-053",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-053-q1",
+          "prompt": "財布には千円___入っていなかった。",
+          "options": [
+            "から",
+            "だけ",
+            "しか",
+            "ぐらい"
+          ],
+          "answer": 2,
+          "skill": "particle",
+          "why": {
+            "en": "しか always goes with a negative: only 1,000 yen. だけ would need 入っていた.",
+            "ms": "しか sentiasa digunakan dengan bentuk negatif: hanya 1,000 yen. だけ memerlukan 入っていた."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-054",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-054-q1",
+          "prompt": "専門家で___、この問題を解くのは難しい。",
+          "options": [
+            "しか",
+            "ばかり",
+            "こそ",
+            "さえ"
+          ],
+          "answer": 3,
+          "skill": "particle",
+          "why": {
+            "en": "でさえ is «even»: even an expert.",
+            "ms": "でさえ bermaksud «pun»: pakar pun susah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-055",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-055-q1",
+          "prompt": "あなただから___、本当のことを話すのです。",
+          "options": [
+            "しか",
+            "こそ",
+            "まで",
+            "さえ"
+          ],
+          "answer": 1,
+          "skill": "particle",
+          "why": {
+            "en": "からこそ stresses the reason: precisely because it is you.",
+            "ms": "からこそ menekankan sebab: justeru kerana awaklah orangnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-056",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-056-q1",
+          "prompt": "日本語の歌が___ようになりました。",
+          "options": [
+            "歌える",
+            "歌った",
+            "歌おう",
+            "歌って"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "ようになりました shows a new ability, so use the potential form: 歌える.",
+            "ms": "ようになりました menunjukkan kebolehan baharu, jadi gunakan bentuk potensi: 歌える."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-057",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-057-q1",
+          "prompt": "あの赤い帽子を___いる人が、木村さんです。",
+          "options": [
+            "かぶった",
+            "かぶり",
+            "かぶって",
+            "かぶる"
+          ],
+          "answer": 2,
+          "skill": "verb-form",
+          "why": {
+            "en": "〜ています describes what someone is wearing. Hats take かぶる.",
+            "ms": "〜ています menerangkan apa yang sedang dipakai. Topi menggunakan かぶる."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-058",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-058-q1",
+          "prompt": "先生に作文を___、うれしかった。",
+          "options": [
+            "ほめたくて",
+            "ほめられて",
+            "ほめて",
+            "ほめさせて"
+          ],
+          "answer": 1,
+          "skill": "verb-form",
+          "why": {
+            "en": "The teacher did the praising, so the writer uses the passive.",
+            "ms": "Guru yang memuji, jadi penulis menggunakan bentuk pasif."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-059",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-059-q1",
+          "prompt": "もし宝くじに___、どうしますか。",
+          "options": [
+            "当たって",
+            "当たっても",
+            "当たると",
+            "当たったら"
+          ],
+          "answer": 3,
+          "skill": "verb-form",
+          "why": {
+            "en": "もし…たら asks about something that may happen. と is for things that always follow.",
+            "ms": "もし…たら tentang sesuatu yang mungkin berlaku. と untuk perkara yang pasti menyusul."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-060",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-060-q1",
+          "prompt": "この写真を見る___、学生のころを思い出す。",
+          "options": [
+            "たびに",
+            "ままに",
+            "ように",
+            "ために"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "見るたびに is «every time I see it».",
+            "ms": "見るたびに bermaksud «setiap kali melihatnya»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-061",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-061-q1",
+          "prompt": "部長に無理な仕事を___そうになったので、うまく断った。",
+          "options": [
+            "押し付けて",
+            "押し付けさせ",
+            "押し付けられ",
+            "押し付け"
+          ],
+          "answer": 2,
+          "skill": "verb-form",
+          "why": {
+            "en": "The boss nearly pushed the work on the speaker: the passive stem + そうになる.",
+            "ms": "Bos hampir membebankan kerja itu kepada penutur: pangkal pasif + そうになる."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-062",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-062-q1",
+          "prompt": "日曜日は、買い物を___、映画を見たりしました。",
+          "options": [
+            "したり",
+            "すると",
+            "しても",
+            "しそうで"
+          ],
+          "answer": 0,
+          "skill": "pattern",
+          "why": {
+            "en": "たり…たりする lists some of the things you did.",
+            "ms": "たり…たりする menyenaraikan beberapa perkara yang dibuat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-063",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-063-q1",
+          "prompt": "このかばんは軽くて、___やすいです。",
+          "options": [
+            "持つ",
+            "持ち",
+            "持って",
+            "持った"
+          ],
+          "answer": 1,
+          "skill": "pattern",
+          "why": {
+            "en": "やすい follows the ます stem: 持ちやすい, easy to carry.",
+            "ms": "やすい mengikut pangkal ます: 持ちやすい, mudah dibawa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-064",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-064-q1",
+          "prompt": "昨日買った___のカメラを、もう壊してしまった。",
+          "options": [
+            "ところ",
+            "まま",
+            "うち",
+            "ばかり"
+          ],
+          "answer": 3,
+          "skill": "pattern",
+          "why": {
+            "en": "〜たばかりの + noun: bought only yesterday. ところ can't join a noun with の like this.",
+            "ms": "〜たばかりの + kata nama: baru sahaja dibeli. ところ tidak boleh digabungkan begini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-065",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-065-q1",
+          "prompt": "日本へ来て___、一度も風邪をひいていません。",
+          "options": [
+            "以上",
+            "以外",
+            "以内",
+            "以来"
+          ],
+          "answer": 3,
+          "skill": "pattern",
+          "why": {
+            "en": "〜て以来 is «ever since».",
+            "ms": "〜て以来 bermaksud «sejak»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-066",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-066-q1",
+          "prompt": "彼の態度には、怒り___、あきれてしまった。",
+          "options": [
+            "をきっかけに",
+            "に基づいて",
+            "を通り越して",
+            "に限って"
+          ],
+          "answer": 2,
+          "skill": "pattern",
+          "why": {
+            "en": "怒りを通り越す is to go past anger: I was beyond angry, simply amazed.",
+            "ms": "怒りを通り越す bermaksud melepasi tahap marah sehingga hanya mampu tercengang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-067",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-067-q1",
+          "prompt": "お客様、こちらで少々___。",
+          "options": [
+            "待ちなさい",
+            "お待ちください",
+            "お待ちします",
+            "待っております"
+          ],
+          "answer": 1,
+          "skill": "keigo",
+          "why": {
+            "en": "お + stem + ください asks a customer politely. お待ちします would mean the staff wait.",
+            "ms": "お + pangkal + ください ialah permintaan sopan kepada pelanggan. お待ちします bermaksud kakitangan yang menunggu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-068",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-068-q1",
+          "prompt": "先生は、毎朝何時ごろ___か。",
+          "options": [
+            "お起きになります",
+            "起きさせます",
+            "お起きします",
+            "起こします"
+          ],
+          "answer": 0,
+          "skill": "keigo",
+          "why": {
+            "en": "お + stem + になります shows respect for what the teacher does. お起きします is not used.",
+            "ms": "お + pangkal + になります menunjukkan hormat kepada perbuatan guru. お起きします tidak digunakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-069",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-069-q1",
+          "prompt": "わたくし、東京商事の森と___。",
+          "options": [
+            "言われます",
+            "おっしゃいます",
+            "お呼びします",
+            "申します"
+          ],
+          "answer": 3,
+          "skill": "keigo",
+          "why": {
+            "en": "To give your own name humbly, say と申します. おっしゃいます is for others.",
+            "ms": "Untuk memperkenalkan diri dengan rendah hati, gunakan と申します. おっしゃいます untuk orang lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-070",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-070-q1",
+          "prompt": "昨日は、結構な物を___、ありがとうございました。",
+          "options": [
+            "いただきまして",
+            "いらっしゃいまして",
+            "差し上げまして",
+            "申し上げまして"
+          ],
+          "answer": 0,
+          "skill": "keigo",
+          "why": {
+            "en": "The speaker received the gift, so the humble word is いただく. 差し上げる is to give to someone you respect.",
+            "ms": "Penutur yang menerima hadiah, jadi kata rendah hati ialah いただく. 差し上げる ialah memberi kepada orang yang dihormati."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-071",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-071-q1",
+          "prompt": "ご不明な点がございましたら、何なりと___ください。",
+          "options": [
+            "承り",
+            "お申し付け",
+            "お伺い",
+            "お申し上げ"
+          ],
+          "answer": 1,
+          "skill": "keigo",
+          "why": {
+            "en": "お申し付けください invites the customer to ask or order. 伺う and 申し上げる are humble words for your own side.",
+            "ms": "お申し付けください mempelawa pelanggan meminta apa sahaja. 伺う dan 申し上げる ialah kata rendah hati untuk pihak sendiri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-072",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-072-q1",
+          "prompt": "昨日は早く寝ました。___、とても疲れていたからです。",
+          "options": [
+            "すると",
+            "それでは",
+            "なぜなら",
+            "けれども"
+          ],
+          "answer": 2,
+          "skill": "conjunction",
+          "why": {
+            "en": "からです gives a reason, so the second sentence starts with なぜなら.",
+            "ms": "からです memberi sebab, jadi ayat kedua bermula dengan なぜなら."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-073",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-073-q1",
+          "prompt": "まず野菜を切ります。___、鍋に入れます。",
+          "options": [
+            "だから",
+            "それから",
+            "たとえば",
+            "でも"
+          ],
+          "answer": 1,
+          "skill": "conjunction",
+          "why": {
+            "en": "まず (first) is followed by それから (then).",
+            "ms": "まず (mula-mula) diikuti それから (kemudian)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-074",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-074-q1",
+          "prompt": "駅前には店が多い。___、薬局だけで五軒もある。",
+          "options": [
+            "しかし",
+            "または",
+            "ところで",
+            "たとえば"
+          ],
+          "answer": 3,
+          "skill": "conjunction",
+          "why": {
+            "en": "The second sentence is an example of the first.",
+            "ms": "Ayat kedua ialah contoh bagi ayat pertama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-075",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-075-q1",
+          "prompt": "この薬はよく効く。___、眠くなることがあるので、運転の前には飲まないこと。",
+          "options": [
+            "ただし",
+            "おまけに",
+            "すなわち",
+            "したがって"
+          ],
+          "answer": 0,
+          "skill": "conjunction",
+          "why": {
+            "en": "ただし adds a condition or a warning.",
+            "ms": "ただし menambah syarat atau amaran."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-076",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-076-q1",
+          "prompt": "暗いですね。電気を___ください。",
+          "options": [
+            "あけて",
+            "かけて",
+            "つけて",
+            "入って"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "電気をつける is to turn on the light. あける is for doors and windows.",
+            "ms": "電気をつける bermaksud memasang lampu. あける untuk pintu dan tingkap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-077",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-077-q1",
+          "prompt": "このスープは少し___です。塩を入れすぎました。",
+          "options": [
+            "すっぱい",
+            "しょっぱい",
+            "うすい",
+            "あまい"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "Too much salt makes it しょっぱい. すっぱい is sour.",
+            "ms": "Terlalu banyak garam menjadikannya しょっぱい (masin). すっぱい ialah masam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-078",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-078-q1",
+          "prompt": "電車の中で、知らない人に足を___、とても痛かった。",
+          "options": [
+            "踏まれて",
+            "伸ばして",
+            "蹴って",
+            "組んで"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "足を踏まれる is to have your foot stepped on. The pain shows that someone else did it.",
+            "ms": "足を踏まれる bermaksud kaki dipijak orang. Rasa sakit menunjukkan orang lain yang melakukannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-079",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-079-q1",
+          "prompt": "子どもが寝ているので、テレビの音を___した。",
+          "options": [
+            "少なく",
+            "低い",
+            "短く",
+            "小さく"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "音を小さくする is to turn the sound down. 少ない is for amounts.",
+            "ms": "音を小さくする bermaksud memperlahankan bunyi. 少ない untuk jumlah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-080",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-080-q1",
+          "prompt": "彼は約束を守る人なので、皆から___されている。",
+          "options": [
+            "信仰",
+            "自信",
+            "信頼",
+            "確信"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "信頼される is to be trusted. 確信 and 自信 are feelings a person has, about a fact or about themselves.",
+            "ms": "信頼される bermaksud dipercayai. 確信 dan 自信 ialah perasaan seseorang tentang fakta atau dirinya sendiri."
+          }
+        }
+      ]
     }
   ]
 }

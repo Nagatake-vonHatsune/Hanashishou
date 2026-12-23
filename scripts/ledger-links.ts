@@ -95,9 +95,9 @@ export function linkProblems(t: Tabs): string[] {
 export function sharedIndex(t: Tabs, deck: Record<Lang, Set<string>>): SharedIndex {
   const words = wordRows(t);
   const senses = new Map(t.senses.map((s) => [s.ID, s]));
-  // Words only Kata-Kata's English course teaches (hello, my, seven …) stay off the cards here, as on Kata-Kata's own Malay cards:
+  // Words only Kata-Kata's English or Japanese course teaches (hello, seven, 月曜日 …) stay off the cards here, as on Kata-Kata's own Malay cards:
   // they are the beginner words the gloss already says.
-  const course = new Set(t.english.filter((r) => r.Origin.startsWith('Kata-Kata English course')).map((r) => r.ID));
+  const course = new Set([...t.english, ...t.japanese].filter((r) => /^Kata-Kata (English|Japanese) course/.test(r.Origin)).map((r) => r.ID));
   const of = new Map<string, string[]>(); // word row ID → sense IDs
   const exact = new Map<string, Record<Lang, string[]>>();
   for (const l of t.links) {

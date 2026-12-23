@@ -30,7 +30,7 @@ export type Route =
   | { name: 'katakata'; ui?: string }
   | { name: 'focus'; pack?: string; unit?: string; mode?: string; target?: LinkTarget; topic?: string }
   | { name: 'exam'; kind?: string; mode?: string }
-  | { name: 'primer'; chapter?: string }
+  | { name: 'primer'; chapter?: string; target?: LinkTarget }
   /** Role-plays: #/roleplay, or #/roleplay/<pack>/<episode> (src/roleplay). */
   | { name: 'roleplay'; packId?: string; episodeId?: string }
   | { name: 'kana'; set?: string }
@@ -91,7 +91,7 @@ export function parseRoute(hash: string): Route {
     case 'exam':
       return { name: 'exam', kind: parts[1], mode: q.get('mode') ?? undefined };
     case 'primer':
-      return { name: 'primer', chapter: parts[1] };
+      return { name: 'primer', chapter: parts[1], ...(parts[1] && parseLink(hash).target ? { target: parseLink(hash).target } : {}) };
     case 'roleplay':
       return { name: 'roleplay', packId: parts[1], episodeId: parts[2] ? currentEpisodeId(parts[2]) : undefined };
     case 'kana':

@@ -102,9 +102,9 @@ export function App() {
   if (error) return <div class="screen center"><p>{t('error.load')}</p><p class="muted small">{error}</p></div>;
   if (!ready || loadedTarget !== target) return <div class="screen center">{t('common.loading')}</div>;
 
-  // ?target= on a lesson or an episode: the learner decides before anything changes. Each learnt language has its own
-  // lessons, so Cancel on a lesson link goes home (the lesson is not in the current language's list).
-  const isLesson = route.name === 'focus' && route.pack === 'lesson';
+  // ?target= on a lesson, a First steps chapter or an episode: the learner decides before anything changes. Each learnt language has
+  // its own lessons and chapters, so Cancel on such a link goes home (it is not in the current language's list).
+  const isLesson = (route.name === 'focus' && route.pack === 'lesson') || route.name === 'primer';
   const requested: LinkTarget | undefined = route.name === 'play' || isLesson ? route.target : undefined;
   const askTarget = requested && requested !== target ? requested : undefined;
   const cancelTarget = () => {
