@@ -32,6 +32,9 @@ export function setReadings(map: Furigana | null) {
   readings = map;
 }
 
+/** The readings of a known text while they are on, for a screen that draws the text in pieces (a word in bold). */
+export const spansOf = (text: string): Furigana[string] | undefined => (!readings ? undefined : Object.hasOwn(readings, text) ? readings[text] : Object.hasOwn(scenes, text) ? scenes[text] : undefined);
+
 /** One string with its readings, or the string itself when it has none. */
 export function withReadings(text: string, map: Furigana | null = readings): ComponentChildren {
   if (!map || !HAN.test(text)) return text;

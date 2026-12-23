@@ -31,7 +31,7 @@ import type { Furigana } from '../content/types';
 import { setReadings, showFurigana } from './readings';
 import { loadStrings, setUiLang } from '../i18n';
 import { TEXT_SCALE } from './options';
-import { loadProfile, update } from '../store';
+import { learn, loadProfile, update } from '../store';
 import { loadVoices } from '../speech';
 import { t } from '../i18n';
 import { watchForPauses } from '../nudge/steps';
@@ -112,7 +112,7 @@ export function App() {
     else location.replace(withoutTarget(location.hash));
   };
   const confirmTarget = (to: LinkTarget) => {
-    update('settings', (s) => ({ ...s, targetLang: to, supportLang: s.supportLang === to ? (s.uiLang !== to ? s.uiLang : 'en') : s.supportLang }));
+    update('settings', (s) => learn(s, to));
     location.replace(withoutTarget(location.hash));
   };
 

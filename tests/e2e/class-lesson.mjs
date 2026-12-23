@@ -135,7 +135,7 @@ try {
   check(wide, 'nothing is wider than a phone held sideways');
   if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, 'class-lesson-844x390.png') });
 
-  // Malay and Japanese: the same lessons on their own content, with a grammar round for the exit check (no English exam).
+  // Malay and Japanese: the same lessons on their own content, with their own exam practice for the exit check and their own booklet.
   await page.setViewportSize({ width: 1280, height: 720 });
   for (const [target, talk] of [['ms', 'ms-talk-food-stall'], ['ja', 'ja-talk-food']]) {
     await page.evaluate(() => (location.hash = '#/settings'));
@@ -151,13 +151,25 @@ try {
     await page.locator('[data-testid=class-timeline] button[data-stage=check]').click();
     await page.locator('[data-testid=class-lesson][data-stage=check]').waitFor();
     const step = page.getByTestId('class-step').first();
-    check((await step.getAttribute('data-kind')) === 'grammar', `[${target}] the exit check is a grammar round`);
+    check((await step.getAttribute('data-kind')) === 'exam', `[${target}] the exit check is exam practice`);
+    check(!/TOEIC|Part 5/.test(await page.getByTestId('class-lesson').innerText()), `[${target}] and names no English exam`);
     await step.click();
-    await page.locator('[data-testid^=focus-item-]').waitFor({ timeout: 10000 });
-    check(true, `[${target}] and it opens`);
+    await page.getByTestId('exam-question').first().waitFor({ timeout: 10000 });
+    check((await page.getByTestId('exam-question').first().innerText()).length > 5, `[${target}] and it opens`);
     await page.getByTestId('class-chip').click();
     await page.getByTestId('class-lesson').waitFor();
     if (process.env.SHOTS_DIR) await page.screenshot({ path: path.join(SHOTS, `class-lesson-${target}.png`) });
+    check(await vis(page.getByTestId('class-print-link')), `[${target}] the lesson links to its booklet`);
+    await page.goto(`${URL}#/class/daily-life/eating-out/1/print/teacher`);
+    await page.getByTestId('classprint-key').waitFor({ timeout: 10000 });
+    check((await page.locator('.cp-section').count()) === 7 && (await page.locator('.cp-section').evaluateAll((xs) => xs.every((x) => x.querySelectorAll('li').length > 0))), `[${target}] the booklet has all seven parts, none empty`);
+    check((await page.locator('.cp-roleplay').count()) === (await page.locator('.cp-episode').count()), `[${target}] each episode is followed by its role-play`);
+    check((await page.locator('.cp-paper').getAttribute('lang')) === target && (await page.locator('.cp-say').count()) > 10, `[${target}] the scripts are printed, in the language of the class`);
+    if (target === 'ja') {
+      check((await page.locator('.cp-paper ruby').count()) > 100, '[ja] small kana over the kanji');
+      await page.getByTestId('classprint-kana').click();
+      check((await page.locator('.cp-paper ruby').count()) === 0, '[ja] one tap prints it without them');
+    }
   }
 
   check(errors.length === 0, `no page errors (${errors.join(' | ')})`);

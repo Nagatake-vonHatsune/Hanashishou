@@ -8,6 +8,7 @@ import { useEffect, useLayoutEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { CLASS_FIT, classLessons, goStage, parsePlace, placeFor, stepHref, type ClassLesson, type ClassPlace, type ClassStep } from '../classlesson/plan';
 import { loadFocusIndex, loadFocusPack, loadIndex } from '../content/loader';
+import { stageTip } from '../classlesson/tip';
 import type { ContentIndex } from '../content/types';
 import { txIn } from '../focus/logic';
 import type { FocusIndex, TalkPack } from '../focus/types';
@@ -47,10 +48,6 @@ function Head({ title, back }: { title: string; back: string }) {
   );
 }
 
-/** Teacher tips that name the learnt language or its exam. */
-const TARGET_TIPS = new Set(['warmup', 'trouble', 'check']);
-const tip = (stage: string) => (TARGET_TIPS.has(stage) ? tTarget(`classlesson.tip.${stage}`) : t(`classlesson.tip.${stage}`));
-
 interface Labels {
   focus: FocusIndex | null;
   talk: Record<string, string>;
@@ -73,7 +70,8 @@ function stepLabel(step: ClassStep, labels: Labels, uiLang: string): string {
     case 'talk':
       return `🗣️ ${labels.talk[step.id] ?? step.id}`;
     case 'exam':
-      return `📝 ${t('classlesson.examPart', { n: step.part })}`;
+      // Malay and Japanese practice names no exam and no part number.
+      return `📝 ${currentTarget() === 'en' ? t('classlesson.examPart', { n: step.part }) : `${t('exam.title')} · ${t(`exam.kind.${step.part}.general`)}`}`;
   }
 }
 
@@ -96,8 +94,7 @@ export function ClassLessonScreen({ id, print }: { id?: string; print?: string }
 
   if (!index) return <div class="screen center">{t('common.loading')}</div>;
   const lesson = id ? lessons.find((l) => l.id === id) : undefined;
-  // The booklet's episode scripts are made from the English stories only (scripts/paper-content.ts).
-  if (lesson && print !== undefined && target === 'en') return <ClassPrint lesson={lesson} arg={print || undefined} uiLang={uiLang} />;
+  if (lesson && print !== undefined) return <ClassPrint lesson={lesson} arg={print || undefined} uiLang={uiLang} />;
   if (lesson) return <LessonRun lesson={lesson} labels={labels} uiLang={uiLang} classView={profile.settings.focusView === 'class'} />;
   const place = loadClassPlace();
   const resume = place && lessons.find((l) => l.id === place.id);
@@ -197,7 +194,7 @@ function LessonRun({ lesson, labels, uiLang, classView }: { lesson: ClassLesson;
         <h2>{t(`classlesson.stage.${st.id}`)}</h2>
         <div class="lesson-teacher">
           <span class="card-kicker">🧑‍🏫 {t('lesson.teacher')}</span>
-          <p>{tip(st.id)}</p>
+          <p>{stageTip(st.id)}</p>
         </div>
         <div class="class-steps">
           {st.steps.map((step, n) => (
@@ -217,7 +214,7 @@ function LessonRun({ lesson, labels, uiLang, classView }: { lesson: ClassLesson;
       </footer>
       <p class="muted small">{t('classlesson.keys')}</p>
       <p class="muted small">{t('classlesson.recordNote')}</p>
-      {currentTarget() === 'en' && <a class="btn" href={href.classPrint(lesson.id)} data-testid="class-print-link">🖨 {t('classprint.open')}</a>}
+      <a class="btn" href={href.classPrint(lesson.id)} data-testid="class-print-link">🖨 {t('classprint.open')}</a>
     </div>
   );
 }

@@ -21,6 +21,7 @@ export type Level4 = 0 | 1 | 2 | 3;
 export interface Settings {
   targetLang: TargetLang; // the language being learnt
   supportLang: SupportLang;
+  supportBefore?: SupportLang; // the explanations' language, set aside while the learner studies that very language
   voiceURI?: string; // English voice (kept from v0.1)
   voices: Partial<Record<TargetLang, string>>; // chosen voice per learnt language
   rate: number;
@@ -190,6 +191,20 @@ export interface Profile {
   mistakes: Mistake[];
   focus: FocusProgress;
   exam: ExamProgress;
+}
+
+/** Settings after choosing another language to learn. Explanations in the language being learnt add nothing, so they move to the
+ *  interface language (or English) meanwhile, and come back when the learner moves on to another language. */
+export function learn(s: Settings, to: TargetLang): Settings {
+  const next: Settings = { ...s, targetLang: to };
+  if (s.supportBefore && s.supportBefore !== to) {
+    next.supportLang = s.supportBefore;
+    next.supportBefore = undefined;
+  } else if (s.supportLang === to) {
+    next.supportLang = s.uiLang !== to ? s.uiLang : 'en';
+    if (next.supportLang !== to) next.supportBefore = to;
+  }
+  return next;
 }
 
 export const defaultSettings: Settings = {

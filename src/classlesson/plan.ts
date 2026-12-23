@@ -1,7 +1,7 @@
 // Class lessons (Sam, 22 Dec 2026: «run a full class just using the content built into this system»). A ready-to-teach two-hour
 // class for each part of a chapter, in each learnt language (English, Malay, Japanese): two episodes of a setting, with their
 // openers, a Focus lesson on the same kind of situation, a warm-up and a trouble-spot round in class view, a talk card and a short
-// exit check (exam-style for English, a grammar round for the others). The steps are screens the app already has; this module only
+// exam-style exit check (sentence questions from each language's exam practice). The steps are screens the app already has; this module only
 // plans them. Pure: no DOM, no state (the screen is src/screens/ClassLesson.tsx).
 import type { PackMeta, TargetLang } from '../content/types';
 
@@ -68,7 +68,7 @@ export const WARMUP_PACKS = ['tenses', 'prepositions', 'softening'];
 export const TROUBLE_PACKS = ['articles', 'countables', 'in-on-at', 'present-perfect', 'sounds'];
 
 type Fit = { lessons: string[]; talk: string[] };
-/** What a learnt language's class lessons draw on. `check: null` is exam practice Part 5 (English only); a list is grammar packs. */
+/** What a learnt language's class lessons draw on. The exit check is the same for all: Part 5 of its exam practice. */
 export interface ClassFit {
   chapters: Record<string, Fit>;
   other: Fit;
@@ -76,7 +76,6 @@ export interface ClassFit {
   trouble: string[];
   /** The Focus pack of the talk cards. */
   talkPack: string;
-  check: string[] | null;
 }
 
 /** The Malay and Japanese lessons are the English ones ported as "<lang>-<id>"; their core packs differ by language. */
@@ -124,7 +123,6 @@ const portedFit = (lang: 'ms' | 'ja', warmup: string[], trouble: string[]): Clas
     warmup,
     trouble,
     talkPack: `${lang}-talk`,
-    check: warmup,
   };
 };
 const MS_CORE = ['ms-aspect', 'ms-prepositions', 'ms-polite'];
@@ -133,7 +131,7 @@ const MS_TROUBLE = ['ms-affixes', 'ms-passive', 'ms-linkers', 'ms-sounds'];
 const JA_TROUBLE = ['ja-forms', 'ja-pairs', 'ja-counters', 'ja-giving', 'ja-sounds'];
 /** The trouble-spot round falls back on a core pack (never the lesson's warm-up) where a language has no trouble-spot packs. */
 export const CLASS_FIT: Record<TargetLang, ClassFit> = {
-  en: { chapters: CHAPTER_FIT, other: DEFAULT_FIT, warmup: WARMUP_PACKS, trouble: TROUBLE_PACKS, talkPack: 'talk', check: null },
+  en: { chapters: CHAPTER_FIT, other: DEFAULT_FIT, warmup: WARMUP_PACKS, trouble: TROUBLE_PACKS, talkPack: 'talk' },
   ms: portedFit('ms', MS_CORE, MS_TROUBLE),
   ja: portedFit('ja', JA_CORE, JA_TROUBLE),
 };
@@ -171,8 +169,7 @@ export function classLessons(packs: PackMeta[], target: TargetLang = 'en'): Clas
           episodeB: eps.slice(1).flatMap(ep),
           trouble: [{ kind: 'grammar', pack: plan.trouble.length ? pickIn(plan.trouble, n) : pickIn(plan.warmup, n + 1) }],
           talk: [{ kind: 'talk', pack: plan.talkPack, id: pickIn(fit.talk, i) }],
-          // The exit check looks back on the lesson: a grammar round from a core pack other than the warm-up's.
-          check: [plan.check ? { kind: 'grammar', pack: pickIn(plan.check, n + 2) } : { kind: 'exam', part: 5 }],
+          check: [{ kind: 'exam', part: 5 }],
         };
         const stages = CLASS_STAGES.filter((s) => steps[s].length).map((s) => ({ id: s, minutes: CLASS_STAGE_MINUTES[s], steps: steps[s] }));
         out.push({ id: `${pack.id}/${ch.id}/${i + 1}`, packId: pack.id, chapterId: ch.id, part: i + 1, parts: groups.length, episodes: eps, stages, minutes: stages.reduce((a, s) => a + s.minutes, 0) });

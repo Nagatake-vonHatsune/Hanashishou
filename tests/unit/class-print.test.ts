@@ -1,10 +1,11 @@
-// Class lesson booklets (Sam, 22 Dec 2026: «print out the lesson ala Cikgu Sensai»): every English episode reads onto paper scene by
-// scene; the ink reader keeps the main path, groups the replies with their level and tone, and prints first branches; a booklet's
+// Class lesson booklets (Sam, 22 Dec 2026: «print out the lesson ala Cikgu Sensai»): every episode reads onto paper scene by
+// scene, in every learnt language; the ink reader keeps the main path, groups the replies with their level and tone, and prints first branches; a booklet's
 // draws are the same for a version and differ between versions; the print routes parse.
 import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import { boldRuns, optionOrder, paperExam, paperGrammar, parsePrintArg, printArg, printSeed, seeded, unbracket } from '../../src/classlesson/booklet';
+import { CLASS_FIT } from '../../src/classlesson/plan';
 import { inkToPaper, resolveInline } from '../../src/classlesson/paper';
 import { href, parseRoute } from '../../src/app/hooks';
 import type { GrammarPack } from '../../src/focus/types';
@@ -64,24 +65,52 @@ describe('episodes on paper', () => {
     expect(resolveInline('{mem_place != "": Back to {mem_place}!|Somewhere new.}')).toBe('Somewhere new.');
     expect(resolveInline('at {mem_place}')).toBe('at …');
   });
-  it('every English episode of every pack reads onto paper, every scene, with no ink left in the text', () => {
-    let episodes = 0;
-    for (const id of fs.readdirSync(path.join(CONTENT, 'packs'))) {
-      const pack = json(`packs/${id}/pack.json`);
-      for (const ep of pack.chapters.flatMap((c: { episodes: unknown[] }) => c.episodes) as Array<{ id: string; story: string; scenes: Array<{ id: string }> }>) {
-        const file = path.join(CONTENT, 'packs', id, 'story', 'en', `${ep.story}.ink`);
-        if (!fs.existsSync(file)) continue;
-        const scenes = inkToPaper(fs.readFileSync(file, 'utf8'), ep.scenes.map((s) => s.id));
-        expect(scenes.map((s) => s.id), `${id}/${ep.id}`).toEqual(ep.scenes.map((s) => s.id));
-        for (const s of scenes)
-          for (const l of s.lines) {
-            const text = l.t === 'reply' || l.t === 'recall' ? l.options.map((o) => o.text).join(' ') : l.text;
-            expect(text, `${id}/${ep.id}/${s.id}`).not.toMatch(/[{}[\]#~]|->|<>/);
-          }
-        episodes++;
+  it('reads a Japanese line with a full-width colon, and keeps narration with a colon as narration', () => {
+    const [ja] = inkToPaper('=== s1 ===\n運転手：お待たせしました。 #note: x\nメッセージが届きました：遅れます。\n{firm: かため|ふつう}でお願いします。\n', undefined, ['運転手']);
+    expect(ja.lines).toEqual([
+      { t: 'say', who: '運転手', text: 'お待たせしました。' },
+      { t: 'narr', text: 'メッセージが届きました：遅れます。' },
+      { t: 'narr', text: 'かためでお願いします。' },
+    ]);
+    const [en] = inkToPaper('=== s1 ===\nYour friend texts: "Where are you?"\nAli: Hi.\n', undefined, ['Ali']);
+    expect(en.lines.map((l) => l.t)).toEqual(['narr', 'say']);
+  });
+  it('every episode of every pack reads onto paper in all three languages, every scene, with no ink left in the text', () => {
+    for (const target of ['en', 'ms', 'ja']) {
+      let episodes = 0;
+      for (const id of fs.readdirSync(path.join(CONTENT, 'packs'))) {
+        const pack = json(`packs/${id}/pack.json`);
+        const people = Object.keys(target === 'en' ? pack.characters : json(`packs/${id}/targets/${target}/characters.json`));
+        for (const ep of pack.chapters.flatMap((c: { episodes: unknown[] }) => c.episodes) as Array<{ id: string; story: string; scenes: Array<{ id: string }> }>) {
+          const where = `${target} ${id}/${ep.id}`;
+          const file = path.join(CONTENT, 'packs', id, ...(target === 'en' ? ['story', 'en'] : ['targets', target, 'story']), `${ep.story}.ink`);
+          const scenes = inkToPaper(fs.readFileSync(file, 'utf8'), ep.scenes.map((s) => s.id), [...people, 'You']);
+          expect(scenes.map((s) => s.id), where).toEqual(ep.scenes.map((s) => s.id));
+          expect(scenes.some((s) => s.lines.some((l) => l.t === 'say')), where).toBe(true);
+          expect(scenes.some((s) => s.lines.some((l) => l.t === 'reply')), where).toBe(true);
+          for (const s of scenes)
+            for (const l of s.lines) {
+              const text = l.t === 'reply' || l.t === 'recall' ? l.options.map((o) => o.text).join(' ') : l.text;
+              expect(text, `${where}/${s.id}`).not.toMatch(/[{}[\]#~]|->|<>/);
+            }
+          episodes++;
+        }
       }
+      expect(episodes, target).toBeGreaterThanOrEqual(75);
     }
-    expect(episodes).toBeGreaterThanOrEqual(70);
+  });
+  it('every Japanese line on paper that has kanji has its small kana', () => {
+    const own = json('targets/ja/furigana.json');
+    const bare: string[] = [];
+    for (const id of fs.readdirSync(path.join(CONTENT, 'packs'))) {
+      const kana = { ...own, ...json(`packs/${id}/targets/ja/furigana.json`) };
+      const dir = path.join(CONTENT, 'packs', id, 'targets', 'ja');
+      for (const f of fs.readdirSync(path.join(dir, 'story')))
+        for (const s of inkToPaper(fs.readFileSync(path.join(dir, 'story', f), 'utf8')))
+          for (const l of s.lines)
+            for (const text of l.t === 'reply' || l.t === 'recall' ? l.options.map((o) => o.text) : [l.text]) if (/\p{Script=Han}/u.test(text) && !kana[text]) bare.push(`${f}: ${text}`);
+    }
+    expect(bare).toEqual([]);
   });
 });
 
@@ -98,8 +127,9 @@ describe('booklet draws', () => {
     expect(b).not.toEqual(a1);
   });
   it('a grammar round on paper has 8 different items mixing the pack’s item types', () => {
-    for (const f of ['tenses', 'prepositions', 'softening', 'articles', 'countables', 'in-on-at', 'present-perfect', 'sounds']) {
-      const pack = json(`focus/${f}.json`) as GrammarPack;
+    const own = (target: 'ms' | 'ja') => [...CLASS_FIT[target].warmup, ...CLASS_FIT[target].trouble].map((f) => `focus/targets/${target}/${f}.json`);
+    for (const f of [...['tenses', 'prepositions', 'softening', 'articles', 'countables', 'in-on-at', 'present-perfect', 'sounds'].map((x) => `focus/${x}.json`), ...own('ms'), ...own('ja')]) {
+      const pack = json(f) as GrammarPack;
       const items = paperGrammar(pack, 8, seeded(7));
       expect(items.length, f).toBe(8);
       expect(new Set(items.map((x) => x.id)).size, f).toBe(8);
@@ -107,10 +137,12 @@ describe('booklet draws', () => {
     }
   });
   it('the exam check takes Part 5 questions from different sets', () => {
-    const bank = json('exam/en/part5.json') as ExamBank;
-    const qs = paperExam(bank, 6, seeded(3));
-    expect(qs.length).toBe(6);
-    expect(new Set(qs.map((q) => q.id)).size).toBe(6);
+    for (const target of ['en', 'ms', 'ja']) {
+      const bank = json(`exam/${target}/part5.json`) as ExamBank;
+      const qs = paperExam(bank, 6, seeded(3));
+      expect(qs.length, target).toBe(6);
+      expect(new Set(qs.map((q) => q.id)).size, target).toBe(6);
+    }
   });
   it('helpers', () => {
     const { order, answer } = optionOrder(4, seeded(1));

@@ -3,18 +3,25 @@
 // sections: grammar items with lettered options and writing lines, each episode's opener and script (at each choice, the replies the
 // app offers: the learner picks one and says it) and role-play (say it, then write one way), the Focus lesson's steps, the talk card and Part 5 questions. Learner copies have
 // name, class and date lines and no answers; the teacher copy shows each reply's level and tone, marks the answers and ends with the
-// key. Printed through the browser's own print sheet (A4 portrait; a phone can save a PDF). Nothing is saved.
+// key. Every learnt language has them, on its own content; Japanese ones print small kana over the kanji unless the teacher turns them
+// off. Printed through the browser's own print sheet (A4 portrait; a phone can save a PDF). Nothing is saved.
 import { useEffect, useState } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { href } from '../app/hooks';
+import { setReadings, spansOf } from '../app/readings';
 import { letter, optionOrder, paperExam, paperGrammar, PAPER_EXAM, PAPER_GRAMMAR, parsePrintArg, printArg, printSeed, PRINT_KINDS, PRINT_VERSIONS, seeded, shuffled, boldRuns, unbracket, type PrintKind, type PrintVersion } from '../classlesson/booklet';
 import type { PaperLine, PaperOption, PaperPack } from '../classlesson/paper';
-import { CLASS_STAGE_MINUTES, type ClassLesson, type ClassStageId, type ClassStep } from '../classlesson/plan';
-import { loadExamBank, loadFocusLesson, loadFocusPack, loadPaper, loadRolePlays } from '../content/loader';
+import { stageTip } from '../classlesson/tip';
+import { CLASS_FIT, CLASS_STAGE_MINUTES, type ClassLesson, type ClassStageId, type ClassStep } from '../classlesson/plan';
+import { loadExamBank, loadFocusLesson, loadFocusPack, loadPack, loadPaper, loadReadings, loadRolePlays } from '../content/loader';
 import type { ExamBank, ExamQuestion } from '../exam/types';
 import { txIn } from '../focus/logic';
 import type { GrammarItem, GrammarPack, Lesson as FocusLesson, LessonStep, TalkCard, TalkPack, Text3 } from '../focus/types';
+import type { Furigana } from '../content/types';
 import { cl, t } from '../i18n';
+import { plain, tiles as splitTiles } from '../i18n/text';
+import { rubyNodes } from '../nodes/Furigana';
+import { currentTarget } from '../store';
 import type { RolePlay, RolePlayPack } from '../roleplay/shape';
 
 interface Data {
@@ -24,6 +31,8 @@ interface Data {
   exam: ExamBank | null;
   paper: PaperPack | null;
   roleplays: RolePlayPack;
+  /** Japanese: small kana outside the scenes. */
+  kana: Furigana | null;
 }
 
 /** A section's numbering and its key, filled while the section is drawn. */
@@ -69,6 +78,19 @@ const Item = ({ n, children }: { n: number; children: ComponentChildren }) => (
 
 const Instr = ({ k }: { k: string }) => <p class="cp-instr">{t(k)}</p>;
 
+/** A read-aloud line with its focus words in bold; Japanese has no spaces to split on, and keeps the kana of the whole line. */
+function sayRuns(text: string, focus: string[]): Array<{ nodes: ComponentChildren; bold: boolean }> {
+  const ja = currentTarget() === 'ja';
+  const esc = focus.map((f) => f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  const spans = spansOf(text);
+  let at = 0;
+  return text.split(new RegExp(ja ? `(${esc})` : `\\b(${esc})\\b`, 'i')).map((p, i) => {
+    const start = at;
+    at += p.length;
+    return { nodes: ja ? rubyNodes(p, spans, start) : p, bold: i % 2 === 1 };
+  });
+}
+
 // ---------------------------------------------------------------- grammar items
 
 function grammarItem(sheet: Sheet, it: GrammarItem, ui: string) {
@@ -87,25 +109,26 @@ function grammarItem(sheet: Sheet, it: GrammarItem, ui: string) {
     }
     case 'fix': {
       const u = unbracket(it.sentence);
-      const n = sheet.next(it.corrected);
+      const fixed = plain(it.corrected);
+      const n = sheet.next(fixed);
       return (
         <Item n={n}>
           <p class="cp-small">{it.context} · {t('classprint.fix')}</p>
-          <p class="cp-q">{u.text}</p>
+          <p class="cp-q">{plain(u.text)}</p>
           {sheet.answers && <p class="cp-small">✗ {u.wrong}</p>}
-          <WriteOn sheet={sheet} answer={it.corrected} />
+          <WriteOn sheet={sheet} answer={fixed} />
         </Item>
       );
     }
     case 'build': {
-      const words = it.target.replace(/[.?!]$/, '').split(/\s+/);
+      const words = splitTiles(it.target.replace(/[.?!]$/, ''));
       const tiles = shuffled([...words, ...(it.distractors ?? [])], sheet.rng);
-      const n = sheet.next(it.target);
+      const n = sheet.next(plain(it.target));
       return (
         <Item n={n}>
           <p class="cp-small">{it.context} · {t('classprint.build')}</p>
           <p class="cp-tiles">{tiles.map((w) => <span class="cp-tile">{w}</span>)}</p>
-          <WriteOn sheet={sheet} answer={it.target} />
+          <WriteOn sheet={sheet} answer={plain(it.target)} />
         </Item>
       );
     }
@@ -127,7 +150,7 @@ function grammarItem(sheet: Sheet, it: GrammarItem, ui: string) {
       return (
         <Item n={n}>
           <p class="cp-small">{t('classprint.say')}</p>
-          <p class="cp-q">{it.text.split(/(\s+)/).map((w) => (it.focus.some((f) => w.replace(/[^\w']/g, '').toLowerCase() === f.toLowerCase()) ? <b>{w}</b> : w))}</p>
+          <p class="cp-q">{sayRuns(it.text, it.focus).map((r) => (r.bold ? <b>{r.nodes}</b> : r.nodes))}</p>
           {sheet.answers && <p class="cp-small">{txIn(it.rule, ui)}</p>}
         </Item>
       );
@@ -200,7 +223,7 @@ function scriptLine(sheet: Sheet, l: PaperLine, who: (k: string) => string) {
 
 function Episode({ sheet, data, packId, episodeId }: { sheet: Sheet; data: Data; packId: string; episodeId: string }) {
   const ep = data.paper?.episodes[episodeId];
-  const who = (k: string) => data.paper?.characters[k] ?? k;
+  const who = (k: string) => data.paper?.characters[k] ?? (k === 'You' ? t('you') : k);
   if (!ep) return <p class="cp-small">{t('classprint.missing')}</p>;
   const op = ep.opener;
   let opener = null;
@@ -398,6 +421,9 @@ function stepBlock(sheet: Sheet, step: ClassStep, data: Data, ui: string) {
 
 export function ClassPrint({ lesson, arg, uiLang }: { lesson: ClassLesson; arg?: string; uiLang: string }) {
   const at = parsePrintArg(arg);
+  const target = currentTarget();
+  // Small kana on Japanese paper: on for everyone's copy (the class may read less than the teacher), off with one tap.
+  const [kana, setKana] = useState(true);
   const [data, setData] = useState<Data | null>(null);
   useEffect(() => {
     const grammarIds = [...new Set(lesson.stages.flatMap((s) => s.steps).flatMap((s) => (s.kind === 'grammar' ? [s.pack] : [])))];
@@ -405,12 +431,15 @@ export function ClassPrint({ lesson, arg, uiLang }: { lesson: ClassLesson; arg?:
     const soft = <T,>(p: Promise<T>) => p.catch(() => null);
     void Promise.all([
       Promise.all(grammarIds.map((id) => soft(loadFocusPack<GrammarPack>(id)))),
-      soft(loadFocusPack<TalkPack>('talk')),
+      soft(loadFocusPack<TalkPack>(CLASS_FIT[target].talkPack)),
       Promise.all(lessonIds.map((id) => soft(loadFocusLesson(id)))),
       soft(loadExamBank()),
       soft(loadPaper(lesson.packId)),
-      loadRolePlays(lesson.packId, 'en'),
-    ]).then(([g, talk, ls, exam, paper, roleplays]) =>
+      loadRolePlays(lesson.packId),
+      target === 'ja' ? loadReadings() : null,
+      // The scenes' own readings come with their pack (the loader keeps them for the whole app).
+      target === 'ja' ? soft(loadPack(lesson.packId)) : null,
+    ]).then(([g, talk, ls, exam, paper, roleplays, readings]) =>
       setData({
         grammar: Object.fromEntries(g.flatMap((p): Array<[string, GrammarPack]> => (p ? [[p.id, p]] : []))),
         talk,
@@ -418,9 +447,12 @@ export function ClassPrint({ lesson, arg, uiLang }: { lesson: ClassLesson; arg?:
         exam,
         paper,
         roleplays,
+        kana: readings,
       }),
     );
-  }, [lesson.id]);
+  }, [lesson.id, target]);
+  // App sets the readings by the learner's level before it draws a screen; the paper has its own switch.
+  if (target === 'ja') setReadings(kana ? (data?.kana ?? null) : null);
   if (!at) {
     history.replaceState(null, '', href.classPrint(lesson.id));
     return null;
@@ -441,7 +473,7 @@ export function ClassPrint({ lesson, arg, uiLang }: { lesson: ClassLesson; arg?:
       return (
         <section class="cp-section" data-stage={s.id}>
           <h2 class="cp-sec-title">{head}</h2>
-          {kind === 'teacher' && <p class="cp-small">🧑‍🏫 {t(`classlesson.tip.${s.id}`)}</p>}
+          {kind === 'teacher' && <p class="cp-small">🧑‍🏫 {stageTip(s.id)}</p>}
           {blocks}
         </section>
       );
@@ -480,10 +512,15 @@ export function ClassPrint({ lesson, arg, uiLang }: { lesson: ClassLesson; arg?:
             </button>
           ))}
         </div>
+        {target === 'ja' && (
+          <button type="button" class={`btn${kana ? ' primary' : ''}`} aria-pressed={kana} onClick={() => setKana(!kana)} data-testid="classprint-kana">
+            {t(kana ? 'classprint.kana.on' : 'classprint.kana.off')}
+          </button>
+        )}
         <p class="muted small">{t(`classprint.hint.${kind}`)}</p>
         <button type="button" class="btn primary" onClick={() => window.print()} data-testid="classprint-print">🖨 {t('classprint.print')}</button>
       </div>
-      <article class="cp-paper" data-kind={kind} data-version={version} lang="en">
+      <article class="cp-paper" data-kind={kind} data-version={version} lang={target}>
         <header class="cp-head">
           <p class="cp-brand">Hanashishou 話匠 · {t(`classprint.kind.${kind}`)} · {t('classprint.versionN', { v: version })}</p>
           <h1 class="cp-title">{title}</h1>

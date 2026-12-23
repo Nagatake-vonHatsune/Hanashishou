@@ -40,7 +40,7 @@ VAR firm = false
   -> confirmed
 
 = confirmed
-店員：かしこまりました！醤油ラーメン、麺{firm: かため|ふつう}でお一つですね。お席は12番ですね。 #note: table=12番
+店員：かしこまりました！醤油ラーメン、麺{firm:かため|ふつう}でお一つですね。お席は12番ですね。 #note: table=12番
 注文して、店員の質問にもはっきり答えられました。 #pattern: request #framework: order_item_detail
 -> DONE
 

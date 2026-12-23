@@ -552,7 +552,7 @@ const roleplays = buildRolePlays({
 });
 // The free talk arena: places, partners and their topics (English learners first; the format takes any language).
 const freetalk = buildFreeTalk({ src: SRC, out: OUT, languages, err, warn });
-// Episodes on paper for the class booklets (English episodes; src/classlesson/paper.ts).
+// Episodes on paper for the class booklets, in every learnt language (src/classlesson/paper.ts).
 const paper = buildPaper({ src: SRC, out: OUT, err });
 
 // Scene pictures (content/visuals/scenes.json): ready entries need both files and alt text in every interface language.
