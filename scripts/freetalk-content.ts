@@ -5,7 +5,8 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { TONES, type Ask, type Beat, type FreeTalkIndex, type Line, type Partner, type Place, type Say, type Topic } from '../src/freetalk/types';
+import { goalItem } from '../src/freetalk/engine';
+import { PARTNER_KINDS, TONES, type Ask, type Beat, type FreeTalkIndex, type Line, type Partner, type Place, type Say, type Topic } from '../src/freetalk/types';
 import type { Text3 } from '../src/focus/types';
 
 interface Ctx {
@@ -67,6 +68,12 @@ export function checkPartner(p: Partner, where: string, need: string[], err: Ctx
   text(where, p.about, 'about', help);
   text(where, p.style, 'style', help);
   if (!p.name?.trim() || !p.avatar?.trim()) err(where, 'needs a name and an avatar');
+  if (!(PARTNER_KINDS as readonly string[]).includes(p.kind)) err(where, `kind "${p.kind}" must be one of ${PARTNER_KINDS.join(', ')}`);
+  for (const g of p.goals ?? []) {
+    text(`${where} goal ${g.id}`, g.text, 'text');
+    if (!g.hits?.length) err(`${where} goal ${g.id}`, 'needs at least one line that reaches it');
+    for (const h of g.hits ?? []) if (!goalItem(p, h)) err(`${where} goal ${g.id}`, `points at "${h}", which does not exist`);
+  }
   if (p.situations.length < FREETALK_LIMITS.situations) err(where, `needs at least ${FREETALK_LIMITS.situations} situations`);
   if (p.topics.length < FREETALK_LIMITS.topics) err(where, `needs at least ${FREETALK_LIMITS.topics} topics`);
   const unique = (w: string, ids: string[], what: string) => {

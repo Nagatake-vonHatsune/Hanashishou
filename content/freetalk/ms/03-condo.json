@@ -17,6 +17,7 @@
    "id": "neighbour",
    "name": "Puan Lee",
    "avatar": "🌿",
+   "kind": "meet",
    "role": {
     "en": "Your neighbour",
     "ja": "お隣さん",
@@ -31,6 +32,34 @@
     "en": "Warm and unhurried. Call her «Puan Lee» or «puan». You will meet again tomorrow, so say sorry early, ask gently, and end on something kind.",
     "ja": "温かく、急がずに。「Puan Lee」か「puan」と呼びましょう。明日もまた会う人なので、早めに謝り、やわらかく頼み、最後はやさしい一言で。"
    },
+   "goals": [
+    {
+     "id": "noise",
+     "text": {
+      "en": "Settle the noise and stay friends",
+      "ja": "音の問題を、仲よく解決する",
+      "ms": "Selesaikan hal bising dan kekal berbaik"
+     },
+     "hits": [
+      "noise/loud/sorry",
+      "noise/bother"
+     ]
+    },
+    {
+     "id": "plant",
+     "text": {
+      "en": "Learn about the plants",
+      "ja": "植物について教えてもらう",
+      "ms": "Tahu tentang pokok-pokoknya"
+     },
+     "hits": [
+      "plant/kind/ask",
+      "plant/water",
+      "plant/bloom/bring",
+      "plant/bloom/wow"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "lift",
@@ -1142,6 +1171,7 @@
    "id": "guard",
    "name": "Pengawal",
    "avatar": "🛡️",
+   "kind": "service",
    "role": {
     "en": "The security guard",
     "ja": "警備員さん",
@@ -1157,6 +1187,33 @@
     "ja": "必要な情報を順番に。部屋番号、誰が、いつ。それから一言ねぎらいを。一日に100人の話を聞いている人です。",
     "ms": "Beri maklumat mengikut turutan: unit anda, siapa, bila. Kemudian kata-kata yang baik. Dia mendengar seratus orang sehari."
    },
+   "goals": [
+    {
+     "id": "rules",
+     "text": {
+      "en": "Get your visitor in by the rules",
+      "ja": "決まりを守って、お客さんを入れてもらう",
+      "ms": "Bawa masuk pelawat ikut peraturan"
+     },
+     "hits": [
+      "visitor/who/full",
+      "visitor/who/rules"
+     ]
+    },
+    {
+     "id": "him",
+     "text": {
+      "en": "Ask about the guard's own day",
+      "ja": "相手自身のことも聞く",
+      "ms": "Tanya tentang hari pengawal itu sendiri"
+     },
+     "hits": [
+      "him/long",
+      "him/strange",
+      "him/open"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "visitor",

@@ -17,6 +17,7 @@
    "id": "staff",
    "name": "Waiter",
    "avatar": "🍽️",
+   "kind": "service",
    "role": {
     "en": "The waiter",
     "ja": "店員さん",
@@ -34,6 +35,37 @@
     "ja_en": "Speaking briefly and pleasantly is best. When it is busy, one clear phrase is appreciated more than a long polite sentence.",
     "ms": "Pendek dan mesra paling sesuai. Apabila kedai penuh, satu ayat yang jelas lebih baik daripada ayat sopan yang panjang."
    },
+   "goals": [
+    {
+     "id": "meal",
+     "text": {
+      "en": "Order a drink and get the food as you like it",
+      "ja": "飲み物を頼み、好みどおりに注文する",
+      "ms": "Pesan minuman dan makanan ikut selera anda"
+     },
+     "hits": [
+      "order/spicy",
+      "order/d_what/lime",
+      "order/d_what/teh",
+      "order/d_what/water",
+      "drink/d1/coffee",
+      "drink/d1/ginger",
+      "drink/d1/nothanks"
+     ]
+    },
+    {
+     "id": "person",
+     "text": {
+      "en": "Learn something about the waiter's working day",
+      "ja": "店員さんの仕事について一つ聞く",
+      "ms": "Tahu sesuatu tentang kerja pelayan itu"
+     },
+     "hits": [
+      "chat/shift",
+      "chat/years"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "rush",
@@ -2230,6 +2262,7 @@
    "id": "stranger",
    "name": "Person at your table",
    "avatar": "🙂",
+   "kind": "meet",
    "role": {
     "en": "A stranger",
     "ja": "知らない人",
@@ -2247,6 +2280,33 @@
     "ja_en": "Start from things both can see such as food, crowd, rain. Keep questions light and make it easy for the other person to end the talk.",
     "ms": "Mulakan dengan apa yang anda berdua nampak: makanan, orang ramai, hujan. Soalan biar ringan, dan beri orang itu jalan mudah untuk berhenti."
    },
+   "goals": [
+    {
+     "id": "back",
+     "text": {
+      "en": "Ask a question back",
+      "ja": "相手にも質問を返す",
+      "ms": "Tanya soalan kepadanya pula"
+     },
+     "hits": [
+      "you/them",
+      "you/hokkaido",
+      "food/best"
+     ]
+    },
+    {
+     "id": "salary",
+     "text": {
+      "en": "Stay friendly when a question is too personal",
+      "ja": "立ち入った質問を、感じよくかわす",
+      "ms": "Kekal mesra apabila soalan terlalu peribadi"
+     },
+     "hits": [
+      "private/salary/dodge",
+      "private/salary/turn"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "full",
@@ -3746,6 +3806,7 @@
    "id": "colleague",
    "name": "Mira",
    "avatar": "🎵",
+   "kind": "work",
    "role": {
     "en": "A colleague",
     "ja": "同僚",
@@ -3763,6 +3824,34 @@
     "ja_en": "Friendly but careful. Empathise with feelings but do not join gossip. Opinions about people should be one step softer than your real view.",
     "ms": "Mesra tetapi berhati-hati. Setuju dengan perasaan, bukan dengan gosip, dan lembutkan pendapat tentang orang."
    },
+   "goals": [
+    {
+     "id": "help",
+     "text": {
+      "en": "Work out one problem together",
+      "ja": "一つの問題を一緒に片づける",
+      "ms": "Selesaikan satu masalah bersama"
+     },
+     "hits": [
+      "boss/ask/together",
+      "report/swap/yes",
+      "report/slides/remind",
+      "report/slides/trust"
+     ]
+    },
+    {
+     "id": "gossip",
+     "text": {
+      "en": "Stay out of the gossip without being cold",
+      "ja": "冷たくならずに、うわさ話から抜ける",
+      "ms": "Elak gosip tanpa bersikap dingin"
+     },
+     "hits": [
+      "gossip/hear/neutral",
+      "gossip/hear/wish"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "lunch",
@@ -5201,6 +5290,7 @@
    "id": "friend",
    "name": "Wei Jie",
    "avatar": "🏃",
+   "kind": "friend",
    "role": {
     "en": "A friend",
     "ja": "友だち",
@@ -5218,6 +5308,34 @@
     "ja_en": "Polite preambles are not needed. To a friend, short sentences, light jokes and honest answers sound close, and \"Would you mind\" sounds distant.",
     "ms": "Tinggalkan mukadimah yang sopan. Dengan kawan, ayat pendek, usikan dan jawapan jujur terasa rapat; \"Would you mind\" terasa dingin."
    },
+   "goals": [
+    {
+     "id": "feel",
+     "text": {
+      "en": "Find out how your friend feels about the news",
+      "ja": "友達が本当はどう思っているか聞く",
+      "ms": "Tahu perasaan kawan anda tentang berita itu"
+     },
+     "hits": [
+      "job/feel/listen",
+      "job/offer/ask"
+     ]
+    },
+    {
+     "id": "plan",
+     "text": {
+      "en": "Make a plan for the weekend",
+      "ja": "週末の予定を決める",
+      "ms": "Buat rancangan hujung minggu"
+     },
+     "hits": [
+      "weekend/when/ok",
+      "weekend/when/tell",
+      "weekend/six/later",
+      "weekend/six/ok"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "late",

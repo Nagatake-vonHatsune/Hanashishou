@@ -17,6 +17,7 @@
    "id": "boss",
    "name": "Mr Lim",
    "avatar": "🗂️",
+   "kind": "work",
    "role": {
     "en": "Your manager",
     "ja": "上司",
@@ -34,6 +35,32 @@
     "ja_en": "Relaxed but not sloppy. Short, positive, honest. Convey the situation, one problem paired with a solution. Do not hold him long.",
     "ms": "Santai tetapi tidak cuai. Pendek, positif, jujur: beritahu keadaan, sebut satu masalah dengan satu idea, dan biarkan dia pergi."
    },
+   "goals": [
+    {
+     "id": "small",
+     "text": {
+      "en": "Ask your boss about the weekend too",
+      "ja": "上司にも週末のことを聞く",
+      "ms": "Tanya bos tentang hujung minggunya juga"
+     },
+     "hits": [
+      "weekend/his"
+     ]
+    },
+    {
+     "id": "honest",
+     "text": {
+      "en": "Say honestly how work is going",
+      "ja": "仕事の状況を正直に話す",
+      "ms": "Beritahu keadaan kerja dengan jujur"
+     },
+     "hits": [
+      "report/status/late",
+      "report/ready/help",
+      "howru/load/honest"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "monday",
@@ -1247,6 +1274,7 @@
    "id": "newbie",
    "name": "Farah",
    "avatar": "🌱",
+   "kind": "work",
    "role": {
     "en": "A new colleague",
     "ja": "新しい同僚",
@@ -1264,6 +1292,34 @@
     "ja_en": "This time you are the host. Teach small useful things, tell one failure of your own, and make it easy to ask again.",
     "ms": "Kali ini andalah tuan rumah. Tawarkan perkara kecil yang berguna, ceritakan satu kesilapan sendiri, dan mudahkan dia bertanya lagi."
    },
+   "goals": [
+    {
+     "id": "welcome",
+     "text": {
+      "en": "Make the new colleague feel less alone",
+      "ja": "新しい同僚を心細くさせない",
+      "ms": "Buat rakan baharu rasa tidak keseorangan"
+     },
+     "hits": [
+      "first/feel/normal",
+      "first/feel/why",
+      "first/chair/priya",
+      "first/chair/tell"
+     ]
+    },
+    {
+     "id": "tip",
+     "text": {
+      "en": "Give one tip without gossiping",
+      "ja": "うわさ話にせずに、コツを一つ教える",
+      "ms": "Beri satu petua tanpa bergosip"
+     },
+     "hits": [
+      "tips/lim/kind",
+      "tips/lim/ask"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "lost",

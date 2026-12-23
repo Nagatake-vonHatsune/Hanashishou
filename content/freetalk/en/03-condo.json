@@ -17,6 +17,7 @@
    "id": "neighbour",
    "name": "Mrs Lee",
    "avatar": "🌿",
+   "kind": "meet",
    "role": {
     "en": "Your neighbour",
     "ja": "お隣さん",
@@ -34,6 +35,34 @@
     "ja_en": "Warm and unhurried. Someone you will meet again tomorrow. Apologise early, ask gently, end pleasantly.",
     "ms": "Mesra dan tidak tergesa-gesa. Esok anda berjumpa lagi, jadi minta maaf awal, minta dengan lembut, dan akhiri dengan baik."
    },
+   "goals": [
+    {
+     "id": "noise",
+     "text": {
+      "en": "Settle the noise and stay friends",
+      "ja": "音の問題を、仲よく解決する",
+      "ms": "Selesaikan hal bising dan kekal berbaik"
+     },
+     "hits": [
+      "noise/loud/sorry",
+      "noise/bother"
+     ]
+    },
+    {
+     "id": "plant",
+     "text": {
+      "en": "Learn about the plants",
+      "ja": "植物について教えてもらう",
+      "ms": "Tahu tentang pokok-pokoknya"
+     },
+     "hits": [
+      "plant/kind/ask",
+      "plant/water",
+      "plant/bloom/bring",
+      "plant/bloom/wow"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "lift",
@@ -1198,6 +1227,7 @@
    "id": "guard",
    "name": "Security guard",
    "avatar": "🛡️",
+   "kind": "service",
    "role": {
     "en": "The security guard",
     "ja": "警備員さん",
@@ -1215,6 +1245,33 @@
     "ja_en": "The necessary information in order: unit number, who, when. Then a word of appreciation. He hears 100 people a day.",
     "ms": "Beri maklumat mengikut turutan: unit anda, siapa, bila. Kemudian kata-kata yang baik. Dia mendengar seratus orang sehari."
    },
+   "goals": [
+    {
+     "id": "rules",
+     "text": {
+      "en": "Get your visitor in by the rules",
+      "ja": "決まりを守って、お客さんを入れてもらう",
+      "ms": "Bawa masuk pelawat ikut peraturan"
+     },
+     "hits": [
+      "visitor/who/full",
+      "visitor/who/rules"
+     ]
+    },
+    {
+     "id": "him",
+     "text": {
+      "en": "Ask about the guard's own day",
+      "ja": "相手自身のことも聞く",
+      "ms": "Tanya tentang hari pengawal itu sendiri"
+     },
+     "hits": [
+      "him/long",
+      "him/strange",
+      "him/open"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "visitor",
