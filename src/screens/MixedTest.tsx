@@ -1,5 +1,5 @@
-// Mixed test (Exam practice, 試験対策): a timed, exam-style set drawn across concepts from the English Focus grammar
-// packs and the TOEIC-style reading bank (src/exam/mixed.ts), then results by idea (concept), weakest first, and a
+// Mixed test (Exam practice, 試験対策): a timed, exam-style set drawn across concepts from the learnt language's Focus grammar
+// packs and its reading bank (src/exam/mixed.ts), then results by idea (concept), weakest first, and a
 // review of every miss. No feedback during the test; time up ends it. Never a test-score number (SPEC 8.3).
 
 import { useEffect, useMemo, useState } from 'preact/hooks';
@@ -17,18 +17,19 @@ import { buildMixedTest, focusWhy, MIXED_SIZES, mixedPool, pendingConcepts, scor
 import { mixedLast, saveMixedTest } from '../exam/record';
 import type { ExamBank } from '../exam/types';
 import type { GrammarPack } from '../focus/types';
-import { SetView } from './Exam';
+import { skillOfConcept } from '../concepts';
+import { examText, questionText, SetView } from './Exam';
 
-/** The English grammar packs the mixed test draws on (not practice-only packs such as the sounds pack). */
-export async function loadMixedPacks(): Promise<GrammarPack[]> {
-  const index = await loadFocusIndex('en');
+/** The grammar packs the mixed test draws on (not practice-only packs such as the sounds pack). */
+export async function loadMixedPacks(target: string = currentTarget()): Promise<GrammarPack[]> {
+  const index = await loadFocusIndex(target);
   const ids = index.packs.filter((p) => p.kind === 'grammar' && !p.practice).map((p) => p.id);
-  return Promise.all(ids.map((id) => loadFocusPack<GrammarPack>(id, 'en')));
+  return Promise.all(ids.map((id) => loadFocusPack<GrammarPack>(id, target)));
 }
 
 /** A concept's name in the interface language, and the group it belongs to (a Focus pack's title, or Exam practice). */
 export function conceptLabel(concept: string, packs: GrammarPack[], ui: string): { name: string; group: string } {
-  if (concept.startsWith('exam:')) return { name: t(`exam.skill.${concept.slice(5)}`), group: t('exam.title') };
+  if (concept.startsWith('exam:')) return { name: t(`exam.skill.${skillOfConcept(concept)}`), group: t('exam.title') };
   const [packId, topic] = concept.split(':');
   const pack = packs.find((p) => p.id === packId);
   return { name: txIn(pack?.topics[topic], ui) || concept, group: txIn(pack?.title, ui) };
@@ -58,9 +59,10 @@ function MixedRun({ bank, packs, size, onAgain }: { bank: ExamBank; packs: Gramm
   const { settings } = useProfile();
   const record = recordsFor(settings);
   const questions = useMemo(() => {
-    const pool = mixedPool(packs, bank);
+    const target = currentTarget();
+    const pool = mixedPool(packs, bank, target);
     const byId = new Map(pool.map((s) => [s.id, s]));
-    const pending = pendingConcepts(dueMistakesFor('en'), (m) => conceptOf(m) ?? byId.get(legacyQuestionId(m))?.concept);
+    const pending = pendingConcepts(dueMistakesFor(target), (m) => conceptOf(m) ?? byId.get(legacyQuestionId(m))?.concept);
     return buildMixedTest(pool, MIXED_SIZES[size].questions, { pending, last: mixedLast() });
   }, [packs, bank, size]);
   const limit = MIXED_SIZES[size].seconds;
@@ -76,7 +78,7 @@ function MixedRun({ bank, packs, size, onAgain }: { bank: ExamBank; packs: Gramm
     const score = scoreMixed(questions, answers);
     const seconds = Math.min(limit, Math.round((Date.now() - started) / 1000));
     const byConcept = Object.fromEntries(score.byConcept.map((c) => [c.concept, { right: c.right, total: c.total }]));
-    const run: ExamRun = { at: Date.now(), kind: 'mixed', size, mode: 'timed', right: score.right, total: score.total, seconds, byPart: {}, byConcept };
+    const run: ExamRun = { at: Date.now(), kind: 'mixed', target: currentTarget(), size, mode: 'timed', right: score.right, total: score.total, seconds, byPart: {}, byConcept };
     saveMixedTest(questions, answers, run, { record, target: currentTarget() });
     setResult({ score, seconds, timeUp });
     window.scrollTo(0, 0);
@@ -155,10 +157,10 @@ function FocusQuestion({ q, n, chosen, onPick }: { q: MixedQuestion; n: number; 
   return (
     <section class="exam-q" aria-labelledby={`q-${q.id}`} data-testid="exam-question">
       <ActionLine kind="pick" text={t(source.item.type === 'fix' ? 'exam.mixed.fix' : 'exam.mixed.choose')} />
-      <p class="exam-q-prompt" id={`q-${q.id}`} lang="en">
+      <p class="exam-q-prompt" id={`q-${q.id}`} lang={currentTarget()}>
         <strong>{n}.</strong> <FocusSentence source={source} />
       </p>
-      <div class="quiz-options" lang="en">
+      <div class="quiz-options" lang={currentTarget()}>
         {q.options.map((o, i) => (
           <button
             key={i}
@@ -200,12 +202,12 @@ function MixedResults(props: {
       <section class="card">
         {timeUp && <p data-testid="mixed-time-up"><strong>{t('exam.mixed.timeUp')}</strong></p>}
         <p class="exam-score" data-testid="exam-score">{t('exam.score', { right: score.right, total: score.total, pct })}</p>
-        <p><strong>{t(`exam.guide.${guideFor(pct)}`)}</strong></p>
+        <p><strong>{guideFor(pct) === 'building' ? examText('exam.guide.building') : t(`exam.guide.${guideFor(pct)}`)}</strong></p>
         <p class="muted small">
           {t('exam.mixed.time', { time: clock(seconds), limit: clock(limit) })}
           {score.unanswered ? ` · ${t('exam.unanswered', { n: score.unanswered })}` : ''}
         </p>
-        <p class="muted small">{t('exam.notScore')}</p>
+        <p class="muted small">{examText('exam.notScore')}</p>
       </section>
       <section class="card" aria-labelledby="mixed-by-idea" data-testid="mixed-by-idea">
         <h2 id="mixed-by-idea" class="card-kicker">{t('exam.mixed.byIdea')}</h2>
@@ -240,9 +242,9 @@ function MixedResults(props: {
             return (
               <div key={q.id} class="exam-miss" data-testid="exam-miss">
                 <p class="muted small">{label.name}</p>
-                <p lang="en">
+                <p lang={currentTarget()}>
                   <strong>{n}.</strong>{' '}
-                  {s.src === 'focus' ? <FocusSentence source={s} /> : s.set.part === 6 ? t('exam.blank', { n }) : s.q.prompt}
+                  {s.src === 'focus' ? <FocusSentence source={s} /> : <span>{questionText(s.set, s.q, n)}</span>}
                 </p>
                 <p class="small">
                   {a === undefined ? t('exam.noAnswer') : t('exam.yours', { letter: LETTERS[a], text: optionLabel(q, q.options[a]) })}
@@ -266,7 +268,7 @@ function MixedResults(props: {
         <a class="btn ghost" href={href.exam()} data-testid="exam-home-link">{t('exam.home')}</a>
         <button type="button" class="btn primary" onClick={onAgain} data-testid="exam-again">{t('exam.mixed.again')}</button>
       </div>
-      <p class="muted small">{t('exam.disclaimer')}</p>
+      <p class="muted small">{examText('exam.disclaimer')}</p>
     </div>
   );
 }

@@ -1056,6 +1056,12 @@ mark.focus-sound { font-weight: 700; }
 .exam-q { margin: 12px 0 16px; }
 .exam-q-prompt { margin: 0 0 6px; line-height: 1.5; }
 .quiz-option.chosen { border-color: var(--accent); background: var(--accent-soft); }
+.exam-letters { flex-direction: row; }
+.exam-letters .quiz-option { flex: 1; text-align: center; font-weight: 600; }
+.exam-listen .row { flex-wrap: wrap; }
+.exam-script { margin-top: 10px; }
+.exam-script p { margin: 0.4em 0; line-height: 1.55; }
+.exam-miss .exam-script { border-left: 3px solid var(--line); padding-left: 10px; }
 .exam-nav { margin-top: 8px; }
 .exam-score { font-size: 1.4rem; font-weight: 700; margin: 0 0 4px; }
 .exam-parts, .exam-history { margin: 6px 0; padding-left: 1.2em; }

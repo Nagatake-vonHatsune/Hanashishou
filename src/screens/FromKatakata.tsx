@@ -1,7 +1,7 @@
 // "Bring words from Kata-Kata": the hand-off from Kata-Kata (Malay word trainer) into Hanashishou.
 // Works before onboarding, so a new student arriving from Kata-Kata starts with Malay set up.
 
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { KATAKATA_URL, parseKatakata, planImport, type ImportPlan, type KatakataLibrary } from '../bridge/katakata';
 import { loadIndex, loadPack } from '../content/loader';
@@ -35,7 +35,8 @@ function adoptUiLang(ui: string | undefined) {
 
 export function FromKatakata({ ui }: { ui?: string }) {
   const profile = useProfile();
-  useEffect(() => adoptUiLang(ui), [ui]);
+  // Before the first paint, so leaving at once still keeps the language.
+  useLayoutEffect(() => adoptUiLang(ui), [ui]);
   const [view, setViewState] = useState<View>(lastDone ?? { name: 'pick' });
   const setView = (v: View) => {
     lastDone = v.name === 'done' ? v : null;

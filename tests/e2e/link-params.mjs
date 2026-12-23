@@ -277,6 +277,8 @@ async function firstRun(browser, ui) {
   check((await page.evaluate(() => location.hash)).startsWith('#/focus/lesson/tenses-lesson'), `[${ui}] first run: the lesson link survives the voice check`);
   const chip = page.getByTestId('return-chip');
   await chip.waitFor();
+  // The interface language is applied as the profile loads, so the label may change just after the chip appears.
+  await page.waitForFunction((aria) => document.querySelector('[data-testid=return-chip]')?.getAttribute('aria-label') === aria, s.aria, { timeout: 5000 }).catch(() => {});
   check((await chip.getAttribute('href')) === CHIP_HREF && (await chip.getAttribute('aria-label')) === s.aria, `[${ui}] first run: the chip is there after the voice check`);
   check((await settingsOf(page)).firstRunDone === true, `[${ui}] first run: onboarding was completed, not skipped`);
   check(!errors.length, `[${ui}] first run: no page errors (${errors.join(' | ')})`);
@@ -291,6 +293,26 @@ async function firstRun(browser, ui) {
   await p2.getByTestId('start-first').waitFor();
   check(true, 'plain first run lands on Home');
   await c2.close();
+
+  // The address changes in the gap between a screen's first commit and its first paint, twice: as the app starts, and as
+  // the Kata-Kata screen opens. Neither the new address nor the interface language may be lost.
+  const c3 = await browser.newContext({ serviceWorkers: 'block', ...devices['iPhone 13'] });
+  await c3.addInitScript(initScript);
+  await c3.addInitScript((hashes) => {
+    const at = ['.screen.center', '[data-testid="katakata-pick"]'];
+    new MutationObserver(() => {
+      if (at.length && document.querySelector(at[0])) {
+        at.shift();
+        location.hash = hashes.shift();
+      }
+    }).observe(document, { childList: true, subtree: true });
+  }, [`#/katakata?ui=${ui}`, link]);
+  const p3 = await c3.newPage();
+  await p3.goto(URL);
+  await p3.getByTestId('comfort').waitFor({ timeout: 8000 });
+  check((await p3.evaluate(() => location.hash)) === link, `[${ui}] quick change: both new addresses open`);
+  check((await p3.evaluate(() => document.documentElement.lang)) === ui, `[${ui}] quick change: the interface language is kept`);
+  await c3.close();
 }
 
 const browser = await chromium.launch();

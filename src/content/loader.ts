@@ -50,8 +50,12 @@ export const loadFocusLesson = (id: string, target: string = currentTarget()) =>
 export const loadFocusPack = <P extends import('../focus/types').FocusPack = import('../focus/types').FocusPack>(id: string, target: string = currentTarget()) =>
   fetchJson<P>(`${focusBase(target)}/${encodeURIComponent(id)}.json`);
 
-/** Exam practice (English learners only for now): every set in one file, written by scripts/exam-content.ts. */
-export const loadExamBank = () => fetchJson<import('../exam/types').ExamBank>('exam/en/reading.json');
+/** Exam practice: every reading and listening set of a learnt language in one file, written by scripts/exam-content.ts. */
+export const loadExamBank = (target: string = currentTarget()) =>
+  fetchJson<import('../exam/types').ExamBank>(`exam/${target}/bank.json`).then((bank) => {
+    addSceneReadings(bank.readings);
+    return bank;
+  });
 
 /** First steps (English and Japanese learners): the chapter list and one chapter, written by scripts/primer-content.ts. */
 export const loadPrimerIndex = (target: string = currentTarget()) => fetchJson<import('../primer/types').PrimerIndex>(`primer/${target}/index.json`);

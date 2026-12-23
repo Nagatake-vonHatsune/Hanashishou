@@ -28,7 +28,7 @@ import { errorKey, type Email, type EmailGap, type EmailPack, type FocusPack, ty
 import { emailGapConcept, emailGapId, examConcept, gameTypeOfConcept, grammarConcept, lessonConcept, pickFresh, sceneGameConcept, type Fresh } from '../concepts';
 import { shuffleSessionOptions, singleQuestionSet } from '../exam/logic';
 import type { ExamBank, ExamQuestion, ExamSet } from '../exam/types';
-import { SetView } from './Exam';
+import { kindName, SetView } from './Exam';
 
 type Done = (clean: boolean) => void;
 type Of<K extends Mistake['kind']> = Extract<Mistake, { kind: K }>;
@@ -342,15 +342,16 @@ export function GameRedo({ m, packs, onDone }: { m: Of<'game'>; packs: PackData[
 
 /** An exam question: another question that tests the same skill (the same part first), on its own. */
 export function ExamRedo({ m, onDone }: { m: Of<'exam'>; onDone: Done }) {
+  const target = m.target ?? 'en';
   const [bank, setBank] = useState<ExamBank | null | undefined>(undefined);
-  useEffect(() => void loadExamBank().then(setBank).catch(() => setBank(null)), [m.id]);
+  useEffect(() => void loadExamBank(target).then(setBank).catch(() => setBank(null)), [m.id]);
   const pick = useMemo(() => {
     if (!bank) return undefined;
     const all = bank.sets.flatMap((set) => set.questions.map((q) => ({ set, q })));
     const missedQ = all.find((x) => x.q.id === m.questionId);
-    const concept = m.concept ?? (missedQ ? examConcept(missedQ.q) : undefined);
+    const concept = m.concept ?? (missedQ ? examConcept(missedQ.q, target) : undefined);
     if (!concept) return undefined;
-    const pool = all.filter((x) => examConcept(x.q) === concept);
+    const pool = all.filter((x) => examConcept(x.q, target) === concept);
     const fresh = pickFresh(pool, (x) => x.q.id, missedOf(m), { prefer: (x) => !missedQ || x.set.part === missedQ.set.part });
     if (!fresh) return undefined;
     const one = singleQuestionSet(fresh.item.set, fresh.item.q.id);
@@ -364,7 +365,7 @@ export function ExamRedo({ m, onDone }: { m: Of<'exam'>; onDone: Done }) {
   const chosen = answers[q.id];
   return (
     <div data-testid="exam-redo">
-      <FreshNote repeat={pick.repeat} label={t(`exam.kind.${set.part}`)} />
+      <FreshNote repeat={pick.repeat} label={kindName(set.part, target)} />
       <SetView set={set} first={1} answers={answers} mode="practice" onPick={(qq, i) => chosen === undefined && setAnswers({ [qq.id]: i })} />
       {chosen !== undefined && (
         <button

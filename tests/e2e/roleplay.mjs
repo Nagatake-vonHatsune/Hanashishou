@@ -58,8 +58,32 @@ const shot = async (page, name) => {
 };
 const said = (page) => page.evaluate(() => window.__said.splice(0));
 const wide = (page) => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1);
-/** Write a settings patch through the app's own store, then reload. */
+/** The settings saved on the device. */
+const savedSettings = (page) =>
+  page.evaluate(
+    () =>
+      new Promise((resolve) => {
+        const r = indexedDB.open('hanashishou');
+        r.onsuccess = () => {
+          const g = r.result.transaction('profile').objectStore('profile').get('settings');
+          g.onsuccess = () => {
+            r.result.close();
+            resolve(g.result ?? {});
+          };
+        };
+      }),
+  );
+/** Write a settings patch through the app's own store, then reload. The app may still be saving its own settings (the end
+ *  of onboarding), which would undo the patch, so it is checked and written again if it did not stay. */
 const settings = async (page, patch) => {
+  for (let i = 0; i < 5; i++) {
+    await writeSettings(page, patch);
+    const now = await savedSettings(page);
+    if (Object.entries(patch).every(([k, v]) => now[k] === v)) return;
+  }
+  throw new Error(`settings did not stay: ${JSON.stringify(patch)}`);
+};
+const writeSettings = async (page, patch) => {
   await page.evaluate(
     (p) =>
       new Promise((resolve, reject) => {

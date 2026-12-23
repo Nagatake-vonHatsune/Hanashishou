@@ -1,0 +1,724 @@
+{
+  "sets": [
+    {
+      "id": "ja-p3-001",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a clinic reception desk",
+        "ms": "Di kaunter klinik"
+      },
+      "script": [
+        {
+          "who": "受付",
+          "text": "こんにちは。今日はどうされましたか。"
+        },
+        {
+          "who": "患者",
+          "text": "昨日からのどが痛くて、熱もあります。"
+        },
+        {
+          "who": "受付",
+          "text": "初めてですか。"
+        },
+        {
+          "who": "患者",
+          "text": "はい。"
+        },
+        {
+          "who": "受付",
+          "text": "では、この紙に名前と住所を書いてください。保険証はお持ちですか。"
+        },
+        {
+          "who": "患者",
+          "text": "あ、うちに忘れてきました。"
+        },
+        {
+          "who": "受付",
+          "text": "でしたら、今日は全額払っていただいて、次に保険証を見せていただければ、お金をお返しします。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-001-q1",
+          "prompt": "患者は、何を忘れましたか。",
+          "options": [
+            "住所の紙",
+            "保険証",
+            "お金",
+            "薬"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "「うちに忘れてきました」 answers the question about the insurance card.",
+            "ms": "«Tertinggal di rumah» menjawab soalan tentang kad insurans."
+          }
+        },
+        {
+          "id": "ja-p3-001-q2",
+          "prompt": "患者は、まず何をしますか。",
+          "options": [
+            "お金を返す。",
+            "薬をもらう。",
+            "紙に名前などを書く。",
+            "うちに帰る。"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "A first visit starts with the form: name and address.",
+            "ms": "Lawatan pertama bermula dengan borang: nama dan alamat."
+          }
+        },
+        {
+          "id": "ja-p3-001-q3",
+          "prompt": "お金について、合っているものはどれですか。",
+          "options": [
+            "今日全部払って、あとで返してもらう。",
+            "今日は払わなくていい。",
+            "保険証があっても高い。",
+            "来週まで待ってから払う。"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Pay the full amount today, show the card next time, and get money back.",
+            "ms": "Bayar penuh hari ini, tunjukkan kad pada lawatan berikutnya, dan wang dipulangkan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-002",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "Two friends plan Sunday",
+        "ms": "Dua orang kawan merancang hari Ahad"
+      },
+      "script": [
+        {
+          "who": "女",
+          "text": "日曜日、海に行かない？"
+        },
+        {
+          "who": "男",
+          "text": "いいね。でも、天気予報だと、午後から雨だって。"
+        },
+        {
+          "who": "女",
+          "text": "えー。じゃ、映画にする？"
+        },
+        {
+          "who": "男",
+          "text": "映画は先週見たばかりだし…。朝早く出て、昼までに帰るのはどう？"
+        },
+        {
+          "who": "女",
+          "text": "早くって、何時？"
+        },
+        {
+          "who": "男",
+          "text": "六時。"
+        },
+        {
+          "who": "女",
+          "text": "うーん、起きられるかな。じゃ、電話して起こしてよ。"
+        },
+        {
+          "who": "男",
+          "text": "いいよ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-002-q1",
+          "prompt": "二人は日曜日、何をしますか。",
+          "options": [
+            "映画を見る。",
+            "午後、海へ行く。",
+            "家にいる。",
+            "朝早く海へ行く。"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "They will leave at six and be back before the rain.",
+            "ms": "Mereka akan bertolak pukul enam dan balik sebelum hujan."
+          }
+        },
+        {
+          "id": "ja-p3-002-q2",
+          "prompt": "男の人は、なぜ映画に行きたくないですか。",
+          "options": [
+            "高いから",
+            "眠いから",
+            "最近見たから",
+            "雨が降るから"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "見たばかり: he saw one only last week.",
+            "ms": "見たばかり: dia baru menonton minggu lepas."
+          }
+        },
+        {
+          "id": "ja-p3-002-q3",
+          "prompt": "日曜日の朝、男の人は初めに何をしますか。",
+          "options": [
+            "映画のチケットを買う。",
+            "朝ご飯を作る。",
+            "天気予報を見る。",
+            "女の人に電話する。"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "She asks him to phone and wake her.",
+            "ms": "Dia minta dibangunkan melalui telefon."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-003",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A manager and a new employee",
+        "ms": "Pengurus dan pekerja baharu"
+      },
+      "script": [
+        {
+          "who": "課長",
+          "text": "リーさん、この報告書、よくできてるね。"
+        },
+        {
+          "who": "リー",
+          "text": "ありがとうございます。"
+        },
+        {
+          "who": "課長",
+          "text": "ただ、結論が最後に来てるでしょう。忙しい人は、最初の三行しか読まないんだよ。"
+        },
+        {
+          "who": "リー",
+          "text": "あ、では結論を先に書いたほうがいいですか。"
+        },
+        {
+          "who": "課長",
+          "text": "うん。それから、グラフは一つでいいかな。三つもあると、どれが大事かわからなくなる。"
+        },
+        {
+          "who": "リー",
+          "text": "わかりました。今日中に直します。"
+        },
+        {
+          "who": "課長",
+          "text": "急がなくていいよ。木曜の会議に間に合えば。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-003-q1",
+          "prompt": "課長は、報告書をどう思っていますか。",
+          "options": [
+            "もっと長く書いてほしい。",
+            "内容はいいが、書き方を変えてほしい。",
+            "このまま会議で使える。",
+            "全部書き直してほしい。"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Praise first, then ただ (only) brings the two changes.",
+            "ms": "Pujian dahulu, kemudian ただ (cuma) membawa dua perubahan."
+          }
+        },
+        {
+          "id": "ja-p3-003-q2",
+          "prompt": "リーさんは、このあと何をしますか。",
+          "options": [
+            "結論を初めに移す。",
+            "グラフを増やす。",
+            "木曜の会議を休む。",
+            "課長の報告書を読む。"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "Conclusion first, and one graph instead of three.",
+            "ms": "Kesimpulan di awal, dan satu graf sahaja, bukan tiga."
+          }
+        },
+        {
+          "id": "ja-p3-003-q3",
+          "prompt": "報告書は、いつまでに必要ですか。",
+          "options": [
+            "木曜の会議まで",
+            "明日の朝",
+            "来週の月曜",
+            "今日中"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "He offers to finish today, but Thursday's meeting is soon enough.",
+            "ms": "Dia mahu siapkan hari ini, tetapi mesyuarat hari Khamis sudah memadai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-004",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "At a lost property office",
+        "ms": "Di pejabat barang hilang"
+      },
+      "script": [
+        {
+          "who": "客",
+          "text": "すみません、電車にかばんを忘れてしまったんですが。"
+        },
+        {
+          "who": "駅員",
+          "text": "どの電車ですか。"
+        },
+        {
+          "who": "客",
+          "text": "八時十五分ごろの、中央駅行きです。前から三両目に乗っていました。"
+        },
+        {
+          "who": "駅員",
+          "text": "どんなかばんですか。"
+        },
+        {
+          "who": "客",
+          "text": "黒くて、このぐらいの大きさで…中に弁当が入っています。"
+        },
+        {
+          "who": "駅員",
+          "text": "弁当、ですか。あ、ついさっき届いたのがありますよ。青いひもが付いていますか。"
+        },
+        {
+          "who": "客",
+          "text": "いえ、ひもは付いていません。赤いタグなら…。"
+        },
+        {
+          "who": "駅員",
+          "text": "そうですか。では、終点に電話して聞いてみますね。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-004-q1",
+          "prompt": "さっき届いたかばんは、客の物ですか。",
+          "options": [
+            "客はもう見つけました。",
+            "まだ開けていないのでわかりません。",
+            "いいえ、別の人の物です。",
+            "はい、客の物です。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "That one has a blue strap. The customer's has a red tag and no strap.",
+            "ms": "Beg itu ada tali biru. Beg pelanggan ada tag merah dan tiada tali."
+          }
+        },
+        {
+          "id": "ja-p3-004-q2",
+          "prompt": "駅員は、これから何をしますか。",
+          "options": [
+            "三両目を探す。",
+            "かばんの中を見せる。",
+            "警察に行く。",
+            "終点の駅に電話する。"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "He will phone the last station and ask.",
+            "ms": "Dia akan menelefon stesen terakhir dan bertanya."
+          }
+        },
+        {
+          "id": "ja-p3-004-q3",
+          "prompt": "客は、どこに乗っていましたか。",
+          "options": [
+            "一番前",
+            "前から三両目",
+            "後ろから三両目",
+            "八両目"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "前から三両目: the third car from the front.",
+            "ms": "前から三両目: gerabak ketiga dari depan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-005",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "Neighbours in the lift",
+        "ms": "Jiran di dalam lif"
+      },
+      "script": [
+        {
+          "who": "山口",
+          "text": "あら、アフマドさん。大きな荷物ですね。"
+        },
+        {
+          "who": "アフマド",
+          "text": "ええ、明日から一か月、国へ帰るんです。"
+        },
+        {
+          "who": "山口",
+          "text": "まあ、いいですね。お母さんも喜ばれるでしょう。"
+        },
+        {
+          "who": "アフマド",
+          "text": "はい。それで、ちょっとお願いが…。ベランダの花に、週に一度、水をやっていただけないでしょうか。"
+        },
+        {
+          "who": "山口",
+          "text": "お安いご用ですよ。かぎは？"
+        },
+        {
+          "who": "アフマド",
+          "text": "今晩、お持ちします。お土産、何がいいですか。"
+        },
+        {
+          "who": "山口",
+          "text": "そんな、気を使わないで。写真をたくさん見せてくれれば十分。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-005-q1",
+          "prompt": "アフマドさんは、何を頼みましたか。",
+          "options": [
+            "写真を撮ること",
+            "荷物を運ぶこと",
+            "母に電話すること",
+            "花に水をやること"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "He asks her to water the flowers on the balcony once a week.",
+            "ms": "Dia meminta jirannya menyiram bunga di balkoni seminggu sekali."
+          }
+        },
+        {
+          "id": "ja-p3-005-q2",
+          "prompt": "「お安いご用ですよ」は、どういう意味ですか。",
+          "options": [
+            "安い花ですね",
+            "喜んでします",
+            "用事があってできません",
+            "お金を少しください"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "お安いご用 means «no trouble at all». It has nothing to do with price.",
+            "ms": "お安いご用 bermaksud «tiada masalah langsung». Ia bukan tentang harga."
+          }
+        },
+        {
+          "id": "ja-p3-005-q3",
+          "prompt": "アフマドさんは、今晩、何をしますか。",
+          "options": [
+            "かぎを渡しに行く。",
+            "国へ帰る。",
+            "花を買う。",
+            "お土産を渡す。"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "今晩、お持ちします: he will bring the key this evening.",
+            "ms": "今晩、お持ちします: dia akan membawa kunci malam ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-006",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "A call from a client",
+        "ms": "Panggilan daripada pelanggan"
+      },
+      "script": [
+        {
+          "who": "鈴木",
+          "text": "はい、マレー商事、鈴木でございます。"
+        },
+        {
+          "who": "渡辺",
+          "text": "青葉の渡辺です。先週の見積もりの件なんですが。"
+        },
+        {
+          "who": "鈴木",
+          "text": "はい、いつもお世話になっております。"
+        },
+        {
+          "who": "渡辺",
+          "text": "上の者とも話したんですが、もう一割ほど、何とかなりませんか。"
+        },
+        {
+          "who": "鈴木",
+          "text": "一割ですか…。正直に申し上げますと、かなり厳しいです。ただ、数量を五百から八百に増やしていただけるなら、社内で相談してみます。"
+        },
+        {
+          "who": "渡辺",
+          "text": "八百か。置く場所がなあ。"
+        },
+        {
+          "who": "鈴木",
+          "text": "二回に分けてお届けすることもできますが。"
+        },
+        {
+          "who": "渡辺",
+          "text": "なるほど。それなら、もう一度検討します。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-006-q1",
+          "prompt": "渡辺さんは、なぜ電話しましたか。",
+          "options": [
+            "届いた商品が違ったから",
+            "数量を減らしたいから",
+            "値段を下げてほしいから",
+            "見積もりがまだ来ないから"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "もう一割ほど、何とかなりませんか: ten percent off, politely.",
+            "ms": "もう一割ほど、何とかなりませんか: minta diskaun sepuluh peratus dengan sopan."
+          }
+        },
+        {
+          "id": "ja-p3-006-q2",
+          "prompt": "鈴木さんの答えは、どれに近いですか。",
+          "options": [
+            "すぐに一割下げる。",
+            "条件が合えば、考えられる。",
+            "絶対にできない。",
+            "ほかの会社に頼んでほしい。"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "かなり厳しい, but ただ opens a door: more units, and she will ask inside the company.",
+            "ms": "かなり厳しい, tetapi ただ membuka peluang: jika kuantiti ditambah, dia akan berbincang dalam syarikat."
+          }
+        },
+        {
+          "id": "ja-p3-006-q3",
+          "prompt": "渡辺さんは、八百にすると何に困りますか。",
+          "options": [
+            "運ぶ人",
+            "支払う日",
+            "置く場所",
+            "値段の計算"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "置く場所がなあ: he trails off, but the worry is storage.",
+            "ms": "置く場所がなあ: ayatnya tergantung, tetapi yang dirisaukan ialah tempat simpanan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-007",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "Colleagues after a presentation",
+        "ms": "Rakan sekerja selepas pembentangan"
+      },
+      "script": [
+        {
+          "who": "木村",
+          "text": "お疲れ。よかったよ、発表。"
+        },
+        {
+          "who": "サラ",
+          "text": "全然だめでした。質問に答えられなくて、頭が真っ白になりました。"
+        },
+        {
+          "who": "木村",
+          "text": "最後のあれ？あれは、部長でも答えられないよ。"
+        },
+        {
+          "who": "サラ",
+          "text": "でも、「わかりません」としか言えなくて…。"
+        },
+        {
+          "who": "木村",
+          "text": "そこなんだけどね。「調べて、明日までにご連絡します」って言えば、同じ「わからない」でも、全然違って聞こえるんだ。"
+        },
+        {
+          "who": "サラ",
+          "text": "あ…、なるほど。"
+        },
+        {
+          "who": "木村",
+          "text": "今からメールしても、遅くないと思うよ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-007-q1",
+          "prompt": "サラさんは、自分の発表をどう思っていますか。",
+          "options": [
+            "とてもよかったと思っている。",
+            "部長よりよかったと思っている。",
+            "長すぎたと思っている。",
+            "失敗したと思っている。"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "全然だめでした, and her mind went blank at the last question.",
+            "ms": "全然だめでした, dan fikirannya kosong pada soalan terakhir."
+          }
+        },
+        {
+          "id": "ja-p3-007-q2",
+          "prompt": "木村さんの助言は何ですか。",
+          "options": [
+            "わからないときは、あとで調べて答えると言う。",
+            "質問を受けないようにする。",
+            "部長に答えてもらう。",
+            "もっと練習してから発表する。"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "The same «I don't know» sounds quite different with «I'll find out and tell you by tomorrow».",
+            "ms": "«Tidak tahu» berbunyi berbeza apabila disertai «saya akan semak dan maklumkan esok»."
+          }
+        },
+        {
+          "id": "ja-p3-007-q3",
+          "prompt": "サラさんは、このあと、おそらく何をしますか。",
+          "options": [
+            "発表をもう一度する。",
+            "部長に謝りに行く。",
+            "家に帰って寝る。",
+            "質問した人にメールを書く。"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "He says it is not too late to send an email now.",
+            "ms": "Dia berkata belum terlambat untuk menghantar e-mel sekarang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-008",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "A couple look at a flat",
+        "ms": "Pasangan melihat sebuah rumah"
+      },
+      "script": [
+        {
+          "who": "妻",
+          "text": "日当たりはいいし、広いし、言うことないね。"
+        },
+        {
+          "who": "夫",
+          "text": "うん。ただ、気になるのは、あれだな。"
+        },
+        {
+          "who": "妻",
+          "text": "線路？でも窓を閉めたら、ほとんど聞こえないよ。"
+        },
+        {
+          "who": "夫",
+          "text": "昼間はね。朝の五時から走るんだろう。君はいいけど、僕は一度起きたら眠れないから。"
+        },
+        {
+          "who": "妻",
+          "text": "そっか。寝室を反対側にしたら？"
+        },
+        {
+          "who": "夫",
+          "text": "ああ、その手があったか。それなら、もう一回、図面を見せてもらおう。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-008-q1",
+          "prompt": "夫が心配しているのは、何ですか。",
+          "options": [
+            "昼間の日当たり",
+            "朝の電車の音",
+            "部屋の広さ",
+            "駅までの遠さ"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Trains run from five in the morning, and once awake he cannot sleep again.",
+            "ms": "Kereta api berjalan dari pukul lima pagi, dan dia tidak dapat tidur semula selepas terjaga."
+          }
+        },
+        {
+          "id": "ja-p3-008-q2",
+          "prompt": "「その手があったか」は、どういう意味ですか。",
+          "options": [
+            "いい方法だ、気がつかなかった。",
+            "手が届かない。",
+            "手を貸してほしい。",
+            "その方法はもう試した。"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "手 here is a way of doing something. He likes an idea he had not thought of.",
+            "ms": "手 di sini bermaksud cara. Dia suka idea yang belum terfikir olehnya."
+          }
+        },
+        {
+          "id": "ja-p3-008-q3",
+          "prompt": "二人は、このあと何をしますか。",
+          "options": [
+            "別の部屋を探しに行く。",
+            "契約をする。",
+            "部屋の図をもう一度見る。",
+            "朝五時にまた来る。"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "図面 is the floor plan. They will check whether the bedroom can move.",
+            "ms": "図面 ialah pelan rumah. Mereka mahu melihat sama ada bilik tidur boleh dipindahkan."
+          }
+        }
+      ]
+    }
+  ]
+}

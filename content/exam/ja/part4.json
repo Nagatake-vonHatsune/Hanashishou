@@ -1,0 +1,516 @@
+{
+  "sets": [
+    {
+      "id": "ja-p4-001",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement in a department store",
+        "ms": "Pengumuman di gedung beli-belah"
+      },
+      "script": [
+        {
+          "text": "お客様にご案内いたします。二階、婦人服売り場で、黄色い帽子をかぶった、三歳ぐらいの男のお子様をお預かりしています。お名前は、けんた君とおっしゃいます。お心当たりの方は、一階の案内所までお越しください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-001-q1",
+          "prompt": "何のお知らせですか。",
+          "options": [
+            "帽子の安売り",
+            "子どもが親を待っていること",
+            "新しい売り場ができたこと",
+            "店が閉まること"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "お預かりしています: the shop is looking after a lost boy.",
+            "ms": "お預かりしています: kedai sedang menjaga seorang budak yang terpisah."
+          }
+        },
+        {
+          "id": "ja-p4-001-q2",
+          "prompt": "親は、どこへ行けばいいですか。",
+          "options": [
+            "三階の帽子売り場",
+            "二階の婦人服売り場",
+            "入口",
+            "一階の案内所"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "He was found on the second floor, but the parents go to the information desk on the first.",
+            "ms": "Dia ditemui di tingkat dua, tetapi ibu bapa perlu ke kaunter pertanyaan di tingkat satu."
+          }
+        },
+        {
+          "id": "ja-p4-001-q3",
+          "prompt": "男の子は、どんな子ですか。",
+          "options": [
+            "黄色い帽子の三歳ぐらいの子",
+            "黄色いかばんの女の子",
+            "赤い服の五歳の子",
+            "帽子のない二歳の子"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "A yellow hat, about three years old, called Kenta.",
+            "ms": "Topi kuning, berumur kira-kira tiga tahun, bernama Kenta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-002",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A message on an answering machine",
+        "ms": "Mesej suara"
+      },
+      "script": [
+        {
+          "text": "もしもし、田中です。明日の約束なんですが、すみません、三十分遅らせてもらえませんか。朝、子どもを病院へ連れていくことになりました。場所は同じ、本屋の前でお願いします。もし都合が悪かったら、今晩中に電話をください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-002-q1",
+          "prompt": "田中さんは、なぜ電話しましたか。",
+          "options": [
+            "病院の場所を聞きたいから",
+            "場所を変えたいから",
+            "時間を変えたいから",
+            "約束をやめたいから"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "遅らせる: she asks to meet thirty minutes later.",
+            "ms": "遅らせる: dia minta berjumpa tiga puluh minit lewat."
+          }
+        },
+        {
+          "id": "ja-p4-002-q2",
+          "prompt": "明日の時間に問題がなければ、どうすればいいですか。",
+          "options": [
+            "今晩電話する。",
+            "本屋に電話する。",
+            "病院へ行く。",
+            "何もしなくていい。"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "He asks for a call only if the new time is a problem: もし都合が悪かったら.",
+            "ms": "Dia minta ditelefon hanya jika masa baharu itu tidak sesuai: もし都合が悪かったら."
+          }
+        },
+        {
+          "id": "ja-p4-002-q3",
+          "prompt": "二人は、どこで会いますか。",
+          "options": [
+            "田中さんの家",
+            "本屋の前",
+            "病院の前",
+            "駅"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The place stays the same.",
+            "ms": "Tempatnya tetap sama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-003",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A guide at a museum",
+        "ms": "Pemandu di muzium"
+      },
+      "script": [
+        {
+          "text": "皆様、本日はようこそ。これから四十分ほど、館内をご案内します。写真は、撮っていただいてかまいませんが、フラッシュはご遠慮ください。絵の色が悪くなってしまいますので。この先の部屋は、少し暗くて寒いです。上着をお持ちの方は、今、着てください。最後に売店へご案内しますので、お買い物はそのときにお願いします。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-003-q1",
+          "prompt": "写真について、合っているのはどれですか。",
+          "options": [
+            "フラッシュを使わなければ撮ってもいい。",
+            "自由に撮ってもいい。",
+            "売店でだけ撮れる。",
+            "全部禁止だ。"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Photos are fine, but no flash.",
+            "ms": "Gambar boleh diambil, tetapi tanpa lampu kilat."
+          }
+        },
+        {
+          "id": "ja-p4-003-q2",
+          "prompt": "次の部屋が暗いのは、おそらくなぜですか。",
+          "options": [
+            "映画を見せるため",
+            "休み時間だから",
+            "絵を守るため",
+            "電気が壊れたため"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "She has just said that light harms the colours.",
+            "ms": "Dia baru berkata bahawa cahaya merosakkan warna."
+          }
+        },
+        {
+          "id": "ja-p4-003-q3",
+          "prompt": "聞いている人は、今、何をしますか。",
+          "options": [
+            "上着を着る。",
+            "フラッシュをつける。",
+            "外に出る。",
+            "売店で買い物をする。"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "今、着てください: the next room is cold.",
+            "ms": "今、着てください: bilik seterusnya sejuk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-004",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "An announcement on a train",
+        "ms": "Pengumuman di dalam kereta api"
+      },
+      "script": [
+        {
+          "text": "お急ぎのところ、申し訳ございません。この電車は、先ほどの強い風のため、次の青山駅で止まります。運転を始めるのは、七時半ごろの見込みです。お急ぎの方は、駅前から代わりのバスが出ております。切符は、そのままお使いになれます。なお、車内でお待ちいただくこともできます。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-004-q1",
+          "prompt": "電車は、なぜ止まりますか。",
+          "options": [
+            "切符に問題があるから",
+            "バスが来ないから",
+            "事故があったから",
+            "風が強いから"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "The talk says 強い風のため: because of strong wind.",
+            "ms": "強い風のため: kerana angin kuat."
+          }
+        },
+        {
+          "id": "ja-p4-004-q2",
+          "prompt": "バスに乗る人は、どうすればいいですか。",
+          "options": [
+            "新しい切符を買う。",
+            "お金を返してもらう。",
+            "今の切符で乗る。",
+            "七時半まで待つ。"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "切符は、そのままお使いになれます: the same ticket is good.",
+            "ms": "切符は、そのままお使いになれます: tiket yang sama boleh digunakan."
+          }
+        },
+        {
+          "id": "ja-p4-004-q3",
+          "prompt": "急いでいない人は、どうしてもいいですか。",
+          "options": [
+            "駅員に電話してもいい。",
+            "電車の中で待ってもいい。",
+            "家に帰らなければならない。",
+            "別の駅まで歩いてもいい。"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "車内でお待ちいただくこともできます.",
+            "ms": "車内でお待ちいただくこともできます: boleh menunggu di dalam kereta api."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-005",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A cooking teacher speaks",
+        "ms": "Guru memasak bercakap"
+      },
+      "script": [
+        {
+          "text": "今日は、卵焼きを作ります。簡単そうに見えますよね。でも、初めての人が一番失敗するのは、火です。怖がって弱い火で焼くと、かたくなってしまいます。中火で、手早く。それから、卵を混ぜすぎないこと。白いところが少し残っているぐらいで、ちょうどいいんです。では、まず手を洗って、卵を三つ割ってみましょう。形は気にしないで。私の一回目なんて、地図みたいでしたから。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-005-q1",
+          "prompt": "卵焼きを上手に作るには、どうすればいいですか。",
+          "options": [
+            "卵を一つだけ使う。",
+            "弱い火でゆっくり焼く。",
+            "卵をよく混ぜる。",
+            "中火で早く焼く。"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "A weak flame makes it hard. Medium heat, and quickly.",
+            "ms": "Api kecil menjadikannya keras. Api sederhana, dan cepat."
+          }
+        },
+        {
+          "id": "ja-p4-005-q2",
+          "prompt": "先生は、なぜ「地図みたいでした」と言いましたか。",
+          "options": [
+            "道に迷ったから",
+            "卵焼きは四角いほうがいいから",
+            "初めは形が悪くてもいいと伝えたいから",
+            "地図を作る仕事をしていたから"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Her own first one was a funny shape, so nobody needs to worry.",
+            "ms": "Hasil pertamanya pun berbentuk pelik, jadi tidak perlu risau."
+          }
+        },
+        {
+          "id": "ja-p4-005-q3",
+          "prompt": "聞いている人は、初めに何をしますか。",
+          "options": [
+            "卵を焼く。",
+            "手を洗う。",
+            "卵を割る。",
+            "火をつける。"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "まず手を洗って, then crack three eggs.",
+            "ms": "まず手を洗って, kemudian pecahkan tiga biji telur."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-006",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A radio talk about to-do lists",
+        "ms": "Rancangan radio tentang senarai kerja"
+      },
+      "script": [
+        {
+          "text": "「やることリスト」を作っている方は、多いと思います。私もそうでした。ところが、リストは毎日長くなる一方で、夜になると、できなかったことばかりが目に入る。そこで、一つだけ変えました。寝る前に、「今日できたこと」を三つ書くんです。小さいことで構いません。洗濯をした、友達に返事をした。不思議なもので、書き始めると、三つでは足りなくなります。やることは減っていません。変わったのは、寝る前の気分です。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-006-q1",
+          "prompt": "この人が勧めているのは、どんなことですか。",
+          "options": [
+            "できたことを書くこと",
+            "やることを減らすこと",
+            "リストを作らないこと",
+            "早く寝ること"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "Three things you managed today, written down before bed.",
+            "ms": "Tulis tiga perkara yang berjaya dibuat hari ini, sebelum tidur."
+          }
+        },
+        {
+          "id": "ja-p4-006-q2",
+          "prompt": "「三つでは足りなくなります」は、何を表していますか。",
+          "options": [
+            "できたことは、思ったより多い。",
+            "リストの紙が小さい。",
+            "時間が足りない。",
+            "やることが増えすぎた。"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Once you start, more than three come to mind.",
+            "ms": "Apabila mula menulis, lebih daripada tiga yang terlintas."
+          }
+        },
+        {
+          "id": "ja-p4-006-q3",
+          "prompt": "この方法で、何が変わりましたか。",
+          "options": [
+            "仕事の量",
+            "起きる時間",
+            "友達の数",
+            "寝る前の気持ち"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The tasks are the same. The mood at the end of the day is not.",
+            "ms": "Jumlah kerja sama sahaja. Yang berubah ialah perasaan pada penghujung hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-007",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A team leader speaks at a morning meeting",
+        "ms": "Ketua pasukan bercakap pada mesyuarat pagi"
+      },
+      "script": [
+        {
+          "text": "おはようございます。昨日のシステムの件、遅くまで対応してくださった皆さん、本当にありがとうございました。お客様へのご説明は、今朝、私が済ませました。原因はまだ調査中ですが、一つだけ先に言っておきます。だれが押したボタンか、という話は、しません。一人が間違えただけで止まる仕組みのほうが、問題だからです。今日の午後、どうすれば同じことが起きないか、皆で考える時間を取ります。それまでは、いつも通りの仕事をお願いします。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-007-q1",
+          "prompt": "この人は、問題の原因をどう考えていますか。",
+          "options": [
+            "対応が遅かったことにある。",
+            "人ではなく、仕組みにある。",
+            "お客様の使い方が悪かったことにある。",
+            "ボタンを押した人にある。"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "A system that stops because one person slips is the real problem.",
+            "ms": "Sistem yang terhenti kerana seorang tersilap, itulah masalah sebenar."
+          }
+        },
+        {
+          "id": "ja-p4-007-q2",
+          "prompt": "お客様への説明は、どうなっていますか。",
+          "options": [
+            "午後にする。",
+            "しないことにした。",
+            "もう終わった。",
+            "別の人が明日する。"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "今朝、私が済ませました: already done this morning.",
+            "ms": "今朝、私が済ませました: sudah selesai pagi ini."
+          }
+        },
+        {
+          "id": "ja-p4-007-q3",
+          "prompt": "今日の午後、何をしますか。",
+          "options": [
+            "システムを止める。",
+            "ボタンを押した人を探す。",
+            "もう一度起きない方法を話し合う。",
+            "お客様の会社へ行って、説明する。"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "They set aside time to think together about how to prevent it.",
+            "ms": "Mereka memperuntukkan masa untuk berfikir bersama cara mencegahnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-008",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speech at a wedding",
+        "ms": "Ucapan di majlis perkahwinan"
+      },
+      "script": [
+        {
+          "text": "ただ今ご紹介にあずかりました、新郎の上司の黒田です。伊藤君は、入社以来、一度も会議に遅れたことがありません。その彼が、去年の春、三十分遅れて来ました。聞くと、駅で道に迷っている人を案内していたというのです。後日わかったのですが、その「迷っていた人」が、本日の新婦です。伊藤君、あの日の遅刻は、取り消しておきました。末永く、お幸せに。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-008-q1",
+          "prompt": "伊藤さんは、なぜ会議に遅れましたか。",
+          "options": [
+            "今の妻になる人を助けていたから",
+            "電車が止まったから",
+            "会議の場所を間違えたから",
+            "寝坊したから"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The lost stranger he helped became his bride.",
+            "ms": "Orang sesat yang dibantunya itu menjadi isterinya."
+          }
+        },
+        {
+          "id": "ja-p4-008-q2",
+          "prompt": "話している人は、だれですか。",
+          "options": [
+            "伊藤さんの父親",
+            "新婦の友達",
+            "駅の人",
+            "伊藤さんの会社の上司"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "新郎の上司: the groom's boss.",
+            "ms": "新郎の上司: bos pengantin lelaki."
+          }
+        },
+        {
+          "id": "ja-p4-008-q3",
+          "prompt": "「遅刻は取り消しておきました」から、どんな気持ちがわかりますか。",
+          "options": [
+            "忘れてしまった。",
+            "喜んで許している。",
+            "もっと早く知りたかったと思っている。",
+            "まだ怒っている。"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "A joke full of goodwill: that late arrival no longer counts.",
+            "ms": "Gurauan yang penuh restu: kelewatan itu tidak lagi dikira."
+          }
+        }
+      ]
+    }
+  ]
+}

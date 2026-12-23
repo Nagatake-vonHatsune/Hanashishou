@@ -1,0 +1,1090 @@
+{
+  "sets": [
+    {
+      "id": "ms-p7-001",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "Notis Perpustakaan Awam Subang",
+          "body": "Mulai 1 Mac, perpustakaan akan dibuka hingga pukul sembilan malam pada hari Isnin hingga Khamis. Pada hari Jumaat dan hujung minggu, waktu tutup kekal pukul lima petang.\n\nSetiap ahli kini boleh meminjam sehingga enam buah buku selama tiga minggu. Denda bagi buku yang lewat dipulangkan ialah 20 sen sehari untuk setiap buku."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-001-q1",
+          "prompt": "Pukul berapakah perpustakaan ditutup pada hari Sabtu?",
+          "options": [
+            "Pukul enam petang",
+            "Pukul tiga petang",
+            "Pukul lima petang",
+            "Pukul sembilan malam"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "The later closing time is for Monday to Thursday only. At the weekend it stays at 5 pm.",
+            "ja": "遅くまで開くのは月～木だけで、週末の閉館は 5 時のままです。"
+          }
+        },
+        {
+          "id": "ms-p7-001-q2",
+          "prompt": "Yang manakah TIDAK benar tentang perpustakaan ini?",
+          "options": [
+            "Buku boleh dipinjam selama enam minggu.",
+            "Ada denda untuk buku yang lewat.",
+            "Waktu buka lebih panjang mulai Mac.",
+            "Seorang ahli boleh meminjam enam buah buku."
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "Six is the number of books. They may be kept for three weeks.",
+            "ja": "6 は冊数です。借りられる期間は 3 週間です。"
+          }
+        },
+        {
+          "id": "ms-p7-001-q3",
+          "prompt": "Apakah isi utama notis ini?",
+          "options": [
+            "Pembukaan cawangan baharu di kawasan Subang Jaya",
+            "Perubahan waktu buka dan peraturan pinjaman",
+            "Jualan buku terpakai",
+            "Kekurangan kakitangan perpustakaan"
+          ],
+          "answer": 1,
+          "skill": "main-idea",
+          "why": {
+            "en": "The first paragraph is about opening hours, the second about borrowing.",
+            "ja": "第 1 段落は開館時間、第 2 段落は貸し出しの決まりについてです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-002",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "Daripada: Aina",
+            "Kepada: Tomoko",
+            "Perkara: Sabtu ini"
+          ],
+          "body": "Hai Tomoko,\n\nMaaf, saya tak jadi pergi ke pasar malam pada hari Sabtu. Adik saya baru keluar hospital dan saya perlu menjaganya. Apa kata kita pergi minggu depan?\n\nKalau awak masih mahu pergi Sabtu ini, Farah ada masa. Saya dah beri nombor telefon awak kepadanya. Harap awak tak kisah.\n\nAina"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-002-q1",
+          "prompt": "Mengapakah Aina menulis e-mel ini?",
+          "options": [
+            "Untuk meminta nombor telefon Farah",
+            "Untuk mengucapkan terima kasih",
+            "Untuk menjemput Tomoko ke hospital",
+            "Untuk menukar rancangan"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "She cannot go on Saturday and suggests next week instead.",
+            "ja": "土曜に行けなくなり、来週にしようと提案しています。"
+          }
+        },
+        {
+          "id": "ms-p7-002-q2",
+          "prompt": "Apakah yang telah Aina lakukan?",
+          "options": [
+            "Memberi nombor Tomoko kepada Farah",
+            "Pergi ke pasar malam seorang diri",
+            "Membeli barang untuk adiknya di pasar",
+            "Menelefon pihak hospital"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "«Saya dah beri nombor telefon awak kepadanya»: Farah has Tomoko's number.",
+            "ja": "「あなたの電話番号を彼女に渡した」とあります。"
+          }
+        },
+        {
+          "id": "ms-p7-002-q3",
+          "prompt": "“Harap awak tak kisah” paling hampir maksudnya dengan…",
+          "options": [
+            "Harap awak tidak akan lupa",
+            "Harap awak tidak lewat",
+            "Harap awak tidak sakit",
+            "Harap awak tidak keberatan"
+          ],
+          "answer": 3,
+          "skill": "synonym",
+          "why": {
+            "en": "Tak kisah is «not mind». She shared the number without asking first, so she hopes that is all right.",
+            "ja": "tak kisah は「気にしない」です。先に聞かずに番号を渡したので「構わないといいけど」と言っています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-003",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "ad",
+          "title": "Bilik untuk disewa, Petaling Jaya",
+          "body": "Bilik tengah di sebuah kondominium yang tenang, lima minit berjalan kaki ke stesen LRT Taman Bahagia. Sesuai untuk pekerja atau pelajar wanita.\n\nSewa RM750 sebulan, termasuk air dan Internet. Bil elektrik dibahagi sama rata antara penyewa. Dapur boleh digunakan, tetapi memasak lewat malam tidak digalakkan.\n\nDeposit dua bulan. Kosong mulai 15 Jun. Hubungi Puan Goh selepas pukul enam petang."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-003-q1",
+          "prompt": "Apakah yang TIDAK termasuk dalam sewa bulanan?",
+          "options": [
+            "Air",
+            "Penggunaan dapur",
+            "Elektrik",
+            "Internet"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "Water and Internet are in the rent. The electricity bill is shared between the tenants.",
+            "ja": "家賃に含まれるのは水道とネットで、電気代は入居者で割ります。"
+          }
+        },
+        {
+          "id": "ms-p7-003-q2",
+          "prompt": "Siapakah yang paling sesuai menyewa bilik ini?",
+          "options": [
+            "Seorang tukang masak yang bekerja di rumah pada waktu malam",
+            "Seorang jururawat wanita yang menggunakan LRT",
+            "Sepasang suami isteri dengan dua orang anak kecil",
+            "Seorang pelajar lelaki dari luar negara"
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "It is one room for a woman who works or studies, near the LRT. Late-night cooking is discouraged.",
+            "ja": "女性の会社員か学生向けの一部屋で、LRT の駅に近く、深夜の料理は控えてほしいとあります。"
+          }
+        },
+        {
+          "id": "ms-p7-003-q3",
+          "prompt": "Perkataan “digalakkan” dalam iklan ini paling hampir maksudnya dengan…",
+          "options": [
+            "dilarang",
+            "diajar",
+            "disarankan",
+            "dibayar"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "Digalakkan is encouraged. «Tidak digalakkan» is a soft way to ask people not to, not a ban (dilarang).",
+            "ja": "digalakkan は「勧められる」です。tidak digalakkan は「ご遠慮ください」に近く、禁止（dilarang）より柔らかい言い方です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-004",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Kucing di pejabat? Mengapa tidak",
+          "body": "Sebuah syarikat reka bentuk di Georgetown membenarkan pekerjanya membawa kucing ke pejabat setiap hari Jumaat. Idea itu bermula apabila seorang pekerja terpaksa membawa anak kucing yang sakit ke tempat kerja.\n\n“Pada mulanya saya risau,” kata pengurusnya, Encik Danish. “Tetapi hari itu semua orang bercakap antara satu sama lain, termasuk mereka yang biasanya senyap.” Kini, pekerja yang alah kepada bulu kucing boleh bekerja dari rumah pada hari tersebut.\n\nEncik Danish mengakui bahawa kerja menjadi sedikit perlahan pada hari Jumaat. Namun, menurutnya, jumlah pekerja yang berhenti kerja telah berkurangan separuh."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-004-q1",
+          "prompt": "Apakah tajuk lain yang paling sesuai untuk rencana ini?",
+          "options": [
+            "Cara menjaga anak kucing yang sakit",
+            "Mengapa pekerja muda berhenti kerja",
+            "Pejabat paling sibuk di Georgetown",
+            "Hari Jumaat yang merapatkan pekerja"
+          ],
+          "answer": 3,
+          "skill": "main-idea",
+          "why": {
+            "en": "The story is about how one cat day a week made people talk to each other and stay in the company.",
+            "ja": "週 1 回の猫の日が、社員同士の会話を増やし、退職も減らしたという話です。"
+          }
+        },
+        {
+          "id": "ms-p7-004-q2",
+          "prompt": "Apakah yang boleh dilakukan oleh pekerja yang alah?",
+          "options": [
+            "Bekerja dari rumah pada hari Jumaat",
+            "Datang pada hari Sabtu",
+            "Bertukar ke bahagian lain syarikat itu",
+            "Mengambil cuti sakit"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "«Pekerja yang alah kepada bulu kucing boleh bekerja dari rumah pada hari tersebut.»",
+            "ja": "猫の毛にアレルギーのある人は、その日は在宅勤務ができます。"
+          }
+        },
+        {
+          "id": "ms-p7-004-q3",
+          "prompt": "Apakah pendapat Encik Danish tentang hari Jumaat itu?",
+          "options": [
+            "Ia menyebabkan semua kerja siap dengan lebih cepat.",
+            "Kebaikannya lebih besar daripada kerugiannya.",
+            "Ia perlu dihentikan segera.",
+            "Ia hanya sesuai untuk syarikat besar."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "He admits work is a little slower, «namun» half as many people leave. That word shows which side he is on.",
+            "ja": "仕事は少し遅くなると認めつつ、namun のあとで退職者の半減を挙げており、利点のほうが大きいと考えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-005",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "Program Kitar Semula Taman Seri Bayu",
+          "body": "Lori kitar semula akan datang setiap Rabu pertama dan ketiga, antara pukul lapan hingga sebelas pagi. Letakkan barang di hadapan rumah sebelum pukul lapan.\n\nBarang yang diterima: kertas, botol plastik yang telah dicuci, tin dan kaca. Kaca pecah hendaklah dibalut dengan surat khabar.\n\nBateri, lampu dan barang elektrik tidak diterima. Sila hantar sendiri ke pusat kitar semula di Jalan 5."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-005-q1",
+          "prompt": "Apakah yang perlu dibuat dengan botol plastik?",
+          "options": [
+            "Dibalut dengan surat khabar",
+            "Dibasuh dahulu",
+            "Dipotong kecil",
+            "Dihantar ke Jalan 5"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "«Botol plastik yang telah dicuci»: washed bottles. The newspaper is for broken glass.",
+            "ja": "プラスチックのボトルは「洗ったもの」とあります。新聞紙で包むのは割れたガラスです。"
+          }
+        },
+        {
+          "id": "ms-p7-005-q2",
+          "prompt": "Yang manakah TIDAK akan diambil oleh lori itu?",
+          "options": [
+            "Kipas angin lama",
+            "Kotak kertas",
+            "Botol kaca",
+            "Tin minuman"
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "A fan is an electrical item, so you take it to Jalan 5 yourself.",
+            "ja": "扇風機は電気製品なので、自分で Jalan 5 のセンターへ持って行きます。"
+          }
+        },
+        {
+          "id": "ms-p7-005-q3",
+          "prompt": "Apakah isi utama notis ini?",
+          "options": [
+            "Pembukaan pusat kitar semula baharu di Jalan 5",
+            "Cara membaiki barang elektrik",
+            "Bila dan bagaimana barang kitar semula dikutip",
+            "Denda bagi penduduk yang tidak mengitar semula"
+          ],
+          "answer": 2,
+          "skill": "main-idea",
+          "why": {
+            "en": "The notice gives the days, the times and what the lorry takes.",
+            "ja": "回収の日時と、出せる物・出せない物を知らせています。"
+          }
+        },
+        {
+          "id": "ms-p7-005-q4",
+          "prompt": "Hari ini Rabu kedua bulan ini. Bilakah lori itu akan datang lagi?",
+          "options": [
+            "Dua minggu lagi",
+            "Bulan depan",
+            "Esok",
+            "Minggu depan"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "It comes on the first and third Wednesdays, so the next one is in a week.",
+            "ja": "第 1・第 3 水曜に来るので、第 2 水曜の次は 1 週間後です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-006",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "chat",
+          "title": "Kumpulan: Majlis perpisahan Encik Wong",
+          "body": "Siti (10.02): Encik Wong bersara Jumaat ini. Kita nak beri hadiah apa?\n\nKumar (10.04): Dia suka memancing. Apa kata joran baharu?\n\nSiti (10.05): Mahal sikit tu. Bajet kita RM300 saja.\n\nHaruka (10.07): Saya kenal kedai di Shah Alam. Kalau sebut nama saya, dapat diskaun.\n\nKumar (10.08): Ha, itu dia! Berapa agaknya?\n\nHaruka (10.11): Baru tanya. RM280, siap balut sekali.\n\nSiti (10.12): Cun! Haruka, boleh tolong ambil?\n\nHaruka (10.13): Boleh. Khamis lepas kerja saya singgah."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-006-q1",
+          "prompt": "Apakah yang dibincangkan oleh mereka?",
+          "options": [
+            "Bajet jabatan tahun depan",
+            "Pembukaan kedai baharu",
+            "Perjalanan memancing hujung minggu",
+            "Hadiah untuk rakan sekerja"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "Encik Wong is retiring, and they are choosing his present.",
+            "ja": "退職する Wong さんへの贈り物を相談しています。"
+          }
+        },
+        {
+          "id": "ms-p7-006-q2",
+          "prompt": "Apakah maksud Kumar apabila dia menulis “Ha, itu dia!”?",
+          "options": [
+            "Dia tidak percaya kata-kata Haruka.",
+            "Dia bersetuju dengan idea Haruka.",
+            "Dia sudah menjumpai kedai itu.",
+            "Dia nampak Encik Wong datang."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "Said right after Haruka's offer of a discount, it means «that's it, problem solved».",
+            "ja": "割引の話を聞いた直後なので、「それだ！」という賛成の気持ちです。"
+          }
+        },
+        {
+          "id": "ms-p7-006-q3",
+          "prompt": "Bilakah Haruka akan mengambil hadiah itu?",
+          "options": [
+            "Hari Khamis selepas waktu kerja",
+            "Hari ini pukul 10.13",
+            "Hujung minggu ini, bersama Kumar",
+            "Hari Jumaat pagi"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "«Khamis lepas kerja saya singgah.» Here «lepas kerja» is after work, not «last».",
+            "ja": "lepas kerja は「仕事のあと」です。「先週の木曜」ではありません。"
+          }
+        },
+        {
+          "id": "ms-p7-006-q4",
+          "prompt": "“Siap balut sekali” bermaksud…",
+          "options": [
+            "barang itu sudah habis dijual di kedai",
+            "balutannya hanya boleh dibuat sekali",
+            "harga itu termasuk balutan hadiah",
+            "hadiah itu perlu dibalut sendiri"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "In speech, «sekali» at the end means «included, along with it».",
+            "ja": "話し言葉で文末の sekali は「それも一緒に」です。包装込みの値段です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-007",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "Daripada: Encik Zul, Klinik Pergigian Ceria",
+            "Kepada: Cik Yamada",
+            "Tarikh: 6 Jun",
+            "Perkara: Temu janji anda"
+          ],
+          "body": "Cik Yamada,\n\nTemu janji cik pada hari Rabu, 14 Jun, pukul 10 pagi terpaksa ditukar kerana Dr. Tan perlu menghadiri kursus. Kami boleh menawarkan masa berikut:\n\nKhamis, 15 Jun, 5.30 petang\n\nSabtu, 17 Jun, 9.00 pagi\n\nIsnin, 19 Jun, 10.00 pagi\n\nSila balas sebelum hari Jumaat. Jika tiada jawapan, kami akan menyimpan masa pada hari Sabtu untuk cik."
+        },
+        {
+          "kind": "email",
+          "head": [
+            "Daripada: Yamada Yui",
+            "Kepada: Klinik Pergigian Ceria",
+            "Tarikh: 7 Jun"
+          ],
+          "body": "Encik Zul,\n\nTerima kasih atas makluman. Saya bekerja hingga pukul enam pada hari biasa, dan pada hari Isnin 19 Jun saya perlu berada di Melaka. Jadi pilihannya senang saja.\n\nSatu lagi, boleh saya dapatkan resit untuk rawatan bulan lepas? Pihak insurans memintanya.\n\nYamada Yui"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-007-q1",
+          "prompt": "Bilakah Cik Yamada paling mungkin berjumpa doktor gigi?",
+          "options": [
+            "Rabu, 14 Jun",
+            "Sabtu, 17 Jun",
+            "Isnin, 19 Jun",
+            "Khamis, 15 Jun"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "She works until six on weekdays (so not Thursday at 5.30) and is in Melaka on Monday. Only Saturday is left.",
+            "ja": "平日は 6 時まで仕事で木曜 5 時半は無理、月曜はマラッカにいるので、残るのは土曜だけです。"
+          }
+        },
+        {
+          "id": "ms-p7-007-q2",
+          "prompt": "Apakah yang akan berlaku jika e-mel Cik Yamada tidak sampai?",
+          "options": [
+            "Temu janjinya tetap pada hari Sabtu.",
+            "Dia perlu membayar denda.",
+            "Temu janjinya dibatalkan.",
+            "Dr. Tan akan menelefonnya sendiri."
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Without an answer the clinic keeps Saturday for her, and that is also the slot she wants.",
+            "ja": "返事がなければ土曜の枠を確保するとあり、彼女の希望と同じ日になります。"
+          }
+        },
+        {
+          "id": "ms-p7-007-q3",
+          "prompt": "Apakah yang diminta oleh Cik Yamada?",
+          "options": [
+            "Kad insurans baharu",
+            "Potongan harga",
+            "Doktor yang lain",
+            "Resit rawatan yang lepas"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "«Boleh saya dapatkan resit untuk rawatan bulan lepas?»",
+            "ja": "先月の治療の領収書を頼んでいます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-008",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "review",
+          "title": "Ulasan: Restoran Kampung Kita (3 bintang)",
+          "body": "Kami datang berempat pada malam Ahad. Ayam masak merahnya memang sedap, dan bahagiannya besar. Harga pula berpatutan untuk kawasan ini.\n\nYang mengecewakan ialah layanan. Kami menunggu hampir sejam, dan satu hidangan langsung tidak sampai. Apabila ditanya, pelayan hanya mengangkat bahu. Mujurlah pengurusnya datang meminta maaf dan tidak mengenakan bayaran untuk minuman kami.\n\nSaya akan datang lagi, tetapi mungkin pada waktu tengah hari ketika tidak sesak."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-008-q1",
+          "prompt": "Apakah pendapat penulis secara keseluruhan?",
+          "options": [
+            "Makanannya hambar, tetapi pelayannya sangat ramah dan cepat.",
+            "Semuanya memuaskan.",
+            "Makanannya bagus, tetapi layanannya perlu diperbaiki.",
+            "Harganya terlalu mahal."
+          ],
+          "answer": 2,
+          "skill": "main-idea",
+          "why": {
+            "en": "Good food and fair prices, but an hour's wait and a missing dish. The reviewer will come back at lunchtime.",
+            "ja": "料理と値段はよいが、サービスに不満があるという評価です。また来るとも書いています。"
+          }
+        },
+        {
+          "id": "ms-p7-008-q2",
+          "prompt": "Apakah yang diberikan percuma?",
+          "options": [
+            "Minuman",
+            "Ayam masak merah",
+            "Pencuci mulut",
+            "Hidangan yang tidak sampai"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "The manager did not charge for the drinks.",
+            "ja": "店長が飲み物の代金を取りませんでした。"
+          }
+        },
+        {
+          "id": "ms-p7-008-q3",
+          "prompt": "Perkataan “berpatutan” paling hampir maksudnya dengan…",
+          "options": [
+            "melampau",
+            "tersembunyi",
+            "berbaloi",
+            "berubah-ubah"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "Harga berpatutan is a fair, reasonable price; berbaloi is worth it. «Melampau» is excessive.",
+            "ja": "berpatutan は「手ごろな」、berbaloi は「払う価値がある」です。melampau は「度を超えた」です。"
+          }
+        },
+        {
+          "id": "ms-p7-008-q4",
+          "prompt": "Yang manakah TIDAK disebut dalam ulasan ini?",
+          "options": [
+            "Sikap pelayan",
+            "Saiz hidangan",
+            "Masa menunggu",
+            "Tempat letak kereta"
+          ],
+          "answer": 3,
+          "skill": "not-true",
+          "why": {
+            "en": "Parking is never mentioned. The wait, the portions and the shrugging waiter all are.",
+            "ja": "駐車場の話は出てきません。待ち時間、量、店員の態度は書かれています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-009",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "letter",
+          "head": [
+            "Daripada: Yayasan Ilmu Bestari",
+            "Kepada: Encik Hafiz bin Rosli",
+            "Perkara: Permohonan biasiswa"
+          ],
+          "body": "Encik Hafiz,\n\nKami telah meneliti permohonan encik dengan sepenuh perhatian. Dukacita dimaklumkan bahawa encik tidak tersenarai sebagai penerima biasiswa pada tahun ini. Bilangan permohonan yang diterima jauh melebihi jangkaan, dan keutamaan diberikan kepada calon dalam bidang perubatan.\n\nWalau bagaimanapun, panel tertarik dengan cadangan penyelidikan encik. Kami menggalakkan encik memohon semula pada bulan Mac, apabila tabung khas untuk bidang teknologi hijau dibuka. Encik tidak perlu mengemukakan semula sijil akademik."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-009-q1",
+          "prompt": "Apakah tujuan utama surat ini?",
+          "options": [
+            "Mengumumkan pembukaan kolej baharu",
+            "Memaklumkan keputusan permohonan",
+            "Meminta sijil tambahan",
+            "Menawarkan pekerjaan"
+          ],
+          "answer": 1,
+          "skill": "purpose",
+          "why": {
+            "en": "«Dukacita dimaklumkan» always brings bad news politely. Here it is that he did not get the scholarship.",
+            "ja": "dukacita dimaklumkan は「残念ながらお知らせします」という決まり文句で、不採用の通知です。"
+          }
+        },
+        {
+          "id": "ms-p7-009-q2",
+          "prompt": "Apakah bidang cadangan Encik Hafiz?",
+          "options": [
+            "Kesusasteraan",
+            "Teknologi hijau",
+            "Perubatan",
+            "Perakaunan"
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "The panel liked his proposal and tells him to apply again when the green technology fund opens.",
+            "ja": "提案に関心を示し、グリーン技術の基金が始まったら再応募するよう勧めています。"
+          }
+        },
+        {
+          "id": "ms-p7-009-q3",
+          "prompt": "Apakah yang tidak perlu dihantar lagi?",
+          "options": [
+            "Surat sokongan",
+            "Cadangan penyelidikan",
+            "Sijil akademik",
+            "Borang permohonan"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "«Tidak perlu mengemukakan semula sijil akademik.»",
+            "ja": "成績証明書は再提出しなくてよいとあります。"
+          }
+        },
+        {
+          "id": "ms-p7-009-q4",
+          "prompt": "“Meneliti” dalam surat ini paling hampir maksudnya dengan…",
+          "options": [
+            "memeriksa dengan cermat",
+            "membaca sepintas lalu",
+            "menolak dengan sopan",
+            "menyimpan dengan selamat"
+          ],
+          "answer": 0,
+          "skill": "synonym",
+          "why": {
+            "en": "Meneliti is to study something closely. «Sepintas lalu» is the opposite: at a glance.",
+            "ja": "meneliti は「詳しく調べる」です。sepintas lalu は「ざっと」で反対の意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-010",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Pasar tani dan plastik sekali guna",
+          "body": "Sejak kempen “Bawa Bekas Sendiri” dilancarkan di lima pasar tani di Selangor, penggunaan beg plastik telah turun sebanyak 35 peratus. Angka itu kelihatan memberangsangkan, tetapi penganjurnya belum mahu berpuas hati.\n\n“Pelanggan tetap memang membawa bekas,” kata Cik Ong Li Wen. “Yang sukar ialah mereka yang singgah tanpa merancang.” Sebahagian peniaga pula bimbang akan kehilangan pelanggan jika mereka enggan memberikan beg.\n\nBulan depan, pihak penganjur akan mencuba pendekatan lain: bekas boleh dipinjam dengan bayaran cagaran RM2 dan dipulangkan di mana-mana gerai. Jika berjaya, cara itu akan diperluas ke pasar malam."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-010-q1",
+          "prompt": "Apakah isi utama rencana ini?",
+          "options": [
+            "Pasar tani akan ditutup.",
+            "Beg plastik telah diharamkan di Selangor.",
+            "Peniaga di semua pasar tani menolak kempen itu.",
+            "Kempen itu berhasil, tetapi masih ada cabaran."
+          ],
+          "answer": 3,
+          "skill": "main-idea",
+          "why": {
+            "en": "Plastic is down 35 percent, but the organisers are not satisfied and will try something else.",
+            "ja": "35% 減ったものの主催者は満足せず、次の方法を試すという内容です。"
+          }
+        },
+        {
+          "id": "ms-p7-010-q2",
+          "prompt": "Mengapakah sistem pinjam bekas diperkenalkan?",
+          "options": [
+            "Untuk menggantikan pasar malam",
+            "Untuk menambah keuntungan peniaga di pasar malam",
+            "Untuk mengurangkan bilangan gerai",
+            "Untuk membantu pelanggan yang datang tanpa bekas"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "The hard group is people who stop by without planning. They have no container with them, so they can borrow one.",
+            "ja": "難しいのは「予定なしに立ち寄る人」です。容器を持っていない人が借りられるようにします。"
+          }
+        },
+        {
+          "id": "ms-p7-010-q3",
+          "prompt": "Apakah yang perlu dibayar oleh peminjam bekas?",
+          "options": [
+            "Cagaran RM2",
+            "Yuran bulanan",
+            "Harga penuh bekas",
+            "Denda RM35"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "«Bayaran cagaran RM2» is a deposit, so the money comes back.",
+            "ja": "RM2 の cagaran（保証金）なので、返却すれば戻ります。"
+          }
+        },
+        {
+          "id": "ms-p7-010-q4",
+          "prompt": "“Memberangsangkan” dalam perenggan pertama bermaksud…",
+          "options": [
+            "membosankan",
+            "mengelirukan",
+            "menggalakkan",
+            "menakutkan"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "A figure that is memberangsangkan is encouraging. «Mengelirukan» is confusing.",
+            "ja": "memberangsangkan は「励みになる」です。mengelirukan は「紛らわしい」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-011",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "web",
+          "title": "Kursus Bahasa Melayu untuk Profesional, Pusat Bahasa Lembah",
+          "body": "Tahap 1 (asas): Selasa dan Khamis, 7.00 hingga 9.00 malam, RM600\n\nTahap 2 (pertengahan): Sabtu, 9.00 pagi hingga 1.00 tengah hari, RM720\n\nTahap 3 (lanjutan): Rabu, 7.00 hingga 9.30 malam, RM800\n\nSemua kursus berlangsung selama sepuluh minggu. Pelajar yang pernah belajar perlu mengambil ujian penempatan. Diskaun 10 peratus untuk pendaftaran sebelum 1 Ogos."
+        },
+        {
+          "kind": "email",
+          "head": [
+            "Daripada: Nakamura Sho",
+            "Kepada: Pusat Bahasa Lembah",
+            "Tarikh: 28 Julai"
+          ],
+          "body": "Tuan/Puan,\n\nSaya telah mengambil ujian penempatan minggu lepas dan diberitahu bahawa saya sesuai untuk tahap pertengahan. Namun, pada hujung minggu saya melatih pasukan bola sepak kanak-kanak.\n\nAdakah terdapat kelas pertengahan pada waktu malam? Jika tidak ada, saya sanggup menunggu hingga sesi akan datang. Saya tidak mahu masuk ke kelas asas semata-mata kerana jadualnya sesuai.\n\nYang benar,\n\nNakamura Sho"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-011-q1",
+          "prompt": "Apakah masalah Encik Nakamura?",
+          "options": [
+            "Dia belum mengambil ujian penempatan yang diwajibkan oleh pusat itu.",
+            "Kelas yang sesuai dengan tahapnya diadakan pada hari Sabtu.",
+            "Yuran kursus terlalu mahal.",
+            "Kelas asas sudah penuh."
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "He is at the intermediate level, and the website shows that this class is on Saturdays, when he coaches football.",
+            "ja": "彼のレベルは中級で、サイトによると中級は土曜だけです。その時間は子どものサッカーを教えています。"
+          }
+        },
+        {
+          "id": "ms-p7-011-q2",
+          "prompt": "Jika dia mendaftar hari ini untuk tahapnya, berapakah yuran yang perlu dibayar?",
+          "options": [
+            "RM648",
+            "RM720",
+            "RM540",
+            "RM800"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "28 July is before 1 August, so he gets 10 percent off RM720.",
+            "ja": "7 月 28 日は 8 月 1 日より前なので、RM720 の 10% 引きです。"
+          }
+        },
+        {
+          "id": "ms-p7-011-q3",
+          "prompt": "Bagaimanakah sikap Encik Nakamura terhadap pembelajaran?",
+          "options": [
+            "Dia lebih suka belajar seorang diri di rumah pada waktu malam.",
+            "Dia belajar kerana dipaksa oleh majikannya.",
+            "Dia mementingkan tahap yang betul walaupun perlu menunggu.",
+            "Dia mahu lulus secepat mungkin."
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "He would rather wait for the next session than join the basic class just because the time suits him.",
+            "ja": "時間が合うだけで初級に入るより、次の期を待つほうがいいと書いています。"
+          }
+        },
+        {
+          "id": "ms-p7-011-q4",
+          "prompt": "Yang manakah TIDAK benar tentang kursus ini?",
+          "options": [
+            "Semua kursus mengambil masa sepuluh minggu.",
+            "Ada kelas pada hujung minggu.",
+            "Pendaftaran awal lebih murah.",
+            "Setiap tahap mempunyai yuran yang sama."
+          ],
+          "answer": 3,
+          "skill": "not-true",
+          "why": {
+            "en": "The three levels cost RM600, RM720 and RM800.",
+            "ja": "受講料はレベルごとに RM600、RM720、RM800 と違います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-012",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "memo",
+          "head": [
+            "Kepada: Semua pasukan projek",
+            "Daripada: Puan Farhana, Ketua Operasi",
+            "Perkara: Mesyuarat yang lebih pendek"
+          ],
+          "body": "Bulan lepas, setiap daripada kita menghabiskan purata 14 jam dalam mesyuarat. Itu hampir dua hari bekerja penuh.\n\nMulai minggu depan, mesyuarat dihadkan kepada 30 minit dan mesti mempunyai agenda yang dihantar sehari lebih awal. Tanpa agenda, anda berhak untuk tidak hadir, dan tiada sesiapa akan mempersoalkannya.\n\nSaya sendiri akan mematuhi peraturan ini. Jika saya terlupa menghantar agenda, nikmatilah setengah jam percuma anda."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-012-q1",
+          "prompt": "Mengapakah memo ini ditulis?",
+          "options": [
+            "Untuk menegur seorang pekerja",
+            "Untuk memperkenalkan peraturan baharu tentang mesyuarat",
+            "Untuk mengumumkan cuti tambahan",
+            "Untuk menjemput semua pekerja ke mesyuarat tergempar"
+          ],
+          "answer": 1,
+          "skill": "purpose",
+          "why": {
+            "en": "It limits meetings to 30 minutes and asks for an agenda a day ahead.",
+            "ja": "会議を 30 分までにし、前日までに議題を送るという新しい決まりを知らせています。"
+          }
+        },
+        {
+          "id": "ms-p7-012-q2",
+          "prompt": "Apakah yang boleh difahami daripada ayat terakhir?",
+          "options": [
+            "Pekerja akan diberikan cuti selama setengah hari.",
+            "Mesyuarat Puan Farhana akan dibatalkan semuanya.",
+            "Peraturan itu terpakai kepada Puan Farhana juga.",
+            "Puan Farhana selalu lupa akan kerjanya."
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "She is joking, but the point is serious: if she sends no agenda, you may skip her meeting too.",
+            "ja": "冗談めかしていますが、「私が議題を送らなければ私の会議も欠席してよい」という意味です。"
+          }
+        },
+        {
+          "id": "ms-p7-012-q3",
+          "prompt": "Yang manakah TIDAK diminta oleh memo ini?",
+          "options": [
+            "Agenda sebelum mesyuarat",
+            "Laporan bertulis selepas mesyuarat",
+            "Penghantaran agenda sehari lebih awal",
+            "Had masa 30 minit"
+          ],
+          "answer": 1,
+          "skill": "not-true",
+          "why": {
+            "en": "A report after the meeting is never mentioned.",
+            "ja": "会議後の報告書については何も書かれていません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-013",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Jurang antara muda dan tua di meja makan",
+          "body": "Apabila keluarga Puan Salmah berkumpul, telefon bimbit dikumpulkan dalam sebuah bakul di tepi pintu. Peraturan itu bukan ciptaannya. Cucunya yang berumur dua belas tahun yang mencadangkannya selepas neneknya bertanya soalan yang sama tiga kali tanpa dijawab.\n\nPakar sosiologi, Dr. Liew Kah Seng, berkata kisah seperti ini semakin kerap didengarinya. “Kita selalu menyalahkan generasi muda. Hakikatnya, ibu bapa merekalah yang paling sukar melepaskan telefon, kerana kerja mengejar mereka hingga ke meja makan.”\n\nKajiannya yang melibatkan 300 keluarga menunjukkan bahawa makan bersama tanpa telefon sekurang-kurangnya tiga kali seminggu dikaitkan dengan perbualan yang lebih panjang. Namun, beliau mengingatkan bahawa kajian itu tidak membuktikan sebab dan akibat."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-013-q1",
+          "prompt": "Siapakah yang mencadangkan peraturan bakul itu?",
+          "options": [
+            "Seorang budak berumur dua belas tahun",
+            "Anak perempuan Puan Salmah",
+            "Dr. Liew",
+            "Puan Salmah"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "«Peraturan itu bukan ciptaannya»: it was her twelve-year-old grandchild's idea.",
+            "ja": "「彼女が考えた決まりではない」とあり、12 歳の孫の提案でした。"
+          }
+        },
+        {
+          "id": "ms-p7-013-q2",
+          "prompt": "Menurut Dr. Liew, siapakah yang paling terikat dengan telefon?",
+          "options": [
+            "Kanak-kanak sekolah rendah",
+            "Datuk dan nenek",
+            "Pelajar universiti",
+            "Ibu bapa yang bekerja"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "He says we blame the young, but the parents find it hardest to let go, because work follows them to the table.",
+            "ja": "若者が責められがちだが、実は仕事に追われる親が一番手放せないと述べています。"
+          }
+        },
+        {
+          "id": "ms-p7-013-q3",
+          "prompt": "Yang manakah TIDAK dinyatakan oleh Dr. Liew?",
+          "options": [
+            "Telefon menyebabkan perceraian.",
+            "Kajiannya melibatkan 300 keluarga.",
+            "Kajian itu tidak membuktikan sebab dan akibat.",
+            "Kerja mengganggu waktu makan ibu bapa."
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "Divorce is never mentioned, and he is careful not to claim that one thing causes another.",
+            "ja": "離婚の話は出てきません。因果関係は証明していないと慎重に述べています。"
+          }
+        },
+        {
+          "id": "ms-p7-013-q4",
+          "prompt": "Apakah mesej utama rencana ini?",
+          "options": [
+            "Keluarga moden jarang makan bersama.",
+            "Nenek perlu belajar menggunakan telefon.",
+            "Makan tanpa telefon dapat mendekatkan keluarga, dan orang dewasa pun perlu berubah.",
+            "Kanak-kanak tidak patut memiliki telefon."
+          ],
+          "answer": 2,
+          "skill": "main-idea",
+          "why": {
+            "en": "The basket rule, the remark about parents and the study all point the same way.",
+            "ja": "かごの決まり、親についての指摘、調査結果のすべてが同じことを示しています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-014",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "schedule",
+          "title": "Jadual bas ulang-alik, Taman Teknologi Cyberjaya",
+          "body": "Bas A (Stesen MRT ke Blok 1 hingga 4): setiap 10 minit, 7.00 pagi hingga 9.30 pagi\n\nBas B (Stesen MRT ke Blok 5 hingga 8): setiap 15 minit, 7.15 pagi hingga 9.30 pagi\n\nBas petang (semua blok ke stesen MRT): setiap 20 minit, 5.00 petang hingga 8.00 malam\n\nTiada perkhidmatan pada cuti umum. Tunjukkan pas pekerja kepada pemandu. Pelawat boleh menaiki bas dengan menunjukkan e-mel jemputan."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-014-q1",
+          "prompt": "Untuk siapakah jadual ini dibuat, terutamanya?",
+          "options": [
+            "Pemandu teksi",
+            "Pekerja di taman teknologi",
+            "Pelajar sekolah",
+            "Pelancong di Kuala Lumpur dan Cyberjaya"
+          ],
+          "answer": 1,
+          "skill": "purpose",
+          "why": {
+            "en": "The bus links the MRT station and the blocks, and you board with a staff pass.",
+            "ja": "MRT の駅と各棟を結び、社員証を見せて乗るバスです。"
+          }
+        },
+        {
+          "id": "ms-p7-014-q2",
+          "prompt": "Encik Kato bekerja di Blok 6. Bas manakah yang patut dinaikinya pada waktu pagi?",
+          "options": [
+            "Bas A",
+            "Mana-mana bas",
+            "Bas petang",
+            "Bas B"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "Block 6 is in the group Blok 5 hingga 8.",
+            "ja": "6 棟は「5～8 棟」に入るのでバス B です。"
+          }
+        },
+        {
+          "id": "ms-p7-014-q3",
+          "prompt": "Seorang pelawat datang tanpa pas. Apakah yang boleh ditunjukkannya?",
+          "options": [
+            "Pasport sahaja",
+            "E-mel jemputan",
+            "Tiket MRT",
+            "Resit teksi"
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "Visitors may ride with their invitation email.",
+            "ja": "訪問者は招待メールを見せれば乗れます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-015",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "letter",
+          "head": [
+            "Daripada: Puan Zaleha, Unit 12-3",
+            "Kepada: Pejabat pengurusan",
+            "Tarikh: 2 Mei"
+          ],
+          "body": "Tuan,\n\nSaya menulis untuk membuat aduan tentang bunyi bising dari unit 13-3. Sejak dua minggu lepas, kerja mengubah suai bermula seawal pukul tujuh pagi, termasuk pada hari Ahad.\n\nSaya faham jiran perlu membaiki rumahnya. Saya cuma berharap pihak tuan dapat mengingatkannya tentang waktu yang dibenarkan."
+        },
+        {
+          "kind": "notice",
+          "title": "Peraturan kerja ubah suai",
+          "body": "Kerja ubah suai hanya dibenarkan dari hari Isnin hingga Sabtu, pukul 9.00 pagi hingga 5.00 petang. Kerja pada hari Ahad dan cuti umum adalah dilarang sama sekali.\n\nPemilik yang melanggar peraturan akan diberikan satu amaran bertulis. Kesalahan kedua dikenakan denda RM200."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-015-q1",
+          "prompt": "Berapakah peraturan yang telah dilanggar oleh unit 13-3?",
+          "options": [
+            "Dua: waktu mula dan hari Ahad",
+            "Tiada",
+            "Satu: waktu mula sahaja",
+            "Tiga: waktu, hari dan denda"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Work starts at seven instead of nine, and it goes on on Sundays too.",
+            "ja": "9 時からのところ 7 時に始め、禁止の日曜にも工事をしています。"
+          }
+        },
+        {
+          "id": "ms-p7-015-q2",
+          "prompt": "Jika ini kesalahan pertama, apakah yang akan diterima oleh pemilik unit 13-3?",
+          "options": [
+            "Denda RM200",
+            "Surat daripada Puan Zaleha",
+            "Amaran bertulis",
+            "Arahan untuk berpindah"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The fine is only for a second offence. The first brings one written warning.",
+            "ja": "罰金は 2 回目からで、1 回目は書面での警告です。"
+          }
+        },
+        {
+          "id": "ms-p7-015-q3",
+          "prompt": "Apakah yang diminta oleh Puan Zaleha?",
+          "options": [
+            "Supaya dia dibayar pampasan",
+            "Supaya kerja ubah suai itu dihentikan selama-lamanya",
+            "Supaya dia dapat bertukar unit",
+            "Supaya jirannya diingatkan tentang waktu kerja"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "She understands that he needs to repair the unit. She only wants him reminded of the permitted hours.",
+            "ja": "工事自体には理解を示し、許可された時間を伝えてほしいと頼んでいます。"
+          }
+        }
+      ]
+    }
+  ]
+}

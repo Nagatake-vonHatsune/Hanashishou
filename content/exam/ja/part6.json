@@ -1,0 +1,608 @@
+{
+  "sets": [
+    {
+      "id": "ja-p6-001",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "エレベーターの点検について",
+          "body": "二月十日（火）の午前九時から十二時まで、エレベーターの点検を{{1}}。この時間は、エレベーターを{{2}}ことができません。\n\n{{3}} お年寄りの方やお荷物の多い方は、一階の管理室に声を{{4}}ください。お手伝いいたします。\n\nご迷惑をおかけしますが、よろしくお願いします。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-001-q1",
+          "options": [
+            "行います",
+            "行かせます",
+            "行きます",
+            "行われます"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "The building office carries out the check, and 点検を is its object: 行います. 行われます would need 点検が.",
+            "ms": "Pihak pengurusan yang membuat pemeriksaan, dan 点検を ialah objeknya: 行います. 行われます memerlukan 点検が."
+          }
+        },
+        {
+          "id": "ja-p6-001-q2",
+          "options": [
+            "使った",
+            "使う",
+            "使い",
+            "使って"
+          ],
+          "answer": 1,
+          "skill": "verb-form",
+          "why": {
+            "en": "ことができる follows the dictionary form.",
+            "ms": "ことができる mengikut bentuk kamus."
+          }
+        },
+        {
+          "id": "ja-p6-001-q3",
+          "options": [
+            "管理室は火曜日が休みです。",
+            "十日は雨が降るでしょう。",
+            "その間は、階段をご利用ください。",
+            "エレベーターは去年新しくなりました。"
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "After «you cannot use the lift», people need the other way up. A closed office on Tuesday would contradict the next line.",
+            "ms": "Selepas «lif tidak boleh digunakan», orang perlu tahu cara lain untuk naik. Pejabat tutup pada hari Selasa pula bercanggah dengan ayat berikutnya."
+          }
+        },
+        {
+          "id": "ja-p6-001-q4",
+          "options": [
+            "出して",
+            "つけて",
+            "あげて",
+            "かけて"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "声をかける is to speak to someone to get their attention. 声を出す is only to make a sound.",
+            "ms": "声をかける bermaksud menegur seseorang. 声を出す hanya mengeluarkan suara."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-002",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "宛先：リンさん",
+            "差出人：木村",
+            "件名：土曜日のこと"
+          ],
+          "body": "リンさん\n\nこんにちは。土曜日の食事会ですが、レストランの予約が{{1}}。七時からです。\n\n場所は駅の北口から歩いて五分{{2}}です。わかりにくいので、六時五十分に北口で待っています。\n\n{{3}} 食べられない物が{{4}}、教えてください。お店に伝えておきます。\n\n木村"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-002-q1",
+          "options": [
+            "できました",
+            "なりました",
+            "ありました",
+            "しました"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "予約ができました says the booking has been made. After が, しました does not fit.",
+            "ms": "予約ができました bermaksud tempahan sudah dibuat. Selepas が, しました tidak sesuai."
+          }
+        },
+        {
+          "id": "ja-p6-002-q2",
+          "options": [
+            "まで",
+            "より",
+            "ごろ",
+            "ぐらい"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "A length of time takes ぐらい. ごろ is for a point in time: 七時ごろ.",
+            "ms": "Tempoh masa menggunakan ぐらい. ごろ untuk waktu tertentu: 七時ごろ."
+          }
+        },
+        {
+          "id": "ja-p6-002-q3",
+          "options": [
+            "駅の南口は工事中です。",
+            "私は魚があまり好きではありません。",
+            "一つお聞きしたいことがあります。",
+            "レストランは去年開店しました。"
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "It leads into his question about food you cannot eat.",
+            "ms": "Ayat ini membawa kepada soalannya tentang makanan yang tidak boleh dimakan."
+          }
+        },
+        {
+          "id": "ja-p6-002-q4",
+          "options": [
+            "あると",
+            "あったら",
+            "あるのに",
+            "あっても"
+          ],
+          "answer": 1,
+          "skill": "pattern",
+          "why": {
+            "en": "たら sets up a request: if there is anything, tell me. と cannot be followed by a request.",
+            "ms": "たら sesuai sebelum permintaan: jika ada, beritahu saya. と tidak boleh diikuti permintaan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-003",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "宛先：営業部の皆様",
+            "差出人：総務部 佐々木",
+            "件名：健康診断のお知らせ"
+          ],
+          "body": "お疲れ様です。総務部の佐々木です。\n\n今年の健康診断を、六月三日から五日{{1}}行います。希望の日時を、五月二十日までに下の表に{{2}}ください。\n\n当日は、朝ご飯を食べ{{3}}お越しください。水は飲んでもかまいません。\n\n{{4}} その場合は、早めに私までご連絡ください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-003-q1",
+          "options": [
+            "にとって",
+            "に対して",
+            "に関して",
+            "にかけて"
+          ],
+          "answer": 3,
+          "skill": "particle",
+          "why": {
+            "en": "から … にかけて covers a stretch of days.",
+            "ms": "から … にかけて merangkumi beberapa hari."
+          }
+        },
+        {
+          "id": "ja-p6-003-q2",
+          "options": [
+            "記憶して",
+            "入会して",
+            "記入して",
+            "発表して"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "To fill in a form is 記入する. 記憶する is to memorise.",
+            "ms": "Mengisi borang ialah 記入する. 記憶する ialah menghafal."
+          }
+        },
+        {
+          "id": "ja-p6-003-q3",
+          "options": [
+            "ずで",
+            "ずに",
+            "なくて",
+            "ない"
+          ],
+          "answer": 1,
+          "skill": "verb-form",
+          "why": {
+            "en": "ずに means without doing: come without eating breakfast.",
+            "ms": "ずに bermaksud «tanpa»: datang tanpa bersarapan."
+          }
+        },
+        {
+          "id": "ja-p6-003-q4",
+          "options": [
+            "都合が悪くなった方は、日にちを変えることができます。",
+            "健康診断は毎年人気があります。",
+            "朝ご飯は健康のためにとても大切です。",
+            "去年は七月に行いました。"
+          ],
+          "answer": 0,
+          "skill": "insert",
+          "why": {
+            "en": "その場合は (in that case) needs a case before it: someone whose plans change.",
+            "ms": "その場合は (dalam hal itu) memerlukan satu keadaan sebelumnya: orang yang tidak dapat hadir pada hari itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-004",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "「忘れ物」が多いのは、どんな日？",
+          "body": "ある鉄道会社の調べ{{1}}、電車の忘れ物が一番多いのは、雨がやんだ日の夕方だそうだ。朝、持って出た傘を、帰りに{{2}}しまうのである。\n\n{{3}} ところが、去年はワイヤレスのイヤホンが、傘に次いで二位になった。小さくて落としやすい{{4}}、落としても音がしないので気づかないのだという。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-004-q1",
+          "options": [
+            "について",
+            "によって",
+            "によると",
+            "にとって"
+          ],
+          "answer": 2,
+          "skill": "pattern",
+          "why": {
+            "en": "によると gives the source of information, and そうだ at the end confirms it.",
+            "ms": "によると memberi sumber maklumat, dan そうだ di hujung mengesahkannya."
+          }
+        },
+        {
+          "id": "ja-p6-004-q2",
+          "options": [
+            "置いて",
+            "置かれて",
+            "置き",
+            "置いた"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "置いてしまう is to leave it behind without meaning to.",
+            "ms": "置いてしまう bermaksud tertinggal tanpa sengaja."
+          }
+        },
+        {
+          "id": "ja-p6-004-q3",
+          "options": [
+            "雨の日は電車が遅れることが多い。",
+            "傘の次に多いのは、長い間、手袋や帽子だった。",
+            "傘は一本五百円ぐらいで買える。",
+            "駅員の仕事は朝早く始まる。"
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "ところが (but then) turns it round: for years it was gloves and hats, then earphones took second place.",
+            "ms": "ところが (tetapi) membalikkan keadaan: dahulu sarung tangan dan topi, kemudian fon telinga mengambil tempat kedua."
+          }
+        },
+        {
+          "id": "ja-p6-004-q4",
+          "options": [
+            "かわりに",
+            "くせに",
+            "おかげで",
+            "うえに"
+          ],
+          "answer": 3,
+          "skill": "pattern",
+          "why": {
+            "en": "うえに adds a second reason to the first.",
+            "ms": "うえに menambah sebab kedua kepada yang pertama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-005",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "letter",
+          "title": "引っ越しのごあいさつ",
+          "body": "暖かくなってまいりましたが、お元気でいらっしゃいますか。\n\nさて、私どもはこの{{1}}、下の住所に引っ越しました。駅からは少し遠くなりましたが、窓から海が{{2}}、静かなところです。\n\n{{3}} お近くにお越しの{{4}}は、ぜひお寄りください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-005-q1",
+          "options": [
+            "まま",
+            "ころ",
+            "とき",
+            "たび"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "このたび is the set phrase in formal news about yourself: on this occasion.",
+            "ms": "このたび ialah frasa tetap dalam surat rasmi: «baru-baru ini»."
+          }
+        },
+        {
+          "id": "ja-p6-005-q2",
+          "options": [
+            "見え",
+            "見て",
+            "見せ",
+            "見られ"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "海が見える means the sea can be seen, without trying. 見られる is to be able to go and see.",
+            "ms": "海が見える bermaksud laut kelihatan dengan sendirinya. 見られる bermaksud berpeluang melihat."
+          }
+        },
+        {
+          "id": "ja-p6-005-q3",
+          "options": [
+            "海で泳ぐのは危険ですから、おやめください。",
+            "まだ片づいておりませんが、少しずつ慣れてまいりました。",
+            "前の家は駅の隣にありました。",
+            "引っ越しの費用は思ったより高かったです。"
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "It goes from the new home to the invitation, in the same modest tone. Costs and warnings do not belong here.",
+            "ms": "Ayat ini menghubungkan rumah baharu dengan jemputan, dalam nada yang sama rendah diri. Kos dan amaran tidak sesuai di sini."
+          }
+        },
+        {
+          "id": "ja-p6-005-q4",
+          "options": [
+            "間",
+            "頃合い",
+            "際",
+            "程"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "お越しの際は is the formal «when you come».",
+            "ms": "お越しの際は ialah bentuk rasmi «apabila anda datang»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-006",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "宛先：株式会社青葉 田村様",
+            "差出人：マレー商事 林",
+            "件名：納期の件"
+          ],
+          "body": "田村様\n\nいつもお世話になっております。マレー商事の林でございます。\n\nご注文いただいた部品ですが、工場の設備に不具合が見つかり、納期が一週間ほど{{1}}見込みです。ご迷惑を{{2}}、誠に申し訳ございません。\n\n{{3}} 残りの分につきましては、二十五日までに必ずお届けいたします。\n\nご不明な点がございましたら、何なりと{{4}}。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-006-q1",
+          "options": [
+            "遅れる",
+            "遅れて",
+            "遅らせた",
+            "遅らせる"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "The delivery date slips by itself (納期が), so use 遅れる. 遅らせる would mean they chose to delay it.",
+            "ms": "Tarikh penghantaran itu lewat dengan sendirinya (納期が), jadi 遅れる. 遅らせる bermaksud sengaja dilewatkan."
+          }
+        },
+        {
+          "id": "ja-p6-006-q2",
+          "options": [
+            "かけさせ",
+            "かけられ",
+            "おかけになり",
+            "おかけし"
+          ],
+          "answer": 3,
+          "skill": "keigo",
+          "why": {
+            "en": "You cause the trouble, so lower your own act: おかけする.",
+            "ms": "Anda yang menyebabkan kesulitan, jadi rendahkan perbuatan sendiri: おかけする."
+          }
+        },
+        {
+          "id": "ja-p6-006-q3",
+          "options": [
+            "納期はお客様のご都合で変わりました。",
+            "まず、在庫がある二百個を明日発送いたします。",
+            "工場は一九八五年に建てられました。",
+            "今後のご注文はお受けできません。"
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "残りの分 (the rest) needs a first part before it: two hundred pieces go out tomorrow.",
+            "ms": "残りの分 (bakinya) memerlukan bahagian pertama sebelumnya: dua ratus unit dihantar esok."
+          }
+        },
+        {
+          "id": "ja-p6-006-q4",
+          "options": [
+            "申してください",
+            "お申しください",
+            "お申し付けください",
+            "申し上げてください"
+          ],
+          "answer": 2,
+          "skill": "keigo",
+          "why": {
+            "en": "お申し付けください invites the client to ask you for anything. 申す and 申し上げる are humble, so never for the client.",
+            "ms": "お申し付けください mempelawa pelanggan meminta apa-apa sahaja. 申す dan 申し上げる merendah diri, jadi bukan untuk pelanggan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-007",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "会議で黙っている人",
+          "body": "会議で発言しない人を見ると、「意見がないのだろう」と考え{{1}}。しかし、本当にそうだろうか。\n\nある会社が、会議の前に意見を紙に書いてもらう方法を試した。{{2}} これまで一度も発言したことのない社員の案が、三つも採用されたのである。\n\n話すのが得意な人の意見が、いつも一番いい意見だ{{3}}。黙っている人の中には、考えている{{4}}の人もいるのだ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-007-q1",
+          "options": [
+            "がちだ",
+            "きりだ",
+            "っこない",
+            "かねる"
+          ],
+          "answer": 0,
+          "skill": "pattern",
+          "why": {
+            "en": "がちだ is a tendency, usually not a good one: we easily assume.",
+            "ms": "がちだ ialah kecenderungan, biasanya kurang baik: kita mudah menganggap."
+          }
+        },
+        {
+          "id": "ja-p6-007-q2",
+          "options": [
+            "会議は三十分で終わった。",
+            "すると、意外な結果が出た。",
+            "紙の値段は年々上がっている。",
+            "そのため、会議はすべて中止になった。"
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "The next sentence is the surprise itself: three ideas from someone who had never spoken.",
+            "ms": "Ayat berikutnya ialah kejutan itu: tiga idea daripada orang yang tidak pernah bercakap."
+          }
+        },
+        {
+          "id": "ja-p6-007-q3",
+          "options": [
+            "に決まっている",
+            "に違いない",
+            "とは限らない",
+            "ということだ"
+          ],
+          "answer": 2,
+          "skill": "pattern",
+          "why": {
+            "en": "とは限らない means not necessarily. に決まっている would claim the opposite of the article.",
+            "ms": "とは限らない bermaksud «tidak semestinya». に決まっている menyatakan yang sebaliknya."
+          }
+        },
+        {
+          "id": "ja-p6-007-q4",
+          "options": [
+            "途端",
+            "一方",
+            "以上",
+            "最中"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "考えている最中 is right in the middle of thinking.",
+            "ms": "考えている最中 bermaksud sedang asyik berfikir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-008",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "図書館システム更新に伴うサービス停止について",
+          "body": "平素より当館をご利用いただき、ありがとうございます。\n\nシステムの更新{{1}}、三月一日から三日まで、貸し出しおよび予約の受け付けを停止いたします。なお、返却は{{2}}通り、入口のポストで受け付けております。\n\n{{3}} 期間中に返却日を迎える本は、自動的に一週間延長{{4}}。お手続きは必要ありません。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-008-q1",
+          "options": [
+            "に伴い",
+            "に反し",
+            "にわたり",
+            "に限り"
+          ],
+          "answer": 0,
+          "skill": "pattern",
+          "why": {
+            "en": "に伴い means along with, as a result of. に反し is contrary to.",
+            "ms": "に伴い bermaksud «berikutan». に反し bermaksud bertentangan dengan."
+          }
+        },
+        {
+          "id": "ja-p6-008-q2",
+          "options": [
+            "正常",
+            "通常",
+            "非常",
+            "日常"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "通常通り is as usual. 正常 is for things working properly.",
+            "ms": "通常通り bermaksud seperti biasa. 正常 untuk sesuatu yang berfungsi dengan baik."
+          }
+        },
+        {
+          "id": "ja-p6-008-q3",
+          "options": [
+            "三月は卒業の季節です。",
+            "図書館の歴史は百年以上になります。",
+            "閲覧室は、普段と同じ時間に開いております。",
+            "本を傷つけた場合は弁償していただきます。"
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "It stays with what you can and cannot do in those three days.",
+            "ms": "Ayat ini masih tentang apa yang boleh dan tidak boleh dibuat dalam tiga hari itu."
+          }
+        },
+        {
+          "id": "ja-p6-008-q4",
+          "options": [
+            "させます",
+            "しられます",
+            "なされます",
+            "されます"
+          ],
+          "answer": 3,
+          "skill": "verb-form",
+          "why": {
+            "en": "The books are extended automatically, with no doer named: されます.",
+            "ms": "Tempoh buku dilanjutkan secara automatik, tanpa menyebut pelakunya: されます."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -137,9 +137,7 @@ export function Home() {
             🔥 {t('warmup.title')} <span class="sub">{t('warmup.home.sub')}</span>
           </a>
           <a class="btn tile" href={href.classLesson()} data-testid="home-class">📋 {t('classlesson.title')} <span class="sub">{t('classlesson.home.sub')}</span></a>
-          {profile.settings.targetLang === 'en' && (
-            <a class="btn tile" href={href.exam()} data-testid="home-exam">📝 {t('exam.title')} <span class="sub">{t('exam.home.sub')}</span></a>
-          )}
+          <a class="btn tile" href={href.exam()} data-testid="home-exam">📝 {t('exam.title')} <span class="sub">{t(profile.settings.targetLang === 'en' ? 'exam.home.sub' : 'exam.home.sub.general')}</span></a>
           {profile.level.band !== 1 && primerTile}
           <a class="btn tile" href={href.games()} data-testid="home-games">🎮 {t('games.title')} <span class="sub">{t('games.home.sub')}</span></a>
           <a class="btn tile" href={href.vocab()} data-testid="home-vocab">

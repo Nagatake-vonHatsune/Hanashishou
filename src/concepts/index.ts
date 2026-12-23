@@ -10,7 +10,8 @@
 //   lesson item               slip:<learnt language>:<error type>     slip:en:preposition, slip:ms:affix
 //                             (the error type most of its wrong options share; "register" when its only misses are blunt)
 //   email gap                 email:<learnt language>:<part>          email:en:softener
-//   exam question             exam:<skill>                            exam:word-form, exam:inference
+//   exam question             exam:<skill> (English)                  exam:word-form, exam:inference
+//                             exam:<learnt language>:<skill>          exam:ms:affix, exam:ja:particle
 //   Level Check question      levelcheck:<learnt language>:<skill>:<level>
 //   scene minigame            scene-game:<learnt language>:<type>     scene-game:en:sentence_builder
 //   scene recall question     recall:<learnt language>:<pack>/<episode>/<label>  (one question each: see docs/variety.md)
@@ -53,8 +54,10 @@ export const emailGapId = (emailId: string, gapId: string) => `${emailId}/${gapI
 /** The part an email concept asks about ("softener" in email:en:softener). */
 export const emailPartOfConcept = (concept: string) => (concept.startsWith('email:') ? concept.split(':')[2] : undefined);
 
-/** An exam question (TOEIC-style reading): the skill it tests. */
-export const examConcept = (q: { skill: string; concept?: string }) => q.concept ?? `exam:${q.skill}`;
+/** An exam practice question: the skill it tests (English keeps the key it had before Malay and Japanese joined). */
+export const examConcept = (q: { skill: string; concept?: string }, target = 'en') => q.concept ?? (target === 'en' ? `exam:${q.skill}` : `exam:${target}:${q.skill}`);
+/** The skill an exam concept asks about ("affix" in exam:ms:affix), for its name on screen. */
+export const skillOfConcept = (concept: string) => (concept.startsWith('exam:') ? concept.split(':').pop() : undefined);
 
 /** A Level Check question: its skill and level (the check is a placement test, so it never goes to Redo my mistakes). */
 export const checkConcept = (target: string, item: { skill: string; level: string }) => `levelcheck:${target}:${item.skill}:${item.level}`;

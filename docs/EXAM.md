@@ -1,18 +1,19 @@
 # Exam practice (試験対策): authoring guide
 
-Exam practice gives English learners TOEIC-style reading practice in the layout of the TOEIC Listening & Reading test, Parts 5, 6 and 7. It is reached from Home (the "Exam practice" tile, English learners only) and from `#/exam`.
+Exam practice gives learners of English, Malay and Japanese reading and listening practice in exam formats. English follows the layout of the TOEIC Listening & Reading test (Parts 2 to 7); Malay and Japanese use the same six formats as general practice, with no exam named. It is reached from Home (the "Exam practice" tile) and from `#/exam`.
 
 ## Ground rules
 
 - **Original items only.** Every passage, question and option is written for Hanashishou. Never copy, adapt or paraphrase questions from ETS, IIBC, official guides, prep books or websites, and never type in items from a past paper.
-- **Trademark.** TOEIC is a registered trademark of ETS. Call the feature "TOEIC-style practice", and keep the line "Not affiliated with or endorsed by ETS" on the screen (`exam.disclaimer`). The items themselves never name the test, ETS or IIBC (a unit test checks this).
+- **Trademark.** TOEIC is a registered trademark of ETS. Call the feature "TOEIC-style practice", and keep the line "Not affiliated with or endorsed by ETS" on the screen (`exam.disclaimer`). The items themselves never name the test, ETS or IIBC (a unit test checks this). The Malay and Japanese banks name no exam either, and their screens claim none: check the official format of SKBMW, JLPT or BJT before saying that a part follows it.
 - **Not a score.** Results show right answers, a percentage and a plain guide (strong, solid, developing, building). They never show a number on the 10 to 990 scale, and the results card says "not an official TOEIC score".
 - **On the device.** Runs are saved in the profile's `exam` section (the last 30) and nowhere else.
 - **Settings.** Use Malaysian workplaces, towns and names, in the voice of ordinary office life.
 
 ## Files
 
-- `content/exam/en/part5.json`, `part6.json`, `part7.json`: each `{ "sets": [...] }`. The build (`scripts/exam-content.ts`, called by `npm run build:content`) checks them and writes `public/content/exam/en/reading.json`.
+- `content/exam/<language>/part2.json` to `part7.json`: each `{ "sets": [...] }`. The build (`scripts/exam-content.ts`, called by `npm run content`) checks them and writes `public/content/exam/<language>/bank.json`. Malay and Japanese set ids start with `ms-` and `ja-`.
+- `content/exam/ja/furigana.json`: the readings shown over the Japanese. Generated: after changing a Japanese text run `npx tsx scripts/exam-furigana.ts` (`--list` prints every word with its reading, to check by eye). It takes readings from the app's other Japanese texts, then from `scripts/exam-readings.json`, and stops at a kanji it cannot read. A unit test fails when a kanji has no reading.
 - Types: `src/exam/types.ts`. Logic (picking, timing, scoring): `src/exam/logic.ts`. Records: `src/exam/record.ts`. Screen: `src/screens/Exam.tsx`.
 
 ## A set
@@ -26,27 +27,31 @@ Exam practice gives English learners TOEIC-style reading practice in the layout 
 
 - `band` 2 to 4 (about B1 to C1), as elsewhere in the app.
 - `docs[].kind`: email, notice, ad, article, chat, schedule, form, letter, memo, review, invoice, web. Paragraphs are split by a blank line.
-- `skill`: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference. The skill is the question's concept (`exam:<skill>`, src/concepts): a wrong answer goes to Redo my mistakes, which asks another question of the same skill, so keep at least 6 questions per skill (`tests/unit/variety.test.ts`, `docs/variety.md`). An optional `concept` on a question overrides it.
-- `why`: write English, Japanese and Malay (a unit test checks all three; Japanese and Malay are drafts for native review). In Malay, keep quoted English in English, with its meaning in brackets where it is long. Explain the rule or point to the line in the text, in a sentence or two.
+- `skill`: see `EXAM_SKILLS` in `src/exam/types.ts`. Shared: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference. Malay: affix, passive, classifier. Japanese: particle, verb-form, pattern, keigo. Listening: respond, listen-main, listen-detail, listen-inference, listen-next. The skill is the question's concept (`exam:<skill>`, or `exam:<language>:<skill>` for Malay and Japanese, src/concepts): a wrong answer goes to Redo my mistakes, which asks another question of the same skill, so keep at least 6 questions per skill in each language (`tests/unit/variety.test.ts`, `docs/variety.md`). An optional `concept` on a question overrides it.
+- `why`: the English bank has English, Japanese and Malay; the Malay bank has English and Japanese; the Japanese bank has English and Malay (`WHY_LANGS`; a unit test checks them; Japanese and Malay are drafts for native review).
+- Listening sets have `script` (lines with `text`, and `who` in a conversation) and, for Parts 3 and 4, `scene`: who is talking and where, in the support languages. Write for the ear: short sentences, one idea a line, names that are easy to tell apart. No recordings; the device's voice reads it.
+- In a Malay reason, keep quoted English in English, with its meaning in brackets where it is long. Explain the rule or point to the line in the text, in a sentence or two.
 
 ## Rules the build checks
 
 - **Part 5:** one question, no docs, a prompt with exactly one `___`.
 - **Part 6:** one doc with blanks `{{1}}` to `{{4}}` in order, four questions with no prompt, and at least one `insert` question (a whole sentence that fits the gap).
 - **Part 7:** one to three docs, two to five questions, each with a prompt. A set with two or more docs needs at least one `cross-reference` question that can only be answered from both texts.
-- Four different options; `answer` 0 to 3; unique set and question ids.
-- **Spread:** in each part, each answer letter is right in 15 to 35 percent of questions, and the right option is the single longest option in at most 40 percent. Shuffle options or lengthen wrong ones to stay inside.
+- **Part 2:** one spoken line, one question with no prompt, three options (spoken, not shown until answered).
+- **Part 3:** a conversation of four lines or more with two or more named speakers; **Part 4:** a talk by one person. Both: a scene line and three questions.
+- Four different options (three in Part 2); unique set and question ids.
+- **Spread:** in each part, each answer letter is right in 15 to 35 percent of questions, and the right option is the single longest option in at most 40 percent. In Part 2 each letter is right in 22 to 45 percent. Shuffle options or lengthen wrong ones to stay inside.
 
 ## Sessions
 
-Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets) or a mini test with all three. Sets the learner has not seen come first, then the ones seen longest ago. Each session shuffles every question's options, so a set met again is not answered from where the right option sat last time; the spread rules below still keep the bank itself balanced. Practice mode shows the answer and the why after each question; timed mode allows 45 seconds a question (the reading section's pace), lets the learner move back and forward, and finishes by itself when time runs out.
+Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets; Part 2: 10 questions; Parts 3 and 4: 3 sets), a mini test of the three reading parts or a short listening test. Sets the learner has not seen come first, then the ones seen longest ago. Each session shuffles every question's options, so a set met again is not answered from where the right option sat last time; the spread rules below still keep the bank itself balanced. Practice mode shows the answer and the why after each question; timed mode allows 45 seconds a question (the reading section's pace; 25 for Part 2), plays each recording once, lets the learner move back and forward, and finishes by itself when time runs out.
 
 ## Mixed test
 
-A timed set across concepts for pre-test revision: 20 questions in 12 minutes or 40 in 25 (`src/exam/mixed.ts`, `src/screens/MixedTest.tsx`, SPEC 8.3). It takes the choose and fix items of the English grammar packs (not the sounds pack) and every exam question; Part 6 and 7 questions come one at a time with their text (Part 6: the other blanks filled in) and take at most a fifth of the test. Concepts take turns, pending Redo concepts first; no question twice; the last test's questions only when a concept has nothing else; options shuffled. Results list each concept (`exam:<skill>` names are `exam.skill.<skill>` in the interface strings; grammar concepts use their pack's topic names) weakest first, then every miss with its reason.
+A timed set across concepts for pre-test revision: 20 questions in 12 minutes or 40 in 25 (`src/exam/mixed.ts`, `src/screens/MixedTest.tsx`, SPEC 8.3). It takes the choose and fix items of the learnt language's grammar packs (not the sounds pack) and every reading question of its exam bank; Part 6 and 7 questions come one at a time with their text (Part 6: the other blanks filled in) and take at most a fifth of the test. Concepts take turns, pending Redo concepts first; no question twice; the last test's questions only when a concept has nothing else; options shuffled. Results list each concept (`exam:<skill>` names are `exam.skill.<skill>` in the interface strings; grammar concepts use their pack's topic names) weakest first, then every miss with its reason.
 
 So that every concept stays usable here, keep each exam skill at 6 or more questions (the variety check) and give a new skill an `exam.skill.<skill>` name in English, Japanese and Malay (`tests/unit/mixed.test.ts` checks it). A new grammar topic needs its topic name in all three languages.
 
 ## Next steps
 
-More items per part, then the listening parts (1 to 4) with device voices and SVG scenes in place of photos, then Malay (SKBMW) and Japanese (JLPT, BJT) after their formats are checked against official pages.
+More items per part, Part 1 (a picture and four spoken sentences) once there are pictures for it, and Malay (SKBMW) and Japanese (JLPT, BJT) layouts after their formats are checked against official pages.

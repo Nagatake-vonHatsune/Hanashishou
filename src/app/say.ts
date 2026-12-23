@@ -1,7 +1,7 @@
 // Speak text in the language being learnt, with the student's chosen voice and speed.
 // Must be called from a tap handler (iOS). Returns false when no usable voice exists (text-only fallback).
 
-import { speak, speakAll, stopSpeaking, chooseVoice, SAMPLE_TEXTS } from '../speech';
+import { speak, speakAll, speakTurns, stopSpeaking, chooseVoice, SAMPLE_TEXTS } from '../speech';
 import { canListen, getProfile, currentTarget } from '../store';
 
 export function voiceSetting(target = currentTarget()): string | undefined {
@@ -24,6 +24,13 @@ export function sayAll(texts: string[], onLine: (i: number) => void, onEnd: () =
   if (!canListen()) return false;
   const target = currentTarget();
   return speakAll(texts, { lang: target, voiceURI: voiceSetting(target), rate: getProfile().settings.rate, onLine, onEnd });
+}
+
+/** Read a conversation aloud, each speaker in their own voice (from a tap). */
+export function sayTurns(lines: { text: string; who?: number }[], opts: { slow?: boolean; onEnd?: () => void } = {}): boolean {
+  if (!canListen()) return false;
+  const target = currentTarget();
+  return speakTurns(lines, { lang: target, voiceURI: voiceSetting(target), rate: getProfile().settings.rate, ...opts });
 }
 
 export const stopAll = () => stopSpeaking();
