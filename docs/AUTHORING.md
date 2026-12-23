@@ -250,6 +250,8 @@ synonym (`synonyms`), antonym (`antonyms`), correct usage (`usage`; the first ex
 opposite sentence (`opposite`), nuance finder (`nuance`). Mixed draws from all of them, weighted towards the
 student's weakest mode. Synonym distractors are other headwords of the same part of speech, so write
 synonyms carefully: two headwords that share a synonym are never used as distractors for each other.
+About nine words in ten have a synonym in each language. Leave the list empty when there is no true one (passport, knee), and
+say in `notes` when a synonym is casual, formal or only fits some cases.
 
 ## Action lists
 
