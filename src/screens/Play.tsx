@@ -15,6 +15,7 @@ import { TIMER_SECONDS } from '../app/options';
 import { say, currentVoice } from '../app/say';
 import { useVoices } from '../speech/useVoices';
 import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
+import { useFlagSource } from '../feedback/FlagButton';
 import { TUTORIAL_PACK } from '../random/pick';
 
 type PlayRoute = Extract<Route, { name: 'play' }>;
@@ -36,6 +37,11 @@ export function Play({ route }: { route: PlayRoute }) {
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [pair, setPair] = useState<{ a: string; b: string } | null>(null);
   const [rotateDismissed, setRotateDismissed] = useState(rotateHintDismissed);
+  // ⚑ on this screen points at the scene and offers its lines.
+  useFlagSource(() => ({
+    context: { screen: 'play', packId: route.packId, episodeId: route.episodeId, sceneId: player?.scene.id },
+    lines: player?.feedbackLines() ?? [],
+  }));
   const pairMode = !!route.pair;
   const endRef = useRef<HTMLDivElement>(null);
 

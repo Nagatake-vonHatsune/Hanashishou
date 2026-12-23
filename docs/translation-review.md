@@ -63,7 +63,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `fb.scene` | Feedback on this scene | このシーンへのフィードバック | Feedback on this scene | Maklum balas tentang babak ini |
 | `fb.question` | Report this question | この問題を報告する | Report this question | Laporkan soalan ini |
 | `fb.title` | Feedback | フィードバック | Feedback | Maklum balas |
-| `fb.intro` | Hanashishou never sends anything by itself. Write what should change, then copy or share the text below and send it to whoever shared the app with you. The code at the top shows exactly where the problem is. | Hanashishouが自動で何かを送ることはありません。直してほしいことを書いて、下の文章をコピーするか共有し、このアプリを教えてくれた人に送ってください。いちばん上のコードで、問題の場所が正確にわかります。 | Hanashishou never sends anything automatically. Write what you want fixed, copy or share the text below, and send it to the person who told you about this app. The code at the very top shows exactly where the problem is. | Hanashishou tidak pernah menghantar apa-apa dengan sendiri. Tulis apa yang perlu diubah, kemudian salin atau kongsi teks di bawah dan hantar kepada orang yang berkongsi aplikasi ini dengan anda. Kod di bahagian atas menunjukkan tempat masalah dengan tepat. |
+| `fb.intro` | Tap Send and your teacher gets this report: who is sending (student or teacher), where you are in the app, the text on this screen, what you typed and your note. No name and no device details. | 「送信」を押すと、この報告が先生に届きます：送る人（生徒か先生か）、アプリ内の場所、この画面の文字、入力した内容、メモ。名前や端末の情報は送られません。 | When you press "Send", this report reaches the teacher: who is sending (student or teacher), the place in the app, the text on this screen, what you typed, and your memo. No name or device information is sent. | Tekan Hantar dan cikgu anda akan menerima laporan ini: siapa yang menghantar (pelajar atau cikgu), tempat anda dalam aplikasi, teks pada skrin ini, apa yang anda taip dan nota anda. Tiada nama dan tiada butiran peranti. |
 | `fb.type` | Type | 種類 | Type | Jenis |
 | `fb.type.wording` | Wording or translation | 言い方・翻訳 | Wording / translation | Perkataan atau terjemahan |
 | `fb.type.answer` | Wrong or unfair answer | 答えがおかしい | The answer is strange | Jawapan salah atau tidak adil |
@@ -80,6 +80,15 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `fb.share` | Share | 共有 | Share | Kongsi |
 | `fb.copied` | Copied. Paste it into a message to send it. | コピーしました。メッセージに貼り付けて送ってください。 | Copied. Please paste it into a message and send it. | Sudah disalin. Tampal dalam mesej untuk menghantarnya. |
 | `fb.copyFail` | Couldn't copy automatically. Select the text above and copy it. | 自動でコピーできませんでした。上の文章を選んでコピーしてください。 | Could not copy automatically. Please select the text above and copy it. | Tidak dapat menyalin secara automatik. Pilih teks di atas dan salin. |
+| `fb.flag.aria` | Flag a problem on this screen | この画面の問題を報告する | Report a problem on this screen | Laporkan masalah pada skrin ini |
+| `fb.who` | Who is sending? | 送る人 | Person sending | Siapa yang menghantar? |
+| `fb.who.student` | Student | 生徒 | Student | Pelajar |
+| `fb.who.teacher` | Teacher | 先生 | Teacher | Cikgu |
+| `fb.send` | Send | 送信 | Send | Hantar |
+| `fb.sent.sent` | Thanks, sent to your teacher. | ありがとうございます。先生に送りました。 | Thank you. I sent it to the teacher. | Terima kasih, sudah dihantar kepada cikgu anda. |
+| `fb.sent.queued` | Saved. It will send when you're back online. | 保存しました。オンラインになったら送ります。 | Saved. I will send it once you are online. | Disimpan. Ia akan dihantar apabila anda dalam talian semula. |
+| `fb.sent.saved` | Saved on this device. It will send once the app is set up. | この端末に保存しました。設定が済みしだい送ります。 | Saved on this device. I will send it as soon as setup is done. | Disimpan pada peranti ini. Ia akan dihantar setelah aplikasi disediakan. |
+| `fb.orCopy` | Or copy the text | 文章をコピーする場合 | If you copy the text | Atau salin teks |
 | `mascot.name` | Sifu Shishi-ou | 獅子王師匠 | Master Shishi-ou (Lion King) | Sifu Shishi-ou |
 | `mascot.welcome` | Welcome, student. Read, choose, then say it out loud. Mistakes are how we learn. | ようこそ。読んで、選んで、声に出して言ってみましょう。間違いこそが学びです。 | Welcome. Read, choose, and try saying it out loud. Mistakes are exactly what learning is. | Selamat datang, pelajar. Baca, pilih, kemudian sebut dengan kuat. Kesilapan ialah cara kita belajar. |
 | `mascot.welcomeBack` | Welcome back. Shall we pick up where you left off? | おかえりなさい。前回の続きから始めましょうか？ | Welcome back. Shall we start from where you left off last time? | Selamat kembali. Mahu sambung dari tempat anda berhenti? |
