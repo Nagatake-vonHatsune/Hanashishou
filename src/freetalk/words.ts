@@ -1,11 +1,12 @@
 // Small text helpers for the free talk screen.
-import { normal } from './match';
+import type { TargetLang } from '../content/types';
+import { hasKey } from './match';
 import type { Levels, Say } from './types';
 
 /** Two or three key words to show for an idea: the ones its own lines use, longest first, none inside another. */
-export function keyWords(s: Pick<Say, 'keys' | 'say'>, max = 3): string[] {
-  const lines = Object.values(s.say as Levels).map((l) => ` ${normal(l ?? '')} `);
-  const used = s.keys.filter((k) => lines.some((l) => l.includes(` ${normal(k)} `)));
+export function keyWords(s: Pick<Say, 'keys' | 'say'>, max = 3, lang: TargetLang = 'en'): string[] {
+  const lines = Object.values(s.say as Levels).map((l) => l ?? '');
+  const used = s.keys.filter((k) => lines.some((l) => hasKey(l, k, lang)));
   const out: string[] = [];
   for (const k of [...(used.length ? used : s.keys)].sort((a, b) => b.length - a.length)) if (!out.some((o) => o.includes(k)) && out.length < max) out.push(k);
   return s.keys.filter((k) => out.includes(k));

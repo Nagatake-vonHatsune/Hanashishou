@@ -105,7 +105,10 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
   const s = profile.settings;
   const band = profile.level.band;
   const target = currentTarget();
-  const support = s.supportLang !== target && !hideSupport ? s.supportLang : 'en';
+  // The language of meanings and cues. When support is hidden (class view), or there is none, it is the learnt language itself
+  // and no meaning is shown.
+  const own = s.supportLang !== target ? s.supportLang : 'en';
+  const support = hideSupport ? target : own;
   const [phase, setPhase] = useState<'setup' | 'talk' | 'done'>('setup');
   const [aid, setAid] = useState<Aid>(startAid(s.aid, band));
   const [sitId, setSitId] = useState<string>('any');
@@ -160,7 +163,7 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
   const begin = () => {
     const sit = partner.situations.find((x) => x.id === sitId) ?? partner.situations[Math.floor(Math.random() * partner.situations.length)];
     setSituation(sit);
-    talk.current = new ScriptedPartner(partner, sit, { length });
+    talk.current = new ScriptedPartner(partner, sit, { length, lang: target });
     setItems([]);
     setPhase('talk');
     hear(talk.current.start(starts));
@@ -171,6 +174,8 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
     for (let n = 0; n < (lift[x.id] ?? 0); n++) cur = lineAbove(x.say, cur.lvl) ?? cur;
     return cur;
   };
+  /** An idea is always shown in words the learner can read, also when meanings are hidden. */
+  const cueLang = (x: Say) => (x.cue[support as 'en'] ? support : own);
   const choose = (x: Say & { move: Move }) => act(x.move, { who: 'me', text: lineOf(x).text, model: !shows.line });
   const send = () => {
     const text = typed.trim();
@@ -253,7 +258,7 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
   return (
     <div class={`${cls} arena`} data-testid="arena-talk" data-view={view}>
       {header}
-      <div class="narration small"><BilingualText value={tx(situation.scene, support)} /></div>
+      <div class="narration small"><BilingualText value={tx(situation.scene, support === target ? 'en' : support)} /></div>
       <div class="arena-log" role="log" aria-live="polite" aria-label={t('arena.log')}>
         {items.map((x, i) => {
           const latest = i >= items.length - 2;
@@ -289,9 +294,9 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
                 <li key={`${x.move.kind}/${x.id}`}>
                   <button type="button" class="choice" onClick={() => choose(x)} data-testid="arena-idea" data-id={x.id}>
                     <span class="choice-text">
-                      {shows.line ? <strong lang={target}>{line.text}</strong> : <strong lang={support}>{txIn(x.cue, support)}</strong>}
-                      {shows.line && support !== 'en' && <span class="support small" lang={support}>{txIn(x.cue, support)}</span>}
-                      {!shows.line && shows.keys && <span class="muted small" lang={target}>{keyWords(x).join(' · ')}</span>}
+                      {shows.line ? <strong lang={target}>{line.text}</strong> : <strong lang={cueLang(x)}>{txIn(x.cue, cueLang(x))}</strong>}
+                      {shows.line && support !== target && <span class="support small" lang={support}>{txIn(x.cue, support)}</span>}
+                      {!shows.line && shows.keys && <span class="muted small" lang={target}>{keyWords(x, 3, target).join(' · ')}</span>}
                     </span>
                   </button>
                   {shows.line && (
@@ -357,7 +362,7 @@ function Them({ item, partner, target, support, open }: { item: Extract<Item, { 
             item.lines.map((l, i) => (
               <p key={i}>
                 {parts(inTarget(l)).map((p, n) => (p.action ? <em key={n}>{p.text} </em> : <span key={n} lang={target}>{p.text} </span>))}
-                {meaning && support !== 'en' && <span class="support small" lang={support}>{txIn(l, support).replaceAll('*', '')}</span>}
+                {meaning && support !== target && <span class="support small" lang={support}>{txIn(l, support).replaceAll('*', '')}</span>}
               </p>
             ))
           ) : (
@@ -371,7 +376,7 @@ function Them({ item, partner, target, support, open }: { item: Extract<Item, { 
               <button type="button" class="icon-btn" aria-label={t('speech.slow')} title={t('speech.slow')} onClick={() => say(voice, true)}>🐢</button>
             </span>
           )}
-          {show && support !== 'en' && (
+          {show && support !== target && (
             <button type="button" class="link-btn small" aria-pressed={meaning} onClick={() => setMeaning(!meaning)} data-testid="arena-meaning">{t(meaning ? 'arena.meaning.hide' : 'arena.meaning')}</button>
           )}
         </div>

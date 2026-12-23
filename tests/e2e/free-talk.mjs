@@ -154,6 +154,49 @@ try {
   await page.getByTestId('arena-talk').waitFor();
   await shot('talk-1280x720', false);
 
+  // Malay and Japanese: the same number of people, lines in the language being learnt, meanings on a tap, and typed lines understood.
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const [target, nth, first, typed, wants] of [
+    ['ms', 2, 'mamak', 'nak roti canai satu, bang', /^(?!.*[\u3040-\u30ff])/],
+    ['ja', 1, 'izakaya', 'とりあえず生ビールをお願いします', /[\u3040-\u30ff]/],
+  ]) {
+    await page.goto(`${URL}#/settings`);
+    await page.locator('[data-option=targetLang] button').nth(nth).click();
+    await page.goto(`${URL}#/arena`);
+    await page.locator(`[data-testid=arena-place][data-id=${first}]`).waitFor();
+    check((await page.getByTestId('arena-place').count()) === places && (await page.getByTestId('arena-partner').count()) === partners, `[${target}] as many places and people as in English`);
+    await page.locator(`[data-testid=arena-partner][data-id="${first}/staff"]`).click();
+    await page.getByTestId('arena-setup').waitFor();
+    await page.locator('[data-testid=arena-sit][data-id=rush]').click();
+    await page.getByTestId('arena-starts-them').click();
+    await page.getByTestId('aid-full').click();
+    await fits(`[${target}] set-up`);
+    await page.getByTestId('arena-start').click();
+    await page.getByTestId('arena-talk').waitFor();
+    check((await page.locator(`.arena-ideas strong[lang=${target}]`).count()) >= 2 && wants.test(await page.locator('.arena-ideas strong').first().innerText()), `[${target}] the lines to say are in the language being learnt`);
+    const line = page.locator(`[data-testid=arena-them] .bubble`).first();
+    const heard = await line.innerText();
+    await page.getByTestId('arena-meaning').first().click();
+    check((await line.innerText()).length > heard.length + 5, `[${target}] the meaning is one tap away`);
+    if (target === 'ja') check((await page.locator('.arena-ideas ruby').count()) > 0, '[ja] small kana over the kanji');
+    const n = await them.count();
+    await page.getByTestId('arena-input').fill(typed);
+    await page.getByTestId('arena-send').click();
+    check((await them.count()) === n + 1 && (await them.last().getAttribute('data-how')) !== 'lost', `[${target}] a typed line is understood`);
+    await shot(`talk-${target}`);
+    await fits(`[${target}] talk`);
+    for (let i = 0; i < 4 && !(await vis(page.getByTestId('arena-done'))); i++) {
+      const bye = page.getByTestId('arena-tool-bye');
+      if ((await bye.getAttribute('aria-pressed')) !== 'true') await bye.click();
+      await ideas.first().click();
+      await page.waitForTimeout(100);
+    }
+    check(await vis(page.getByTestId('arena-done')), `[${target}] saying goodbye ends the talk`);
+    await page.goto(`${URL}#/arena/prompt?from=${first}/friend`);
+    await box.waitFor();
+    check((await page.getByTestId('prompt-scene').inputValue()) === `${first}/friend`, `[${target}] the prompt builder knows the scene`);
+  }
+
   check(outside.length === 0, `nothing is sent to any other site (${outside.join(' ')})`);
   check(errors.length === 0, `no page errors (${errors.join(' | ')})`);
 } finally {
