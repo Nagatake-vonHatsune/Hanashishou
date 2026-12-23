@@ -24,6 +24,8 @@ const BACK_PATTERNS: RegExp[] = [
   new RegExp(`^#/konsep(/${SEG}){1,2}$`),
   new RegExp(`^#/main(/${SEG}){0,1}$`),
   /^#\/jambatan$/,
+  // Kata-Kata's English course: a chapter, its reading or its drill (Sam, 22 Dec 2026).
+  new RegExp(`^#/en/(sedia|bacaan|latihan)(/${SEG}){1,2}$`),
 ];
 export const BACK_MAX = 120;
 
