@@ -610,6 +610,387 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p6-009",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "Daripada: Pusat Tuisyen Bintang",
+            "Kepada: Puan Rozita",
+            "Perkara: Kelas minggu depan"
+          ],
+          "body": "Puan Rozita,\n\nKelas Matematik Danish pada hari Selasa akan {{1}} pada hari Rabu, pada masa yang sama. Cikgu Lee perlu {{2}} mesyuarat di Seremban pada hari Selasa.\n\n{{3}} Jika Danish tidak dapat datang pada hari Rabu, sila beritahu kami supaya kami dapat mencari masa yang lain.\n\nDanish juga perlu membawa buku latihan yang baharu. Buku itu boleh {{4}} di kaunter kami dengan harga RM12.\n\nTerima kasih."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-009-q1",
+          "options": [
+            "diadakan",
+            "berada",
+            "mengadakan",
+            "keadaan"
+          ],
+          "answer": 0,
+          "skill": "passive",
+          "why": {
+            "en": "A class is held by someone: diadakan. «Berada» means to be in a place.",
+            "ja": "授業は「行われる」側なので diadakan です。berada は「（場所に）いる」です。"
+          }
+        },
+        {
+          "id": "ms-p6-009-q2",
+          "options": [
+            "dihadiri",
+            "kehadiran",
+            "hadirin",
+            "menghadiri"
+          ],
+          "answer": 3,
+          "skill": "affix",
+          "why": {
+            "en": "«Perlu» is followed by the action. Menghadiri + mesyuarat is to attend a meeting. «Hadirin» are the people in an audience.",
+            "ja": "perlu の後は動作です。menghadiri mesyuarat で「会議に出席する」です。hadirin は「出席者の皆様」です。"
+          }
+        },
+        {
+          "id": "ms-p6-009-q3",
+          "options": [
+            "Seremban terkenal dengan mi bakar.",
+            "Pejabat kami baru dicat semula.",
+            "Bilik darjahnya tetap sama.",
+            "Danish mendapat markah yang baik."
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "The day changes, so the note adds what stays the same. The next sentence is still about coming on Wednesday.",
+            "ja": "曜日が変わる話なので、「教室はいつもと同じ」という補足が合います。"
+          }
+        },
+        {
+          "id": "ms-p6-009-q4",
+          "options": [
+            "membeli",
+            "dibeli",
+            "belian",
+            "pembeli"
+          ],
+          "answer": 1,
+          "skill": "passive",
+          "why": {
+            "en": "The book can be bought: dibeli.",
+            "ja": "本は「買われる」側なので dibeli です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-010",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "web",
+          "title": "Resipi mudah: sup jagung",
+          "body": "Sup ini sesuai untuk hari hujan, dan siap {{1}} masa dua puluh minit.\n\nMula-mula, potong bawang dan goreng {{2}} berbau harum. Kemudian, masukkan jagung dan tiga cawan air. {{3}}\n\nSelepas sepuluh minit, tutup api dan tambah sedikit susu. {{4}} masukkan susu semasa air sedang mendidih, kerana susu akan pecah.\n\nHidangkan dengan roti bakar."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-010-q1",
+          "options": [
+            "kepada",
+            "dari",
+            "pada",
+            "dalam"
+          ],
+          "answer": 3,
+          "skill": "preposition",
+          "why": {
+            "en": "«Dalam masa dua puluh minit» is «in twenty minutes».",
+            "ja": "dalam masa ～ で「～以内に、～で」です。"
+          }
+        },
+        {
+          "id": "ms-p6-010-q2",
+          "options": [
+            "sehingga",
+            "walaupun",
+            "atau",
+            "kerana"
+          ],
+          "answer": 0,
+          "skill": "conjunction",
+          "why": {
+            "en": "Fry until it smells good: sehingga.",
+            "ja": "「いい香りがするまで」炒めるので sehingga です。"
+          }
+        },
+        {
+          "id": "ms-p6-010-q3",
+          "options": [
+            "Makan sup itu semasa masih panas.",
+            "Simpan jagung di dalam peti sejuk.",
+            "Biarkan sup itu mendidih perlahan-lahan.",
+            "Hujan biasanya turun pada bulan November."
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "After the water goes in, it has to cook. The next step is «after ten minutes».",
+            "ja": "水を入れたあとは煮る段階です。次に「十分後」と続きます。"
+          }
+        },
+        {
+          "id": "ms-p6-010-q4",
+          "options": [
+            "Boleh",
+            "Jangan",
+            "Sila",
+            "Mari"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "«Kerana susu akan pecah» gives the reason not to: jangan.",
+            "ja": "「牛乳が分離するから」という理由があるので、禁止の jangan です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-011",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "memo",
+          "head": [
+            "Kepada: Semua ketua jabatan",
+            "Daripada: Bahagian Teknologi Maklumat",
+            "Perkara: Kata laluan baharu"
+          ],
+          "body": "Mulai 1 September, setiap kakitangan perlu {{1}} kata laluan sekali setiap enam bulan. Kata laluan itu mestilah {{2}} sekurang-kurangnya dua belas aksara.\n\nKami sedar bahawa perubahan ini mungkin menyusahkan. {{3}} Bulan lalu sahaja, tiga akaun telah diceroboh kerana kata laluannya terlalu mudah.\n\nSila maklumkan perkara ini kepada pasukan anda. Kakitangan yang menghadapi masalah boleh {{4}} kami di sambungan 330."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-011-q1",
+          "options": [
+            "menukar",
+            "pertukaran",
+            "bertukar",
+            "penukar"
+          ],
+          "answer": 0,
+          "skill": "affix",
+          "why": {
+            "en": "The staff change something, so use men- with an object: menukar kata laluan.",
+            "ja": "「パスワードを変える」と目的語があるので menukar です。bertukar は「変わる」です。"
+          }
+        },
+        {
+          "id": "ms-p6-011-q2",
+          "options": [
+            "menggalakkan",
+            "mengandungi",
+            "menghasilkan",
+            "menghabiskan"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "The password must contain at least twelve characters: mengandungi.",
+            "ja": "「十二文字以上を含む」ので mengandungi です。"
+          }
+        },
+        {
+          "id": "ms-p6-011-q3",
+          "options": [
+            "Oleh itu, kata laluan lama masih boleh digunakan.",
+            "Sebaliknya, tiada sesiapa yang pernah mengadu.",
+            "Akhir sekali, komputer baharu akan sampai esok.",
+            "Namun, langkah ini perlu untuk melindungi data kita."
+          ],
+          "answer": 3,
+          "skill": "insert",
+          "why": {
+            "en": "The memo admits the trouble, then gives the reason, and the next line shows why: accounts were broken into.",
+            "ja": "面倒を認めたうえで「それでも必要だ」と理由を述べます。次の文が不正アクセスの例です。"
+          }
+        },
+        {
+          "id": "ms-p6-011-q4",
+          "options": [
+            "berhubung",
+            "perhubungan",
+            "menghubungi",
+            "menghubungkan"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "To contact someone is menghubungi. «Menghubungkan» is to connect two things.",
+            "ja": "「～に連絡する」は menghubungi です。menghubungkan は「（二つの物を）つなぐ」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-012",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Bas sekolah tanpa asap",
+          "body": "Sebuah sekolah di Kuching menjadi sekolah pertama di bandar itu yang {{1}} bas elektrik. Tiga buah bas baharu itu membawa lebih seratus orang murid setiap hari.\n\n“Dulu, saya tutup hidung setiap kali bas {{2}},” kata Alicia, 11 tahun. “Sekarang, saya tak sedar pun bas dah sampai!”\n\n{{3}} Oleh sebab itu, pihak sekolah memasang loceng kecil pada setiap bas supaya murid dapat {{4}} apabila bas menghampiri mereka."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-012-q1",
+          "options": [
+            "kegunaan",
+            "digunakan",
+            "menggunakan",
+            "pengguna"
+          ],
+          "answer": 2,
+          "skill": "affix",
+          "why": {
+            "en": "The school uses the buses, with an object after it: menggunakan. «Pengguna» is a user.",
+            "ja": "学校がバスを「使う」ので menggunakan です。pengguna は「利用者」です。"
+          }
+        },
+        {
+          "id": "ms-p6-012-q2",
+          "options": [
+            "lupus",
+            "lalu",
+            "lepak",
+            "lulus"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "A bus passes by: lalu. «Lulus» is to pass an exam.",
+            "ja": "バスが「通る」のは lalu です。lulus は「合格する」です。"
+          }
+        },
+        {
+          "id": "ms-p6-012-q3",
+          "options": [
+            "Bunyi yang terlalu senyap boleh menjadi bahaya.",
+            "Alicia mahu menjadi pemandu bas.",
+            "Bas lama telah dijual kepada syarikat lain.",
+            "Harga bas elektrik semakin murah."
+          ],
+          "answer": 0,
+          "skill": "insert",
+          "why": {
+            "en": "«Oleh sebab itu» (because of that) they added bells, so the sentence before must be about the silence.",
+            "ja": "「そのため鈴を付けた」と続くので、前は「静かすぎて危ない」という文です。"
+          }
+        },
+        {
+          "id": "ms-p6-012-q4",
+          "options": [
+            "berputus asa",
+            "berpuas hati",
+            "berpura-pura",
+            "berwaspada"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "A bell lets the children be careful when a bus is close: berwaspada.",
+            "ja": "鈴のおかげで「用心する」ことができます。berpura-pura は「ふりをする」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-013",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "letter",
+          "head": [
+            "12 Februari",
+            "Perkara: Cadangan kerjasama"
+          ],
+          "body": "Puan Sharifah,\n\nSaya {{1}} surat puan bertarikh 2 Februari mengenai cadangan untuk menganjurkan pameran kraf bersama-sama.\n\nPihak kami berminat dengan cadangan tersebut, {{2}} beberapa perkara perlu diperhalusi terlebih dahulu, terutamanya pembahagian kos. {{3}} Saya mencadangkan minggu pertama bulan Mac, di pejabat kami atau secara dalam talian.\n\nBersama-sama ini saya sertakan laporan pameran tahun lepas {{4}} rujukan puan.\n\nYang benar,\nJonathan Lau"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-013-q1",
+          "options": [
+            "berpunca daripada",
+            "merujuk kepada",
+            "bergantung pada",
+            "berakhir dengan"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "A formal reply opens with «Saya merujuk kepada surat…»: I refer to your letter.",
+            "ja": "改まった返事の書き出しは merujuk kepada surat …（～付けのお手紙について）です。"
+          }
+        },
+        {
+          "id": "ms-p6-013-q2",
+          "options": [
+            "sama ada",
+            "supaya",
+            "lantaran",
+            "namun"
+          ],
+          "answer": 3,
+          "skill": "conjunction",
+          "why": {
+            "en": "Interest, then a condition: namun (however). «Lantaran» means because.",
+            "ja": "関心を示したあとに条件を述べるので namun（しかし）です。lantaran は「～のため」です。"
+          }
+        },
+        {
+          "id": "ms-p6-013-q3",
+          "options": [
+            "Oleh hal yang demikian, elok kiranya kita bertemu.",
+            "Kraf tangan Sarawak memang terkenal di luar negara.",
+            "Bayaran tersebut telah kami terima dengan selamat.",
+            "Kami tidak pernah menganjurkan pameran sebelum ini."
+          ],
+          "answer": 0,
+          "skill": "insert",
+          "why": {
+            "en": "The next sentence proposes a week and a place, so a meeting must have been suggested. Last year's exhibition rules out «never».",
+            "ja": "次の文で日時と場所を提案しているので、「お会いしましょう」が合います。昨年の展示会があるので「初めて」ではありません。"
+          }
+        },
+        {
+          "id": "ms-p6-013-q4",
+          "options": [
+            "sejak",
+            "oleh",
+            "untuk",
+            "terhadap"
+          ],
+          "answer": 2,
+          "skill": "preposition",
+          "why": {
+            "en": "«Untuk rujukan puan» is «for your reference».",
+            "ja": "untuk rujukan puan で「ご参考までに」です。"
+          }
+        }
+      ]
     }
   ]
 }

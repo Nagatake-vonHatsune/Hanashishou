@@ -1315,6 +1315,314 @@
           }
         }
       ]
+    },
+    {
+      "id": "p7-017",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "form",
+          "title": "Lost property form: Seri Kota Station",
+          "body": "Name: Hiroshi Kato\n\nPhone: 012-555 0148\n\nWhat did you lose? A small black backpack with a red key ring\n\nWhat was in it? An umbrella, a lunch box and a library book\n\nWhere did you lose it? On the train from Rawang, in the last carriage\n\nWhen? Tuesday, 6 May, at about 8:40 a.m.\n\nFor office use: Found at Seremban, 6 May. Owner told by phone, 7 May. Please keep until 20 May."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-017-q1",
+          "prompt": "What was NOT in the bag?",
+          "options": [
+            "Something for the rain",
+            "A book",
+            "A container for food",
+            "A set of keys"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "The form lists an umbrella, a lunch box and a book. The key ring was on the outside, and no keys are mentioned.",
+            "ja": "中身は傘、弁当箱、本です。キーホルダーは外側に付いていて、鍵の話はありません。",
+            "ms": "Isinya payung, bekas makanan dan buku. Rantai kunci berada di luar, dan kunci tidak disebut."
+          }
+        },
+        {
+          "id": "p7-017-q2",
+          "prompt": "What do we know about the bag?",
+          "options": [
+            "It was found by Mr. Kato.",
+            "It travelled further than its owner.",
+            "It was lost for two weeks.",
+            "It was left on the platform."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "He got off at some point without it, and it was found on the line at Seremban the same day.",
+            "ja": "本人が降りた後もかばんは電車に残り、その日のうちに Seremban で見つかりました。",
+            "ms": "Beg itu terus berada dalam kereta api selepas pemiliknya turun, dan dijumpai di Seremban pada hari yang sama."
+          }
+        },
+        {
+          "id": "p7-017-q3",
+          "prompt": "What should Mr. Kato do next?",
+          "options": [
+            "Fill in another form",
+            "Call the station on 7 May",
+            "Collect the bag by 20 May",
+            "Buy a new library book"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "The office will keep it until 20 May.",
+            "ja": "5 月 20 日まで預かるので、それまでに取りに行きます。",
+            "ms": "Pejabat itu menyimpannya sehingga 20 Mei, jadi dia perlu mengambilnya sebelum tarikh itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-018",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "chat",
+          "body": "Sofia Mendes (3:02 p.m.): The caterer just rang. They can't do 80 lunch boxes tomorrow, only 50.\n\nGanesh Pillai (3:04 p.m.): You're joking. The seminar's in eighteen hours.\n\nSofia Mendes (3:05 p.m.): I wish I were. Their oven broke down.\n\nArif Zain (3:07 p.m.): My aunt runs a café in Bangi. She could probably do the other 30, but it would have to be cold food. Sandwiches or salad.\n\nGanesh Pillai (3:08 p.m.): Sandwiches would save us. Can she deliver by 11:30?\n\nArif Zain (3:15 p.m.): Yes, if we confirm in the next hour. She needs to know how many vegetarians.\n\nSofia Mendes (3:16 p.m.): Nine. All 50 of the caterer's boxes are chicken, so put them all in your aunt's order."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-018-q1",
+          "prompt": "What are the writers trying to do?",
+          "options": [
+            "Find more food for an event",
+            "Open a café in Bangi",
+            "Get an oven repaired",
+            "Move a seminar to another day"
+          ],
+          "answer": 0,
+          "skill": "main-idea",
+          "why": {
+            "en": "The caterer can only make 50 of the 80 lunches, so they look for another 30.",
+            "ja": "80 個のうち 50 個しか用意できないと言われ、残りの 30 個を探しています。",
+            "ms": "Pembekal hanya boleh menyediakan 50 daripada 80 bekas, jadi mereka mencari 30 lagi."
+          }
+        },
+        {
+          "id": "p7-018-q2",
+          "prompt": "At 3:05 p.m., what does Sofia mean by \"I wish I were\"?",
+          "options": [
+            "She would like to join the seminar.",
+            "The bad news is true.",
+            "She finds the message funny.",
+            "She wants to go home."
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "It answers \"You're joking\": she wishes she were joking, but she isn't.",
+            "ja": "「冗談でしょう」に対して「冗談ならよかったのに」、つまり本当だという意味です。",
+            "ms": "Ini jawapan kepada \"You're joking\". Dia berharap itu gurauan, tetapi memang benar."
+          }
+        },
+        {
+          "id": "p7-018-q3",
+          "prompt": "How many vegetarian lunches will the café make?",
+          "options": [
+            "30",
+            "50",
+            "9",
+            "80"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "There are nine vegetarians, and all of them go in the café's order of 30.",
+            "ja": "ベジタリアンは 9 人で、全員分をカフェに頼みます。",
+            "ms": "Ada sembilan orang vegetarian, dan semuanya dimasukkan dalam pesanan kafe."
+          }
+        },
+        {
+          "id": "p7-018-q4",
+          "prompt": "What is NOT true about the café's lunches?",
+          "options": [
+            "They will arrive before noon.",
+            "They are made by Arif's relative.",
+            "They must be ordered within an hour.",
+            "They will be hot."
+          ],
+          "answer": 3,
+          "skill": "not-true",
+          "why": {
+            "en": "\"It would have to be cold food.\" The other three are in Arif's messages.",
+            "ja": "「冷たい料理に限る」とあります。ほかの三つは本文どおりです。",
+            "ms": "Makanan itu mestilah makanan sejuk. Tiga yang lain disebut dalam mesej Arif."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-019",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Night shift, bright idea",
+          "body": "Nurses at Hospital Tasik Permai used to dread the walk to the car park after midnight. \"It wasn't dangerous,\" says senior nurse Rosnah Ali. \"It just felt that way, and that's almost as bad.\"\n\nLast year she asked the hospital for more lights. The answer was that the budget was spent. So she wrote to a local maker of solar lamps instead, and offered it something money couldn't buy: 200 tired, honest people who would tell it exactly what was wrong with its product.\n\nThey did. The first lamps were too dim, the second too blue. The third version now lights the path every night, and the company, Suria Terang, sells it to eleven other hospitals."
+        },
+        {
+          "kind": "web",
+          "title": "Suria Terang: Path Light 3",
+          "body": "Designed with the people who walk home late. Warm white light, 8 metres apart, no cables.\n\n\"We asked for brighter, then for warmer. They listened both times.\" R. Ali, Hospital Tasik Permai\n\nPrice: RM420 per lamp. Hospitals and schools: 15% off orders of 20 or more.\n\nEvery lamp comes with a five-year guarantee. Batteries are guaranteed for two years."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-019-q1",
+          "prompt": "What does Ms. Rosnah suggest about the walk to the car park?",
+          "options": [
+            "Feeling unsafe was a problem in itself.",
+            "It was too far for older staff.",
+            "Several nurses had been hurt there.",
+            "It was used by the public at night."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "\"It just felt that way, and that's almost as bad\": nothing had happened, but the fear mattered.",
+            "ja": "実際に危険はなくても、怖いと感じること自体が問題だったと言っています。",
+            "ms": "Tiada kejadian buruk, tetapi rasa takut itu sendiri sudah menjadi masalah."
+          }
+        },
+        {
+          "id": "p7-019-q2",
+          "prompt": "The word \"dread\" in the first paragraph is closest in meaning to",
+          "options": [
+            "enjoy",
+            "forget",
+            "avoid",
+            "fear"
+          ],
+          "answer": 3,
+          "skill": "synonym",
+          "why": {
+            "en": "To dread something is to be afraid of it before it happens. They still made the walk, so they didn't avoid it.",
+            "ja": "dread は「（これから起こることを）怖がる」です。実際には歩いていたので avoid ではありません。",
+            "ms": "\"Dread\" bermaksud takut akan sesuatu sebelum ia berlaku. Mereka tetap berjalan ke situ, jadi bukan \"avoid\"."
+          }
+        },
+        {
+          "id": "p7-019-q3",
+          "prompt": "What is most likely true of the first lamp the nurses tested?",
+          "options": [
+            "It didn't give enough light.",
+            "Its light was too warm.",
+            "It had a two-year guarantee.",
+            "It cost RM420."
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The article says the first was \"too dim\", and Ms. Rosnah's quote starts \"We asked for brighter\".",
+            "ja": "記事では一つ目は「暗すぎた」、引用でも「まず明るくと頼んだ」とあります。",
+            "ms": "Artikel menyebut lampu pertama \"too dim\" (terlalu malap), dan petikannya bermula dengan \"We asked for brighter\"."
+          }
+        },
+        {
+          "id": "p7-019-q4",
+          "prompt": "Another hospital orders 24 lamps. What will it get?",
+          "options": [
+            "Four lamps for free",
+            "A lower price for each lamp",
+            "A visit from Ms. Rosnah",
+            "Batteries with a five-year guarantee"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Hospitals get 15% off 20 lamps or more. Batteries are only covered for two years.",
+            "ja": "病院は 20 台以上で 15% 引きです。電池の保証は 2 年だけです。",
+            "ms": "Hospital mendapat diskaun 15% bagi 20 lampu atau lebih. Bateri hanya dijamin selama dua tahun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-020",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "invoice",
+          "title": "Repair estimate no. 218: Cahaya Aircon Services",
+          "body": "Customer: Kedai Buku Melur, Jalan Gasing\n\nCleaning, 3 units at RM90 each: RM270\n\nNew fan motor for unit 2: RM340\n\nGas refill for unit 3: RM150\n\nTotal: RM760. This estimate is good for 14 days from 4 August."
+        },
+        {
+          "kind": "email",
+          "head": [
+            "From: Melissa Chew, Kedai Buku Melur",
+            "To: Cahaya Aircon Services",
+            "Date: 12 August",
+            "Subject: Estimate no. 218"
+          ],
+          "body": "Hello,\n\nThank you for coming so quickly last week. We'd like to go ahead with the cleaning and the new motor. Please leave unit 3 as it is for now. It's in the storeroom, and we plan to move it next year anyway.\n\nCould you do the work before we open, at 10 a.m.? Any day except Thursday is fine, as that's when our deliveries come.\n\nMelissa"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-020-q1",
+          "prompt": "In the email, \"go ahead with\" is closest in meaning to",
+          "options": [
+            "ask about",
+            "put off",
+            "have done",
+            "pay less for"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "She says yes to the cleaning and the motor, and asks for a day.",
+            "ja": "清掃とモーターの交換を「頼む、進める」という意味です。",
+            "ms": "Dia bersetuju dengan pencucian dan motor baharu, dan meminta kerja itu dibuat."
+          }
+        },
+        {
+          "id": "p7-020-q2",
+          "prompt": "How much will the shop probably pay?",
+          "options": [
+            "RM610",
+            "RM760",
+            "RM270",
+            "RM420"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Cleaning (RM270) and the motor (RM340) make RM610. The gas for unit 3 is left out.",
+            "ja": "清掃 270 とモーター 340 で 610 です。3 号機のガスは入りません。",
+            "ms": "Pencucian RM270 campur motor RM340 ialah RM610. Gas untuk unit 3 tidak termasuk."
+          }
+        },
+        {
+          "id": "p7-020-q3",
+          "prompt": "When does the shop NOT want the work done?",
+          "options": [
+            "Before 10 a.m.",
+            "On delivery days",
+            "On Mondays",
+            "This month"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "\"Any day except Thursday\", because deliveries come then.",
+            "ja": "配達が来る木曜以外なら、いつでもいいと言っています。",
+            "ms": "Mana-mana hari kecuali Khamis, kerana barang dihantar pada hari itu."
+          }
+        }
+      ]
     }
   ]
 }

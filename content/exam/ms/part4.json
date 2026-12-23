@@ -511,6 +511,518 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p4-009",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement at an LRT station",
+        "ja": "LRT の駅のアナウンス"
+      },
+      "script": [
+        {
+          "text": "Perhatian kepada semua penumpang. Eskalator di pintu B sedang dibaiki. Sila gunakan tangga atau lif di pintu A. Penumpang yang membawa kereta sorong bayi dinasihatkan menggunakan lif. Tren seterusnya ke Gombak akan tiba dalam masa empat minit. Terima kasih."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-009-q1",
+          "prompt": "Apakah yang tidak boleh digunakan?",
+          "options": [
+            "Tangga",
+            "Pintu A",
+            "Eskalator",
+            "Lif"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "The escalator at gate B is being repaired.",
+            "ja": "B 出口のエスカレーターが修理中です。"
+          }
+        },
+        {
+          "id": "ms-p4-009-q2",
+          "prompt": "Siapakah yang patut menggunakan lif?",
+          "options": [
+            "Kakitangan stesen sahaja",
+            "Orang yang membawa kereta sorong bayi",
+            "Orang yang lambat",
+            "Orang yang mahu ke Gombak"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Kereta sorong bayi» is a pram.",
+            "ja": "kereta sorong bayi は「ベビーカー」です。"
+          }
+        },
+        {
+          "id": "ms-p4-009-q3",
+          "prompt": "Bilakah tren seterusnya akan tiba?",
+          "options": [
+            "Empat minit lagi",
+            "Empat jam lagi",
+            "Setiap empat minit",
+            "Pukul empat"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Dalam masa empat minit»: in four minutes, not every four minutes.",
+            "ja": "「四分後」です。「四分おき」ではありません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-010",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A message from a friend",
+        "ja": "友達からの音声メッセージ"
+      },
+      "script": [
+        {
+          "text": "Hai Kana, Siti ni. Malam ni jadi tak makan sama-sama? Saya dah sampai rumah, tengah masak kari ayam. Awak tak payah bawa apa-apa, tapi kalau singgah kedai, tolong belikan ais. Peti ais saya buat hal. Datanglah lepas pukul tujuh. Oh ya, adik saya pun ada. Dia nak sangat jumpa awak."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-010-q1",
+          "prompt": "Mengapakah Siti menghantar mesej ini?",
+          "options": [
+            "Untuk menjual peti ais",
+            "Untuk memberitahu dia lambat",
+            "Untuk meminta resipi kari",
+            "Untuk mengajak Kana makan malam"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "She is cooking and asks Kana to come after seven.",
+            "ja": "カレーを作っているので、七時過ぎに来てと誘っています。"
+          }
+        },
+        {
+          "id": "ms-p4-010-q2",
+          "prompt": "Apakah yang mungkin dibeli oleh Kana?",
+          "options": [
+            "Nasi",
+            "Ayam",
+            "Minuman",
+            "Ais"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Tolong belikan ais.» Nothing else is needed.",
+            "ja": "頼まれたのは氷だけです。"
+          }
+        },
+        {
+          "id": "ms-p4-010-q3",
+          "prompt": "Apakah maksud “peti ais saya buat hal”?",
+          "options": [
+            "Peti aisnya rosak.",
+            "Peti aisnya penuh.",
+            "Peti aisnya dibuat di Malaysia.",
+            "Peti aisnya baru dibeli."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "«Buat hal» is «to act up», about a machine or a person.",
+            "ja": "buat hal は「調子が悪い、問題を起こす」という言い方です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-011",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A talk before a swimming class",
+        "ja": "水泳教室の前の説明"
+      },
+      "script": [
+        {
+          "text": "Selamat pagi, semua. Sebelum masuk ke dalam air, mandi dulu, ya. Jangan berlari di tepi kolam kerana lantainya licin. Kelas kita empat puluh lima minit. Kolam kecil untuk yang baru belajar, dan kolam besar untuk yang sudah boleh berenang lima puluh meter. Kalau tak pasti, pilih yang kecil dulu."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-011-q1",
+          "prompt": "Apakah yang perlu dibuat dahulu?",
+          "options": [
+            "Masuk ke kolam kecil",
+            "Mandi",
+            "Berenang lima puluh meter",
+            "Berlari"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "«Sebelum masuk ke dalam air, mandi dulu.»",
+            "ja": "水に入る前に、まずシャワーを浴びます。"
+          }
+        },
+        {
+          "id": "ms-p4-011-q2",
+          "prompt": "Mengapakah mereka tidak boleh berlari?",
+          "options": [
+            "Kolam itu terlalu kecil.",
+            "Mereka akan lewat.",
+            "Mereka mungkin tergelincir.",
+            "Air akan menjadi kotor."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "«Lantainya licin»: the floor is slippery.",
+            "ja": "床が滑りやすいからです。"
+          }
+        },
+        {
+          "id": "ms-p4-011-q3",
+          "prompt": "Siapakah yang patut memilih kolam kecil?",
+          "options": [
+            "Orang yang datang lambat",
+            "Kanak-kanak sahaja",
+            "Orang yang tidak pasti kebolehannya",
+            "Orang yang sudah pandai berenang"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Beginners, and anyone who is not sure.",
+            "ja": "初心者と、自信がない人は小さいプールです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-012",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A radio advertisement for a course",
+        "ja": "講座のラジオ広告"
+      },
+      "script": [
+        {
+          "text": "Ramai yang mahu berniaga kecil-kecilan, tetapi tidak tahu hendak bermula di mana. Sertai Kursus Niaga Hujung Minggu di Klang, empat hari Sabtu berturut-turut. Anda akan belajar mengira kos, mengambil gambar produk dengan telefon, dan melayan pelanggan yang cerewet. Yuran RM200, tetapi separuh dipulangkan jika anda hadir setiap minggu. Pendaftaran ditutup lima belas hari bulan ini."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-012-q1",
+          "prompt": "Untuk siapakah kursus ini?",
+          "options": [
+            "Pelanggan yang cerewet",
+            "Pemilik syarikat besar",
+            "Jurugambar profesional",
+            "Orang yang mahu memulakan perniagaan kecil"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "«Ramai yang mahu berniaga kecil-kecilan…»",
+            "ja": "小さな商売を始めたい人向けの講座です。"
+          }
+        },
+        {
+          "id": "ms-p4-012-q2",
+          "prompt": "Berapakah kos sebenar bagi orang yang hadir setiap minggu?",
+          "options": [
+            "RM200",
+            "RM100",
+            "RM400",
+            "Percuma"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The fee is RM200, and half comes back with full attendance.",
+            "ja": "受講料は 200 リンギットで、毎週出席すれば半分戻ります。"
+          }
+        },
+        {
+          "id": "ms-p4-012-q3",
+          "prompt": "Apakah yang TIDAK diajar dalam kursus ini?",
+          "options": [
+            "Cara membina laman web",
+            "Cara melayan pelanggan",
+            "Cara mengira kos",
+            "Cara mengambil gambar"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Costs, product photos and customers are mentioned. A website is not.",
+            "ja": "原価の計算、写真、客への対応は出てきますが、ウェブサイトの話はありません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-013",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A guide speaks in a rainforest",
+        "ja": "森のガイドの話"
+      },
+      "script": [
+        {
+          "text": "Kita berhenti sekejap di sini. Pokok besar di belakang saya ini pokok tualang, tingginya lebih kurang lapan puluh meter. Lebah suka bersarang di atasnya kerana batangnya licin, jadi beruang tak boleh panjat. Orang dulu memanjatnya pada waktu malam untuk mengambil madu. Sekarang, tolong senyap sebentar. Kalau bernasib baik, kita boleh dengar bunyi enggang."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-013-q1",
+          "prompt": "Mengapakah lebah memilih pokok ini?",
+          "options": [
+            "Pokok ini berbunga sepanjang tahun.",
+            "Orang tidak datang ke sini.",
+            "Batangnya lembut.",
+            "Beruang tidak dapat memanjatnya."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The trunk is smooth, so bears can't climb it.",
+            "ja": "幹がつるつるで、クマが登れないからです。"
+          }
+        },
+        {
+          "id": "ms-p4-013-q2",
+          "prompt": "Bilakah orang dahulu mengambil madu?",
+          "options": [
+            "Pada waktu malam",
+            "Pada musim buah",
+            "Selepas hujan",
+            "Pada waktu pagi"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Orang dulu memanjatnya pada waktu malam.»",
+            "ja": "昔の人は夜に登って、はちみつを取りました。"
+          }
+        },
+        {
+          "id": "ms-p4-013-q3",
+          "prompt": "Apakah yang akan dibuat oleh pelawat sekarang?",
+          "options": [
+            "Mengambil gambar lebah",
+            "Mendengar bunyi burung",
+            "Memanjat pokok",
+            "Merasa madu"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "He asks for silence, to hear the hornbills (enggang).",
+            "ja": "静かにして、サイチョウ（enggang）の声を聞きます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-014",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A supervisor speaks to factory workers",
+        "ja": "工場の朝礼"
+      },
+      "script": [
+        {
+          "text": "Selamat pagi. Saya nak mulakan dengan berita baik: seratus hari tanpa kemalangan. Tahniah. Tapi semalam saya nampak dua orang membuka topi keselamatan kerana panas. Saya faham, memang panas. Sebab itu mulai Isnin, kita tambah kipas dan rehat sepuluh minit setiap dua jam. Sebagai balasan, topi itu tak boleh dibuka langsung di kawasan kerja. Setuju?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-014-q1",
+          "prompt": "Apakah berita baik itu?",
+          "options": [
+            "Topi baharu telah sampai",
+            "Kilang akan bercuti pada hari Isnin",
+            "Tiada kemalangan selama seratus hari",
+            "Gaji akan dinaikkan"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Seratus hari tanpa kemalangan»: a hundred days without an accident.",
+            "ja": "百日間、事故がありませんでした。"
+          }
+        },
+        {
+          "id": "ms-p4-014-q2",
+          "prompt": "Apakah sikap penyelia terhadap pekerja yang membuka topi?",
+          "options": [
+            "Dia menyalahkan syarikat pembekal topi.",
+            "Dia mahu menghukum mereka.",
+            "Dia faham, tetapi tetap tegas.",
+            "Dia tidak kisah langsung."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He agrees that it is hot and helps with that, but the hats must stay on.",
+            "ja": "暑いのは理解して対策もするけれど、ヘルメットは必ずかぶるように言っています。"
+          }
+        },
+        {
+          "id": "ms-p4-014-q3",
+          "prompt": "Apakah yang akan berlaku mulai Isnin?",
+          "options": [
+            "Kerja bermula dua jam lebih awal.",
+            "Ada rehat pendek setiap dua jam.",
+            "Topi tidak perlu dipakai.",
+            "Kipas lama akan dibuang."
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "More fans, and ten minutes of rest every two hours.",
+            "ja": "扇風機が増え、二時間ごとに十分の休憩が入ります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-015",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "Part of a talk about money",
+        "ja": "お金についての講演の一部"
+      },
+      "script": [
+        {
+          "text": "Ibu saya tak pernah belajar kewangan. Tapi dia ada tiga tin biskut di atas almari. Satu untuk makan, satu untuk sekolah, satu lagi dia panggil “tin jangan tanya”. Kami adik-beradik fikir tin itu untuk barang kemas. Rupa-rupanya, bila bapa saya hilang kerja, tin itulah yang bayar sewa rumah lapan bulan. Hari ini orang panggil itu dana kecemasan. Ibu saya panggil itu tidur lena."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-015-q1",
+          "prompt": "Apakah mesej utama penceramah?",
+          "options": [
+            "Biskut boleh dijual untuk mendapat wang.",
+            "Beli barang kemas untuk anak-anak.",
+            "Jangan percaya kepada bank.",
+            "Simpan wang untuk waktu susah."
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "The third tin was an emergency fund that paid the rent for eight months.",
+            "ja": "三つ目の缶は、いざというときの備えでした。"
+          }
+        },
+        {
+          "id": "ms-p4-015-q2",
+          "prompt": "Untuk apakah “tin jangan tanya” sebenarnya?",
+          "options": [
+            "Untuk kecemasan keluarga",
+            "Untuk yuran sekolah",
+            "Untuk barang kemas ibunya",
+            "Untuk membeli biskut"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The children guessed jewellery, but «rupa-rupanya» shows what it really was.",
+            "ja": "rupa-rupanya は「実は」です。宝石ではなく、緊急時のためのお金でした。"
+          }
+        },
+        {
+          "id": "ms-p4-015-q3",
+          "prompt": "Apakah maksud “ibu saya panggil itu tidur lena”?",
+          "options": [
+            "Tin itu disimpan di bilik tidur.",
+            "Ibunya terlalu letih bekerja.",
+            "Wang simpanan membuat hatinya tenang.",
+            "Ibunya suka tidur awal."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "With savings in the tin, she could sleep well at night.",
+            "ja": "備えがあるから、安心してぐっすり眠れるという意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-016",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speaker at a school event",
+        "ja": "学校の行事でのスピーチ"
+      },
+      "script": [
+        {
+          "text": "Terima kasih, cikgu. Saya diminta bercakap tentang kejayaan, tapi izinkan saya bercakap tentang markah Matematik saya di sekolah ini: dua puluh tiga. Daripada seratus. Cikgu Halim, yang duduk di depan itu, tidak marah. Dia tanya, “Yang dua puluh tiga ini, macam mana kamu dapat?” Kami mula dari situ. Hari ini saya jurutera jambatan. Jadi, adik-adik, jangan malu dengan nombor kecil. Tanya apa yang betul dulu."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-016-q1",
+          "prompt": "Apakah pekerjaan penceramah sekarang?",
+          "options": [
+            "Pengetua sekolah",
+            "Jurutera",
+            "Guru Matematik",
+            "Pemandu lori"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Hari ini saya jurutera jambatan»: a bridge engineer.",
+            "ja": "今は橋の技術者です。"
+          }
+        },
+        {
+          "id": "ms-p4-016-q2",
+          "prompt": "Apakah yang istimewa tentang soalan Cikgu Halim?",
+          "options": [
+            "Dia melihat bahagian yang betul dahulu.",
+            "Dia bertanya di hadapan semua orang.",
+            "Dia mahu tahu siapa yang meniru.",
+            "Dia menunjukkan bahawa dia marah."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He asked how the pupil had earned those 23 marks, not how he had lost 77.",
+            "ja": "失った 77 点ではなく、取れた 23 点に目を向けました。"
+          }
+        },
+        {
+          "id": "ms-p4-016-q3",
+          "prompt": "Apakah nasihat penceramah kepada pelajar?",
+          "options": [
+            "Sembunyikan markah yang rendah.",
+            "Jangan bertanya kepada guru.",
+            "Pilih mata pelajaran yang mudah.",
+            "Mulakan dengan apa yang sudah kamu boleh buat."
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "«Tanya apa yang betul dulu»: build on what you got right.",
+            "ja": "できている所から始めよう、と伝えています。"
+          }
+        }
+      ]
     }
   ]
 }

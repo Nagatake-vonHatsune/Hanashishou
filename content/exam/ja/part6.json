@@ -603,6 +603,382 @@
           }
         }
       ]
+    },
+    {
+      "id": "ja-p6-009",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "店をお休みします",
+          "body": "いつもありがとうございます。七月二十日から二十四日まで、店を{{1}}。家族で北海道へ行きます。\n\n{{2}} パンの予約は、七月十八日まで受け付けます。電話でも、店でも{{3}}。\n\n二十五日からは、いつもどおり朝七時に開けます。北海道のチーズを{{4}}、新しいパンも作る予定です。お楽しみに。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-009-q1",
+          "options": [
+            "休みたがります",
+            "休みます",
+            "休めました",
+            "休んでください"
+          ],
+          "answer": 1,
+          "skill": "verb-form",
+          "why": {
+            "en": "The shop announces its own plan, so the plain polite form is right.",
+            "ms": "Kedai memberitahu rancangannya sendiri, jadi bentuk sopan biasa yang sesuai."
+          }
+        },
+        {
+          "id": "ja-p6-009-q2",
+          "options": [
+            "パンは、焼いた日に食べてください。",
+            "七月は、雨の日が多いです。",
+            "二十五日に食べたい方は、早めにご予約ください。",
+            "北海道は、冬がとても寒いです。"
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "The next sentence says until when orders are taken, so this one must bring up ordering.",
+            "ms": "Ayat seterusnya menyebut tarikh akhir tempahan, jadi ayat ini mesti tentang tempahan."
+          }
+        },
+        {
+          "id": "ja-p6-009-q3",
+          "options": [
+            "かまいません",
+            "いけません",
+            "足りません",
+            "わかりません"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "By phone or in the shop, either is fine: でもかまいません.",
+            "ms": "Melalui telefon atau di kedai, kedua-duanya boleh: でもかまいません."
+          }
+        },
+        {
+          "id": "ja-p6-009-q4",
+          "options": [
+            "使ったら",
+            "使うと",
+            "使えば",
+            "使って"
+          ],
+          "answer": 3,
+          "skill": "pattern",
+          "why": {
+            "en": "チーズを使って〜を作る: using the cheese, make new bread.",
+            "ms": "チーズを使って〜を作る: membuat roti baharu dengan menggunakan keju itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-010",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "差出人：ハン",
+            "宛先：小林先生",
+            "件名：来週の授業"
+          ],
+          "body": "小林先生\n\nハンです。来週の月曜日、大使館へパスポートを{{1}}に行かなければなりません。そのため、授業に三十分ぐらい{{2}}と思います。\n\n{{3}} 終わったら、すぐ学校へ行きます。\n\n月曜日に出す宿題は、金曜日に{{4}}いいですか。よろしくお願いします。\n\nハン"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-010-q1",
+          "options": [
+            "取る",
+            "取って",
+            "取った",
+            "取り"
+          ],
+          "answer": 3,
+          "skill": "verb-form",
+          "why": {
+            "en": "The ます stem + に行く says why you go: 取りに行く.",
+            "ms": "Pangkal ます + に行く menyatakan tujuan pergi: 取りに行く."
+          }
+        },
+        {
+          "id": "ja-p6-010-q2",
+          "options": [
+            "止まる",
+            "急ぐ",
+            "遅れる",
+            "過ごす"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "授業に遅れる is to be late for class.",
+            "ms": "授業に遅れる bermaksud lewat ke kelas."
+          }
+        },
+        {
+          "id": "ja-p6-010-q3",
+          "options": [
+            "大使館は、午前中しか開いていないんです。",
+            "パスポートは、赤い色です。",
+            "月曜日の授業は、とても好きです。",
+            "先生は、いつ大使館へ行きますか。"
+          ],
+          "answer": 0,
+          "skill": "insert",
+          "why": {
+            "en": "んです explains why Han can't go after class. Then 終わったら follows naturally.",
+            "ms": "んです menerangkan sebab Han tidak boleh pergi selepas kelas. Kemudian 終わったら menyusul."
+          }
+        },
+        {
+          "id": "ja-p6-010-q4",
+          "options": [
+            "出すと",
+            "出しても",
+            "出したら",
+            "出しながら"
+          ],
+          "answer": 1,
+          "skill": "pattern",
+          "why": {
+            "en": "てもいいですか asks permission to hand it in early.",
+            "ms": "てもいいですか meminta izin untuk menghantarnya lebih awal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-011",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "web",
+          "title": "自転車の貸し出しについて",
+          "body": "駅前の自転車は、どなたでも借りることができます。まず、携帯電話で会員の登録を{{1}}。二、三分で終わります。\n\n料金は、最初の三十分が百五十円で、{{2}}は十五分ごとに百円かかります。返す場所は、借りた場所と同じ{{3}}かまいません。\n\n{{4}} その場合は、写真を撮って、画面の「連絡」からお知らせください。料金はいただきません。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-011-q1",
+          "options": [
+            "済ませてください",
+            "済ませました",
+            "済ませています",
+            "済ませるでしょう"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "まず plus a step to follow needs an instruction: 〜てください.",
+            "ms": "まず diikuti langkah yang perlu dibuat, jadi gunakan arahan: 〜てください."
+          }
+        },
+        {
+          "id": "ja-p6-011-q2",
+          "options": [
+            "その間",
+            "その後",
+            "その前",
+            "その上"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "After the first thirty minutes, the price changes: その後.",
+            "ms": "Selepas tiga puluh minit pertama, harganya berubah: その後."
+          }
+        },
+        {
+          "id": "ja-p6-011-q3",
+          "options": [
+            "でないと",
+            "でなければ",
+            "になったら",
+            "でなくても"
+          ],
+          "answer": 3,
+          "skill": "pattern",
+          "why": {
+            "en": "でなくてもかまいません: it need not be the same place. The others are conditions («if»), which don't go with かまいません.",
+            "ms": "でなくてもかまいません: tidak semestinya tempat yang sama."
+          }
+        },
+        {
+          "id": "ja-p6-011-q4",
+          "options": [
+            "自転車は、健康にもいいと言われています。",
+            "会員は、今年一万人になりました。",
+            "乗る前に、壊れている所を見つけることもあります。",
+            "雨の日は、バスのほうが便利です。"
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "その場合 (in that case) and the photo point to a problem with the bicycle.",
+            "ms": "その場合 (dalam keadaan itu) dan gambar menunjukkan ada masalah pada basikal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-012",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "letter",
+          "head": [
+            "山口様"
+          ],
+          "body": "雨の季節になりましたが、お変わりありませんか。\n\n先日は、お忙しい中、工場をご案内{{1}}、ありがとうございました。特に、機械を止めずに検査をする方法は、大変勉強になりました。{{2}}\n\n教えていただいた方法を、さっそく私たちの工場でも試して{{3}}。まだ始めたばかりですが、検査の時間が{{4}}短くなりました。\n\n次は、ぜひ私たちの工場にもお越しください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-012-q1",
+          "options": [
+            "申し上げ",
+            "くださり",
+            "になり",
+            "いたし"
+          ],
+          "answer": 1,
+          "skill": "keigo",
+          "why": {
+            "en": "The reader showed them round, so use respect: ご案内くださり. ご案内いたす would be the writer's own act.",
+            "ms": "Pembaca yang membawa mereka melawat, jadi gunakan bahasa hormat: ご案内くださり."
+          }
+        },
+        {
+          "id": "ja-p6-012-q2",
+          "options": [
+            "機械の値段は、去年より上がりました。",
+            "雨のため、見学は中止になりました。",
+            "帰りの電車でも、ずっとその話をしていました。",
+            "その日は、別の用事で行けませんでした。"
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "It shows how impressed they were. The visit took place, so the other two about not going can't be right.",
+            "ms": "Ayat ini menunjukkan betapa mereka kagum. Lawatan itu memang berlaku, jadi ayat «tidak dapat pergi» tidak sesuai."
+          }
+        },
+        {
+          "id": "ja-p6-012-q3",
+          "options": [
+            "あります",
+            "しまいます",
+            "おきます",
+            "います"
+          ],
+          "answer": 3,
+          "skill": "pattern",
+          "why": {
+            "en": "試しています: they are trying it now, as the next line shows.",
+            "ms": "試しています: mereka sedang mencubanya, seperti yang ditunjukkan oleh ayat seterusnya."
+          }
+        },
+        {
+          "id": "ja-p6-012-q4",
+          "options": [
+            "かなり",
+            "めったに",
+            "必ずしも",
+            "少しも"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "かなり is «quite a lot». The other three need a negative.",
+            "ms": "かなり bermaksud «agak banyak». Tiga yang lain memerlukan bentuk negatif."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p6-013",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "「聞く」という仕事",
+          "body": "ある町の図書館に、本を貸さない窓口がある。座っているのは、元教師の原田さん、七十二歳。訪れた人の話を、三十分、ただ聞く。助言は{{1}}。\n\n「初めは、つい何か言いたくなりました」と原田さんは笑う。「でも、話しているうちに、皆さん、自分で答えを{{2}}んです。」\n\n相談の内容は様々だ。仕事、介護、隣の家の犬。{{3}} 話し終えた人の多くが、「すっきりした」と言って帰っていく。\n\n解決を急ぐ時代{{4}}、黙って聞いてくれる人の価値は、むしろ高まっているのかもしれない。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p6-013-q1",
+          "options": [
+            "しなさい",
+            "しない",
+            "させない",
+            "しよう"
+          ],
+          "answer": 1,
+          "skill": "verb-form",
+          "why": {
+            "en": "He only listens, so he gives no advice: 助言はしない.",
+            "ms": "Dia hanya mendengar, jadi dia tidak memberi nasihat: 助言はしない."
+          }
+        },
+        {
+          "id": "ja-p6-013-q2",
+          "options": [
+            "見直していく",
+            "見送っていく",
+            "見逃していく",
+            "見つけていく"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "答えを見つける is to find an answer. 見逃す is to miss it.",
+            "ms": "答えを見つける bermaksud menemui jawapan. 見逃す bermaksud terlepas pandang."
+          }
+        },
+        {
+          "id": "ja-p6-013-q3",
+          "options": [
+            "原田さんは、犬を三匹飼っている。",
+            "そのため、窓口は来月から有料になる。",
+            "しかし、帰るときの表情はよく似ている。",
+            "図書館の本は、年々増えている。"
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "The topics are all different, but the next line says most people leave feeling the same.",
+            "ms": "Topiknya berbeza-beza, tetapi ayat seterusnya menyatakan kebanyakan orang pulang dengan perasaan yang sama."
+          }
+        },
+        {
+          "id": "ja-p6-013-q4",
+          "options": [
+            "だからこそ",
+            "にしては",
+            "のくせに",
+            "だからといって"
+          ],
+          "answer": 0,
+          "skill": "pattern",
+          "why": {
+            "en": "だからこそ: precisely because everyone hurries, a listener is worth more. むしろ supports this.",
+            "ms": "だからこそ: justeru kerana semua orang mahu cepat, pendengar menjadi lebih berharga."
+          }
+        }
+      ]
     }
   ]
 }
