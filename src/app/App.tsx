@@ -2,6 +2,7 @@ import { useEffect, useState } from 'preact/hooks';
 import { go, href, parseLink, useProfile, useRoute } from './hooks';
 import { chipHref, withoutTarget, type LinkTarget, type ReturnChip } from './links';
 import { UpdateBanner } from './UpdateBanner';
+import { FlagButton } from '../feedback/FlagButton';
 import { Home } from '../screens/Home';
 import { Browse } from '../screens/Browse';
 import { Play } from '../screens/Play';
@@ -208,6 +209,7 @@ export function App() {
         <a class="class-chip" href={href.classLesson(classPlace.id)} data-testid="class-chip">📋 {t('classlesson.back')}</a>
       )}
       {route.name === 'play' && !askTarget ? screen : <main class="app-main">{screen}</main>}
+      {!askTarget && <FlagButton screen={route.name} />}
       <UpdateBanner />
     </>
   );
