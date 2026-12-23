@@ -37,6 +37,15 @@ describe('readings outside the scenes', () => {
     expect([...missing].slice(0, 20), `run: node scripts/furigana.mjs (${missing.size} missing)`).toEqual([]);
   });
 
+  it('reads the everyday words a dictionary tool gets wrong', () => {
+    const of = (text: string, word: string) => map[text]?.filter(([a, b]) => text.slice(a, b) === word).map(([, , r]) => r);
+    expect(of('東京の方ですか？', '方')).toEqual(['かた']);
+    expect(of('はい！今、何対何ですか？', '何')).toEqual(['なん', 'なん']);
+    expect(of('うわ！何て答えたんですか？', '何')).toEqual(['なん']);
+    expect(of('もう一杯', '一杯')).toEqual(['いっぱい']);
+    expect(of('お腹が空いた', '空')).toEqual(['す']);
+  });
+
   it('puts each reading over kanji, inside the text, in order', () => {
     for (const [text, spans] of Object.entries(map)) {
       let at = 0;
