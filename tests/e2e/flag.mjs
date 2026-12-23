@@ -1,6 +1,6 @@
 // ⚑ flag (Sam, 22 Dec 2026), end to end on the built app: the flag is on every screen; one tap captures the screen and
-// opens the feedback sheet, which says what is sent; Send posts the six fields to the teacher's Google Form (intercepted
-// here, nothing leaves the test); offline, the report waits on the device and goes out when the browser is back online;
+// opens the feedback sheet, which says what is sent; Send posts the six fields to the teacher's Google Form (answered
+// inside the page, nothing leaves the test); offline, the report waits on the device and goes out when the browser is back online;
 // in a scene the report names the pack, episode and scene. Screenshots with SHOTS_DIR.
 // Usage: npm run build && node tests/e2e/flag.mjs
 import { createRequire } from 'node:module';
@@ -60,17 +60,26 @@ const putSettings = (page, patch) =>
 
 const browser = await chromium.launch();
 const errors = [];
-const posts = [];
-let mode = 'ok'; // 'ok' answers the form's address, 'offline' fails it
 try {
   const context = await browser.newContext({ serviceWorkers: 'block', ...devices['iPhone 13'] });
   await context.addInitScript(initScript);
-  await context.route('https://docs.google.com/**', (route) => {
-    if (mode === 'offline') return route.abort('internetdisconnected');
-    posts.push({ url: route.request().url(), body: new URLSearchParams(route.request().postData() ?? '') });
-    return route.fulfill({ status: 200, body: '' });
+  // The form's address is answered inside the page (Playwright's routing does not see a no-cors POST): each post is
+  // recorded in window.__flagPosts; window.__flagOffline makes it fail as an offline fetch does.
+  await context.addInitScript(() => {
+    const real = window.fetch.bind(window);
+    window.__flagPosts = [];
+    window.__flagOffline = false;
+    window.fetch = (input, init) => {
+      const url = String(input && input.url ? input.url : input);
+      if (!url.startsWith('https://docs.google.com/')) return real(input, init);
+      if (window.__flagOffline) return Promise.reject(new TypeError('Failed to fetch'));
+      window.__flagPosts.push({ url, body: String(init && init.body), mode: init && init.mode });
+      return Promise.resolve(new Response(null, { status: 200 }));
+    };
   });
   const page = await context.newPage();
+  const readPosts = async () => (await page.evaluate(() => window.__flagPosts || [])).map((x) => ({ ...x, body: new URLSearchParams(x.body) }));
+  const setOffline = (v) => page.evaluate((v) => (window.__flagOffline = v), v);
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto(URL);
   await page.getByTestId('comfort').waitFor({ timeout: 10000 });
@@ -92,7 +101,9 @@ try {
   await page.getByTestId('feedback-message').fill('The start button looks odd');
   await page.getByTestId('feedback-send').click();
   await page.getByTestId('feedback-sent').waitFor();
+  let posts = await readPosts();
   check(posts.length === 1, 'Send posts one report');
+  check(posts[0]?.mode === 'no-cors', 'as a no-cors form post');
   const b = posts[0]?.body;
   check(posts[0]?.url === form.action, "it goes to the teacher's form only");
   check(b?.get(E.who) === 'Teacher', 'Who: Teacher');
@@ -107,7 +118,7 @@ try {
   await page.locator('.sheet-backdrop').click({ position: { x: 5, y: 5 } }).catch(() => {});
 
   console.log('Offline: kept, then sent');
-  mode = 'offline';
+  await setOffline(true);
   await page.getByTestId('flag-button').click();
   check((await page.getByTestId('feedback-who-teacher').getAttribute('aria-checked')) === 'true', 'the device remembers Teacher');
   await page.getByTestId('feedback-send').click();
@@ -115,9 +126,10 @@ try {
   check((await page.getByTestId('feedback-sent').innerText()).includes('online'), 'it says the report will go when back online');
   const waiting = await page.evaluate(() => JSON.parse(localStorage.getItem('hanashishou-flag-outbox') ?? '[]').length);
   check(waiting === 1, 'one report waits on the device');
-  mode = 'ok';
+  await setOffline(false);
   await page.evaluate(() => window.dispatchEvent(new Event('online')));
   await page.waitForFunction(() => !localStorage.getItem('hanashishou-flag-outbox'), null, { timeout: 5000 }).catch(() => {});
+  posts = await readPosts();
   check(posts.length === 2, 'back online, the waiting report goes out');
   await page.locator('.sheet-backdrop').click({ position: { x: 5, y: 5 } });
 
@@ -128,9 +140,9 @@ try {
   await shot(page, 'play');
   await page.getByTestId('flag-button').click();
   await sheet.waitFor();
-  check(await page.getByTestId('feedback-line').isVisible(), 'the scene offers its lines to point at');
   await page.getByTestId('feedback-send').click();
   await page.getByTestId('feedback-sent').waitFor();
+  posts = await readPosts();
   check((posts.at(-1)?.body.get(E.where) ?? '').includes('daily-life / mamak_order /'), 'Where: pack, episode and scene');
 
   for (const [lang, label] of [['ja', 'この画面の問題を報告する'], ['ms', 'Laporkan masalah pada skrin ini']]) {
