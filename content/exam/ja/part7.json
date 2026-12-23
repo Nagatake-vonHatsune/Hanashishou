@@ -1157,6 +1157,440 @@
           }
         }
       ]
+    },
+    {
+      "id": "ja-p7-018",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "form",
+          "title": "図書館　本の予約カード",
+          "body": "名前：グエン・ティ・ラン\n\n電話：090-5550-0134\n\n本の名前：「はじめての日本料理」\n\n予約した日：四月二日\n\n受け取る場所：駅前図書館\n\n連絡の方法：電話ではなく、メールでお願いします。\n\n図書館から：四月九日に本が届きました。十六日までに取りに来てください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-018-q1",
+          "prompt": "図書館は、どうやってランさんに連絡しますか。",
+          "options": [
+            "電話で",
+            "手紙で",
+            "駅の前で会って",
+            "メールで"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "She asks for email, not a phone call.",
+            "ms": "Dia meminta e-mel, bukan panggilan telefon."
+          }
+        },
+        {
+          "id": "ja-p7-018-q2",
+          "prompt": "ランさんは、いつまでに図書館へ行きますか。",
+          "options": [
+            "四月二日",
+            "四月九日",
+            "四月十六日",
+            "四月十九日"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "The library's note at the bottom gives the last day.",
+            "ms": "Catatan perpustakaan di bawah menyebut hari terakhir."
+          }
+        },
+        {
+          "id": "ja-p7-018-q3",
+          "prompt": "ランさんは、おそらく何がしたいですか。",
+          "options": [
+            "日本の料理を作りたい。",
+            "電話を買いたい。",
+            "料理の本を売りたい。",
+            "駅前で働きたい。"
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "The book is «First steps in Japanese cooking».",
+            "ms": "Buku itu bertajuk «Masakan Jepun untuk pemula»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-019",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "chat",
+          "title": "グループ：日曜日のハイキング",
+          "body": "さくら（9:10）：明日の天気、午後から雨だって。\n\nジョン（9:12）：えー。じゃあ、やめる？\n\nさくら（9:13）：ううん、早く出ない？七時に駅はどう？十二時には帰れるよ。\n\nマリア（9:15）：七時！でも、がんばる。お弁当は要らないね。\n\nジョン（9:16）：帰ってから、駅前でラーメンを食べようよ。\n\nさくら（9:17）：賛成！じゃ、飲み物だけ持ってきてね。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-019-q1",
+          "prompt": "三人は、どうして早く出ますか。",
+          "options": [
+            "駅前の店が早く閉まるから",
+            "午後、雨が降るから",
+            "電車が少ないから",
+            "お弁当を作るから"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "Rain is expected from the afternoon.",
+            "ms": "Hujan dijangka turun pada sebelah petang."
+          }
+        },
+        {
+          "id": "ja-p7-019-q2",
+          "prompt": "明日、何を持っていきますか。",
+          "options": [
+            "何も要らない",
+            "ラーメン",
+            "飲み物",
+            "お弁当"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "飲み物だけ持ってきてね: bring only something to drink.",
+            "ms": "Bawa minuman sahaja."
+          }
+        },
+        {
+          "id": "ja-p7-019-q3",
+          "prompt": "「賛成！」と同じ意味の言葉は、どれですか。",
+          "options": [
+            "いいね！",
+            "どうして？",
+            "だめだよ！",
+            "ごめんね！"
+          ],
+          "answer": 0,
+          "skill": "synonym",
+          "why": {
+            "en": "賛成 is «I agree», said to the idea of noodles.",
+            "ms": "賛成 bermaksud «setuju», jawapan kepada cadangan makan ramen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-020",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "schedule",
+          "title": "子ども科学館　土曜日のプログラム",
+          "body": "10:00　星の話（四十分）　二階　無料\n\n11:00　水のロケットを作ろう（一時間）　庭　三百円　十歳以上\n\n13:30　科学の映画（三十分）　二階　無料\n\n14:30　虫の絵を描こう（一時間）　一階　百円　何歳でも\n\n「ロケット」と「絵」は、十時から入り口で申し込んでください。それぞれ二十人までです。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-020-q1",
+          "prompt": "六歳の子どもができないのは、どれですか。",
+          "options": [
+            "虫の絵を描くこと",
+            "星の話を聞くこと",
+            "映画を見ること",
+            "ロケットを作ること"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "The rocket is for ages ten and up.",
+            "ms": "Aktiviti roket untuk umur sepuluh tahun ke atas."
+          }
+        },
+        {
+          "id": "ja-p7-020-q2",
+          "prompt": "お金がかからないプログラムは、いくつありますか。",
+          "options": [
+            "四つ",
+            "二つ",
+            "三つ",
+            "一つ"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "The star talk and the film are 無料.",
+            "ms": "Ceramah bintang dan filem adalah percuma (無料)."
+          }
+        },
+        {
+          "id": "ja-p7-020-q3",
+          "prompt": "正しくないものは、どれですか。",
+          "options": [
+            "絵のプログラムは、二十人までだ。",
+            "星の話は、二階で聞ける。",
+            "ロケットは、外で作る。",
+            "映画を見る前に、申し込まなければならない。"
+          ],
+          "answer": 3,
+          "skill": "not-true",
+          "why": {
+            "en": "Only the rocket and the drawing need signing up.",
+            "ms": "Hanya aktiviti roket dan melukis yang perlu didaftar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-021",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "差出人：松田（緑町テニスクラブ）",
+            "宛先：スポーツの店　ラリー",
+            "日付：九月三日"
+          ],
+          "body": "お世話になっております。\n\n先日は、見積書をお送りいただき、ありがとうございます。シャツは、背中にクラブの名前を入れた物を、十二枚お願いいたします。帽子は、今回は見送ることにしました。\n\n大会が九月二十八日にありますので、その一週間前までに届くと助かります。間に合わない場合は、名前を入れなくても構いません。\n\n松田"
+        },
+        {
+          "kind": "invoice",
+          "title": "見積書　スポーツの店　ラリー",
+          "body": "シャツ：一枚　二千円\n\n名前を入れる場合：一枚につき五百円（十枚以上のご注文は無料）\n\n帽子：一つ　千五百円\n\nお届け：ご注文から十日。名前を入れる場合は、十四日。\n\n送料：無料"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-021-q1",
+          "prompt": "テニスクラブは、いくら払いますか。",
+          "options": [
+            "二万四千円",
+            "六千円",
+            "三万円",
+            "四万二千円"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Twelve shirts at 2,000 yen. The names are free for ten or more, and no caps are ordered.",
+            "ms": "Dua belas helai baju pada harga 2,000 yen. Nama dicetak percuma bagi sepuluh helai atau lebih, dan topi tidak dipesan."
+          }
+        },
+        {
+          "id": "ja-p7-021-q2",
+          "prompt": "シャツに名前を入れると、いつごろ届きますか。",
+          "options": [
+            "大会の前の日",
+            "注文した次の日",
+            "大会の十日ぐらい前",
+            "大会が終わったあと"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Fourteen days from 3 September is the 17th, and the event is on the 28th.",
+            "ms": "Empat belas hari dari 3 September ialah 17 hari bulan, dan pertandingan pada 28 hari bulan."
+          }
+        },
+        {
+          "id": "ja-p7-021-q3",
+          "prompt": "「見送ることにしました」は、ここではどういう意味ですか。",
+          "options": [
+            "駅まで送ることにした。",
+            "買わないことにした。",
+            "別の店に頼むことにした。",
+            "よく見て選ぶことにした。"
+          ],
+          "answer": 1,
+          "skill": "synonym",
+          "why": {
+            "en": "見送る can mean to let something pass: no caps this time.",
+            "ms": "見送る juga bermaksud tidak mengambil sesuatu buat masa ini: tiada topi kali ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-022",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "web",
+          "title": "市民プール　監視員募集",
+          "body": "夏の間、プールの安全を守る監視員を募集します。\n\n期間：七月一日～八月三十一日。週四日以上働ける方。\n\n必要なこと：二百メートル以上泳げること。資格は要りません。六月に二日間の講習があり、応急手当も学べます（講習中も時給が出ます）。\n\n時給：千三百円。昼休みは一時間。仕事のない時間は、プールを自由に使えます。\n\n申し込み：五月末までに、市のホームページから。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-022-q1",
+          "prompt": "この仕事に申し込めるのは、どんな人ですか。",
+          "options": [
+            "週に二日だけ働きたい人",
+            "水泳が得意で、夏に週五日働ける人",
+            "八月だけ働きたい人",
+            "資格はあるが、百メートルしか泳げない人"
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "You need 200 metres, four days a week, and both months. No certificate is needed.",
+            "ms": "Pemohon mesti boleh berenang 200 meter, bekerja empat hari seminggu, dan bekerja selama dua bulan itu. Sijil tidak diperlukan."
+          }
+        },
+        {
+          "id": "ja-p7-022-q2",
+          "prompt": "講習について、正しくないものはどれですか。",
+          "options": [
+            "六月に行われる。",
+            "二日間で終わる。",
+            "けがの手当ての方法を習う。",
+            "自分でお金を払って受ける。"
+          ],
+          "answer": 3,
+          "skill": "not-true",
+          "why": {
+            "en": "They are paid during the training: 講習中も時給が出ます.",
+            "ms": "Mereka dibayar semasa latihan: 講習中も時給が出ます."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-023",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "letter",
+          "head": [
+            "自治会の皆様へ"
+          ],
+          "body": "はじめまして。先月、三丁目に越してきたハリムと申します。\n\n昨日、公園の掃除に参加しようと、朝八時に行きましたが、だれもいませんでした。少し一人で掃いて帰りました。日にちを間違えたのでしょうか。\n\n次は、皆さんと一緒にしたいと思っています。必要な物があれば、教えてください。\n\n六月十日\nハリム"
+        },
+        {
+          "kind": "notice",
+          "title": "公園の掃除のお知らせ（三丁目自治会）",
+          "body": "毎月第二日曜日、朝八時から、公園の掃除をしています。\n\n六月から九月までは、暑いので、六時に始めます。一時間ほどで終わります。\n\nほうきは自治会で用意します。手袋だけお持ちください。終わったあと、集会所で冷たい麦茶を飲みましょう。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-023-q1",
+          "prompt": "ハリムさんが行ったとき、なぜだれもいなかったのですか。",
+          "options": [
+            "掃除がもう終わっていたから",
+            "日にちを間違えたから",
+            "公園を間違えたから",
+            "雨で中止になったから"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "From June, cleaning starts at six and takes an hour. At eight, everyone had gone.",
+            "ms": "Mulai Jun, kerja bermula pukul enam dan mengambil masa sejam. Pada pukul lapan, semua orang sudah pulang."
+          }
+        },
+        {
+          "id": "ja-p7-023-q2",
+          "prompt": "次の掃除に、ハリムさんは何を持っていけばいいですか。",
+          "options": [
+            "ほうき",
+            "麦茶",
+            "手袋",
+            "手袋とほうき"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "He asks what he needs, and the notice says only gloves.",
+            "ms": "Dia bertanya apa yang perlu dibawa, dan notis itu menyebut sarung tangan sahaja."
+          }
+        },
+        {
+          "id": "ja-p7-023-q3",
+          "prompt": "ハリムさんは、何のために手紙を書きましたか。",
+          "options": [
+            "掃除をやめたいと伝えるため",
+            "引っ越しの手伝いを頼むため",
+            "公園が汚いと苦情を言うため",
+            "掃除の正しい日時を知るため"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "He wonders whether he had the day wrong, and wants to join next time.",
+            "ms": "Dia tertanya-tanya sama ada dia tersalah hari, dan mahu menyertainya lain kali."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-024",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "直して使う",
+          "body": "祖母の茶わんには、金色の線が一本走っている。割れた所を漆でつなぎ、金で仕上げる「金継ぎ」という方法で直した跡だ。\n\n普通、修理は、傷が見えないようにする。金継ぎは逆だ。壊れたことを隠さず、かえって目立たせる。そこが美しいと言う人は多い。だが、祖母に聞くと、「きれいだからじゃないよ」と笑った。「おじいちゃんが落としたの。謝る代わりに、三か月かけて直してくれた」。\n\n祖父はもういない。線は、少しも薄くならない。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-024-q1",
+          "prompt": "金継ぎは、普通の修理とどう違いますか。",
+          "options": [
+            "時間がかからない。",
+            "傷を完全に隠す。",
+            "直した所を見せる。",
+            "新しい茶わんを使う。"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "Most repairs hide the damage. Kintsugi makes it stand out.",
+            "ms": "Kebanyakan pembaikan menyembunyikan kerosakan. Kintsugi pula menonjolkannya."
+          }
+        },
+        {
+          "id": "ja-p7-024-q2",
+          "prompt": "祖母にとって、金色の線は何を表していますか。",
+          "options": [
+            "祖父の気持ち",
+            "修理の技術の進歩",
+            "茶わんの値段の高さ",
+            "祖父への怒り"
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "He mended it for three months instead of saying sorry in words.",
+            "ms": "Datuk membaikinya selama tiga bulan sebagai ganti ucapan maaf."
+          }
+        },
+        {
+          "id": "ja-p7-024-q3",
+          "prompt": "筆者が一番伝えたいことは、何ですか。",
+          "options": [
+            "古い茶わんは、高く売れる。",
+            "直した跡に、大切な思い出が残っている。",
+            "金継ぎは、だれでも簡単にできる。",
+            "割れた物は、早く捨てるべきだ。"
+          ],
+          "answer": 1,
+          "skill": "main-idea",
+          "why": {
+            "en": "The line keeps the memory of the grandfather: 線は、少しも薄くならない.",
+            "ms": "Garis itu menyimpan kenangan tentang datuk: 線は、少しも薄くならない."
+          }
+        }
+      ]
     }
   ]
 }

@@ -623,6 +623,526 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p2-025",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Di mana tandas, ya?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-025-q1",
+          "options": [
+            "Ya, tandas itu bersih.",
+            "Pukul tiga nanti.",
+            "Terus, lepas tu belah kiri."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Di mana» asks for a place. «Belah kiri» is «on the left».",
+            "ja": "di mana は場所を聞いています。belah kiri は「左側」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-026",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Berapa harga roti ini?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-026-q1",
+          "options": [
+            "Tiga ringgit sebungkus.",
+            "Roti canai sedap di sini.",
+            "Tiga hari lagi."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Berapa harga» asks the price. «Tiga hari lagi» would answer «when».",
+            "ja": "berapa harga は値段を聞いています。「あと三日」は時の答えです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-027",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Hari ini hari apa?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-027-q1",
+          "options": [
+            "Dua puluh hari bulan.",
+            "Khamis.",
+            "Hari ini panas betul."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Hari apa» asks for the day of the week. The date would answer «berapa hari bulan».",
+            "ja": "hari apa は曜日を聞いています。日付なら berapa hari bulan です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-028",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Nak bungkus ke makan sini?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-028-q1",
+          "options": [
+            "Bungkus, ya.",
+            "Dengan kawan saya.",
+            "Ya, sedap sangat."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "At a stall, this asks «takeaway or eat here?». Choose one of the two.",
+            "ja": "屋台で「持ち帰りですか、ここで食べますか」と聞いています。どちらかを答えます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-029",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Awak tinggal dengan siapa?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-029-q1",
+          "options": [
+            "Di Subang Jaya.",
+            "Sejak tahun lepas.",
+            "Seorang saja."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Dengan siapa» asks who with. «Seorang saja» means «just me».",
+            "ja": "dengan siapa は「だれと」です。seorang saja で「一人です」と答えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-030",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Boleh cakap perlahan sikit?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-030-q1",
+          "options": [
+            "Tak, jalan itu tak sibuk.",
+            "Oh, maaf. Saya ulang, ya.",
+            "Boleh, saya nampak."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "The listener asks for slower speech, so the speaker says sorry and repeats.",
+            "ja": "「もう少しゆっくり話して」と頼まれ、謝ってもう一度言います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-031",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Kunci stor dekat siapa?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-031-q1",
+          "options": [
+            "Tadi saya nampak Rina pegang.",
+            "Stor itu dah penuh.",
+            "Dekat dengan stesen."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Dekat siapa» in speech means «who has it?», not «near whom».",
+            "ja": "話し言葉の dekat siapa は「だれが持っている？」という意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-032",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Kenapa lampu ini berkelip-kelip?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-032-q1",
+          "options": [
+            "Sebab saya suka warna itu.",
+            "Pukul tujuh malam.",
+            "Mentolnya dah nak habis kot."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Kot» at the end is «probably». She guesses that the bulb is going.",
+            "ja": "文末の kot は「たぶん」です。電球が切れかけているのだろうと推測しています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-033",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Kita jumpa di lobi atau terus di restoran?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-033-q1",
+          "options": [
+            "Restoran itu tutup semalam.",
+            "Mana-mana pun boleh.",
+            "Ya, saya dah jumpa."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Mana-mana pun boleh» is «either is fine», a natural reply to a choice.",
+            "ja": "mana-mana pun boleh は「どちらでもいい」です。二択への自然な答えです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-034",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Awak dah hantar borang cuti?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-034-q1",
+          "options": [
+            "Ke Langkawi, tiga hari.",
+            "Alamak, terlupa pula.",
+            "Cuti saya seronok."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Alamak» shows she has just remembered. The others talk about the holiday itself.",
+            "ja": "alamak で「しまった、忘れてた」と気づいたことがわかります。ほかは休暇の中身の話です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-035",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Panasnya bilik ini."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-035-q1",
+          "options": [
+            "Teh itu masih panas.",
+            "Ya, bilik ini murah.",
+            "Nanti saya kuatkan penyaman udara."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "A complaint about the heat is also a hint. The reply offers to turn up the air-conditioning.",
+            "ja": "「暑いですね」は遠回しな頼みでもあります。冷房を強くすると申し出ています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-036",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Siapa yang akan ganti Cik Lina minggu depan?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-036-q1",
+          "options": [
+            "Belum ada keputusan lagi.",
+            "Ya, minggu depan.",
+            "Dia ganti tayar kereta."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "Nobody has been chosen yet. «Ganti» here is to stand in for someone.",
+            "ja": "まだ決まっていない、という答えです。この ganti は「代わりをする」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-037",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Awak pernah cuba durian?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-037-q1",
+          "options": [
+            "Saya cuba telefon dia tadi.",
+            "Musimnya bulan Jun.",
+            "Sekali saja, cukuplah."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Pernah» asks about experience. «Once was enough» says he did not enjoy it.",
+            "ja": "pernah は経験を聞いています。「一度で十分」で、好きではなかったとわかります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-038",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Jangan lupa bawa pasport esok, ya."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-038-q1",
+          "options": [
+            "Esok hari Selasa.",
+            "Dah masuk beg pun.",
+            "Saya lupa nama dia."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Dah masuk beg pun» is «it's already in my bag».",
+            "ja": "「もうかばんに入れました」と答えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-039",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Takkanlah semua tiket dah habis?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-039-q1",
+          "options": [
+            "Itulah, saya pun terkejut.",
+            "Ya, saya habiskan semuanya.",
+            "Tiket saya ada dua."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Takkanlah» shows disbelief: «surely not!» He shares the surprise.",
+            "ja": "takkanlah は「まさか」という驚きです。「私もびっくりした」と同じ気持ちを返しています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-040",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Kalau ikut awak, mana satu lebih sesuai?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-040-q1",
+          "options": [
+            "Saya ikut jalan lama.",
+            "Sesuai, terima kasih.",
+            "Yang biru nampak lebih kemas."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Kalau ikut awak» asks for an opinion: «if it were up to you».",
+            "ja": "kalau ikut awak は「あなただったら」と意見を求める言い方です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-041",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Laporan ini panjang sangatlah."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-041-q1",
+          "options": [
+            "Bahagian mana yang patut saya potong?",
+            "Ya, saya baru potong rambut.",
+            "Panjangnya dua meter."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "She takes the comment as a request to shorten it, and asks where.",
+            "ja": "「長すぎる」を「短くしてほしい」と受け取り、どこを削るか聞いています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-042",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Tak menyusahkan awak ke kalau saya tumpang sekali?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-042-q1",
+          "options": [
+            "Tumpang tanya, di mana bank?",
+            "Eh, tak adalah. Memang satu jalan.",
+            "Ya, susah soalan itu."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Tumpang» is to get a lift. «Memang satu jalan» means it is on his way anyway.",
+            "ja": "tumpang は「車に乗せてもらう」です。「どうせ同じ道だから」と気にしないように言っています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-043",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Dengar kata cawangan Ipoh nak ditutup."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-043-q1",
+          "options": [
+            "Cawangan itu tiga tingkat.",
+            "Eh, siapa cakap? Saya baru balik dari sana.",
+            "Tutuplah, sejuk sangat."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Dengar kata» introduces a rumour. She doubts it, because she has just been there.",
+            "ja": "dengar kata は「～らしい」といううわさです。「だれが言ったの？」と疑っています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-044",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Encik nak tunggu, atau nak saya telefon bila siap?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-044-q1",
+          "options": [
+            "Lama lagi ke agaknya?",
+            "Telefon saya dah lama.",
+            "Ya, dah siap pun."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "He can't choose until he knows how long it will take, so he asks.",
+            "ja": "どのくらいかかるかで決めたいので、先に時間を聞いています。"
+          }
+        }
+      ]
     }
   ]
 }

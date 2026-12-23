@@ -346,7 +346,7 @@ Use the browser's built-in Web Speech API (speech synthesis). Implementation req
 
 ## 12.1 Stack (constraints for Claude Code)
 
-- **Static Progressive Web App:** HTML, CSS and JavaScript. Installable to the home screen. A service worker caches the app and all content packs for offline play.
+- **Static Progressive Web App:** HTML, CSS and JavaScript. Installable to the home screen. A service worker caches the app and all content packs for offline play. A file missing during a release answers 404 (`wrangler.jsonc`), so a half-updated copy is never kept; a page whose script or style fails drops the kept copies and opens again (`index.html`, `tests/e2e/half-update.mjs`).
 - **Framework:** Claude Code's choice, but keep it light and free of any runtime server. No external fonts or scripts loaded at runtime (everything bundled, so it works offline).
 - **Story engine:** ink, inkle's open-source (MIT) scripting language for branching narrative, run in the browser by inkjs, its JavaScript port. Stories compile to JSON.
 - **Saving:** on the device only (IndexedDB or localStorage). Include a "reset progress" option.

@@ -543,6 +543,550 @@
           }
         }
       ]
+    },
+    {
+      "id": "p4-009",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A weather forecast",
+        "ja": "天気予報",
+        "ms": "Ramalan cuaca"
+      },
+      "script": [
+        {
+          "text": "Good morning. Here's the weather for Penang. It will be sunny until lunchtime, with a high of thirty-three. Heavy rain will come in from the sea at around two o'clock, so take an umbrella if you're going out this afternoon. The rain should stop by seven. Tomorrow will be cloudy, but dry all day."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-009-q1",
+          "prompt": "When will it start to rain?",
+          "options": [
+            "Before lunch",
+            "In the afternoon",
+            "After seven in the evening",
+            "Tomorrow morning"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Heavy rain comes \"at around two o'clock\".",
+            "ja": "雨は午後 2 時ごろからです。",
+            "ms": "Hujan bermula kira-kira pukul dua petang."
+          }
+        },
+        {
+          "id": "p4-009-q2",
+          "prompt": "When is the best time for a picnic today?",
+          "options": [
+            "This morning",
+            "Late in the afternoon",
+            "At five o'clock",
+            "At three o'clock"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "It's sunny until lunchtime, and then the rain comes.",
+            "ja": "昼まで晴れで、そのあと雨になります。",
+            "ms": "Cuaca cerah hingga waktu tengah hari, kemudian hujan."
+          }
+        },
+        {
+          "id": "p4-009-q3",
+          "prompt": "What will tomorrow be like?",
+          "options": [
+            "It will be windy by the sea.",
+            "It will rain until seven.",
+            "There will be clouds but no rain.",
+            "It will be sunny and hot."
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Tomorrow will be cloudy, but dry all day.\"",
+            "ja": "明日は曇りですが、雨は降りません。",
+            "ms": "Esok mendung tetapi tidak hujan sepanjang hari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-010",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An advertisement on the radio",
+        "ja": "ラジオの広告",
+        "ms": "Iklan di radio"
+      },
+      "script": [
+        {
+          "text": "Do your feet hurt at the end of the day? Come to Langkah Shoes in Subang. This week only, buy one pair of work shoes and get the second pair at half price. Our staff will measure your feet for free. We're on the ground floor of the mall, across from the bank, and we're open until ten every night."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-010-q1",
+          "prompt": "What is the offer?",
+          "options": [
+            "Half price on everything",
+            "A free pair of shoes",
+            "A free bag with each pair",
+            "Half price on a second pair"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "\"Buy one pair of work shoes and get the second pair at half price.\"",
+            "ja": "一足買うと、二足目が半額になります。",
+            "ms": "Beli sepasang, pasangan kedua separuh harga."
+          }
+        },
+        {
+          "id": "p4-010-q2",
+          "prompt": "What is free?",
+          "options": [
+            "Having your feet measured",
+            "Delivery to your house",
+            "Parking at the mall",
+            "A second pair of shoes"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Our staff will measure your feet for free.\"",
+            "ja": "足のサイズを無料で測ってくれます。",
+            "ms": "Kakitangan akan mengukur kaki anda secara percuma."
+          }
+        },
+        {
+          "id": "p4-010-q3",
+          "prompt": "Where is the shop?",
+          "options": [
+            "Outside the mall",
+            "Opposite a bank",
+            "Next to a school",
+            "On the tenth floor"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Across from the bank\" on the ground floor. Ten is the closing time.",
+            "ja": "銀行の向かいの 1 階です。10 は閉店時刻です。",
+            "ms": "Di seberang bank, di tingkat bawah. Sepuluh ialah waktu tutup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-011",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A teacher talks to a class",
+        "ja": "先生がクラスに話しています",
+        "ms": "Guru bercakap dengan kelasnya"
+      },
+      "script": [
+        {
+          "text": "Before you go, one thing about next week. We won't meet in this room, because they're painting it. Please go to room twelve, upstairs. Bring a photo of your home town, and be ready to talk about it for one minute. You don't need to write anything. And please don't read from your phone!"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-011-q1",
+          "prompt": "Why will the class be in another room?",
+          "options": [
+            "This one is too small.",
+            "The teacher needs a computer.",
+            "There are too many students.",
+            "This one is being painted."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"They're painting it.\"",
+            "ja": "この部屋はペンキを塗っている最中だからです。",
+            "ms": "Bilik ini sedang dicat."
+          }
+        },
+        {
+          "id": "p4-011-q2",
+          "prompt": "What should students bring?",
+          "options": [
+            "A short text",
+            "A map of the town",
+            "A picture",
+            "Some paint"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Bring a photo of your home town.\"",
+            "ja": "ふるさとの写真を持ってきます。",
+            "ms": "Bawa sekeping gambar kampung halaman."
+          }
+        },
+        {
+          "id": "p4-011-q3",
+          "prompt": "What will students do next week?",
+          "options": [
+            "Take photos upstairs",
+            "Speak for a minute",
+            "Write about their town",
+            "Read aloud from a phone"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "They'll talk about the photo for one minute, without notes.",
+            "ja": "写真について、読まずに 1 分間話します。",
+            "ms": "Mereka akan bercakap selama satu minit tentang gambar itu, tanpa membaca."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-012",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A message to a job applicant",
+        "ja": "応募者への留守番電話",
+        "ms": "Mesej kepada pemohon kerja"
+      },
+      "script": [
+        {
+          "text": "Hi, this message is for Aisyah Rahim. It's Paul from Greenline Travel. Thanks for coming in on Tuesday. We all enjoyed meeting you, and we'd like you to come back for a second interview, this time with our regional director. She's only in town on the ninth, so I hope that works. Could you also bring two references? Email is fine for your answer. I'm in meetings most of the day."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-012-q1",
+          "prompt": "Why is Paul calling?",
+          "options": [
+            "To offer Aisyah the job",
+            "To change the time of Tuesday's meeting",
+            "To apologise for a late reply",
+            "To invite Aisyah to another interview"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "\"We'd like you to come back for a second interview.\"",
+            "ja": "二次面接に来てほしいという連絡です。",
+            "ms": "Dia menjemput Aisyah untuk temu duga kedua."
+          }
+        },
+        {
+          "id": "p4-012-q2",
+          "prompt": "Why can't Aisyah choose the date freely?",
+          "options": [
+            "The director is there for one day only.",
+            "The references take time.",
+            "The office closes on the ninth.",
+            "Paul is on leave after Tuesday."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"She's only in town on the ninth.\"",
+            "ja": "部長が町にいるのは九日だけです。",
+            "ms": "Pengarah serantau hanya ada di bandar itu pada sembilan hari bulan."
+          }
+        },
+        {
+          "id": "p4-012-q3",
+          "prompt": "How should Aisyah reply?",
+          "options": [
+            "By calling back at noon",
+            "By letter",
+            "By email",
+            "By visiting the office"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "He's in meetings, so \"email is fine for your answer\".",
+            "ja": "会議が多いので、メールで返事をすればいいと言っています。",
+            "ms": "Paul banyak mesyuarat, jadi Aisyah boleh membalas melalui e-mel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-013",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A product recall notice on the radio",
+        "ja": "製品回収のお知らせ",
+        "ms": "Pengumuman penarikan balik produk"
+      },
+      "script": [
+        {
+          "text": "Kilat Home is recalling its K20 electric kettle, sold between March and June this year. In a small number of cases, the handle has come loose when the kettle is full. No one has been hurt, but if you own one, please stop using it today. You don't need the receipt. Take the kettle to any store that sells Kilat products, and you'll get your money back or a newer model, whichever you prefer. Other Kilat kettles are not affected."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-013-q1",
+          "prompt": "What's wrong with the kettle?",
+          "options": [
+            "The lid doesn't close.",
+            "It gets too hot.",
+            "Its handle may come off.",
+            "It turns itself on."
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"The handle has come loose when the kettle is full.\"",
+            "ja": "満水のとき、取っ手が緩むことがあります。",
+            "ms": "Pemegangnya boleh menjadi longgar apabila cerek penuh."
+          }
+        },
+        {
+          "id": "p4-013-q2",
+          "prompt": "What should owners do first?",
+          "options": [
+            "Look for the receipt",
+            "Stop using the kettle",
+            "Call the factory",
+            "Order a new handle"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"Please stop using it today.\" No receipt is needed.",
+            "ja": "まず今日から使うのをやめます。レシートは要りません。",
+            "ms": "Berhenti menggunakannya hari ini. Resit tidak diperlukan."
+          }
+        },
+        {
+          "id": "p4-013-q3",
+          "prompt": "What can owners get?",
+          "options": [
+            "A receipt from June",
+            "A discount on the K20",
+            "A free repair at home",
+            "A refund or another kettle"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Your money back or a newer model, whichever you prefer.\"",
+            "ja": "返金か新しい機種か、好きなほうを選べます。",
+            "ms": "Wang dikembalikan atau model yang lebih baharu, ikut pilihan mereka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-014",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A museum audio guide",
+        "ja": "博物館の音声ガイド",
+        "ms": "Panduan audio muzium"
+      },
+      "script": [
+        {
+          "text": "You're now standing in front of a fishing boat from Terengganu, built around 1950. Look closely at the side. You won't find a single nail. The boards are held together by wooden pins, which swell in water and get tighter over the years. The bright colours came later. The builder's son told us his father thought paint was a waste of money. When you're ready, walk around to the back, and press four."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-014-q1",
+          "prompt": "What is unusual about the boat?",
+          "options": [
+            "It was made without nails.",
+            "It was built by a painter.",
+            "It's older than the museum.",
+            "It was never used at sea."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"You won't find a single nail.\"",
+            "ja": "くぎを一本も使っていません。",
+            "ms": "Bot itu dibina tanpa sebatang paku pun."
+          }
+        },
+        {
+          "id": "p4-014-q2",
+          "prompt": "What did the builder think about paint?",
+          "options": [
+            "It made the boat stronger.",
+            "It was hard to find in 1950.",
+            "It should be bright.",
+            "It wasn't worth paying for."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"His father thought paint was a waste of money.\"",
+            "ja": "塗るのはお金の無駄だと思っていました。",
+            "ms": "Dia menganggap cat itu membazirkan wang."
+          }
+        },
+        {
+          "id": "p4-014-q3",
+          "prompt": "What should visitors do to continue?",
+          "options": [
+            "Touch the wooden pins",
+            "Return the audio guide to the desk",
+            "Go to the other end and press a number",
+            "Wait for a guide"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"Walk around to the back, and press four.\"",
+            "ja": "後ろに回って、4 を押します。",
+            "ms": "Pergi ke bahagian belakang dan tekan empat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-015",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A talk at a town meeting",
+        "ja": "町の集会での話",
+        "ms": "Ucapan dalam mesyuarat penduduk"
+      },
+      "script": [
+        {
+          "text": "I'll be honest: when the council first showed me the plan for the car park, I signed it. We need the spaces. Then I walked past at four one afternoon and counted. Sixty-one children were playing on that field. So I went back and asked a different question. Not \"where can we put more cars?\", but \"why are there so many?\" It turns out half of them belong to people who'd happily take a bus, if it came more than once an hour. I'm asking you tonight to vote for the bus."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-015-q1",
+          "prompt": "What does the speaker want?",
+          "options": [
+            "Better public transport",
+            "A larger car park",
+            "Fewer visitors in the town",
+            "A new school field"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "She wants people to \"vote for the bus\" instead of a car park.",
+            "ja": "駐車場ではなく、バスを増やすほうに投票してほしいのです。",
+            "ms": "Dia mahu penduduk mengundi untuk bas, bukan tempat letak kereta."
+          }
+        },
+        {
+          "id": "p4-015-q2",
+          "prompt": "Why does the speaker mention sixty-one children?",
+          "options": [
+            "To explain who takes the bus",
+            "To show what the town would lose",
+            "To complain about noise at four",
+            "To prove that the school is full"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Seeing how many used the field changed her mind about building there.",
+            "ja": "駐車場ができれば、子どもたちの遊び場がなくなることを示しています。",
+            "ms": "Untuk menunjukkan apa yang akan hilang jika padang itu dijadikan tempat letak kereta."
+          }
+        },
+        {
+          "id": "p4-015-q3",
+          "prompt": "What is the problem with the bus now?",
+          "options": [
+            "It doesn't come often enough.",
+            "It costs too much.",
+            "It doesn't stop near the field.",
+            "It is always full."
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "People would take it \"if it came more than once an hour\".",
+            "ja": "一時間に一本しか来ません。",
+            "ms": "Bas itu hanya datang sekali sejam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-016",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A trainer opens a workshop",
+        "ja": "研修の始めの言葉",
+        "ms": "Pelatih memulakan bengkel"
+      },
+      "script": [
+        {
+          "text": "Welcome, everyone. You'll notice there are no slides today. Last month I gave this workshop with ninety of them, and at the end a man came up and thanked me for the coffee. So we're doing it differently. In a moment you'll get a real complaint, from a real customer, with the name removed. You'll have ten minutes to write a reply. It'll probably be terrible. Good. We'll spend the rest of the morning finding out why."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-016-q1",
+          "prompt": "What does the speaker suggest with the story about the coffee?",
+          "options": [
+            "The man arrived late.",
+            "The coffee was better than usual.",
+            "Ninety people came to the workshop.",
+            "Nobody remembered the last workshop's content."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The only thing worth thanking her for was the coffee, so the slides had failed.",
+            "ja": "コーヒーのお礼しか言われなかった、つまり内容は印象に残らなかったのです。",
+            "ms": "Hanya kopi yang diingati, maksudnya isi bengkel itu tidak meninggalkan kesan."
+          }
+        },
+        {
+          "id": "p4-016-q2",
+          "prompt": "What will people do first?",
+          "options": [
+            "Remove names from a list",
+            "Watch ninety slides",
+            "Answer a customer's letter",
+            "Introduce themselves"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "They get a real complaint and ten minutes to write a reply.",
+            "ja": "実際の苦情を読み、10 分で返事を書きます。",
+            "ms": "Mereka akan menerima aduan sebenar dan menulis jawapan dalam sepuluh minit."
+          }
+        },
+        {
+          "id": "p4-016-q3",
+          "prompt": "Why does the speaker say \"Good\"?",
+          "options": [
+            "The customer was wrong to complain.",
+            "Mistakes will give them something to learn from.",
+            "The replies are already excellent.",
+            "She wants the workshop to end early."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "She expects bad first tries, and the morning is for finding out why.",
+            "ja": "最初は失敗するほうがよく、その理由を考えるのが研修の目的です。",
+            "ms": "Kesilapan pada cubaan pertama akan menjadi bahan pembelajaran."
+          }
+        }
+      ]
     }
   ]
 }
