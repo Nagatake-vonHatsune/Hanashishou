@@ -25,6 +25,9 @@ describe('safeBack (the return-chip allowlist)', () => {
     '#/en/sedia/5',
     '#/en/bacaan/5',
     '#/en/latihan/c05/a',
+    '#/ja/sedia/5',
+    '#/ja/bacaan/5/2',
+    '#/ja/latihan/c05/a',
   ])('accepts %s', (v) => expect(safeBack(v)).toBe(v));
 
   it.each([
@@ -57,6 +60,7 @@ describe('safeBack (the return-chip allowlist)', () => {
     ['sedia without a chapter', '#/sedia'],
     ['the English course without a chapter', '#/en/sedia'],
     ['another course', '#/xx/sedia/5'],
+    ['the Japanese course without a chapter', '#/ja/sedia'],
     ['a teacher page of the English course', '#/en/guru/5'],
     ['the English course with too many segments', '#/en/latihan/c05/a/b'],
     ['very long', `#/kala/${'a'.repeat(200)}`],
@@ -92,14 +96,19 @@ describe('parseLinkParams', () => {
   });
   it('a chapter of Kata-Kata\'s English course opens First steps with a way back', () => {
     const hash = '#/primer/food?target=en&from=katakata&back=%23%2Fen%2Fsedia%2F5';
-    expect(parseRoute(hash)).toEqual({ name: 'primer', chapter: 'food' });
+    expect(parseRoute(hash)).toEqual({ name: 'primer', chapter: 'food', target: 'en' });
     expect(parseLink(hash)).toEqual({ target: 'en', chip: { back: '#/en/sedia/5' } });
+  });
+  it('a chapter of its Japanese course opens the Japanese First steps, and names the language to learn', () => {
+    const hash = '#/primer/ja-food?target=ja&from=katakata&back=%23%2Fja%2Fsedia%2F5';
+    expect(parseRoute(hash)).toEqual({ name: 'primer', chapter: 'ja-food', target: 'ja' });
+    expect(parseLink(hash)).toEqual({ target: 'ja', chip: { back: '#/ja/sedia/5' } });
   });
   it('accepts an unencoded back (a second # inside the hash)', () => {
     expect(parseLinkParams(q('from=katakata&back=#/nombor/masa')).chip).toEqual({ back: '#/nombor/masa' });
   });
   it('drops an unknown or hostile target', () => {
-    for (const v of ['ja', 'EN', 'en ', '', 'ms,en', '<script>']) expect(parseLinkParams(q(`target=${encodeURIComponent(v)}`)).target).toBeUndefined();
+    for (const v of ['zh', 'EN', 'en ', '', 'ms,en', '<script>']) expect(parseLinkParams(q(`target=${encodeURIComponent(v)}`)).target).toBeUndefined();
   });
   it('drops a malformed topic', () => {
     for (const v of ['', 'a b', '../x', 'x'.repeat(41), '<b>']) expect(parseLinkParams(q(`topic=${encodeURIComponent(v)}`)).topic).toBeUndefined();

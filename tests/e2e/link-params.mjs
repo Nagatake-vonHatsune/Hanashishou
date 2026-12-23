@@ -179,6 +179,23 @@ async function run(browser, ui) {
   await page.getByTestId('lesson').waitFor({ timeout: 10000 });
   check(!(await vis(page.getByTestId('target-confirm'))), `[${ui}] no card for the current target`);
 
+  // ---- a First steps chapter belongs to one language too: Kata-Kata's Japanese course opens the Japanese one ----
+  await goHash(page, `#/primer/ja-food?target=ja&from=katakata&back=${encodeURIComponent('#/ja/sedia/5')}`);
+  await page.getByTestId('target-confirm').waitFor();
+  await page.getByTestId('target-cancel').click();
+  await page.waitForFunction(() => location.hash === '#/' || location.hash === '#');
+  check((await settingsOf(page)).targetLang === 'en', `[${ui}] Cancel on a First steps chapter keeps English and goes home`);
+  await goHash(page, `#/primer/ja-food?target=ja&from=katakata&back=${encodeURIComponent('#/ja/sedia/5')}`);
+  await page.getByTestId('target-switch').click();
+  await page.getByTestId('return-chip').waitFor({ timeout: 10000 });
+  check((await page.getByTestId('return-chip').getAttribute('href')) === 'https://katakata.vonhatsune.workers.dev/#/ja/sedia/5', `[${ui}] the way back leads to the Japanese chapter`);
+  check((await settingsOf(page)).targetLang === 'ja', `[${ui}] Switch sets Japanese`);
+  await page.getByTestId('primer-run').waitFor({ timeout: 10000 });
+  await goHash(page, '#/primer/food?target=en');
+  await page.getByTestId('target-switch').click();
+  await page.waitForFunction(() => !location.hash.includes('target='));
+  check((await settingsOf(page)).targetLang === 'en', `[${ui}] back to English`);
+
   // ---- topic ----
   const roundLen = async () => Number(await page.locator('progress.focus-progress').getAttribute('max'));
   await goHash(page, '#/focus/tenses?mode=mix&topic=plans');
