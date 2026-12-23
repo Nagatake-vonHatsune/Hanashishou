@@ -6,27 +6,42 @@
     <script>
       // A script or style that fails (an update going out, a wrong copy kept on the phone): forget the kept copies of the page's
       // files, fetch them afresh and open again, four tries at most, a little longer each time.
-      addEventListener('error', function (e) {
-        var el = e.target, n = 0;
-        if (!el || window.hsRetry || !(el.tagName === 'SCRIPT' || (el.tagName === 'LINK' && /preload|stylesheet/.test(el.rel)))) return;
-        window.hsRetry = true;
-        try {
-          n = +(sessionStorage.getItem('hs-retry') || 0);
-          if (n >= 4 || navigator.onLine === false) return;
-          sessionStorage.setItem('hs-retry', n + 1);
-        } catch (_) { return; }
-        setTimeout(function () {
-          var urls = [].map.call(document.querySelectorAll('script[src], link[rel~="modulepreload"], link[rel~="stylesheet"]'), function (x) { return x.src || x.href; });
-          var forget = window.caches ? caches.keys().then(function (names) {
-            return Promise.all(names.map(function (name) {
-              return caches.open(name).then(function (c) { return Promise.all(urls.map(function (u) { return c.delete(u); })); });
-            }));
-          }) : Promise.resolve();
-          forget.catch(function () {}).then(function () {
-            return Promise.all(urls.map(function (u) { return fetch(u, { cache: 'reload' }).catch(function () {}); }));
-          }).then(function () { location.reload(); });
-        }, n * 2000);
-      }, true);
+      (function () {
+        var done = false;
+        function again() {
+          var n = 0;
+          if (done || navigator.onLine === false) return;
+          done = true;
+          try {
+            n = +(sessionStorage.getItem('hs-retry') || 0);
+            if (n >= 4) return;
+            sessionStorage.setItem('hs-retry', n + 1);
+          } catch (_) { return; }
+          setTimeout(function () {
+            var urls = [].map.call(document.querySelectorAll('script[src], link[rel~="modulepreload"], link[rel~="stylesheet"]'), function (x) { return x.src || x.href; });
+            var forget = window.caches ? caches.keys().then(function (names) {
+              return Promise.all(names.map(function (name) {
+                return caches.open(name).then(function (c) { return Promise.all(urls.map(function (u) { return c.delete(u, { ignoreVary: true }); })); });
+              }));
+            }) : Promise.resolve();
+            forget.catch(function () {}).then(function () {
+              return Promise.all(urls.map(function (u) { return fetch(u, { cache: 'reload' }).catch(function () {}); }));
+            }).then(function () { location.reload(); });
+          }, n * 2000);
+        }
+        addEventListener('error', function (e) {
+          var el = e.target;
+          if (el && (el.tagName === 'SCRIPT' || (el.tagName === 'LINK' && /preload|stylesheet/.test(el.rel)))) again();
+        }, true);
+        // A page kept in place of the style sheet is no error to the browser: the sheet is simply empty.
+        addEventListener('load', function () {
+          [].forEach.call(document.querySelectorAll('link[rel~="stylesheet"]'), function (l) {
+            var empty = !l.sheet;
+            try { empty = empty || !l.sheet.cssRules.length; } catch (_) {}
+            if (empty) again();
+          });
+        });
+      })();
     </script>
     <title>Hanashishou 話匠</title>
     <meta name="description" content="Train with the master. Speak like a lion. Offline English speaking practice." />

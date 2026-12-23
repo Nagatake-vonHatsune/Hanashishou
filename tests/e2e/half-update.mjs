@@ -39,6 +39,7 @@ try {
   // 2. The kept copy of the style sheet is the page itself.
   const kept = await browser.newContext(device);
   const p2 = await kept.newPage();
+  p2.on('console', (m) => m.type() === 'error' && console.log('  page:', m.text()));
   await p2.goto(URL);
   await p2.evaluate(() => navigator.serviceWorker.ready);
   await p2.reload();
