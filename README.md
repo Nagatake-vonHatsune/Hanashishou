@@ -53,7 +53,7 @@ src/notepad   assist / recall / off
 src/speech    voice selection, offline check
 src/vocab     deck, seven quiz modes, swappable spaced-repetition scheduler (SM-2)
 src/focus     Focus packs (集中練習): grammar rounds, finish the email, free talk; class view for a laptop or TV
-src/exam      Exam practice (試験対策): TOEIC-style reading, Parts 5 to 7, practice and timed modes, and the mixed test
+src/exam      Exam practice (試験対策): reading and listening in exam formats for the three languages (English: TOEIC-style), practice and timed modes, and the mixed test
 src/bridge    import from Kata-Kata (word file → Malay deck)
 src/app/links.ts  deep-link parameters (target, topic, return chip) and the back-route allowlist
 src/levelcheck Level Check rules (adaptive ladder per skill, CEFR outcome, starting band)

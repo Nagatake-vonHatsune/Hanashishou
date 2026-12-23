@@ -1,0 +1,652 @@
+{
+  "sets": [
+    {
+      "id": "p2-001",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "When does the training session start?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-001-q1",
+          "options": [
+            "Right after lunch.",
+            "In the main hall.",
+            "Mr. Rahman is the new trainer."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"When\" asks for a time.",
+            "ja": "when は時を聞いています。",
+            "ms": "\"When\" bertanya tentang masa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-002",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Who's going to pick up the clients?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-002-q1",
+          "options": [
+            "At the airport.",
+            "In about an hour.",
+            "I think Farah is."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Who\" needs a person.",
+            "ja": "who には人を答えます。",
+            "ms": "\"Who\" memerlukan nama orang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-003",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Where did you put the scissors?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-003-q1",
+          "options": [
+            "Yes, I cut them out.",
+            "They should be in the top drawer.",
+            "Because I needed them for a parcel I was wrapping."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"Where\" asks for a place. \"Cut\" is there to catch you.",
+            "ja": "where は場所を聞いています。cut は「はさみ」からの連想を誘うひっかけです。",
+            "ms": "\"Where\" bertanya tentang tempat. \"Cut\" sengaja dimasukkan sebagai perangkap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-004",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Would you like tea or coffee?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-004-q1",
+          "options": [
+            "Just water for me, thanks.",
+            "Yes, I'd love to.",
+            "It's on the second floor."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "An \"or\" question can't take \"yes\". A third choice is fine.",
+            "ja": "A or B の質問に yes とは答えられません。別の物を頼むのは自然です。",
+            "ms": "Soalan \"or\" tidak boleh dijawab \"yes\". Pilihan ketiga boleh diterima."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-005",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "How often do you visit the Penang office?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-005-q1",
+          "options": [
+            "It takes four hours by car.",
+            "Once or twice a month.",
+            "I visited my aunt there."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"How often\" asks about frequency, not distance.",
+            "ja": "how often は頻度を聞いています。距離や時間ではありません。",
+            "ms": "\"How often\" bertanya tentang kekerapan, bukan jarak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-006",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Can I borrow your charger for a minute?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-006-q1",
+          "options": [
+            "It lasted for ten minutes.",
+            "No, I didn't charge you.",
+            "Sure, it's in my bag."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Sure\" says yes. \"Charge you\" is about money.",
+            "ja": "sure は承諾です。charge you は「請求する」という別の意味です。",
+            "ms": "\"Sure\" bermaksud ya. \"Charge you\" pula tentang wang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-007",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Why is the front door locked?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-007-q1",
+          "options": [
+            "It's after seven already.",
+            "Yes, please knock on it first.",
+            "The key is very small."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"Why\" needs a reason. After seven, the door is locked every day.",
+            "ja": "why には理由を答えます。7 時を過ぎると施錠される、ということです。",
+            "ms": "\"Why\" memerlukan sebab. Selepas pukul tujuh, pintu memang dikunci."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-008",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Has the new schedule been posted yet?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-008-q1",
+          "options": [
+            "It was a very long flight home.",
+            "I'll check the notice board.",
+            "Yes, the post office is open."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "She doesn't know, but offers to find out. \"Post office\" only sounds related.",
+            "ja": "知らないけれど確認すると言っています。post office は音が似ているだけです。",
+            "ms": "Dia tidak tahu, tetapi mahu menyemaknya. \"Post office\" cuma kedengaran berkaitan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-009",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Don't you think we should call the customer first?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-009-q1",
+          "options": [
+            "He called his wife from the hotel last night.",
+            "No, I'm not the customer.",
+            "You're right, let's do that now."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "A negative question that suggests something. \"You're right\" agrees.",
+            "ja": "否定疑問の形をした提案です。You're right で賛成しています。",
+            "ms": "Soalan negatif yang sebenarnya cadangan. \"You're right\" menandakan setuju."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-010",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "This printer's out of paper again."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-010-q1",
+          "options": [
+            "The newspaper comes at eight.",
+            "There's a new box under the desk.",
+            "Yes, it's a good printer."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "A statement can ask for help. The answer solves the problem.",
+            "ja": "文が助けを求めています。答えは解決策を示しています。",
+            "ms": "Ayat biasa boleh menjadi permintaan bantuan. Jawapannya menyelesaikan masalah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-011",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "You've worked with Ms. Ortega before, haven't you?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-011-q1",
+          "options": [
+            "Only on one short project.",
+            "I haven't been working out much lately.",
+            "She works on the fifth floor."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "The reply says yes, but not much. \"Working out\" is exercise.",
+            "ja": "「一度だけ短い仕事で」と、控えめな yes です。work out は「運動する」です。",
+            "ms": "Balasan itu bermaksud ya, tetapi sekejap sahaja. \"Working out\" bermaksud bersenam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-012",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Should we take the train or drive to Ipoh?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-012-q1",
+          "options": [
+            "It's about two hundred kilometres.",
+            "The training last week was very useful.",
+            "Parking there is a nightmare."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "Complaining about the parking is a vote for the train.",
+            "ja": "「駐車が大変」と言うことで、電車を勧めています。",
+            "ms": "Merungut tentang tempat letak kereta bermaksud dia memilih kereta api."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-013",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "How did the interview go?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-013-q1",
+          "options": [
+            "It was on Tuesday morning.",
+            "I went by taxi.",
+            "Better than I expected, actually."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"How did it go\" asks if it went well, not how you travelled.",
+            "ja": "How did it go? は「うまくいった？」です。交通手段ではありません。",
+            "ms": "\"How did it go\" bertanya sama ada ia berjalan lancar, bukan cara pergi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-014",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Could you look over this contract before I send it?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-014-q1",
+          "options": [
+            "I'm free after three.",
+            "I overlooked the garden.",
+            "He sent it by courier last week."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"I'm free after three\" means yes, later. \"Overlook\" is a different word.",
+            "ja": "「3 時以降なら空いている」は「あとで見ます」という承諾です。overlook は別の語です。",
+            "ms": "\"I'm free after three\" bermaksud boleh, nanti. \"Overlook\" perkataan lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-015",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Whose turn is it to book the meeting room?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-015-q1",
+          "options": [
+            "Turn left at the lift.",
+            "I did it last time.",
+            "Yes, a very good book."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"I did it last time\" means it's somebody else's turn.",
+            "ja": "「前回は私がした」は「今度は別の人の番」という意味です。",
+            "ms": "\"I did it last time\" bermaksud giliran orang lain pula."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-016",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "I'm afraid the seminar is fully booked."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-016-q1",
+          "options": [
+            "Don't be afraid of speaking.",
+            "I've read that book too.",
+            "Is there a waiting list?"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"I'm afraid\" brings bad news politely. Asking for a waiting list is the natural next step.",
+            "ja": "I'm afraid は残念な知らせを丁寧に伝える言い方です。キャンセル待ちを聞くのが自然です。",
+            "ms": "\"I'm afraid\" menyampaikan berita kurang baik dengan sopan. Bertanya tentang senarai menunggu ialah langkah seterusnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-017",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Didn't anyone tell you the venue had changed?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-017-q1",
+          "options": [
+            "No, and I've been waiting here for twenty minutes.",
+            "The menu changes every week, usually on Mondays.",
+            "Yes, I have some change for the bus."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"No\" confirms that nobody told him, and the rest shows how he feels about it.",
+            "ja": "No は「だれも教えてくれなかった」という意味で、後半に不満が表れています。",
+            "ms": "\"No\" mengesahkan bahawa tiada sesiapa memberitahunya, dan selebihnya menunjukkan rasa tidak puas hatinya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-018",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Any chance we could push the deadline back a day?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-018-q1",
+          "options": [
+            "Yes, push the door hard.",
+            "Let me see what the client says.",
+            "I hurt my back yesterday."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"Any chance\" is a careful request. The reply is neither yes nor no yet.",
+            "ja": "any chance は遠慮がちな依頼です。まだ yes でも no でもありません。",
+            "ms": "\"Any chance\" ialah permintaan yang berhati-hati. Jawapannya belum ya dan belum tidak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-019",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "The quarterly figures look promising, don't they?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-019-q1",
+          "options": [
+            "Yes, he has a good figure.",
+            "Let's not celebrate until the audit's done.",
+            "I promised to call her back before the end of the day."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "She agrees only so far, and wants to wait for the audit.",
+            "ja": "部分的には同意しつつ、監査が終わるまで待とうと言っています。",
+            "ms": "Dia setuju separuh sahaja dan mahu menunggu audit selesai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-020",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Who would have thought it'd take this long?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-020-q1",
+          "options": [
+            "It's two metres long.",
+            "I thought about it for a long time.",
+            "Certainly not the person who planned it."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "The question expects no real answer. The reply is a dry joke about the planner.",
+            "ja": "答えを求めない疑問文で、返事は計画した人への皮肉まじりの冗談です。",
+            "ms": "Soalan itu tidak menunggu jawapan. Balasannya gurauan sinis tentang orang yang merancang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-021",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Wouldn't it be simpler to start again from scratch?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-021-q1",
+          "options": [
+            "It might, but we'd lose a month's work.",
+            "I scratched it on the door.",
+            "It started at nine as usual."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"From scratch\" means from the beginning. The reply weighs what that would cost.",
+            "ja": "from scratch は「一から」です。返事はその代償を挙げています。",
+            "ms": "\"From scratch\" bermaksud dari mula. Balasan itu menimbang kerugiannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-022",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "I hear you're the one to talk to about visas."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-022-q1",
+          "options": [
+            "Yes, she speaks very clearly.",
+            "I didn't hear the phone, sorry.",
+            "That used to be me. Try Suresh."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "A polite way to ask for help. It isn't his job any more, so he gives a name.",
+            "ja": "遠回しな相談です。もう担当ではないので、別の人を教えています。",
+            "ms": "Cara sopan meminta bantuan. Itu bukan lagi tugasnya, jadi dia memberi nama lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-023",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Mind if I sit in on your three o'clock?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-023-q1",
+          "options": [
+            "I'd rather stand, thanks.",
+            "Not at all, the more the merrier.",
+            "It's already half past four."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"Sit in on\" is to attend and listen. \"Not at all\" means I don't mind.",
+            "ja": "sit in on は「見学として出る」です。Not at all は「構いません」です。",
+            "ms": "\"Sit in on\" bermaksud hadir dan mendengar. \"Not at all\" bermaksud tidak kisah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-024",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Shall I walk you through the new system?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-024-q1",
+          "options": [
+            "If you can spare ten minutes, that'd be great.",
+            "Yes, I went through that door.",
+            "It's too far to walk, I think."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"Walk you through\" means explain step by step.",
+            "ja": "walk you through は「順を追って説明する」です。",
+            "ms": "\"Walk you through\" bermaksud menerangkan langkah demi langkah."
+          }
+        }
+      ]
+    }
+  ]
+}

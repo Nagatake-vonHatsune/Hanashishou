@@ -277,6 +277,8 @@ async function firstRun(browser, ui) {
   check((await page.evaluate(() => location.hash)).startsWith('#/focus/lesson/tenses-lesson'), `[${ui}] first run: the lesson link survives the voice check`);
   const chip = page.getByTestId('return-chip');
   await chip.waitFor();
+  // The interface language is applied as the profile loads, so the label may change just after the chip appears.
+  await page.waitForFunction((aria) => document.querySelector('[data-testid=return-chip]')?.getAttribute('aria-label') === aria, s.aria, { timeout: 5000 }).catch(() => {});
   check((await chip.getAttribute('href')) === CHIP_HREF && (await chip.getAttribute('aria-label')) === s.aria, `[${ui}] first run: the chip is there after the voice check`);
   check((await settingsOf(page)).firstRunDone === true, `[${ui}] first run: onboarding was completed, not skipped`);
   check(!errors.length, `[${ui}] first run: no page errors (${errors.join(' | ')})`);

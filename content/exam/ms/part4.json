@@ -1,0 +1,516 @@
+{
+  "sets": [
+    {
+      "id": "ms-p4-001",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement in a supermarket",
+        "ja": "スーパーの店内放送"
+      },
+      "script": [
+        {
+          "text": "Perhatian kepada semua pelanggan. Pasar raya akan ditutup dalam masa lima belas minit. Sila bawa barang anda ke kaunter bayaran sekarang. Kaunter ekspres di sebelah pintu keluar menerima pelanggan dengan sepuluh barang atau kurang. Esok kami dibuka semula pukul sembilan pagi, dengan jualan murah buah-buahan. Terima kasih."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-001-q1",
+          "prompt": "Apakah tujuan pengumuman ini?",
+          "options": [
+            "Mencari kanak-kanak yang hilang",
+            "Memberitahu bahawa kedai akan ditutup",
+            "Memperkenalkan kaunter bayaran yang baharu",
+            "Meminta pelanggan mengalihkan kereta"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "It closes in fifteen minutes, so shoppers should go and pay.",
+            "ja": "15 分後に閉店するので、会計に向かうように伝えています。"
+          }
+        },
+        {
+          "id": "ms-p4-001-q2",
+          "prompt": "Siapakah yang boleh menggunakan kaunter ekspres?",
+          "options": [
+            "Pelanggan yang membeli buah sahaja",
+            "Pelanggan dengan dua belas barang",
+            "Pelanggan yang membayar tunai sahaja",
+            "Pelanggan dengan lapan barang"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The express counter takes ten items or fewer.",
+            "ja": "エクスプレスレジは 10 点以下の人用です。"
+          }
+        },
+        {
+          "id": "ms-p4-001-q3",
+          "prompt": "Apakah yang akan berlaku esok?",
+          "options": [
+            "Buah dijual dengan harga murah.",
+            "Kaunter ekspres ditutup.",
+            "Kedai dibuka lewat dua jam.",
+            "Pelanggan mendapat hadiah."
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "There is a fruit sale from nine in the morning.",
+            "ja": "明日は朝 9 時から果物のセールです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-002",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A voice message",
+        "ja": "留守番電話のメッセージ"
+      },
+      "script": [
+        {
+          "text": "Helo Puan Sato, ini Faridah dari kedai cermin mata. Cermin mata puan sudah siap. Puan boleh ambil bila-bila masa dari hari ini. Kami buka setiap hari kecuali Isnin, dari pukul sebelas pagi hingga lapan malam. Jangan lupa bawa resit, ya. Kalau rasa longgar nanti, kami boleh laraskan di sini, tak ada bayaran."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-002-q1",
+          "prompt": "Mengapakah Faridah menelefon?",
+          "options": [
+            "Temu janji perlu ditukar.",
+            "Puan Sato terlupa membayar.",
+            "Cermin mata Puan Sato sudah siap.",
+            "Kedai itu akan berpindah ke tempat lain."
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "She calls to say the glasses are ready to collect.",
+            "ja": "眼鏡ができあがったという連絡です。"
+          }
+        },
+        {
+          "id": "ms-p4-002-q2",
+          "prompt": "Bilakah kedai itu tutup?",
+          "options": [
+            "Hari Ahad",
+            "Hari Sabtu",
+            "Setiap hari pukul sebelas",
+            "Hari Isnin"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Open every day except Monday.",
+            "ja": "月曜以外は毎日開いています。"
+          }
+        },
+        {
+          "id": "ms-p4-002-q3",
+          "prompt": "Apakah yang boleh dibuat secara percuma?",
+          "options": [
+            "Menghantar ke rumah",
+            "Melaraskan cermin mata",
+            "Menukar warna bingkai",
+            "Memeriksa mata sekali setahun"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "If they feel loose, the shop adjusts them at no charge.",
+            "ja": "ゆるければ、店で無料で調整してくれます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-003",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A guide speaks to a tour group",
+        "ja": "ガイドがツアー客に話している"
+      },
+      "script": [
+        {
+          "text": "Baik, semua dah turun dari bas? Kita sekarang di Melaka, di hadapan Bangunan Merah. Kita ada dua jam di sini. Pukul sebelas nanti, kita jumpa semula di tempat yang sama, bukan di stesen bas, ya. Kalau nak naik beca, tanya harga dulu. Ada yang mahal sikit untuk pelancong. Untuk cendol, saya cadangkan kedai di hujung jalan. Barisannya panjang, tapi memang berbaloi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-003-q1",
+          "prompt": "Di manakah kumpulan itu akan berjumpa semula?",
+          "options": [
+            "Di hadapan Bangunan Merah",
+            "Di dalam bas",
+            "Di kedai cendol di hujung jalan",
+            "Di stesen bas"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The same place, and he says clearly that it is not the bus station.",
+            "ja": "同じ場所（赤い建物の前）です。「バス乗り場ではない」と念を押しています。"
+          }
+        },
+        {
+          "id": "ms-p4-003-q2",
+          "prompt": "Pukul berapakah mereka tiba di situ?",
+          "options": [
+            "Pukul sepuluh",
+            "Pukul dua",
+            "Pukul sembilan",
+            "Pukul sebelas"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "They have two hours and meet again at eleven, so it is nine now.",
+            "ja": "2 時間あって 11 時に集合なので、今は 9 時です。"
+          }
+        },
+        {
+          "id": "ms-p4-003-q3",
+          "prompt": "Apakah nasihat pemandu pelancong tentang beca?",
+          "options": [
+            "Tanya harganya sebelum naik.",
+            "Bayar dengan kad.",
+            "Naik beca di stesen bas sahaja.",
+            "Jangan naik langsung."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Some charge tourists more, so ask the price first.",
+            "ja": "観光客には高いことがあるので、先に値段を聞くように言っています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-004",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A traffic report",
+        "ja": "交通情報"
+      },
+      "script": [
+        {
+          "text": "Selamat pagi, pendengar sekalian. Lebuh Raya Persekutuan ke arah Kuala Lumpur sesak teruk selepas berlaku kemalangan melibatkan sebuah lori berhampiran Subang. Dua lorong ditutup, dan pihak berkuasa menjangkakan ia dibuka semula sekitar pukul sepuluh. Pemandu dinasihatkan menggunakan laluan alternatif melalui Lebuh Raya Baru Lembah Klang, yang setakat ini lancar. Kemas kini seterusnya pada pukul lapan setengah."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-004-q1",
+          "prompt": "Apakah punca kesesakan itu?",
+          "options": [
+            "Perarakan",
+            "Kerja membaiki jalan",
+            "Hujan lebat",
+            "Kemalangan lori"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "A lorry accident near Subang closed two lanes.",
+            "ja": "スバン付近のトラック事故で 2 車線が閉鎖されています。"
+          }
+        },
+        {
+          "id": "ms-p4-004-q2",
+          "prompt": "Bilakah lorong itu dijangka dibuka?",
+          "options": [
+            "Pukul lapan setengah",
+            "Selepas waktu makan tengah hari",
+            "Sekitar pukul sepuluh",
+            "Tidak dinyatakan"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Around ten. Half past eight is the next update.",
+            "ja": "10 時ごろの見込みです。8 時半は次の交通情報の時刻です。"
+          }
+        },
+        {
+          "id": "ms-p4-004-q3",
+          "prompt": "Apakah yang patut dilakukan oleh pemandu?",
+          "options": [
+            "Menelefon stesen radio itu",
+            "Menggunakan jalan lain",
+            "Menunggu di Subang",
+            "Menaiki LRT"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "They are advised to take the other highway, which is moving well.",
+            "ja": "順調に流れている別の高速道路を使うように勧めています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-005",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A welcome talk for new staff",
+        "ja": "新入社員への説明"
+      },
+      "script": [
+        {
+          "text": "Selamat datang ke Mutiara Digital. Nama saya Jason, dan saya akan membantu anda sepanjang minggu pertama. Pagi ini kita ambil gambar untuk pas pekerja, dan selepas itu anda akan menerima komputer riba masing-masing. Tengah hari nanti, setiap orang akan makan bersama seorang rakan dari jabatan lain. Memang sengaja kami buat begitu, supaya anda tidak hanya mengenali orang sebelah meja. Petang pula ada taklimat keselamatan data. Yang itu wajib, jadi jangan balik awal."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-005-q1",
+          "prompt": "Untuk siapakah ucapan ini?",
+          "options": [
+            "Pelajar universiti",
+            "Pelanggan syarikat",
+            "Jurugambar",
+            "Pekerja baharu"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "He welcomes them and explains their first day and week.",
+            "ja": "歓迎のあいさつと、初日の予定の説明です。"
+          }
+        },
+        {
+          "id": "ms-p4-005-q2",
+          "prompt": "Mengapakah mereka makan dengan orang dari jabatan lain?",
+          "options": [
+            "Supaya dapat makan percuma",
+            "Kerana jabatan mereka sendiri terlalu sibuk",
+            "Supaya mereka mengenali lebih ramai orang",
+            "Kerana kantin penuh"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "It is done on purpose, so they know more than the person at the next desk.",
+            "ja": "隣の席の人以外とも知り合えるように、わざとそうしています。"
+          }
+        },
+        {
+          "id": "ms-p4-005-q3",
+          "prompt": "Sesi manakah yang wajib dihadiri?",
+          "options": [
+            "Lawatan ke semua tingkat pejabat",
+            "Taklimat keselamatan data",
+            "Makan tengah hari",
+            "Sesi bergambar"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Yang itu wajib, jadi jangan balik awal.»",
+            "ja": "午後のデータ安全講習は必須だと言っています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-006",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "Part of a radio talk about sleep",
+        "ja": "睡眠についてのラジオ番組"
+      },
+      "script": [
+        {
+          "text": "Ramai orang berkata, “Saya tidur lima jam pun okey.” Sebenarnya, badan kita pandai menipu. Selepas beberapa malam kurang tidur, kita berhenti berasa mengantuk, tetapi tindak balas kita terus menjadi perlahan. Kita cuma tidak perasan. Jadi, apa yang boleh dibuat? Jangan cuba tidur awal dua jam terus. Anjakkan sedikit demi sedikit, lima belas minit setiap malam. Dan yang paling penting, bangun pada waktu yang sama, termasuk hujung minggu. Saya tahu, bahagian itu paling tak popular."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-006-q1",
+          "prompt": "Apakah mesej utama penceramah?",
+          "options": [
+            "Kurang tidur memberi kesan walaupun kita tidak merasainya.",
+            "Lima jam tidur sudah memadai.",
+            "Tidur pada waktu siang lebih baik daripada tidur pada waktu malam.",
+            "Orang muda tidak perlu banyak tidur."
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "We stop feeling sleepy, but our reactions keep getting slower.",
+            "ja": "眠気は感じなくなっても、反応は鈍くなり続けるという話です。"
+          }
+        },
+        {
+          "id": "ms-p4-006-q2",
+          "prompt": "Apakah cara yang dicadangkan untuk tidur lebih awal?",
+          "options": [
+            "Ubah lima belas minit setiap malam",
+            "Minum susu sebelum tidur",
+            "Tidur dua jam lebih awal terus",
+            "Bangun lewat pada hujung minggu"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Little by little: fifteen minutes a night.",
+            "ja": "毎晩 15 分ずつ、少しずつ早めるのがよいと言っています。"
+          }
+        },
+        {
+          "id": "ms-p4-006-q3",
+          "prompt": "Mengapakah dia berkata bahagian itu “paling tak popular”?",
+          "options": [
+            "Orang tidak suka mendengar radio.",
+            "Orang tidak percaya kepada doktor.",
+            "Orang tidak suka tidur awal pada hari kerja.",
+            "Orang suka bangun lewat pada hujung minggu."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Getting up at the same time at weekends is the part nobody wants to hear.",
+            "ja": "週末も同じ時間に起きるという部分は、みんなが嫌がるからです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-007",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A manager opens a meeting",
+        "ja": "会議の冒頭で部長が話す"
+      },
+      "script": [
+        {
+          "text": "Terima kasih kerana datang walaupun notisnya singkat. Saya terus terang saja. Pelanggan terbesar kita akan mengurangkan pesanan separuh mulai Januari. Bukan sebab kualiti kita. Mereka sendiri sedang mengecilkan operasi. Jadi, tiada sesiapa di bilik ini yang bersalah. Saya tidak panggil anda untuk mencari salah siapa. Saya panggil anda kerana kita ada tiga bulan untuk mencari pelanggan baharu, dan idea terbaik biasanya datang daripada orang yang berurusan dengan pelanggan setiap hari. Itulah anda. Saya nak dengar dulu, saya cakap kemudian."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-007-q1",
+          "prompt": "Apakah berita yang disampaikan?",
+          "options": [
+            "Gaji pekerja akan dipotong.",
+            "Seorang pelanggan besar akan mengurangkan pesanan.",
+            "Syarikat akan ditutup pada bulan Januari.",
+            "Kualiti barang mereka telah merosot sejak Januari."
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "Their biggest client will halve its orders from January.",
+            "ja": "最大の取引先が 1 月から注文を半分に減らすという知らせです。"
+          }
+        },
+        {
+          "id": "ms-p4-007-q2",
+          "prompt": "Apakah sikap pengurus itu terhadap pasukannya?",
+          "options": [
+            "Dia menyalahkan mereka.",
+            "Dia tidak mempercayai mereka.",
+            "Dia menghargai pandangan mereka.",
+            "Dia mahu mereka semua berhenti kerja."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He says nobody is to blame and that the best ideas come from them.",
+            "ja": "誰も悪くないと言い、一番よいアイデアは現場の皆さんから出ると話しています。"
+          }
+        },
+        {
+          "id": "ms-p4-007-q3",
+          "prompt": "Apakah yang akan berlaku selepas ini?",
+          "options": [
+            "Pelanggan akan masuk ke bilik.",
+            "Pengurus akan menunjukkan carta.",
+            "Pekerja akan memberikan idea.",
+            "Mesyuarat akan ditamatkan."
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "«Saya nak dengar dulu, saya cakap kemudian»: he listens first.",
+            "ja": "「まず聞きたい、私はあとで話す」と言っているので、社員が意見を出します。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-008",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speech at a farewell party",
+        "ja": "送別会のあいさつ"
+      },
+      "script": [
+        {
+          "text": "Saya diberi masa tiga minit, jadi saya guna dua minit saja. Puan Kamala menyertai syarikat ini pada tahun kita masih menggunakan mesin taip. Sejak itu, enam orang pengurus datang dan pergi, termasuk saya sebentar lagi. Tetapi kalau ada fail yang hilang, semua orang tahu nak cari siapa. Dia tak pernah meninggikan suara. Dia cuma pandang kita, dan kita terus kemas meja. Puan, bersaralah dengan tenang. Tapi tolong, simpan telefon itu di tempat yang dekat."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-008-q1",
+          "prompt": "Apakah majlis ini?",
+          "options": [
+            "Majlis persaraan Puan Kamala",
+            "Pelancaran mesin baharu",
+            "Majlis perkahwinan",
+            "Majlis hari jadi pengurus"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "«Bersaralah dengan tenang»: Puan Kamala is retiring.",
+            "ja": "「安心して引退してください」と言っているので、Kamala さんの退職祝いです。"
+          }
+        },
+        {
+          "id": "ms-p4-008-q2",
+          "prompt": "Apakah yang dimaksudkan dengan “simpan telefon itu di tempat yang dekat”?",
+          "options": [
+            "Telefonnya selalu hilang.",
+            "Dia perlu memulangkan telefon syarikat.",
+            "Dia patut membeli telefon baharu.",
+            "Mereka mungkin masih perlukan dia."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "A warm joke: they will still call her when a file goes missing.",
+            "ja": "「また電話するかもしれませんよ」という温かい冗談です。"
+          }
+        },
+        {
+          "id": "ms-p4-008-q3",
+          "prompt": "Bagaimanakah Puan Kamala menegur orang?",
+          "options": [
+            "Dengan surat amaran",
+            "Dengan pandangan sahaja",
+            "Melalui pengurus",
+            "Dengan suara yang tinggi"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "She never raised her voice. One look and people tidied their desks.",
+            "ja": "声を荒らげることはなく、見つめるだけでみんな机を片づけたそうです。"
+          }
+        }
+      ]
+    }
+  ]
+}

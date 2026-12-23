@@ -135,10 +135,11 @@ export interface PrimerRecord {
 }
 
 /** Exam practice (src/exam): finished sessions, newest first (at most MAX_EXAM_RUNS), and when each set was last
- *  played, so a session takes sets the learner has not seen first. English only for now. */
+ *  played, so a session takes sets the learner has not seen first. */
 export interface ExamRun {
   at: number;
-  kind: 5 | 6 | 7 | 'mini' | 'mixed'; // 'mixed': the mixed test (src/exam/mixed.ts), always timed
+  kind: 2 | 3 | 4 | 5 | 6 | 7 | 'mini' | 'listen' | 'mixed'; // 'mixed': the mixed test (src/exam/mixed.ts), always timed
+  target?: TargetLang; // the learnt language; absent: English (runs saved before 23 Dec 2026)
   size?: number; // mixed test: 20 or 40 questions
   /** Mixed test: right and total for each concept asked (src/concepts). */
   byConcept?: Record<string, { right: number; total: number }>;
@@ -146,7 +147,7 @@ export interface ExamRun {
   right: number;
   total: number;
   seconds: number;
-  byPart: Partial<Record<5 | 6 | 7, { right: number; total: number }>>;
+  byPart: Partial<Record<2 | 3 | 4 | 5 | 6 | 7, { right: number; total: number }>>;
 }
 export interface ExamProgress {
   runs: ExamRun[];

@@ -78,6 +78,25 @@ describe('the mixed test pool', () => {
   });
 });
 
+describe.each(['ms', 'ja'])('the mixed test pool: %s', (lang) => {
+  const dir = path.join(CONTENT, 'focus', 'targets', lang);
+  const own: GrammarPack[] = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => json(`focus/targets/${lang}/${f}`)).filter((p) => !Array.isArray(p) && p.kind === 'grammar');
+  const ownBank: ExamBank = { sets: [2, 3, 5, 6, 7].flatMap((n) => json(`exam/${lang}/part${n}.json`).sets as ExamSet[]) };
+  const ownPool = mixedPool(own, ownBank, lang);
+
+  it('mixes its own grammar packs with its own reading questions, and leaves listening out', () => {
+    expect(ownPool.some((s) => s.src === 'focus')).toBe(true);
+    const exam = ownPool.filter((s) => s.src === 'exam');
+    expect(exam.length).toBe(ownBank.sets.filter((s) => s.part >= 5).reduce((n, s) => n + s.questions.length, 0));
+    expect(exam.every((s) => s.concept.startsWith(`exam:${lang}:`))).toBe(true);
+  });
+
+  it('fills both sizes, and every exam idea has a name', () => {
+    for (const size of [20, 40] as const) expect(buildMixedTest(ownPool, size, { rng: seeded(2) }).length).toBe(size);
+    for (const c of mixedConcepts(ownPool).filter((x) => x.startsWith('exam:'))) for (const u of ['en', 'ja', 'ms'].map(ui)) expect(u[`exam.skill.${c.split(':').pop()}`], c).toBeTruthy();
+  });
+});
+
 describe('building a test', () => {
   it('fills both sizes with one question per concept, never the same question twice', () => {
     for (const size of [20, 40] as const)

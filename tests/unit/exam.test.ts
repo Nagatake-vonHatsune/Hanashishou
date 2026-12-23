@@ -1,28 +1,28 @@
 // Exam practice (SPEC "Exam practice"): picking, timing and scoring a session, saving runs on the device, and the
-// content checks on the TOEIC-style reading bank (content/exam/en).
+// content checks on the reading and listening banks of the three learnt languages (content/exam/<lang>).
 
 import { beforeEach, describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { buildExam } from '../../scripts/exam-content';
-import { clock, guideFor, percent, pickSession, questionsOf, scoreSession, SECONDS_PER_QUESTION, splitBlanks, timeLimit } from '../../src/exam/logic';
+import { buildExam, WHY_LANGS } from '../../scripts/exam-content';
+import { clock, guideFor, percent, pickSession, questionsOf, scoreSession, SECONDS_PER_QUESTION, secondsFor, singleQuestionSet, splitBlanks, timeLimit } from '../../src/exam/logic';
 import { examRuns, examSeen, saveRun } from '../../src/exam/record';
 import { getProfile, MAX_EXAM_RUNS, update } from '../../src/store';
-import type { ExamBank, ExamSet } from '../../src/exam/types';
+import { EXAM_PARTS, isListening, LISTENING_KINDS, optionCount, READING_KINDS, type ExamBank, type ExamPart, type ExamSet } from '../../src/exam/types';
 
 const CONTENT = path.resolve(import.meta.dirname, '../../content');
 
-function build(src = CONTENT) {
+function build(src = CONTENT, lang = 'en') {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'exam-'));
   const errors: string[] = [];
-  const res = buildExam({ src, out, err: (w, m) => errors.push(`${w}: ${m}`), warn: () => {} });
-  const bank = JSON.parse(fs.readFileSync(path.join(out, 'exam', 'en', 'reading.json'), 'utf8')) as ExamBank;
+  const res = buildExam({ src, out, err: (w, m) => errors.push(`${w}: ${m}`), warn: () => {} }, [lang]);
+  const bank = JSON.parse(fs.readFileSync(path.join(out, 'exam', lang, 'bank.json'), 'utf8')) as ExamBank;
   return { errors, res, bank };
 }
 
 const q = (id: string, answer = 0) => ({ id, options: ['a', 'b', 'c', 'd'], answer, skill: 'detail', why: { en: 'why' } });
-const set = (id: string, part: 5 | 6 | 7, n = 1): ExamSet => ({ id, part, band: 2, questions: Array.from({ length: n }, (_, i) => q(`${id}-q${i + 1}`)) });
+const set = (id: string, part: ExamPart, n = 1): ExamSet => ({ id, part, band: 2, questions: Array.from({ length: n }, (_, i) => q(`${id}-q${i + 1}`)) });
 
 describe('exam logic', () => {
   const bank: ExamBank = { sets: [...Array.from({ length: 12 }, (_, i) => set(`p5-${i}`, 5)), set('p6-a', 6, 4), set('p6-b', 6, 4), set('p6-c', 6, 4), set('p7-a', 7, 3), set('p7-b', 7, 2)] };
@@ -42,6 +42,14 @@ describe('exam logic', () => {
     expect(timeLimit([set('x', 6, 4)])).toBe(4 * SECONDS_PER_QUESTION);
     expect(clock(125)).toBe('2:05');
     expect(clock(-3)).toBe('0:00');
+  });
+
+  it('takes the three listening parts for a listening test, and gives a short question less time', () => {
+    const listen: ExamBank = { sets: [...Array.from({ length: 8 }, (_, i) => set(`p2-${i}`, 2)), ...[1, 2, 3].map((i) => set(`p3-${i}`, 3, 3)), ...[1, 2, 3].map((i) => set(`p4-${i}`, 4, 3)), set('p5-a', 5)] };
+    const s = pickSession(listen, 'listen');
+    expect(s.map((x) => x.part)).toEqual([2, 2, 2, 2, 2, 2, 3, 3, 4, 4]);
+    expect(timeLimit(s)).toBe(6 * secondsFor(2) + 12 * SECONDS_PER_QUESTION);
+    expect(secondsFor(2)).toBeLessThan(SECONDS_PER_QUESTION);
   });
 
   it('scores by part and counts blanks as wrong', () => {
@@ -75,30 +83,59 @@ describe('exam runs on the device', () => {
   });
 });
 
-describe('the TOEIC-style reading bank', () => {
-  const { errors, res, bank } = build();
+describe.each(['en', 'ms', 'ja'])('the exam bank: %s', (lang) => {
+  const { errors, res, bank } = build(CONTENT, lang);
 
   it('builds without errors', () => expect(errors).toEqual([]));
 
-  it('has enough sets for a session in every part and a mini test', () => {
-    expect(res.questions).toBeGreaterThanOrEqual(60);
-    for (const part of [5, 6, 7] as const) expect(pickSession(bank, part).length).toBeGreaterThan(0);
-    expect(bank.sets.filter((s) => s.part === 5).length).toBeGreaterThanOrEqual(10);
-    expect(bank.sets.filter((s) => s.part === 6).length).toBeGreaterThanOrEqual(2);
-    expect(bank.sets.filter((s) => s.part === 7).length).toBeGreaterThanOrEqual(3);
-  });
-
-  it('explains every answer in English and Japanese', () => {
-    for (const x of questionsOf(bank.sets)) {
-      expect(x.why.en.length, x.id).toBeGreaterThan(10);
-      expect(x.why.ja?.length ?? 0, x.id).toBeGreaterThan(5);
-      expect(x.why.ms?.length ?? 0, `${x.id} Malay`).toBeGreaterThan(20);
+  it('has two different sessions of every part, and both short tests', () => {
+    expect(res.questions).toBeGreaterThanOrEqual(120);
+    for (const kind of [...READING_KINDS, ...LISTENING_KINDS]) {
+      const first = pickSession(bank, kind);
+      const seen = Object.fromEntries(first.map((s) => [s.id, 1]));
+      const second = pickSession(bank, kind, seen);
+      expect(second.length, String(kind)).toBe(first.length);
+      if (typeof kind === 'number') expect(second.some((s) => !seen[s.id]), `part ${kind}`).toBe(true);
     }
   });
 
-  it('never names an official test source in the items', () => {
-    const text = JSON.stringify(bank);
-    expect(text).not.toMatch(/\bETS\b|IIBC|TOEIC/);
+  it('explains every answer in the languages its learners read', () => {
+    for (const x of questionsOf(bank.sets))
+      for (const l of WHY_LANGS[lang]) expect((x.why as unknown as Record<string, string>)[l]?.length ?? 0, `${x.id} ${l}`).toBeGreaterThan(l === 'ja' ? 5 : 10);
+  });
+
+  it('gives every listening set its words, and every question the right number of answers', () => {
+    for (const s of bank.sets) {
+      expect(!!s.script?.length, s.id).toBe(isListening(s.part));
+      for (const x of s.questions) expect(x.options.length, x.id).toBe(optionCount(s.part));
+    }
+    for (const p of EXAM_PARTS) expect(bank.sets.some((s) => s.part === p), `part ${p}`).toBe(true);
+  });
+
+  it('never names an official test or its source in the items', () => {
+    expect(JSON.stringify(bank.sets)).not.toMatch(/\bETS\b|IIBC|TOEIC|JLPT|日本語能力試験|SKBMW|Dewan Bahasa/);
+  });
+});
+
+describe('the Japanese exam readings', () => {
+  const { bank } = build(CONTENT, 'ja');
+  const han = /\p{Script=Han}/u;
+
+  it('cover every kanji of every Japanese text, as shown', () => {
+    const covered = (text: string) => {
+      const spans = bank.readings?.[text] ?? [];
+      return [...text].every((c, i) => !han.test(c) || spans.some(([s, e]) => i >= s && i < e));
+    };
+    const missing: string[] = [];
+    for (const set of bank.sets) {
+      const shown = set.questions.flatMap((x) => [(x.prompt ?? '').replace('___', '_______'), ...x.options, x.why.en, x.why.ms ?? '']);
+      shown.push(...(set.script ?? []).flatMap((l) => [l.who ?? '', l.text]));
+      const sets = set.part === 6 ? [set, ...set.questions.map((x) => singleQuestionSet(set, x.id)!)] : [set];
+      for (const d of sets.flatMap((s) => s.docs ?? []))
+        shown.push(d.title ?? '', ...(d.head ?? []), ...d.body.split(/\n\s*\n/).flatMap((p) => splitBlanks(p).filter((x): x is string => typeof x === 'string')));
+      missing.push(...shown.filter((t) => !covered(t)));
+    }
+    expect(missing, 'run: npx tsx scripts/exam-furigana.ts').toEqual([]);
   });
 });
 
@@ -124,9 +161,20 @@ describe('the content checks', () => {
   it('rejects a part where one answer letter is right far too often', () => {
     const src = tmp();
     write(src, 5, Array.from({ length: 10 }, (_, i) => ({ id: `p5-${i}`, part: 5, band: 2, questions: [{ ...q(`p5-${i}-q1`, 0), prompt: 'A ___ b.' }] })));
-    write(src, 6, []);
-    write(src, 7, []);
+    for (const p of [2, 3, 4, 6, 7]) write(src, p, []);
     const { errors } = build(src);
     expect(errors.some((e) => e.includes('part5') && /\(A\)|letter/i.test(e))).toBe(true);
+  });
+
+  it('rejects a short question with a written prompt, a conversation with one speaker and a talk with two', () => {
+    const src = tmp();
+    const three = (id: string) => [1, 2, 3].map((i) => ({ ...q(`${id}-q${i}`), prompt: 'What?', skill: 'listen-detail' }));
+    write(src, 2, [{ id: 'p2-x', part: 2, band: 2, script: [{ text: 'Where is it?' }], questions: [{ ...q('p2-x-q1'), options: ['a', 'b', 'c'], prompt: 'Where?', skill: 'respond' }] }]);
+    write(src, 3, [{ id: 'p3-x', part: 3, band: 2, scene: { en: 'x' }, script: ['a', 'b', 'c', 'd'].map((text) => ({ who: 'Ann', text })), questions: three('p3-x') }]);
+    write(src, 4, [{ id: 'p4-x', part: 4, band: 2, scene: { en: 'x' }, script: [{ who: 'Ann', text: 'a' }, { who: 'Ben', text: 'b' }], questions: three('p4-x') }]);
+    const { errors } = build(src);
+    expect(errors.some((e) => e.includes('p2-x') && e.includes('no prompt'))).toBe(true);
+    expect(errors.some((e) => e.includes('p3-x') && e.includes('conversation'))).toBe(true);
+    expect(errors.some((e) => e.includes('p4-x') && e.includes('one person'))).toBe(true);
   });
 });

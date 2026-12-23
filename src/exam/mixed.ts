@@ -1,12 +1,12 @@
 // Mixed test (Exam practice, 試験対策; Sam, 22 Dec 2026: pre-test drill and revision for TOEIC and other proficiency
-// tests). A timed set drawn across concepts (src/concepts) from the English Focus grammar packs (choose the form, fix
-// the mistake), Exam Part 5 and, a few per test, Part 6 and 7 questions, scored by concept so the results show which
+// tests). A timed set drawn across concepts (src/concepts) from the learnt language's Focus grammar packs (choose the
+// form, fix the mistake), Exam Part 5 and, a few per test, Part 6 and 7 questions, scored by concept so the results show which
 // ideas the learner is weak on. Pure functions only: no UI, no store (recording is in ./record.ts).
 
 import { examConcept, grammarConcept } from '../concepts';
 import type { ChooseItem, FixItem, GrammarPack, Text3 } from '../focus/types';
 import { singleQuestionSet, type Rng } from './logic';
-import type { ExamBank, ExamQuestion, ExamSet } from './types';
+import { isListening, type ExamBank, type ExamQuestion, type ExamSet } from './types';
 
 /** The two sizes on offer: questions and the time allowed. */
 export const MIXED_SIZES = {
@@ -48,10 +48,11 @@ export interface MixedQuestion {
 export const readsText = (s: MixedSource) => s.src === 'exam' && s.set.part !== 5;
 
 /**
- * Everything the mixed test can ask: the choose and fix items of the English grammar packs (not practice-only packs
- * such as the sounds pack), and every exam question (Part 6 and 7 as a single question with its text).
+ * Everything the mixed test can ask: the choose and fix items of the grammar packs (not practice-only packs such as the
+ * sounds packs), and every reading question of the exam bank (Part 6 and 7 as a single question with its text). The
+ * listening parts are left out, so the test can be taken anywhere.
  */
-export function mixedPool(packs: GrammarPack[], bank: ExamBank): MixedSource[] {
+export function mixedPool(packs: GrammarPack[], bank: ExamBank, target = 'en'): MixedSource[] {
   const out: MixedSource[] = [];
   for (const pack of packs) {
     if (pack.kind !== 'grammar' || pack.practice) continue;
@@ -60,11 +61,13 @@ export function mixedPool(packs: GrammarPack[], bank: ExamBank): MixedSource[] {
       out.push({ src: 'focus', id: `${pack.id}/${item.id}`, concept: grammarConcept(pack.id, item), packId: pack.id, item });
     }
   }
-  for (const set of bank.sets)
+  for (const set of bank.sets) {
+    if (isListening(set.part)) continue;
     for (const q of set.questions) {
       const one = singleQuestionSet(set, q.id);
-      if (one) out.push({ src: 'exam', id: q.id, concept: examConcept(q), set: one, q });
+      if (one) out.push({ src: 'exam', id: q.id, concept: examConcept(q, target), set: one, q });
     }
+  }
   return out;
 }
 

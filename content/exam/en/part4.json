@@ -1,0 +1,548 @@
+{
+  "sets": [
+    {
+      "id": "p4-001",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement at an airport",
+        "ja": "空港のアナウンス",
+        "ms": "Pengumuman di lapangan terbang"
+      },
+      "script": [
+        {
+          "text": "Good afternoon, passengers. This is a gate change for flight MK208 to Osaka. The flight will now leave from gate C12, not C2. Please allow fifteen minutes to walk there. Boarding begins at three twenty. If you need help, speak to any member of staff in a yellow jacket. Thank you."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-001-q1",
+          "prompt": "What is the announcement about?",
+          "options": [
+            "A late flight",
+            "A different gate",
+            "A lost passport at gate C12",
+            "A new airline"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "\"This is a gate change\": from C2 to C12.",
+            "ja": "搭乗口が C2 から C12 に変わったという案内です。",
+            "ms": "Pintu berlepas berubah dari C2 ke C12."
+          }
+        },
+        {
+          "id": "p4-001-q2",
+          "prompt": "What time does boarding start?",
+          "options": [
+            "2:08",
+            "3:12",
+            "3:15",
+            "3:20"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The other numbers are the gate, the flight and the walking time.",
+            "ja": "ほかの数字は、搭乗口、便名、歩く時間です。",
+            "ms": "Nombor lain ialah pintu, nombor penerbangan dan masa berjalan."
+          }
+        },
+        {
+          "id": "p4-001-q3",
+          "prompt": "Who can passengers ask for help?",
+          "options": [
+            "Staff in yellow jackets",
+            "People at gate C2",
+            "The pilot",
+            "The shop assistants near gate C2"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Any member of staff in a yellow jacket.\"",
+            "ja": "黄色い上着のスタッフに聞けます。",
+            "ms": "Kakitangan yang memakai jaket kuning."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-002",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A recorded message",
+        "ja": "録音メッセージ",
+        "ms": "Mesej rakaman"
+      },
+      "script": [
+        {
+          "text": "Thank you for calling Sunway Dental. Our clinic is closed today for a public holiday. We open again tomorrow at nine. To book or change an appointment, please leave your name and number after the tone, and we'll call you back before noon. If you're in pain now, please call the emergency number on our website."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-002-q1",
+          "prompt": "Why is the clinic closed?",
+          "options": [
+            "It's being painted.",
+            "The dentist is ill today.",
+            "It's a public holiday.",
+            "It has moved."
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "\"Closed today for a public holiday.\"",
+            "ja": "祝日のため休みです。",
+            "ms": "Klinik ditutup kerana cuti umum."
+          }
+        },
+        {
+          "id": "p4-002-q2",
+          "prompt": "What should a caller do to change an appointment?",
+          "options": [
+            "Visit the website",
+            "Come at nine tomorrow",
+            "Call again at noon",
+            "Leave a name and number"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "The clinic calls back before noon.",
+            "ja": "名前と番号を残せば、昼までに電話が来ます。",
+            "ms": "Tinggalkan nama dan nombor, dan klinik akan menelefon semula sebelum tengah hari."
+          }
+        },
+        {
+          "id": "p4-002-q3",
+          "prompt": "What is on the website?",
+          "options": [
+            "The price list",
+            "A number for emergencies",
+            "A map showing the way to the clinic",
+            "A booking form"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "For pain that can't wait.",
+            "ja": "急な痛みのための番号が載っています。",
+            "ms": "Nombor kecemasan untuk sakit yang tidak boleh ditunggu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-003",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A tour guide in a factory",
+        "ja": "工場見学のガイド",
+        "ms": "Pemandu lawatan di kilang"
+      },
+      "script": [
+        {
+          "text": "Welcome to Lotus Chocolate. Before we go in, a few rules. Please leave rings and watches in the lockers. We don't want to find them in a chocolate bar. The floor can be slippery, so walk, don't run. The tour takes fifty minutes, and yes, there is tasting at the end. If you have a nut allergy, tell me now, not at the end. You'll wear a different badge, and we'll take you past the nut line separately."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-003-q1",
+          "prompt": "Why must visitors take off their watches?",
+          "options": [
+            "They could fall into the chocolate.",
+            "Photos aren't allowed.",
+            "The factory has its own clocks on the walls.",
+            "They might get scratched."
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "He jokes about finding them in a chocolate bar, but the reason is real.",
+            "ja": "冗談めかしていますが、製品に落ちるのを防ぐためです。",
+            "ms": "Dia bergurau, tetapi sebabnya benar: supaya tidak jatuh ke dalam coklat."
+          }
+        },
+        {
+          "id": "p4-003-q2",
+          "prompt": "What should people with a nut allergy do?",
+          "options": [
+            "Wait until the tasting",
+            "Go to the lockers",
+            "Speak to the guide right away",
+            "Skip the tour"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"Tell me now, not at the end.\"",
+            "ja": "「最後ではなく、今言ってください」とあります。",
+            "ms": "\"Beritahu sekarang, bukan pada akhirnya.\""
+          }
+        },
+        {
+          "id": "p4-003-q3",
+          "prompt": "What is the talk mainly for?",
+          "options": [
+            "Preparing visitors for a tour",
+            "Training new factory staff",
+            "Explaining how chocolate is made",
+            "Selling chocolate online"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "It gives the rules, the length and the safety points before they go in.",
+            "ja": "入る前に、決まり、所要時間、安全の注意を伝えています。",
+            "ms": "Ucapan itu memberi peraturan, tempoh dan langkah keselamatan sebelum masuk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-004",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A local radio report",
+        "ja": "地域のラジオ放送",
+        "ms": "Laporan radio tempatan"
+      },
+      "script": [
+        {
+          "text": "Finally, some good news for commuters. The new bridge at Kampung Melur opens on Monday, two months early. The council expects it to cut the morning journey into town from forty minutes to about fifteen. For the first week, though, lorries will still have to use the old road while engineers check the surface. And cyclists, you haven't been forgotten: the bike lane opens in March."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-004-q1",
+          "prompt": "What is the report about?",
+          "options": [
+            "A change of mayor",
+            "A bicycle race",
+            "A road accident in town",
+            "A bridge that is opening"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "It opens on Monday, two months ahead of plan.",
+            "ja": "月曜に、予定より 2 か月早く橋が開通します。",
+            "ms": "Jambatan dibuka hari Isnin, dua bulan lebih awal."
+          }
+        },
+        {
+          "id": "p4-004-q2",
+          "prompt": "Who can't use the bridge in the first week?",
+          "options": [
+            "Car drivers",
+            "Bus passengers",
+            "Lorry drivers",
+            "People on foot"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Engineers check the surface first, so lorries stay on the old road.",
+            "ja": "路面の点検中なので、トラックは旧道を使います。",
+            "ms": "Lori masih perlu menggunakan jalan lama ketika permukaan diperiksa."
+          }
+        },
+        {
+          "id": "p4-004-q3",
+          "prompt": "What can cyclists expect?",
+          "options": [
+            "To share the lane with lorries",
+            "To wait a little longer",
+            "To pay a small fee",
+            "To use the old bridge only"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Their lane opens in March.",
+            "ja": "自転車レーンは 3 月に開きます。",
+            "ms": "Lorong basikal hanya dibuka pada bulan Mac."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-005",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A manager introduces a new rule",
+        "ja": "部長が新しいルールを説明する",
+        "ms": "Pengurus memperkenalkan peraturan baharu"
+      },
+      "script": [
+        {
+          "text": "Good morning, everyone. A quick word about email. Last month, half of you told us that you read work messages in bed. So from the first of July, our system will hold any email sent after eight at night and deliver it at seven the next morning. You can still write whenever you like. Some of you do your best thinking at midnight, and that's fine. The point is that nobody else has to hear about it until breakfast. If something is truly urgent, use the phone."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-005-q1",
+          "prompt": "What will happen to an email sent at ten at night?",
+          "options": [
+            "It'll be sent back.",
+            "It'll be deleted.",
+            "It'll go to the manager.",
+            "It'll arrive the next morning."
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The system holds it and delivers it at seven.",
+            "ja": "システムが止めておき、翌朝 7 時に届きます。",
+            "ms": "Sistem menahannya dan menghantarnya pukul tujuh pagi."
+          }
+        },
+        {
+          "id": "p4-005-q2",
+          "prompt": "What is the purpose of the rule?",
+          "options": [
+            "To make staff come in earlier",
+            "To stop people working from home",
+            "To let people rest at night",
+            "To save money on computers"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Half of them read messages in bed, and nobody should have to.",
+            "ja": "半数がベッドで仕事のメールを読んでいたため、夜は休めるようにする狙いです。",
+            "ms": "Supaya pekerja dapat berehat pada waktu malam."
+          }
+        },
+        {
+          "id": "p4-005-q3",
+          "prompt": "What should staff do in an emergency?",
+          "options": [
+            "Come to the office",
+            "Make a call",
+            "Send two emails",
+            "Wait until seven"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"If something is truly urgent, use the phone.\"",
+            "ja": "本当に急ぎなら電話を使うように言っています。",
+            "ms": "Jika benar-benar mustahak, gunakan telefon."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-006",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "Part of a podcast about habits",
+        "ja": "習慣についてのポッドキャスト",
+        "ms": "Sebahagian podcast tentang tabiat"
+      },
+      "script": [
+        {
+          "text": "People tell me they failed because they missed a day. They ran for two weeks, it rained, they stayed in, and that was the end of it. But a researcher in London followed people who were building new habits, and found that missing one day made almost no difference. What mattered was the day after. So here's my rule: never miss twice. One missed day is an accident. Two is the start of a new habit, and probably not the one you wanted."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-006-q1",
+          "prompt": "What is the speaker's main point?",
+          "options": [
+            "One missed day doesn't ruin a habit.",
+            "Habits take exactly two weeks.",
+            "Running is the best exercise for busy people.",
+            "It's useless to study habits."
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "The day after matters more: \"never miss twice.\"",
+            "ja": "1 日休んでも習慣は壊れず、大事なのは次の日だという話です。",
+            "ms": "Terlepas sehari tidak merosakkan tabiat. Yang penting ialah hari berikutnya."
+          }
+        },
+        {
+          "id": "p4-006-q2",
+          "prompt": "What does the speaker mean by \"the start of a new habit\"?",
+          "options": [
+            "The habit of not doing it",
+            "A second hobby",
+            "A better kind of exercise",
+            "Running in the rain"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Two missed days begin a pattern of skipping: \"probably not the one you wanted.\"",
+            "ja": "2 日続けて休むと「やらない習慣」が始まる、という意味です。",
+            "ms": "Dua hari berturut-turut memulakan tabiat tidak melakukannya."
+          }
+        },
+        {
+          "id": "p4-006-q3",
+          "prompt": "What did the researcher study?",
+          "options": [
+            "Runners who train in London parks",
+            "The weather and health",
+            "Sleep in busy cities",
+            "People forming new habits"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The researcher \"followed people who were building new habits.\"",
+            "ja": "新しい習慣を身につけようとしている人たちを調べました。",
+            "ms": "Orang yang sedang membina tabiat baharu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-007",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speaker opens a conference",
+        "ja": "会議の開会のあいさつ",
+        "ms": "Penceramah membuka persidangan"
+      },
+      "script": [
+        {
+          "text": "Thank you. I was asked to speak about the future of retail, and I've been wrong about it twice, so take notes in pencil. Ten years ago I said small shops would disappear. They didn't. What disappeared were the medium ones: too big to know your name, too small to beat a website on price. The shops that are doing well today are either enormous or personal. My question for this morning is a simple one. If you're in the middle, which way do you move, and how fast?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-007-q1",
+          "prompt": "Why does the speaker say \"take notes in pencil\"?",
+          "options": [
+            "The slides will be sent to everybody later.",
+            "His ideas may turn out to be wrong.",
+            "Pens aren't allowed.",
+            "He'll speak very fast."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Pencil can be rubbed out. He has been wrong twice before.",
+            "ja": "鉛筆は消せるからです。過去に 2 回予想を外したという冗談です。",
+            "ms": "Pensel boleh dipadam. Dia bergurau bahawa ramalannya pernah salah dua kali."
+          }
+        },
+        {
+          "id": "p4-007-q2",
+          "prompt": "According to the speaker, which shops disappeared?",
+          "options": [
+            "Small ones",
+            "Online ones",
+            "Medium-sized ones",
+            "Very large ones"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "He expected the small ones to go, but it was the middle.",
+            "ja": "小さい店ではなく、中くらいの店が消えたと言っています。",
+            "ms": "Bukan kedai kecil, tetapi kedai bersaiz sederhana."
+          }
+        },
+        {
+          "id": "p4-007-q3",
+          "prompt": "What will the talk be about?",
+          "options": [
+            "The history of money",
+            "How to build a website",
+            "How medium-sized shops should change",
+            "Why small shops close"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "\"If you're in the middle, which way do you move, and how fast?\"",
+            "ja": "中間の店がどちらへ、どのくらいの速さで動くべきかという話です。",
+            "ms": "Ke arah mana kedai bersaiz sederhana patut bergerak, dan secepat mana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-008",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A message to a client",
+        "ja": "取引先へのメッセージ",
+        "ms": "Mesej kepada pelanggan"
+      },
+      "script": [
+        {
+          "text": "Hello, Ms. Tanaka, this is Colin Reeve from Hartwell Printing. I've got the proofs for your annual report in front of me. They look lovely, but something caught my eye on page nineteen. The chart says sales rose twelve percent, and the paragraph beside it says twenty-one. One of them has its feet the wrong way round. We can print either, of course, but I thought you'd prefer the right one. We start the presses at four tomorrow, so if I hear from you by lunchtime, there's no delay at all."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-008-q1",
+          "prompt": "Why is Colin calling?",
+          "options": [
+            "He's found numbers that don't match.",
+            "The paper has run out.",
+            "The report is too long to be printed by tomorrow.",
+            "He wants to be paid."
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "The chart says 12 percent, the text 21.",
+            "ja": "グラフは 12％、本文は 21％ と、数字が合っていません。",
+            "ms": "Carta menyebut 12 peratus, teks pula 21."
+          }
+        },
+        {
+          "id": "p4-008-q2",
+          "prompt": "What does he want Ms. Tanaka to do?",
+          "options": [
+            "Print the report herself",
+            "Come to the office at four",
+            "Write a completely new paragraph for page twelve",
+            "Tell him the correct figure by lunchtime"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "Then the printing starts at four as planned.",
+            "ja": "昼までに正しい数字を知らせれば、予定通り 4 時に印刷を始められます。",
+            "ms": "Maklumkan angka yang betul sebelum tengah hari supaya cetakan bermula pukul empat."
+          }
+        },
+        {
+          "id": "p4-008-q3",
+          "prompt": "What kind of tone does he use?",
+          "options": [
+            "Angry",
+            "Friendly and careful",
+            "Confused",
+            "Cold and formal"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He praises the report, jokes about the number, and saves her from a mistake.",
+            "ja": "仕上がりをほめ、冗談を交えながら、相手の間違いをやさしく知らせています。",
+            "ms": "Dia memuji laporan itu, bergurau sedikit, dan menyelamatkannya daripada kesilapan."
+          }
+        }
+      ]
+    }
+  ]
+}

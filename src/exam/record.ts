@@ -15,7 +15,8 @@ export function saveRun(run: ExamRun, setIds: string[]) {
   });
 }
 
-export const examRuns = () => getProfile().exam?.runs ?? [];
+/** Finished sessions, newest first; with `target`, of one learnt language (runs from before Malay and Japanese had any are English). */
+export const examRuns = (target?: TargetLang) => (getProfile().exam?.runs ?? []).filter((r) => !target || (r.target ?? 'en') === target);
 export const examSeen = () => getProfile().exam?.seen ?? {};
 
 /**
@@ -28,8 +29,8 @@ export function recordExamAnswers(sets: ExamSet[], answers: Record<string, numbe
     for (const q of set.questions) {
       const a = answers[q.id];
       if (a === undefined) continue;
-      if (a === q.answer) rightOnConcept(target, examConcept(q), q.id);
-      else missExam({ target, setId: set.id, questionId: q.id, concept: examConcept(q) });
+      if (a === q.answer) rightOnConcept(target, examConcept(q, target), q.id);
+      else missExam({ target, setId: set.id, questionId: q.id, concept: examConcept(q, target) });
     }
 }
 

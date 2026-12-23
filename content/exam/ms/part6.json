@@ -1,0 +1,615 @@
+{
+  "sets": [
+    {
+      "id": "ms-p6-001",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "Kepada: Semua kakitangan",
+            "Daripada: Puan Hasnah, Jabatan Sumber Manusia",
+            "Perkara: Pejabat tutup pada hari Jumaat"
+          ],
+          "body": "Salam sejahtera,\n\nDimaklumkan bahawa pejabat kita akan ditutup {{1}} hari Jumaat ini kerana kerja mengecat. Semua kakitangan diminta {{2}} dari rumah pada hari tersebut.\n\n{{3}} Jika anda perlu mengambil barang di pejabat, sila datang sebelum pukul enam petang pada hari Khamis.\n\nTerima kasih {{4}} kerjasama anda."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-001-q1",
+          "options": [
+            "pada",
+            "dalam",
+            "di",
+            "ke"
+          ],
+          "answer": 0,
+          "skill": "preposition",
+          "why": {
+            "en": "Days and dates take pada: pada hari Jumaat.",
+            "ja": "曜日や日付には pada を使います（pada hari Jumaat）。"
+          }
+        },
+        {
+          "id": "ms-p6-001-q2",
+          "options": [
+            "mengerjakan",
+            "bekerja",
+            "pekerjaan",
+            "pekerja"
+          ],
+          "answer": 1,
+          "skill": "affix",
+          "why": {
+            "en": "To work, with no object, is bekerja. «Mengerjakan» needs something you work on.",
+            "ja": "目的語なしで「働く」は bekerja です。mengerjakan は目的語が必要です。"
+          }
+        },
+        {
+          "id": "ms-p6-001-q3",
+          "options": [
+            "Cuti sekolah bermula minggu depan.",
+            "Sila bawa makanan sendiri ke pejabat pada hari Jumaat.",
+            "Pintu utama akan dikunci sepanjang hari itu.",
+            "Kedai cat itu terletak di Klang."
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "The next sentence tells people to fetch things on Thursday, so the reason must come first: the door is locked all day.",
+            "ja": "次の文で「木曜までに取りに来て」と言うので、その理由となる「一日中施錠される」が合います。"
+          }
+        },
+        {
+          "id": "ms-p6-001-q4",
+          "options": [
+            "dari",
+            "tentang",
+            "untuk",
+            "atas"
+          ],
+          "answer": 3,
+          "skill": "preposition",
+          "why": {
+            "en": "The set phrase is terima kasih atas: thank you for your cooperation.",
+            "ja": "terima kasih atas ～（～に感謝します）が決まった形です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-002",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "Notis kepada penghuni Kondominium Seri Damai",
+          "body": "Lif di Blok B akan {{1}} pada hari Selasa, 14 Mac, dari pukul sembilan pagi hingga tiga petang. Dalam tempoh ini, penghuni {{2}} menggunakan lif di Blok A.\n\n{{3}} Warga emas yang memerlukan bantuan boleh menghubungi pejabat pengurusan di tingkat bawah.\n\nKami memohon maaf atas {{4}} yang timbul."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-002-q1",
+          "options": [
+            "diselenggarakan",
+            "penyelenggaraan",
+            "penyelenggara",
+            "menyelenggarakan"
+          ],
+          "answer": 0,
+          "skill": "passive",
+          "why": {
+            "en": "The lift does not do the work; it is maintained by someone: diselenggarakan.",
+            "ja": "エレベーターは「点検される」側なので di- の形 diselenggarakan です。"
+          }
+        },
+        {
+          "id": "ms-p6-002-q2",
+          "options": [
+            "sempat",
+            "terpaksa",
+            "enggan",
+            "boleh"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "Residents may use the other lift in the meantime: boleh. «Terpaksa» would sound like a complaint in a helpful notice.",
+            "ja": "代わりのエレベーターを「使える」ので boleh です。terpaksa（やむなく）はお知らせに合いません。"
+          }
+        },
+        {
+          "id": "ms-p6-002-q3",
+          "options": [
+            "Kolam renang ditutup setiap hari Isnin.",
+            "Blok B mempunyai dua puluh tingkat.",
+            "Laluan antara dua blok dibuka di tingkat tiga.",
+            "Lif baharu itu dibuat di Jepun."
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "After «use the lift in Block A», people need to know how to get across: the walkway on level three.",
+            "ja": "「A 棟のエレベーターを使って」のあとには、行き方（3 階の連絡通路）が必要です。"
+          }
+        },
+        {
+          "id": "ms-p6-002-q4",
+          "options": [
+            "kesukaan",
+            "kesulitan",
+            "kesilapan",
+            "kesihatan"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "Notices apologise for any inconvenience: kesulitan. «Kesilapan» is a mistake, and nobody has made one.",
+            "ja": "お知らせで謝るのは「不便」kesulitan です。kesilapan は「間違い」で、ここでは誰も間違えていません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-003",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "Kepada: Encik Farid, Syarikat Pembekal Maju",
+            "Daripada: Ito Kenji, Jabatan Pembelian",
+            "Perkara: Pesanan 4471"
+          ],
+          "body": "Encik Farid,\n\nKami telah menerima 200 unit kerusi yang dihantar semalam. {{1}}, selepas diperiksa, kami mendapati 12 unit telah rosak. Kebanyakannya patah {{2}} bahagian kaki.\n\n{{3}} Kami juga berharap pihak encik dapat menghantar gantinya sebelum hujung minggu ini, {{4}} kerusi itu akan digunakan untuk satu majlis pada hari Isnin.\n\nSekian, terima kasih."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-003-q1",
+          "options": [
+            "Oleh itu",
+            "Misalnya",
+            "Lagipun",
+            "Namun"
+          ],
+          "answer": 3,
+          "skill": "conjunction",
+          "why": {
+            "en": "The delivery came, but some chairs were broken: namun, however.",
+            "ja": "届いたが壊れていた、という逆の関係なので namun（しかし）です。"
+          }
+        },
+        {
+          "id": "ms-p6-003-q2",
+          "options": [
+            "ke",
+            "pada pukul",
+            "di",
+            "dari"
+          ],
+          "answer": 2,
+          "skill": "preposition",
+          "why": {
+            "en": "The place where the chairs are broken takes di: di bahagian kaki.",
+            "ja": "壊れている場所を示すので di です（di bahagian kaki）。"
+          }
+        },
+        {
+          "id": "ms-p6-003-q3",
+          "options": [
+            "Majlis itu telah dibatalkan minggu lepas.",
+            "Bersama-sama ini saya sertakan gambar kerusi yang rosak itu.",
+            "Kerusi itu berwarna biru dan sangat selesa.",
+            "Kami tidak mahu lagi membeli kerusi daripada syarikat lain."
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "A photo of the damage fits between reporting it and asking for replacements. The other lines do not help the claim, or they contradict the email.",
+            "ja": "破損の報告と交換の依頼の間には「写真を添付します」が合います。ほかの文は依頼と関係がないか、内容と矛盾します。"
+          }
+        },
+        {
+          "id": "ms-p6-003-q4",
+          "options": [
+            "kerana",
+            "sehingga",
+            "melainkan",
+            "walaupun"
+          ],
+          "answer": 0,
+          "skill": "conjunction",
+          "why": {
+            "en": "The event on Monday is the reason for the hurry: kerana.",
+            "ja": "月曜の行事が急ぐ理由なので kerana です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-004",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Kedai buku lama dapat nafas baharu",
+          "body": "Sebuah kedai buku di Ipoh yang hampir ditutup tahun lepas kini {{1}} semula oleh orang ramai. Pemiliknya, Puan Letchumi, mengambil keputusan untuk membuka sebuah kafe kecil di {{2}} kedai itu.\n\n“Dahulu orang datang, beli buku, dan terus balik. Sekarang mereka duduk membaca berjam-jam,” katanya. {{3}} Dia juga mengadakan sesi bercerita untuk kanak-kanak pada setiap pagi Sabtu.\n\nMenurut Puan Letchumi, jualan buku telah {{4}} sebanyak 40 peratus sejak kafe itu dibuka."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-004-q1",
+          "options": [
+            "pengunjung",
+            "mengunjungi",
+            "dikunjungi",
+            "kunjungan"
+          ],
+          "answer": 2,
+          "skill": "passive",
+          "why": {
+            "en": "The shop is visited by the public («oleh orang ramai»), so use dikunjungi.",
+            "ja": "店は人々に「訪れられる」側で、oleh があるので dikunjungi です。"
+          }
+        },
+        {
+          "id": "ms-p6-004-q2",
+          "options": [
+            "dalam",
+            "antara",
+            "hingga",
+            "sejak"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "The café is inside the shop: di dalam kedai.",
+            "ja": "カフェは店の「中」にあるので di dalam です。"
+          }
+        },
+        {
+          "id": "ms-p6-004-q3",
+          "options": [
+            "Puan Letchumi pernah bekerja di bank.",
+            "Ada yang menghabiskan satu novel dengan secawan kopi sahaja.",
+            "Kopi di kafe itu diimport dari Brazil.",
+            "Hujan sering turun di Ipoh pada waktu petang."
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "It carries on her point that people now sit and read for hours. The others change the subject.",
+            "ja": "「何時間も座って読む」という話を続ける文が合います。ほかは話題が変わってしまいます。"
+          }
+        },
+        {
+          "id": "ms-p6-004-q4",
+          "options": [
+            "tingkat",
+            "bertingkat",
+            "peningkatan",
+            "meningkat"
+          ],
+          "answer": 3,
+          "skill": "affix",
+          "why": {
+            "en": "Sales went up: meningkat. «Peningkatan» is the noun, an increase, and cannot follow telah.",
+            "ja": "売り上げが「増えた」ので動詞 meningkat です。peningkatan は名詞で telah のあとには来ません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-005",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "letter",
+          "title": "Jemputan ke majlis gotong-royong",
+          "head": [
+            "Daripada: Persatuan Penduduk Taman Melati"
+          ],
+          "body": "Tuan/Puan,\n\nPersatuan Penduduk Taman Melati akan mengadakan gotong-royong pada hari Ahad, 5 {{1}}, mulai pukul lapan pagi. Tujuannya adalah untuk membersihkan longkang dan taman permainan {{2}} musim hujan tiba.\n\n{{3}} Penduduk hanya perlu membawa topi dan air minuman. Sarapan pagi akan disediakan {{4}} percuma.\n\nKehadiran tuan/puan amatlah dihargai."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-005-q1",
+          "options": [
+            "bulanan",
+            "sebulan",
+            "hari minggu",
+            "hari bulan"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "A date is number + hari bulan: 5 hari bulan.",
+            "ja": "日付は「数字 + hari bulan」と言います。"
+          }
+        },
+        {
+          "id": "ms-p6-005-q2",
+          "options": [
+            "sebelum",
+            "semenjak",
+            "ketika",
+            "sejak"
+          ],
+          "answer": 0,
+          "skill": "conjunction",
+          "why": {
+            "en": "The cleaning must be finished before the rains come: sebelum.",
+            "ja": "雨季が来る「前に」掃除をするので sebelum です。"
+          }
+        },
+        {
+          "id": "ms-p6-005-q3",
+          "options": [
+            "Yuran penyertaan ialah RM50 seorang.",
+            "Semua peralatan disediakan oleh pihak persatuan.",
+            "Taman permainan itu telah dirobohkan.",
+            "Longkang itu dibina pada tahun 1998."
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "«Only need to bring a hat and water» makes sense once you know the tools are provided. A fee contradicts the free breakfast and the friendly tone.",
+            "ja": "「帽子と水だけ持参」と続くので、「道具は用意してあります」が合います。"
+          }
+        },
+        {
+          "id": "ms-p6-005-q4",
+          "options": [
+            "dengan",
+            "bagi",
+            "secara",
+            "untuk"
+          ],
+          "answer": 2,
+          "skill": "preposition",
+          "why": {
+            "en": "Free of charge is secara percuma. Secara turns an adjective into «in a … way».",
+            "ja": "「無料で」は secara percuma です。secara は「～なやり方で」を作ります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-006",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "memo",
+          "head": [
+            "Kepada: Ketua jabatan",
+            "Daripada: Pengarah Urusan",
+            "Perkara: Penggunaan kertas"
+          ],
+          "body": "Semakan bulan lalu menunjukkan bahawa penggunaan kertas di pejabat kita masih tinggi, {{1}} hampir semua dokumen kini disimpan dalam talian.\n\nMulai 1 Oktober, setiap jabatan akan diberikan kuota bulanan. {{2}} Laporan untuk pelanggan luar {{3}} daripada peraturan ini.\n\nSaya berharap ketua jabatan dapat menjadi {{4}} kepada kakitangan masing-masing."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-006-q1",
+          "options": [
+            "sedangkan",
+            "oleh sebab",
+            "asalkan",
+            "supaya"
+          ],
+          "answer": 0,
+          "skill": "conjunction",
+          "why": {
+            "en": "High paper use is the opposite of what online files should bring: sedangkan, even though.",
+            "ja": "文書はほぼオンラインなのに紙の使用が多い、という対比なので sedangkan です。"
+          }
+        },
+        {
+          "id": "ms-p6-006-q2",
+          "options": [
+            "Semua pencetak akan dijual pada hari Jumaat ini.",
+            "Bulan Oktober mempunyai 31 hari.",
+            "Harga kertas berbeza-beza mengikut jenama.",
+            "Jabatan yang melebihi kuota perlu memberikan penjelasan secara bertulis."
+          ],
+          "answer": 3,
+          "skill": "insert",
+          "why": {
+            "en": "It says what happens with the quota just announced, and the next sentence gives an exception to that rule.",
+            "ja": "直前の「割り当て」を超えた場合の決まりを述べ、次の文がその例外につながります。"
+          }
+        },
+        {
+          "id": "ms-p6-006-q3",
+          "options": [
+            "pengecualian",
+            "dikecualikan",
+            "mengecualikan",
+            "terkecil"
+          ],
+          "answer": 1,
+          "skill": "passive",
+          "why": {
+            "en": "The reports are exempted by the rule: dikecualikan daripada.",
+            "ja": "報告書は「除外される」ので dikecualikan daripada です。"
+          }
+        },
+        {
+          "id": "ms-p6-006-q4",
+          "options": [
+            "tetamu",
+            "punca",
+            "teladan",
+            "pesaing"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "To set an example is menjadi teladan. «Punca» is the cause of something.",
+            "ja": "「手本になる」は menjadi teladan です。punca は「原因」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-007",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Bekerja dari rumah: untung atau rugi?",
+          "body": "Satu tinjauan {{1}} 800 pekerja di Lembah Klang mendapati bahawa enam daripada sepuluh orang lebih suka bekerja dari rumah sekurang-kurangnya dua hari seminggu.\n\nSebab utamanya bukanlah kemalasan, {{2}} masa perjalanan. Ramai responden menghabiskan lebih daripada dua jam sehari di jalan raya. {{3}}\n\nWalau bagaimanapun, pekerja muda pula berpendapat bahawa mereka lebih cepat belajar apabila duduk {{4}} dengan rakan yang berpengalaman. Oleh itu, banyak syarikat memilih jalan tengah."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-007-q1",
+          "options": [
+            "terhadap",
+            "daripada",
+            "bagi pihak",
+            "oleh"
+          ],
+          "answer": 0,
+          "skill": "preposition",
+          "why": {
+            "en": "A survey of a group is tinjauan terhadap. «Bagi pihak» is on behalf of.",
+            "ja": "「～を対象にした調査」は tinjauan terhadap です。bagi pihak は「～を代表して」です。"
+          }
+        },
+        {
+          "id": "ms-p6-007-q2",
+          "options": [
+            "seterusnya",
+            "sebaliknya",
+            "lagipun",
+            "akhirnya"
+          ],
+          "answer": 1,
+          "skill": "conjunction",
+          "why": {
+            "en": "«Bukanlah … sebaliknya» corrects a wrong idea: not laziness but travel time.",
+            "ja": "bukanlah … sebaliknya で「～ではなく、むしろ～」と訂正します。"
+          }
+        },
+        {
+          "id": "ms-p6-007-q3",
+          "options": [
+            "Lebuh raya baharu itu berwarna kelabu.",
+            "Tinjauan itu dibatalkan sebelum tamat.",
+            "Masa itu kini boleh digunakan bersama keluarga.",
+            "Mereka semua memandu kereta yang sama."
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "«Masa itu» points back to the two hours a day on the road, and it explains why people like working from home.",
+            "ja": "masa itu が直前の「1日2時間」を受け、在宅を好む理由になります。"
+          }
+        },
+        {
+          "id": "ms-p6-007-q4",
+          "options": [
+            "berjauhan",
+            "berlainan",
+            "bertentang",
+            "bersebelahan"
+          ],
+          "answer": 3,
+          "skill": "preposition",
+          "why": {
+            "en": "Sitting next to an experienced colleague is how they learn: bersebelahan.",
+            "ja": "経験者の「隣に」座って学ぶので bersebelahan です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p6-008",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "Kepada: Cik Nadia",
+            "Daripada: Encik Ravi, Penyelaras Seminar",
+            "Perkara: Jemputan sebagai penceramah"
+          ],
+          "body": "Cik Nadia,\n\nSaya {{1}} ceramah cik tentang pengurusan masa di Pulau Pinang bulan lepas dan sangat tertarik dengan contoh-contoh yang diberikan.\n\nSehubungan dengan itu, kami ingin {{2}} cik menjadi penceramah dalam seminar kami pada 18 November. {{3}} Tempat penginapan dan pengangkutan akan diuruskan oleh pihak kami.\n\nSekiranya cik {{4}}, sila maklumkan kepada saya sebelum 30 September."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p6-008-q1",
+          "options": [
+            "mengikuti",
+            "berikut",
+            "diikuti",
+            "pengikut"
+          ],
+          "answer": 0,
+          "skill": "affix",
+          "why": {
+            "en": "He attended the talk, so use the active verb mengikuti. «Berikut» means «the following».",
+            "ja": "講演に「参加した」ので能動形 mengikuti です。berikut は「次の」です。"
+          }
+        },
+        {
+          "id": "ms-p6-008-q2",
+          "options": [
+            "dijemput",
+            "menjemput",
+            "jemputan",
+            "penjemput"
+          ],
+          "answer": 1,
+          "skill": "affix",
+          "why": {
+            "en": "We invite you: menjemput. «Jemputan» is the invitation itself.",
+            "ja": "「私たちが招く」ので能動形 menjemput です。jemputan は「招待」という名詞です。"
+          }
+        },
+        {
+          "id": "ms-p6-008-q3",
+          "options": [
+            "Cik perlu membayar yuran penceramah sebanyak RM500.",
+            "Pulau Pinang terkenal dengan makanannya.",
+            "Ceramah itu dijangka mengambil masa selama satu jam.",
+            "Seminar tahun lepas tidak mendapat sambutan."
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "A speaker needs to know how long the talk is, and it sits well before the travel details.",
+            "ja": "講師に必要な情報（所要時間）で、次の宿泊・交通の案内にもつながります。"
+          }
+        },
+        {
+          "id": "ms-p6-008-q4",
+          "options": [
+            "kelaparan",
+            "terlewat",
+            "berkecil hati",
+            "berkelapangan"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "«Sekiranya cik berkelapangan» is the polite way to say «if you are free».",
+            "ja": "sekiranya cik berkelapangan で「ご都合がよろしければ」という丁寧な言い方です。"
+          }
+        }
+      ]
+    }
+  ]
+}

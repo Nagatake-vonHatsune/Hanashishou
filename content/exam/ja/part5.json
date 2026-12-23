@@ -1,0 +1,1108 @@
+{
+  "sets": [
+    {
+      "id": "ja-p5-001",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-001-q1",
+          "prompt": "会議は三階の会議室___行います。",
+          "options": [
+            "を",
+            "に",
+            "で",
+            "へ"
+          ],
+          "answer": 2,
+          "skill": "particle",
+          "why": {
+            "en": "An action happens at a place, so use で. に marks where something simply is.",
+            "ms": "Perbuatan berlaku di sesuatu tempat menggunakan で. に menunjukkan di mana sesuatu berada sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-002",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-002-q1",
+          "prompt": "駅の前で中村さん___会いました。",
+          "options": [
+            "で",
+            "を",
+            "から",
+            "に"
+          ],
+          "answer": 3,
+          "skill": "particle",
+          "why": {
+            "en": "会う takes に for the person you meet, not を.",
+            "ms": "会う menggunakan に untuk orang yang ditemui, bukan を."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-003",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-003-q1",
+          "prompt": "資料は明日の三時___送ってください。",
+          "options": [
+            "まで",
+            "までに",
+            "から",
+            "ごろまで"
+          ],
+          "answer": 1,
+          "skill": "particle",
+          "why": {
+            "en": "までに is a deadline: by three. まで means the action continues until three.",
+            "ms": "までに ialah tarikh akhir: sebelum pukul tiga. まで bermaksud perbuatan itu berterusan hingga pukul tiga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-004",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-004-q1",
+          "prompt": "この仕事は、慣れていない人___は難しいかもしれません。",
+          "options": [
+            "に",
+            "が",
+            "を",
+            "で"
+          ],
+          "answer": 0,
+          "skill": "particle",
+          "why": {
+            "en": "「人には難しい」 means difficult for a person. に marks who finds it so.",
+            "ms": "「人には難しい」 bermaksud sukar bagi seseorang. に menandakan siapa yang merasakannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-005",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-005-q1",
+          "prompt": "台風___電車が止まってしまいました。",
+          "options": [
+            "で",
+            "に",
+            "を",
+            "が"
+          ],
+          "answer": 0,
+          "skill": "particle",
+          "why": {
+            "en": "で can give a cause: because of the typhoon.",
+            "ms": "で boleh menunjukkan sebab: kerana taufan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-006",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-006-q1",
+          "prompt": "新しいコピー機の使い方___ついて、説明します。",
+          "options": [
+            "を",
+            "に",
+            "で",
+            "へ"
+          ],
+          "answer": 1,
+          "skill": "particle",
+          "why": {
+            "en": "について means about, and it is always に.",
+            "ms": "について bermaksud «tentang», dan sentiasa menggunakan に."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-007",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-007-q1",
+          "prompt": "三回も電話した___、返事がありません。",
+          "options": [
+            "ので",
+            "ため",
+            "から",
+            "のに"
+          ],
+          "answer": 3,
+          "skill": "particle",
+          "why": {
+            "en": "のに shows that the result is not what you would expect. ので and から would make the calls the reason.",
+            "ms": "のに menunjukkan hasil yang tidak dijangka. ので dan から menjadikan panggilan itu sebabnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-008",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-008-q1",
+          "prompt": "忙しくて、昼ご飯を食べる時間___ない。",
+          "options": [
+            "ほど",
+            "こそ",
+            "さえ",
+            "だけ"
+          ],
+          "answer": 2,
+          "skill": "particle",
+          "why": {
+            "en": "さえない means not even. こそ picks something out as the very one.",
+            "ms": "さえない bermaksud «pun tiada». こそ menekankan sesuatu sebagai yang paling tepat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-009",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-009-q1",
+          "prompt": "すみません、ここに車を___ください。",
+          "options": [
+            "とめないで",
+            "とめないと",
+            "とめない",
+            "とめなくて"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "ないでください asks someone not to do something.",
+            "ms": "ないでください meminta seseorang supaya tidak membuat sesuatu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-010",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-010-q1",
+          "prompt": "日本へ___前に、少し日本語を勉強しました。",
+          "options": [
+            "行き",
+            "行った",
+            "行って",
+            "行く"
+          ],
+          "answer": 3,
+          "skill": "verb-form",
+          "why": {
+            "en": "Before 前に the verb stays in the dictionary form, even when the whole sentence is past.",
+            "ms": "Sebelum 前に kata kerja kekal dalam bentuk kamus, walaupun ayat itu tentang masa lampau."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-011",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-011-q1",
+          "prompt": "昨日は疲れていたので、シャワーを___、すぐ寝ました。",
+          "options": [
+            "浴びなくて",
+            "浴びなかった",
+            "浴びないで",
+            "浴びない"
+          ],
+          "answer": 2,
+          "skill": "verb-form",
+          "why": {
+            "en": "ないで means without doing something. なくて gives a reason instead.",
+            "ms": "ないで bermaksud «tanpa membuat». なくて pula memberi sebab."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-012",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-012-q1",
+          "prompt": "この書類は部長にサインを___なければなりません。",
+          "options": [
+            "もらい",
+            "もらわ",
+            "もらっ",
+            "もらう"
+          ],
+          "answer": 1,
+          "skill": "verb-form",
+          "why": {
+            "en": "なければ joins the ない form without い: もらわない, もらわなければ.",
+            "ms": "なければ bersambung dengan bentuk ない: もらわない, もらわなければ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-013",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-013-q1",
+          "prompt": "子どものころ、よく母に部屋を___。",
+          "options": [
+            "掃除しられました",
+            "掃除されさせました",
+            "掃除させられました",
+            "掃除させました"
+          ],
+          "answer": 2,
+          "skill": "verb-form",
+          "why": {
+            "en": "Being made to do something is させられる. 掃除させました would mean you made someone else do it.",
+            "ms": "Dipaksa membuat sesuatu ialah させられる. 掃除させました bermaksud anda yang menyuruh orang lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-014",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-014-q1",
+          "prompt": "雨が___そうなので、傘を持っていきます。",
+          "options": [
+            "降って",
+            "降り",
+            "降る",
+            "降った"
+          ],
+          "answer": 1,
+          "skill": "verb-form",
+          "why": {
+            "en": "「It looks as if it will」 is the ます stem + そう: 降りそう. 降るそう means I hear it will.",
+            "ms": "«Nampaknya akan» ialah batang ます + そう: 降りそう. 降るそう bermaksud «dengarnya akan»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-015",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-015-q1",
+          "prompt": "もっと早く___、間に合ったのに。",
+          "options": [
+            "出ていれば",
+            "出ているなら",
+            "出ていると",
+            "出ていても"
+          ],
+          "answer": 0,
+          "skill": "verb-form",
+          "why": {
+            "en": "ていれば … のに looks back with regret at something that did not happen.",
+            "ms": "ていれば … のに ialah penyesalan tentang sesuatu yang tidak berlaku."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-016",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-016-q1",
+          "prompt": "社長が急に来られたので、社員は全員___。",
+          "options": [
+            "驚かせました",
+            "驚かれさせました",
+            "驚きられました",
+            "驚かされました"
+          ],
+          "answer": 3,
+          "skill": "verb-form",
+          "why": {
+            "en": "The staff were surprised by it: 驚かされる. 驚かせました would mean the staff surprised someone.",
+            "ms": "Kakitangan yang terkejut: 驚かされる. 驚かせました bermaksud mereka yang mengejutkan orang lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-017",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-017-q1",
+          "prompt": "日本の冬はマレーシア___ずっと寒いです。",
+          "options": [
+            "まで",
+            "だけ",
+            "ほど",
+            "より"
+          ],
+          "answer": 3,
+          "skill": "pattern",
+          "why": {
+            "en": "A より B compares: colder than Malaysia. ほど needs a negative: ほど寒くない.",
+            "ms": "より digunakan untuk perbandingan. ほど memerlukan ayat negatif: ほど寒くない."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-018",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-018-q1",
+          "prompt": "富士山に登った___がありますか。",
+          "options": [
+            "の",
+            "もの",
+            "こと",
+            "とき"
+          ],
+          "answer": 2,
+          "skill": "pattern",
+          "why": {
+            "en": "Verb in the past + ことがある asks about experience.",
+            "ms": "Kata kerja lampau + ことがある bertanya tentang pengalaman."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-019",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-019-q1",
+          "prompt": "熱があるなら、早く___ほうがいいですよ。",
+          "options": [
+            "帰った",
+            "帰り",
+            "帰る前",
+            "帰って"
+          ],
+          "answer": 0,
+          "skill": "pattern",
+          "why": {
+            "en": "Advice uses the past form + ほうがいい.",
+            "ms": "Nasihat menggunakan bentuk lampau + ほうがいい."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-020",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-020-q1",
+          "prompt": "明日は大事な会議があるので、遅れる___。",
+          "options": [
+            "かもしれません",
+            "わけにはいきません",
+            "はずです",
+            "ことがありません"
+          ],
+          "answer": 1,
+          "skill": "pattern",
+          "why": {
+            "en": "わけにはいかない means you cannot, because of duty or circumstances.",
+            "ms": "わけにはいかない bermaksud tidak boleh, kerana tanggungjawab atau keadaan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-021",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-021-q1",
+          "prompt": "この店は安い___、サービスもいいです。",
+          "options": [
+            "せいで",
+            "うえに",
+            "かわりに",
+            "くせに"
+          ],
+          "answer": 1,
+          "skill": "pattern",
+          "why": {
+            "en": "うえに adds a second good point. かわりに would trade one for the other.",
+            "ms": "うえに menambah kebaikan kedua. かわりに bermaksud satu ditukar dengan yang lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-022",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-022-q1",
+          "prompt": "日本語が上手になる___、毎日ニュースを聞いています。",
+          "options": [
+            "ように",
+            "ような",
+            "ことに",
+            "ために"
+          ],
+          "answer": 0,
+          "skill": "pattern",
+          "why": {
+            "en": "Before a change you cannot simply decide on, like 上手になる, use ように. ために needs a verb you control.",
+            "ms": "Sebelum perubahan yang tidak boleh ditentukan terus seperti 上手になる, gunakan ように. ために memerlukan kata kerja yang kita kawal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-023",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-023-q1",
+          "prompt": "会議が始まろうとした___、電気が消えた。",
+          "options": [
+            "ばかり",
+            "うち",
+            "ところ",
+            "まま"
+          ],
+          "answer": 2,
+          "skill": "pattern",
+          "why": {
+            "en": "ようとしたところ means just as it was about to.",
+            "ms": "ようとしたところ bermaksud «tepat ketika hendak»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-024",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-024-q1",
+          "prompt": "彼は何も知らない___、いつも偉そうに話す。",
+          "options": [
+            "だけに",
+            "おかげで",
+            "からこそ",
+            "くせに"
+          ],
+          "answer": 3,
+          "skill": "pattern",
+          "why": {
+            "en": "くせに is «even though», with criticism. おかげで is for a good result.",
+            "ms": "くせに bermaksud «padahal», dengan nada mengkritik. おかげで untuk hasil yang baik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-025",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-025-q1",
+          "prompt": "この件は、担当者に確認した___、ご連絡いたします。",
+          "options": [
+            "うちに",
+            "とたんに",
+            "あいだに",
+            "うえで"
+          ],
+          "answer": 3,
+          "skill": "pattern",
+          "why": {
+            "en": "たうえで means after first doing it. とたんに is the very moment something happens.",
+            "ms": "たうえで bermaksud selepas membuatnya dahulu. とたんに ialah tepat pada saat sesuatu berlaku."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-026",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-026-q1",
+          "prompt": "年齢___、だれでも参加できます。",
+          "options": [
+            "に応じて",
+            "を問わず",
+            "をもとに",
+            "に比べて"
+          ],
+          "answer": 1,
+          "skill": "pattern",
+          "why": {
+            "en": "を問わず means regardless of. に応じて would make it depend on age.",
+            "ms": "を問わず bermaksud «tanpa mengira». に応じて bermaksud bergantung pada umur."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-027",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-027-q1",
+          "prompt": "一度引き受けた___、最後までやるつもりです。",
+          "options": [
+            "からには",
+            "からといって",
+            "かぎりでは",
+            "かと思うと"
+          ],
+          "answer": 0,
+          "skill": "pattern",
+          "why": {
+            "en": "からには means now that you have, so you must. からといって is «just because».",
+            "ms": "からには bermaksud «oleh sebab sudah», maka mesti. からといって bermaksud «hanya kerana»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-028",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-028-q1",
+          "prompt": "いくら説明しても、わかってもらえず、あきらめる___。",
+          "options": [
+            "どころではない",
+            "ことはなかった",
+            "しかなかった",
+            "に違いない"
+          ],
+          "answer": 2,
+          "skill": "pattern",
+          "why": {
+            "en": "しかなかった means there was nothing else to do. ことはなかった means there was no need to.",
+            "ms": "しかなかった bermaksud tiada pilihan lain. ことはなかった bermaksud tidak perlu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-029",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-029-q1",
+          "prompt": "昨日は熱がありました。___、会社へ行きました。",
+          "options": [
+            "では",
+            "だから",
+            "それで",
+            "でも"
+          ],
+          "answer": 3,
+          "skill": "conjunction",
+          "why": {
+            "en": "Going to work with a fever is not what you expect, so use でも.",
+            "ms": "Pergi kerja ketika demam ialah sesuatu yang tidak dijangka, jadi gunakan でも."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-030",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-030-q1",
+          "prompt": "この部屋は駅から近い。___、家賃も安い。",
+          "options": [
+            "しかも",
+            "つまり",
+            "それとも",
+            "ところが"
+          ],
+          "answer": 0,
+          "skill": "conjunction",
+          "why": {
+            "en": "しかも adds another point in the same direction. ところが introduces a surprise.",
+            "ms": "しかも menambah satu lagi kebaikan. ところが memperkenalkan kejutan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-031",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-031-q1",
+          "prompt": "コーヒーになさいますか。___、紅茶になさいますか。",
+          "options": [
+            "そのうえ",
+            "それから",
+            "それとも",
+            "それなのに"
+          ],
+          "answer": 2,
+          "skill": "conjunction",
+          "why": {
+            "en": "それとも offers a choice between two questions.",
+            "ms": "それとも memberi pilihan antara dua soalan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-032",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-032-q1",
+          "prompt": "昨日、新しいパソコンを買った。___、今日もう動かない。",
+          "options": [
+            "そのため",
+            "ところが",
+            "そこで",
+            "すなわち"
+          ],
+          "answer": 1,
+          "skill": "conjunction",
+          "why": {
+            "en": "ところが brings in something you did not expect.",
+            "ms": "ところが membawa perkara yang tidak dijangka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-033",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-033-q1",
+          "prompt": "売り上げは伸びている。___、利益はあまり増えていない。",
+          "options": [
+            "ゆえに",
+            "とはいえ",
+            "それどころか",
+            "したがって"
+          ],
+          "answer": 1,
+          "skill": "conjunction",
+          "why": {
+            "en": "とはいえ limits what was just said: even so. したがって draws a conclusion from it.",
+            "ms": "とはいえ mengehadkan kenyataan sebelumnya: «walaupun begitu». したがって membuat kesimpulan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-034",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-034-q1",
+          "prompt": "来月から制度が変わります。___、申請の方法も新しくなります。",
+          "options": [
+            "そればかりか",
+            "それにしては",
+            "それに伴い",
+            "それはさておき"
+          ],
+          "answer": 2,
+          "skill": "conjunction",
+          "why": {
+            "en": "それに伴い means along with that change. それはさておき leaves the topic.",
+            "ms": "それに伴い bermaksud «seiring dengan perubahan itu». それはさておき meninggalkan topik itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-035",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-035-q1",
+          "prompt": "部長、こちらの資料を___か。",
+          "options": [
+            "お見えになりました",
+            "見せました",
+            "拝見しました",
+            "ご覧になりました"
+          ],
+          "answer": 3,
+          "skill": "keigo",
+          "why": {
+            "en": "Your boss is the one who looks, so raise the verb: ご覧になる. 拝見する is humble, for yourself.",
+            "ms": "Bos yang melihat, jadi gunakan bentuk hormat ご覧になる. 拝見する ialah bentuk merendah diri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-036",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-036-q1",
+          "prompt": "明日の三時に、そちらへ___。",
+          "options": [
+            "伺います",
+            "おいでになります",
+            "いらっしゃいます",
+            "お越しになります"
+          ],
+          "answer": 0,
+          "skill": "keigo",
+          "why": {
+            "en": "You visit them, so use the humble 伺う. The other three raise the person who comes.",
+            "ms": "Anda yang melawat, jadi gunakan 伺う yang merendah diri. Tiga yang lain meninggikan orang yang datang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-037",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-037-q1",
+          "prompt": "田中はただ今、席を___おります。",
+          "options": [
+            "外されて",
+            "外して",
+            "外させて",
+            "お外しして"
+          ],
+          "answer": 1,
+          "skill": "keigo",
+          "why": {
+            "en": "To someone outside, you speak plainly of your own colleague: 席を外しております.",
+            "ms": "Kepada orang luar, rakan sekerja sendiri disebut secara biasa: 席を外しております."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-038",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-038-q1",
+          "prompt": "社長が、皆様によろしくと___いました。",
+          "options": [
+            "おっしゃって",
+            "申して",
+            "お話しして",
+            "申し上げて"
+          ],
+          "answer": 0,
+          "skill": "keigo",
+          "why": {
+            "en": "The president said it, so use おっしゃる among colleagues. 申す and 申し上げる are humble.",
+            "ms": "Presiden yang berkata, jadi gunakan おっしゃる sesama rakan sekerja. 申す dan 申し上げる merendah diri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-039",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-039-q1",
+          "prompt": "恐れ入りますが、こちらにお名前を___か。",
+          "options": [
+            "記入していただきます",
+            "ご記入しております",
+            "ご記入いただけます",
+            "ご記入になさいます"
+          ],
+          "answer": 2,
+          "skill": "keigo",
+          "why": {
+            "en": "ご記入いただけますか asks politely for a favour. 記入していただきます tells them they will.",
+            "ms": "ご記入いただけますか meminta dengan sopan. 記入していただきます memberitahu, bukan meminta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-040",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-040-q1",
+          "prompt": "先日お送りした見積書は、もう___でしょうか。",
+          "options": [
+            "受け取らせた",
+            "お受け取りした",
+            "お受け取りいたした",
+            "お受け取りになった"
+          ],
+          "answer": 3,
+          "skill": "keigo",
+          "why": {
+            "en": "The client received it: お…になる. お…する and いたす lower your own action.",
+            "ms": "Pelanggan yang menerimanya: お…になる. お…する dan いたす merendahkan perbuatan sendiri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-041",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-041-q1",
+          "prompt": "すみません、道に___しまいました。駅はどこですか。",
+          "options": [
+            "迷って",
+            "忘れて",
+            "困って",
+            "落として"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "To lose your way is 道に迷う.",
+            "ms": "Sesat jalan ialah 道に迷う."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-042",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-042-q1",
+          "prompt": "この薬は、食後に___ください。",
+          "options": [
+            "食べて",
+            "なめて",
+            "使って",
+            "飲んで"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "Medicine you swallow goes with 飲む, even when it is a tablet.",
+            "ms": "Ubat yang ditelan menggunakan 飲む, walaupun pil."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-043",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-043-q1",
+          "prompt": "急に予定が入り、飲み会の約束を___しまった。",
+          "options": [
+            "止まって",
+            "破れて",
+            "断って",
+            "切れて"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "To turn an invitation down is 断る. 破れる is for paper or cloth tearing.",
+            "ms": "Menolak jemputan ialah 断る. 破れる untuk kertas atau kain yang koyak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-044",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-044-q1",
+          "prompt": "会議の前に、机を窓のほうに___ください。",
+          "options": [
+            "集まって",
+            "寄せて",
+            "寄って",
+            "重なって"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "You move the desks closer to the window: 寄せる. 寄る has no object; it is you who comes closer.",
+            "ms": "Anda merapatkan meja ke tingkap: 寄せる. 寄る tidak mempunyai objek."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-045",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-045-q1",
+          "prompt": "新商品は若い人の___で人気がある。",
+          "options": [
+            "中心",
+            "間",
+            "関係",
+            "相手"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "若い人の間で means among young people.",
+            "ms": "若い人の間で bermaksud «dalam kalangan orang muda»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-046",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-046-q1",
+          "prompt": "両社の意見は、最後まで___のままだった。",
+          "options": [
+            "平行線",
+            "行き止まり道",
+            "近道",
+            "曲がり角"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "平行線 is parallel lines: two sides that never meet. The others are real roads.",
+            "ms": "平行線 bermaksud garis selari: dua pihak yang tidak pernah bertemu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-047",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-047-q1",
+          "prompt": "細かいことに___、大事な点を見落とした。",
+          "options": [
+            "恵まれて",
+            "慣れ親しんで",
+            "つかまえて",
+            "とらわれて"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "とらわれる is to be so caught up in something that you miss the rest.",
+            "ms": "とらわれる bermaksud terlalu memikirkan sesuatu hingga terlepas yang lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-048",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-048-q1",
+          "prompt": "彼女の提案は、部長の強い反対に___。",
+          "options": [
+            "した",
+            "会った",
+            "あった",
+            "受けた"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "反対にあう means to meet with opposition. It is written in kana or as 遭う, not 会う, which is for meeting people.",
+            "ms": "反対にあう bermaksud ditentang. Ia ditulis dalam kana atau 遭う, bukan 会う yang bermaksud berjumpa orang."
+          }
+        }
+      ]
+    }
+  ]
+}

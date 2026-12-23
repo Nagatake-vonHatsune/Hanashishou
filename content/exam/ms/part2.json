@@ -1,0 +1,628 @@
+{
+  "sets": [
+    {
+      "id": "ms-p2-001",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Awak dah makan belum?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-001-q1",
+          "options": [
+            "Belum, jom kita turun sekejap.",
+            "Makanan di situ memang mahal.",
+            "Ya, dia suka memasak."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Dah … belum?» asks if you have done it. «Belum» answers, and «jom» turns it into an invitation.",
+            "ja": "dah … belum? は「もう～した？」です。belum で答え、jom で誘っています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-002",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Mesyuarat pukul berapa, ya?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-002-q1",
+          "options": [
+            "Ada dua belas orang di dalam.",
+            "Dengan Encik Tan.",
+            "Pukul dua, di bilik besar."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Pukul berapa» needs a time. Twelve people is a number, but not a time.",
+            "ja": "pukul berapa は時刻を聞いています。「12 人」は数ですが時刻ではありません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-003",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Siapa yang tempah bilik ini?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-003-q1",
+          "options": [
+            "Untuk esok pagi, dua jam.",
+            "Rasanya pasukan jualan.",
+            "Di tingkat empat."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Siapa» asks who, so the answer is a team.",
+            "ja": "siapa は「誰」なので、チーム名を答えます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-004",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Boleh saya duduk di sini?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-004-q1",
+          "options": [
+            "Boleh, silakan.",
+            "Ya, saya duduk di Klang.",
+            "Kerusi itu baharu."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Silakan» gives permission. «Duduk di Klang» plays on the other meaning of duduk, to live.",
+            "ja": "silakan は「どうぞ」です。duduk di Klang は「住む」という別の意味の duduk です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-005",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Macam mana awak datang ke tempat kerja?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-005-q1",
+          "options": [
+            "Lebih kurang pukul lapan.",
+            "Naik LRT saja.",
+            "Sebab dekat dengan rumah."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Macam mana» asks how: by LRT, then on foot.",
+            "ja": "macam mana は方法を聞いているので、交通手段を答えます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-006",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Awak nak kopi atau teh?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-006-q1",
+          "options": [
+            "Kopi itu dah tumpah atas meja tadi.",
+            "Ya, saya nak.",
+            "Air kosong saja, terima kasih."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "An «or» question cannot be answered with yes. Asking for plain water is a natural third choice.",
+            "ja": "「A か B か」に「はい」とは答えられません。「水だけで」と別の物を頼むのは自然です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-007",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Kenapa Encik Lee tak datang hari ini?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-007-q1",
+          "options": [
+            "Anaknya demam.",
+            "Dia datang dengan kereta isterinya.",
+            "Esok, rasanya."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Kenapa» asks for a reason: his child has a fever.",
+            "ja": "kenapa は理由を聞いています。「お子さんが熱を出した」が理由です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-008",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Pencetak ini rosak lagi ke?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-008-q1",
+          "options": [
+            "Ya, saya suka mencetak.",
+            "Saya dah panggil tukang.",
+            "Dakwatnya warna hitam dan biru."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It does not say yes, but calling the repair shop shows that it is broken and being dealt with.",
+            "ja": "「はい」とは言いませんが、修理屋に電話したことで「壊れていて、対応中」とわかります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-009",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Awak ada nombor telefon pembekal itu?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-009-q1",
+          "options": [
+            "Pembekal itu dari Johor.",
+            "Ya, telefon saya baharu.",
+            "Cuba tengok dalam e-mel semalam."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "The reply tells you where to find the number.",
+            "ja": "番号そのものではなく、どこを見ればよいかを教えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-010",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Kita patut naik teksi atau tunggu bas?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-010-q1",
+          "options": [
+            "Teksi yang itu warna merah putih.",
+            "Bas lagi dua puluh minit baru sampai.",
+            "Kedua-duanya cantik."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "Twenty minutes is long, so this is a gentle vote for the taxi.",
+            "ja": "「バスはあと 20 分」と言うことで、暗にタクシーを勧めています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-011",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Boleh tolong semak laporan ini sebelum tengah hari?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-011-q1",
+          "options": [
+            "Boleh, kalau tak lebih daripada lima muka surat.",
+            "Saya makan tengah hari di kafe.",
+            "Laporan itu tentang jualan di Sabah tahun lepas."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Boleh, kalau…» accepts with a condition.",
+            "ja": "boleh, kalau … は条件つきの承諾です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-012",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Tak sangka hujan lebat macam ni, kan?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-012-q1",
+          "options": [
+            "Ya, saya sangka awak akan datang lambat.",
+            "Hujan itu dari mana?",
+            "Nasib baik saya bawa payung."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Kan?» invites agreement about the weather. Being glad of an umbrella keeps the chat going.",
+            "ja": "kan? は同意を求める言い方です。「傘を持ってきてよかった」は自然な相づちです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-013",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Berapa lama lagi awak di Malaysia?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-013-q1",
+          "options": [
+            "Tiga jam dari Tokyo.",
+            "Sudah dua kali saya datang ke Malaysia.",
+            "Kontrak saya tamat bulan September."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Berapa lama lagi» asks how much longer, so an end date answers it.",
+            "ja": "berapa lama lagi は「あとどのくらい」なので、契約の終わりの時期が答えになります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-014",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Nak saya tutup tingkap ini?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-014-q1",
+          "options": [
+            "Tak payah, panas sangat.",
+            "Tingkap itu besar betul, kan?",
+            "Kedai dah tutup."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Nak saya…?» is an offer. «Tak payah» means no need.",
+            "ja": "nak saya ～? は「～しましょうか」です。tak payah は「しなくていいです」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-015",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Awak tak pergi majlis Puan Rohani semalam?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-015-q1",
+          "options": [
+            "Majlis itu esok.",
+            "Pergi, tapi balik awal.",
+            "Tak, saya suka majlis."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "To a negative question, Malay answers the fact: «Pergi», I did go.",
+            "ja": "否定の質問にも、事実をそのまま答えます。行ったのなら pergi です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-016",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Ini resit untuk tuntutan perjalanan saya."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-016-q1",
+          "options": [
+            "Perjalanan itu memang jauh dan panjang.",
+            "Saya tuntut minggu lepas.",
+            "Baik, letak saja di atas meja saya."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "A statement can be a request too. Here the reply says what to do with the receipt.",
+            "ja": "文は依頼の役目もします。レシートをどうすればよいかを答えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-017",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Encik Osman setuju dengan cadangan kita ke?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-017-q1",
+          "options": [
+            "Dia kata nak fikir dulu.",
+            "Ya, saya setuju dengan awak.",
+            "Cadangan itu setebal sepuluh muka surat."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Nak fikir dulu» is a polite not yet, and perhaps a no.",
+            "ja": "nak fikir dulu（まず考えたい）は、やんわりとした「まだ」、場合によっては断りです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-018",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Projek ini boleh siap minggu ini tak?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-018-q1",
+          "options": [
+            "Projek itu di Penang.",
+            "Kalau pelanggan tak tukar fikiran lagi.",
+            "Dah siap, saya dah pakai baju dan kasut."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "A dry «if», which hints that the client keeps changing things.",
+            "ja": "「客がまた気を変えなければね」という条件で、これまで何度も変わったことを匂わせています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-019",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Apa kata kita jemput Farid sekali?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-019-q1",
+          "options": [
+            "Sekali sahaja saya jumpa dia.",
+            "Bagus juga, dia pandai bercerita.",
+            "Farid kata dia sakit perut sejak pagi."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Apa kata» suggests something. «Sekali» here means «along with us», not once.",
+            "ja": "apa kata は提案です。この sekali は「一緒に」で、「1 回」ではありません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-020",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Awak rasa harga itu berbaloi?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-020-q1",
+          "options": [
+            "Rasanya masam sikit.",
+            "Harga itu ditulis di belakang.",
+            "Kualitinya memang lain, tapi tunggu jualan murah dulu."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "It weighs both sides: good quality, but wait for the sale. «Rasanya masam» is taste, a trap on «rasa».",
+            "ja": "質はよいが、セールを待つという両面の答えです。rasanya masam は「味が酸っぱい」で、rasa の別の意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-021",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Maaf, saya lambat. Jalan sesak teruk."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-021-q1",
+          "options": [
+            "Tak apa, kami pun baru mula.",
+            "Lain kali jalan kaki lebih laju.",
+            "Ya, jalan itu panjang."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Kami pun baru mula» lets the person feel at ease. Telling them to walk faster does not.",
+            "ja": "「こちらも今始めたところ」と相手を安心させる返事です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-022",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Bila agaknya bos nak umumkan bonus?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-022-q1",
+          "options": [
+            "Dia umumkan di bilik mesyuarat.",
+            "Bonus itu masuk akaun bank.",
+            "Kalau saya tahu, saya dah beli tiket bercuti."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "A joke that means «I have no idea».",
+            "ja": "「知っていたら、もう旅行の切符を買っているよ」という冗談で、「知らない」という意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-023",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Kita dah terlepas kapal terbang ke?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-023-q1",
+          "options": [
+            "Saya terlepas cakap tadi.",
+            "Belum lagi, pintu tutup pukul tiga.",
+            "Kapal terbang itu besar dan baharu."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "There is still time. «Terlepas cakap» is a slip of the tongue, not a missed flight.",
+            "ja": "まだ間に合います。terlepas cakap は「口がすべる」という別の表現です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-024",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Awak tak kisah kalau saya buka radio?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-024-q1",
+          "options": [
+            "Asalkan bukan terlalu kuat.",
+            "Saya tak pernah berkisah tentang awak.",
+            "Radio itu dah lama."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "Permission with a limit: fine, as long as it is not too loud.",
+            "ja": "「うるさすぎなければ」という条件つきの許可です。"
+          }
+        }
+      ]
+    }
+  ]
+}

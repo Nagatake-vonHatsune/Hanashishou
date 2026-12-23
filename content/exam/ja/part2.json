@@ -1,0 +1,628 @@
+{
+  "sets": [
+    {
+      "id": "ja-p2-001",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "昼ご飯、もう食べましたか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-001-q1",
+          "options": [
+            "いえ、まだです。一緒にどうですか。",
+            "はい、おいしいですね。",
+            "食堂は一階で、とても広いです。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "もう～しましたか asks if it is done. まだです answers, and an invitation follows.",
+            "ms": "もう～しましたか bertanya sama ada sudah. まだです menjawab, diikuti jemputan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-002",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "会議は何時からですか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-002-q1",
+          "options": [
+            "二階の、いちばん奥の部屋です。",
+            "二人来ます。",
+            "二時からです。急ぎましょう。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "何時 needs a time. The others only share the number two.",
+            "ms": "何時 memerlukan waktu. Yang lain hanya berkongsi nombor dua."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-003",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "ここに座ってもいいですか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-003-q1",
+          "options": [
+            "いいえ、いすは三つしかありません。",
+            "ええ、どうぞ。",
+            "はい、立っています。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "てもいいですか asks permission, and どうぞ gives it.",
+            "ms": "てもいいですか meminta izin, dan どうぞ memberikannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-004",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "傘、貸しましょうか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-004-q1",
+          "options": [
+            "ありがとうございます。助かります。",
+            "いいえ、私の傘は黒いです。",
+            "雨は夜にやみました。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "貸しましょうか is an offer, so thank the person.",
+            "ms": "貸しましょうか ialah tawaran, jadi ucapkan terima kasih."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-005",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "駅までどうやって行きますか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-005-q1",
+          "options": [
+            "十五分前にもう着きましたよ。",
+            "バスで行きます。",
+            "駅は新しくなりました。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "どうやって asks how you get there, so a means of transport answers it.",
+            "ms": "どうやって bertanya cara."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-006",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "昨日のパーティー、どうでしたか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-006-q1",
+          "options": [
+            "土曜日にします。",
+            "駅の近くの新しい店でした。",
+            "にぎやかで、楽しかったです。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "どうでしたか asks what it was like.",
+            "ms": "どうでしたか bertanya pendapat tentangnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-007",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "だれがコピー機を直してくれたんですか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-007-q1",
+          "options": [
+            "田中さんです。",
+            "三階にあります。",
+            "コピーは全部で十枚です。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "だれが needs a person.",
+            "ms": "だれが memerlukan nama orang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-008",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "このプリンター、また動かないんですけど。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-008-q1",
+          "options": [
+            "プリンターは黒いほうです。",
+            "あ、今、業者を呼んだところです。",
+            "ええ、よく動きますね。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "けど at the end asks for help without saying so. The reply shows it is being handled.",
+            "ms": "けど di hujung ayat meminta bantuan secara tidak langsung. Balasan itu menunjukkan perkara sedang diuruskan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-009",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "今晩、軽く一杯どうですか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-009-q1",
+          "options": [
+            "はい、一杯は重いです。",
+            "いいえ、水は毎日たくさん飲みますよ。",
+            "すみません、今日はちょっと…。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "A drink after work. 今日はちょっと… is the soft, complete way to say no.",
+            "ms": "Ajakan minum selepas kerja. 今日はちょっと… ialah cara menolak yang lembut dan lengkap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-010",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "田中さん、いつ戻るか聞いてる？"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-010-q1",
+          "options": [
+            "うん、とてもよく聞こえているよ。",
+            "四時ごろって言ってたよ。",
+            "昨日、戻ってきたね。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "聞いてる here means have you heard. It is not about listening.",
+            "ms": "聞いてる di sini bermaksud «ada dengar tak». Ia bukan tentang mendengar bunyi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-011",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "そんなに急がなくてもいいですよ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-011-q1",
+          "options": [
+            "じゃ、ゆっくりやります。",
+            "急に決まったんです。",
+            "はい、十分も早く着きました。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "She says there is no need to hurry, so the answer is to take your time.",
+            "ms": "Dia kata tidak perlu tergesa-gesa, jadi jawapannya ialah buat perlahan-lahan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-012",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "資料、もう一部もらえますか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-012-q1",
+          "options": [
+            "一部は間違っています。",
+            "資料はきのう全部読みました。",
+            "はい、少々お待ちください。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "もう一部 is one more copy. 一部 also means a part, which is the trap.",
+            "ms": "もう一部 ialah satu salinan lagi. 一部 juga bermaksud «sebahagian», itulah perangkapnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-013",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "明日の朝、早いんでしたよね。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-013-q1",
+          "options": [
+            "はい、足が速いです。",
+            "いいえ、朝ご飯はパンです。",
+            "ええ、五時に出ます。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "早い is early, 速い is fast. They sound the same.",
+            "ms": "早い ialah awal, 速い ialah laju. Bunyinya sama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-014",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "この色、派手じゃないかな。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-014-q1",
+          "options": [
+            "いや、似合ってるよ。",
+            "うん、色は三つあるよ。",
+            "じゃ、色を塗ろうか。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "She worries it is too loud and wants a kind opinion.",
+            "ms": "Dia risau warnanya terlalu terang dan mahukan pendapat yang baik."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-015",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "部長、今お時間よろしいでしょうか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-015-q1",
+          "options": [
+            "今、三時ちょうどだよ。",
+            "五分なら大丈夫だよ。",
+            "時計は壊れているよ。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "お時間よろしいでしょうか asks if someone is free, not what time it is.",
+            "ms": "お時間よろしいでしょうか bertanya sama ada seseorang lapang, bukan pukul berapa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-016",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "例の件、どうなりました？"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-016-q1",
+          "options": [
+            "例をいくつか書きました。",
+            "三件目の店がおいしかったです。",
+            "先方の返事待ちです。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "例の件 is «that matter we both know about». 返事待ち means waiting for the answer.",
+            "ms": "例の件 ialah «perkara yang kita sama-sama tahu». 返事待ち bermaksud menunggu jawapan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-017",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "こんなに降るとは思わなかったね。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-017-q1",
+          "options": [
+            "天気予報、外れたなあ。",
+            "うん、次の駅で降りよう。",
+            "そうだね、思い出したよ。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "降る is to rain, 降りる is to get off. Blaming the forecast fits.",
+            "ms": "降る ialah hujan, 降りる ialah turun. Menyalahkan ramalan cuaca memang sesuai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-018",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "もう少し何とかなりませんか、お値段。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-018-q1",
+          "options": [
+            "はい、値段は書いてあります。",
+            "では、送料をこちらで持ちます。",
+            "何とおっしゃいましたか。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "A polite push for a lower price. 送料を持つ means to pay the delivery.",
+            "ms": "Permintaan sopan untuk harga lebih rendah. 送料を持つ bermaksud menanggung kos penghantaran."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-019",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "彼、来るって言ってたくせに。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-019-q1",
+          "options": [
+            "くせは直したほうがいいよ。",
+            "まあ、急な仕事が入ったんじゃない？",
+            "そう、来週また来るんだ。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "くせに shows annoyance: he said he would come. The reply finds an excuse for him.",
+            "ms": "くせに menunjukkan rasa geram: dia kata akan datang. Balasan itu memberi alasan bagi pihaknya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-020",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "お茶でもいれましょうか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-020-q1",
+          "options": [
+            "はい、中に入れました。",
+            "いいえ、お茶は緑です。",
+            "あ、お構いなく。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "お構いなく means please don't trouble yourself.",
+            "ms": "お構いなく bermaksud «tak perlu susah-susah»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-021",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "この企画、もう一回練り直したほうがよさそうですね。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-021-q1",
+          "options": [
+            "やっぱりそうですか。どの辺でしょう。",
+            "はい、一回だけ寝ました。",
+            "企画は昨日終わりました。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "練り直す is to rework. The reply accepts it and asks where.",
+            "ms": "練り直す ialah mengolah semula. Balasan itu menerimanya dan bertanya bahagian mana."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-022",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "遅くなって申し訳ありません。電車が止まってしまって。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-022-q1",
+          "options": [
+            "それは止めたほうがいいですよ。",
+            "電車は十分おきに来ます。",
+            "大変でしたね。ちょうど始めるところです。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "Kind words first, then the good news that nothing was missed.",
+            "ms": "Kata-kata baik dahulu, kemudian berita baik bahawa tiada apa yang terlepas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-023",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "林さんって、怒ることあるんですか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-023-q1",
+          "options": [
+            "林さんは二人います。",
+            "さあ、見たことないなあ。",
+            "ええ、怒られましたよね。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "さあ says you do not know. She has never seen it.",
+            "ms": "さあ bermaksud tidak pasti. Dia tidak pernah melihatnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-024",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "ここだけの話、異動になるかもしれないんだ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-024-q1",
+          "options": [
+            "え、本当？いつごろ？",
+            "うん、よく移動するよ。",
+            "ここは話しにくいね。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "ここだけの話 is just between us. 異動 is a transfer at work, 移動 is moving about.",
+            "ms": "ここだけの話 bermaksud «antara kita sahaja». 異動 ialah pertukaran jabatan, 移動 ialah bergerak."
+          }
+        }
+      ]
+    }
+  ]
+}
