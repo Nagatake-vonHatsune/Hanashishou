@@ -1,15 +1,15 @@
 // Deep-link parameters from Kata-Kata (concept ladder plan, section E). Pure parsing and the return-chip allowlist.
 // Grammar (all in the hash query, after "?" or "&"):
-//   target=en|ms        #/focus/lesson/<id> and #/play/<pack>/<episode> only. Never applied without a confirm card.
-//                       A lesson belongs to one learnt language's Focus, so the link names that language.
+//   target=en|ms|ja     #/focus/lesson/<id>, #/primer/<chapter> and #/play/<pack>/<episode> only. Never applied without a confirm card.
+//                       A lesson or a First steps chapter belongs to one learnt language, so the link names that language.
 //   topic=<topic id>    #/focus/<pack>?mode=2|3|4|mix. Narrows the round to one topic; an unknown topic is ignored with a note.
 //   from=katakata&concept=<id>&back=<hash route>   any route. The return chip; back must pass `safeBack`.
 // Parameters never write to the profile; the only write is the learner's confirmed target switch.
 
 export const KATAKATA_ORIGIN = 'https://katakata.vonhatsune.workers.dev/';
 
-export type LinkTarget = 'en' | 'ms';
-export const LINK_TARGETS: readonly LinkTarget[] = ['en', 'ms'];
+export type LinkTarget = 'en' | 'ms' | 'ja';
+export const LINK_TARGETS: readonly LinkTarget[] = ['en', 'ms', 'ja'];
 
 /** A Kata-Kata screen to come back to. Hash routes only; every segment is letters, digits, "_" or "-"
  *  (no dots, so no "..", no "%", "?", "#", "\" or ":"; so no host, scheme or encoded slash can get through). */
@@ -24,8 +24,8 @@ const BACK_PATTERNS: RegExp[] = [
   new RegExp(`^#/konsep(/${SEG}){1,2}$`),
   new RegExp(`^#/main(/${SEG}){0,1}$`),
   /^#\/jambatan$/,
-  // Kata-Kata's English course: a chapter, its reading or its drill (Sam, 22 Dec 2026).
-  new RegExp(`^#/en/(sedia|bacaan|latihan)(/${SEG}){1,2}$`),
+  // Kata-Kata's English and Japanese courses: a chapter, its reading or its drill (Sam, 22 and 23 Dec 2026).
+  new RegExp(`^#/(en|ja)/(sedia|bacaan|latihan)(/${SEG}){1,2}$`),
 ];
 export const BACK_MAX = 120;
 
