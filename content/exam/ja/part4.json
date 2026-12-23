@@ -511,6 +511,518 @@
           }
         }
       ]
+    },
+    {
+      "id": "ja-p4-009",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A teacher talks about a school trip",
+        "ms": "Guru bercakap tentang lawatan sekolah"
+      },
+      "script": [
+        {
+          "text": "皆さん、明日は動物園へ行きます。八時半に、学校の門の前に集まってください。バスは九時に出ます。お弁当と飲み物を忘れないでください。お菓子は、持ってこないでくださいね。動物が欲しがりますから。雨のときは、行きません。教室で勉強します。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-009-q1",
+          "prompt": "明日、何時に集まりますか。",
+          "options": [
+            "九時半",
+            "九時",
+            "八時",
+            "八時半"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "They meet at 8.30. Nine is when the bus leaves.",
+            "ms": "Mereka berkumpul pada pukul 8.30. Pukul 9 ialah waktu bas bertolak."
+          }
+        },
+        {
+          "id": "ja-p4-009-q2",
+          "prompt": "持ってきてはいけない物は、何ですか。",
+          "options": [
+            "お菓子",
+            "傘",
+            "お弁当",
+            "飲み物"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "お菓子は、持ってこないでください: no sweets, because the animals want them.",
+            "ms": "お菓子 (snek) tidak boleh dibawa."
+          }
+        },
+        {
+          "id": "ja-p4-009-q3",
+          "prompt": "雨が降ったら、どうしますか。",
+          "options": [
+            "別の日にバスで行く。",
+            "傘を持って行く。",
+            "学校で勉強する。",
+            "家にいる。"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "教室で勉強します: they study in the classroom instead.",
+            "ms": "Mereka akan belajar di dalam kelas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-010",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement on a bus",
+        "ms": "Pengumuman di dalam bas"
+      },
+      "script": [
+        {
+          "text": "お待たせいたしました。このバスは、市役所行きです。途中、病院の前には止まりません。病院へいらっしゃる方は、次の五番のバスをご利用ください。運賃は、降りるときにお払いください。バスが動きますので、お立ちの方は、つり革におつかまりください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-010-q1",
+          "prompt": "このバスは、どこへ行きますか。",
+          "options": [
+            "駅",
+            "市役所",
+            "五番の停留所",
+            "病院"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "市役所行き: bound for the city hall.",
+            "ms": "市役所行き: menuju ke dewan bandaran."
+          }
+        },
+        {
+          "id": "ja-p4-010-q2",
+          "prompt": "病院へ行きたい人は、どうしますか。",
+          "options": [
+            "歩いて行く。",
+            "運転手にお金を払う。",
+            "市役所で降りる。",
+            "次のバスに乗る。"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "They should take the number five bus, which comes next.",
+            "ms": "Mereka perlu menaiki bas nombor lima yang datang selepas ini."
+          }
+        },
+        {
+          "id": "ja-p4-010-q3",
+          "prompt": "いつお金を払いますか。",
+          "options": [
+            "市役所に着いたあと、窓口で",
+            "バスに乗るとき",
+            "バスを降りるとき",
+            "バスに乗る前"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "降りるときにお払いください: pay when you get off.",
+            "ms": "Bayar semasa turun dari bas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-011",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A message from a friend",
+        "ms": "Mesej suara daripada kawan"
+      },
+      "script": [
+        {
+          "text": "もしもし、エミリーです。今、駅前のスーパーにいます。今晩のカレーのことなんだけど、にんじんはある？じゃがいもと肉は、もう買いました。にんじんがなかったら、買っていくから、五分以内に電話をください。電話がなかったら、あると思って、そのまま行きますね。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-011-q1",
+          "prompt": "エミリーさんは、何が知りたいですか。",
+          "options": [
+            "にんじんがあるかどうか",
+            "カレーの作り方",
+            "スーパーの場所",
+            "何時に行けばいいか"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "にんじんはある？ is the only question.",
+            "ms": "Dia cuma bertanya sama ada lobak merah ada di rumah."
+          }
+        },
+        {
+          "id": "ja-p4-011-q2",
+          "prompt": "家ににんじんがない人は、どうしますか。",
+          "options": [
+            "駅前で待つ。",
+            "すぐ電話する。",
+            "自分で買いに行く。",
+            "何もしない。"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "Call within five minutes. No call means «I have some».",
+            "ms": "Telefon dalam masa lima minit. Tiada panggilan bermaksud «sudah ada»."
+          }
+        },
+        {
+          "id": "ja-p4-011-q3",
+          "prompt": "エミリーさんは、何を買いましたか。",
+          "options": [
+            "肉とじゃがいも",
+            "にんじんと肉",
+            "カレーと肉",
+            "じゃがいもとにんじん"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "じゃがいもと肉は、もう買いました: potatoes and meat are already bought.",
+            "ms": "Kentang dan daging sudah dibeli."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-012",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A doctor on a radio programme",
+        "ms": "Doktor di rancangan radio"
+      },
+      "script": [
+        {
+          "text": "冬になると、手がかさかさになる方が多いですね。クリームをたくさん塗っているのに治らない、という相談をよく受けます。原因は、実は、お湯なんです。熱いお湯で手を洗うと、皮膚を守る油まで落ちてしまいます。ですから、まず、ぬるいお湯に変えてみてください。クリームは、手を洗って三分以内に、少しで十分です。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-012-q1",
+          "prompt": "手が荒れる原因は、何だと言っていますか。",
+          "options": [
+            "手をあまり洗わないこと",
+            "冬の冷たい風",
+            "クリームが少ないこと",
+            "熱いお湯で洗うこと"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "Hot water washes away the oil that protects the skin.",
+            "ms": "Air panas menghilangkan minyak yang melindungi kulit."
+          }
+        },
+        {
+          "id": "ja-p4-012-q2",
+          "prompt": "クリームは、どう使うのがいいですか。",
+          "options": [
+            "三時間ごとに塗る。",
+            "洗ったあと、すぐに少し塗る。",
+            "寝る前にたくさん塗る。",
+            "手を洗う前に塗る。"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Within three minutes of washing, and only a little.",
+            "ms": "Dalam masa tiga minit selepas mencuci tangan, sedikit sahaja."
+          }
+        },
+        {
+          "id": "ja-p4-012-q3",
+          "prompt": "この話のあと、多くの人がまず変えるのは、おそらく何ですか。",
+          "options": [
+            "クリームの種類",
+            "手袋の色",
+            "お湯の温度",
+            "仕事の時間"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "まず、ぬるいお湯に変えてみてください: first of all, cooler water.",
+            "ms": "まず、ぬるいお湯に: suhu air ditukar dahulu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-013",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "An announcement before a play",
+        "ms": "Pengumuman sebelum teater bermula"
+      },
+      "script": [
+        {
+          "text": "本日はご来場いただき、誠にありがとうございます。開演に先立ちまして、お願いがございます。携帯電話は、音が出ないようにするだけでなく、電源をお切りください。画面の光が、ほかのお客様の迷惑になります。上演中のご入場は、後ろの扉からお願いいたします。なお、休憩は一回、十五分です。ロビーでは、出演者のサイン入りの本を販売しております。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-013-q1",
+          "prompt": "携帯電話は、どうしなければなりませんか。",
+          "options": [
+            "音を小さくする。",
+            "かばんの中で光らせておく。",
+            "電源を切る。",
+            "ロビーに預ける。"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "だけでなく: silent mode is not enough, because the light disturbs people.",
+            "ms": "だけでなく: mod senyap tidak cukup kerana cahayanya mengganggu orang."
+          }
+        },
+        {
+          "id": "ja-p4-013-q2",
+          "prompt": "劇が始まってから来た人は、どうしますか。",
+          "options": [
+            "前の扉から入る。",
+            "後ろから入る。",
+            "次の日にまた来る。",
+            "休憩まで外で待つ。"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "上演中のご入場は、後ろの扉から: latecomers use the back door.",
+            "ms": "Orang yang lewat masuk melalui pintu belakang."
+          }
+        },
+        {
+          "id": "ja-p4-013-q3",
+          "prompt": "休憩の間、ロビーで何ができますか。",
+          "options": [
+            "出演者と写真を撮ること",
+            "無料の飲み物をもらうこと",
+            "次の劇の席を選ぶこと",
+            "本を買うこと"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Signed books are on sale in the lobby.",
+            "ms": "Buku yang ditandatangani pelakon dijual di lobi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-014",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A shop manager at a morning meeting",
+        "ms": "Pengurus kedai semasa perjumpaan pagi"
+      },
+      "script": [
+        {
+          "text": "おはようございます。昨日、お客様からお手紙をいただきました。雨の日に、うちの店員が、買い物袋にビニールをかけてくれたそうです。「何も買わずに出ようとしたのに、駅までの道も教えてくれた」とも書いてありました。だれとは書いてありませんが、わたしは、だれでもありそうだと思って、うれしかったです。今日も雨です。よろしくお願いします。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-014-q1",
+          "prompt": "店長は、なぜこの話をしましたか。",
+          "options": [
+            "店員の親切をほめるため",
+            "手紙の書き方を教えるため",
+            "雨の日の仕事を減らすため",
+            "手紙に書かれた店員を探すため"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "She shares a thank-you letter to praise the whole team.",
+            "ms": "Dia berkongsi surat terima kasih untuk memuji semua kakitangan."
+          }
+        },
+        {
+          "id": "ja-p4-014-q2",
+          "prompt": "「だれでもありそうだ」とは、どういう意味ですか。",
+          "options": [
+            "お客様の話は間違いだ。",
+            "だれがしたか、すぐ調べる。",
+            "みんな、同じように親切だ。",
+            "だれも手紙を読んでいない。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Any of them could have done it: they are all that kind.",
+            "ms": "Sesiapa pun mungkin melakukannya: semuanya baik hati."
+          }
+        },
+        {
+          "id": "ja-p4-014-q3",
+          "prompt": "「今日も雨です」と言って、店長は何を伝えたいですか。",
+          "options": [
+            "傘を売ってほしい。",
+            "今日も同じように親切にしてほしい。",
+            "今日は早く閉める。",
+            "今日はお客様が来ない。"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "A gentle hint: another chance to be kind to customers in the rain.",
+            "ms": "Isyarat halus: satu lagi peluang untuk membantu pelanggan pada hari hujan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-015",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A writer speaks at a library",
+        "ms": "Penulis bercakap di perpustakaan"
+      },
+      "script": [
+        {
+          "text": "「どうすれば本が好きになりますか」と、お父さんやお母さんによく聞かれます。わたしは、逆に聞くんです。「最後に、お子さんの前で本を読んだのは、いつですか」と。たいてい、少し沈黙があります。子どもは、言われたことはしません。見たことをします。わたしの父は、本を読めと一度も言いませんでした。ただ、日曜の朝、声をかけても返事をしないほど、夢中で読んでいました。あの背中が、うらやましかったんです。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-015-q1",
+          "prompt": "この人が一番言いたいことは、何ですか。",
+          "options": [
+            "子どもに毎日本を読ませるべきだ。",
+            "日曜の朝は静かにするべきだ。",
+            "親は子どもの質問に答えるべきだ。",
+            "親が読む姿を見せるのがいい。"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "子どもは、見たことをします: children copy what they see.",
+            "ms": "子どもは、見たことをします: kanak-kanak meniru apa yang mereka lihat."
+          }
+        },
+        {
+          "id": "ja-p4-015-q2",
+          "prompt": "「少し沈黙があります」から、何がわかりますか。",
+          "options": [
+            "親もあまり読んでいない。",
+            "親は質問が聞こえなかった。",
+            "親は怒っている。",
+            "親は本を読んでいる途中だ。"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "They can't remember when they last read in front of their child.",
+            "ms": "Mereka tidak ingat bila kali terakhir membaca di hadapan anak."
+          }
+        },
+        {
+          "id": "ja-p4-015-q3",
+          "prompt": "この人の父は、どんな人でしたか。",
+          "options": [
+            "本を読むと、周りの声が聞こえなかった。",
+            "日曜の朝は、いつも出かけていた。",
+            "本を読めと、いつも言っていた。",
+            "子どもに本を書いてくれた。"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "声をかけても返事をしないほど: so absorbed that he didn't answer.",
+            "ms": "声をかけても返事をしないほど: terlalu asyik sehingga tidak menjawab."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-016",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A company president speaks to new staff",
+        "ms": "Presiden syarikat bercakap kepada pekerja baharu"
+      },
+      "script": [
+        {
+          "text": "入社おめでとうございます。皆さんに、一つだけお願いがあります。最初の三か月、「変だな」と思ったことを、全部書いておいてください。三か月たつと、人は慣れます。慣れると、変なことが見えなくなる。わたしがそうです。この会社の入り口は、押すのか引くのか、実はとてもわかりにくい。去年、新人の一人が言うまで、二十年、だれも気づかなかったんです。扉は、もう直しました。次は、皆さんの番です。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-016-q1",
+          "prompt": "社長は、新入社員に何を頼みましたか。",
+          "options": [
+            "入り口の扉を直すこと",
+            "二十年働くこと",
+            "三か月で仕事に慣れること",
+            "気になったことを書いておくこと"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "「変だな」と思ったことを、全部書いて: note everything that seems odd.",
+            "ms": "Catat semua perkara yang terasa pelik."
+          }
+        },
+        {
+          "id": "ja-p4-016-q2",
+          "prompt": "社長は、なぜ扉の話をしましたか。",
+          "options": [
+            "扉の正しい開け方を教えるため",
+            "新しい人だから気づくことがあると伝えるため",
+            "去年の新人を注意するため",
+            "会社の建物が古いことを謝るため"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Nobody noticed for twenty years until a newcomer spoke up.",
+            "ms": "Selama dua puluh tahun tiada yang sedar, sehingga seorang pekerja baharu menegur."
+          }
+        },
+        {
+          "id": "ja-p4-016-q3",
+          "prompt": "「次は、皆さんの番です」は、どういう意味ですか。",
+          "options": [
+            "皆さんは、次の部屋へ行ってください。",
+            "次に話すのは、皆さんです。",
+            "皆さんも、おかしい所を教えてください。",
+            "皆さんも、扉を直してください。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Now it's their turn to notice what others have stopped seeing.",
+            "ms": "Kini giliran mereka untuk menyedari perkara yang orang lain sudah tidak nampak."
+          }
+        }
+      ]
     }
   ]
 }

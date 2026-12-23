@@ -645,6 +645,403 @@
           }
         }
       ]
+    },
+    {
+      "id": "p6-009",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "Car park: new parking stickers",
+          "body": "From 1 February, every staff member who parks at Wisma Teratai will need a new sticker. The old blue stickers will stop {{1}} at the end of this month.\n\nTo get your sticker, please bring your car registration card to the guardhouse. {{2}} It is open from 8 a.m. to 6 p.m., Monday to Friday.\n\nPlease put the sticker on the {{3}} of your front window, where the guards can see it easily. Cars {{4}} a sticker will have to use the public car park across the road."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-009-q1",
+          "options": [
+            "to work",
+            "works",
+            "working",
+            "worked"
+          ],
+          "answer": 2,
+          "skill": "word-form",
+          "why": {
+            "en": "\"Stop working\" means they won't be valid any more. \"Stop to work\" would mean pausing in order to work.",
+            "ja": "stop working で「使えなくなる」です。stop to work だと「働くために立ち止まる」になります。",
+            "ms": "\"Stop working\" bermaksud tidak boleh digunakan lagi. \"Stop to work\" bermaksud berhenti untuk bekerja."
+          }
+        },
+        {
+          "id": "p6-009-q2",
+          "options": [
+            "Please remember to wash your car first.",
+            "You will receive the sticker on the spot.",
+            "The blue stickers were very popular.",
+            "The guards usually wear a dark uniform."
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "The sentence before says what to bring, and the next \"It\" is the guardhouse. Only this one fits the steps for getting a sticker.",
+            "ja": "前の文は「何を持っていくか」です。その場でもらえる、という続きが手順に合います。",
+            "ms": "Ayat sebelumnya menyebut apa yang perlu dibawa, jadi langkah seterusnya ialah menerima pelekat di situ."
+          }
+        },
+        {
+          "id": "p6-009-q3",
+          "options": [
+            "inside",
+            "opening",
+            "entrance",
+            "distance"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "\"The inside of your front window\" is where a sticker goes. The others don't fit with \"window\".",
+            "ja": "フロントガラスの「内側」です。ほかの語は window と合いません。",
+            "ms": "\"The inside of your front window\" bermaksud bahagian dalam cermin depan."
+          }
+        },
+        {
+          "id": "p6-009-q4",
+          "options": [
+            "unless",
+            "except",
+            "instead",
+            "without"
+          ],
+          "answer": 3,
+          "skill": "preposition",
+          "why": {
+            "en": "\"Cars without a sticker\" are cars that don't have one. \"Instead\" needs \"of\", and \"unless\" needs a clause.",
+            "ja": "「ステッカーのない車」は without です。instead は of が、unless は文が必要です。",
+            "ms": "\"Cars without a sticker\" ialah kereta yang tiada pelekat. \"Unless\" memerlukan klausa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-010",
+      "part": 6,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "From: Lina Osman",
+            "To: Kenta Mori",
+            "Subject: Lunch on Friday"
+          ],
+          "body": "Hi Kenta,\n\nThanks for {{1}} me find the client's office yesterday. I would still be driving around Klang without you!\n\nI'd like to buy you lunch on Friday. There's a new noodle place near the station, and {{2}} says it's very good. {{3}} If you'd rather have something else, just say so.\n\nI'm free from 12:30. Shall we {{4}} in the lobby?\n\nLina"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-010-q1",
+          "options": [
+            "helping",
+            "to help",
+            "help",
+            "helped"
+          ],
+          "answer": 0,
+          "skill": "word-form",
+          "why": {
+            "en": "After the preposition \"for\", use the -ing form.",
+            "ja": "前置詞 for の後は -ing 形です。",
+            "ms": "Selepas kata depan \"for\", gunakan bentuk -ing."
+          }
+        },
+        {
+          "id": "p6-010-q2",
+          "options": [
+            "each other",
+            "anyone",
+            "no one",
+            "everyone"
+          ],
+          "answer": 3,
+          "skill": "pronoun",
+          "why": {
+            "en": "\"Everyone says it's very good\" is the reason to go. \"No one\" would be a reason not to.",
+            "ja": "「みんなおいしいと言っている」ので行く理由になります。no one では逆です。",
+            "ms": "\"Everyone says it's very good\" ialah sebab untuk pergi. \"No one\" pula sebaliknya."
+          }
+        },
+        {
+          "id": "p6-010-q3",
+          "options": [
+            "I had lunch there alone yesterday.",
+            "The train was late again this morning.",
+            "They have rice dishes too.",
+            "My desk is on the third floor."
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "The next sentence offers \"something else\", so the topic is still the food. She hasn't been there: she only knows what people say.",
+            "ja": "次の文が「ほかの物がよければ」なので、料理の話が続きます。本人はまだ行ったことがありません。",
+            "ms": "Ayat seterusnya masih tentang pilihan makanan. Lina sendiri belum pernah ke situ."
+          }
+        },
+        {
+          "id": "p6-010-q4",
+          "options": [
+            "met",
+            "meet",
+            "to meet",
+            "meeting"
+          ],
+          "answer": 1,
+          "skill": "tense",
+          "why": {
+            "en": "After \"shall we\", use the base form.",
+            "ja": "shall we の後は動詞の原形です。",
+            "ms": "Selepas \"shall we\", gunakan kata dasar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-011",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "web",
+          "title": "Lost your library card?",
+          "body": "Don't worry. You can {{1}} a new one online in less than five minutes. Log in to your account, choose \"My card\" and follow the steps.\n\nThere is a charge of RM10, {{2}} your card was stolen. In that case, upload a copy of the police report and the new card is free.\n\n{{3}} Until it arrives, you can borrow books by showing your identity card at the counter.\n\nIf you find your old card later, please do not use it. For your {{4}}, it is cancelled as soon as you report it lost."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-011-q1",
+          "options": [
+            "require",
+            "request",
+            "return",
+            "remind"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "You ask for a new card: \"request\". \"Require\" means to need something as a rule.",
+            "ja": "新しいカードを「申し込む」のは request です。require は「必要とする」です。",
+            "ms": "\"Request\" bermaksud memohon. \"Require\" bermaksud memerlukan."
+          }
+        },
+        {
+          "id": "p6-011-q2",
+          "options": [
+            "unless",
+            "because",
+            "if",
+            "so"
+          ],
+          "answer": 0,
+          "skill": "conjunction",
+          "why": {
+            "en": "The next sentence says a stolen card is replaced free, so the charge applies \"unless\" it was stolen.",
+            "ja": "盗まれた場合は無料なので、「盗難でない限り 10 リンギット」です。",
+            "ms": "Kad yang dicuri diganti percuma, jadi bayaran dikenakan \"unless\" (kecuali jika) kad itu dicuri."
+          }
+        },
+        {
+          "id": "p6-011-q3",
+          "options": [
+            "Books must be returned in good condition.",
+            "Many people prefer to read at home.",
+            "Your new card will be posted to you within a week.",
+            "Our opening hours changed in January."
+          ],
+          "answer": 2,
+          "skill": "insert",
+          "why": {
+            "en": "\"Until it arrives\" needs something on its way: the new card.",
+            "ja": "「届くまでは」の it は、郵送される新しいカードです。",
+            "ms": "\"Until it arrives\" merujuk kepada kad baharu yang sedang dihantar."
+          }
+        },
+        {
+          "id": "p6-011-q4",
+          "options": [
+            "secured",
+            "securely",
+            "secure",
+            "security"
+          ],
+          "answer": 3,
+          "skill": "word-form",
+          "why": {
+            "en": "After \"your\" you need a noun: \"for your security\".",
+            "ja": "your の後は名詞なので security です。",
+            "ms": "Selepas \"your\" perlu kata nama: \"for your security\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-012",
+      "part": 6,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "letter",
+          "head": [
+            "3 October",
+            "Dear Ms. Pereira,"
+          ],
+          "body": "Thank you for your letter about your stay at Teluk Biru Resort in September. I was sorry to learn that the swimming pool was closed {{1}} your visit.\n\nThe repairs should have been finished in August, {{2}} the parts from overseas arrived late. We ought to have told you before you travelled. {{3}}\n\nTo apologise, I would like to offer you two free nights at the resort. The offer is {{4}} until the end of next year, and you can use it on any date except public holidays.\n\nYours sincerely,\nDaniel Koh, General Manager"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-012-q1",
+          "options": [
+            "while",
+            "for",
+            "among",
+            "during"
+          ],
+          "answer": 3,
+          "skill": "preposition",
+          "why": {
+            "en": "\"During\" goes before a noun: \"during your visit\". \"While\" needs a verb.",
+            "ja": "during の後は名詞、while の後は文です。",
+            "ms": "\"During\" diikuti kata nama. \"While\" memerlukan kata kerja."
+          }
+        },
+        {
+          "id": "p6-012-q2",
+          "options": [
+            "so",
+            "or",
+            "but",
+            "unless"
+          ],
+          "answer": 2,
+          "skill": "conjunction",
+          "why": {
+            "en": "\"Should have been finished\" and \"arrived late\" are a plan and what went wrong, so use \"but\".",
+            "ja": "「終わるはずだった」と「部品が遅れた」は食い違う内容なので but です。",
+            "ms": "Rancangan dan apa yang sebenarnya berlaku bertentangan, jadi gunakan \"but\"."
+          }
+        },
+        {
+          "id": "p6-012-q3",
+          "options": [
+            "The beach is ten minutes away on foot.",
+            "That was our mistake, and I apologise.",
+            "We hope you will pay the bill soon.",
+            "The pool is thirty metres long."
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "\"We ought to have told you\" admits a fault, so an apology follows.",
+            "ja": "「先にお知らせすべきでした」と非を認めているので、おわびの文が続きます。",
+            "ms": "\"We ought to have told you\" mengakui kesilapan, jadi ayat permohonan maaf menyusul."
+          }
+        },
+        {
+          "id": "p6-012-q4",
+          "options": [
+            "valid",
+            "legal",
+            "correct",
+            "actual"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "An offer or a ticket is \"valid\" until a date.",
+            "ja": "券や特典が「有効」なのは valid です。",
+            "ms": "Tawaran atau tiket \"valid\" (sah digunakan) sehingga sesuatu tarikh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6-013",
+      "part": 6,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Four days, same pay",
+          "body": "When Batu Digital told its 45 employees that they could stop working on Fridays, some of them were suspicious. \"I thought it was the first step {{1}} cutting our pay,\" says programmer Lim Hui Min.\n\nEight months later, her salary is unchanged, and so is the amount of work the company gets done. The secret, according to director Azman Yusof, lies less in the free day than in what it forced the company to {{2}}. Weekly meetings went first. Reports that nobody read were next. {{3}}\n\nNot everything has gone smoothly. Clients still call on Fridays, and one person from each team has to be available. Mr. Azman admits that {{4}} the arrangement is fair is something staff still argue about."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p6-013-q1",
+          "options": [
+            "across",
+            "against",
+            "besides",
+            "towards"
+          ],
+          "answer": 3,
+          "skill": "preposition",
+          "why": {
+            "en": "\"A step towards\" something is a move in that direction.",
+            "ja": "a step towards ～ で「～への一歩」です。",
+            "ms": "\"A step towards\" bermaksud langkah ke arah sesuatu."
+          }
+        },
+        {
+          "id": "p6-013-q2",
+          "options": [
+            "give up",
+            "give back",
+            "give out",
+            "give in"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "To \"give up\" something is to stop doing it. The examples that follow are meetings and reports they dropped.",
+            "ja": "give up は「やめる」です。続く例は、やめた会議や報告書です。",
+            "ms": "\"Give up\" bermaksud berhenti melakukan sesuatu, seperti mesyuarat dan laporan yang dihentikan."
+          }
+        },
+        {
+          "id": "p6-013-q3",
+          "options": [
+            "The company was founded by two brothers.",
+            "What remained was the work that mattered.",
+            "Fridays are the busiest day in most restaurants.",
+            "Ms. Lim has since found another job."
+          ],
+          "answer": 1,
+          "skill": "insert",
+          "why": {
+            "en": "The paragraph lists what was cut, so it ends with what was left. Ms. Lim still works there: \"her salary is unchanged\".",
+            "ja": "やめた物を並べたあとなので、「残ったのは大事な仕事だけ」と締めます。Lim さんは今も勤めています。",
+            "ms": "Selepas menyenaraikan perkara yang dibuang, ayat ini menyebut apa yang tinggal. Cik Lim masih bekerja di situ."
+          }
+        },
+        {
+          "id": "p6-013-q4",
+          "options": [
+            "although",
+            "because",
+            "whether",
+            "what"
+          ],
+          "answer": 2,
+          "skill": "conjunction",
+          "why": {
+            "en": "\"Whether the arrangement is fair\" is the question they argue about. \"What\" can't introduce a complete sentence like this.",
+            "ja": "「公平かどうか」は whether です。what の後には欠けた所のある文が来ます。",
+            "ms": "\"Whether\" bermaksud \"sama ada\". \"What\" tidak boleh diikuti ayat yang sudah lengkap."
+          }
+        }
+      ]
     }
   ]
 }

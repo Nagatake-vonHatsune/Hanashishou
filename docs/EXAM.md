@@ -52,6 +52,18 @@ A timed set across concepts for pre-test revision: 20 questions in 12 minutes or
 
 So that every concept stays usable here, keep each exam skill at 6 or more questions (the variety check) and give a new skill an `exam.skill.<skill>` name in English, Japanese and Malay (`tests/unit/mixed.test.ts` checks it). A new grammar topic needs its topic name in all three languages.
 
+## Size of the bank (23 Dec 2026)
+
+1,039 questions in all, the same number in each part for the three languages (Japanese has one more in Part 7).
+
+| Questions | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 | Part 7 | All |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| English | 44 | 48 | 48 | 80 | 52 | 74 | 346 |
+| Malay | 44 | 48 | 48 | 80 | 52 | 74 | 346 |
+| Japanese | 44 | 48 | 48 | 80 | 52 | 75 | 347 |
+
+Set ids never change or move: new sets go at the end of each file with the next number, because saved runs and Redo my mistakes point to them.
+
 ## Next steps
 
 More items per part, Part 1 (a picture and four spoken sentences) once there are pictures for it, and Malay (SKBMW) and Japanese (JLPT, BJT) layouts after their formats are checked against official pages.

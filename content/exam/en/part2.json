@@ -647,6 +647,546 @@
           }
         }
       ]
+    },
+    {
+      "id": "p2-025",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Which floor is the accounts department on?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-025-q1",
+          "options": [
+            "On Tuesday morning.",
+            "It's a savings account I opened last year.",
+            "The fourth, next to the lift."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Which floor\" needs a floor. \"Account\" is there because it sounds like \"accounts\".",
+            "ja": "which floor なので階を答えます。account は音が似ているだけのひっかけです。",
+            "ms": "\"Which floor\" memerlukan nombor tingkat. \"Account\" cuma kedengaran sama dengan \"accounts\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-026",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "How long is the flight to Manila?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-026-q1",
+          "options": [
+            "Just under four hours.",
+            "At gate twenty-one.",
+            "It's about two thousand ringgit."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"How long\" asks about time, not price or place.",
+            "ja": "how long は時間の長さを聞いています。値段や場所ではありません。",
+            "ms": "\"How long\" bertanya tentang tempoh, bukan harga atau tempat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-027",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Where can I catch the shuttle bus?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-027-q1",
+          "options": [
+            "I caught a cold.",
+            "Right outside the main gate.",
+            "Every fifteen minutes."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"Where\" needs a place. \"Every fifteen minutes\" would answer \"how often\".",
+            "ja": "where には場所を答えます。「15 分おき」は how often の答えです。",
+            "ms": "\"Where\" memerlukan tempat. \"Every fifteen minutes\" menjawab \"how often\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-028",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "What did you have for lunch?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-028-q1",
+          "options": [
+            "Just some chicken rice.",
+            "Yes, I had to.",
+            "At half past one, as usual."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"What\" asks for the food. \"At half past one\" would answer \"when\".",
+            "ja": "what は食べた物を聞いています。時刻は when の答えです。",
+            "ms": "\"What\" bertanya tentang makanan. \"At half past one\" menjawab \"when\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-029",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Is this seat taken?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-029-q1",
+          "options": [
+            "A table for two by the window, please.",
+            "No, go ahead.",
+            "I took it back to the shop."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"Is this seat taken?\" is a polite way to ask to sit there. \"No\" means it's free.",
+            "ja": "「この席、空いていますか」という意味です。No は「空いています」になります。",
+            "ms": "Soalan ini cara sopan untuk meminta izin duduk. \"No\" bermaksud tempat itu kosong."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-030",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Who's covering reception this afternoon?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-030-q1",
+          "options": [
+            "It's covered in dust.",
+            "Yes, right after the lunch break.",
+            "Nobody's told me."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "She doesn't know, and says so. \"Cover\" here means to do someone's duty for a while.",
+            "ja": "「聞いていません」と答えています。この cover は「代わりに担当する」という意味です。",
+            "ms": "Dia tidak tahu. \"Cover\" di sini bermaksud menggantikan tugas seseorang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-031",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Do you know whether the lift's working?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-031-q1",
+          "options": [
+            "It was too heavy to lift.",
+            "I took the stairs, so I couldn't say.",
+            "Yes, he works on Saturdays and Sundays."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"I couldn't say\" means \"I don't know\". He gives the reason first.",
+            "ja": "I couldn't say は「わからない」です。階段を使ったので、と理由を言っています。",
+            "ms": "\"I couldn't say\" bermaksud \"saya tak tahu\". Dia menggunakan tangga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-032",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Why don't we order in tonight?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-032-q1",
+          "options": [
+            "Good idea. I don't feel like cooking.",
+            "Because the machine was out of order again.",
+            "They're in alphabetical order."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"Why don't we\" is a suggestion, not a question about a reason.",
+            "ja": "why don't we は提案です。理由を聞いているのではありません。",
+            "ms": "\"Why don't we\" ialah cadangan, bukan soalan tentang sebab."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-033",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "How much did the repair come to?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-033-q1",
+          "options": [
+            "He came at about ten, just after you left.",
+            "Twice a week, usually.",
+            "Less than a new one would've cost."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Come to\" means the total price. No figure is given, but the answer is about cost.",
+            "ja": "come to は「合計が～になる」です。金額は言わず、買うより安かったと答えています。",
+            "ms": "\"Come to\" bermaksud jumlah harga. Angka tidak disebut, tetapi jawapannya tentang kos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-034",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "I can't open the file you sent me."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-034-q1",
+          "options": [
+            "It opens at nine every day.",
+            "Let me save it in another format.",
+            "The cabinet's on your left."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "A problem gets an offer of help. The other two play on \"open\" and \"file\".",
+            "ja": "困っている人に解決策を申し出ています。ほかの二つは open と file からの連想です。",
+            "ms": "Masalah dijawab dengan tawaran bantuan. Dua yang lain bermain dengan \"open\" dan \"file\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-035",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Would you rather meet here or at your office?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-035-q1",
+          "options": [
+            "Whichever is easier for you.",
+            "Yes, that would be lovely.",
+            "It was a very long meeting, wasn't it?"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "An \"or\" question can't take \"yes\". She leaves the choice to him.",
+            "ja": "or の質問に yes とは答えられません。相手に任せる返事は自然です。",
+            "ms": "Soalan \"or\" tidak boleh dijawab \"yes\". Dia menyerahkan pilihan kepada rakannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-036",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "You're not leaving already, are you?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-036-q1",
+          "options": [
+            "Yes, they left it on the table for you.",
+            "Turn right at the lights.",
+            "I'm only going to get some water."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "He explains that he isn't leaving. \"Left\" and \"right\" are there to catch you.",
+            "ja": "帰るのではなく水を取りに行くだけ、と説明しています。left と right はひっかけです。",
+            "ms": "Dia menjelaskan bahawa dia bukan mahu balik. \"Left\" dan \"right\" ialah perangkap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-037",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "When will the replacement parts get here?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-037-q1",
+          "options": [
+            "From a factory in Penang.",
+            "Yes, I've replaced them all.",
+            "The supplier promised Thursday."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"When\" is answered with a day. \"From a factory\" answers \"where from\".",
+            "ja": "when に曜日で答えています。「工場から」は where from の答えです。",
+            "ms": "\"When\" dijawab dengan hari. \"From a factory\" menjawab \"where from\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-038",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "There's a mistake on this invoice."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-038-q1",
+          "options": [
+            "Oh dear, show me which line.",
+            "He has a very loud voice.",
+            "I missed the last one."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "She wants to see the mistake. \"Voice\" and \"missed\" only sound similar.",
+            "ja": "どの行かを確かめようとしています。voice と missed は音が似ているだけです。",
+            "ms": "Dia mahu melihat kesilapan itu. \"Voice\" dan \"missed\" cuma bunyinya hampir sama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-039",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Isn't it about time we replaced these chairs?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-039-q1",
+          "options": [
+            "At about half past four, I believe.",
+            "I've been saying so for months.",
+            "Sit wherever you like."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"It's about time we...\" means \"we should have done it already\". He strongly agrees.",
+            "ja": "it's about time は「もうとっくに～すべきだ」です。何か月も前から言っている、と強く同意しています。",
+            "ms": "\"It's about time we...\" bermaksud sepatutnya sudah lama dibuat. Dia sangat bersetuju."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-040",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "How come the budget's been cut again?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-040-q1",
+          "options": [
+            "You'd have to ask someone above me.",
+            "I cut it in half already.",
+            "By bus, or by train if it's raining."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"How come\" means \"why\". He doesn't know, so he points to his bosses.",
+            "ja": "how come は why と同じです。「上の人に聞いて」と、自分は知らないことを伝えています。",
+            "ms": "\"How come\" bermaksud \"why\". Dia tidak tahu, jadi dia menyuruh bertanya kepada pihak atasan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-041",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "You couldn't give me a hand with these boxes, could you?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-041-q1",
+          "options": [
+            "They're both left-handed, like me.",
+            "No, I haven't opened the envelope yet, sorry.",
+            "Give me a second to put this down."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "It's a polite request for help. He agrees, but first has to put something down.",
+            "ja": "「手伝ってもらえませんか」という丁寧な頼み方です。「これを置いたらすぐ」と引き受けています。",
+            "ms": "Ini cara sopan meminta bantuan. Dia setuju, tetapi mahu meletakkan barangnya dahulu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-042",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "I was hoping to catch Mr. Varma before he left."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-042-q1",
+          "options": [
+            "Yes, I do hope so.",
+            "You've just missed him, I'm afraid.",
+            "He caught the biggest fish of all three of us."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"Catch\" someone is to reach them in time. \"Missed him\" says it's too late.",
+            "ja": "catch は「つかまえる、間に合って会う」です。missed him で「もう行ってしまった」と伝えています。",
+            "ms": "\"Catch\" seseorang bermaksud sempat berjumpa. \"Missed him\" pula bermaksud sudah terlambat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-043",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "What if the client turns the offer down?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-043-q1",
+          "options": [
+            "The volume's fine as it is.",
+            "It's the second turn on the left.",
+            "Then we go back to plan B."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Turn down\" is to refuse here, not to lower the sound.",
+            "ja": "turn down はここでは「断る」です。音量を下げる意味ではありません。",
+            "ms": "\"Turn down\" di sini bermaksud menolak, bukan memperlahankan bunyi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-044",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Are we supposed to wear something formal?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-044-q1",
+          "options": [
+            "The form's on the website.",
+            "The invitation didn't say.",
+            "Yes, it's worn out."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "She doesn't know, because the invitation gives no dress code. \"Form\" and \"worn\" only echo the question.",
+            "ja": "招待状に書いていないのでわからない、という返事です。form と worn は音のひっかけです。",
+            "ms": "Dia tidak pasti kerana jemputan itu tidak menyebut kod pakaian. \"Form\" dan \"worn\" cuma perangkap bunyi."
+          }
+        }
+      ]
     }
   ]
 }
