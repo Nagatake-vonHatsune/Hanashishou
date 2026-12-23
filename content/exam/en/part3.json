@@ -1,0 +1,768 @@
+{
+  "sets": [
+    {
+      "id": "p3-001",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a hotel reception desk",
+        "ja": "ホテルのフロントで",
+        "ms": "Di kaunter hotel"
+      },
+      "script": [
+        {
+          "who": "Clerk",
+          "text": "Good evening. Do you have a reservation?"
+        },
+        {
+          "who": "Guest",
+          "text": "Yes, under Morita. Two nights."
+        },
+        {
+          "who": "Clerk",
+          "text": "Here you are. A double room on the sixth floor. Breakfast is from half past six to ten."
+        },
+        {
+          "who": "Guest",
+          "text": "I have an early train tomorrow, at six fifteen. Is there anything I can eat before that?"
+        },
+        {
+          "who": "Clerk",
+          "text": "We can pack a breakfast box for you. Just tell us before ten tonight."
+        },
+        {
+          "who": "Guest",
+          "text": "That would be perfect. Could you add a coffee?"
+        },
+        {
+          "who": "Clerk",
+          "text": "Of course. It'll be ready here at half past five."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-001-q1",
+          "prompt": "Why can't the guest eat breakfast at the hotel tomorrow?",
+          "options": [
+            "It hasn't been paid for.",
+            "The train leaves too early.",
+            "The restaurant is closed for the day.",
+            "The food isn't good."
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Her train is at 6:15 and breakfast starts at 6:30.",
+            "ja": "電車が 6 時 15 分で、朝食は 6 時半からです。",
+            "ms": "Kereta apinya pukul 6.15, sedangkan sarapan bermula pukul 6.30."
+          }
+        },
+        {
+          "id": "p3-001-q2",
+          "prompt": "What will the hotel do for the guest?",
+          "options": [
+            "Open the restaurant half an hour early",
+            "Call a taxi",
+            "Prepare a box to take away",
+            "Change the room"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "The clerk offers a packed breakfast with a coffee.",
+            "ja": "朝食を箱に詰め、コーヒーも付けてくれます。",
+            "ms": "Hotel akan membungkus sarapan dan menambah kopi."
+          }
+        },
+        {
+          "id": "p3-001-q3",
+          "prompt": "When will the breakfast box be ready?",
+          "options": [
+            "At half past five",
+            "At ten o'clock",
+            "At half past six",
+            "At six fifteen"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"It'll be ready here at half past five.\" The other times are for other things.",
+            "ja": "5 時半にフロントで受け取れます。ほかの時刻は別のことです。",
+            "ms": "Siap pada pukul 5.30. Masa yang lain untuk perkara lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-002",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "Two colleagues in the office",
+        "ja": "同僚二人の会話",
+        "ms": "Dua rakan sekerja di pejabat"
+      },
+      "script": [
+        {
+          "who": "Ben",
+          "text": "Aiko, do you know how to change the language on this machine?"
+        },
+        {
+          "who": "Aiko",
+          "text": "The coffee machine? Press the little flag, top left."
+        },
+        {
+          "who": "Ben",
+          "text": "I did, and now it's in German."
+        },
+        {
+          "who": "Aiko",
+          "text": "Ha! Press it twice more. It goes German, French, English."
+        },
+        {
+          "who": "Ben",
+          "text": "Ah, there we are. Thanks. Do you want anything?"
+        },
+        {
+          "who": "Aiko",
+          "text": "A black coffee, if you're buying."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-002-q1",
+          "prompt": "What does Ben need help with?",
+          "options": [
+            "Buying a machine",
+            "Learning German",
+            "Finding the kitchen",
+            "Changing a setting"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "He wants the machine's language back in English.",
+            "ja": "コーヒーマシンの表示を英語に戻したいのです。",
+            "ms": "Dia mahu menukar bahasa mesin itu kepada bahasa Inggeris."
+          }
+        },
+        {
+          "id": "p3-002-q2",
+          "prompt": "What should Ben do?",
+          "options": [
+            "Ask a colleague who speaks German",
+            "Press the top right button",
+            "Press the flag two more times",
+            "Turn the machine off"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "German, French, English: two more presses.",
+            "ja": "ドイツ語、フランス語、英語の順なので、あと 2 回押します。",
+            "ms": "Jerman, Perancis, Inggeris: tekan dua kali lagi."
+          }
+        },
+        {
+          "id": "p3-002-q3",
+          "prompt": "What will Ben probably do next?",
+          "options": [
+            "Call the repair company",
+            "Read the instructions",
+            "Go back to his desk",
+            "Get a coffee for Aiko"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "He offers, and she asks for a black coffee.",
+            "ja": "「何かいる？」と聞き、Aiko はブラックコーヒーを頼みました。",
+            "ms": "Dia bertanya, dan Aiko meminta kopi hitam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-003",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A customer calls a furniture shop",
+        "ja": "客が家具店に電話している",
+        "ms": "Pelanggan menelefon kedai perabot"
+      },
+      "script": [
+        {
+          "who": "Agent",
+          "text": "Oakline Furniture, Priya speaking."
+        },
+        {
+          "who": "Customer",
+          "text": "Hi, my table arrived this morning, but there are only three legs in the box."
+        },
+        {
+          "who": "Agent",
+          "text": "Oh dear, I'm so sorry. Do you have the order number?"
+        },
+        {
+          "who": "Customer",
+          "text": "It's 7702. I've got guests coming on Saturday, so I really need it by then."
+        },
+        {
+          "who": "Agent",
+          "text": "Let me look. The missing leg would take a week from the warehouse. But we have the same table on display here. I could take a leg from that one and send it by courier tomorrow."
+        },
+        {
+          "who": "Customer",
+          "text": "You'd do that? That's brilliant."
+        },
+        {
+          "who": "Agent",
+          "text": "It's no trouble. Someone will ring you with a time this afternoon."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-003-q1",
+          "prompt": "What is the customer's problem?",
+          "options": [
+            "The delivery is late.",
+            "A part is missing.",
+            "He was charged twice.",
+            "The table is the wrong colour."
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "Only three legs were in the box.",
+            "ja": "箱に脚が 3 本しか入っていませんでした。",
+            "ms": "Hanya ada tiga kaki meja di dalam kotak."
+          }
+        },
+        {
+          "id": "p3-003-q2",
+          "prompt": "What does the agent suggest?",
+          "options": [
+            "Using a part from the display table",
+            "Waiting one week and getting a full refund",
+            "Coming to the shop on Saturday",
+            "Choosing a different table"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The warehouse would take a week, so she'll take a leg from the table in the shop.",
+            "ja": "倉庫からだと 1 週間かかるので、店の展示品の脚を送ると提案しています。",
+            "ms": "Dari gudang mengambil masa seminggu, jadi dia akan mengambil kaki meja pameran."
+          }
+        },
+        {
+          "id": "p3-003-q3",
+          "prompt": "How does the customer feel at the end?",
+          "options": [
+            "Pleased with the service",
+            "Worried about Saturday's guests",
+            "Unsure what will happen",
+            "Annoyed about the cost"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"You'd do that? That's brilliant\" shows surprise and relief.",
+            "ja": "You'd do that? That's brilliant. に、驚きと喜びが表れています。",
+            "ms": "\"You'd do that? That's brilliant\" menunjukkan rasa terkejut dan lega."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-004",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "Planning an office move",
+        "ja": "オフィスの引っ越しの相談",
+        "ms": "Merancang perpindahan pejabat"
+      },
+      "script": [
+        {
+          "who": "Mei",
+          "text": "The new office is ready on the first, but our lease here runs until the fifteenth."
+        },
+        {
+          "who": "Omar",
+          "text": "So we could move slowly, a team at a time."
+        },
+        {
+          "who": "Mei",
+          "text": "That's what I thought, but the internet company can only switch the line once."
+        },
+        {
+          "who": "Omar",
+          "text": "Then the last team would have no connection for two weeks. That won't work."
+        },
+        {
+          "who": "Mei",
+          "text": "What if everyone moves on the weekend of the sixth? It costs a little more, but it's over in two days."
+        },
+        {
+          "who": "Omar",
+          "text": "I like that. Can you get a quote for weekend movers?"
+        },
+        {
+          "who": "Mei",
+          "text": "Already have one. I'll send it to you after this."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-004-q1",
+          "prompt": "Why can't the teams move one by one?",
+          "options": [
+            "The lease ends too soon.",
+            "The movers are too expensive on weekdays, she says.",
+            "The internet line can be switched only once.",
+            "The new office isn't ready."
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "After the switch, anyone still in the old office would have no connection.",
+            "ja": "回線の切り替えは 1 回だけなので、残った人はネットが使えなくなります。",
+            "ms": "Talian Internet hanya boleh dipindahkan sekali, jadi yang tinggal tiada sambungan."
+          }
+        },
+        {
+          "id": "p3-004-q2",
+          "prompt": "What do they decide?",
+          "options": [
+            "To change to another internet company",
+            "To stay in the old office",
+            "To move after the fifteenth",
+            "To move everyone in one weekend"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "It costs more, but it takes only two days.",
+            "ja": "費用は少し高くても、週末 2 日で全員が移ることにしました。",
+            "ms": "Kosnya lebih sedikit, tetapi selesai dalam dua hari."
+          }
+        },
+        {
+          "id": "p3-004-q3",
+          "prompt": "What will Mei do after the conversation?",
+          "options": [
+            "Call the landlord",
+            "Send Omar a price",
+            "Pack her desk",
+            "Visit the new office"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "She already has a quote and will send it.",
+            "ja": "見積もりはもう取ってあり、あとで送ると言っています。",
+            "ms": "Dia sudah mendapat sebut harga dan akan menghantarnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-005",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A manager talks to a designer",
+        "ja": "上司とデザイナーの会話",
+        "ms": "Pengurus bercakap dengan pereka"
+      },
+      "script": [
+        {
+          "who": "Diane",
+          "text": "Ravi, have you got a second? The client loved the poster."
+        },
+        {
+          "who": "Ravi",
+          "text": "That's a relief."
+        },
+        {
+          "who": "Diane",
+          "text": "There's just one thing. They want the logo bigger."
+        },
+        {
+          "who": "Ravi",
+          "text": "They always want the logo bigger."
+        },
+        {
+          "who": "Diane",
+          "text": "I know. But hear me out. They're putting these up in stations, where people walk past in three seconds."
+        },
+        {
+          "who": "Ravi",
+          "text": "Ah. That does change things. In that case, I'd rather cut some of the text and give the logo more room."
+        },
+        {
+          "who": "Diane",
+          "text": "That's why I came to you. Can they see something by Thursday?"
+        },
+        {
+          "who": "Ravi",
+          "text": "Wednesday, if nobody else has \"just one thing\"."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-005-q1",
+          "prompt": "Where will the posters be used?",
+          "options": [
+            "In the client's office",
+            "In magazines",
+            "On a website",
+            "In stations"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "People walk past them in three seconds.",
+            "ja": "駅に貼られ、人は 3 秒で通り過ぎます。",
+            "ms": "Poster itu dipasang di stesen, dan orang lalu dalam tiga saat."
+          }
+        },
+        {
+          "id": "p3-005-q2",
+          "prompt": "What does Ravi mean by \"They always want the logo bigger\"?",
+          "options": [
+            "He thinks the logo is already far too big.",
+            "He's heard this request many times.",
+            "He hasn't met the client.",
+            "He agrees with it completely."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He's a little tired of it, until he hears the reason.",
+            "ja": "何度も聞いた要望で、少しうんざりしています。理由を聞くまでは。",
+            "ms": "Dia sudah biasa dengan permintaan ini dan agak bosan, sehingga dia mendengar sebabnya."
+          }
+        },
+        {
+          "id": "p3-005-q3",
+          "prompt": "What will Ravi change?",
+          "options": [
+            "He'll use less text.",
+            "He'll use more colours.",
+            "He'll make a second poster.",
+            "He'll remove the logo."
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "Less text leaves more room for the logo.",
+            "ja": "文字を減らして、ロゴの場所を広げます。",
+            "ms": "Teks dikurangkan supaya logo mendapat lebih ruang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-006",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "Three people in a project meeting",
+        "ja": "三人でのプロジェクト会議",
+        "ms": "Tiga orang dalam mesyuarat projek"
+      },
+      "script": [
+        {
+          "who": "Helen",
+          "text": "Before we go on, where are we with testing?"
+        },
+        {
+          "who": "Kaito",
+          "text": "Two of the three sites are done. The third one, Kuantan, hasn't started."
+        },
+        {
+          "who": "Helen",
+          "text": "Is that a problem with the site or with us?"
+        },
+        {
+          "who": "Kaito",
+          "text": "With us, honestly. I assumed Nadia's team was handling it."
+        },
+        {
+          "who": "Nadia",
+          "text": "And I assumed it was Kaito's."
+        },
+        {
+          "who": "Helen",
+          "text": "Right. So nobody dropped it, because nobody was holding it. Nadia, can your people take it on this week?"
+        },
+        {
+          "who": "Nadia",
+          "text": "If somebody covers the help desk on Thursday, yes."
+        },
+        {
+          "who": "Kaito",
+          "text": "I'll do that. It's the least I can do."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-006-q1",
+          "prompt": "Why hasn't testing started in Kuantan?",
+          "options": [
+            "The equipment was broken.",
+            "The site in Kuantan refused to take part in it.",
+            "Each team thought the other was doing it.",
+            "There wasn't enough money."
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "Kaito thought it was Nadia's, and Nadia thought it was Kaito's.",
+            "ja": "お互いに相手のチームの担当だと思っていました。",
+            "ms": "Masing-masing menyangka pasukan yang satu lagi yang membuatnya."
+          }
+        },
+        {
+          "id": "p3-006-q2",
+          "prompt": "What does Helen mean by \"nobody was holding it\"?",
+          "options": [
+            "The box was too heavy.",
+            "Nobody had been given the task.",
+            "Nobody wanted to go there.",
+            "The meeting was badly attended."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "You can't drop what you were never given. She blames the arrangement, not a person.",
+            "ja": "だれの担当とも決まっていなかった、という意味です。人ではなく、決め方の問題だと言っています。",
+            "ms": "Tiada sesiapa diberi tugas itu. Dia menyalahkan cara pembahagian, bukan orangnya."
+          }
+        },
+        {
+          "id": "p3-006-q3",
+          "prompt": "What will Kaito do on Thursday?",
+          "options": [
+            "Travel to Kuantan",
+            "Start the testing",
+            "Work on the help desk",
+            "Meet with Helen"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "He covers for Nadia's team so they can do the testing.",
+            "ja": "Nadia のチームがテストできるよう、ヘルプデスクを代わります。",
+            "ms": "Dia menggantikan pasukan Nadia di meja bantuan supaya mereka boleh menguji."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-007",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "Two friends after a job offer",
+        "ja": "仕事の誘いについて友人同士で",
+        "ms": "Dua sahabat selepas tawaran kerja"
+      },
+      "script": [
+        {
+          "who": "Lena",
+          "text": "So? Did you take it?"
+        },
+        {
+          "who": "Marcus",
+          "text": "I asked for the weekend. The money's good. The title's good."
+        },
+        {
+          "who": "Lena",
+          "text": "I can hear a \"but\" coming."
+        },
+        {
+          "who": "Marcus",
+          "text": "At the interview I asked why the last person left, and there was this pause. Then they talked about the gym."
+        },
+        {
+          "who": "Lena",
+          "text": "The gym."
+        },
+        {
+          "who": "Marcus",
+          "text": "For about five minutes. It's a very nice gym."
+        },
+        {
+          "who": "Lena",
+          "text": "Marcus. Find whoever had the job before you and buy them a coffee."
+        },
+        {
+          "who": "Marcus",
+          "text": "Is that allowed?"
+        },
+        {
+          "who": "Lena",
+          "text": "It's not only allowed, it's the best two hours you'll ever spend."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-007-q1",
+          "prompt": "Why is Marcus unsure about the job?",
+          "options": [
+            "The salary is too low.",
+            "He doesn't like exercise.",
+            "The office is far away.",
+            "His question wasn't really answered."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He asked why the last person left, and they changed the subject.",
+            "ja": "前任者が辞めた理由を聞いたのに、話をそらされました。",
+            "ms": "Dia bertanya mengapa pekerja sebelumnya berhenti, tetapi mereka menukar topik."
+          }
+        },
+        {
+          "id": "p3-007-q2",
+          "prompt": "What does Lena advise him to do?",
+          "options": [
+            "Talk to the person who had the job before",
+            "Accept the job before the weekend is over",
+            "Ask the company for more money",
+            "Join a different gym"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "\"Find whoever had the job before you and buy them a coffee.\"",
+            "ja": "前任者を探してコーヒーをおごり、話を聞くように勧めています。",
+            "ms": "Lena menasihatinya supaya berjumpa orang yang memegang jawatan itu dahulu."
+          }
+        },
+        {
+          "id": "p3-007-q3",
+          "prompt": "How long did they talk about the gym?",
+          "options": [
+            "Two hours",
+            "The whole weekend",
+            "Only a moment",
+            "About five minutes"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"For about five minutes.\" The two hours are for the coffee.",
+            "ja": "「5 分ぐらい」です。2 時間はコーヒーの話です。",
+            "ms": "\"Kira-kira lima minit.\" Dua jam itu untuk minum kopi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-008",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "A supplier and a buyer",
+        "ja": "仕入れ先と買い手の会話",
+        "ms": "Pembekal dan pembeli"
+      },
+      "script": [
+        {
+          "who": "Buyer",
+          "text": "I'll be frank, Mr. Goh. We've had a cheaper offer."
+        },
+        {
+          "who": "Supplier",
+          "text": "I'd be surprised if you hadn't. How much cheaper?"
+        },
+        {
+          "who": "Buyer",
+          "text": "Eight percent."
+        },
+        {
+          "who": "Supplier",
+          "text": "Hmm. I can't match that, and I'd rather say so now. What I can do is hold today's price for two years, in writing."
+        },
+        {
+          "who": "Buyer",
+          "text": "Even if steel goes up?"
+        },
+        {
+          "who": "Supplier",
+          "text": "Even then. Did the other company offer that?"
+        },
+        {
+          "who": "Buyer",
+          "text": "They didn't mention it."
+        },
+        {
+          "who": "Supplier",
+          "text": "They might not have wanted you to ask."
+        },
+        {
+          "who": "Buyer",
+          "text": "Fair point. Put it in an email, and I'll take it to my director."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-008-q1",
+          "prompt": "What does the supplier offer?",
+          "options": [
+            "Free delivery for steel",
+            "A price that won't change for two years",
+            "An eight percent discount for two years",
+            "A shorter contract"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "He can't match the lower price, but he'll hold today's price in writing.",
+            "ja": "値引きはできませんが、2 年間値段を変えないと書面で約束します。",
+            "ms": "Dia tidak dapat menyamai harga itu, tetapi harga hari ini kekal selama dua tahun secara bertulis."
+          }
+        },
+        {
+          "id": "p3-008-q2",
+          "prompt": "What does the supplier suggest about the other company?",
+          "options": [
+            "Its price may rise later.",
+            "It's owned by a friend.",
+            "It sells poor steel.",
+            "It's going out of business soon."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"They might not have wanted you to ask\" hints that the cheap price is not guaranteed.",
+            "ja": "「聞かれたくなかったのかも」と、安い値段が続く保証はないことを匂わせています。",
+            "ms": "\"They might not have wanted you to ask\" membayangkan harga murah itu tidak dijamin."
+          }
+        },
+        {
+          "id": "p3-008-q3",
+          "prompt": "What will happen next?",
+          "options": [
+            "The buyer will sign a contract.",
+            "They'll visit a factory.",
+            "The supplier will write to the buyer.",
+            "The director will join the call."
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"Put it in an email, and I'll take it to my director.\"",
+            "ja": "メールで送れば、部長に見せると言っています。",
+            "ms": "Pembekal akan menghantar e-mel untuk ditunjukkan kepada pengarah."
+          }
+        }
+      ]
+    }
+  ]
+}

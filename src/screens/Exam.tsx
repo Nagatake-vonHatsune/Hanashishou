@@ -1,22 +1,30 @@
-// Exam practice (試験対策): TOEIC-style reading for English learners. Original items only (content/exam/en), in the
-// layout of the test's Parts 5, 6 and 7, in practice mode (feedback after each answer) or timed mode (the test's pace,
-// feedback at the end). Results stay on the device. Nothing here is an official score, and the screen says so.
+// Exam practice (試験対策): reading and listening for every learnt language. Original items only (content/exam/<lang>).
+// For English the parts follow the TOEIC Listening & Reading test (2 to 7); Malay and Japanese are general practice in the
+// same formats, without part numbers. Practice mode gives feedback after each answer; timed mode keeps the test's pace,
+// plays each recording once and gives feedback at the end. Listening is read by the device's voice (none: the words show).
+// Results stay on the device. Nothing here is an official score, and the screen says so.
 
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
+import { currentVoice, sayTurns, stopAll } from '../app/say';
+import { useVoices } from '../speech/useVoices';
 import { loadExamBank } from '../content/loader';
 import { t } from '../i18n';
 import { currentTarget, type ExamRun } from '../store';
-import { tx } from '../focus/logic';
+import { tx, txIn } from '../focus/logic';
 import { BilingualText } from '../nodes/BilingualText';
 import { ActionLine } from '../nudge/ActionLine';
 import { clock, guideFor, LETTERS, percent, pickSession, questionsOf, shuffleSessionOptions, scoreSession, splitBlanks, timeLimit, type ExamScore } from '../exam/logic';
 import { examRuns, examSeen, recordExamAnswers, saveRun } from '../exam/record';
 import { MIXED_SIZE_LIST, MIXED_SIZES, mixedKind, parseMixedKind } from '../exam/mixed';
 import { MixedTest } from './MixedTest';
-import { EXAM_KINDS, EXAM_PARTS, type ExamBank, type ExamDoc, type ExamKind, type ExamMode, type ExamQuestion, type ExamSet } from '../exam/types';
+import { EXAM_PARTS, isListening, LISTENING_KINDS, optionCount, READING_KINDS, type ExamBank, type ExamDoc, type ExamKind, type ExamMode, type ExamQuestion, type ExamSet } from '../exam/types';
 
-const parseKind = (k?: string): ExamKind | undefined => (k === 'mini' ? 'mini' : EXAM_PARTS.find((p) => String(p) === k));
+const parseKind = (k?: string): ExamKind | undefined => (k === 'mini' || k === 'listen' ? k : EXAM_PARTS.find((p) => String(p) === k));
+/** A string that names the English test, or its general version for a language whose practice follows no test. */
+export const examText = (key: string, vars?: Record<string, string | number>, target: string = currentTarget()) => t(target === 'en' ? key : `${key}.general`, vars);
+/** "Part 5: Sentences" for English, "Sentences" for the others. */
+export const kindName = (kind: ExamKind | 'mixed', target: string = currentTarget()) => (typeof kind === 'number' ? examText(`exam.kind.${kind}`, undefined, target) : t(`exam.kind.${kind}`));
 const parseMode = (m?: string): ExamMode => (m === 'timed' ? 'timed' : 'practice');
 
 function Head({ title, back }: { title: string; back: string }) {
@@ -32,17 +40,11 @@ export function Exam({ kind, mode }: { kind?: string; mode?: string }) {
   const [bank, setBank] = useState<ExamBank | null>(null);
   const [error, setError] = useState(false);
   const [run, setRun] = useState(0);
-  const english = currentTarget() === 'en';
+  const target = currentTarget();
   useEffect(() => {
-    if (english) void loadExamBank().then(setBank).catch(() => setError(true));
-  }, [english]);
-  if (!english)
-    return (
-      <div class="screen" data-testid="exam-home">
-        <Head title={`📝 ${t('exam.title')}`} back={href.home()} />
-        <p class="card muted" data-testid="exam-english-only">{t('exam.englishOnly')}</p>
-      </div>
-    );
+    setBank(null);
+    void loadExamBank(target).then(setBank).catch(() => setError(true));
+  }, [target]);
   if (error) return <div class="screen center"><p>{t('error.load')}</p></div>;
   if (!bank) return <div class="screen center">{t('common.loading')}</div>;
   const mixed = parseMixedKind(kind);
@@ -54,12 +56,18 @@ export function Exam({ kind, mode }: { kind?: string; mode?: string }) {
 
 function ExamHome({ bank }: { bank: ExamBank }) {
   const [mode, setMode] = useState<ExamMode>('practice');
-  const runs = examRuns().slice(0, 5);
-  const count = (k: ExamKind) => (k === 'mini' ? bank.sets.length : bank.sets.filter((s) => s.part === k).reduce((n, s) => n + s.questions.length, 0));
+  const runs = examRuns(currentTarget()).slice(0, 5);
+  const count = (k: ExamKind) => bank.sets.filter((s) => s.part === k).reduce((n, s) => n + s.questions.length, 0);
+  const tile = (k: ExamKind) => (
+    <a key={k} class="btn tile" href={href.exam(k, mode)} data-testid={`exam-kind-${k}`}>
+      {kindName(k)}
+      <span class="sub">{typeof k === 'number' ? t('exam.kind.sub', { n: count(k) }) : examText(`exam.kind.${k}.sub`)}</span>
+    </a>
+  );
   return (
     <div class="screen" data-testid="exam-home">
       <Head title={`📝 ${t('exam.title')}`} back={href.home()} />
-      <p class="muted">{t('exam.intro')}</p>
+      <p class="muted">{examText('exam.intro')}</p>
       <div class="chips" role="group" aria-label={t('exam.mode')}>
         {(['practice', 'timed'] as ExamMode[]).map((m) => (
           <button key={m} type="button" class={`chip${mode === m ? ' on' : ''}`} aria-pressed={mode === m} onClick={() => setMode(m)} data-testid={`exam-mode-${m}`}>
@@ -68,14 +76,15 @@ function ExamHome({ bank }: { bank: ExamBank }) {
         ))}
       </div>
       <p class="muted small">{t(`exam.mode.${mode}.hint`)}</p>
-      <div class="tiles">
-        {EXAM_KINDS.map((k) => (
-          <a key={k} class="btn tile" href={href.exam(k, mode)} data-testid={`exam-kind-${k}`}>
-            {t(`exam.kind.${k}`)}
-            <span class="sub">{k === 'mini' ? t('exam.kind.mini.sub') : t('exam.kind.sub', { n: count(k) })}</span>
-          </a>
-        ))}
-      </div>
+      <section class="home-sec" aria-labelledby="exam-reading">
+        <h2 id="exam-reading">📖 {t('exam.sec.reading')}</h2>
+        <div class="tiles">{READING_KINDS.map(tile)}</div>
+      </section>
+      <section class="home-sec" aria-labelledby="exam-listening">
+        <h2 id="exam-listening">👂 {t('exam.sec.listening')}</h2>
+        <p class="muted small">{t('exam.listening.intro')}</p>
+        <div class="tiles">{LISTENING_KINDS.map(tile)}</div>
+      </section>
       <section class="card" aria-labelledby="exam-mixed" data-testid="exam-mixed">
         <h2 id="exam-mixed" class="card-kicker">{t('exam.mixed.heading')}</h2>
         <p class="muted small">{t('exam.mixed.intro')}</p>
@@ -94,13 +103,13 @@ function ExamHome({ bank }: { bank: ExamBank }) {
           <ul class="exam-history">
             {runs.map((r) => (
               <li key={r.at}>
-                {r.kind === 'mixed' ? t('exam.mixed.history', { n: r.size ?? r.total }) : `${t(`exam.kind.${r.kind}`)} · ${t(`exam.mode.${r.mode}`)}`} · {r.right}/{r.total} ({percent(r)}%) · <span class="muted">{new Date(r.at).toLocaleDateString()}</span>
+                {r.kind === 'mixed' ? t('exam.mixed.history', { n: r.size ?? r.total }) : `${kindName(r.kind)} · ${t(`exam.mode.${r.mode}`)}`} · {r.right}/{r.total} ({percent(r)}%) · <span class="muted">{new Date(r.at).toLocaleDateString()}</span>
               </li>
             ))}
           </ul>
         </section>
       )}
-      <p class="muted small" data-testid="exam-disclaimer">{t('exam.disclaimer')}</p>
+      <p class="muted small" data-testid="exam-disclaimer">{examText('exam.disclaimer')}</p>
     </div>
   );
 }
@@ -113,6 +122,8 @@ function ExamRunScreen({ bank, kind, mode, onAgain }: { bank: ExamBank; kind: Ex
   const [started] = useState(() => Date.now());
   const [now, setNow] = useState(() => Date.now());
   const [result, setResult] = useState<{ score: ExamScore; seconds: number } | null>(null);
+  const played = useRef(new Set<string>()).current; // timed listening: the sets already heard (each plays once, even after Back)
+  useEffect(() => stopAll, []);
   const elapsed = (now - started) / 1000;
   const left = limit - elapsed;
 
@@ -120,9 +131,11 @@ function ExamRunScreen({ bank, kind, mode, onAgain }: { bank: ExamBank; kind: Ex
     if (result) return;
     const score = scoreSession(sets, answers);
     const seconds = Math.round((Date.now() - started) / 1000);
-    const run: ExamRun = { at: Date.now(), kind, mode, right: score.right, total: score.total, seconds, byPart: score.byPart };
+    const target = currentTarget();
+    stopAll();
+    const run: ExamRun = { at: Date.now(), kind, target, mode, right: score.right, total: score.total, seconds, byPart: score.byPart };
     saveRun(run, sets.map((s) => s.id));
-    recordExamAnswers(sets, answers);
+    recordExamAnswers(sets, answers, target);
     setResult({ score, seconds });
     window.scrollTo(0, 0);
   };
@@ -148,12 +161,13 @@ function ExamRunScreen({ bank, kind, mode, onAgain }: { bank: ExamBank; kind: Ex
     setAnswers((a) => ({ ...a, [q.id]: i }));
   };
   const move = (to: number) => {
+    stopAll();
     setIdx(to);
     window.scrollTo(0, 0);
   };
   return (
     <div class="screen" data-testid="exam-run" data-mode={mode}>
-      <Head title={`📝 ${t(`exam.kind.${kind}`)}`} back={href.exam()} />
+      <Head title={`📝 ${kindName(kind)}`} back={href.exam()} />
       <div class="exam-bar">
         <span class="muted small">{t('exam.progress', { from: firstNumber, to: firstNumber + set.questions.length - 1, total })}</span>
         {mode === 'timed' ? (
@@ -162,7 +176,7 @@ function ExamRunScreen({ bank, kind, mode, onAgain }: { bank: ExamBank; kind: Ex
           <span class="muted small">⏱ {clock(elapsed)}</span>
         )}
       </div>
-      <SetView set={set} first={firstNumber} answers={answers} mode={mode} onPick={pick} />
+      <SetView key={set.id} set={set} first={firstNumber} answers={answers} mode={mode} onPick={pick} played={played} />
       <div class="row exam-nav">
         {mode === 'timed' && idx > 0 && <button type="button" class="btn ghost" onClick={() => move(idx - 1)} data-testid="exam-back">{t('exam.prev')}</button>}
         {!last && (
@@ -189,7 +203,7 @@ function DocView({ doc, set, first, answers, reveal }: { doc: ExamDoc; set: Exam
     );
   };
   return (
-    <article class={`card exam-doc exam-doc-${doc.kind}`} lang="en">
+    <article class={`card exam-doc exam-doc-${doc.kind}`} lang={currentTarget()}>
       <span class="card-kicker">{t(`exam.doc.${doc.kind}`)}</span>
       {doc.title && <h2 class="exam-doc-title">{doc.title}</h2>}
       {doc.head && doc.head.length > 0 && (
@@ -204,11 +218,76 @@ function DocView({ doc, set, first, answers, reveal }: { doc: ExamDoc; set: Exam
   );
 }
 
-export function SetView({ set, first, answers, mode, onPick }: { set: ExamSet; first: number; answers: Record<string, number>; mode: ExamMode; onPick: (q: ExamQuestion, i: number) => void }) {
+/** The spoken lines of a set, each with its speaker's number (0 for the first), and Part 2's answers after the question. */
+const spokenLines = (set: ExamSet) => {
+  const names = [...new Set((set.script ?? []).map((l) => l.who ?? ''))];
+  const lines = (set.script ?? []).map((l) => ({ text: l.text, who: names.indexOf(l.who ?? '') }));
+  // Part 2: the answers come from the other person, each after its letter. The full stop makes the voice pause.
+  return set.part === 2 ? [...lines, ...set.questions[0].options.map((o, i) => ({ text: `${LETTERS[i]}. ${o}`, who: 1 }))] : lines;
+};
+
+/** The written version of what was heard. */
+export function Transcript({ set }: { set: ExamSet }) {
+  return (
+    <div class="exam-script" lang={currentTarget()} data-testid="exam-script">
+      {(set.script ?? []).map((l, i) => (
+        <p key={i}>
+          {l.who && <strong>{l.who}: </strong>}
+          <span>{l.text}</span>
+        </p>
+      ))}
+    </div>
+  );
+}
+
+/** Plays a listening set. Practice: as often as wanted, slowly too, with the words a tap away. Timed: once, no words. With no
+ *  voice for the language (or listening switched off) the words show instead, so the questions can still be answered. */
+function ListenCard({ set, mode, done, played }: { set: ExamSet; mode: ExamMode; done: boolean; played?: Set<string> }) {
+  useVoices();
   const { settings } = useProfile();
+  const [plays, setPlays] = useState(played?.has(set.id) ? 1 : 0);
+  const [words, setWords] = useState(false);
+  const voice = currentVoice();
+  const once = mode === 'timed';
+  const play = (slow = false) => {
+    if (once && plays) return;
+    if (sayTurns(spokenLines(set), { slow })) {
+      played?.add(set.id);
+      setPlays((n) => n + 1);
+    }
+  };
+  const written = !voice || words || (done && !once);
+  return (
+    <section class="card exam-listen" data-testid="exam-listen">
+      {set.scene && <p class="muted">{txIn(set.scene, settings.uiLang)}</p>}
+      {voice ? (
+        <div class="row">
+          <button type="button" class="btn primary" disabled={once && plays > 0} onClick={() => play()} data-testid="exam-play">
+            ▶ {t(plays && !once ? 'exam.listen.again' : 'exam.listen.play')}
+          </button>
+          {!once && <button type="button" class="btn" onClick={() => play(true)} data-testid="exam-play-slow">🐢 {t('exam.listen.slow')}</button>}
+          {!once && !written && <button type="button" class="btn ghost" onClick={() => setWords(true)} data-testid="exam-words">{t('exam.listen.words')}</button>}
+        </div>
+      ) : (
+        <p class="muted small" data-testid="exam-no-voice">{t('exam.listen.noVoice')}</p>
+      )}
+      {once && voice && <p class="muted small">{t(plays ? 'exam.listen.played' : 'exam.listen.once')}</p>}
+      {written && <Transcript set={set} />}
+    </section>
+  );
+}
+
+export function SetView({ set, first, answers, mode, onPick, played }: { set: ExamSet; first: number; answers: Record<string, number>; mode: ExamMode; onPick: (q: ExamQuestion, i: number) => void; played?: Set<string> }) {
+  const { settings } = useProfile();
+  useVoices();
+  const target = currentTarget();
+  const listening = isListening(set.part);
+  // Part 2's answers are only heard: the buttons carry letters until the question is answered (or there is no voice to hear).
+  const heardOnly = (shown: boolean) => set.part === 2 && !shown && !!currentVoice();
   return (
     <div class="exam-set" data-testid="exam-set" data-part={set.part}>
-      <ActionLine kind="exam" text={set.docs?.length ? undefined : t('exam.mixed.choose')} />
+      <ActionLine kind={listening ? 'listen' : 'exam'} text={listening ? t(set.part === 2 ? 'exam.listen.do2' : 'exam.listen.do') : set.docs?.length ? undefined : t('exam.mixed.choose')} />
+      {listening && <ListenCard set={set} mode={mode} done={set.questions.every((q) => answers[q.id] !== undefined)} played={played} />}
       {(set.docs ?? []).map((d, i) => <DocView key={i} doc={d} set={set} first={first} answers={answers} reveal={mode === 'practice'} />)}
       {set.questions.map((q, qi) => {
         const n = first + qi;
@@ -217,10 +296,10 @@ export function SetView({ set, first, answers, mode, onPick }: { set: ExamSet; f
         const shown = mode === 'practice' && answered;
         return (
           <section key={q.id} class="exam-q" aria-labelledby={`q-${q.id}`} data-testid="exam-question">
-            <p class="exam-q-prompt" id={`q-${q.id}`} lang="en">
-              <strong>{n}.</strong> {set.part === 6 ? t('exam.blank', { n }) : (q.prompt ?? '').replace('___', '_______')}
+            <p class="exam-q-prompt" id={`q-${q.id}`} lang={set.part === 6 || set.part === 2 ? undefined : target}>
+              <strong>{n}.</strong> <span>{questionText(set, q, n)}</span>
             </p>
-            <div class="quiz-options" lang="en">
+            <div class={`quiz-options${heardOnly(shown) ? ' exam-letters' : ''}`} lang={target}>
               {q.options.map((o, i) => (
                 <button
                   key={i}
@@ -232,7 +311,7 @@ export function SetView({ set, first, answers, mode, onPick }: { set: ExamSet; f
                   data-testid="exam-option"
                   data-right={i === q.answer ? '' : undefined}
                 >
-                  <span class="focus-key" aria-hidden="true">({LETTERS[i]})</span> {o}
+                  {heardOnly(shown) ? <span>({LETTERS[i]})</span> : <><span class="focus-key" aria-hidden="true">({LETTERS[i]})</span> <span>{o}</span></>}
                 </button>
               ))}
             </div>
@@ -249,6 +328,10 @@ export function SetView({ set, first, answers, mode, onPick }: { set: ExamSet; f
   );
 }
 
+/** What a question asks, in words: Part 6 and Part 2 questions have no text of their own. */
+export const questionText = (set: ExamSet, q: ExamQuestion, n: number) =>
+  set.part === 6 ? t('exam.blank', { n }) : set.part === 2 ? t('exam.listen.ask2', { last: LETTERS[optionCount(2) - 1] }) : (q.prompt ?? '').replace('___', '_______');
+
 function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { sets: ExamSet[]; answers: Record<string, number>; score: ExamScore; seconds: number; kind: ExamKind; mode: ExamMode; onAgain: () => void }) {
   const { settings } = useProfile();
   const pct = percent(score);
@@ -258,28 +341,30 @@ function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { s
     n++;
     if (answers[q.id] !== q.answer) misses.push({ n, set, q });
   }
+  const guide = guideFor(pct);
   return (
     <div class="screen" data-testid="exam-results">
-      <Head title={`📝 ${t(`exam.kind.${kind}`)}`} back={href.exam()} />
+      <Head title={`📝 ${kindName(kind)}`} back={href.exam()} />
       <section class="card">
         <p class="exam-score" data-testid="exam-score">{t('exam.score', { right: score.right, total: score.total, pct })}</p>
-        <p><strong>{t(`exam.guide.${guideFor(pct)}`)}</strong></p>
+        <p><strong>{guide === 'building' ? examText('exam.guide.building') : t(`exam.guide.${guide}`)}</strong></p>
         <p class="muted small">{t('exam.time', { time: clock(seconds) })}{score.unanswered ? ` · ${t('exam.unanswered', { n: score.unanswered })}` : ''}</p>
         {Object.keys(score.byPart).length > 1 && (
           <ul class="exam-parts">
             {EXAM_PARTS.filter((p) => score.byPart[p]).map((p) => (
-              <li key={p}>{t(`exam.kind.${p}`)}: {score.byPart[p]!.right}/{score.byPart[p]!.total}</li>
+              <li key={p}>{kindName(p)}: {score.byPart[p]!.right}/{score.byPart[p]!.total}</li>
             ))}
           </ul>
         )}
-        <p class="muted small">{t('exam.notScore')}</p>
+        <p class="muted small">{examText('exam.notScore')}</p>
       </section>
       {misses.length > 0 && (
         <section class="card" aria-labelledby="exam-review">
           <h2 id="exam-review" class="card-kicker">{t('exam.review')}</h2>
           {misses.map(({ n: num, set, q }) => (
             <div key={q.id} class="exam-miss" data-testid="exam-miss">
-              <p lang="en"><strong>{num}.</strong> {set.part === 6 ? t('exam.blank', { n: num }) : q.prompt}</p>
+              {isListening(set.part) && <Transcript set={set} />}
+              <p lang={set.part === 6 || set.part === 2 ? undefined : currentTarget()}><strong>{num}.</strong> <span>{questionText(set, q, num)}</span></p>
               <p class="small">
                 {answers[q.id] === undefined ? t('exam.noAnswer') : t('exam.yours', { letter: LETTERS[answers[q.id]], text: q.options[answers[q.id]] })}
                 {' · '}
@@ -294,7 +379,7 @@ function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { s
         <a class="btn ghost" href={href.exam()} data-testid="exam-home-link">{t('exam.home')}</a>
         <button type="button" class="btn primary" onClick={onAgain} data-testid="exam-again">{t('exam.again')}</button>
       </div>
-      <p class="muted small">{t('exam.disclaimer')} {mode === 'timed' ? '' : t('exam.tryTimed')}</p>
+      <p class="muted small">{examText('exam.disclaimer')} {mode === 'timed' ? '' : t('exam.tryTimed')}</p>
     </div>
   );
 }

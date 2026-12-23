@@ -161,6 +161,39 @@ export function speakAll(texts: string[], opts: SpeakOptions & { onLine?: (i: nu
   return true;
 }
 
+/** The voice and pitch for each speaker of a conversation: a second offline voice where the device has one, otherwise the same
+ *  voice pitched lower or higher, so two people never sound alike. The first speaker keeps the learner's own voice. */
+export function castVoices(speakers: number, first: SpeechSynthesisVoice, lang: string): { voice: SpeechSynthesisVoice; pitch: number }[] {
+  const others = voicesFor(lang).filter((v) => v.voiceURI !== first.voiceURI && v.localService && isFallbackVoice(v, lang) === isFallbackVoice(first, lang));
+  const pitches = [1, 0.75, 1.3];
+  return Array.from({ length: speakers }, (_, i) => (i > 0 && others[i - 1] ? { voice: others[i - 1], pitch: 1 } : { voice: first, pitch: pitches[i % pitches.length] }));
+}
+
+/** Read a conversation aloud from one tap, each speaker (`who`, 0 for the first) in their own voice. False when unavailable. */
+export function speakTurns(lines: { text: string; who?: number }[], opts: SpeakOptions = {}): boolean {
+  if (!supported || !lines.length) return false;
+  const lang = opts.lang ?? 'en';
+  const first = chooseVoice(opts.voiceURI, isOnline(), lang);
+  if (!first) return false;
+  const cast = castVoices(1 + Math.max(...lines.map((l) => l.who ?? 0)), first, lang);
+  const synth = window.speechSynthesis;
+  synth.cancel();
+  lines.forEach((l, i) => {
+    const { voice, pitch } = cast[l.who ?? 0];
+    const u = new SpeechSynthesisUtterance(spokenText(l.text, lang));
+    u.voice = voice;
+    u.lang = voice.lang;
+    u.pitch = pitch;
+    u.rate = (opts.rate ?? 1) * (opts.slow ? SLOW_FACTOR : 1);
+    if (i === lines.length - 1 && opts.onEnd) {
+      u.onend = opts.onEnd;
+      u.onerror = opts.onEnd;
+    }
+    synth.speak(u);
+  });
+  return true;
+}
+
 export function stopSpeaking() {
   if (supported) window.speechSynthesis.cancel();
 }

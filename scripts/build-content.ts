@@ -534,7 +534,7 @@ writeJson(path.join(OUT, 'index.json'), index);
 
 // Focus packs (English only): grammar, finish the email, free talk.
 const focus = buildFocus({ src: SRC, out: OUT, frameworks, supportLangs: languages.filter((l) => l !== BASE_LANG), err, warn });
-// Exam practice (English only for now): TOEIC-style reading sets.
+// Exam practice: reading and listening sets for every learnt language.
 const exam = buildExam({ src: SRC, out: OUT, err, warn });
 // First steps (English and Japanese learners): short beginner chapters that lead into the episodes; kana and first kanji.
 const primer = buildPrimer({ src: SRC, out: OUT, supportLangs: languages.filter((l) => l !== BASE_LANG), err, warn });

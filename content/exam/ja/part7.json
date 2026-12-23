@@ -1,0 +1,1162 @@
+{
+  "sets": [
+    {
+      "id": "ja-p7-001",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "プールからのお知らせ",
+          "body": "八月十二日（水）から十五日（土）まで、プールはお休みです。十六日からは、いつもの時間（午前十時～午後八時）に開きます。\n\n八月中は、小学生以下のお子さんは無料です。ただし、大人の方と一緒にお入りください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-001-q1",
+          "prompt": "八月十四日に、プールは開いていますか。",
+          "options": [
+            "はい、いつもの時間です。",
+            "はい、大人だけです。",
+            "いいえ、休みです。",
+            "はい、午前だけです。"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "The pool is closed from the 12th to the 15th.",
+            "ms": "Kolam ditutup dari 12 hingga 15 hari bulan."
+          }
+        },
+        {
+          "id": "ja-p7-001-q2",
+          "prompt": "このお知らせの内容と合っていないものはどれですか。",
+          "options": [
+            "子どもは一人でも入れます。",
+            "八月は小学生のお金がいりません。",
+            "休みは四日間です。",
+            "十六日は午後八時まで開いています。"
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "Children get in free, but they must come with an adult.",
+            "ms": "Kanak-kanak masuk percuma, tetapi mesti datang bersama orang dewasa."
+          }
+        },
+        {
+          "id": "ja-p7-001-q3",
+          "prompt": "何についてのお知らせですか。",
+          "options": [
+            "新しいプールの場所",
+            "休みの日と子どもの料金",
+            "水泳教室の新しい先生の紹介",
+            "プールの工事の費用"
+          ],
+          "answer": 1,
+          "skill": "main-idea",
+          "why": {
+            "en": "The first part gives the closed days, the second the free entry for children.",
+            "ms": "Bahagian pertama tentang hari tutup, bahagian kedua tentang kemasukan percuma untuk kanak-kanak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-002",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "宛先：ファラさん",
+            "差出人：由美",
+            "件名：自転車"
+          ],
+          "body": "ファラさん\n\n先週は自転車を貸してくれて、ありがとう。とても助かりました。今日返そうと思って家に行きましたが、留守だったので、マンションの管理人さんに預けました。かぎは、ポストに入れてあります。\n\nお礼に、クッキーを焼きました。明日、会社で渡しますね。\n\n由美"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-002-q1",
+          "prompt": "由美さんは、何のためにこのメールを書きましたか。",
+          "options": [
+            "自転車を借りるため",
+            "管理人さんを紹介するため",
+            "クッキーの作り方を教えてもらうため",
+            "自転車を返したことを伝えるため"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "She says thank you and explains where the bicycle and the key are.",
+            "ms": "Dia mengucapkan terima kasih dan memberitahu di mana basikal dan kuncinya."
+          }
+        },
+        {
+          "id": "ja-p7-002-q2",
+          "prompt": "自転車のかぎは、今どこにありますか。",
+          "options": [
+            "ファラさんのポストの中",
+            "管理人さんの部屋",
+            "由美さんの会社の机の上",
+            "自転車のかごの中"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "The bicycle is with the caretaker, but the key is in the letterbox.",
+            "ms": "Basikal ada pada penjaga, tetapi kuncinya di dalam peti surat."
+          }
+        },
+        {
+          "id": "ja-p7-002-q3",
+          "prompt": "「預けました」と、意味が一番近いものはどれですか。",
+          "options": [
+            "もらいました",
+            "お金を払って、新しいのを買いました",
+            "捨ててもらうように頼みました",
+            "しばらく持っていてもらうように渡しました"
+          ],
+          "answer": 3,
+          "skill": "synonym",
+          "why": {
+            "en": "預ける is to leave something with someone for safe keeping.",
+            "ms": "預ける bermaksud meninggalkan sesuatu pada seseorang untuk disimpan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-003",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "ad",
+          "title": "アルバイト募集　パン工房むぎ",
+          "body": "仕事：パンの販売、レジ、店内の掃除\n\n時間：土・日を含む週三日以上、午前六時半～十一時\n\n時給：千二百円（六時半～八時は千四百円）\n\n条件：十八歳以上。経験は問いません。丁寧に教えます。\n\n特典：売れ残ったパンは持ち帰れます。\n\nまずはお電話ください。面接のときに、履歴書をお持ちください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-003-q1",
+          "prompt": "この仕事に応募できるのは、どの人ですか。",
+          "options": [
+            "土曜も日曜も家で休みたい三十歳の人",
+            "十六歳の高校生",
+            "パン屋で働いたことがない二十歳の学生",
+            "夕方だけ働きたい主婦"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "No experience is needed, but you must be 18, work mornings and include the weekend.",
+            "ms": "Pengalaman tidak diperlukan, tetapi mesti berumur 18 tahun, bekerja pagi dan termasuk hujung minggu."
+          }
+        },
+        {
+          "id": "ja-p7-003-q2",
+          "prompt": "「経験は問いません」とは、どういう意味ですか。",
+          "options": [
+            "経験を話してはいけない",
+            "経験がなくてもいい",
+            "経験について質問しない",
+            "経験がある人だけがいい"
+          ],
+          "answer": 1,
+          "skill": "synonym",
+          "why": {
+            "en": "問わない means it makes no difference. It is not about asking questions.",
+            "ms": "問わない bermaksud tidak menjadi syarat. Ia bukan tentang bertanya soalan."
+          }
+        },
+        {
+          "id": "ja-p7-003-q3",
+          "prompt": "午前七時に働くと、一時間いくらもらえますか。",
+          "options": [
+            "千三百円",
+            "千五百円",
+            "千四百円",
+            "千二百円"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "From 6.30 to 8.00 the pay is higher: 1,400 yen.",
+            "ms": "Dari 6.30 hingga 8.00 bayarannya lebih tinggi: 1,400 yen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-004",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "朝の三分",
+          "body": "夫は毎朝、出かける前に三分だけ庭に出る。何をしているのかと聞くと、「何もしていない」と言う。\n\n初めは、時間がもったいないと思った。その三分で皿が二枚洗えるのに、と。ところが先月、夫が出張で一週間いなかったとき、私は代わりに庭に出てみた。鳥の声がして、隣の家からコーヒーの匂いがした。会社に着いても、いつもより急いでいない自分に気がついた。\n\n今は二人で庭に出ている。皿は、まだ洗っていない。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-004-q1",
+          "prompt": "「私」の気持ちは、どう変わりましたか。",
+          "options": [
+            "夫の仕事が心配になった。",
+            "家事をもっと早く終わらせたいと思うようになった。",
+            "隣の家の人と話したくなった。",
+            "むだだと思っていた時間が、大切だとわかった。"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "At first it seemed a waste. After trying it herself she joins him, and lets the dishes wait.",
+            "ms": "Pada mulanya dia rasa membazir masa. Selepas mencubanya sendiri, dia menyertai suaminya dan membiarkan pinggan menunggu."
+          }
+        },
+        {
+          "id": "ja-p7-004-q2",
+          "prompt": "「私」が初めて庭に出たのは、いつですか。",
+          "options": [
+            "夫が出張していたとき",
+            "皿を洗ったあと",
+            "会社が休みの日",
+            "結婚した日"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "Last month, while her husband was away for a week.",
+            "ms": "Bulan lepas, ketika suaminya bertugas di luar selama seminggu."
+          }
+        },
+        {
+          "id": "ja-p7-004-q3",
+          "prompt": "筆者が一番言いたいことは何ですか。",
+          "options": [
+            "夫婦は同じ仕事をしたほうがいい。",
+            "何もしない短い時間が、一日を変えることがある。",
+            "朝は早く起きて、出かける前に家事をするべきだ。",
+            "庭のある家に住むのは大変だ。"
+          ],
+          "answer": 1,
+          "skill": "main-idea",
+          "why": {
+            "en": "Three minutes of nothing changed how she arrived at work.",
+            "ms": "Tiga minit tanpa berbuat apa-apa mengubah cara dia memulakan kerja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-005",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "ごみの出し方（さくら町）",
+          "body": "燃えるごみ：月・木\n\nプラスチック：水\n\nびん・缶：第一・第三金曜日\n\n紙・古着：第二土曜日\n\nごみは、当日の朝八時までに出してください。前の日の夜に出すと、カラスや猫が散らかすことがあります。\n\n家具など大きいごみは、電話で申し込んでください（有料）。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-005-q1",
+          "prompt": "今日は第二金曜日です。次にびんが出せるのは、いつですか。",
+          "options": [
+            "明日",
+            "来週の金曜日",
+            "再来週の金曜日",
+            "来週の水曜日"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "Glass goes out on the first and third Fridays, so the next one is in a week.",
+            "ms": "Botol dikutip pada Jumaat pertama dan ketiga, jadi yang berikutnya minggu depan."
+          }
+        },
+        {
+          "id": "ja-p7-005-q2",
+          "prompt": "前の日の夜に出してはいけないのは、なぜですか。",
+          "options": [
+            "動物がごみを広げてしまうから",
+            "ごみの車が夜のうちに来るから",
+            "音がうるさいから",
+            "お金がかかるから"
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "Crows and cats make a mess of it.",
+            "ms": "Burung gagak dan kucing menyelerakkan sampah."
+          }
+        },
+        {
+          "id": "ja-p7-005-q3",
+          "prompt": "お知らせの内容と合っていないものはどれですか。",
+          "options": [
+            "着なくなった服は土曜日に出せる。",
+            "プラスチックは週に一回だ。",
+            "古い机は、月曜日に出せる。",
+            "朝八時を過ぎたら、出してはいけない。"
+          ],
+          "answer": 2,
+          "skill": "not-true",
+          "why": {
+            "en": "A desk is large rubbish. You phone, and you pay.",
+            "ms": "Meja ialah sampah besar. Perlu menelefon dan membayar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-006",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "chat",
+          "title": "グループ：新年会の準備",
+          "body": "中村（12:04）：店、予約できました。十九日の七時、八人です。\n\nアミル（12:06）：ありがとうございます！会費はいくらですか。\n\n中村（12:07）：五千円。でも飲まない人は三千五百円でどうかな。\n\nソフィ（12:09）：それ、助かります。\n\nアミル（12:10）：私も飲まないので賛成です。あと、豚肉がだめなんですが…\n\n中村（12:11）：もう店に話してあるよ。別のコースにしてくれるって。\n\nアミル（12:12）：さすが中村さん！"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-006-q1",
+          "prompt": "ソフィさんは、なぜ「助かります」と言いましたか。",
+          "options": [
+            "中村さんの代わりに店を予約したから",
+            "店を知っているから",
+            "仕事で七時に行けないから",
+            "お酒を飲まないから"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "She is glad of the lower price for people who do not drink, so she does not drink.",
+            "ms": "Dia gembira dengan harga lebih rendah untuk orang yang tidak minum, jadi dia tidak minum arak."
+          }
+        },
+        {
+          "id": "ja-p7-006-q2",
+          "prompt": "アミルさんは、なぜ「さすが」と言いましたか。",
+          "options": [
+            "中村さんが店の人だから",
+            "料理がおいしかったから",
+            "中村さんがお金を払うから",
+            "中村さんが先に気をつけてくれていたから"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "さすが praises someone for living up to expectations. Nakamura had already spoken to the restaurant.",
+            "ms": "さすが memuji seseorang yang memang boleh diharap. Nakamura sudah memberitahu restoran lebih awal."
+          }
+        },
+        {
+          "id": "ja-p7-006-q3",
+          "prompt": "三人は、何のために話していますか。",
+          "options": [
+            "会をやめるため",
+            "会の細かいことを決めるため",
+            "仕事の時間を決めるため",
+            "みんなで新しい店を開くため"
+          ],
+          "answer": 1,
+          "skill": "purpose",
+          "why": {
+            "en": "They settle the time, the price and the food for the party.",
+            "ms": "Mereka menetapkan masa, bayaran dan makanan untuk majlis itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-007",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "schedule",
+          "title": "市民センター　春の講座",
+          "body": "A　はじめての書道　火曜　10:00～11:30　全六回　六千円（筆は貸し出します）\n\nB　スマホ教室　水曜　13:00～14:00　全三回　無料（六十歳以上の方）\n\nC　男の料理　土曜　10:00～13:00　全四回　八千円（材料費込み）\n\nD　夜のヨガ　木曜　19:00～20:00　全八回　七千二百円\n\n申し込み：三月十日まで。人数が多い場合は、抽選で決めます。"
+        },
+        {
+          "kind": "email",
+          "head": [
+            "差出人：大野",
+            "宛先：市民センター",
+            "日付：三月八日"
+          ],
+          "body": "講座の申し込みについてお聞きします。\n\n平日は六時半まで働いています。体を動かすのは苦手なので、座ってできるものか、何か作るものがいいです。土曜日は空いています。\n\nそれから、もし抽選で外れた場合、お金は返してもらえますか。\n\n大野"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-007-q1",
+          "prompt": "大野さんに一番合う講座は、どれですか。",
+          "options": [
+            "C",
+            "B",
+            "D",
+            "A"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "He works until 6.30 on weekdays and does not like exercise. Only the Saturday cooking class fits.",
+            "ms": "Dia bekerja hingga 6.30 pada hari biasa dan tidak suka bersenam. Hanya kelas memasak hari Sabtu yang sesuai."
+          }
+        },
+        {
+          "id": "ja-p7-007-q2",
+          "prompt": "大野さんの申し込みは、締め切りに間に合いますか。",
+          "options": [
+            "いいえ、抽選が終わっている。",
+            "はい、締め切りはない。",
+            "はい、二日前なので間に合う。",
+            "いいえ、二日過ぎている。"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "He writes on 8 March and the deadline is the 10th.",
+            "ms": "Dia menulis pada 8 Mac dan tarikh akhir ialah 10 Mac."
+          }
+        },
+        {
+          "id": "ja-p7-007-q3",
+          "prompt": "材料のお金を別に払わなくていいのは、どの講座ですか。",
+          "options": [
+            "スマホ",
+            "料理",
+            "ヨガ",
+            "書道"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "材料費込み means the ingredients are included.",
+            "ms": "材料費込み bermaksud kos bahan sudah termasuk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-008",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "letter",
+          "title": "桜マンションの皆様へ",
+          "body": "三〇二号室の岡田と申します。来週から、部屋の床を新しくする工事をいたします。\n\n工事は、月曜日から金曜日までの、午前九時から午後五時までです。大きな音が出るのは、初めの二日だけだと聞いております。小さいお子様がいらっしゃるお宅には、ご迷惑をおかけして申し訳ありません。\n\nもし工事中に困ったことがありましたら、私の携帯にお電話ください。すぐに業者に伝えます。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-008-q1",
+          "prompt": "この手紙の目的は何ですか。",
+          "options": [
+            "工事について、前もって謝って知らせること",
+            "新しい部屋を紹介すること",
+            "工事を手伝ってほしいと頼むこと",
+            "工事の音がうるさいと苦情を言うこと"
+          ],
+          "answer": 0,
+          "skill": "purpose",
+          "why": {
+            "en": "Neighbours in Japan are told before noisy work starts, with an apology in advance.",
+            "ms": "Di Jepun jiran diberitahu sebelum kerja bising bermula, dengan permohonan maaf lebih awal."
+          }
+        },
+        {
+          "id": "ja-p7-008-q2",
+          "prompt": "大きな音が出るのは、いつですか。",
+          "options": [
+            "土曜日と日曜日",
+            "毎日",
+            "金曜日だけ",
+            "月曜日と火曜日"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "The first two days, and the work starts on Monday.",
+            "ms": "Dua hari pertama, dan kerja bermula pada hari Isnin."
+          }
+        },
+        {
+          "id": "ja-p7-008-q3",
+          "prompt": "「業者」とは、この手紙ではだれのことですか。",
+          "options": [
+            "上の階の人",
+            "マンションの管理人",
+            "工事をする会社の人",
+            "岡田さんの家族"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "業者 is the firm that does the job.",
+            "ms": "業者 ialah syarikat yang melakukan kerja itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-009",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "review",
+          "title": "旅館「山の音」　★★★★☆",
+          "body": "駅から遠いので迷いましたが、行ってよかったです。バスは一日に四本しかなく、最後のバスは午後三時。早めに着くように計画したほうがいいです。\n\n部屋は古いですが、掃除が行き届いていて、窓からの山がすばらしいです。食事は、派手ではないけれど、どれもその日に採れた野菜だとわかる味でした。\n\n星を一つ減らしたのは、Wi-Fiが弱いからです。でも、帰るころには、それも悪くないと思っていました。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-009-q1",
+          "prompt": "最後の文から、どんなことがわかりますか。",
+          "options": [
+            "ネットのない時間も楽しめた。",
+            "Wi-Fiが途中で直った。",
+            "早く帰りたかった。",
+            "星をもう一つ減らしたかった。"
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "By the end the writer rather enjoyed being out of reach.",
+            "ms": "Pada akhirnya penulis suka juga masa tanpa Internet."
+          }
+        },
+        {
+          "id": "ja-p7-009-q2",
+          "prompt": "「掃除が行き届いていて」とは、どういう意味ですか。",
+          "options": [
+            "掃除の人が遅れて来て",
+            "掃除の途中で",
+            "すみずみまできれいで",
+            "客が自分で掃除をしなければならなくて"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "行き届く is said of care that reaches every corner.",
+            "ms": "行き届く digunakan untuk jagaan yang teliti hingga ke setiap sudut."
+          }
+        },
+        {
+          "id": "ja-p7-009-q3",
+          "prompt": "筆者は、これから行く人に何を勧めていますか。",
+          "options": [
+            "三時以降に着くこと",
+            "野菜を持っていくこと",
+            "車で行くこと",
+            "時間に余裕をもって行くこと"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "There are only four buses a day and the last leaves at three, so plan to arrive early.",
+            "ms": "Hanya ada empat bas sehari dan yang terakhir pukul tiga, jadi rancang untuk tiba awal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-010",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "memo",
+          "head": [
+            "宛先：全社員",
+            "差出人：人事部長　藤井",
+            "件名：「お先に失礼します」について"
+          ],
+          "body": "最近、仕事が終わっても帰りにくい、という声を若い社員から聞きました。上司が残っているから、という理由です。\n\n来月から、私を含む管理職は、週に二日は六時に退社することにします。残っている人の様子を見て帰る時間を決める必要は、ありません。\n\nただし、早く帰ることが目的ではありません。終わらない仕事があるなら、一人で抱えず、量そのものについて相談してください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-010-q1",
+          "prompt": "このメモで、部長が一番伝えたいことは何ですか。",
+          "options": [
+            "若い社員はもっと働くべきだ。",
+            "周りに遠慮せず、仕事が終われば帰ってよい。",
+            "全員が毎日六時に帰らなければならない。",
+            "管理職の仕事を減らしてほしい。"
+          ],
+          "answer": 1,
+          "skill": "main-idea",
+          "why": {
+            "en": "Managers will leave at six twice a week, so nobody has to stay just because the boss is still there.",
+            "ms": "Pengurus akan balik pukul enam dua kali seminggu, supaya tiada sesiapa perlu menunggu kerana bos masih ada."
+          }
+        },
+        {
+          "id": "ja-p7-010-q2",
+          "prompt": "管理職が早く帰ることにしたのは、なぜですか。",
+          "options": [
+            "六時に会社が閉まるから",
+            "部下が帰りやすくなるから",
+            "会社の電気代が高くなったから",
+            "管理職の仕事がなくなったから"
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "Young staff find it hard to leave while the boss is there, so the bosses go first.",
+            "ms": "Pekerja muda sukar balik ketika bos masih ada, jadi bos balik dahulu."
+          }
+        },
+        {
+          "id": "ja-p7-010-q3",
+          "prompt": "「一人で抱えず」と、意味が一番近いものはどれですか。",
+          "options": [
+            "荷物を持たないで",
+            "一人で帰らないで",
+            "自分だけで何とかしようとせず",
+            "一人だけ休まないで"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "抱える is to hold in your arms, and here to carry a problem alone.",
+            "ms": "抱える bermaksud mendakap, dan di sini menanggung masalah seorang diri."
+          }
+        },
+        {
+          "id": "ja-p7-010-q4",
+          "prompt": "メモに書かれていないことはどれですか。",
+          "options": [
+            "残業代が増えること",
+            "部長も早く帰ること",
+            "仕事の量について相談できること",
+            "若い社員の意見がきっかけだったこと"
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "Overtime pay is never mentioned.",
+            "ms": "Bayaran kerja lebih masa tidak disebut langsung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-011",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "「便利」の値段",
+          "body": "二十四時間営業をやめるコンビニが増えている。人手が足りないというのが主な理由だが、実際にやめた店の店長に聞くと、別の答えが返ってきた。\n\n「深夜の売り上げは、一時間に三千円ほど。電気代と人件費のほうが高い。それでも続けていたのは、やめたら客に怒られると思っていたからです。」\n\nところが、苦情は二件だけだった。常連の一人は「そのうち、やめるだろうと思っていた」と笑ったという。\n\n私たちが当たり前だと思っている便利さは、だれも本気で必要としていないのに、だれも言い出せなかっただけなのかもしれない。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-011-q1",
+          "prompt": "店長が深夜の営業を続けていたのは、なぜですか。",
+          "options": [
+            "売り上げが多かったから",
+            "本社に命令されたから",
+            "自分が夜型だったから",
+            "客に文句を言われると思ったから"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "It lost money, but he was afraid customers would be angry.",
+            "ms": "Ia merugikan, tetapi dia takut pelanggan marah."
+          }
+        },
+        {
+          "id": "ja-p7-011-q2",
+          "prompt": "常連客の言葉から、何がわかりますか。",
+          "options": [
+            "客は店長が嫌いだった。",
+            "客は深夜の営業を続けてほしいと強く望んでいた。",
+            "客は別の店に行くつもりだ。",
+            "客は店の事情に気づいていた。"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "«I thought you would stop sooner or later»: he had seen it coming and did not mind.",
+            "ms": "«Saya memang jangka akan berhenti juga»: dia sudah nampak dan tidak kisah."
+          }
+        },
+        {
+          "id": "ja-p7-011-q3",
+          "prompt": "筆者の考えに一番近いものはどれですか。",
+          "options": [
+            "本当は必要のない便利さを、続けていることがある。",
+            "コンビニはすべて閉めるべきだ。",
+            "客の苦情は、いつも正しい。",
+            "深夜に働く人の給料を、もっと上げるべきだ。"
+          ],
+          "answer": 0,
+          "skill": "main-idea",
+          "why": {
+            "en": "The last paragraph: a convenience nobody truly needed, and nobody dared to say so.",
+            "ms": "Perenggan akhir: kemudahan yang sebenarnya tidak diperlukan, tetapi tiada sesiapa berani menyebutnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-012",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "差出人：株式会社ひかり 西村",
+            "宛先：エイビス・マレーシア チャン様",
+            "日付：十月四日",
+            "件名：工場見学の件"
+          ],
+          "body": "チャン様\n\nお世話になっております。先日ご相談いただいた工場見学ですが、下記の日程でしたらご案内できます。\n\n①十月二十日（火）午後\n\n②十月二十二日（木）午前\n\n③十月二十七日（火）終日\n\n第二工場もご覧になりたい場合は、一日必要です。なお、撮影は、第一工場の一部を除き、ご遠慮いただいております。"
+        },
+        {
+          "kind": "email",
+          "head": [
+            "差出人：エイビス・マレーシア チャン",
+            "宛先：株式会社ひかり 西村様",
+            "日付：十月五日"
+          ],
+          "body": "西村様\n\n早速のご返信、ありがとうございます。日本には十月十九日から二十八日まで滞在しております。せっかくの機会ですので、両方の工場を拝見できればと存じます。\n\n社内での報告に使いたいので、可能な場所だけでも写真を撮らせていただければ幸いです。通訳は当方で手配いたします。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-012-q1",
+          "prompt": "チャンさんは、どの日を選ぶと考えられますか。",
+          "options": [
+            "十月二十二日",
+            "十月二十日",
+            "十月二十七日",
+            "十月二十八日"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Seeing both factories takes a full day, and only the 27th offers one.",
+            "ms": "Melihat kedua-dua kilang mengambil masa sehari penuh, dan hanya 27 hari bulan yang sesuai."
+          }
+        },
+        {
+          "id": "ja-p7-012-q2",
+          "prompt": "チャンさんは、どこで写真を撮ることができますか。",
+          "options": [
+            "第二工場の全体",
+            "第一工場の一部",
+            "どこでも",
+            "どこでも撮れない"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "「第一工場の一部を除き、ご遠慮…」: photos are not allowed except in part of the first factory.",
+            "ms": "«Kecuali sebahagian kilang pertama»: gambar hanya dibenarkan di situ."
+          }
+        },
+        {
+          "id": "ja-p7-012-q3",
+          "prompt": "通訳は、だれが用意しますか。",
+          "options": [
+            "チャンさんの会社",
+            "西村さんの会社",
+            "第二工場の人",
+            "必要ない"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "当方 is the humble way to say «our side», here Chan's company.",
+            "ms": "当方 ialah cara merendah diri untuk «pihak kami», iaitu syarikat Chan."
+          }
+        },
+        {
+          "id": "ja-p7-012-q4",
+          "prompt": "「ご遠慮いただいております」は、この場合、どういう意味ですか。",
+          "options": [
+            "料金をいただいています",
+            "遠くから見てください",
+            "しないようにお願いしています",
+            "自由にしてください"
+          ],
+          "answer": 2,
+          "skill": "synonym",
+          "why": {
+            "en": "ご遠慮ください sounds soft, but it means please do not.",
+            "ms": "ご遠慮ください berbunyi lembut, tetapi maksudnya «jangan»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-013",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "謝り方の文化差",
+          "body": "日本で働き始めたころ、驚いたことがある。電車が一分遅れただけで、「ご迷惑をおかけしました」と放送が流れるのだ。だれが悪いわけでもないのに、と不思議だった。\n\nあるとき、同僚に理由を聞いてみた。すると、「あれは、自分が悪いと言っているんじゃないよ。困っている相手の気持ちを、まず受け止めているんだ」と言われた。\n\n国に帰って、客から電話で怒られたとき、試しに原因を説明する前に、「お困りでしたね」と言ってみた。相手の声が、少し低くなった。謝罪とは、責任の話だけではないらしい。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-013-q1",
+          "prompt": "「相手の声が、少し低くなった」のは、なぜですか。",
+          "options": [
+            "もっと怒ったから",
+            "電話が遠くなったから",
+            "原因の説明を聞いて、納得したから",
+            "気持ちをわかってもらえたと感じたから"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "The caller calmed down, because someone spoke to the feeling before the cause.",
+            "ms": "Pemanggil itu reda, kerana perasaannya difahami sebelum sebab diterangkan."
+          }
+        },
+        {
+          "id": "ja-p7-013-q2",
+          "prompt": "同僚によると、電車の放送は何をしていますか。",
+          "options": [
+            "遅れた原因を説明している",
+            "乗客の気持ちを受け止めている",
+            "お金を返すと約束している",
+            "自分たちの失敗だと認めている"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "「自分が悪いと言っているんじゃない」: it is not admitting fault but taking in how passengers feel.",
+            "ms": "Bukan mengaku salah, tetapi mengambil kira perasaan penumpang."
+          }
+        },
+        {
+          "id": "ja-p7-013-q3",
+          "prompt": "筆者は、何を伝えるためにこの文章を書きましたか。",
+          "options": [
+            "日本の電車はとても時間に正確であること",
+            "謝りすぎるのはよくないこと",
+            "謝罪には、相手の気持ちに応える働きもあること",
+            "客からの電話には早く出るべきこと"
+          ],
+          "answer": 2,
+          "skill": "purpose",
+          "why": {
+            "en": "The last line: an apology is not only about responsibility.",
+            "ms": "Ayat terakhir: permohonan maaf bukan hanya tentang tanggungjawab."
+          }
+        },
+        {
+          "id": "ja-p7-013-q4",
+          "prompt": "本文の内容と合っていないものはどれですか。",
+          "options": [
+            "筆者は日本で働いたことがある。",
+            "筆者は今も日本の鉄道会社で働いている。",
+            "初め、筆者は放送を不思議に思った。",
+            "筆者は同僚の話をあとで試してみた。"
+          ],
+          "answer": 1,
+          "skill": "not-true",
+          "why": {
+            "en": "The writer went home, and never worked for a railway.",
+            "ms": "Penulis sudah pulang ke negaranya, dan tidak pernah bekerja dengan syarikat kereta api."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-014",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "web",
+          "title": "よくあるご質問　オンライン家具店「木の葉」",
+          "body": "問：注文を取り消したいのですが。\n\n答：発送前であれば、マイページからお手続きいただけます。発送後は、返品として承ります。その場合、送料はお客様のご負担となります。\n\n問：組み立ててもらえますか。\n\n答：大型の商品に限り、三千円で承ります。ご注文の際にお選びください。後からの追加はできません。\n\n問：届いた商品に傷がありました。\n\n答：誠に申し訳ございません。七日以内に写真を添えてご連絡ください。送料は当店が負担し、新しい商品をお送りします。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-014-q1",
+          "prompt": "送料を払わなくていいのは、どの場合ですか。",
+          "options": [
+            "壊れた商品を取り替えるとき",
+            "小さい商品を返すとき",
+            "組み立てを頼んだとき",
+            "発送されたあとで気が変わったとき"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "The shop pays when the item arrives damaged. If you change your mind after it is sent, you pay.",
+            "ms": "Kedai membayar jika barang rosak. Jika berubah fikiran selepas dihantar, anda yang membayar."
+          }
+        },
+        {
+          "id": "ja-p7-014-q2",
+          "prompt": "小さい棚を注文した客が、組み立てを頼みました。店はどう答えるでしょうか。",
+          "options": [
+            "三千円でいたします。",
+            "無料でいたします。",
+            "届いた日にもう一度ご連絡ください。",
+            "申し訳ありませんが、できません。"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "Assembly is for large items only: 大型の商品に限り.",
+            "ms": "Pemasangan hanya untuk barang besar: 大型の商品に限り."
+          }
+        },
+        {
+          "id": "ja-p7-014-q3",
+          "prompt": "このページの内容と合っていないものはどれですか。",
+          "options": [
+            "組み立ては、商品が届いてからでも頼める。",
+            "発送前なら、自分で注文を取り消せる。",
+            "傷の連絡は一週間以内にする。",
+            "傷の連絡には写真が必要だ。"
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "You choose assembly when you order. It cannot be added later.",
+            "ms": "Pemasangan dipilih semasa membuat pesanan. Ia tidak boleh ditambah kemudian."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-015",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "差出人：高橋",
+            "宛先：チームの皆さん",
+            "件名：来週の会議の場所"
+          ],
+          "body": "皆さん\n\n来週火曜日の会議ですが、いつもの部屋が工事で使えません。代わりに、向かいのビルの五階を借りました。\n\n入口で名前を言うと、カードがもらえます。カードがないとエレベーターが動きませんので、忘れずに受け取ってください。混むかもしれないので、十分ぐらい早めに来ていただけると助かります。\n\n資料は紙では配りません。各自、パソコンを持ってきてください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-015-q1",
+          "prompt": "何についてのメールですか。",
+          "options": [
+            "新しいビルを買ったこと",
+            "会議がなくなったこと",
+            "会議の場所が変わったこと",
+            "会議の時間が短くなったこと"
+          ],
+          "answer": 2,
+          "skill": "main-idea",
+          "why": {
+            "en": "The usual room is being repaired, so they meet in the building across the road.",
+            "ms": "Bilik biasa sedang dibaiki, jadi mereka bermesyuarat di bangunan seberang."
+          }
+        },
+        {
+          "id": "ja-p7-015-q2",
+          "prompt": "カードは何のために必要ですか。",
+          "options": [
+            "資料を印刷するため",
+            "エレベーターに乗るため",
+            "昼ご飯を買うため",
+            "会議の部屋を予約するため"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "Without the card the lift does not move.",
+            "ms": "Tanpa kad, lif tidak bergerak."
+          }
+        },
+        {
+          "id": "ja-p7-015-q3",
+          "prompt": "高橋さんは、何のためにこのメールを書きましたか。",
+          "options": [
+            "会議の結果を報告すること",
+            "欠席の理由を聞くこと",
+            "工事の費用を相談すること",
+            "当日の行き方と持ち物を伝えること"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "He explains how to get in and what to bring.",
+            "ms": "Dia menerangkan cara masuk dan apa yang perlu dibawa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-016",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "名刺がなくなる日",
+          "body": "「名刺をください」と言われて、困ったことがある。紙の名刺を持つのをやめて、三年になるからだ。\n\n今は、画面を見せれば連絡先が伝わる。速くて、なくすこともない。それなのに、相手が少し寂しそうな顔をすることがある。\n\n考えてみれば、名刺交換は、情報を渡すためだけのものではなかった。両手で渡し、相手の名前を声に出して読み、机の上に並べる。その三十秒に、「あなたを大切に扱います」という合図が入っていたのだ。\n\n私はまた、紙の名刺を十枚だけ、かばんに入れている。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-016-q1",
+          "prompt": "筆者がこの文章を書いたのは、何のためですか。",
+          "options": [
+            "紙の節約を呼びかけるため",
+            "名刺交換の持つ意味を考えるため",
+            "新しいアプリを宣伝するため",
+            "名刺の作り方を教えるため"
+          ],
+          "answer": 1,
+          "skill": "purpose",
+          "why": {
+            "en": "The writer asks what was lost when paper cards went, and finds it was the thirty seconds of respect.",
+            "ms": "Penulis memikirkan apa yang hilang apabila kad kertas tiada, iaitu tiga puluh saat yang penuh hormat."
+          }
+        },
+        {
+          "id": "ja-p7-016-q2",
+          "prompt": "「合図」に一番近い意味のものはどれですか。",
+          "options": [
+            "しるし",
+            "相談",
+            "絵",
+            "約束の時間"
+          ],
+          "answer": 0,
+          "skill": "synonym",
+          "why": {
+            "en": "合図 is a signal, a sign that tells the other person something.",
+            "ms": "合図 ialah isyarat, tanda yang memberitahu sesuatu."
+          }
+        },
+        {
+          "id": "ja-p7-016-q3",
+          "prompt": "最後の文から、筆者のどんな気持ちがわかりますか。",
+          "options": [
+            "画面で伝えるのは失礼なので、やめたい。",
+            "かばんを新しくしたい。",
+            "便利さとは別の価値を、もう一度大切にしたい。",
+            "名刺をたくさん配りたい。"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "Only ten cards, next to the phone: the writer keeps the convenience and brings back the gesture.",
+            "ms": "Hanya sepuluh keping, di samping telefon: penulis mengekalkan kemudahan dan mengembalikan adab itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-017",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "防災訓練のお知らせ（みどり町マンション）",
+          "body": "日時：九月一日（日）午前十時～十一時半（雨天の場合は八日）\n\n集合：中庭\n\n内容：①階段での避難　②消火器の使い方　③非常食の試食\n\n持ち物：なし。動きやすい靴でお越しください。\n\n各部屋から一人以上のご参加をお願いします。来られない場合は、三十日までに管理室へご連絡ください。"
+        },
+        {
+          "kind": "chat",
+          "title": "家族のグループ",
+          "body": "父（土 19:20）：明日の訓練、雨の予報だね。\n\n母（土 19:22）：降ったら八日か。八日は私、母のところに行く日。\n\n父（土 19:23）：僕が行くよ。消火器、一度やってみたかったんだ。\n\n健（土 19:25）：僕は試食だけ参加したい。\n\n母（土 19:26）：健、階段からだよ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-017-q1",
+          "prompt": "明日雨が降った場合、だれが訓練に行きますか。",
+          "options": [
+            "母と健",
+            "母だけ",
+            "だれも行かない",
+            "父と健"
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Rain moves it to the 8th. Mother is away that day, so Father goes, and Ken wants the tasting.",
+            "ms": "Hujan memindahkan latihan ke 8 hari bulan. Ibu tiada pada hari itu, jadi bapa pergi, dan Ken mahu merasa makanan."
+          }
+        },
+        {
+          "id": "ja-p7-017-q2",
+          "prompt": "母の「階段からだよ」は、どういう意味ですか。",
+          "options": [
+            "階段で食べなさい",
+            "階段を掃除しなさい",
+            "初めの避難から参加しなさい",
+            "階段で待っています"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The drill starts with leaving by the stairs, and the tasting comes last. He cannot skip to the end.",
+            "ms": "Latihan bermula dengan turun tangga, dan makanan dirasa pada akhirnya. Dia tidak boleh terus ke bahagian akhir."
+          }
+        },
+        {
+          "id": "ja-p7-017-q3",
+          "prompt": "お知らせの内容と合っていないものはどれですか。",
+          "options": [
+            "非常食を持っていかなければならない。",
+            "それぞれの部屋から一人は参加してほしい。",
+            "集まる場所は中庭だ。",
+            "歩きやすい靴で行ったほうがいい。"
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "持ち物：なし. You bring nothing; the food is there to taste.",
+            "ms": "持ち物：なし. Tidak perlu membawa apa-apa; makanan disediakan untuk dirasa."
+          }
+        },
+        {
+          "id": "ja-p7-017-q4",
+          "prompt": "何についてのお知らせですか。",
+          "options": [
+            "マンションの食事会",
+            "階段の工事",
+            "新しい中庭の完成",
+            "災害に備える練習"
+          ],
+          "answer": 3,
+          "skill": "main-idea",
+          "why": {
+            "en": "Leaving by the stairs, using an extinguisher and trying emergency food are all practice for a disaster.",
+            "ms": "Turun tangga, menggunakan alat pemadam api dan merasa makanan kecemasan ialah latihan untuk bencana."
+          }
+        }
+      ]
+    }
+  ]
+}
