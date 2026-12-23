@@ -1085,6 +1085,472 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p7-016",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "form",
+          "title": "Borang pendaftaran: Lari Santai Taman Tasik",
+          "body": "Nama: Hiroko Abe\n\nUmur: 34 tahun\n\nKategori: 5 kilometer (RM40)\n\nSaiz baju: M\n\nPernah sertai larian kami? Ya, dua kali\n\nMasalah kesihatan: Tiada\n\nNombor kecemasan: 013-555 0162 (suami)\n\nKegunaan pejabat: Bayaran diterima pada 3 Jun. Ambil baju pada 20 Jun, 10 pagi hingga 5 petang."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-016-q1",
+          "prompt": "Nombor telefon siapakah yang ditulis dalam borang ini?",
+          "options": [
+            "Nombor pejabat penganjur",
+            "Nombor doktor Hiroko",
+            "Nombor Hiroko sendiri",
+            "Nombor suami Hiroko"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "The number is for emergencies, with «suami» (husband) next to it.",
+            "ja": "緊急連絡先として、夫（suami）の番号が書かれています。"
+          }
+        },
+        {
+          "id": "ms-p7-016-q2",
+          "prompt": "Yang manakah TIDAK benar tentang Hiroko?",
+          "options": [
+            "Ini kali pertama dia menyertai larian itu.",
+            "Dia tidak mempunyai masalah kesihatan.",
+            "Dia sudah membayar yuran.",
+            "Dia akan berlari sejauh lima kilometer."
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "She has taken part twice before: «Ya, dua kali».",
+            "ja": "「はい、二回」とあるので、初めてではありません。"
+          }
+        },
+        {
+          "id": "ms-p7-016-q3",
+          "prompt": "Apakah yang perlu dibuat oleh Hiroko pada 20 Jun?",
+          "options": [
+            "Membayar RM40",
+            "Berlari di taman",
+            "Mengambil bajunya",
+            "Menghantar borang"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "The office note gives a time to collect the shirt. The payment is already in.",
+            "ja": "事務局の欄に、その日にシャツを受け取るようにとあります。支払いは済んでいます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-017",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "chat",
+          "title": "Kumpulan: Tingkat 4",
+          "body": "Amir (8.15): Siapa nampak payung saya? Warna hijau, pemegang kayu.\n\nJoanne (8.17): Ada satu dekat mesin fotokopi. Tapi hijau ke biru, ya?\n\nAmir (8.18): Kalau pemegangnya kayu, itulah dia.\n\nJoanne (8.21): Kayu. Tapi basah lagi. Awak guna pagi ini?\n\nAmir (8.22): Tak. Semalam pun tak hujan. Eh, siapa yang pinjam ni?\n\nEncik Tan (8.30): Maaf, Amir! Saya guna sekejap tadi, nak ambil barang di kereta. Nanti saya belanja kopi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-017-q1",
+          "prompt": "Di manakah payung itu dijumpai?",
+          "options": [
+            "Di tingkat bawah",
+            "Berhampiran mesin fotokopi",
+            "Di rumah Amir",
+            "Di dalam kereta Encik Tan"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "«Ada satu dekat mesin fotokopi.» «Dekat» here is «at, near».",
+            "ja": "コピー機のそばにありました。この dekat は「～のところに」です。"
+          }
+        },
+        {
+          "id": "ms-p7-017-q2",
+          "prompt": "Bagaimanakah Amir tahu bahawa ada orang menggunakan payungnya?",
+          "options": [
+            "Warnanya sudah berubah.",
+            "Joanne ternampak orang itu.",
+            "Payung itu masih basah.",
+            "Pemegangnya sudah patah."
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "He has not used it today, but it is still wet.",
+            "ja": "今日は使っていないのに、ぬれていたからです。"
+          }
+        },
+        {
+          "id": "ms-p7-017-q3",
+          "prompt": "“Nanti saya belanja kopi” bermaksud…",
+          "options": [
+            "Encik Tan akan membayar kopi untuk Amir",
+            "Amir perlu membayar kopi",
+            "Encik Tan akan pergi membeli-belah",
+            "Kopi di pejabat sudah habis"
+          ],
+          "answer": 0,
+          "skill": "synonym",
+          "why": {
+            "en": "In speech, «belanja» someone is to treat them.",
+            "ja": "話し言葉で belanja（人）は「おごる」です。おわびにコーヒーをごちそうします。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-018",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "invoice",
+          "title": "Resit: Dobi Bersih Selalu, SS15",
+          "body": "Tarikh hantar: 4 Oktober\n\nKemeja, 5 helai x RM4: RM20\n\nSeluar, 2 helai x RM6: RM12\n\nSelimut, 1 helai: RM18\n\nJumlah: RM50. Sudah dibayar: RM20. Baki: RM30.\n\nSiap pada 7 Oktober selepas pukul 4 petang. Sila bawa resit ini. Barang yang tidak diambil dalam masa 30 hari bukan tanggungjawab kami."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-018-q1",
+          "prompt": "Berapakah yang perlu dibayar semasa mengambil barang?",
+          "options": [
+            "RM50",
+            "RM30",
+            "RM20",
+            "RM18"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "«Baki» is what is left to pay: RM50 minus RM20.",
+            "ja": "baki は「残りの額」です。50 から払った 20 を引きます。"
+          }
+        },
+        {
+          "id": "ms-p7-018-q2",
+          "prompt": "Resit ini adalah untuk perkhidmatan apa?",
+          "options": [
+            "Menjual selimut",
+            "Menjahit baju",
+            "Menghantar barang ke rumah",
+            "Mencuci pakaian"
+          ],
+          "answer": 3,
+          "skill": "main-idea",
+          "why": {
+            "en": "«Dobi» is a laundry.",
+            "ja": "dobi は「クリーニング店・洗濯屋」です。"
+          }
+        },
+        {
+          "id": "ms-p7-018-q3",
+          "prompt": "Yang manakah TIDAK benar?",
+          "options": [
+            "Pelanggan menghantar dua helai seluar.",
+            "Resit perlu dibawa bersama-sama.",
+            "Barang boleh diambil pada pagi 7 Oktober.",
+            "Kedai memberi masa 30 hari untuk mengambil barang."
+          ],
+          "answer": 2,
+          "skill": "not-true",
+          "why": {
+            "en": "They will be ready only after 4 p.m. on that day.",
+            "ja": "その日の午後四時より後でないとできていません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-019",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "Daripada: Kavitha",
+            "Kepada: Encik Uchida",
+            "Perkara: Lawatan ke Pulau Pinang"
+          ],
+          "body": "Encik Uchida,\n\nSaya lampirkan jadual kereta api ke Butterworth untuk hari Khamis. Mesyuarat pertama encik bermula pukul 2.30 petang di Bayan Lepas. Dari stesen Butterworth, encik perlu kira-kira satu jam setengah untuk sampai ke sana dengan feri dan teksi.\n\nSaya cadangkan encik elakkan tren yang berhenti di banyak stesen, sebab encik perlukan meja untuk bekerja. Sila beritahu saya pilihan encik sebelum petang ini, sebab tiket cepat habis.\n\nKavitha"
+        },
+        {
+          "kind": "schedule",
+          "title": "Kereta api KL Sentral ke Butterworth (Khamis)",
+          "body": "Tren A: bertolak 6.10 pagi, tiba 11.20 pagi. Berhenti di 18 stesen. Tiada meja.\n\nTren B: bertolak 7.45 pagi, tiba 12.05 tengah hari. Berhenti di 8 stesen. Meja di setiap tempat duduk.\n\nTren C: bertolak 9.30 pagi, tiba 1.50 petang. Berhenti di 8 stesen. Meja di setiap tempat duduk.\n\nTren D: bertolak 11.00 pagi, tiba 4.15 petang. Berhenti di 18 stesen. Tiada meja."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-019-q1",
+          "prompt": "Tren manakah yang paling sesuai untuk Encik Uchida?",
+          "options": [
+            "Tren C",
+            "Tren A",
+            "Tren D",
+            "Tren B"
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "He must reach Butterworth by about 1 p.m. and needs a table. Train C arrives at 1.50, which is too late.",
+            "ja": "午後一時ごろまでに着き、机が必要です。C は一時五十分着で間に合いません。"
+          }
+        },
+        {
+          "id": "ms-p7-019-q2",
+          "prompt": "Jika Encik Uchida menaiki Tren C, pukul berapakah dia akan sampai di Bayan Lepas?",
+          "options": [
+            "Kira-kira pukul 2.30 petang",
+            "Kira-kira pukul 3.20 petang",
+            "Kira-kira pukul 5.45 petang",
+            "Kira-kira pukul 1.35 petang"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "1.50 plus an hour and a half is 3.20, after the meeting has begun.",
+            "ja": "一時五十分に一時間半を足すと三時二十分で、会議に遅れます。"
+          }
+        },
+        {
+          "id": "ms-p7-019-q3",
+          "prompt": "Mengapakah Encik Uchida perlu memilih dengan segera?",
+          "options": [
+            "Tiket mungkin habis.",
+            "Mesyuarat itu dipercepat.",
+            "Kavitha akan bercuti.",
+            "Harga akan naik esok."
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "«Sebab tiket cepat habis»: tickets sell out fast.",
+            "ja": "切符がすぐ売り切れるからです。"
+          }
+        },
+        {
+          "id": "ms-p7-019-q4",
+          "prompt": "Perkataan “elakkan” dalam e-mel ini paling hampir maksudnya dengan…",
+          "options": [
+            "jangan pilih",
+            "tempah awal",
+            "cuba dahulu",
+            "tukar"
+          ],
+          "answer": 0,
+          "skill": "synonym",
+          "why": {
+            "en": "«Elakkan» is to avoid.",
+            "ja": "elakkan は「避ける」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-020",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "ad",
+          "title": "Penghantar makanan diperlukan: Dapur Mak Teh, Ampang",
+          "body": "Kami mencari dua orang penghantar untuk waktu makan tengah hari, pukul 11 pagi hingga 3 petang, Isnin hingga Jumaat.\n\nAnda perlu ada lesen motosikal yang sah. Motosikal dan petrol kami sediakan. Pengalaman tidak penting, asalkan anda menepati masa dan mesra dengan pelanggan.\n\nGaji RM45 sehari, termasuk makan tengah hari. Pelajar kolej dialu-alukan.\n\nDatang sendiri ke kedai selepas pukul 3 petang. Tidak perlu telefon."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-020-q1",
+          "prompt": "Apakah yang mesti ada pada pemohon?",
+          "options": [
+            "Motosikal sendiri",
+            "Lesen motosikal",
+            "Pengalaman kerja",
+            "Sijil kolej"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "The restaurant provides the motorbike and the petrol, and experience does not matter.",
+            "ja": "バイクとガソリンは店が用意し、経験も問いません。必要なのは免許です。"
+          }
+        },
+        {
+          "id": "ms-p7-020-q2",
+          "prompt": "Mengapakah pemohon diminta datang selepas pukul tiga?",
+          "options": [
+            "Kolej tamat pada pukul tiga.",
+            "Kedai hanya dibuka pada waktu petang.",
+            "Kedai sibuk sebelum waktu itu.",
+            "Pemiliknya bangun lewat."
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "Lunch deliveries run from 11 to 3, so the staff are free after that.",
+            "ja": "十一時から三時までは昼の配達で忙しいからです。"
+          }
+        },
+        {
+          "id": "ms-p7-020-q3",
+          "prompt": "“Dialu-alukan” dalam iklan ini bermaksud…",
+          "options": [
+            "akan dibayar lebih tinggi",
+            "tidak dibenarkan memohon",
+            "mesti memohon lebih awal",
+            "boleh memohon dengan senang hati"
+          ],
+          "answer": 3,
+          "skill": "synonym",
+          "why": {
+            "en": "«Dialu-alukan» is «welcome».",
+            "ja": "dialu-alukan は「歓迎します」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-021",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "web",
+          "title": "Soalan lazim: Pasar Seni Hujung Minggu",
+          "body": "Bolehkah saya menyewa gerai untuk sehari sahaja?\n\nBoleh. Sewa sehari ialah RM80, dan dua hari RM140. Meja disediakan, tetapi sila bawa kerusi dan lampu sendiri.\n\nApakah yang boleh dijual?\n\nHanya barang yang dibuat sendiri. Kami akan meminta gambar proses pembuatannya semasa anda mendaftar.\n\nBagaimana jika hujan?\n\nPasar ini di dalam bangunan, jadi ia tetap berjalan.\n\nBilakah saya perlu membayar?\n\nDalam masa tiga hari selepas permohonan diluluskan. Jika tidak, tempat itu akan diberikan kepada orang lain."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-021-q1",
+          "prompt": "Siapakah yang boleh menyewa gerai di pasar ini?",
+          "options": [
+            "Peniaga yang membeli baju secara borong",
+            "Pelajar yang mahu menjual buku terpakai",
+            "Seorang ibu yang menjahit beg kain sendiri",
+            "Kedai yang menjual telefon import"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "Only things you make yourself may be sold.",
+            "ja": "売れるのは自分で作った物だけです。"
+          }
+        },
+        {
+          "id": "ms-p7-021-q2",
+          "prompt": "Mengapakah penganjur meminta gambar?",
+          "options": [
+            "Untuk memilih gerai yang paling cantik",
+            "Untuk memastikan barang itu buatan sendiri",
+            "Untuk diletakkan di laman web",
+            "Untuk dijual di pasar"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "They want to see how the goods were made.",
+            "ja": "作っている様子の写真で、手作りかどうかを確かめます。"
+          }
+        },
+        {
+          "id": "ms-p7-021-q3",
+          "prompt": "Apakah tujuan halaman ini?",
+          "options": [
+            "Meminta maaf kerana hujan",
+            "Mengiklankan barang seni terbaharu",
+            "Mencari pekerja sambilan",
+            "Menjawab soalan orang yang mahu berniaga"
+          ],
+          "answer": 3,
+          "skill": "purpose",
+          "why": {
+            "en": "«Soalan lazim» is frequently asked questions, here for people who want a stall.",
+            "ja": "soalan lazim は「よくある質問」です。出店したい人に向けて答えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p7-022",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "Kedai runcit terakhir di Jalan Besar",
+          "body": "Selama lima puluh dua tahun, Kedai Runcit Ah Hock dibuka sebelum matahari terbit. Bulan depan, pintunya akan ditutup buat kali terakhir. “Bukan sebab tak ada pelanggan,” kata pemiliknya, Encik Tan Ah Hock, 78 tahun. “Sebab lutut saya.”\n\nTiga orang anaknya bekerja di luar negara. Dia tidak pernah meminta mereka pulang untuk mengambil alih kedai itu. “Saya buka kedai ini supaya mereka boleh pergi,” katanya.\n\nDi belakang kaunter masih tergantung buku hutang berkulit merah. Halaman terakhirnya penuh, tetapi Encik Tan tidak bercadang untuk mengutipnya."
+        },
+        {
+          "kind": "letter",
+          "head": [
+            "Kepada pengarang,"
+          ],
+          "body": "Saya membaca artikel tentang Kedai Runcit Ah Hock dengan mata yang basah. Pada tahun 1987, bapa saya kehilangan kerja. Selama enam bulan, Encik Tan memberi kami beras dan susu, dan hanya menulis sesuatu di dalam buku merahnya.\n\nBapa saya sudah tiada, tetapi saya masih ingat jumlahnya. Minggu lepas saya pergi ke kedai itu untuk membayarnya. Encik Tan menggeleng dan berkata halaman itu sudah hilang. Saya nampak buku itu di belakangnya.\n\nNoraini, Kajang"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p7-022-q1",
+          "prompt": "Mengapakah Encik Tan tidak meminta anak-anaknya pulang?",
+          "options": [
+            "Dia mahu mereka bebas memilih hidup sendiri.",
+            "Dia bergaduh dengan mereka.",
+            "Mereka tidak pandai berniaga.",
+            "Kedai itu tidak pernah menguntungkan."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "«Saya buka kedai ini supaya mereka boleh pergi»: the shop was there to give them that freedom.",
+            "ja": "「子どもたちが出て行けるように店を開いた」と言っています。"
+          }
+        },
+        {
+          "id": "ms-p7-022-q2",
+          "prompt": "Apakah yang tertulis di dalam buku merah tentang keluarga Noraini?",
+          "options": [
+            "Barang yang mereka jual kepada kedai",
+            "Hutang untuk beras dan susu",
+            "Gaji bapanya pada tahun 1987",
+            "Alamat rumah mereka di Kajang"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The article calls it a «buku hutang», a book of debts, and the letter says what they were given.",
+            "ja": "記事では「つけの帳面」とあり、手紙から米とミルクの分だとわかります。"
+          }
+        },
+        {
+          "id": "ms-p7-022-q3",
+          "prompt": "Mengapakah Encik Tan berkata halaman itu sudah hilang?",
+          "options": [
+            "Dia tidak mahu menerima bayaran.",
+            "Dia tidak mengenali Noraini.",
+            "Dia benar-benar kehilangan buku itu.",
+            "Dia mahu wang yang lebih banyak."
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The book was behind him, and the article says he does not plan to collect the debts. It was a kind lie.",
+            "ja": "帳面は後ろにありました。記事にも「取り立てるつもりはない」とあるので、優しいうそです。"
+          }
+        }
+      ]
     }
   ]
 }

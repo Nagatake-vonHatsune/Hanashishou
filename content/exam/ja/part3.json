@@ -719,6 +719,686 @@
           }
         }
       ]
+    },
+    {
+      "id": "ja-p3-009",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a flower shop",
+        "ms": "Di kedai bunga"
+      },
+      "script": [
+        {
+          "who": "客",
+          "text": "すみません、母の誕生日に花を贈りたいんですが。"
+        },
+        {
+          "who": "店員",
+          "text": "おめでとうございます。お母様は、どんな色がお好きですか。"
+        },
+        {
+          "who": "客",
+          "text": "黄色です。でも、大きいのは困るんです。電車で持って帰るので。"
+        },
+        {
+          "who": "店員",
+          "text": "では、この小さい花束はいかがですか。二千円です。"
+        },
+        {
+          "who": "客",
+          "text": "かわいいですね。それにします。カードも付けられますか。"
+        },
+        {
+          "who": "店員",
+          "text": "はい、無料です。こちらにお書きください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-009-q1",
+          "prompt": "客は、なぜ小さい花束を選びましたか。",
+          "options": [
+            "母が小さい花を好きだから",
+            "黄色い花が少ないから",
+            "お金が足りないから",
+            "電車で運ぶから"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "She is taking it home by train.",
+            "ms": "Dia akan membawanya pulang dengan kereta api."
+          }
+        },
+        {
+          "id": "ja-p3-009-q2",
+          "prompt": "カードは、いくらですか。",
+          "options": [
+            "花束と同じ値段",
+            "千円",
+            "お金はかからない。",
+            "二千円"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "無料 is free of charge.",
+            "ms": "無料 bermaksud percuma."
+          }
+        },
+        {
+          "id": "ja-p3-009-q3",
+          "prompt": "客は、このあと何をしますか。",
+          "options": [
+            "カードに言葉を書く",
+            "母に電話をする",
+            "別の色の花を選ぶ",
+            "電車の切符を買う"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "こちらにお書きください: she will write the card.",
+            "ms": "こちらにお書きください: dia akan menulis kad itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-010",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "Two students after class",
+        "ms": "Dua orang pelajar selepas kelas"
+      },
+      "script": [
+        {
+          "who": "ミン",
+          "text": "ユキさん、このノート、さっきの授業のですか。"
+        },
+        {
+          "who": "ユキ",
+          "text": "ええ。ミンさん、今日、休みましたね。"
+        },
+        {
+          "who": "ミン",
+          "text": "寝坊してしまって。ちょっと見せてもらえませんか。"
+        },
+        {
+          "who": "ユキ",
+          "text": "いいですよ。でも、字がきたないから、読めるかな。"
+        },
+        {
+          "who": "ミン",
+          "text": "大丈夫です。写真を撮ってもいいですか。"
+        },
+        {
+          "who": "ユキ",
+          "text": "どうぞ。来週テストだから、三ページ目は特に大事ですよ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-010-q1",
+          "prompt": "ミンさんは、どうして授業に出ませんでしたか。",
+          "options": [
+            "テストの勉強をしていたから",
+            "朝、起きられなかったから",
+            "教室がわからなかったから",
+            "体の具合が悪かったから"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "寝坊する is to oversleep.",
+            "ms": "寝坊する bermaksud terlewat bangun."
+          }
+        },
+        {
+          "id": "ja-p3-010-q2",
+          "prompt": "ミンさんは、これから何をしますか。",
+          "options": [
+            "ノートを家に持って帰る",
+            "ノートの写真を撮る",
+            "きれいな字で書き直す",
+            "先生に会いに行く"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "写真を撮ってもいいですか, and Yuki says どうぞ.",
+            "ms": "Dia meminta izin mengambil gambar, dan Yuki menjawab どうぞ."
+          }
+        },
+        {
+          "id": "ja-p3-010-q3",
+          "prompt": "ユキさんは、何が大事だと言っていますか。",
+          "options": [
+            "ノートの三ページ目",
+            "字をきれいに書くこと",
+            "来週、早く来ること",
+            "今日の宿題"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "三ページ目は特に大事ですよ, because of the test.",
+            "ms": "三ページ目は特に大事ですよ, kerana akan ada ujian."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-011",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "A couple before dinner",
+        "ms": "Pasangan sebelum makan malam"
+      },
+      "script": [
+        {
+          "who": "妻",
+          "text": "ねえ、しょうゆがもうないよ。"
+        },
+        {
+          "who": "夫",
+          "text": "え、昨日買わなかった？"
+        },
+        {
+          "who": "妻",
+          "text": "昨日買ったのは、お酢。似てるから間違えちゃった。"
+        },
+        {
+          "who": "夫",
+          "text": "じゃあ、買ってくるよ。ほかに要る物、ある？"
+        },
+        {
+          "who": "妻",
+          "text": "牛乳もお願い。あ、外、寒いから、上着を着ていってね。"
+        },
+        {
+          "who": "夫",
+          "text": "わかった。十分で戻る。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-011-q1",
+          "prompt": "妻は、昨日何を間違えましたか。",
+          "options": [
+            "店の場所を忘れた。",
+            "お金を払わなかった。",
+            "違う物を買った。",
+            "牛乳を二本買った。"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "She meant to buy soy sauce but bought vinegar.",
+            "ms": "Dia mahu membeli kicap tetapi terbeli cuka."
+          }
+        },
+        {
+          "id": "ja-p3-011-q2",
+          "prompt": "夫は、何を買いに行きますか。",
+          "options": [
+            "牛乳だけ",
+            "しょうゆとお酢",
+            "お酢と牛乳",
+            "しょうゆと牛乳"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "Soy sauce, and milk too.",
+            "ms": "Kicap, dan susu juga."
+          }
+        },
+        {
+          "id": "ja-p3-011-q3",
+          "prompt": "妻は夫に、どうするように言いましたか。",
+          "options": [
+            "急いで帰るように",
+            "傘を持っていくように",
+            "安い物を選ぶように",
+            "上着を着るように"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "外、寒いから、上着を着ていってね.",
+            "ms": "Di luar sejuk, jadi dia menyuruh suaminya memakai jaket."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-012",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "At a hairdresser's",
+        "ms": "Di kedai gunting rambut"
+      },
+      "script": [
+        {
+          "who": "美容師",
+          "text": "今日は、どのくらい切りましょうか。"
+        },
+        {
+          "who": "客",
+          "text": "来月、友人の結婚式があるので、長さはあまり変えたくないんです。"
+        },
+        {
+          "who": "美容師",
+          "text": "では、毛先だけ整えて、軽くしましょうか。"
+        },
+        {
+          "who": "客",
+          "text": "それでお願いします。あと、最近、朝まとまりにくくて。"
+        },
+        {
+          "who": "美容師",
+          "text": "乾かし方を少し変えると違いますよ。後でお見せしますね。"
+        },
+        {
+          "who": "客",
+          "text": "本当ですか。助かります。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-012-q1",
+          "prompt": "客は、なぜ髪を短くしたくないのですか。",
+          "options": [
+            "美容師に止められたから",
+            "短い髪は手入れが大変だから",
+            "結婚式に出るから",
+            "前に失敗したことがあるから"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "A friend's wedding is next month, so she wants to keep the length.",
+            "ms": "Majlis kahwin kawannya bulan depan, jadi dia mahu mengekalkan panjang rambutnya."
+          }
+        },
+        {
+          "id": "ja-p3-012-q2",
+          "prompt": "客は、何に困っていますか。",
+          "options": [
+            "髪が早く伸びすぎること",
+            "朝、髪がきれいにならないこと",
+            "乾かす時間がないこと",
+            "結婚式の服が決まらないこと"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "朝まとまりにくい: her hair won't behave in the mornings.",
+            "ms": "朝まとまりにくい: rambutnya susah diurus pada waktu pagi."
+          }
+        },
+        {
+          "id": "ja-p3-012-q3",
+          "prompt": "美容師は、最後に何をしますか。",
+          "options": [
+            "髪の乾かし方を教える",
+            "髪の色を変える",
+            "結婚式の写真を見せる",
+            "次の予約を取る"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "後でお見せしますね: she will show how to dry it.",
+            "ms": "後でお見せしますね: dia akan menunjukkan cara mengeringkan rambut."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-013",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "Two colleagues and a mix-up",
+        "ms": "Dua rakan sekerja dan salah faham"
+      },
+      "script": [
+        {
+          "who": "石川",
+          "text": "ダニエルさん、昨日の会議、どうして来なかったんですか。"
+        },
+        {
+          "who": "ダニエル",
+          "text": "えっ、会議は八日じゃないんですか。今日はまだ五日ですよね。"
+        },
+        {
+          "who": "石川",
+          "text": "いえ、「よっか」です。電話でそう言ったつもりなんですが。"
+        },
+        {
+          "who": "ダニエル",
+          "text": "ああ！「ようか」に聞こえました。この二つ、いつも間違えるんです。"
+        },
+        {
+          "who": "石川",
+          "text": "わたしの言い方も悪かったのかも。今度から、曜日も付けますね。"
+        },
+        {
+          "who": "ダニエル",
+          "text": "お願いします。あの、会議のメモ、見せていただけますか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-013-q1",
+          "prompt": "ダニエルさんは、なぜ会議に来ませんでしたか。",
+          "options": [
+            "メールを読まなかったから",
+            "日にちを間違えたから",
+            "会議室を間違えたから",
+            "別の会議があったから"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "He mixed up よっか (the 4th) and ようか (the 8th).",
+            "ms": "Dia terkeliru antara よっか (4 hari bulan) dengan ようか (8 hari bulan)."
+          }
+        },
+        {
+          "id": "ja-p3-013-q2",
+          "prompt": "石川さんは、これからどうすると言っていますか。",
+          "options": [
+            "電話をやめてメールだけにする",
+            "会議の前に迎えに行く",
+            "会議を一日遅くする",
+            "日にちと曜日を一緒に言う"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "曜日も付けますね: she will add the day of the week.",
+            "ms": "曜日も付けますね: dia akan menyebut nama hari sekali."
+          }
+        },
+        {
+          "id": "ja-p3-013-q3",
+          "prompt": "ダニエルさんは、このあと何をしますか。",
+          "options": [
+            "会議の記録を読む",
+            "石川さんに電話する",
+            "課長に謝りに行く",
+            "カレンダーを買う"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "He asks to see the notes.",
+            "ms": "Dia meminta untuk melihat catatan mesyuarat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-014",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "At an estate agent's",
+        "ms": "Di pejabat ejen rumah"
+      },
+      "script": [
+        {
+          "who": "店員",
+          "text": "ご希望は、家賃八万円以内、駅から十分以内ですね。"
+        },
+        {
+          "who": "客",
+          "text": "はい。それと、ピアノを弾くので、音を出してもいい部屋がいいんですが。"
+        },
+        {
+          "who": "店員",
+          "text": "うーん、その条件だと、駅から二十分ならありますね。"
+        },
+        {
+          "who": "客",
+          "text": "二十分ですか…。自転車は置けますか。"
+        },
+        {
+          "who": "店員",
+          "text": "ええ、無料で置けます。自転車なら駅まで七分ですよ。"
+        },
+        {
+          "who": "客",
+          "text": "それなら悪くないですね。見せてもらえますか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-014-q1",
+          "prompt": "客にとって、一番譲れない条件は何ですか。",
+          "options": [
+            "部屋が広いこと",
+            "自転車が無料で借りられること",
+            "楽器が弾けること",
+            "駅に近いこと"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "She gives up on the ten-minute walk but not on the piano.",
+            "ms": "Dia sanggup melepaskan syarat dekat dengan stesen, tetapi bukan pianonya."
+          }
+        },
+        {
+          "id": "ja-p3-014-q2",
+          "prompt": "店員が紹介した部屋は、どんな部屋ですか。",
+          "options": [
+            "音を出してはいけない部屋",
+            "駅から歩いて七分の部屋",
+            "自転車が置けない部屋",
+            "駅から歩いて二十分の部屋"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Twenty minutes on foot, or seven by bicycle.",
+            "ms": "Dua puluh minit berjalan kaki, atau tujuh minit berbasikal."
+          }
+        },
+        {
+          "id": "ja-p3-014-q3",
+          "prompt": "二人は、このあとおそらく何をしますか。",
+          "options": [
+            "部屋を見に行く",
+            "ピアノを運ぶ",
+            "別の店を探す",
+            "自転車を買いに行く"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "見せてもらえますか asks to view the flat.",
+            "ms": "見せてもらえますか bermaksud dia mahu melihat bilik itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-015",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "A mother and her adult son on the phone",
+        "ms": "Ibu dan anak lelakinya di telefon"
+      },
+      "script": [
+        {
+          "who": "母",
+          "text": "正月は帰ってくるの？"
+        },
+        {
+          "who": "息子",
+          "text": "うーん、仕事がどうなるか、まだ読めないんだよね。"
+        },
+        {
+          "who": "母",
+          "text": "お父さん、何も言わないけど、もう布団を干してたよ。"
+        },
+        {
+          "who": "息子",
+          "text": "十二月に入ったばかりなのに？"
+        },
+        {
+          "who": "母",
+          "text": "「天気がいいから」って。お客さん用のじゃなくて、あなたのをね。"
+        },
+        {
+          "who": "息子",
+          "text": "…わかった。三十日の切符、今晩取るよ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-015-q1",
+          "prompt": "「まだ読めない」は、ここではどういう意味ですか。",
+          "options": [
+            "漢字が難しい。",
+            "予定がまだわからない。",
+            "仕事が見つからない。",
+            "手紙を開けていない。"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "読む can mean to predict. He can't tell how work will go.",
+            "ms": "読む juga bermaksud meramal. Dia belum tahu keadaan kerjanya nanti."
+          }
+        },
+        {
+          "id": "ja-p3-015-q2",
+          "prompt": "母の話から、父についてどんなことがわかりますか。",
+          "options": [
+            "息子に怒っている。",
+            "天気を心配している。",
+            "息子が帰るのを楽しみにしている。",
+            "客が来るので忙しい。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He says it's the weather, but it was his son's futon he aired, weeks early.",
+            "ms": "Katanya kerana cuaca baik, tetapi tilam anaknya yang dijemur, berminggu-minggu lebih awal."
+          }
+        },
+        {
+          "id": "ja-p3-015-q3",
+          "prompt": "息子は、これから何をしますか。",
+          "options": [
+            "父に電話をかける",
+            "布団を買う",
+            "帰るための切符を買う",
+            "仕事を休むと会社に言う"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "切符を取る is to get a ticket. He has decided to go home.",
+            "ms": "切符を取る bermaksud mendapatkan tiket. Dia sudah membuat keputusan untuk pulang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-016",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "Two colleagues discuss a proposal",
+        "ms": "Dua rakan sekerja berbincang tentang cadangan"
+      },
+      "script": [
+        {
+          "who": "藤井",
+          "text": "スーザンさん、提案書、拝見しました。よく調べてありますね。"
+        },
+        {
+          "who": "スーザン",
+          "text": "ありがとうございます。…でも、ということですよね。"
+        },
+        {
+          "who": "藤井",
+          "text": "はは、わかりますか。数字は完璧なんです。ただ、読んだ人が「で、明日から何をすればいいの？」と思うかもしれない。"
+        },
+        {
+          "who": "スーザン",
+          "text": "なるほど。最初の一歩が書いていない、と。"
+        },
+        {
+          "who": "藤井",
+          "text": "そうなんです。一ページ目に、それを一行だけ。残りはこのままで十分です。"
+        },
+        {
+          "who": "スーザン",
+          "text": "一行ですね。お昼までに直します。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-016-q1",
+          "prompt": "「でも、ということですよね」と言ったとき、スーザンさんはどう思っていましたか。",
+          "options": [
+            "藤井さんは読んでいない。",
+            "提案書は完璧だ。",
+            "もっとほめてほしい。",
+            "直す点を言われるだろう。"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "She expects a «but» after the praise.",
+            "ms": "Dia menjangka akan ada «tetapi» selepas pujian itu."
+          }
+        },
+        {
+          "id": "ja-p3-016-q2",
+          "prompt": "提案書に足りないのは、何ですか。",
+          "options": [
+            "長い説明",
+            "初めにするべきこと",
+            "会社の名前",
+            "正確な数字"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "最初の一歩: what to do first.",
+            "ms": "最初の一歩: langkah pertama yang perlu dibuat."
+          }
+        },
+        {
+          "id": "ja-p3-016-q3",
+          "prompt": "スーザンさんは、昼までに何をしますか。",
+          "options": [
+            "一ページ目に一行加える",
+            "数字をもう一度調べる",
+            "藤井さんと昼ご飯を食べる",
+            "全部のページを書き直す"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "Only one line on the first page. The rest is fine as it is.",
+            "ms": "Hanya sebaris pada muka surat pertama. Yang lain dikekalkan."
+          }
+        }
+      ]
     }
   ]
 }

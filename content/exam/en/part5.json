@@ -1391,6 +1391,534 @@
           }
         }
       ]
+    },
+    {
+      "id": "p5-059",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-059-q1",
+          "prompt": "The new coffee machine is much ___ to use than the old one.",
+          "options": [
+            "easily",
+            "easier",
+            "easy",
+            "easiest"
+          ],
+          "answer": 1,
+          "skill": "comparison",
+          "why": {
+            "en": "\"Than\" needs the comparative. \"Much\" makes it stronger: \"much easier\".",
+            "ja": "than があるので比較級です。much は比較級を強めます。",
+            "ms": "\"Than\" memerlukan bentuk perbandingan. \"Much\" menguatkannya: \"much easier\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-060",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-060-q1",
+          "prompt": "Our support team now answers twice as many calls ___ it did two years ago.",
+          "options": [
+            "as",
+            "than",
+            "like",
+            "so"
+          ],
+          "answer": 0,
+          "skill": "comparison",
+          "why": {
+            "en": "The pattern is \"twice as many ... as\". \"Than\" would need \"more\".",
+            "ja": "twice as many ～ as の形です。than なら more が必要です。",
+            "ms": "Polanya \"twice as many ... as\". \"Than\" memerlukan \"more\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-061",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-061-q1",
+          "prompt": "If you see Mr. and Mrs. Raj, please give ___ this envelope.",
+          "options": [
+            "their",
+            "theirs",
+            "them",
+            "they"
+          ],
+          "answer": 2,
+          "skill": "pronoun",
+          "why": {
+            "en": "After the verb \"give\", use the object form \"them\".",
+            "ja": "動詞 give の後なので目的格の them です。",
+            "ms": "Selepas kata kerja \"give\", gunakan bentuk objek \"them\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-062",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-062-q1",
+          "prompt": "Your proposal was good, but ___ was much cheaper.",
+          "options": [
+            "they",
+            "them",
+            "their",
+            "theirs"
+          ],
+          "answer": 3,
+          "skill": "pronoun",
+          "why": {
+            "en": "\"Theirs\" stands for \"their proposal\". \"Their\" needs a noun after it.",
+            "ja": "theirs は「彼らの提案」です。their の後には名詞が必要です。",
+            "ms": "\"Theirs\" bermaksud \"their proposal\". \"Their\" mesti diikuti kata nama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-063",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-063-q1",
+          "prompt": "The committee interviewed two consultants, neither of ___ had worked in the food industry.",
+          "options": [
+            "whom",
+            "who",
+            "which",
+            "them"
+          ],
+          "answer": 0,
+          "skill": "pronoun",
+          "why": {
+            "en": "After \"of\", referring to people inside one sentence, use \"whom\". \"Neither of them had\" would need a new sentence or \"and\".",
+            "ja": "of の後で人を受け、文をつなぐのは whom です。them では二つの文がつながりません。",
+            "ms": "Selepas \"of\", untuk orang dalam ayat yang bersambung, gunakan \"whom\". \"Them\" memerlukan ayat baharu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-064",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-064-q1",
+          "prompt": "How ___ paper do we need for the exam next week?",
+          "options": [
+            "many",
+            "few",
+            "lot",
+            "much"
+          ],
+          "answer": 3,
+          "skill": "agreement",
+          "why": {
+            "en": "\"Paper\" is uncountable here, so use \"much\". \"Many\" goes with plural nouns.",
+            "ja": "この paper は数えられない名詞なので much です。many は複数形と使います。",
+            "ms": "\"Paper\" di sini tidak boleh dikira, jadi gunakan \"much\". \"Many\" untuk kata nama jamak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-065",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-065-q1",
+          "prompt": "One of the lifts in Block C ___ out of order since Monday.",
+          "options": [
+            "were",
+            "are",
+            "has been",
+            "have been"
+          ],
+          "answer": 2,
+          "skill": "agreement",
+          "why": {
+            "en": "The subject is \"one\", so the verb is singular: \"has been\".",
+            "ja": "主語は one なので単数の has been です。lifts に引かれないようにします。",
+            "ms": "Subjeknya \"one\", jadi kata kerjanya tunggal: \"has been\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-066",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-066-q1",
+          "prompt": "A list of approved suppliers, along with their contact details, ___ available on the shared drive.",
+          "options": [
+            "are",
+            "is",
+            "have been",
+            "were"
+          ],
+          "answer": 1,
+          "skill": "agreement",
+          "why": {
+            "en": "The subject is \"a list\". \"Suppliers\" and \"details\" don't change it.",
+            "ja": "主語は a list です。suppliers や details は動詞に影響しません。",
+            "ms": "Subjeknya \"a list\". \"Suppliers\" dan \"details\" tidak mengubah kata kerja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-067",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-067-q1",
+          "prompt": "I'd like to join you for dinner, ___ I have to finish this report first.",
+          "options": [
+            "but",
+            "so",
+            "because",
+            "or"
+          ],
+          "answer": 0,
+          "skill": "conjunction",
+          "why": {
+            "en": "The two ideas pull against each other, so use \"but\".",
+            "ja": "「行きたい」と「でも仕事がある」は逆の内容なので but です。",
+            "ms": "Dua idea ini bertentangan, jadi gunakan \"but\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-068",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-068-q1",
+          "prompt": "Please save your work every few minutes ___ the power goes off.",
+          "options": [
+            "as soon as",
+            "even if",
+            "so that",
+            "in case"
+          ],
+          "answer": 3,
+          "skill": "conjunction",
+          "why": {
+            "en": "\"In case\" means \"because it might happen\". \"So that\" gives an aim, and nobody wants the power to go off.",
+            "ja": "in case は「～するといけないから」です。so that は目的を表すので合いません。",
+            "ms": "\"In case\" bermaksud \"sekiranya mungkin berlaku\". \"So that\" menyatakan tujuan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-069",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-069-q1",
+          "prompt": "The café has kept its prices the same, ___ its costs have risen by a fifth.",
+          "options": [
+            "therefore",
+            "unless",
+            "although",
+            "despite"
+          ],
+          "answer": 2,
+          "skill": "conjunction",
+          "why": {
+            "en": "\"Although\" joins two clauses that don't match. \"Despite\" needs a noun or an -ing form.",
+            "ja": "although は節と節をつなぎます。despite の後は名詞か -ing です。",
+            "ms": "\"Although\" menyambung dua klausa. \"Despite\" memerlukan kata nama atau bentuk -ing."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-070",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-070-q1",
+          "prompt": "Listen! Someone ___ at the door.",
+          "options": [
+            "has knocked",
+            "is knocking",
+            "knocks",
+            "knocked"
+          ],
+          "answer": 1,
+          "skill": "tense",
+          "why": {
+            "en": "\"Listen!\" tells you it's happening now, so use the present continuous.",
+            "ja": "Listen! から今起きていることだとわかるので、現在進行形です。",
+            "ms": "\"Listen!\" menunjukkan perkara itu sedang berlaku sekarang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-071",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-071-q1",
+          "prompt": "I ___ my phone on the train twice since I moved here.",
+          "options": [
+            "left",
+            "am leaving",
+            "have left",
+            "leave"
+          ],
+          "answer": 2,
+          "skill": "tense",
+          "why": {
+            "en": "\"Since I moved here\" runs up to now, so use the present perfect.",
+            "ja": "since ～ は今までのことを表すので現在完了形です。",
+            "ms": "\"Since I moved here\" berlanjutan hingga sekarang, jadi gunakan \"present perfect\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-072",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-072-q1",
+          "prompt": "If we ___ the tickets earlier, we would have paid half the price.",
+          "options": [
+            "had bought",
+            "would buy",
+            "have bought",
+            "bought"
+          ],
+          "answer": 0,
+          "skill": "tense",
+          "why": {
+            "en": "\"Would have paid\" is about an unreal past, so the \"if\" part takes \"had bought\".",
+            "ja": "過去の事実と違う仮定なので、if の中は had bought です。",
+            "ms": "\"Would have paid\" tentang masa lampau yang tidak berlaku, jadi bahagian \"if\" menggunakan \"had bought\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-073",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-073-q1",
+          "prompt": "Please turn off the lights when you get ___ of the meeting room.",
+          "options": [
+            "up",
+            "off",
+            "down",
+            "out"
+          ],
+          "answer": 3,
+          "skill": "preposition",
+          "why": {
+            "en": "\"Get out of\" a room. \"Get off\" is for a bus or a train.",
+            "ja": "部屋から出るのは get out of です。get off はバスや電車に使います。",
+            "ms": "\"Get out of\" untuk bilik. \"Get off\" untuk bas atau kereta api."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-074",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-074-q1",
+          "prompt": "The two companies have been ___ talks about a merger since April.",
+          "options": [
+            "at",
+            "in",
+            "with",
+            "on"
+          ],
+          "answer": 1,
+          "skill": "preposition",
+          "why": {
+            "en": "\"Be in talks\" is a fixed phrase for formal discussions.",
+            "ja": "be in talks で「協議中である」という決まった言い方です。",
+            "ms": "\"Be in talks\" ialah frasa tetap untuk rundingan rasmi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-075",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-075-q1",
+          "prompt": "Could you ___ me your pen? I'll give it back in a minute.",
+          "options": [
+            "lend",
+            "rent",
+            "borrow",
+            "keep"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "The owner lends, and the user borrows. \"Lend me\" is what you ask the owner.",
+            "ja": "貸す側が lend、借りる側が borrow です。",
+            "ms": "Pemilik \"lend\", pengguna \"borrow\". Kepada pemilik, kita kata \"lend me\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-076",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "p5-076-q1",
+          "prompt": "My flight was ___ for three hours because of the storm.",
+          "options": [
+            "cancelled",
+            "missed",
+            "delayed",
+            "late"
+          ],
+          "answer": 2,
+          "skill": "vocabulary",
+          "why": {
+            "en": "\"Delayed for three hours\" gives the length. A cancelled flight doesn't leave at all, and \"late\" would be \"three hours late\".",
+            "ja": "「3 時間遅れた」は delayed for three hours です。late なら three hours late と言います。",
+            "ms": "\"Delayed for three hours\" menyatakan tempoh. Dengan \"late\", kita kata \"three hours late\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-077",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-077-q1",
+          "prompt": "The hotel will ___ your credit card only on the day you arrive.",
+          "options": [
+            "cost",
+            "spend",
+            "pay",
+            "charge"
+          ],
+          "answer": 3,
+          "skill": "vocabulary",
+          "why": {
+            "en": "A business charges a card. You pay with it, and a room costs money.",
+            "ja": "カードに請求するのは charge です。pay は客、cost は物が主語になります。",
+            "ms": "Hotel \"charge\" kad. Pelanggan \"pay\", dan bilik itu \"cost\" wang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-078",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "p5-078-q1",
+          "prompt": "We are looking for someone who can work ___ pressure and meet tight deadlines.",
+          "options": [
+            "below",
+            "under",
+            "over",
+            "against"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "\"Work under pressure\" is the fixed phrase. \"Below\" is only for position or level.",
+            "ja": "work under pressure が決まった言い方です。below は位置や水準にしか使いません。",
+            "ms": "\"Work under pressure\" ialah frasa tetap. \"Below\" hanya untuk kedudukan atau tahap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-079",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-079-q1",
+          "prompt": "The report was so badly organised that it took me an hour to ___ what it was recommending.",
+          "options": [
+            "work out",
+            "carry out",
+            "run out",
+            "sort out"
+          ],
+          "answer": 0,
+          "skill": "vocabulary",
+          "why": {
+            "en": "\"Work out\" is to find an answer by thinking. \"Sort out\" is to fix or tidy something.",
+            "ja": "work out は「考えて理解する」です。sort out は「片づける、解決する」です。",
+            "ms": "\"Work out\" bermaksud memahami setelah berfikir. \"Sort out\" bermaksud menyelesaikan atau mengemas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5-080",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "p5-080-q1",
+          "prompt": "The figures in the summary do not ___ with those in the main report.",
+          "options": [
+            "count",
+            "tally",
+            "total",
+            "measure"
+          ],
+          "answer": 1,
+          "skill": "vocabulary",
+          "why": {
+            "en": "\"Tally with\" means to match. The other verbs are about numbers but don't mean \"agree\".",
+            "ja": "tally with は「一致する」です。ほかの動詞は数に関係しますが、一致の意味はありません。",
+            "ms": "\"Tally with\" bermaksud sepadan. Kata kerja lain berkaitan dengan nombor, tetapi bukan \"sama\"."
+          }
+        }
+      ]
     }
   ]
 }

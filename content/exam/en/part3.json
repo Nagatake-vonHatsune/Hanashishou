@@ -763,6 +763,742 @@
           }
         }
       ]
+    },
+    {
+      "id": "p3-009",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a pharmacy",
+        "ja": "薬局で",
+        "ms": "Di farmasi"
+      },
+      "script": [
+        {
+          "who": "Pharmacist",
+          "text": "Here's your medicine. Take one tablet twice a day, after food."
+        },
+        {
+          "who": "Customer",
+          "text": "Can I drive while I'm taking it?"
+        },
+        {
+          "who": "Pharmacist",
+          "text": "Better not for the first two days. It can make you sleepy."
+        },
+        {
+          "who": "Customer",
+          "text": "Oh. I drive to work."
+        },
+        {
+          "who": "Pharmacist",
+          "text": "Then take the second tablet at night, and leave the car at home until Thursday."
+        },
+        {
+          "who": "Customer",
+          "text": "All right. I'll ask my neighbour for a lift."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-009-q1",
+          "prompt": "Why shouldn't the customer drive at first?",
+          "options": [
+            "He has to work at night.",
+            "He can't see well without his glasses.",
+            "His car needs a repair.",
+            "He might feel sleepy."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"It can make you sleepy.\"",
+            "ja": "薬で眠くなるかもしれないからです。",
+            "ms": "Ubat itu boleh membuat dia mengantuk."
+          }
+        },
+        {
+          "id": "p3-009-q2",
+          "prompt": "How should the customer take the medicine?",
+          "options": [
+            "One a day, with water",
+            "Two a day, after eating",
+            "Two at once, before bed",
+            "One every two days, before food"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"One tablet twice a day, after food.\"",
+            "ja": "1 回 1 錠を 1 日 2 回、食後に飲みます。",
+            "ms": "Sebiji setiap kali, dua kali sehari, selepas makan."
+          }
+        },
+        {
+          "id": "p3-009-q3",
+          "prompt": "How will the customer probably get to work tomorrow?",
+          "options": [
+            "By train",
+            "In his own car, but slowly",
+            "In a neighbour's car",
+            "On foot"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "A \"lift\" is a ride in someone's car. He'll ask his neighbour.",
+            "ja": "a lift は「車に乗せてもらうこと」です。近所の人に頼むと言っています。",
+            "ms": "\"A lift\" bermaksud menumpang kereta orang. Dia akan meminta jirannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-010",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "Two friends talk about a cooking class",
+        "ja": "料理教室について話す友達二人",
+        "ms": "Dua orang rakan bercakap tentang kelas memasak"
+      },
+      "script": [
+        {
+          "who": "Hana",
+          "text": "The cooking class on Saturday is full. Shall we try the Sunday one?"
+        },
+        {
+          "who": "Omar",
+          "text": "What are they making on Sunday?"
+        },
+        {
+          "who": "Hana",
+          "text": "Bread. It starts at eight in the morning."
+        },
+        {
+          "who": "Omar",
+          "text": "Eight? On a Sunday?"
+        },
+        {
+          "who": "Hana",
+          "text": "You get to eat it at the end."
+        },
+        {
+          "who": "Omar",
+          "text": "Fine, you win. Book two places."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-010-q1",
+          "prompt": "What's the problem with the Saturday class?",
+          "options": [
+            "There are no places left.",
+            "It starts too early.",
+            "The teacher is away that day.",
+            "It costs too much."
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"The cooking class on Saturday is full.\"",
+            "ja": "土曜のクラスは満席です。",
+            "ms": "Kelas hari Sabtu sudah penuh."
+          }
+        },
+        {
+          "id": "p3-010-q2",
+          "prompt": "What does Omar mean by \"Eight? On a Sunday?\"",
+          "options": [
+            "He wants to go twice.",
+            "He thinks it's too early.",
+            "He works on Sundays.",
+            "He didn't hear the time."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He repeats the time in surprise. People like to sleep late on Sundays.",
+            "ja": "時間を聞き返して、「日曜なのにそんなに早く？」と驚いています。",
+            "ms": "Dia terkejut kerana hari Ahad biasanya orang mahu bangun lewat."
+          }
+        },
+        {
+          "id": "p3-010-q3",
+          "prompt": "What will Hana do next?",
+          "options": [
+            "Look for a cheaper class",
+            "Call the teacher about Saturday",
+            "Reserve the class for both of them",
+            "Make some bread at home"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"Fine, you win. Book two places.\"",
+            "ja": "Omar が折れて「二人分予約して」と言いました。",
+            "ms": "Omar mengalah dan menyuruh Hana menempah dua tempat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-011",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a conference registration desk",
+        "ja": "学会の受付で",
+        "ms": "Di kaunter pendaftaran persidangan"
+      },
+      "script": [
+        {
+          "who": "Staff",
+          "text": "Good morning. Can I have your name, please?"
+        },
+        {
+          "who": "Visitor",
+          "text": "Yuki Nakamura. I registered online last week."
+        },
+        {
+          "who": "Staff",
+          "text": "Here's your badge. Oh, it says Nakamori. I'm so sorry."
+        },
+        {
+          "who": "Visitor",
+          "text": "That's fine. Can you change it?"
+        },
+        {
+          "who": "Staff",
+          "text": "Of course. The printer's just there. It'll take two minutes."
+        },
+        {
+          "who": "Visitor",
+          "text": "Then I'll get a coffee and come back."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-011-q1",
+          "prompt": "What is wrong?",
+          "options": [
+            "A name is spelled wrong.",
+            "The visitor didn't register.",
+            "The visitor is late.",
+            "The printer has no paper."
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "The badge says Nakamori, not Nakamura.",
+            "ja": "名札の名前が Nakamura ではなく Nakamori になっています。",
+            "ms": "Tanda nama itu tertulis Nakamori, bukan Nakamura."
+          }
+        },
+        {
+          "id": "p3-011-q2",
+          "prompt": "What will the visitor do while she waits?",
+          "options": [
+            "Register online again",
+            "Print the badge herself",
+            "Listen to the first talk",
+            "Have a drink"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"I'll get a coffee and come back.\"",
+            "ja": "コーヒーを買いに行って、また戻ると言っています。",
+            "ms": "Dia akan mengambil kopi dahulu, kemudian datang semula."
+          }
+        },
+        {
+          "id": "p3-011-q3",
+          "prompt": "When did the visitor register?",
+          "options": [
+            "This morning",
+            "A week ago",
+            "Two days ago",
+            "Two minutes ago"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"I registered online last week.\" Two minutes is the time for a new badge.",
+            "ja": "登録は先週です。「2 分」は名札を作り直す時間です。",
+            "ms": "Dia mendaftar minggu lepas. Dua minit ialah masa untuk mencetak tanda nama baharu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-012",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A customer at a car rental office",
+        "ja": "レンタカーの店で",
+        "ms": "Di pejabat kereta sewa"
+      },
+      "script": [
+        {
+          "who": "Agent",
+          "text": "Your booking's for a small car, but we've only got one left, and it's a manual."
+        },
+        {
+          "who": "Customer",
+          "text": "I can only drive an automatic."
+        },
+        {
+          "who": "Agent",
+          "text": "I thought you might say that. I can give you a larger automatic for the same price."
+        },
+        {
+          "who": "Customer",
+          "text": "That's kind. Will it use more petrol, though?"
+        },
+        {
+          "who": "Agent",
+          "text": "A little, yes. But if you bring it back by noon on Friday, I'll take off the cleaning fee."
+        },
+        {
+          "who": "Customer",
+          "text": "Friday noon it is."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-012-q1",
+          "prompt": "Why can't the customer take the small car?",
+          "options": [
+            "It uses too much petrol.",
+            "It hasn't been cleaned.",
+            "It's already been rented.",
+            "She can't drive that type."
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The small car is a manual, and she only drives automatics.",
+            "ja": "小さい車はマニュアル車で、客はオートマ車しか運転できません。",
+            "ms": "Kereta kecil itu manual, sedangkan dia hanya boleh memandu kereta automatik."
+          }
+        },
+        {
+          "id": "p3-012-q2",
+          "prompt": "What does the agent offer?",
+          "options": [
+            "A driver for the week",
+            "A discount on a small car",
+            "A bigger car at no extra cost",
+            "A free tank of petrol"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"A larger automatic for the same price.\"",
+            "ja": "同じ値段で大きいオートマ車を貸すと言っています。",
+            "ms": "Kereta automatik yang lebih besar dengan harga yang sama."
+          }
+        },
+        {
+          "id": "p3-012-q3",
+          "prompt": "What does the customer mean by \"Friday noon it is\"?",
+          "options": [
+            "She agrees to the return time.",
+            "She wants to know the time.",
+            "She thinks Friday is too early.",
+            "She'll collect the car on Friday."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"... it is\" closes a deal: she'll return the car by then to save the cleaning fee.",
+            "ja": "～ it is は「では、それで決まり」です。金曜の正午までに返すと約束しています。",
+            "ms": "\"... it is\" bermaksud \"setuju, itulah masanya\". Dia akan memulangkan kereta sebelum waktu itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-013",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A caller and an insurance company",
+        "ja": "保険会社への電話",
+        "ms": "Panggilan kepada syarikat insurans"
+      },
+      "script": [
+        {
+          "who": "Agent",
+          "text": "Selamat Insurance, how can I help?"
+        },
+        {
+          "who": "Caller",
+          "text": "A tree came down on my car last night. The roof's badly damaged."
+        },
+        {
+          "who": "Agent",
+          "text": "I'm sorry to hear that. Was anyone hurt?"
+        },
+        {
+          "who": "Caller",
+          "text": "No, thank goodness. It was parked. I've sent you the photos already."
+        },
+        {
+          "who": "Agent",
+          "text": "I can see them. Then all I need now is the police report number."
+        },
+        {
+          "who": "Caller",
+          "text": "I need a police report for a tree?"
+        },
+        {
+          "who": "Agent",
+          "text": "For any damage over five thousand ringgit, yes. You can do it online."
+        },
+        {
+          "who": "Caller",
+          "text": "All right, give me half an hour."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-013-q1",
+          "prompt": "Why is the caller phoning?",
+          "options": [
+            "To complain about a neighbour's tree",
+            "To report damage to a car",
+            "To buy car insurance",
+            "To ask where his car is"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "A tree fell on the parked car, and he's making a claim.",
+            "ja": "止めていた車に木が倒れ、保険の手続きをしています。",
+            "ms": "Pokok tumbang menimpa keretanya, dan dia mahu membuat tuntutan."
+          }
+        },
+        {
+          "id": "p3-013-q2",
+          "prompt": "What is still missing?",
+          "options": [
+            "A number from the police",
+            "Photos of the roof",
+            "The driver's licence",
+            "A letter from the garage"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"All I need now is the police report number.\" The photos have arrived.",
+            "ja": "足りないのは警察の届け出番号だけです。写真は届いています。",
+            "ms": "Yang tinggal hanya nombor laporan polis. Gambar sudah diterima."
+          }
+        },
+        {
+          "id": "p3-013-q3",
+          "prompt": "What will the caller do in the next half hour?",
+          "options": [
+            "Take pictures of the tree",
+            "Drive to a police station",
+            "Pay five thousand ringgit",
+            "Fill in a report on the Internet"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "The report can be done online, and he asks for half an hour.",
+            "ja": "届け出はオンラインででき、「30 分ください」と言っています。",
+            "ms": "Laporan boleh dibuat dalam talian, dan dia meminta masa setengah jam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-014",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "Three colleagues choose a gift",
+        "ja": "贈り物を選ぶ同僚三人",
+        "ms": "Tiga rakan sekerja memilih hadiah"
+      },
+      "script": [
+        {
+          "who": "Farah",
+          "text": "We need something for the Osaka visitors by Monday. Any ideas?"
+        },
+        {
+          "who": "Dan",
+          "text": "Batik scarves? They're light, and they don't break."
+        },
+        {
+          "who": "Mei",
+          "text": "We gave them scarves last year, Dan."
+        },
+        {
+          "who": "Dan",
+          "text": "Did we? Then pewter cups?"
+        },
+        {
+          "who": "Farah",
+          "text": "Nice, but heavy. They're each flying with one small bag."
+        },
+        {
+          "who": "Mei",
+          "text": "What about local tea? It comes in flat boxes."
+        },
+        {
+          "who": "Farah",
+          "text": "Now that I like. Mei, can you get six by Friday?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-014-q1",
+          "prompt": "What's wrong with the scarves?",
+          "options": [
+            "They're too heavy.",
+            "They can't be ready by Monday.",
+            "The visitors already have some.",
+            "They break easily."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"We gave them scarves last year.\"",
+            "ja": "去年もスカーフを贈ったからです。",
+            "ms": "Mereka sudah memberi selendang tahun lepas."
+          }
+        },
+        {
+          "id": "p3-014-q2",
+          "prompt": "Why does Farah decide against the cups?",
+          "options": [
+            "The cups are expensive.",
+            "The visitors can't carry much.",
+            "The shop is closed until Friday.",
+            "Mei doesn't like them."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The cups are heavy, and each visitor has only one small bag.",
+            "ja": "カップは重く、お客様は小さいかばん一つで来ます。",
+            "ms": "Cawan itu berat, dan setiap tetamu hanya membawa satu beg kecil."
+          }
+        },
+        {
+          "id": "p3-014-q3",
+          "prompt": "What will Mei do this week?",
+          "options": [
+            "Return the scarves",
+            "Order small bags",
+            "Buy some tea",
+            "Meet the visitors"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "Farah likes the tea and asks Mei to get six boxes by Friday.",
+            "ja": "Farah がお茶に賛成し、金曜までに六箱買うよう頼みました。",
+            "ms": "Farah suka idea teh itu dan meminta Mei membeli enam kotak sebelum Jumaat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-015",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "A manager and an employee discuss a transfer",
+        "ja": "異動について話す上司と部下",
+        "ms": "Pengurus dan pekerja berbincang tentang pertukaran"
+      },
+      "script": [
+        {
+          "who": "Rachel",
+          "text": "Have you had a chance to think about Sabah?"
+        },
+        {
+          "who": "Imran",
+          "text": "I have. Professionally, it's a gift. I'd be running my own team."
+        },
+        {
+          "who": "Rachel",
+          "text": "I can hear a \"but\" coming."
+        },
+        {
+          "who": "Imran",
+          "text": "My daughter sits her exams in November. I'd rather not move her in the middle of that."
+        },
+        {
+          "who": "Rachel",
+          "text": "Nobody said you had to go in August. What if you flew over two weeks a month until December?"
+        },
+        {
+          "who": "Imran",
+          "text": "You'd do that?"
+        },
+        {
+          "who": "Rachel",
+          "text": "I'd do it to keep you. Don't tell the others I said so."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-015-q1",
+          "prompt": "How does Imran feel about the job itself?",
+          "options": [
+            "He sees it as a great opportunity.",
+            "He doesn't understand it.",
+            "He'd prefer not to lead a team.",
+            "He thinks it's beneath him."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"Professionally, it's a gift.\"",
+            "ja": "仕事としては「願ってもない話」だと言っています。",
+            "ms": "\"Professionally, it's a gift\": peluang yang sangat baik."
+          }
+        },
+        {
+          "id": "p3-015-q2",
+          "prompt": "What does Rachel mean by \"I can hear a 'but' coming\"?",
+          "options": [
+            "She can't hear him clearly.",
+            "She wants him to stop talking.",
+            "She thinks he has already refused.",
+            "She expects him to name a problem."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "His tone tells her a difficulty will follow the praise.",
+            "ja": "ほめたあとに問題を言い出しそうだ、と察しています。",
+            "ms": "Dia dapat meneka bahawa ada masalah yang akan disebut selepas pujian itu."
+          }
+        },
+        {
+          "id": "p3-015-q3",
+          "prompt": "What does Rachel suggest?",
+          "options": [
+            "Sending someone else to Sabah",
+            "Moving the exams to December",
+            "Taking the whole family in August",
+            "Travelling part of the time at first"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Two weeks a month until December, when the exams are over.",
+            "ja": "試験が終わる 12 月まで、月に二週間だけ通う案です。",
+            "ms": "Dia berulang-alik dua minggu sebulan hingga Disember, selepas peperiksaan tamat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-016",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "A radio interview with a shop owner",
+        "ja": "店主へのラジオインタビュー",
+        "ms": "Temu bual radio dengan pemilik kedai"
+      },
+      "script": [
+        {
+          "who": "Host",
+          "text": "You closed your online store last year. Most people are doing the opposite."
+        },
+        {
+          "who": "Owner",
+          "text": "Most people like packing boxes more than I do."
+        },
+        {
+          "who": "Host",
+          "text": "Seriously, though. Didn't sales drop?"
+        },
+        {
+          "who": "Owner",
+          "text": "By a third, for about four months. Then something odd happened. People started driving in from Ipoh."
+        },
+        {
+          "who": "Host",
+          "text": "Just to buy a lamp?"
+        },
+        {
+          "who": "Owner",
+          "text": "To talk about one. They stay an hour, they touch everything, and nobody sends anything back."
+        },
+        {
+          "who": "Host",
+          "text": "So no returns."
+        },
+        {
+          "who": "Owner",
+          "text": "Three in eight months. Online, it was three before breakfast."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-016-q1",
+          "prompt": "What is the interview mainly about?",
+          "options": [
+            "Why selling only in a shop has worked",
+            "Why lamps are hard to repair",
+            "How to pack fragile goods",
+            "How to open a second shop in Ipoh"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "She closed the online store, and customers now come in person and keep what they buy.",
+            "ja": "ネット販売をやめ、店だけにしてうまくいった話です。",
+            "ms": "Dia menutup kedai dalam talian, dan jualan di kedai sahaja ternyata berjaya."
+          }
+        },
+        {
+          "id": "p3-016-q2",
+          "prompt": "What happened in the first few months?",
+          "options": [
+            "Customers asked for refunds.",
+            "The shop moved to Ipoh.",
+            "Fewer lamps were sold.",
+            "More people ordered online."
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Sales dropped \"by a third, for about four months\".",
+            "ja": "最初の約 4 か月は売り上げが 3 分の 1 減りました。",
+            "ms": "Jualan turun satu pertiga selama kira-kira empat bulan."
+          }
+        },
+        {
+          "id": "p3-016-q3",
+          "prompt": "What does the owner mean by \"three before breakfast\"?",
+          "options": [
+            "She used to start work early.",
+            "Online returns were very common.",
+            "Few people shop in the morning.",
+            "She sold only three lamps a day."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "She exaggerates: returns came all the time when she sold online.",
+            "ja": "「朝食前に三件」は大げさな言い方で、返品がしょっちゅうあったという意味です。",
+            "ms": "Dia sengaja membesar-besarkan: dahulu barang dipulangkan setiap masa."
+          }
+        }
+      ]
     }
   ]
 }

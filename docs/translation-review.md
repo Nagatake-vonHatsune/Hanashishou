@@ -1225,7 +1225,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `exam.skill.conjunction` | Linking words (because, although, unless...) | つなぎの言葉（because, although, unless など） |  | Kata penghubung (because, although, unless...) |
 | `exam.skill.pronoun` | Pronouns | 代名詞 |  | Kata ganti nama |
 | `exam.skill.vocabulary` | Vocabulary in context | 文脈に合う語彙 |  | Kosa kata dalam konteks |
-| `exam.skill.comparison` | Comparisons (more, most, -er, -est) | 比較（more, most, -er, -est） |  | Perbandingan (more, most, -er, -est) |
+| `exam.skill.comparison` | Comparisons | 比較 |  | Perbandingan (more, most, -er, -est) |
 | `exam.skill.insert` | The sentence that fits the text | 文章に合う一文 |  | Ayat yang sesuai dengan teks |
 | `exam.skill.main-idea` | The main idea of a text | 文章の主旨 |  | Idea utama teks |
 | `exam.skill.detail` | Finding details | 細かい情報を探す |  | Mencari butiran |
