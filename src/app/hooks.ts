@@ -1,11 +1,12 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useLayoutEffect, useState } from 'preact/hooks';
 import { getProfile, subscribe, type Profile } from '../store';
 import { parseLinkParams, type LinkParams, type LinkTarget } from './links';
 import { currentEpisodeId } from '../content/renamed';
 
+// Both hooks listen from the first commit (a layout effect), not after the first paint: a change in that gap was missed.
 export function useProfile(): Profile {
   const [p, setP] = useState(getProfile());
-  useEffect(() => subscribe(() => setP(getProfile())), []);
+  useLayoutEffect(() => subscribe(() => setP(getProfile())), []);
   return p;
 }
 
@@ -157,7 +158,7 @@ export const href = {
 
 export function useRoute(): Route {
   const [route, setRoute] = useState(() => parseRoute(location.hash));
-  useEffect(() => {
+  useLayoutEffect(() => {
     const on = () => setRoute(parseRoute(location.hash));
     window.addEventListener('hashchange', on);
     return () => window.removeEventListener('hashchange', on);
