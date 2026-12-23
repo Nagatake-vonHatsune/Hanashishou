@@ -5,7 +5,7 @@
 
 import { asksRepeat, bestMatch, buysTime, mostlyBye, normal, saysBye, type Candidate } from './match';
 import type { Band, TargetLang } from '../content/types';
-import type { Ask, Beat, Levels, Line, Move, Options, Partner, Reply, Say, Situation, TalkPartner, Topic, Turn } from './types';
+import type { Ask, Beat, Goal, Levels, Line, Move, Options, Partner, Reply, Say, Situation, TalkPartner, Topic, Turn } from './types';
 
 export const LENGTHS = { short: 7, long: 14 } as const;
 export type TalkLength = keyof typeof LENGTHS;
@@ -381,6 +381,22 @@ export class ScriptedPartner implements TalkPartner {
 const capital = (s: string) => s.replace(/^\p{Ll}/u, (c) => c.toUpperCase());
 
 // ---------- after the talk ----------
+
+/** The line of the content a goal points at ("<topic>/open", "<topic>/<question>" or "<topic>/<beat>/<reply>"). */
+export function goalItem(p: Partner, hit: string): Say | undefined {
+  const [topic, a, reply] = hit.split('/');
+  const t = p.topics.find((x) => x.id === topic);
+  if (!t) return undefined;
+  if (reply) return [...t.beats, ...(t.later ?? [])].find((b) => b.id === a)?.replies.find((r) => r.id === reply);
+  return a === 'open' ? t.open : t.asks.find((x) => x.id === a);
+}
+
+/** The things to try that can happen in this situation (some topics do not come up in every one). */
+export function goalsFor(p: Partner, s?: Situation): Goal[] {
+  return (p.goals ?? []).filter((g) => g.hits.some((h) => !s?.without?.includes(h.split('/')[0])));
+}
+
+export const goalDone = (p: Partner, g: Goal, log: LogEntry[]) => g.hits.some((h) => log.some((e) => e.item && e.item === goalItem(p, h)));
 
 export const SKILLS = ['answer', 'ask', 'topic', 'back', 'check', 'own', 'close'] as const;
 export type Skill = (typeof SKILLS)[number];

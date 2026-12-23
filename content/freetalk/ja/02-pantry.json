@@ -17,6 +17,7 @@
    "id": "boss",
    "name": "高橋部長",
    "avatar": "🗂️",
+   "kind": "work",
    "role": {
     "en": "Your boss",
     "ja": "上司の高橋部長",
@@ -30,6 +31,32 @@
     "en": "です and ます, plus a few honorifics (お時間, 〜ていただけますか). Give the answer first, then one reason, and don't apologise more than once.",
     "ms": "Guna です dan ます, dengan sedikit bahasa hormat (お時間, 〜ていただけますか). Beri jawapan dahulu, kemudian satu sebab, dan jangan minta maaf lebih daripada sekali."
    },
+   "goals": [
+    {
+     "id": "small",
+     "text": {
+      "en": "Ask your boss about the weekend too",
+      "ja": "上司にも週末のことを聞く",
+      "ms": "Tanya bos tentang hujung minggunya juga"
+     },
+     "hits": [
+      "weekend/his"
+     ]
+    },
+    {
+     "id": "honest",
+     "text": {
+      "en": "Say honestly how work is going",
+      "ja": "仕事の状況を正直に話す",
+      "ms": "Beritahu keadaan kerja dengan jujur"
+     },
+     "hits": [
+      "report/status/late",
+      "report/ready/help",
+      "howru/load/honest"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "monday",
@@ -1169,6 +1196,7 @@
    "id": "newbie",
    "name": "小川さん",
    "avatar": "🌱",
+   "kind": "work",
    "role": {
     "en": "A new colleague",
     "ja": "新人の小川さん",
@@ -1182,6 +1210,34 @@
     "en": "You are the 先輩 this time. Keep です and ます, but light: offer small useful things, share one mistake of your own, and make it easy to ask again.",
     "ms": "Kali ini anda 先輩 (orang lama). Kekalkan です dan ます, tetapi ringan: tawarkan bantuan kecil, kongsi satu kesilapan anda, dan mudahkan dia bertanya lagi."
    },
+   "goals": [
+    {
+     "id": "welcome",
+     "text": {
+      "en": "Make the new colleague feel less alone",
+      "ja": "新しい同僚を心細くさせない",
+      "ms": "Buat rakan baharu rasa tidak keseorangan"
+     },
+     "hits": [
+      "first/feel/normal",
+      "first/feel/why",
+      "first/chair/priya",
+      "first/chair/tell"
+     ]
+    },
+    {
+     "id": "tip",
+     "text": {
+      "en": "Give one tip without gossiping",
+      "ja": "うわさ話にせずに、コツを一つ教える",
+      "ms": "Beri satu petua tanpa bergosip"
+     },
+     "hits": [
+      "tips/lim/kind",
+      "tips/lim/ask"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "lost",

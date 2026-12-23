@@ -1,0 +1,2548 @@
+{
+ "id": "cafe",
+ "order": 7,
+ "icon": "🍰",
+ "title": {
+  "en": "The café",
+  "ja": "カフェ",
+  "ms": "Kafe"
+ },
+ "scene": {
+  "en": "Soft music, small tables and one slice of cake for two. Nobody will ask you to leave.",
+  "ja": "静かな音楽、小さなテーブル、二人で分けるケーキ一切れ。長居しても大丈夫です。",
+  "ms": "Muzik perlahan, meja kecil dan sepotong kek untuk dua orang. Tiada siapa akan menyuruh anda pergi."
+ },
+ "partners": [
+  {
+   "id": "oldfriend",
+   "name": "Lina",
+   "avatar": "🧣",
+   "kind": "friend",
+   "role": {
+    "en": "A friend you have not seen for six years",
+    "ja": "6年ぶりに会う友達",
+    "ms": "Kawan yang sudah enam tahun tidak berjumpa"
+   },
+   "about": {
+    "en": "You were best friends at school, then life got busy and the messages stopped. She is happy to see you, and a little hurt. She will not say so first.",
+    "ja": "学生時代の親友。忙しくなって、連絡が途切れました。会えて喜んでいますが、少し傷ついてもいます。でも、自分からは言いません。"
+   },
+   "style": {
+    "en": "As close friends talk: short, warm, a bit rude. The past is easy ground. The last six years need more care.",
+    "ja": "親友らしく、短く、温かく、ちょっと失礼に。昔話は気楽ですが、この6年の話は少し丁寧に。"
+   },
+   "goals": [
+    {
+     "id": "quiet",
+     "text": {
+      "en": "Talk about the silent years",
+      "ja": "連絡が途切れた年月について話す",
+      "ms": "Bercakap tentang tahun-tahun yang sepi"
+     },
+     "hits": [
+      "silence/why/sorry",
+      "silence/why/both",
+      "silence/open"
+     ]
+    },
+    {
+     "id": "plan",
+     "text": {
+      "en": "Leave with a real plan to meet",
+      "ja": "次に会う約束を、ちゃんと決めて帰る",
+      "ms": "Tetapkan perjumpaan seterusnya sebelum pulang"
+     },
+     "hits": [
+      "again/when/date",
+      "again/when/walk"
+     ]
+    }
+   ],
+   "situations": [
+    {
+     "id": "chance",
+     "label": {
+      "en": "You meet by chance",
+      "ja": "偶然の再会",
+      "ms": "Terserempak"
+     },
+     "topic": "now",
+     "scene": {
+      "en": "You are paying for a coffee. The person in front turns round, and it is a face you know from a hundred bus rides.",
+      "ja": "コーヒーの会計中、前の人が振り向きました。昔、何百回も同じバスに乗った、あの顔です。",
+      "ms": "Anda sedang membayar kopi. Orang di hadapan berpaling, dan itulah muka yang anda kenal dari beratus-ratus perjalanan bas."
+     },
+     "hello": {
+      "en": "No. No way. It's you!",
+      "ja": "え、うそ。本物？！",
+      "ms": "Eh. Biar betul. Awak ke ni?!"
+     }
+    },
+    {
+     "id": "planned",
+     "label": {
+      "en": "She wrote first",
+      "ja": "相手から連絡が来た",
+      "ms": "Dia yang hantar mesej dahulu"
+     },
+     "topic": "silence",
+     "scene": {
+      "en": "She wrote last week, after six years: \"I'm in town. Coffee?\" You read it eleven times before you answered.",
+      "ja": "先週、6年ぶりにメッセージが来ました。「今、近くにいるんだけど、お茶しない？」返事をするまでに11回読みました。",
+      "ms": "Minggu lepas dia menghantar mesej selepas enam tahun: \"Saya ada di sini. Kopi?\" Anda membacanya sebelas kali sebelum menjawab."
+     },
+     "hello": {
+      "en": "You came. I wasn't sure you would.",
+      "ja": "来てくれたんだ。来ないかもって思ってた。",
+      "ms": "Awak datang juga. Saya tak pasti awak nak datang."
+     }
+    },
+    {
+     "id": "wedding",
+     "label": {
+      "en": "After a friend's wedding",
+      "ja": "友達の結婚式のあと",
+      "ms": "Selepas majlis kahwin kawan"
+     },
+     "topic": "school",
+     "scene": {
+      "en": "You both came from the same wedding, with sore feet and small boxes of cake.",
+      "ja": "二人とも同じ結婚式の帰り。足は痛く、手には小さなケーキの箱。",
+      "ms": "Anda berdua baru pulang dari majlis kahwin yang sama, dengan kaki yang sakit dan kotak kek kecil."
+     },
+     "hello": {
+      "en": "My feet are dead. Sit. Tell me everything.",
+      "ja": "足が死んだ。座って。全部聞かせて。",
+      "ms": "Kaki saya dah mati. Duduk. Cerita semuanya."
+     }
+    }
+   ],
+   "greet": [
+    {
+     "id": "same",
+     "cue": {
+      "en": "Say she has not changed",
+      "ja": "変わらないねと言う"
+     },
+     "say": {
+      "1": "Awak tak berubah!",
+      "2": "Awak langsung tak berubah!",
+      "3": "Enam tahun, tetap juga rebut tempat tepi tingkap."
+     },
+     "keys": [
+      "tak berubah",
+      "tepi tingkap"
+     ],
+     "react": [
+      {
+       "en": "Liar. But go on.",
+       "ja": "うそつき。でも、もっと言って。",
+       "ms": "Tipu. Tapi teruskan."
+      }
+     ],
+     "note": {
+      "en": "One old habit says «saya kenal awak» better than any compliment on looks.",
+      "ja": "昔からの癖を一つ言うほうが、見た目をほめるより «saya kenal awak»(ちゃんと知ってるよ)が伝わります。"
+     }
+    },
+    {
+     "id": "miss",
+     "cue": {
+      "en": "Say you missed her",
+      "ja": "会いたかったと言う"
+     },
+     "say": {
+      "1": "Rindunya.",
+      "2": "Seronok sangat jumpa awak. Rindu betul.",
+      "3": "Saya dah siapkan ucapan panjang. Dah hilang."
+     },
+     "keys": [
+      "rindu",
+      "seronok",
+      "ucapan"
+     ],
+     "react": [
+      {
+       "en": "Mine too. Let's just order cake.",
+       "ja": "私も。とりあえずケーキ頼もう。",
+       "ms": "Saya pun. Jom pesan kek saja."
+      }
+     ]
+    }
+   ],
+   "topics": [
+    {
+     "id": "now",
+     "label": {
+      "en": "Life now",
+      "ja": "今の生活",
+      "ms": "Hidup sekarang"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "what",
+       "say": [
+        {
+         "en": "And you? Still there? Still with the same... everything?",
+         "ja": "そっちは？まだあそこ？全部…前のまま？",
+         "ms": "Awak pula? Masih di situ? Semuanya... masih sama?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "change",
+         "cue": {
+          "en": "A lot has changed",
+          "ja": "いろいろ変わった"
+         },
+         "say": {
+          "1": "Tak. Banyak dah berubah.",
+          "2": "Tak juga. Sebenarnya banyak dah berubah.",
+          "3": "Kerja baru, kasut lama. Yang lain kena ada kek dulu."
+         },
+         "keys": [
+          "berubah",
+          "kerja baru",
+          "kek"
+         ],
+         "tone": "warm",
+         "next": "happy",
+         "react": [
+          {
+           "en": "Then we need two slices.",
+           "ja": "じゃあ二切れいるね。",
+           "ms": "Kalau macam tu kena dua potong."
+          }
+         ]
+        },
+        {
+         "id": "same",
+         "cue": {
+          "en": "Mostly the same, and that is fine",
+          "ja": "だいたい同じ、それでいい"
+         },
+         "say": {
+          "1": "Sama saja. Okey.",
+          "2": "Lebih kurang sama, dan saya okey.",
+          "3": "Rumah sama, kerja sama. Saya dah berhenti malu pasal tu."
+         },
+         "keys": [
+          "sama",
+          "okey",
+          "malu"
+         ],
+         "tone": "warm",
+         "next": "happy",
+         "react": [
+          {
+           "en": "Good. Half of us moved and are pretending it helped.",
+           "ja": "いいじゃん。引っ越した半分は、よくなったふりをしてるだけだよ。",
+           "ms": "Bagus. Separuh daripada kita berpindah dan berlakon bahagia."
+          }
+         ],
+         "note": {
+          "en": "You say the plain fact and show you are at peace with it. That invites her to be plain, too.",
+          "ja": "事実をそのまま言い、納得していることも見せます。相手も飾らずに話しやすくなります。"
+         }
+        },
+        {
+         "id": "hard",
+         "cue": {
+          "en": "It has been a hard couple of years",
+          "ja": "ここ数年は大変だった"
+         },
+         "say": {
+          "1": "Susah juga.",
+          "2": "Dua tahun ni susah juga, terus terang.",
+          "3": "Nak versi betul, atau versi majlis kahwin?"
+         },
+         "keys": [
+          "susah",
+          "versi betul",
+          "dua tahun"
+         ],
+         "tone": "warm",
+         "next": "happy",
+         "react": [
+          {
+           "en": "The truth. We were never good at the other one.",
+           "ja": "本当のほう。もう一つは、昔から二人とも下手でしょ。",
+           "ms": "Yang betul. Kita memang tak pandai versi yang satu lagi."
+          }
+         ],
+         "note": {
+          "en": "It offers a choice, so she decides how deep the talk goes. Close friends always pick the truth.",
+          "ja": "相手に選ばせて、どこまで深く話すかを任せています。親友なら必ず「本当のほう」を選びます。"
+         }
+        }
+       ],
+       "again": {
+        "en": "You haven't told me about you.",
+        "ja": "まだそっちの話を聞いてないよ。",
+        "ms": "Awak belum cerita pasal diri awak."
+       }
+      },
+      {
+       "id": "happy",
+       "say": [
+        {
+         "en": "Are you happy, though? Quick, before the cake comes.",
+         "ja": "で、幸せ？ケーキが来る前に、早く。",
+         "ms": "Tapi awak bahagia tak? Cepat, sebelum kek sampai."
+        }
+       ],
+       "replies": [
+        {
+         "id": "mostly",
+         "cue": {
+          "en": "Mostly, on Saturdays",
+          "ja": "だいたいは。特に土曜日"
+         },
+         "say": {
+          "1": "Ya. Kebanyakannya.",
+          "2": "Kebanyakannya ya. Lebih daripada yang saya sangka.",
+          "3": "Hari Sabtu, bahagia sangat. Hari Isnin, tanya lagi."
+         },
+         "keys": [
+          "ya",
+          "kebanyakannya",
+          "sabtu",
+          "isnin"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "\"Mostly\" is a good answer. I'm at sixty percent.",
+           "ja": "「だいたい」は、いい答えだね。私は60パーセント。",
+           "ms": "\"Kebanyakannya\" jawapan yang bagus. Saya enam puluh peratus."
+          }
+         ]
+        },
+        {
+         "id": "today",
+         "cue": {
+          "en": "Right now, yes",
+          "ja": "今この瞬間は、うん"
+         },
+         "say": {
+          "1": "Sekarang, ya.",
+          "2": "Sekarang ni? Ya, sangat.",
+          "3": "Ada awak, kek pun nak sampai? Mestilah."
+         },
+         "keys": [
+          "sekarang",
+          "mestilah"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "Don't. I'll cry on the menu.",
+           "ja": "やめて、メニューに涙が落ちる。",
+           "ms": "Jangan. Nanti basah menu ni kena air mata."
+          }
+         ]
+        },
+        {
+         "id": "turn",
+         "cue": {
+          "en": "Ask her the same question",
+          "ja": "同じことを聞き返す"
+         },
+         "say": {
+          "1": "Entahlah. Awak?",
+          "2": "Tak pasti. Awak pula?",
+          "3": "Awak tanya macam awak yang nak ditanya."
+         },
+         "keys": [
+          "entahlah",
+          "awak pula",
+          "nak ditanya"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "...You always did that. Yes. No. I left him in May.",
+           "ja": "…昔からそうだよね。うん。ううん。5月に別れたの。",
+           "ms": "...Awak memang selalu macam tu. Ya. Tak. Saya berpisah dengan dia bulan Mei."
+          }
+         ],
+         "note": {
+          "en": "You hear the question under the question. Say it gently, and only to someone you know well.",
+          "ja": "質問の裏の気持ちに気づいた一言。よく知っている相手にだけ、やさしく言いましょう。"
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [
+      {
+       "id": "job",
+       "cue": {
+        "en": "Ask if she still draws",
+        "ja": "まだ絵を描いているか聞く"
+       },
+       "say": {
+        "1": "Awak masih melukis?",
+        "2": "Awak masih suka melukis tak?",
+        "3": "Cakaplah awak masih conteng semua benda."
+       },
+       "keys": [
+        "melukis",
+        "conteng"
+       ],
+       "answer": [
+        {
+         "en": "On bills, mostly. The electricity company loves me.",
+         "ja": "主に請求書に。電力会社に喜ばれてるよ。",
+         "ms": "Atas bil saja. Syarikat elektrik sayang saya."
+        }
+       ]
+      }
+     ],
+     "open": {
+      "id": "now",
+      "cue": {
+       "en": "Ask what she is doing these days",
+       "ja": "最近どうしているか聞く"
+      },
+      "say": {
+       "1": "Sekarang buat apa?",
+       "2": "Jadi, apa cerita sekarang?",
+       "3": "Enam tahun. Bagi tajuk utama saja."
+      },
+      "keys": [
+       "buat apa",
+       "apa cerita",
+       "tajuk"
+      ],
+      "next": "what",
+      "react": [
+       {
+        "en": "Headlines! OK. New city, old job, one plant alive.",
+        "ja": "見出しね。新しい街、同じ仕事、生き残った鉢植え一つ。",
+        "ms": "Tajuk utama! Okey. Bandar baru, kerja lama, satu pokok masih hidup."
+       }
+      ],
+      "note": {
+       "en": "It lets them choose what to tell first. «Buat apa sekarang?» is too big after six years.",
+       "ja": "何から話すかを相手が選べます。6年ぶりに «Buat apa sekarang?»(今何してるの)では、大きすぎます。"
+      }
+     },
+     "back": {
+      "en": "Back to you. You're still hiding.",
+      "ja": "そっちの話に戻るよ。まだ隠してるでしょ。",
+      "ms": "Balik kepada awak. Awak masih bersembunyi."
+     }
+    },
+    {
+     "id": "school",
+     "label": {
+      "en": "The old days",
+      "ja": "昔の話",
+      "ms": "Zaman sekolah"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "bus",
+       "say": [
+        {
+         "en": "I still tell people about the day we got off at the wrong stop.",
+         "ja": "あの、間違った停留所で降りた日の話、今でも人に話すよ。",
+         "ms": "Sampai sekarang saya cerita kat orang pasal hari kita tersalah turun."
+        }
+       ],
+       "replies": [
+        {
+         "id": "mine",
+         "cue": {
+          "en": "Insist it was her idea",
+          "ja": "言い出したのはそっちだと言う"
+         },
+         "say": {
+          "1": "Itu idea awak!",
+          "2": "Eh, itu idea awak lah!",
+          "3": "Menarik. Dalam versi saya, awak yang pegang peta."
+         },
+         "keys": [
+          "idea awak",
+          "versi saya",
+          "peta"
+         ],
+         "tone": "casual",
+         "next": "teacher",
+         "react": [
+          {
+           "en": "I had the map upside down. That's different.",
+           "ja": "逆さまに持ってただけ。それとこれとは別。",
+           "ms": "Saya pegang terbalik. Itu lain cerita."
+          }
+         ],
+         "note": {
+          "en": "«Dalam versi saya» turns an argument into a game, because memory is allowed to differ.",
+          "ja": "«Dalam versi saya»(私の記憶では)と言えば、言い争いが遊びになります。記憶は食い違っていいのです。"
+         }
+        },
+        {
+         "id": "cow",
+         "cue": {
+          "en": "Ask if she remembers the dog",
+          "ja": "あの犬を覚えているか聞く"
+         },
+         "say": {
+          "1": "Dan anjing tu!",
+          "2": "Anjing tu! Awak ingat tak?",
+          "3": "Awak sengaja tak sebut pasal anjing tu."
+         },
+         "keys": [
+          "anjing",
+          "sengaja"
+         ],
+         "tone": "casual",
+         "next": "teacher",
+         "react": [
+          {
+           "en": "It had your lunch. It earned your lunch.",
+           "ja": "お弁当を取られたね。あれは犬の勝ち。",
+           "ms": "Anjing tu makan bekal awak. Memang layak pun."
+          }
+         ]
+        },
+        {
+         "id": "miss",
+         "cue": {
+          "en": "Say you miss being that lost",
+          "ja": "あんなふうに迷うのが懐かしいと言う"
+         },
+         "say": {
+          "1": "Hari tu seronok.",
+          "2": "Terus terang, itu antara hari terbaik saya.",
+          "3": "Lepas tu saya tak pernah sesat macam tu lagi. Rindu."
+         },
+         "keys": [
+          "seronok",
+          "hari terbaik",
+          "sesat",
+          "rindu"
+         ],
+         "tone": "warm",
+         "next": "teacher",
+         "react": [
+          {
+           "en": "Now we have phones, and nobody gets off at the wrong stop.",
+           "ja": "今はスマホがあるから、誰も間違えて降りないもんね。",
+           "ms": "Sekarang semua ada telefon, tiada siapa tersalah turun lagi."
+          }
+         ]
+        }
+       ],
+       "again": {
+        "en": "We were at the wrong stop. In the story, I mean.",
+        "ja": "間違った停留所の話、途中だったね。",
+        "ms": "Tadi kita kat perhentian yang salah. Dalam cerita tu."
+       }
+      },
+      {
+       "id": "teacher",
+       "say": [
+        {
+         "en": "Mr Chan died last year. Did you hear?",
+         "ja": "チャン先生、去年亡くなったんだって。聞いた？",
+         "ms": "Cikgu Chan meninggal tahun lepas. Awak tahu?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "sorry",
+         "cue": {
+          "en": "You did not know",
+          "ja": "知らなかった"
+         },
+         "say": {
+          "1": "Alamak. Saya tak tahu.",
+          "2": "Aduh, saya tak dengar pun khabar tu.",
+          "3": "Tak tahu... Saya masih hutang karangan dengan dia."
+         },
+         "keys": [
+          "tak tahu",
+          "tak dengar",
+          "karangan"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "He kept a drawer of them. All the essays he never got.",
+           "ja": "先生、出されなかった作文の分まで、引き出しを空けてたらしいよ。",
+           "ms": "Dia simpan satu laci untuk semua karangan yang tak pernah dihantar."
+          }
+         ],
+         "note": {
+          "en": "A small unfinished thing says more than «takziah». Among old friends it can be sad and funny at once.",
+          "ja": "«takziah»(お悔やみ)より、小さなやり残しのほうが多くを語ります。旧友となら、悲しくて可笑しい話もできます。"
+         }
+        },
+        {
+         "id": "story",
+         "cue": {
+          "en": "Remember something he said",
+          "ja": "先生の言葉を思い出す"
+         },
+         "say": {
+          "1": "Dia baik dengan saya.",
+          "2": "Saya masih pegang satu pesan dia.",
+          "3": "\"Baca kuat-kuat. Kalau tersangkut, ayat tu yang rosak.\""
+         },
+         "keys": [
+          "baik",
+          "pesan",
+          "baca kuat"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "You sounded exactly like him just then.",
+           "ja": "今の、先生にそっくりだった。",
+           "ms": "Bunyi macam dia betul tadi."
+          }
+         ]
+        },
+        {
+         "id": "went",
+         "cue": {
+          "en": "Ask if she went to the funeral",
+          "ja": "お葬式に行ったのか聞く"
+         },
+         "say": {
+          "1": "Awak pergi?",
+          "2": "Awak pergi ke pengebumian dia?",
+          "3": "Ramai ke antara kita yang datang?"
+         },
+         "keys": [
+          "pergi",
+          "pengebumian",
+          "ramai"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "Nine of us. I looked for you.",
+           "ja": "9人。あなたを探しちゃった。",
+           "ms": "Sembilan orang. Saya cari awak."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [
+      {
+       "id": "who",
+       "cue": {
+        "en": "Ask who she still sees",
+        "ja": "今も会う人がいるか聞く"
+       },
+       "say": {
+        "1": "Awak masih jumpa siapa?",
+        "2": "Masih jumpa kawan-kawan sekolah?",
+        "3": "Siapa yang jadi tepat macam kita ramal?"
+       },
+       "keys": [
+        "masih jumpa",
+        "kawan sekolah",
+        "ramal"
+       ],
+       "answer": [
+        {
+         "en": "Remember the boy who sold pens? He owns a bank. Well, a branch.",
+         "ja": "ペンを売ってた子、覚えてる？銀行を持ってるよ。まあ、支店長だけど。",
+         "ms": "Ingat budak yang jual pen? Dia ada bank sekarang. Okey, satu cawangan."
+        }
+       ]
+      }
+     ],
+     "open": {
+      "id": "school",
+      "cue": {
+       "en": "Bring up the school bus",
+       "ja": "通学バスの話を出す"
+      },
+      "say": {
+       "1": "Ingat bas tu?",
+       "2": "Awak ingat lagi bas nombor 9?",
+       "3": "Bulan lepas saya naik bas nombor 9. Bau dia masih sama."
+      },
+      "keys": [
+       "ingat",
+       "bas",
+       "nombor 9"
+      ],
+      "next": "bus",
+      "react": [
+       {
+        "en": "Oranges and wet socks!",
+        "ja": "みかんと濡れた靴下の匂い！",
+        "ms": "Limau dengan stoking basah!"
+       }
+      ]
+     },
+     "back": {
+      "en": "The old days. It's safer there.",
+      "ja": "昔話に戻ろうか。そのほうが安全だし。",
+      "ms": "Zaman dulu. Di situ lagi selamat."
+     }
+    },
+    {
+     "id": "silence",
+     "label": {
+      "en": "The silent years",
+      "ja": "連絡がなかった6年",
+      "ms": "Tahun-tahun yang sepi"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "why",
+       "say": [
+        {
+         "en": "Can I say something? I thought I'd done something wrong.",
+         "ja": "言っていい？私、何か悪いことしたのかなって思ってた。",
+         "ms": "Boleh saya cakap sesuatu? Saya ingat saya ada buat salah."
+        }
+       ],
+       "replies": [
+        {
+         "id": "sorry",
+         "cue": {
+          "en": "No, never. It was me",
+          "ja": "違う、悪いのは私"
+         },
+         "say": {
+          "1": "Tak pernah. Maafkan saya.",
+          "2": "Tak! Awak tak buat salah. Semua salah saya.",
+          "3": "Awak? Tak pernah. Saya malu, lepas tu makin lama makin susah."
+         },
+         "keys": [
+          "tak pernah",
+          "salah saya",
+          "malu",
+          "maaf"
+         ],
+         "tone": "warm",
+         "next": "now2",
+         "react": [
+          {
+           "en": "Late how? I was right here.",
+           "ja": "言い出せない？ずっとここにいたのに。",
+           "ms": "Susah apa? Saya memang ada saja di sini."
+          }
+         ],
+         "note": {
+          "en": "It explains the silence honestly: shame first, then time. She can recognise that, because everybody has done it.",
+          "ja": "沈黙の理由を正直に説明しています。最初は気まずさ、次に時間。誰にでも覚えがあることです。"
+         }
+        },
+        {
+         "id": "both",
+         "cue": {
+          "en": "Admit you thought the same about her",
+          "ja": "自分も同じことを思っていたと言う"
+         },
+         "say": {
+          "1": "Saya pun fikir macam tu!",
+          "2": "Saya ingat awak yang marah saya!",
+          "3": "Enam tahun, dua-dua tunggu. Bijak betul kita."
+         },
+         "keys": [
+          "fikir macam tu",
+          "marah",
+          "dua-dua"
+         ],
+         "tone": "warm",
+         "next": "now2",
+         "react": [
+          {
+           "en": "We should get a prize. A very small one.",
+           "ja": "賞をもらえるね。とっても小さいやつ。",
+           "ms": "Kita patut dapat hadiah. Yang kecil saja."
+          }
+         ],
+         "note": {
+          "en": "The blame is shared out equally and turned into a joke. Now neither of you has to say sorry first.",
+          "ja": "責任を半分ずつにして、笑いに変えています。これで、どちらも先に謝らずに済みます。"
+         }
+        },
+        {
+         "id": "defend",
+         "cue": {
+          "en": "Say she did not write either",
+          "ja": "そっちも連絡くれなかったと言う"
+         },
+         "say": {
+          "1": "Awak pun tak hantar mesej.",
+          "2": "Awak pun boleh telefon saya, kan."
+         },
+         "keys": [
+          "awak pun"
+         ],
+         "tone": "blunt",
+         "next": "now2",
+         "react": [
+          {
+           "en": "...I did, actually. Twice.",
+           "ja": "…したよ、実は。2回。",
+           "ms": "...Saya ada hubungi. Dua kali."
+          }
+         ],
+         "off": {
+          "en": "She just showed you a hurt, and this throws it back. Take it first («Bukan salah awak»), and compare later, if at all.",
+          "ja": "傷ついた気持ちを見せてくれたのに、投げ返しています。まず «Bukan salah awak»(あなたは悪くない)と受け止め、比べるのはあとにしましょう。"
+         }
+        }
+       ],
+       "again": {
+        "en": "You still haven't told me why you disappeared.",
+        "ja": "どうして消えたのか、まだ聞いてないよ。",
+        "ms": "Awak masih belum cakap kenapa awak hilang."
+       }
+      },
+      {
+       "id": "now2",
+       "say": [
+        {
+         "en": "Well. We're here now. And you're eating my half of the cake.",
+         "ja": "まあ、今ここにいるしね。それ、私の分のケーキなんだけど。",
+         "ms": "Tak apalah. Sekarang kita dah di sini. Dan awak tengah makan kek saya."
+        }
+       ],
+       "replies": [
+        {
+         "id": "steal",
+         "cue": {
+          "en": "Take another bite",
+          "ja": "もう一口食べる"
+         },
+         "say": {
+          "1": "Maaf. *ambil lagi*",
+          "2": "Saya ganti balik. Kek enam tahun.",
+          "3": "Awak hutang saya. Anjing tu makan bekal saya."
+         },
+         "keys": [
+          "maaf",
+          "ganti",
+          "hutang",
+          "bekal"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "There you are. There's my friend.",
+           "ja": "それそれ。それでこそ私の友達。",
+           "ms": "Ha, itulah dia. Itulah kawan saya."
+          }
+         ]
+        },
+        {
+         "id": "thanks",
+         "cue": {
+          "en": "Thank her for writing first",
+          "ja": "先に連絡してくれてありがとうと言う"
+         },
+         "say": {
+          "1": "Terima kasih sebab hubungi saya.",
+          "2": "Terima kasih sebab mula dulu. Berani awak.",
+          "3": "Mesti ada seorang yang berani. Nasib baik awak."
+         },
+         "keys": [
+          "terima kasih",
+          "mula dulu",
+          "berani"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "I had wine. Bravery was mostly wine.",
+           "ja": "ワイン飲んでたから。勇気の正体は、だいたいワイン。",
+           "ms": "Saya tulis pukul dua pagi. Berani sebab mengantuk."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "silence",
+      "cue": {
+       "en": "Say you should have written",
+       "ja": "連絡すればよかったと言う"
+      },
+      "say": {
+       "1": "Maaf saya tak hubungi awak.",
+       "2": "Saya patut hubungi awak dulu. Maaf.",
+       "3": "Setiap tahun baru saya tulis mesej. Tak pernah hantar."
+      },
+      "keys": [
+       "maaf",
+       "hubungi",
+       "mesej",
+       "hantar"
+      ],
+      "next": "why",
+      "react": [
+       {
+        "en": "...Every year? You idiot. I'd have cried.",
+        "ja": "…毎年？ばか。泣いちゃうじゃん。",
+        "ms": "...Setiap tahun? Bodohnya awak. Mesti saya menangis."
+       }
+      ],
+      "note": {
+       "en": "The unsent message proves you did not forget her. It is an apology with evidence.",
+       "ja": "送れなかったメッセージが、忘れていなかった証拠になります。証拠つきの「ごめん」です。"
+      }
+     },
+     "back": {
+      "en": "We were talking about the quiet part.",
+      "ja": "連絡しなかった頃の話、途中だったね。",
+      "ms": "Tadi kita cakap pasal masa kita senyap tu."
+     }
+    },
+    {
+     "id": "again",
+     "label": {
+      "en": "Meeting again",
+      "ja": "また会う約束",
+      "ms": "Berjumpa lagi"
+     },
+     "start": "you",
+     "beats": [
+      {
+       "id": "when",
+       "say": [
+        {
+         "en": "So let's be different. When?",
+         "ja": "だから、違うことしよう。いつにする？",
+         "ms": "Jadi kita buat lain. Bila?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "date",
+         "cue": {
+          "en": "Name a day",
+          "ja": "日を決める"
+         },
+         "say": {
+          "1": "Sabtu depan?",
+          "2": "Apa kata Sabtu pertama bulan depan?",
+          "3": "Sabtu pertama. Setiap bulan. Hujan atau ribut."
+         },
+         "keys": [
+          "sabtu",
+          "pertama",
+          "setiap bulan"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "It's in my phone. Look. It's real.",
+           "ja": "スマホに入れた。ほら、本物の予定。",
+           "ms": "Dah masuk telefon saya. Tengok. Betul-betul ni."
+          }
+         ],
+         "note": {
+          "en": "«Nanti kita jumpa» is a wish. A day is a plan. Friends who name the day are the ones who meet.",
+          "ja": "«Nanti kita jumpa»(また会おうね)は願い、日にちは予定。日を決めた友達だけが、本当に会えます。"
+         }
+        },
+        {
+         "id": "walk",
+         "cue": {
+          "en": "Suggest riding the old bus together",
+          "ja": "あのバスに一緒に乗ろうと誘う"
+         },
+         "say": {
+          "1": "Jom naik bas tu.",
+          "2": "Jom naik bas nombor 9 lagi, sampai hujung.",
+          "3": "Perhentian yang salah, Ahad depan, pukul sepuluh?"
+         },
+         "keys": [
+          "bas",
+          "nombor 9",
+          "perhentian",
+          "ahad"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "I'll bring the map. You bring lunch. Two lunches.",
+           "ja": "地図は私が。お弁当はそっちね。二つ。犬の分も。",
+           "ms": "Saya bawa peta. Awak bawa bekal. Dua bekal."
+          }
+         ],
+         "note": {
+          "en": "A place, a day and a time. «Nanti kita jumpa lagi» has none, which is why it never happens.",
+          "ja": "場所と曜日と時間。«Nanti kita jumpa lagi»(また会おうね)には一つもないので、実現しないのです。"
+         }
+        },
+        {
+         "id": "busy",
+         "cue": {
+          "en": "Say you will check your calendar",
+          "ja": "予定を確認すると言う"
+         },
+         "say": {
+          "1": "Saya kena semak jadual.",
+          "2": "Saya semak dulu, tapi memang saya nak.",
+          "3": "Bulan ni kelam-kabut. Malam ni saya hantar dua tarikh?"
+         },
+         "keys": [
+          "jadual",
+          "semak",
+          "dua tarikh"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "Tonight. If I don't hear from you, I'm sending the dog.",
+           "ja": "今夜だよ。連絡がなかったら、犬を送りこむから。",
+           "ms": "Malam ni. Kalau tak ada mesej, saya hantar anjing tu."
+          }
+         ],
+         "note": {
+          "en": "«Tengoklah nanti» sounds like no after six years of silence. «Dua tarikh malam ni» sounds like yes.",
+          "ja": "6年ぶりでは «Tengoklah nanti»(そのうちね)は「いいえ」に聞こえます。«Dua tarikh malam ni»(今夜、候補を二つ)なら「はい」です。"
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "again",
+      "cue": {
+       "en": "Say you must meet again",
+       "ja": "また会おうと言う"
+      },
+      "say": {
+       "1": "Jom jumpa lagi.",
+       "2": "Kita kena jumpa lagi macam ni.",
+       "3": "Jangan tunggu enam tahun lagi, ya."
+      },
+      "keys": [
+       "jumpa lagi",
+       "enam tahun"
+      ],
+      "next": "when",
+      "react": [
+       {
+        "en": "Everyone says that. \"We must do this again.\"",
+        "ja": "みんなそう言うんだよね。「また会おう」って。",
+        "ms": "Semua orang cakap macam tu. \"Nanti kita jumpa lagi.\""
+       }
+      ]
+     },
+     "back": {
+      "en": "When are we doing this again?",
+      "ja": "で、次はいつにする？",
+      "ms": "Jadi bila kita jumpa lagi?"
+     }
+    }
+   ],
+   "floor": [
+    {
+     "en": "Your turn. I'm chewing.",
+     "ja": "そっちの番。私、食べてるから。",
+     "ms": "Giliran awak. Saya tengah kunyah."
+    },
+    {
+     "en": "Say something embarrassing about school. I'll wait.",
+     "ja": "学校の恥ずかしい話、一つどうぞ。待ってるから。",
+     "ms": "Cakap satu cerita malu masa sekolah. Saya tunggu."
+    }
+   ],
+   "lost": [
+    {
+     "en": "What? You still mumble!",
+     "ja": "え？相変わらず、もごもご話すね！",
+     "ms": "Apa? Awak masih suka cakap berbisik!"
+    },
+    {
+     "en": "Say it again. That coffee machine hates us.",
+     "ja": "もう一回。コーヒーマシンがうるさくて。",
+     "ms": "Cakap lagi. Mesin kopi ni bising."
+    }
+   ],
+   "moveOn": [
+    {
+     "en": "Never mind. It'll come back to you at 3 am.",
+     "ja": "いいよ。夜中の3時に思い出すって。",
+     "ms": "Tak apa. Nanti pukul tiga pagi awak teringat."
+    }
+   ],
+   "wait": [
+    {
+     "en": "Take your time. I've waited six years.",
+     "ja": "ゆっくりでいいよ。6年待ったんだから。",
+     "ms": "Ambillah masa. Enam tahun pun saya tunggu."
+    }
+   ],
+   "dropped": {
+    "en": "You did the thing. You changed the subject.",
+    "ja": "出た。都合が悪いと話を変える癖。",
+    "ms": "Ha, dah mula. Awak tukar topik."
+   },
+   "wrap": {
+    "en": "Oh no. Is that the time?",
+    "ja": "うそ、もうこんな時間？",
+    "ms": "Alamak. Dah pukul berapa ni?"
+   },
+   "hold": {
+    "en": "Sit down. You're not running off again.",
+    "ja": "座って。また逃げる気？",
+    "ms": "Duduk. Jangan lari lagi."
+   },
+   "goodbye": [
+    {
+     "id": "hug",
+     "cue": {
+      "en": "Say goodbye warmly",
+      "ja": "温かく別れる"
+     },
+     "say": {
+      "1": "Bai! Gembira sangat hari ni.",
+      "2": "Seronok sangat dapat jumpa. Hati-hati balik.",
+      "3": "Mesej bila dah sampai. Kali ni saya jawab."
+     },
+     "keys": [
+      "bai",
+      "seronok",
+      "balik",
+      "mesej"
+     ],
+     "react": [
+      {
+       "en": "You'd better.",
+       "ja": "絶対だよ。",
+       "ms": "Mesti tau."
+      }
+     ],
+     "note": {
+      "en": "It laughs at your own bad record and repairs it in one line.",
+      "ja": "自分の「前科」を笑いながら、一言で挽回しています。"
+     }
+    },
+    {
+     "id": "cake",
+     "cue": {
+      "en": "Give her the last piece",
+      "ja": "最後の一切れをあげる"
+     },
+     "say": {
+      "1": "Awak makan yang akhir ni.",
+      "2": "Ambillah yang terakhir. Memang hak awak.",
+      "3": "Suapan terakhir untuk awak. Jangan beritahu anjing tu."
+     },
+     "keys": [
+      "terakhir",
+      "akhir"
+     ],
+     "react": [
+      {
+       "en": "Now I know you missed me.",
+       "ja": "やっぱり、会いたかったんだね。",
+       "ms": "Sekarang saya tahu awak rindu saya."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "langpartner",
+   "name": "Aina",
+   "avatar": "📒",
+   "kind": "meet",
+   "role": {
+    "en": "Your language exchange partner",
+    "ja": "言語交換の相手",
+    "ms": "Rakan pertukaran bahasa"
+   },
+   "about": {
+    "en": "Wants to learn your language as much as you want to learn this one. Honest about mistakes, collects funny ones in a notebook, and hates apps that say \"Great job!\"",
+    "ja": "あなたの言葉を学びたい気持ちは、あなたと同じくらい強い人。間違いは正直に指摘し、面白い間違いはノートに集めています。何でも「すごい！」とほめるアプリは嫌い。"
+   },
+   "style": {
+    "en": "Say what helps you and what does not. Asking \"Is that natural?\" is better than guessing, and laughing at a mistake is part of the lesson.",
+    "ja": "自分に合うやり方、合わないやり方を伝えましょう。「それ、自然ですか？」と聞くほうが、推測するよりずっといい。間違いを笑うのも、勉強のうちです。"
+   },
+   "goals": [
+    {
+     "id": "correct",
+     "text": {
+      "en": "Tell her how you want to be corrected",
+      "ja": "どう直してほしいかを伝える",
+      "ms": "Beritahu dia cara anda mahu dibetulkan"
+     },
+     "hits": [
+      "correct/how/one",
+      "correct/how/note",
+      "correct/how/less"
+     ]
+    },
+    {
+     "id": "culture",
+     "text": {
+      "en": "Compare a habit without judging it",
+      "ja": "習慣の違いを、良い悪いなしに比べる",
+      "ms": "Bandingkan satu kebiasaan tanpa menghakimi"
+     },
+     "hits": [
+      "habits/lie/same",
+      "habits/lie/ask",
+      "habits/late/different"
+     ]
+    }
+   ],
+   "situations": [
+    {
+     "id": "first",
+     "label": {
+      "en": "Your first meeting",
+      "ja": "初めての日",
+      "ms": "Pertemuan pertama"
+     },
+     "topic": "why",
+     "scene": {
+      "en": "You found each other on a notice board. You have both arrived ten minutes early and pretended to read the menu.",
+      "ja": "掲示板で知り合った二人。どちらも10分早く着いて、メニューを読むふりをしていました。",
+      "ms": "Anda berdua bertemu melalui papan notis. Kedua-duanya sampai sepuluh minit awal dan pura-pura membaca menu."
+     },
+     "hello": {
+      "en": "Hi! Are you the language exchange? I mean, are you the person?",
+      "ja": "こんにちは！言語交換…の方ですか？",
+      "ms": "Hai! Awak pertukaran bahasa tu ke? Maksud saya, orangnya?"
+     }
+    },
+    {
+     "id": "stuck",
+     "label": {
+      "en": "You feel you are not improving",
+      "ja": "上達しない気がする",
+      "ms": "Rasa macam tak maju"
+     },
+     "topic": "stuck",
+     "scene": {
+      "en": "It is your tenth meeting. This week you could not order a sandwich without pointing at it.",
+      "ja": "10回目の約束の日。今週、サンドイッチを頼むのに、指をさすしかありませんでした。",
+      "ms": "Ini pertemuan kesepuluh. Minggu ini anda terpaksa menunjuk untuk memesan sandwic."
+     },
+     "hello": {
+      "en": "Hi! You look like someone who lost a fight with a verb.",
+      "ja": "やあ！動詞と戦って負けた顔をしてるね。",
+      "ms": "Hai! Muka macam kalah bergaduh dengan tatabahasa."
+     }
+    },
+    {
+     "id": "sixty",
+     "label": {
+      "en": "It is always your turn",
+      "ja": "いつも自分の番",
+      "ms": "Asyik giliran awak"
+     },
+     "scene": {
+      "en": "You agreed on half an hour each. For three weeks you have spoken for fifty minutes, and she has had ten.",
+      "ja": "30分ずつの約束。でもこの3週間、あなたが50分、相手は10分しか話していません。",
+      "ms": "Janjinya setengah jam seorang. Sudah tiga minggu anda bercakap lima puluh minit, dan dia cuma sepuluh minit."
+     },
+     "hello": {
+      "en": "Hey. I ordered already. Sorry, I was cold.",
+      "ja": "おつかれ。先に頼んじゃった。寒くて。",
+      "ms": "Hai. Saya dah pesan dulu. Maaf, sejuk."
+     }
+    }
+   ],
+   "greet": [
+    {
+     "id": "nice",
+     "cue": {
+      "en": "Say it is nice to finally meet",
+      "ja": "やっと会えましたねと言う"
+     },
+     "say": {
+      "1": "Hai! Selamat berkenalan.",
+      "2": "Hai! Akhirnya dapat jumpa.",
+      "3": "Betul-betul wujud! Saya was-was tengok gambar tu."
+     },
+     "keys": [
+      "berkenalan",
+      "jumpa",
+      "wujud",
+      "gambar"
+     ],
+     "react": [
+      {
+       "en": "The photo's from a good hair day.",
+       "ja": "あの写真、髪がうまくいった日のなんです。",
+       "ms": "Gambar tu masa rambut saya elok."
+      }
+     ]
+    },
+    {
+     "id": "sorry",
+     "cue": {
+      "en": "Warn her about your level",
+      "ja": "レベルを先に断っておく"
+     },
+     "say": {
+      "1": "Maaf, saya cakap lambat.",
+      "2": "Hai. Saya nak beritahu awal, saya lambat sikit.",
+      "3": "Hai. Lepas kopi kedua, baru lancar."
+     },
+     "keys": [
+      "lambat",
+      "kopi",
+      "lancar"
+     ],
+     "react": [
+      {
+       "en": "Slow is perfect. I can finally use my ears.",
+       "ja": "ゆっくりがいいです。やっと耳がついていける。",
+       "ms": "Lambat pun bagus. Baru telinga saya boleh ikut."
+      }
+     ],
+     "note": {
+      "en": "A small joke about your level is better than an apology. Apologise and people slow down; joke and they relax.",
+      "ja": "レベルのことは、謝るより軽い冗談に。謝ると相手は気をつかい、冗談なら気が楽になります。"
+     }
+    }
+   ],
+   "topics": [
+    {
+     "id": "why",
+     "label": {
+      "en": "Why you learn",
+      "ja": "学ぶ理由",
+      "ms": "Sebab belajar"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "reason",
+       "say": [
+        {
+         "en": "And you? The real reason. Not the one you tell your teacher.",
+         "ja": "そっちは？先生に言うほうじゃなくて、本当の理由で。",
+         "ms": "Awak pula? Sebab sebenar. Bukan yang awak beritahu cikgu."
+        }
+       ],
+       "replies": [
+        {
+         "id": "work",
+         "cue": {
+          "en": "For work, honestly",
+          "ja": "正直、仕事のため"
+         },
+         "say": {
+          "1": "Untuk kerja.",
+          "2": "Terus terang, untuk kerja. Ada mesyuarat.",
+          "3": "Kerja. Penat jadi orang yang senyap dalam mesyuarat."
+         },
+         "keys": [
+          "kerja",
+          "mesyuarat",
+          "senyap"
+         ],
+         "tone": "warm",
+         "next": "dream",
+         "react": [
+          {
+           "en": "Oh, that's a good reason. That's nearly revenge.",
+           "ja": "いい理由ですね。ほとんど復讐じゃないですか。",
+           "ms": "Oh, itu sebab yang bagus. Macam balas dendam pula."
+          }
+         ],
+         "note": {
+          "en": "The feeling behind the reason is what makes a talk start. «Untuk kerja» alone ends one.",
+          "ja": "会話が始まるのは、理由の裏にある気持ちから。«Untuk kerja»(仕事のため)だけでは、そこで終わってしまいます。"
+         }
+        },
+        {
+         "id": "neighbour",
+         "cue": {
+          "en": "To talk to the people around you",
+          "ja": "周りの人と話すため"
+         },
+         "say": {
+          "1": "Untuk berbual dengan jiran.",
+          "2": "Saya nak berbual dengan orang di sekeliling saya.",
+          "3": "Supaya makcik jual buah tak payah guna isyarat tangan."
+         },
+         "keys": [
+          "jiran",
+          "orang sekeliling",
+          "makcik",
+          "buah"
+         ],
+         "tone": "warm",
+         "next": "dream",
+         "react": [
+          {
+           "en": "That's the best kind. Fruit is a very good teacher.",
+           "ja": "一番いい理由です。果物は、いい先生ですよ。",
+           "ms": "Itu yang terbaik. Buah memang cikgu yang bagus."
+          }
+         ],
+         "note": {
+          "en": "One person at one stall says more than «nak bercakap dengan orang tempatan» (talk to local people).",
+          "ja": "«orang tempatan»(地元の人)と話したい、と言うより、一人の人、一つの店のほうがずっと伝わります。"
+         }
+        },
+        {
+         "id": "unsure",
+         "cue": {
+          "en": "You are not sure any more",
+          "ja": "もうよくわからない"
+         },
+         "say": {
+          "1": "Entahlah.",
+          "2": "Terus terang, saya dah lupa.",
+          "3": "Mula-mula cuba, sekarang tak boleh berhenti. Macam drama bersiri."
+         },
+         "keys": [
+          "entahlah",
+          "lupa",
+          "tak boleh berhenti",
+          "drama"
+         ],
+         "tone": "casual",
+         "next": "dream",
+         "react": [
+          {
+           "en": "Season four is where people give up. Stay.",
+           "ja": "第4シーズンでみんな脱落するんです。続けて。",
+           "ms": "Musim keempat orang selalu berhenti. Teruskan."
+          }
+         ]
+        }
+       ],
+       "again": {
+        "en": "You owe me your real reason.",
+        "ja": "本当の理由、まだ聞いてませんよ。",
+        "ms": "Awak masih hutang sebab sebenar."
+       }
+      },
+      {
+       "id": "dream",
+       "say": [
+        {
+         "en": "When will you say \"I speak it\"? What do you need to be able to do?",
+         "ja": "何ができたら、「話せます」って言えますか？",
+         "ms": "Bila awak akan kata \"saya boleh bercakap\"? Apa yang awak perlu boleh buat?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "joke",
+         "cue": {
+          "en": "Make somebody laugh",
+          "ja": "誰かを笑わせること"
+         },
+         "say": {
+          "1": "Buat lawak.",
+          "2": "Bila saya boleh buat orang ketawa.",
+          "3": "Bila orang ketawa sebab isi cakap saya, bukan sebab bunyinya."
+         },
+         "keys": [
+          "lawak",
+          "ketawa"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "You did it twice already. I'm counting.",
+           "ja": "もう2回やってますよ。数えてます。",
+           "ms": "Awak dah buat dua kali. Saya kira."
+          }
+         ]
+        },
+        {
+         "id": "phone",
+         "cue": {
+          "en": "Survive a phone call",
+          "ja": "電話を乗り切ること"
+         },
+         "say": {
+          "1": "Guna telefon.",
+          "2": "Bila saya boleh jawab panggilan telefon.",
+          "3": "Satu panggilan ke bank, tanpa berpeluh."
+         },
+         "keys": [
+          "telefon",
+          "panggilan",
+          "bank",
+          "berpeluh"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "I can't do that in my own language.",
+           "ja": "それ、私は母語でも無理です。",
+           "ms": "Itu dalam bahasa sendiri pun saya tak mampu."
+          }
+         ]
+        },
+        {
+         "id": "angry",
+         "cue": {
+          "en": "Argue and win",
+          "ja": "言い合いで勝つこと"
+         },
+         "say": {
+          "1": "Menang bertengkar.",
+          "2": "Bila saya boleh bertengkar dan menang.",
+          "3": "Bila saya marah, tapi perkataan tetap keluar."
+         },
+         "keys": [
+          "bertengkar",
+          "menang",
+          "marah"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "Practise on me. I'm wrong about most things.",
+           "ja": "私で練習して。だいたい間違ってるから。",
+           "ms": "Berlatihlah dengan saya. Saya selalu salah."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "why",
+      "cue": {
+       "en": "Ask why she is learning your language",
+       "ja": "どうしてあなたの言葉を学んでいるか聞く"
+      },
+      "say": {
+       "1": "Kenapa belajar bahasa saya?",
+       "2": "Apa yang buat awak mula belajar bahasa saya?",
+       "3": "Dalam banyak-banyak bahasa, kenapa bahasa saya?"
+      },
+      "keys": [
+       "kenapa",
+       "mula belajar",
+       "bahasa saya"
+      ],
+      "next": "reason",
+      "react": [
+       {
+        "en": "A song. I sang it for two years before I learned it was about a fish.",
+        "ja": "歌です。2年間歌ってから、魚の歌だと知りました。",
+        "ms": "Sebuah lagu. Dua tahun saya menyanyi, baru tahu lagu tu pasal ikan."
+       }
+      ]
+     },
+     "back": {
+      "en": "The real reason. We were getting somewhere.",
+      "ja": "本当の理由の話、いいところでしたね。",
+      "ms": "Sebab sebenar tadi. Kita baru nak sampai."
+     }
+    },
+    {
+     "id": "correct",
+     "label": {
+      "en": "Corrections",
+      "ja": "間違いの直し方",
+      "ms": "Pembetulan"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "how",
+       "say": [
+        {
+         "en": "How should I do it? Stop you every time, or wait till the end?",
+         "ja": "どうすればいい？毎回止める？それとも最後にまとめて？",
+         "ms": "Macam mana cara yang awak suka? Tegur terus, atau tunggu habis?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "one",
+         "cue": {
+          "en": "Only the big ones, straight away",
+          "ja": "大きい間違いだけ、すぐに"
+         },
+         "say": {
+          "1": "Yang besar saja.",
+          "2": "Yang besar saja, tegur terus.",
+          "3": "Tegur kalau saya biadab, atau terpesan kasut."
+         },
+         "keys": [
+          "besar",
+          "terus",
+          "biadab"
+         ],
+         "tone": "warm",
+         "next": "now",
+         "react": [
+          {
+           "en": "Rude or shoe. Got it. That's a good rule.",
+           "ja": "失礼か、靴。了解です。いいルールですね。",
+           "ms": "Biadab atau kasut. Faham. Peraturan yang bagus."
+          }
+         ],
+         "note": {
+          "en": "You choose which mistakes matter. Learners who set a rule get better corrections and lose less courage.",
+          "ja": "どの間違いが大事かを、自分で決めています。ルールを決めた人のほうが、いい訂正をもらえて、自信もなくしません。"
+         }
+        },
+        {
+         "id": "note",
+         "cue": {
+          "en": "Write them down, tell you at the end",
+          "ja": "メモして、最後に教えて"
+         },
+         "say": {
+          "1": "Tolong catat.",
+          "2": "Boleh catat dan beritahu saya nanti?",
+          "3": "Biar saya habis dulu. Lepas tu tunjuk kerosakannya."
+         },
+         "keys": [
+          "catat",
+          "nanti",
+          "habis dulu",
+          "kerosakan"
+         ],
+         "tone": "warm",
+         "next": "now",
+         "react": [
+          {
+           "en": "I like \"damage\". I'll draw a little map.",
+           "ja": "「被害状況」、いいですね。地図にしましょう。",
+           "ms": "\"Kerosakan\", saya suka. Nanti saya lukis petanya."
+          }
+         ]
+        },
+        {
+         "id": "less",
+         "cue": {
+          "en": "Less, please, you are losing courage",
+          "ja": "少し減らして、自信がなくなる"
+         },
+         "say": {
+          "1": "Jangan banyak sangat.",
+          "2": "Boleh kurang sikit? Saya jadi gementar.",
+          "3": "Kalau semua ditegur, saya balik duduk dengan kucing saja."
+         },
+         "keys": [
+          "banyak sangat",
+          "kurang",
+          "gementar",
+          "kucing"
+         ],
+         "tone": "warm",
+         "next": "now",
+         "react": [
+          {
+           "en": "Oh no, sorry. One a day. Like vitamins.",
+           "ja": "ごめんごめん。1日1個にします、ビタミンみたいに。",
+           "ms": "Alamak, maaf. Satu sehari. Macam vitamin."
+          }
+         ],
+         "note": {
+          "en": "You say what it does to you, then exaggerate, so she can laugh and still change what she does.",
+          "ja": "自分がどうなるかを伝えてから、大げさに。相手は笑いながらも、ちゃんとやり方を変えてくれます。"
+         }
+        }
+       ],
+       "again": {
+        "en": "We didn't decide how I should correct you.",
+        "ja": "どう直すか、まだ決めてませんよ。",
+        "ms": "Kita belum putuskan cara nak betulkan awak."
+       }
+      },
+      {
+       "id": "now",
+       "say": [
+        {
+         "en": "OK, a test. Yesterday you said you were \"membosankan\" at the meeting. Did you mean \"bosan\"?",
+         "ja": "じゃあテスト。昨日、会議で自分は「membosankan」だったって言ったでしょう。「bosan」のつもりだった？",
+         "ms": "Okey, ujian. Semalam awak kata awak \"membosankan\" dalam mesyuarat. Maksud awak \"bosan\", kan?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "yes",
+         "cue": {
+          "en": "Laugh: yes, bored",
+          "ja": "笑って、そう、退屈だった"
+         },
+         "say": {
+          "1": "Ya! Betul.",
+          "2": "Alamak. Ya, itu maksud saya.",
+          "3": "Ya. Tapi bila difikirkan, dua-dua pun betul."
+         },
+         "keys": [
+          "ya",
+          "betul",
+          "maksud",
+          "dua-dua"
+         ],
+         "tone": "warm",
+         "pol": "yes",
+         "react": [
+          {
+           "en": "Into the notebook! Page twelve.",
+           "ja": "ノートに書いておきます！12ページ目。",
+           "ms": "Masuk buku nota! Muka surat dua belas."
+          }
+         ]
+        },
+        {
+         "id": "why",
+         "cue": {
+          "en": "Ask what the difference is",
+          "ja": "違いを教えてもらう"
+         },
+         "say": {
+          "1": "Apa bezanya?",
+          "2": "Sekejap, apa beza dua tu?",
+          "3": "Cakaplah. Semalam saya beritahu orang apa sebenarnya?"
+         },
+         "keys": [
+          "beza",
+          "sebenarnya"
+         ],
+         "tone": "warm",
+         "pol": "no",
+         "react": [
+          {
+           "en": "That you put people to sleep. It was honest, at least.",
+           "ja": "「自分は面白くない人間だ」って。少なくとも正直でしたよ。",
+           "ms": "Yang awak ni orang yang membosankan. Sekurang-kurangnya jujur."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [
+      {
+       "id": "natural",
+       "cue": {
+        "en": "Ask if something sounds natural",
+        "ja": "自然な言い方か聞く"
+       },
+       "say": {
+        "1": "Itu semula jadi tak?",
+        "2": "Bunyinya semula jadi, atau betul saja?",
+        "3": "Awak sendiri cakap macam tu, atau tulis saja?"
+       },
+       "keys": [
+        "semula jadi",
+        "betul",
+        "cakap macam tu"
+       ],
+       "answer": [
+        {
+         "en": "Correct, but it wears a suit. Take the suit off and say it again.",
+         "ja": "正しいけど、スーツを着てる感じ。脱いで、もう一回。",
+         "ms": "Betul, tapi macam pakai sut. Buka sut tu dan cakap sekali lagi."
+        }
+       ],
+       "note": {
+        "en": "«Awak sendiri cakap macam tu?» (would you say that yourself?) is the best question a learner can own. Textbook and street often differ.",
+        "ja": "«Awak sendiri cakap macam tu?»(自分でもそう言う？)は学習者の最強の質問。教科書と普段の言葉はよく食い違います。"
+       }
+      }
+     ],
+     "open": {
+      "id": "correct",
+      "cue": {
+       "en": "Ask her to correct you",
+       "ja": "直してほしいと頼む"
+      },
+      "say": {
+       "1": "Tolong betulkan saya.",
+       "2": "Kalau saya salah, tolong beritahu ya.",
+       "3": "Jangan segan nak tegur. Tolonglah."
+      },
+      "keys": [
+       "betulkan",
+       "salah",
+       "tegur"
+      ],
+      "next": "how",
+      "react": [
+       {
+        "en": "Dangerous words. I have a red pen.",
+        "ja": "危険な発言ですね。赤ペン、持ってますよ。",
+        "ms": "Bahaya ayat tu. Saya ada pen merah."
+       }
+      ],
+      "note": {
+       "en": "«Tolonglah» on its own at the end keeps a direct request warm. At the front, «tolong» sounds like an instruction.",
+       "ja": "最後に一言 «tolonglah» を置くと、率直な頼みが柔らかくなります。文頭の «tolong» は指示のように響きます。"
+      }
+     },
+     "back": {
+      "en": "About those mistakes. Your favourite topic.",
+      "ja": "間違いの話ね。お好きなテーマでしょう。",
+      "ms": "Pasal kesilapan tadi. Topik kegemaran awak."
+     }
+    },
+    {
+     "id": "stuck",
+     "label": {
+      "en": "Feeling stuck",
+      "ja": "伸び悩み",
+      "ms": "Rasa tersekat"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "feel",
+       "say": [
+        {
+         "en": "Tell me exactly when it felt bad. One moment.",
+         "ja": "いつ、どんなときにそう思った？一つだけ、具体的に。",
+         "ms": "Cerita satu detik yang betul-betul rasa teruk."
+        }
+       ],
+       "replies": [
+        {
+         "id": "shop",
+         "cue": {
+          "en": "They answered you in English",
+          "ja": "相手に英語で返された"
+         },
+         "say": {
+          "1": "Dia jawab dalam bahasa Inggeris.",
+          "2": "Saya tanya elok-elok, dia balas dalam bahasa Inggeris.",
+          "3": "Ayat saya dah sempurna. Dia tunjuk menu bergambar."
+         },
+         "keys": [
+          "jawab",
+          "balas",
+          "menu",
+          "sempurna"
+         ],
+         "tone": "warm",
+         "next": "tip",
+         "react": [
+          {
+           "en": "They were being kind. It's the worst kind of kind.",
+           "ja": "親切のつもりなんですよ。一番つらい親切ですね。",
+           "ms": "Mereka nak tolong. Itu jenis tolong yang paling menyakitkan."
+          }
+         ],
+         "note": {
+          "en": "Two short sentences and no complaint. Leave the sad part for the listener to find.",
+          "ja": "短い二文だけで、愚痴はなし。がっかりした気持ちは、聞き手が察してくれます。"
+         }
+        },
+        {
+         "id": "fast",
+         "cue": {
+          "en": "Everyone talked too fast at dinner",
+          "ja": "食事会でみんな速すぎた"
+         },
+         "say": {
+          "1": "Mereka cakap laju sangat.",
+          "2": "Masa makan malam, sejam saya tak faham apa-apa.",
+          "3": "Mereka ketawa, saya pun ketawa. Dua jam."
+         },
+         "keys": [
+          "laju",
+          "tak faham",
+          "ketawa"
+         ],
+         "tone": "warm",
+         "next": "tip",
+         "react": [
+          {
+           "en": "Everybody has done the two-hour laugh. Your cheeks hurt?",
+           "ja": "2時間笑い、みんな通る道です。ほっぺた痛くない？",
+           "ms": "Semua orang pernah buat gelak dua jam tu. Pipi sakit tak?"
+          }
+         ],
+         "note": {
+          "en": "It is not a complaint about language, it is a scene. The listener has been there and feels less alone, and so do you.",
+          "ja": "言葉への愚痴ではなく、情景です。聞き手にも覚えがあり、お互いに気が楽になります。"
+         }
+        },
+        {
+         "id": "brain",
+         "cue": {
+          "en": "Your head just went empty",
+          "ja": "頭が真っ白になった"
+         },
+         "say": {
+          "1": "Saya lupa semua.",
+          "2": "Kepala saya tiba-tiba kosong.",
+          "3": "Nombor telefon sendiri pun lupa. Dalam dua bahasa."
+         },
+         "keys": [
+          "lupa",
+          "kosong",
+          "nombor telefon"
+         ],
+         "tone": "casual",
+         "next": "tip",
+         "react": [
+          {
+           "en": "That's not language. That's lunch. Had you eaten?",
+           "ja": "それは語学じゃなくて、空腹のせい。食べてた？",
+           "ms": "Itu bukan masalah bahasa. Itu lapar. Dah makan ke belum masa tu?"
+          }
+         ]
+        }
+       ],
+       "again": {
+        "en": "That bad moment. You were telling me.",
+        "ja": "つらかった瞬間の話、途中でしたね。",
+        "ms": "Detik teruk tu. Tadi awak nak cerita."
+       }
+      },
+      {
+       "id": "tip",
+       "say": [
+        {
+         "en": "Want advice, or do you just want me to be angry with you?",
+         "ja": "アドバイスがほしい？それとも、一緒に怒ってほしい？",
+         "ms": "Nak nasihat, atau nak saya marah sama-sama?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "angry",
+         "cue": {
+          "en": "Just be angry with you",
+          "ja": "一緒に怒って"
+         },
+         "say": {
+          "1": "Marah sama-sama!",
+          "2": "Marah sama-sama sekejap saja.",
+          "3": "Marah dulu. Nasihat lepas kek."
+         },
+         "keys": [
+          "marah",
+          "kek"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "How DARE they point at the menu! ...Better?",
+           "ja": "よくもメニューを指さしたな！…すっきりした？",
+           "ms": "Berani dia tunjuk menu! ...Lega sikit?"
+          }
+         ],
+         "note": {
+          "en": "Saying which kind of help you want saves both of you. Most sad people get advice they did not order.",
+          "ja": "どちらの助けがほしいかを言えば、お互い楽です。落ち込んだ人は、頼んでもいない助言をもらいがちですから。"
+         }
+        },
+        {
+         "id": "advice",
+         "cue": {
+          "en": "One tip, please",
+          "ja": "一つだけ教えて"
+         },
+         "say": {
+          "1": "Nasihat, tolong.",
+          "2": "Satu petua, kalau ada.",
+          "3": "Satu saja. Yang kecil, boleh buat hari Selasa."
+         },
+         "keys": [
+          "nasihat",
+          "petua",
+          "kecil"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "Same shop, same sentence, five days. On day five they'll answer you properly.",
+           "ja": "同じ店で、同じ一文を、5日続けて。5日目には、ちゃんと返してくれますよ。",
+           "ms": "Kedai sama, ayat sama, lima hari. Hari kelima mereka akan jawab betul-betul."
+          }
+         ],
+         "note": {
+          "en": "You tell them how big the advice should be. Otherwise you get a lecture.",
+          "ja": "助言の大きさを先に伝えています。そうしないと、長い講義が始まります。"
+         }
+        },
+        {
+         "id": "quit",
+         "cue": {
+          "en": "Say maybe you should stop",
+          "ja": "やめたほうがいいのかもと言う"
+         },
+         "say": {
+          "1": "Mungkin saya patut berhenti.",
+          "2": "Kadang-kadang rasa nak putus asa.",
+          "3": "Kucing saya tak pernah tegur tatabahasa saya. Duduk rumah sajalah."
+         },
+         "keys": [
+          "berhenti",
+          "putus asa",
+          "duduk rumah"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "And who would laugh at my fish song? No. Sit.",
+           "ja": "じゃあ、私の魚の歌を誰が笑ってくれるの？だめ、座って。",
+           "ms": "Habis, siapa nak ketawakan lagu ikan saya? Tak boleh. Duduk."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "stuck",
+      "cue": {
+       "en": "Say you feel stuck",
+       "ja": "伸び悩んでいると言う"
+      },
+      "say": {
+       "1": "Saya tak maju-maju.",
+       "2": "Saya rasa macam tak ada kemajuan.",
+       "3": "Bulan Mac dulu saya lagi pandai. Betul."
+      },
+      "keys": [
+       "maju",
+       "kemajuan",
+       "pandai"
+      ],
+      "next": "feel",
+      "react": [
+       {
+        "en": "Ah. The plateau. Sit. Eat something.",
+        "ja": "ああ、停滞期ね。座って、何か食べて。",
+        "ms": "Ah. Fasa mendatar. Duduk. Makan dulu."
+       }
+      ]
+     },
+     "back": {
+      "en": "You said you were stuck. Still stuck?",
+      "ja": "伸び悩んでるって言ってたよね。まだそう？",
+      "ms": "Tadi awak kata tersekat. Masih tersekat?"
+     }
+    },
+    {
+     "id": "habits",
+     "label": {
+      "en": "Strange habits",
+      "ja": "不思議な習慣",
+      "ms": "Kebiasaan yang pelik"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "lie",
+       "say": [
+        {
+         "en": "When someone here says \"I'll try to come\", it means no. Did you know?",
+         "ja": "ここでは「行けたら行く」は、「行かない」って意味です。知ってました？",
+         "ms": "Bila orang sini kata \"nanti saya cuba datang\", maksudnya tidak. Awak tahu?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "same",
+         "cue": {
+          "en": "Say it is the same at home",
+          "ja": "自分の国でも同じと言う"
+         },
+         "say": {
+          "1": "Di tempat saya pun sama!",
+          "2": "Lucunya, di tempat saya pun macam tu juga.",
+          "3": "Kami kata \"nanti saya tengok\". Maksudnya tak akan."
+         },
+         "keys": [
+          "sama",
+          "tempat saya",
+          "nanti saya tengok"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "\"Let me check!\" I'm writing that down.",
+           "ja": "「確認しておくね」！メモします。",
+           "ms": "\"Nanti saya tengok!\" Saya nak catat tu."
+          }
+         ],
+         "note": {
+          "en": "Giving your own country's version keeps it equal: two strange habits, nobody the strange one.",
+          "ja": "自分の国の例も出すと対等になります。変わっているのは習慣で、人ではありません。"
+         }
+        },
+        {
+         "id": "ask",
+         "cue": {
+          "en": "Ask how to know when it means yes",
+          "ja": "本当に来るときの見分け方を聞く"
+         },
+         "say": {
+          "1": "Macam mana nak tahu?",
+          "2": "Jadi macam mana nak tahu kalau betul-betul ya?",
+          "3": "\"Ya\" yang betul tu macam mana rupanya?"
+         },
+         "keys": [
+          "macam mana nak tahu",
+          "betul-betul"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "A real yes asks \"what time?\" No time, no friend.",
+           "ja": "本物は「何時？」って聞きます。時間を聞かない人は来ません。",
+           "ms": "\"Ya\" yang betul akan tanya \"pukul berapa?\" Tak tanya masa, tak datang."
+          }
+         ],
+         "note": {
+          "en": "A question about one small sign, not about «budaya awak» (your culture). Nobody has to speak for a whole country.",
+          "ja": "«budaya awak»(あなたの文化)ではなく、小さなサイン一つを尋ねています。誰も国の代表にならずに済みます。"
+         }
+        },
+        {
+         "id": "rude",
+         "cue": {
+          "en": "Say that is dishonest",
+          "ja": "それは不誠実だと言う"
+         },
+         "say": {
+          "1": "Itu tipu.",
+          "2": "Itu menipu namanya. Kenapa tak cakap tidak saja?"
+         },
+         "keys": [
+          "tipu",
+          "menipu",
+          "tidak saja"
+         ],
+         "tone": "blunt",
+         "react": [
+          {
+           "en": "We think \"no\" is ruder. ...I suppose both are true.",
+           "ja": "「行きません」のほうが失礼に感じるんです。…どちらも一理ありますね。",
+           "ms": "Bagi kami, \"tidak\" lagi biadab. ...Dua-dua pun ada betulnya."
+          }
+         ],
+         "off": {
+          "en": "She was sharing a secret about her own people, and now she has to defend them. Ask first: «Macam mana awak tahu bila dia betul-betul nak?»",
+          "ja": "自分の国の人の秘密を教えてくれたのに、弁護させることになります。まず «Macam mana awak tahu bila dia betul-betul nak?»(本気だとどうわかるの)と聞きましょう。"
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "habits",
+      "cue": {
+       "en": "Ask about something people do here",
+       "ja": "ここの人の習慣について聞く"
+      },
+      "say": {
+       "1": "Kenapa orang sini buat macam tu?",
+       "2": "Boleh saya tanya pasal kebiasaan orang sini?",
+       "3": "Terangkan satu perkara. Orang lain tak nak jawab."
+      },
+      "keys": [
+       "kenapa orang",
+       "kebiasaan",
+       "terangkan"
+      ],
+      "next": "lie",
+      "react": [
+       {
+        "en": "Ooh. My favourite kind of question.",
+        "ja": "おっ、一番好きな質問です。",
+        "ms": "Wah. Jenis soalan kegemaran saya."
+       }
+      ]
+     },
+     "later": [
+      {
+       "id": "late",
+       "say": [
+        {
+         "en": "Tell me something that shocked you when you came here. Be honest.",
+         "ja": "ここに来て、びっくりしたことを教えて。正直に。",
+         "ms": "Cerita satu benda yang mengejutkan awak masa mula-mula datang sini. Jujur."
+        }
+       ],
+       "replies": [
+        {
+         "id": "different",
+         "cue": {
+          "en": "Something small and funny",
+          "ja": "小さくて面白いこと"
+         },
+         "say": {
+          "1": "Semua orang tanya dah makan ke belum!",
+          "2": "Orang asyik tanya \"dah makan?\" Saya jawab betul-betul.",
+          "3": "\"Dah makan?\" Saya kata belum. Terus dihidang nasi."
+         },
+         "keys": [
+          "dah makan",
+          "nasi"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "Ha! It only means hello! Page thirteen.",
+           "ja": "ははは！ただのあいさつですよ！13ページ目。",
+           "ms": "Ha! Itu cuma sapaan! Muka surat tiga belas."
+          }
+         ]
+        },
+        {
+         "id": "miss",
+         "cue": {
+          "en": "Something you now love",
+          "ja": "今では好きになったこと"
+         },
+         "say": {
+          "1": "Orang tak kenal pun tegur saya. Sekarang saya suka.",
+          "2": "Orang yang tak kenal pun ajak berbual. Sekarang saya suka.",
+          "3": "Bila balik kampung, lif senyap. Rindu pula sini."
+         },
+         "keys": [
+          "tak kenal",
+          "suka",
+          "rindu"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "That's it. You're one of us. Sorry.",
+           "ja": "もう仲間ですね。ご愁傷さまです。",
+           "ms": "Habislah. Awak dah jadi orang sini."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "back": {
+      "en": "That strange habit. I have another one.",
+      "ja": "不思議な習慣、もう一つありますよ。",
+      "ms": "Kebiasaan pelik tadi. Saya ada satu lagi."
+     }
+    },
+    {
+     "id": "time",
+     "label": {
+      "en": "Sharing the time",
+      "ja": "時間の分け方",
+      "ms": "Membahagi masa"
+     },
+     "start": "you",
+     "beats": [
+      {
+       "id": "swap",
+       "say": [
+        {
+         "en": "Can I try to tell you about my weekend? In your language? It'll be short.",
+         "ja": "週末の話を、あなたの言葉でしてみてもいい？短いけど。",
+         "ms": "Boleh saya cuba cerita pasal hujung minggu saya? Dalam bahasa awak? Pendek saja."
+        }
+       ],
+       "replies": [
+        {
+         "id": "yes",
+         "cue": {
+          "en": "Of course, take your time",
+          "ja": "もちろん、ゆっくりどうぞ"
+         },
+         "say": {
+          "1": "Mestilah! Perlahan-lahan.",
+          "2": "Mestilah. Ambil masa seberapa lama pun.",
+          "3": "Silakan. Kek ada, masa pun ada."
+         },
+         "keys": [
+          "mestilah",
+          "perlahan",
+          "masa",
+          "silakan"
+         ],
+         "tone": "warm",
+         "pol": "yes",
+         "react": [
+          {
+           "en": "*takes a deep breath* OK. \"Saturday. I. Bought. A. Fish.\"",
+           "ja": "*深呼吸して* では。「土曜日。私は。魚を。買いました。」",
+           "ms": "*tarik nafas panjang* Okey. \"Sabtu. Saya. Beli. Ikan.\""
+          }
+         ],
+         "set": {
+          "fish": {
+           "en": "the fish",
+           "ja": "魚",
+           "ms": "ikan"
+          }
+         }
+        },
+        {
+         "id": "clock",
+         "cue": {
+          "en": "Set a timer so it stays fair",
+          "ja": "タイマーをかけて公平に"
+         },
+         "say": {
+          "1": "Ya. Saya pasang pemasa.",
+          "2": "Ya, dan lepas ni kita guna pemasa.",
+          "3": "Ya. Biar telefon jadi hakim. Saya tak boleh dipercayai."
+         },
+         "keys": [
+          "pemasa",
+          "hakim",
+          "dipercayai"
+         ],
+         "tone": "warm",
+         "pol": "yes",
+         "react": [
+          {
+           "en": "Thirty minutes each. When it rings, even mid-fish.",
+           "ja": "30分ずつ。鳴ったら、魚の途中でも交代で。",
+           "ms": "Tiga puluh minit seorang. Bila berbunyi, tengah cerita ikan pun berhenti."
+          }
+         ],
+         "set": {
+          "fish": {
+           "en": "the fish",
+           "ja": "魚",
+           "ms": "ikan"
+          }
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "time",
+      "cue": {
+       "en": "Say it is her turn now",
+       "ja": "今度はあなたの番だと言う"
+      },
+      "say": {
+       "1": "Sekarang giliran awak.",
+       "2": "Saya dah cakap banyak sangat. Sekarang masa awak.",
+       "3": "Selama ni saya curi masa awak. Giliran awak."
+      },
+      "keys": [
+       "giliran awak",
+       "banyak sangat",
+       "curi masa"
+      ],
+      "next": "swap",
+      "react": [
+       {
+        "en": "...I didn't want to say anything. Thank you.",
+        "ja": "…言い出せなくて。ありがとう。",
+        "ms": "...Saya segan nak cakap. Terima kasih."
+       }
+      ],
+      "note": {
+       "en": "You name the unfairness before she has to. It is the easiest moment to fix it.",
+       "ja": "相手が言い出す前に、不公平を自分から口にしています。直すなら、このときが一番簡単です。"
+      }
+     },
+     "later": [
+      {
+       "id": "fishy",
+       "say": [
+        {
+         "en": "So, about {fish}. Did you understand my story?",
+         "ja": "それで、{fish}の話。わかった？",
+         "ms": "Jadi, pasal {fish} tu. Awak faham cerita saya?"
+        }
+       ],
+       "needs": [
+        "fish"
+       ],
+       "replies": [
+        {
+         "id": "all",
+         "cue": {
+          "en": "Every word, and it was good",
+          "ja": "全部わかった、面白かった"
+         },
+         "say": {
+          "1": "Faham! Bagus!",
+          "2": "Setiap patah. Seronok cerita tu.",
+          "3": "Setiap patah. Risau pula saya pasal ikan tu."
+         },
+         "keys": [
+          "faham",
+          "setiap patah",
+          "risau"
+         ],
+         "tone": "warm",
+         "pol": "yes",
+         "react": [
+          {
+           "en": "You understood the fish! I'm so happy.",
+           "ja": "魚、伝わった！うれしい。",
+           "ms": "Awak faham pasal ikan tu! Gembiranya saya."
+          }
+         ],
+         "note": {
+          "en": "You react to the story, not the grammar. For a learner that is the highest mark.",
+          "ja": "文法ではなく、話の中身に反応しています。学習者には、それが最高の評価です。"
+         }
+        },
+        {
+         "id": "one",
+         "cue": {
+          "en": "Yes, and one small thing",
+          "ja": "わかった、一つだけ"
+         },
+         "say": {
+          "1": "Faham. Satu perkara kecil?",
+          "2": "Faham, bagus sangat. Boleh saya tegur satu?",
+          "3": "Faham semua. Cuma satu perkataan tu hampir jadikan kisah cinta."
+         },
+         "keys": [
+          "satu perkara",
+          "tegur satu",
+          "kisah cinta"
+         ],
+         "tone": "casual",
+         "pol": "yes",
+         "react": [
+          {
+           "en": "With the fish? Oh no. Which word?!",
+           "ja": "魚と？！うそ、どの言葉？！",
+           "ms": "Dengan ikan? Alamak. Perkataan mana?!"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "back": {
+      "en": "Whose minutes are these?",
+      "ja": "今、どっちの時間でしたっけ？",
+      "ms": "Sekarang ni masa siapa?"
+     }
+    }
+   ],
+   "floor": [
+    {
+     "en": "Say anything. Mistakes are free today.",
+     "ja": "何か話して。今日は間違い放題です。",
+     "ms": "Cakaplah apa saja. Hari ni kesilapan percuma."
+    },
+    {
+     "en": "You choose the topic. I choose the cake.",
+     "ja": "話題はそちら、ケーキは私が選ぶから。",
+     "ms": "Awak pilih topik. Saya pilih kek."
+    }
+   ],
+   "lost": [
+    {
+     "en": "Hmm. I got half of that. The nice half. Again?",
+     "ja": "うーん、半分わかった。いいほうの半分。もう一回？",
+     "ms": "Hmm. Saya faham separuh. Separuh yang bagus. Sekali lagi?"
+    },
+    {
+     "en": "Try it with easier words. That's what I do.",
+     "ja": "もっと簡単な言葉で言ってみて。私もいつもそうしてる。",
+     "ms": "Cuba guna perkataan lebih mudah. Saya pun selalu buat macam tu."
+    }
+   ],
+   "moveOn": [
+    {
+     "en": "Never mind. We'll find it in the dictionary later.",
+     "ja": "いいよ、あとで辞書で探そう。",
+     "ms": "Tak apa. Nanti kita cari dalam kamus."
+    }
+   ],
+   "wait": [
+    {
+     "en": "Think. The silence is part of the lesson.",
+     "ja": "考えて。沈黙も授業のうち。",
+     "ms": "Fikir dulu. Diam pun sebahagian daripada pelajaran."
+    }
+   ],
+   "dropped": {
+    "en": "You escaped a question earlier. I wrote it down.",
+    "ja": "さっき質問から逃げたでしょう。メモしてあります。",
+    "ms": "Tadi awak lari daripada satu soalan. Saya dah catat."
+   },
+   "wrap": {
+    "en": "My notebook's full. Same time next week?",
+    "ja": "ノートがいっぱい。来週も同じ時間でいい？",
+    "ms": "Buku nota saya dah penuh. Minggu depan masa yang sama?"
+   },
+   "hold": {
+    "en": "Wait, one more for the notebook.",
+    "ja": "待って、ノートにもう一つだけ。",
+    "ms": "Kejap, satu lagi untuk buku nota."
+   },
+   "goodbye": [
+    {
+     "id": "week",
+     "cue": {
+      "en": "Yes, same time next week",
+      "ja": "うん、来週も同じ時間に"
+     },
+     "say": {
+      "1": "Ya! Jumpa minggu depan.",
+      "2": "Minggu depan, masa sama. Saya bawa kesilapan baru.",
+      "3": "Minggu depan. Nanti saya bawa cerita baru."
+     },
+     "keys": [
+      "minggu depan",
+      "masa sama",
+      "kesilapan"
+     ],
+     "react": [
+      {
+       "en": "And I'll bring the fish song.",
+       "ja": "私は魚の歌を用意しておくね。",
+       "ms": "Dan saya bawa lagu ikan tu."
+      }
+     ]
+    },
+    {
+     "id": "thanks",
+     "cue": {
+      "en": "Thank her for being patient",
+      "ja": "付き合ってくれてありがとうと言う"
+     },
+     "say": {
+      "1": "Terima kasih sebab sabar.",
+      "2": "Terima kasih sebab sabar sangat dengan saya.",
+      "3": "Terima kasih. Hari ni saya kurang takut nak bercakap."
+     },
+     "keys": [
+      "terima kasih",
+      "sabar",
+      "kurang takut"
+     ],
+     "react": [
+      {
+       "en": "That's the nicest thing in the whole notebook.",
+       "ja": "ノートの中で、一番うれしい言葉です。",
+       "ms": "Itu ayat paling manis dalam buku nota ni."
+      }
+     ],
+     "note": {
+      "en": "It tells her what changed in you because of her. Teachers, official or not, live on that.",
+      "ja": "彼女のおかげで自分がどう変わったかを伝えています。教える人にとって、何よりの言葉です。"
+     }
+    }
+   ]
+  }
+ ]
+}

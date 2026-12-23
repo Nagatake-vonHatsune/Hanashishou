@@ -62,10 +62,19 @@ try {
   await page.getByTestId('arena-place').first().waitFor();
   const places = await page.getByTestId('arena-place').count();
   const partners = await page.getByTestId('arena-partner').count();
-  check(places >= 3 && partners >= 8, `the arena lists ${places} places and ${partners} partners`);
+  check(places >= 12 && partners >= 28, `the arena lists ${places} places and ${partners} partners`);
   check((await page.locator('[data-testid=arena-place][data-id=mamak] [data-testid=arena-partner]').count()) === 4, 'four people to talk to at the mamak');
   await shot('places');
   await fits('places');
+  await page.getByTestId('arena-kind-work').click();
+  const atWork = await page.getByTestId('arena-partner').count();
+  check(atWork >= 4 && atWork < partners, `the list can show only people from work (${atWork})`);
+  await page.getByTestId('arena-surprise').click();
+  await page.getByTestId('arena-setup').waitFor();
+  check(await vis(page.getByTestId('arena-goals')), '"Choose someone for me" opens a set-up, with something to try');
+  await page.goto(`${URL}#/arena`);
+  await page.getByTestId('arena-kind-all').click();
+  check((await page.getByTestId('arena-partner').count()) === partners, 'and everyone is back with one tap');
 
   // The waiter starts.
   await page.locator('[data-testid=arena-partner][data-id="mamak/staff"]').click();
@@ -107,6 +116,7 @@ try {
     await page.waitForTimeout(100);
   }
   check(await vis(page.getByTestId('arena-done')), 'saying goodbye ends the talk');
+  check((await page.locator('[data-testid=arena-goals-after] li').count()) >= 1, 'the end shows which things to try were done');
   check((await page.getByTestId('arena-skill').count()) >= 2, 'the end shows what the learner did to keep it going');
   await shot('after');
   await fits('after');

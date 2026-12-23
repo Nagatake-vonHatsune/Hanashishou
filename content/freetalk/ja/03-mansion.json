@@ -17,6 +17,7 @@
    "id": "neighbour",
    "name": "田中さん",
    "avatar": "🌿",
+   "kind": "meet",
    "role": {
     "en": "Your neighbour",
     "ja": "お隣の田中さん",
@@ -30,6 +31,34 @@
     "en": "です and ます, warm and unhurried. You will meet again tomorrow, so say sorry early, ask gently, and thank Tanaka-san for the last kindness (この前はありがとうございました).",
     "ms": "Guna です dan ます, mesra dan tidak tergesa-gesa. Anda akan berjumpa lagi esok, jadi minta maaf awal, minta dengan lembut, dan ucap terima kasih atas kebaikan yang lepas (この前はありがとうございました)."
    },
+   "goals": [
+    {
+     "id": "noise",
+     "text": {
+      "en": "Settle the noise and stay friends",
+      "ja": "音の問題を、仲よく解決する",
+      "ms": "Selesaikan hal bising dan kekal berbaik"
+     },
+     "hits": [
+      "noise/loud/sorry",
+      "noise/bother"
+     ]
+    },
+    {
+     "id": "plant",
+     "text": {
+      "en": "Learn about the plants",
+      "ja": "植物について教えてもらう",
+      "ms": "Tahu tentang pokok-pokoknya"
+     },
+     "hits": [
+      "plant/kind/ask",
+      "plant/water",
+      "plant/bloom/bring",
+      "plant/bloom/wow"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "lift",
@@ -1139,6 +1168,7 @@
    "id": "guard",
    "name": "管理人さん",
    "avatar": "🛡️",
+   "kind": "service",
    "role": {
     "en": "The building caretaker",
     "ja": "管理人さん",
@@ -1152,6 +1182,33 @@
     "en": "です and ます, facts in order: your room number, who, when. Start with すみません and end with お世話になります or a kind word.",
     "ms": "Guna です dan ます, fakta mengikut turutan: nombor bilik, siapa, bila. Mula dengan すみません dan akhiri dengan お世話になります atau kata-kata yang baik."
    },
+   "goals": [
+    {
+     "id": "rules",
+     "text": {
+      "en": "Get your visitor in by the rules",
+      "ja": "決まりを守って、お客さんを入れてもらう",
+      "ms": "Bawa masuk pelawat ikut peraturan"
+     },
+     "hits": [
+      "visitor/who/full",
+      "visitor/who/rules"
+     ]
+    },
+    {
+     "id": "him",
+     "text": {
+      "en": "Ask about the guard's own day",
+      "ja": "相手自身のことも聞く",
+      "ms": "Tanya tentang hari pengawal itu sendiri"
+     },
+     "hits": [
+      "him/long",
+      "him/strange",
+      "him/open"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "visitor",

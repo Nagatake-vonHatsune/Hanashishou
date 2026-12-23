@@ -2,10 +2,10 @@ import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import { checkPartner } from '../../scripts/freetalk-content';
-import { lineAbove, lineAt, nextSkill, review, ScriptedPartner, skillsUsed } from '../../src/freetalk/engine';
+import { goalDone, goalItem, goalsFor, lineAbove, lineAt, nextSkill, review, ScriptedPartner, skillsUsed } from '../../src/freetalk/engine';
 import { asksRepeat, buysTime, isQuestion, normal, polarity, saysBye } from '../../src/freetalk/match';
 import type { TargetLang } from '../../src/content/types';
-import type { Move, Partner, Place } from '../../src/freetalk/types';
+import { PARTNER_KINDS, type Move, type Partner, type Place } from '../../src/freetalk/types';
 import { buildPrompt, ownName, parseWords, wordsToPractise, type PromptChoice } from '../../src/freetalk/prompt';
 import { keyWords, parts, spoken } from '../../src/freetalk/words';
 import type { VocabEntry } from '../../src/store';
@@ -59,6 +59,19 @@ describe.each(LANGS)('free talk content (%s)', (lang) => {
   it('has as many places, people and ideas as English', () => {
     const count = (ps: Place[]) => ps.map((pl) => pl.partners.map((p) => [p.id, p.topics.length, p.situations.length, p.topics.flatMap((t) => [...t.beats, ...(t.later ?? [])].flatMap((b) => b.replies)).length]));
     expect(count(mine)).toEqual(count(places));
+  });
+  it('has at least a dozen places, someone of every kind, and the same kind of person as in English', () => {
+    const who = (ps: Place[]) => ps.flatMap((pl) => pl.partners.map((p) => `${p.id} ${p.kind}`));
+    expect(mine.length).toBeGreaterThanOrEqual(12);
+    for (const k of PARTNER_KINDS) expect(who(mine).filter((x) => x.endsWith(` ${k}`)).length).toBeGreaterThanOrEqual(4);
+    expect(who(mine)).toEqual(who(places));
+  });
+  it('gives something to try with everyone, possible in every situation and never a line that jars', () => {
+    for (const p of mine.flatMap((x) => x.partners)) {
+      expect(p.goals?.length, p.id).toBe(2);
+      for (const s of p.situations) expect(goalsFor(p, s).length, `${p.id}/${s.id}`).toBeGreaterThan(0);
+      for (const g of p.goals!) for (const h of g.hits) expect((goalItem(p, h) as { off?: unknown }).off, `${p.id} ${h}`).toBe(undefined);
+    }
   });
   it('passes the content checks', () => {
     const errors: string[] = [];
@@ -304,6 +317,22 @@ describe('after the talk', () => {
     expect(used.close).toBe(1);
     expect(nextSkill(used)).toBe('ask');
     expect(review(t.log, 2)[0].entry.item!.id).toBe('deep');
+  });
+});
+
+describe('something to try', () => {
+  it('is done once the learner says one of its lines, and not before', () => {
+    const p = partner('mamak', 'friend');
+    const t = talk(p, 'late');
+    t.start('them');
+    const g = p.goals!.find((x) => x.id === 'plan')!;
+    expect(goalDone(p, g, t.log)).toBe(false);
+    t.respond({ kind: 'open', id: 'weekend' });
+    for (let n = 0; n < 6 && !goalDone(p, g, t.log); n++) {
+      const r = t.options().replies;
+      t.respond((r.find((x) => ['yes', 'ok'].includes(x.id)) ?? r[0] ?? t.options().asks[0] ?? t.options().topics[0]).move);
+    }
+    expect(goalDone(p, g, t.log)).toBe(true);
   });
 });
 

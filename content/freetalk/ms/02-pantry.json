@@ -17,6 +17,7 @@
    "id": "boss",
    "name": "Encik Lim",
    "avatar": "🗂️",
+   "kind": "work",
    "role": {
     "en": "Your manager",
     "ja": "上司",
@@ -31,6 +32,32 @@
     "en": "Relaxed but not careless. Call him «Encik Lim», never «awak». Short, positive, true: say how things are, name one problem with one idea, and let him go.",
     "ja": "くだけすぎず、気楽に。「awak」ではなく「Encik Lim」と呼びましょう。短く、前向きに、正直に。状況を伝え、問題を一つ、案を一つ出して、長く引き止めないこと。"
    },
+   "goals": [
+    {
+     "id": "small",
+     "text": {
+      "en": "Ask your boss about the weekend too",
+      "ja": "上司にも週末のことを聞く",
+      "ms": "Tanya bos tentang hujung minggunya juga"
+     },
+     "hits": [
+      "weekend/his"
+     ]
+    },
+    {
+     "id": "honest",
+     "text": {
+      "en": "Say honestly how work is going",
+      "ja": "仕事の状況を正直に話す",
+      "ms": "Beritahu keadaan kerja dengan jujur"
+     },
+     "hits": [
+      "report/status/late",
+      "report/ready/help",
+      "howru/load/honest"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "monday",
@@ -1181,6 +1208,7 @@
    "id": "newbie",
    "name": "Farah",
    "avatar": "🌱",
+   "kind": "work",
    "role": {
     "en": "A new colleague",
     "ja": "新しい同僚",
@@ -1196,6 +1224,34 @@
     "ja": "今回はあなたが迎える側です。小さくて役立つことを教え、自分の失敗談を一つ話し、また聞きやすい雰囲気を作りましょう。",
     "ms": "Kali ini andalah tuan rumah. Tawarkan perkara kecil yang berguna, ceritakan satu kesilapan sendiri, dan mudahkan dia bertanya lagi."
    },
+   "goals": [
+    {
+     "id": "welcome",
+     "text": {
+      "en": "Make the new colleague feel less alone",
+      "ja": "新しい同僚を心細くさせない",
+      "ms": "Buat rakan baharu rasa tidak keseorangan"
+     },
+     "hits": [
+      "first/feel/normal",
+      "first/feel/why",
+      "first/chair/priya",
+      "first/chair/tell"
+     ]
+    },
+    {
+     "id": "tip",
+     "text": {
+      "en": "Give one tip without gossiping",
+      "ja": "うわさ話にせずに、コツを一つ教える",
+      "ms": "Beri satu petua tanpa bergosip"
+     },
+     "hits": [
+      "tips/lim/kind",
+      "tips/lim/ask"
+     ]
+    }
+   ],
    "situations": [
     {
      "id": "lost",

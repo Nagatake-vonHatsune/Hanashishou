@@ -12,10 +12,10 @@ import { loadBuyTime, loadFreeTalk } from '../content/loader';
 import { useFocusKeyListener, useFocusKeys } from '../focus/keys';
 import { tx, txIn } from '../focus/logic';
 import { FocusHeader, toggleSupport, useFocusView, useWakeLock, ViewToggle } from '../focus/ui';
-import { LENGTHS, lineAbove, lineAt, nextSkill, review, ScriptedPartner, SKILLS, skillsUsed, type TalkLength } from '../freetalk/engine';
+import { goalDone, goalsFor, LENGTHS, lineAbove, lineAt, nextSkill, review, ScriptedPartner, SKILLS, skillsUsed, type TalkLength } from '../freetalk/engine';
 import { recordTalkWith, talkRecord } from '../freetalk/record';
 import { keyWords, parts, spoken } from '../freetalk/words';
-import type { FreeTalkIndex, Line, Move, Options, Partner, Place, Say, Situation, Turn } from '../freetalk/types';
+import { PARTNER_KINDS, type FreeTalkIndex, type Line, type Move, type Options, type Partner, type PartnerKind, type Place, type Say, type Situation, type Turn } from '../freetalk/types';
 import { t } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
 import { currentTarget, getProfile, update } from '../store';
@@ -50,16 +50,44 @@ export function FreeTalkScreen({ placeId, partnerId, from }: { placeId?: string;
   return <Places index={index} cls={cls} />;
 }
 
+/** The filter stays as it was when the learner comes back to the list from a talk. */
+let lastKind: PartnerKind | 'all' = 'all';
+
 function Places({ index, cls }: { index: FreeTalkIndex; cls: string }) {
   const profile = useProfile();
   const ui = profile.settings.uiLang;
+  const [kind, setKind] = useState<PartnerKind | 'all'>(lastKind);
+  const pick = (k: PartnerKind | 'all') => {
+    lastKind = k;
+    setKind(k);
+  };
+  const shown = index.places.map((p) => ({ ...p, partners: p.partners.filter((q) => kind === 'all' || q.kind === kind) })).filter((p) => p.partners.length);
+  /** Somebody at random, first among those the learner has not talked with yet. */
+  const surprise = () => {
+    const everyone = shown.flatMap((p) => p.partners.map((q) => ({ p, q })));
+    const fresh = everyone.filter(({ p, q }) => !talkRecord(p.id, q.id));
+    const from = fresh.length ? fresh : everyone;
+    const { p, q } = from[Math.floor(Math.random() * from.length)];
+    location.hash = href.arena(p.id, q.id);
+  };
   return (
     <div class={`${cls} arena`} data-testid="arena-home">
       <FocusHeader title={`🗣️ ${t('arena.title')}`} back={href.home()} />
       <p>{t('arena.lead')}</p>
       <ViewToggle />
       {!index.places.length && <p class="card muted" data-testid="arena-none">{t('arena.none')}</p>}
-      {index.places.map((p) => (
+      {index.places.length > 0 && (
+        <section class="card">
+          <h2 class="card-kicker">{t('arena.kind')}</h2>
+          <div class="chips" role="group" aria-label={t('arena.kind')}>
+            {(['all', ...PARTNER_KINDS] as const).map((k) => (
+              <button key={k} type="button" class={`chip${kind === k ? ' on' : ''}`} aria-pressed={kind === k} onClick={() => pick(k)} data-testid={`arena-kind-${k}`}>{t(`arena.kind.${k}`)}</button>
+            ))}
+          </div>
+          <button type="button" class="btn wide arena-surprise" onClick={surprise} data-testid="arena-surprise">🎲 {t('arena.surprise')}</button>
+        </section>
+      )}
+      {shown.map((p) => (
         <section key={p.id} class="card arena-place" data-testid="arena-place" data-id={p.id}>
           <h2><span aria-hidden="true">{p.icon} </span>{txIn(p.title, ui)}</h2>
           <p class="muted small">{txIn(p.scene, ui)}</p>
@@ -204,6 +232,7 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
   });
 
   const who = txIn(partner.role, s.uiLang);
+  const goals = goalsFor(partner, partner.situations.find((x) => x.id === sitId));
   const header = <FocusHeader title={`${place.icon} ${txIn(place.title, s.uiLang)} · ${partner.avatar} ${who}`} back={href.arena()} />;
 
   if (phase === 'setup')
@@ -218,6 +247,14 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
             <BilingualText value={tx(partner.style, s.supportLang)} class="small" />
           </div>
         </section>
+        {goals.length > 0 && (
+          <section class="card" data-testid="arena-goals">
+            <h2 class="card-kicker">🎯 {t('arena.goals')}</h2>
+            <ul class="arena-goals">
+              {goals.map((g) => <li key={g.id}><BilingualText value={tx(g.text, s.supportLang)} /></li>)}
+            </ul>
+          </section>
+        )}
         <section class="card arena-options">
           <h2 class="card-kicker">🎬 {t('arena.situation')}</h2>
           <div class="chips" role="group" aria-label={t('arena.situation')}>
@@ -247,7 +284,7 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
       </div>
     );
 
-  if (phase === 'done' && talk.current) return <After talk={talk.current} partner={partner} place={place} header={header} cls={cls} onAgain={() => setPhase('setup')} />;
+  if (phase === 'done' && talk.current) return <After talk={talk.current} partner={partner} situation={situation} place={place} header={header} cls={cls} onAgain={() => setPhase('setup')} />;
 
   const tool = (p: Panel, icon: string, n: number) =>
     n > 0 && (
@@ -386,12 +423,13 @@ function Them({ item, partner, target, support, open }: { item: Extract<Item, { 
 }
 
 /** After the talk: what the learner did to keep it going, lines worth another look, and what to try next. */
-function After({ talk, partner, place, header, cls, onAgain }: { talk: ScriptedPartner; partner: Partner; place: Place; header: ComponentChildren; cls: string; onAgain: () => void }) {
+function After({ talk, partner, situation, place, header, cls, onAgain }: { talk: ScriptedPartner; partner: Partner; situation: Situation; place: Place; header: ComponentChildren; cls: string; onAgain: () => void }) {
   const profile = useProfile();
   const s = profile.settings;
   const used = useMemo(() => skillsUsed(talk.log, talk.over), [talk]);
   const rows = useMemo(() => review(talk.log, profile.level.band), [talk]);
   const next = nextSkill(used);
+  const goals = useMemo(() => goalsFor(partner, situation).map((g) => ({ ...g, done: goalDone(partner, g, talk.log) })), [talk]);
   const others = place.partners.filter((p) => p.id !== partner.id);
   return (
     <div class={`${cls} arena`} data-testid="arena-done">
@@ -406,6 +444,18 @@ function After({ talk, partner, place, header, cls, onAgain }: { talk: ScriptedP
         </ul>
         {next && <p data-testid="arena-next-skill">🦁 <strong>{t('arena.tryNext')}</strong> {t(`arena.try.${next}`)}</p>}
       </section>
+      {goals.length > 0 && (
+        <section class="card" data-testid="arena-goals-after">
+          <h2 class="card-kicker">🎯 {t('arena.goals')}</h2>
+          <ul class="arena-goals">
+            {goals.map((g) => (
+              <li key={g.id} class={g.done ? 'done' : undefined} data-done={g.done}>
+                <strong>{g.done ? `✓ ${t('arena.goals.done')}` : t('arena.goals.next')}</strong> <BilingualText value={tx(g.text, s.supportLang)} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {rows.length > 0 && (
         <section class="card" data-testid="arena-review">
           <h2 class="card-kicker">🔎 {t('arena.review')}</h2>

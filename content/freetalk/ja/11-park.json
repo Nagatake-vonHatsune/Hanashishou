@@ -1,0 +1,2047 @@
+{
+ "id": "park",
+ "order": 11,
+ "icon": "🌳",
+ "title": {
+  "en": "The park",
+  "ja": "公園",
+  "ms": "Taman"
+ },
+ "scene": {
+  "en": "The same faces at the same hour. Months of nodding, and then one day somebody says something.",
+  "ja": "いつもの時間に、いつもの顔ぶれ。何か月も会釈だけだったのに、ある日誰かが話しかけてきます。",
+  "ms": "Muka yang sama pada waktu yang sama. Berbulan-bulan cuma mengangguk, dan pada suatu hari seseorang mula bercakap."
+ },
+ "partners": [
+  {
+   "id": "badminton",
+   "name": "亮太",
+   "avatar": "🏸",
+   "kind": "friend",
+   "role": {
+    "en": "Your badminton partner",
+    "ja": "バドミントンの相棒",
+    "ms": "Rakan badminton anda"
+   },
+   "about": {
+    "en": "You have played doubles together every week for two years and lost most of the matches. He hates losing, loves playing, and has a bad knee he will not talk about.",
+    "ms": "Sudah dua tahun bermain beregu bersama setiap minggu dan selalunya kalah. Benci kalah, suka bermain, dan lututnya sakit tetapi dia tidak mahu bercakap tentangnya."
+   },
+   "style": {
+    "en": "Teammates talk short and blunt, and mean it kindly. Say what you see, make fun of your own mistakes first, and never say \"I told you so\".",
+    "ms": "Rakan sepasukan bercakap pendek dan berterus terang, tetapi dengan niat baik. Sebut apa yang anda nampak, ketawakan kesilapan sendiri dahulu, dan jangan kata \"kan saya dah cakap\"."
+   },
+   "goals": [
+    {
+     "id": "knee",
+     "text": {
+      "en": "Get him to look after his knee",
+      "ja": "膝を大事にさせる",
+      "ms": "Pujuk dia menjaga lututnya"
+     },
+     "hits": [
+      "knee/see/rest",
+      "knee/see/deal",
+      "knee/doc/go"
+     ]
+    },
+    {
+     "id": "plan",
+     "text": {
+      "en": "Agree on one thing to change",
+      "ja": "変えることを一つ決める",
+      "ms": "Setuju tentang satu perubahan"
+     },
+     "hits": [
+      "match/why/middle",
+      "match/next/call",
+      "match/next/one"
+     ]
+    }
+   ],
+   "situations": [
+    {
+     "id": "lost",
+     "label": {
+      "en": "You lost again",
+      "ja": "また負けた",
+      "ms": "Kalah lagi"
+     },
+     "topic": "match",
+     "scene": {
+      "en": "Twenty-one, nineteen. You are both on the bench, too tired to be angry properly.",
+      "ja": "21対19。二人ともベンチで、ちゃんと怒る元気もありません。",
+      "ms": "Dua puluh satu, sembilan belas. Anda berdua di bangku, terlalu letih untuk marah betul-betul."
+     },
+     "hello": {
+      "en": "Two points. TWO.",
+      "ja": "2点差だよ。2点。",
+      "ms": "Dua mata. DUA."
+     }
+    },
+    {
+     "id": "limp",
+     "label": {
+      "en": "He is walking strangely",
+      "ja": "歩き方がおかしい",
+      "ms": "Jalannya lain macam"
+     },
+     "topic": "knee",
+     "scene": {
+      "en": "He says he is fine. He has just gone down three steps sideways, like a crab.",
+      "ja": "「大丈夫」と言っていますが、たった今、階段を3段、カニのように横向きで下りました。",
+      "ms": "Dia kata okey. Baru tadi dia turun tiga anak tangga secara mengiring, macam ketam."
+     },
+     "hello": {
+      "en": "What? Why are you looking at me like that?",
+      "ja": "何？なんでそんな目で見るの？",
+      "ms": "Apa? Kenapa pandang saya macam tu?"
+     }
+    },
+    {
+     "id": "new",
+     "label": {
+      "en": "Someone new wants to join",
+      "ja": "新しい人が入りたいと言っている",
+      "ms": "Ada orang baru nak sertai"
+     },
+     "topic": "new",
+     "scene": {
+      "en": "A quiet man has asked to join your group. He is very keen and very bad, and he has already brought drinks for everyone.",
+      "ja": "おとなしい人が、仲間に入りたいと言ってきました。やる気満々で、とても下手。もう全員分の飲み物を買ってきてくれています。",
+      "ms": "Seorang lelaki pendiam minta menyertai kumpulan anda. Bersemangat, tetapi tidak pandai bermain, dan dia sudah belikan minuman untuk semua orang."
+     },
+     "hello": {
+      "en": "Don't look now. He's waving again.",
+      "ja": "見るなよ。また手を振ってる。",
+      "ms": "Jangan pandang. Dia lambai lagi."
+     }
+    }
+   ],
+   "greet": [
+    {
+     "id": "water",
+     "cue": {
+      "en": "Throw him a water bottle",
+      "ms": "Baling botol air kepadanya"
+     },
+     "say": {
+      "1": "ほら、水。",
+      "2": "ほら、何か飲んで。",
+      "3": "飲んで。トマトみたいな顔してるよ。"
+     },
+     "keys": [
+      "水",
+      "飲んで",
+      "トマト"
+     ],
+     "react": [
+      {
+       "en": "A tomato that got nineteen points.",
+       "ja": "19点取ったトマトだよ。",
+       "ms": "Tomato yang dapat sembilan belas mata."
+      }
+     ],
+     "note": {
+      "en": "Between teammates an insult with a bottle of water is care. Do not try it on a stranger.",
+      "ms": "Antara rakan sepasukan, ejekan berserta sebotol air ialah kasih sayang. Jangan cuba dengan orang yang tidak dikenali."
+     }
+    },
+    {
+     "id": "sorry",
+     "cue": {
+      "en": "Say sorry for the last shot",
+      "ms": "Minta maaf untuk pukulan terakhir"
+     },
+     "say": {
+      "1": "ごめん！ミスした。",
+      "2": "最後の、ごめん。あれは私のミス。",
+      "3": "最後の一打、まだどこかを飛んでると思う。"
+     },
+     "keys": [
+      "ごめん",
+      "ミス",
+      "最後"
+     ],
+     "react": [
+      {
+       "en": "It went over the wall. A dog has it now.",
+       "ja": "塀を越えたよ。今ごろ犬がくわえてる。",
+       "ms": "Terbang lepas tembok. Anjing dah ambil."
+      }
+     ]
+    }
+   ],
+   "topics": [
+    {
+     "id": "match",
+     "label": {
+      "en": "The match",
+      "ja": "試合",
+      "ms": "Perlawanan"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "why",
+       "say": [
+        {
+         "en": "They put everything down the middle. Everything. And we both said \"yours\".",
+         "ja": "真ん中ばっかり狙われた。全部だよ。で、二人とも「任せた」って言う。",
+         "ms": "Semua mereka pukul ke tengah. Semua. Dan kita dua-dua kata \"awak punya\"."
+        }
+       ],
+       "replies": [
+        {
+         "id": "middle",
+         "cue": {
+          "en": "Suggest who takes the middle",
+          "ms": "Cadang siapa jaga tengah"
+         },
+         "say": {
+          "1": "真ん中は私が取る。",
+          "2": "これからは、真ん中は私に任せて。",
+          "3": "新ルール。真ん中は私。取り損ねたら、そっち。"
+         },
+         "keys": [
+          "真ん中",
+          "任せて",
+          "ルール"
+         ],
+         "tone": "warm",
+         "next": "next",
+         "react": [
+          {
+           "en": "So everything's my fault in the end. I like it. It's honest.",
+           "ja": "結局、全部こっちのせいじゃん。いいね、正直で。",
+           "ms": "Akhirnya semua salah saya juga. Bagus. Jujur."
+          }
+         ]
+        },
+        {
+         "id": "laugh",
+         "cue": {
+          "en": "Laugh about the \"yours\"",
+          "ms": "Ketawa pasal \"awak punya\""
+         },
+         "say": {
+          "1": "「任せた！」「任せた！」って。",
+          "2": "譲り合いすぎだよね。「どうぞ」「いえ、どうぞ」。",
+          "3": "2年も組んで、まだ遠慮してシャトルを打てないなんて。"
+         },
+         "keys": [
+          "任せた",
+          "譲り合い",
+          "遠慮"
+         ],
+         "tone": "casual",
+         "next": "next",
+         "react": [
+          {
+           "en": "The most polite losers in the park. We should have shirts.",
+           "ja": "公園一、礼儀正しい負け組。Tシャツ作ろう。",
+           "ms": "Pasukan kalah paling sopan di taman ni. Patut buat baju."
+          }
+         ],
+         "note": {
+          "en": "No subject at all: 2年も組んで means both of you. The same mistake becomes something you own together.",
+          "ms": "Tiada pelaku disebut: 2年も組んで bermaksud kedua-duanya. Kesilapan yang sama menjadi milik bersama."
+         }
+        },
+        {
+         "id": "fault",
+         "cue": {
+          "en": "Say he was too slow",
+          "ms": "Kata dia lambat"
+         },
+         "say": {
+          "1": "遅かったよ。",
+          "2": "今日、動きが遅すぎたよ。"
+         },
+         "keys": [
+          "遅"
+         ],
+         "tone": "blunt",
+         "next": "next",
+         "react": [
+          {
+           "en": "...Yeah. I know I was.",
+           "ja": "…うん。わかってる。",
+           "ms": "...Ya. Saya tahu."
+          }
+         ],
+         "off": {
+          "en": "He knows, and it is his knee. You have scored a point against your own partner. Say what you saw and ask: 左に動いてなかったね。膝？",
+          "ms": "Dia tahu, dan puncanya lutut. Anda menjaringkan mata terhadap rakan sendiri. Sebut apa yang anda nampak: 左に動いてなかったね。膝？"
+         }
+        }
+       ],
+       "again": {
+        "en": "The middle. We were talking about the middle.",
+        "ja": "真ん中だよ。真ん中の話。",
+        "ms": "Tengah. Tadi kita cakap pasal tengah."
+       }
+      },
+      {
+       "id": "next",
+       "say": [
+        {
+         "en": "Same pair next week. I want them again. What do we change?",
+         "ja": "来週も同じ相手だ。もう一回やりたい。何を変える？",
+         "ms": "Minggu depan pasangan yang sama. Saya nak lawan lagi. Apa kita nak ubah?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "call",
+         "cue": {
+          "en": "Shout earlier",
+          "ms": "Jerit lebih awal"
+         },
+         "say": {
+          "1": "もっと早く声を出す。",
+          "2": "もっと早く、もっと大きく声をかけよう。",
+          "3": "叫ぼう。間違ってても。間違ってるときほど。"
+         },
+         "keys": [
+          "声",
+          "叫ぼう",
+          "早く"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "Loud and wrong. That's us already. OK.",
+           "ja": "うるさくて間違ってる。もう十分そうだけど。よし。",
+           "ms": "Kuat dan salah. Itu memang kita. Okey."
+          }
+         ]
+        },
+        {
+         "id": "one",
+         "cue": {
+          "en": "Just one thing, not five",
+          "ms": "Satu saja, bukan lima"
+         },
+         "say": {
+          "1": "一つだけにしよう。",
+          "2": "五つじゃなくて、一つだけ変えよう。",
+          "3": "一つだけ。前に五つ変えて、サーブを忘れたでしょ。"
+         },
+         "keys": [
+          "一つだけ",
+          "五つ",
+          "サーブ"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "The middle, then. Only the middle. Shake on it.",
+           "ja": "じゃあ真ん中。真ん中だけ。約束だ。",
+           "ms": "Kalau begitu, tengah. Tengah saja. Janji."
+          }
+         ],
+         "note": {
+          "en": "A joke about last time makes your plan sound tested. Small plans survive until next week.",
+          "ms": "Gurauan tentang kali lepas menjadikan rancangan anda nampak teruji. Hanya rancangan kecil yang bertahan sampai minggu depan."
+         }
+        },
+        {
+         "id": "fun",
+         "cue": {
+          "en": "Say you only came for the fun",
+          "ms": "Kata anda datang untuk seronok"
+         },
+         "say": {
+          "1": "ただの遊びだよ！",
+          "2": "正直、楽しければそれでいいかな。",
+          "3": "楽しみと、帰りのラーメンのために来てる。主にラーメン。"
+         },
+         "keys": [
+          "遊び",
+          "楽し",
+          "ラーメン"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "Two points, and you're thinking about noodles. ...Which noodles?",
+           "ja": "2点差で負けて、麺の話？…どこの麺？",
+           "ms": "Dua mata, awak fikir pasal mi. ...Mi mana?"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [
+      {
+       "id": "best",
+       "cue": {
+        "en": "Ask what your best point was",
+        "ms": "Tanya mata terbaik hari ini"
+       },
+       "say": {
+        "1": "今日の一番いい点は？",
+        "2": "今日、一番よかった一点ってどれ？",
+        "3": "一つだけ、最高の一点があったよね。覚えてる？"
+       },
+       "keys": [
+        "一番",
+        "最高の一点"
+       ],
+       "answer": [
+        {
+         "en": "Fourteen all. You dropped it just over the net. They both looked at their shoes.",
+         "ja": "14対14。ネット際にぽとんと落としたやつ。相手、二人とも自分の靴を見てた。",
+         "ms": "Empat belas sama. Awak jatuhkan betul-betul depan jaring. Dua-dua mereka tengok kasut."
+        }
+       ]
+      }
+     ],
+     "open": {
+      "id": "match",
+      "cue": {
+       "en": "Ask what went wrong",
+       "ms": "Tanya apa yang tak kena"
+      },
+      "say": {
+       "1": "何が悪かったかな？",
+       "2": "どこで流れを失ったんだろう？",
+       "3": "9点もリードしてたのに。何が起きたの？"
+      },
+      "keys": [
+       "悪かった",
+       "流れ",
+       "リード"
+      ],
+      "next": "why",
+      "react": [
+       {
+        "en": "We started thinking about the drinks.",
+        "ja": "終わったあとの飲み物のことを考え始めた。",
+        "ms": "Kita mula fikir pasal minuman."
+       }
+      ]
+     },
+     "back": {
+      "en": "That match. I'm still playing it in my head.",
+      "ja": "あの試合、まだ頭の中でやってるよ。",
+      "ms": "Perlawanan tadi. Dalam kepala saya masih main lagi."
+     }
+    },
+    {
+     "id": "knee",
+     "label": {
+      "en": "His knee",
+      "ja": "膝",
+      "ms": "Lututnya"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "see",
+       "say": [
+        {
+         "en": "It's nothing. It clicks. Everybody clicks.",
+         "ja": "何でもないって。鳴るだけ。誰でも鳴るよ。",
+         "ms": "Tak ada apa. Bunyi klik saja. Semua orang ada bunyi."
+        }
+       ],
+       "replies": [
+        {
+         "id": "rest",
+         "cue": {
+          "en": "Say you will not play next week unless he rests",
+          "ms": "Kata anda tak nak main kalau dia tak rehat"
+         },
+         "say": {
+          "1": "今週は休んで。",
+          "2": "今週休まないなら、もう組まないよ。",
+          "3": "必要なのは10年続く相棒で、土曜だけの相棒じゃないよ。"
+         },
+         "keys": [
+          "休",
+          "10年",
+          "相棒"
+         ],
+         "tone": "warm",
+         "next": "doc",
+         "react": [
+          {
+           "en": "...Ten years. You really think we'll still be losing in ten years?",
+           "ja": "…10年か。10年後も負けてると思う？",
+           "ms": "...Sepuluh tahun. Awak rasa sepuluh tahun lagi kita masih kalah?"
+          }
+         ],
+         "note": {
+          "en": "It is about wanting him around, not about his leg. That is hard to argue with.",
+          "ms": "Ini tentang mahu dia terus ada, bukan tentang kakinya. Sukar untuk dibantah."
+         }
+        },
+        {
+         "id": "deal",
+         "cue": {
+          "en": "Make a bet about it",
+          "ms": "Jadikan pertaruhan"
+         },
+         "say": {
+          "1": "その足で立って。10秒。",
+          "2": "その足で10秒立てたら、もう何も言わない。",
+          "3": "その足で10秒。立てたら、ラーメンおごる。"
+         },
+         "keys": [
+          "立て",
+          "立って",
+          "10秒",
+          "ラーメン"
+         ],
+         "tone": "casual",
+         "next": "doc",
+         "react": [
+          {
+           "en": "Easy. One, two, three... ow. OK. Four's a good number.",
+           "ja": "楽勝。いち、に、さん…痛っ。まあ、4秒でも立派だよ。",
+           "ms": "Senang. Satu, dua, tiga... aduh. Okey. Empat pun nombor yang bagus."
+          }
+         ],
+         "note": {
+          "en": "Let the test say it. He can disagree with you, but not with his own leg.",
+          "ms": "Biar ujian itu yang bercakap. Dia boleh membantah anda, tetapi bukan kakinya sendiri."
+         }
+        },
+        {
+         "id": "let",
+         "cue": {
+          "en": "Let it go for now",
+          "ms": "Biarkan dahulu"
+         },
+         "say": {
+          "1": "わかった、ならいいけど。",
+          "2": "わかったよ。でも、見てるからね。",
+          "3": "はいはい。カニさんがそう言うなら。"
+         },
+         "keys": [
+          "ならいいけど",
+          "見てる",
+          "カニ"
+         ],
+         "tone": "casual",
+         "next": "doc",
+         "react": [
+          {
+           "en": "...It hurts a bit going downstairs. There. I said it.",
+           "ja": "…階段の下りは、ちょっと痛い。はい、言ったよ。",
+           "ms": "...Turun tangga sakit sikit. Ha. Dah cakap pun."
+          }
+         ]
+        }
+       ],
+       "again": {
+        "en": "I said it's nothing. You're still looking at my knee.",
+        "ja": "何でもないって。まだ膝見てるし。",
+        "ms": "Saya kata tak ada apa. Awak masih pandang lutut saya."
+       }
+      },
+      {
+       "id": "doc",
+       "say": [
+        {
+         "en": "If I go to a doctor, they'll tell me to stop playing.",
+         "ja": "病院に行ったら、やめろって言われる。",
+         "ms": "Kalau saya jumpa doktor, mesti dia suruh berhenti main."
+        }
+       ],
+       "replies": [
+        {
+         "id": "go",
+         "cue": {
+          "en": "Offer to go with him",
+          "ms": "Tawar temankan dia"
+         },
+         "say": {
+          "1": "一緒に行くよ。",
+          "2": "ついていくよ。帰りにラーメン。",
+          "3": "ついていく。白衣の人には「大丈夫です」しか言わないでしょ。"
+         },
+         "keys": [
+          "一緒に行く",
+          "ついていく",
+          "ラーメン",
+          "白衣"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "...Tuesday. Before I change my mind.",
+           "ja": "…火曜。気が変わらないうちに。",
+           "ms": "...Selasa. Sebelum saya tukar fikiran."
+          }
+         ],
+         "note": {
+          "en": "He told you the fear, not the pain. Company answers fear better than facts do.",
+          "ms": "Dia memberitahu ketakutannya, bukan kesakitannya. Teman lebih menenangkan daripada fakta."
+         }
+        },
+        {
+         "id": "ask",
+         "cue": {
+          "en": "Say a doctor may help him play longer",
+          "ms": "Kata doktor boleh bantu dia main lebih lama"
+         },
+         "say": {
+          "1": "助けてくれるかもよ。",
+          "2": "もっと長く続けられるようにしてくれるかも。",
+          "3": "聞き方を変えなよ。「60歳まで続けるには？」って。"
+         },
+         "keys": [
+          "助けて",
+          "長く",
+          "60歳",
+          "聞き方"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "Sixty. I like that question. I'll steal it.",
+           "ja": "60歳か。いい質問だ。使わせてもらう。",
+           "ms": "Enam puluh. Saya suka soalan tu. Saya curi."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "knee",
+      "cue": {
+       "en": "Say he was not moving left",
+       "ms": "Kata dia tak bergerak ke kiri"
+      },
+      "say": {
+       "1": "大丈夫？膝？",
+       "2": "左に動いてなかったよね。膝？",
+       "3": "さっきの階段、カニみたいに下りてたよ。"
+      },
+      "keys": [
+       "膝",
+       "左",
+       "カニ",
+       "階段"
+      ],
+      "next": "see",
+      "react": [
+       {
+        "en": "Crabs are very fast.",
+        "ja": "カニは速いんだよ。",
+        "ms": "Ketam laju, tau."
+       }
+      ]
+     },
+     "back": {
+      "en": "My knee's fine. Stop thinking about it.",
+      "ja": "膝は大丈夫だって。考えるのやめて。",
+      "ms": "Lutut saya okey. Berhenti fikir pasalnya."
+     }
+    },
+    {
+     "id": "new",
+     "label": {
+      "en": "The new man",
+      "ja": "新しい人",
+      "ms": "Orang baru"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "join",
+       "say": [
+        {
+         "en": "If he joins, nobody will want to play with him. If we say no, look at his face.",
+         "ja": "入れたら、誰も組みたがらない。断ったら…あの顔を見てよ。",
+         "ms": "Kalau dia masuk, tak ada orang nak main dengan dia. Kalau tolak, tengok muka dia."
+        }
+       ],
+       "replies": [
+        {
+         "id": "turns",
+         "cue": {
+          "en": "Take turns playing with him",
+          "ms": "Bergilir main dengan dia"
+         },
+         "say": {
+          "1": "順番で組もう。",
+          "2": "みんなで交代で組もうよ。最初は私が。",
+          "3": "まず私が組むよ。昔の私たちはもっとひどかった。テニスラケットで来たよね。"
+         },
+         "keys": [
+          "順番",
+          "交代",
+          "私が組む",
+          "テニス"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "We agreed never to talk about the tennis racket.",
+           "ja": "テニスラケットの話はしない約束だろ。",
+           "ms": "Kita dah janji jangan sebut pasal raket tenis tu."
+          }
+         ],
+         "note": {
+          "en": "You offer yourself first, then remind him who you both used to be. Kindness by example, not by lecture.",
+          "ms": "Anda menawarkan diri dahulu, kemudian mengingatkannya siapa anda berdua dulu. Kebaikan melalui teladan, bukan syarahan."
+         }
+        },
+        {
+         "id": "honest",
+         "cue": {
+          "en": "Tell him the truth about the level",
+          "ms": "Beritahu dia hal tahap permainan"
+         },
+         "say": {
+          "1": "正直に言おう。",
+          "2": "正直に話して、まず一緒に練習しない？",
+          "3": "「私たちも下手です、経験が長いだけで」って言おう。"
+         },
+         "keys": [
+          "正直",
+          "練習",
+          "下手"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "\"Bad, with experience.\" That's going on the shirt.",
+           "ja": "「下手、ただし経験豊富」。Tシャツの文句、決まり。",
+           "ms": "\"Teruk, tapi berpengalaman.\" Itu ayat untuk baju kita."
+          }
+         ]
+        },
+        {
+         "id": "no",
+         "cue": {
+          "en": "Say the group is full",
+          "ms": "Kata kumpulan dah penuh"
+         },
+         "say": {
+          "1": "もういっぱいだよ。",
+          "2": "「もう定員です」って言う？",
+          "3": "定員だって言う手もあるけど。年末まで胸が痛むね。"
+         },
+         "keys": [
+          "いっぱい",
+          "定員"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "I already drank his drink. I can't say no now.",
+           "ja": "もう飲み物もらっちゃったし。断れないよ。",
+           "ms": "Saya dah minum air dia. Mana boleh tolak lagi."
+          }
+         ]
+        }
+       ],
+       "again": {
+        "en": "The man with the drinks. Yes or no?",
+        "ja": "飲み物の人。入れる？どうする？",
+        "ms": "Orang yang bawa minuman tu. Ya atau tidak?"
+       }
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "new",
+      "cue": {
+       "en": "Ask what he thinks of the new man",
+       "ms": "Tanya pendapatnya tentang orang baru"
+      },
+      "say": {
+       "1": "新しい人、どう？",
+       "2": "あの新しい人、どう思う？",
+       "3": "全員に飲み物を買ってくれたよ。もう、話し合わないと。"
+      },
+      "keys": [
+       "新しい人",
+       "飲み物",
+       "どう思う"
+      ],
+      "next": "join",
+      "react": [
+       {
+        "en": "He hit the shuttle with the handle. Twice.",
+        "ja": "柄のほうで打ってた。2回も。",
+        "ms": "Dia pukul bulu tangkis guna pemegang. Dua kali."
+       }
+      ]
+     },
+     "back": {
+      "en": "He's waving. Wave back.",
+      "ja": "手、振ってるよ。振り返して。",
+      "ms": "Dia lambai. Lambailah balik."
+     }
+    },
+    {
+     "id": "food",
+     "label": {
+      "en": "After the game",
+      "ja": "試合のあと",
+      "ms": "Lepas main"
+     },
+     "start": "you",
+     "beats": [
+      {
+       "id": "where",
+       "say": [
+        {
+         "en": "The usual place? Or the one where you spilled the soup on the owner?",
+         "ja": "いつもの店？それとも、店長にスープをかけたあの店？",
+         "ms": "Tempat biasa? Atau tempat yang awak tertumpah sup atas tauke tu?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "usual",
+         "cue": {
+          "en": "The usual place",
+          "ms": "Tempat biasa"
+         },
+         "say": {
+          "1": "いつもの店で。",
+          "2": "いつもの店がいい。顔を覚えてくれてるし。",
+          "3": "いつもの店で。負けた顔を見ると、もう作り始めてくれるから。"
+         },
+         "keys": [
+          "いつもの",
+          "顔"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "Two large, one sad. That's what they shout.",
+           "ja": "「大盛り二つ、負け二つ」って叫ばれるもんな。",
+           "ms": "\"Dua besar, dua sedih.\" Itu yang mereka jerit."
+          }
+         ]
+        },
+        {
+         "id": "brave",
+         "cue": {
+          "en": "Go back and face the owner",
+          "ms": "Pergi semula dan berdepan dengan tauke"
+         },
+         "say": {
+          "1": "あの店で。謝るよ。",
+          "2": "あの店に行こう。そろそろ謝らないと。",
+          "3": "スープの店で。私も大人になったから。離れて座るし。"
+         },
+         "keys": [
+          "あの店",
+          "謝",
+          "スープ"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "He keeps an umbrella behind the counter now. Because of you.",
+           "ja": "あの人、今はカウンターに傘を置いてるよ。君のせいで。",
+           "ms": "Sekarang dia simpan payung belakang kaunter. Sebab awak."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "food",
+      "cue": {
+       "en": "Suggest going to eat",
+       "ms": "Ajak pergi makan"
+      },
+      "say": {
+       "1": "おなか空いた？",
+       "2": "何か食べに行かない？",
+       "3": "下手なプレーは、夕飯をおいしくするためだからね。"
+      },
+      "keys": [
+       "おなか",
+       "食べに",
+       "夕飯"
+      ],
+      "next": "where",
+      "react": [
+       {
+        "en": "Then tonight will be delicious.",
+        "ja": "じゃあ今夜は最高の味だな。",
+        "ms": "Kalau begitu malam ni mesti sedap gila."
+       }
+      ]
+     },
+     "back": {
+      "en": "Food. I can hear it.",
+      "ja": "ごはん。聞こえる気がする。",
+      "ms": "Makan. Saya dah boleh dengar bunyinya."
+     }
+    }
+   ],
+   "floor": [
+    {
+     "en": "Say something. I'm too tired to be interesting.",
+     "ja": "何かしゃべって。面白いことを言う元気がない。",
+     "ms": "Cakaplah. Saya letih sangat nak jadi menarik."
+    },
+    {
+     "en": "So. Life. How's life?",
+     "ja": "で。人生。人生はどう？",
+     "ms": "Jadi. Hidup. Macam mana hidup?"
+    }
+   ],
+   "lost": [
+    {
+     "en": "What? I've got water in my ear.",
+     "ja": "え？耳に水が入ってて。",
+     "ms": "Apa? Masuk air dalam telinga."
+    },
+    {
+     "en": "Huh? You're still out of breath. Again.",
+     "ja": "ん？まだ息切れしてるよ。もう一回。",
+     "ms": "Hah? Awak masih mengah. Ulang."
+    }
+   ],
+   "moveOn": [
+    {
+     "en": "Never mind. Tell me when you can breathe.",
+     "ja": "いいや、息ができるようになったら言って。",
+     "ms": "Tak apa. Cakap bila dah boleh bernafas."
+    }
+   ],
+   "wait": [
+    {
+     "en": "Take your time. I'm not getting up.",
+     "ja": "ごゆっくり。立ち上がる気はないから。",
+     "ms": "Ambil masa. Saya memang tak larat bangun."
+    }
+   ],
+   "dropped": {
+    "en": "You dropped my question like you dropped that serve.",
+    "ja": "質問、さっきのサーブみたいに落としたね。",
+    "ms": "Awak jatuhkan soalan saya macam awak jatuhkan servis tadi."
+   },
+   "wrap": {
+    "en": "They're putting the net away. We should move before we become part of the bench.",
+    "ja": "ネットを片づけ始めた。ベンチと一体化する前に動こう。",
+    "ms": "Mereka dah buka jaring. Jom gerak sebelum kita melekat pada bangku ni."
+   },
+   "hold": {
+    "en": "Wait. Sit. One more minute.",
+    "ja": "待って。座って。あと1分。",
+    "ms": "Kejap. Duduk. Seminit lagi."
+   },
+   "goodbye": [
+    {
+     "id": "week",
+     "cue": {
+      "en": "See you next week, same time",
+      "ms": "Jumpa minggu depan, masa sama"
+     },
+     "say": {
+      "1": "また来週！",
+      "2": "また来週、同じ時間に。次は勝とう。",
+      "3": "また来週。膝は連れてきて、カニは置いてきて。"
+     },
+     "keys": [
+      "来週",
+      "同じ時間",
+      "勝とう"
+     ],
+     "react": [
+      {
+       "en": "Twenty-one, nineteen. The other way round.",
+       "ja": "21対19。次はこっちが21だ。",
+       "ms": "Dua puluh satu, sembilan belas. Kali ni terbalik."
+      }
+     ]
+    },
+    {
+     "id": "ice",
+     "cue": {
+      "en": "Tell him to put ice on it",
+      "ms": "Suruh dia letak ais"
+     },
+     "say": {
+      "1": "氷で冷やして！",
+      "2": "帰ったら、ちゃんと氷で冷やしてね。",
+      "3": "今夜、氷ね。奥さんに確認するから。"
+     },
+     "keys": [
+      "氷",
+      "冷や",
+      "奥さん"
+     ],
+     "react": [
+      {
+       "en": "You two talk?!",
+       "ja": "二人で連絡取り合ってるの？！",
+       "ms": "Korang berdua ada berhubung?!"
+      }
+     ],
+     "note": {
+      "en": "The threat is a joke, and it works: somebody at home will know.",
+      "ms": "Ugutan itu gurauan, tetapi berkesan: orang di rumah akan tahu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dogwalker",
+   "name": "帽子の人",
+   "avatar": "🐕",
+   "kind": "meet",
+   "role": {
+    "en": "The dog walker you see every morning",
+    "ja": "毎朝会う犬の飼い主",
+    "ms": "Orang yang berjalan dengan anjing setiap pagi"
+   },
+   "about": {
+    "en": "Retired last year. The dog belonged to their daughter, who moved abroad. You know the dog's name and not theirs. Mornings are the best part of a very long day.",
+    "ms": "Bersara tahun lepas. Anjing itu milik anak perempuannya yang berpindah ke luar negara. Anda tahu nama anjingnya tetapi bukan nama tuannya. Waktu pagi ialah bahagian terbaik dalam hari yang sangat panjang."
+   },
+   "style": {
+    "en": "Begin with the dog. Talk while looking at the dog. Leave gaps, and let the morning be slow.",
+    "ms": "Mulakan dengan anjing itu. Bercakap sambil memandang anjing itu. Biarkan ada jeda, dan biar pagi berjalan perlahan."
+   },
+   "goals": [
+    {
+     "id": "name",
+     "text": {
+      "en": "Learn their name after eight months",
+      "ja": "8か月目にして、名前を聞く",
+      "ms": "Tahu namanya selepas lapan bulan"
+     },
+     "hits": [
+      "name/names/swap",
+      "name/names/dogfirst"
+     ]
+    },
+    {
+     "id": "day",
+     "text": {
+      "en": "Hear what the rest of the day is like",
+      "ja": "朝のあと、どう過ごしているかを聞く",
+      "ms": "Dengar bagaimana harinya selepas pagi"
+     },
+     "hits": [
+      "day/long/what",
+      "day/long/class",
+      "day/long/coffee"
+     ]
+    }
+   ],
+   "situations": [
+    {
+     "id": "usual",
+     "label": {
+      "en": "The usual bench",
+      "ja": "いつものベンチ",
+      "ms": "Bangku yang biasa"
+     },
+     "topic": "dog",
+     "scene": {
+      "en": "Quarter to seven. The same bench, the same hat, the same dog. For eight months you have both only nodded. Today the dog sits down on your foot.",
+      "ja": "6時45分。同じベンチ、同じ帽子、同じ犬。8か月間、会釈だけでした。今日は、犬があなたの足の上に座りました。",
+      "ms": "Pukul enam empat puluh lima. Bangku yang sama, topi yang sama, anjing yang sama. Lapan bulan anda berdua hanya mengangguk. Hari ini anjing itu duduk di atas kaki anda."
+     },
+     "hello": {
+      "en": "Oh dear. She's decided. I'm so sorry.",
+      "ja": "あらら。気に入られちゃいましたね。すみません。",
+      "ms": "Alamak. Dia dah pilih awak. Maaf ya."
+     }
+    },
+    {
+     "id": "lost",
+     "label": {
+      "en": "The dog is missing",
+      "ja": "犬がいない",
+      "ms": "Anjing hilang"
+     },
+     "topic": "lost",
+     "without": [
+      "day"
+     ],
+     "scene": {
+      "en": "The hat is on the ground. So is the lead. It is the first time you have heard this voice, and it is shaking.",
+      "ja": "帽子が地面に落ちています。リードも。初めて聞くその声は、震えています。",
+      "ms": "Topi di atas tanah. Tali anjing pun. Inilah kali pertama anda mendengar suaranya, dan suara itu menggeletar."
+     },
+     "hello": {
+      "en": "Have you seen her? Please, have you seen my dog?",
+      "ja": "見ませんでしたか？うちの犬、見ませんでしたか？",
+      "ms": "Ada nampak dia? Tolong, ada nampak anjing saya?"
+     }
+    },
+    {
+     "id": "rain",
+     "label": {
+      "en": "Both under the same roof",
+      "ja": "同じ屋根で雨宿り",
+      "ms": "Berteduh di bawah bumbung yang sama"
+     },
+     "topic": "weather",
+     "scene": {
+      "en": "The rain came from nowhere. You, the dog and the hat are all under a roof made for one person.",
+      "ja": "突然の雨。あなたと犬と帽子が、一人用の屋根の下に収まっています。",
+      "ms": "Hujan turun tiba-tiba. Anda, anjing dan topi itu berteduh di bawah bumbung untuk seorang."
+     },
+     "hello": {
+      "en": "Room for one more. She takes up most of it.",
+      "ja": "もう一人入れますよ。場所を取ってるのは、この子ですけど。",
+      "ms": "Muat seorang lagi. Dia yang ambil banyak tempat."
+     }
+    }
+   ],
+   "greet": [
+    {
+     "id": "dog",
+     "cue": {
+      "en": "Say hello to the dog",
+      "ms": "Tegur anjingnya"
+     },
+     "say": {
+      "1": "モモ、おはよう！",
+      "2": "モモちゃん、おはよう。おはようございます！",
+      "3": "モモちゃん、おはよう。飼い主さんも、おはようございます。"
+     },
+     "keys": [
+      "モモ",
+      "おはよう",
+      "飼い主"
+     ],
+     "react": [
+      {
+       "en": "You know her name! Of course you do. I shout it every day.",
+       "ja": "名前、ご存じなんですね！そうか、毎日叫んでますもんね。",
+       "ms": "Awak tahu nama dia! Mestilah. Hari-hari saya jerit."
+      }
+     ],
+     "note": {
+      "en": "Everyone greets the dog. Greeting the person second, through the dog, is easy for two shy people.",
+      "ms": "Semua orang menegur anjing. Menegur tuannya melalui anjing itu mudah bagi dua orang yang pemalu."
+     }
+    },
+    {
+     "id": "weather",
+     "cue": {
+      "en": "Say something about the morning",
+      "ms": "Sebut sesuatu tentang pagi itu"
+     },
+     "say": {
+      "1": "いい朝ですね。",
+      "2": "気持ちのいい朝ですね。",
+      "3": "今日は涼しいですね。鳥もまだ寝てるみたいで。"
+     },
+     "keys": [
+      "いい朝",
+      "気持ちのいい",
+      "涼しい",
+      "鳥"
+     ],
+     "react": [
+      {
+       "en": "It is. It's the only hour that isn't in a hurry.",
+       "ja": "ええ。一日で唯一、急いでいない時間です。",
+       "ms": "Betul. Inilah satu-satunya waktu yang tak tergesa-gesa."
+      }
+     ]
+    }
+   ],
+   "topics": [
+    {
+     "id": "dog",
+     "label": {
+      "en": "The dog",
+      "ja": "犬",
+      "ms": "Anjing itu"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "age",
+       "say": [
+        {
+         "en": "She was my daughter's. My daughter's in Canada now. The dog didn't get a visa.",
+         "ja": "もともと娘の犬なんです。娘は今カナダで。犬にはビザが下りなくて。",
+         "ms": "Dia ni anjing anak saya. Anak saya di Kanada sekarang. Anjing ni tak dapat visa."
+        }
+       ],
+       "replies": [
+        {
+         "id": "both",
+         "cue": {
+          "en": "Ask who misses her more",
+          "ms": "Tanya siapa lebih rindu"
+         },
+         "say": {
+          "1": "寂しがっていますか？",
+          "2": "どちらのほうが寂しがっていますか？",
+          "3": "まだ玄関で待っていますか？…あ、ワンちゃんのことです。"
+         },
+         "keys": [
+          "寂し",
+          "玄関",
+          "待って"
+         ],
+         "tone": "warm",
+         "next": "foot",
+         "react": [
+          {
+           "en": "...We take turns.",
+           "ja": "…交代で、ですね。",
+           "ms": "...Kami bergilir-gilir."
+          }
+         ],
+         "note": {
+          "en": "The dog lets you ask a question you could never ask directly. They can answer for the dog, or for themselves.",
+          "ms": "Anjing itu membolehkan anda bertanya sesuatu yang sukar ditanya terus. Dia boleh menjawab bagi pihak anjing, atau dirinya."
+         }
+        },
+        {
+         "id": "call",
+         "cue": {
+          "en": "Ask if the dog is on video calls",
+          "ms": "Tanya sama ada anjing itu ada dalam panggilan video"
+         },
+         "say": {
+          "1": "娘さんは犬に電話しますか？",
+          "2": "娘さん、ビデオ通話でこの子と話したりします？",
+          "3": "電話のとき、最初に呼ばれるのは、どちらですか？"
+         },
+         "keys": [
+          "電話",
+          "ビデオ",
+          "最初に"
+         ],
+         "tone": "casual",
+         "next": "foot",
+         "react": [
+          {
+           "en": "The dog. Always the dog. \"Move, I can't see her.\"",
+           "ja": "犬です。いつも犬。「どいて、見えない」って言われます。",
+           "ms": "Anjing ni. Selalu. \"Ke tepi, tak nampak dia.\""
+          }
+         ]
+        },
+        {
+         "id": "sweet",
+         "cue": {
+          "en": "Say she is lucky to have you",
+          "ms": "Kata anjing itu bernasib baik"
+         },
+         "say": {
+          "1": "幸せな子ですね。",
+          "2": "大事にされていて、幸せな子ですね。",
+          "3": "いいおうちに残れて、よかったねえ。"
+         },
+         "keys": [
+          "幸せ",
+          "大事に",
+          "よかった"
+         ],
+         "tone": "warm",
+         "next": "foot",
+         "react": [
+          {
+           "en": "I think it's the other way round.",
+           "ja": "逆だと思いますよ。",
+           "ms": "Saya rasa terbalik."
+          }
+         ]
+        }
+       ],
+       "again": {
+        "en": "My daughter's dog. I was telling you.",
+        "ja": "娘の犬の話、途中でしたね。",
+        "ms": "Anjing anak saya. Tadi saya cerita."
+       }
+      },
+      {
+       "id": "foot",
+       "say": [
+        {
+         "en": "She doesn't usually sit on people. You must be warm.",
+         "ja": "普段は人の上に座ったりしないんです。温かい方なんですね。",
+         "ms": "Selalunya dia tak duduk atas orang. Awak ni mesti hangat."
+        }
+       ],
+       "replies": [
+        {
+         "id": "stay",
+         "cue": {
+          "en": "Say you cannot move now",
+          "ms": "Kata anda tak boleh bergerak lagi"
+         },
+         "say": {
+          "1": "もう動けません。",
+          "2": "これは動けませんね。遅刻します。",
+          "3": "上司には「足の上に犬がいて」と言います。本当のことですし。"
+         },
+         "keys": [
+          "動け",
+          "遅刻",
+          "上司",
+          "足の上"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "Shall I write you a note?",
+           "ja": "一筆書きましょうか？",
+           "ms": "Nak saya tulis surat?"
+          }
+         ]
+        },
+        {
+         "id": "stroke",
+         "cue": {
+          "en": "Ask where she likes to be stroked",
+          "ms": "Tanya di mana dia suka diusap"
+         },
+         "say": {
+          "1": "なでてもいいですか？",
+          "2": "どこをなでると喜びますか？",
+          "3": "「ここ」という場所、教えてください。どの子にもありますよね。"
+         },
+         "keys": [
+          "なで",
+          "場所"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "Behind the left ear. Not the right. The right one is private.",
+           "ja": "左耳の後ろです。右はだめ。右は立ち入り禁止で。",
+           "ms": "Belakang telinga kiri. Bukan kanan. Yang kanan tu hal peribadi."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [
+      {
+       "id": "tricks",
+       "cue": {
+        "en": "Ask if she can do any tricks",
+        "ms": "Tanya sama ada dia pandai buat helah"
+       },
+       "say": {
+        "1": "芸はできますか？",
+        "2": "何か芸はできるんですか？",
+        "3": "今までで一番賢かったことは、何ですか？"
+       },
+       "keys": [
+        "芸",
+        "賢"
+       ],
+       "answer": [
+        {
+         "en": "She can open the fridge. We wish we'd never found out.",
+         "ja": "冷蔵庫を開けられます。知りたくなかったですね。",
+         "ms": "Dia pandai buka peti ais. Menyesal kami tahu."
+        }
+       ]
+      }
+     ],
+     "open": {
+      "id": "dog",
+      "cue": {
+       "en": "Ask how old she is",
+       "ms": "Tanya umurnya"
+      },
+      "say": {
+       "1": "何歳ですか？",
+       "2": "おいくつなんですか？",
+       "3": "レディーに年齢を聞くのは、失礼でしょうか？"
+      },
+      "keys": [
+       "何歳",
+       "おいくつ",
+       "年齢"
+      ],
+      "next": "age",
+      "react": [
+       {
+        "en": "Eleven. She tells people nine.",
+        "ja": "11歳です。本人は9歳だと言ってますが。",
+        "ms": "Sebelas. Dia beritahu orang sembilan."
+       }
+      ]
+     },
+     "back": {
+      "en": "She's still looking at you, you know.",
+      "ja": "まだあなたを見てますよ、この子。",
+      "ms": "Dia masih pandang awak, tau."
+     }
+    },
+    {
+     "id": "lost",
+     "label": {
+      "en": "The missing dog",
+      "ja": "いなくなった犬",
+      "ms": "Anjing yang hilang"
+     },
+     "start": "them",
+     "beats": [
+      {
+       "id": "where",
+       "say": [
+        {
+         "en": "I only tied my shoe. I only looked down. She's never gone before.",
+         "ja": "靴ひもを結んだだけなんです。ちょっと下を見ただけで。こんなこと、初めてで。",
+         "ms": "Saya cuma ikat tali kasut. Tunduk sekejap saja. Dia tak pernah hilang."
+        }
+       ],
+       "replies": [
+        {
+         "id": "calm",
+         "cue": {
+          "en": "Slow everything down and make a plan",
+          "ms": "Bertenang dan buat rancangan"
+         },
+         "say": {
+          "1": "大丈夫、見つけましょう。どこが好きですか？",
+          "2": "見つけましょう。いつも行きたがる場所はありますか？",
+          "3": "もう年だし、足も遅い。誰か、好きな人はいますか？"
+         },
+         "keys": [
+          "見つけ",
+          "どこが好き",
+          "行きたがる",
+          "好きな人"
+         ],
+         "tone": "warm",
+         "next": "plan",
+         "react": [
+          {
+           "en": "The... the man with the fish. The fish man! By the gate!",
+           "ja": "魚…魚屋さん！門のそばの魚屋さんです！",
+           "ms": "Penjual... penjual ikan. Pak cik ikan! Dekat pintu pagar!"
+          }
+         ],
+         "note": {
+          "en": "A frightened person cannot plan but can answer one small question. Your calm facts do the thinking.",
+          "ms": "Orang yang panik tidak boleh merancang, tetapi boleh menjawab satu soalan kecil. Fakta anda yang tenang membantunya berfikir."
+         }
+        },
+        {
+         "id": "split",
+         "cue": {
+          "en": "You go left, they go right",
+          "ms": "Berpecah dua arah"
+         },
+         "say": {
+          "1": "私はこっちを探します。",
+          "2": "門のほうをお願いします。私は池を見てきます。",
+          "3": "ここにいてください。戻ってくるかも。このベンチ、知ってますから。"
+         },
+         "keys": [
+          "こっち",
+          "門",
+          "池",
+          "ここにいて"
+         ],
+         "tone": "warm",
+         "next": "plan",
+         "react": [
+          {
+           "en": "The bench. Yes. Yes. She'd come to the bench.",
+           "ja": "ベンチ。そうですね。ベンチに戻ってきますよね。",
+           "ms": "Bangku ni. Ya. Ya. Dia mesti balik ke bangku ni."
+          }
+         ]
+        },
+        {
+         "id": "why",
+         "cue": {
+          "en": "Ask why she was off the lead",
+          "ms": "Tanya kenapa tak pegang tali"
+         },
+         "say": {
+          "1": "どうしてリードを離したんですか？",
+          "2": "リードは離しちゃだめですよ。"
+         },
+         "keys": [
+          "リード",
+          "離し"
+         ],
+         "tone": "blunt",
+         "next": "plan",
+         "react": [
+          {
+           "en": "I know. I know. It's my fault.",
+           "ja": "わかってます。わかってます。私のせいです。",
+           "ms": "Saya tahu. Saya tahu. Salah saya."
+          }
+         ],
+         "off": {
+          "en": "だめですよ is true and useless until the dog is found. Use the minute for a question that helps: いつも行きたがる場所は？",
+          "ms": "だめですよ itu betul, tetapi tidak berguna selagi anjing itu belum dijumpai. Tanya sesuatu yang membantu: いつも行きたがる場所は？"
+         }
+        }
+       ],
+       "again": {
+        "en": "Did you see which way? Any way?",
+        "ja": "どっちへ行ったか、見ませんでした？",
+        "ms": "Awak nampak dia ke arah mana? Mana-mana pun?"
+       }
+      },
+      {
+       "id": "plan",
+       "say": [
+        {
+         "en": "THERE! By the fish! She's having breakfast!",
+         "ja": "いた！魚屋さんの所！朝ごはん食べてる！",
+         "ms": "ITU DIA! Dekat ikan! Dia tengah sarapan!"
+        }
+       ],
+       "replies": [
+        {
+         "id": "happy",
+         "cue": {
+          "en": "Be happy with them",
+          "ms": "Gembira bersama"
+         },
+         "say": {
+          "1": "よかった！",
+          "2": "ああ、よかった。見て、あの顔！",
+          "3": "全然反省してませんね。あのしっぽ。"
+         },
+         "keys": [
+          "よかった",
+          "顔",
+          "しっぽ",
+          "反省"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "Bad dog! Good dog! Bad dog! Come here!",
+           "ja": "だめな子！いい子！だめな子！おいで！",
+           "ms": "Nakal! Baik! Nakal! Mari sini!"
+          }
+         ]
+        },
+        {
+         "id": "breathe",
+         "cue": {
+          "en": "Tell them to sit and breathe",
+          "ms": "Suruh dia duduk dan tarik nafas"
+         },
+         "say": {
+          "1": "座って、深呼吸。",
+          "2": "ちょっと座りましょう。震えてますよ。",
+          "3": "座っていてください。魚代、払ってきますから。"
+         },
+         "keys": [
+          "座って",
+          "深呼吸",
+          "震えて",
+          "魚代"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "You're very kind. Eight months, and I don't know your name.",
+           "ja": "ご親切に…。8か月もお会いしてるのに、お名前も存じ上げなくて。",
+           "ms": "Baiknya awak. Lapan bulan, nama awak pun saya tak tahu."
+          }
+         ],
+         "note": {
+          "en": "One practical thing done quietly is worth ten times 大丈夫ですか.",
+          "ms": "Satu perkara praktikal yang dibuat diam-diam lebih bernilai daripada sepuluh kali 大丈夫ですか."
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "back": {
+      "en": "When she was gone. I keep thinking about it.",
+      "ja": "いなくなったときのこと、つい考えてしまって。",
+      "ms": "Masa dia hilang tu. Asyik teringat-ingat."
+     }
+    },
+    {
+     "id": "name",
+     "label": {
+      "en": "Names",
+      "ja": "名前",
+      "ms": "Nama"
+     },
+     "start": "you",
+     "beats": [
+      {
+       "id": "names",
+       "say": [
+        {
+         "en": "I'm Ishii. And this is Momo, who you know. What do you call us?",
+         "ja": "石井と申します。こちらはご存じのモモ。うちは何て呼ばれてました？",
+         "ms": "Saya Ishii. Dan ini Momo, awak dah kenal. Awak panggil kami apa?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "swap",
+         "cue": {
+          "en": "Tell them your name, and the nickname",
+          "ms": "Beritahu nama anda dan gelaran itu"
+         },
+         "say": {
+          "1": "リムです。私は「帽子の人」と。",
+          "2": "リムといいます。心の中では「帽子の方」とお呼びしてました。",
+          "3": "リムです、またの名をランニングシューズ。帽子の方、はじめまして。"
+         },
+         "keys": [
+          "リム",
+          "帽子"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "\"The hat\"! I've been called worse. By my children.",
+           "ja": "「帽子の人」！もっとひどい呼び方もされますよ、子どもたちに。",
+           "ms": "\"Si topi\"! Pernah kena panggil lagi teruk. Oleh anak-anak saya."
+          }
+         ],
+         "note": {
+          "en": "Two silly nicknames make eight silent months funny instead of embarrassing.",
+          "ms": "Dua gelaran lucu menjadikan lapan bulan yang senyap itu kelakar, bukan memalukan."
+         }
+        },
+        {
+         "id": "dogfirst",
+         "cue": {
+          "en": "Say you only knew the dog's name",
+          "ms": "Kata anda cuma tahu nama anjingnya"
+         },
+         "say": {
+          "1": "犬の名前だけ知っていました。",
+          "2": "モモちゃんの名前しか知りませんでした。",
+          "3": "正式には「モモちゃんとお連れ様」です。"
+         },
+         "keys": [
+          "犬の名前",
+          "お連れ様",
+          "しか"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "That's how it feels, too. I'm the friend.",
+           "ja": "実際、そんな感じですよ。お連れ様です。",
+           "ms": "Memang rasanya macam tu pun. Saya kawan dia saja."
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "name",
+      "cue": {
+       "en": "Say you have never asked their name",
+       "ms": "Kata anda tak pernah tanya namanya"
+      },
+      "say": {
+       "1": "すみません、お名前は？",
+       "2": "お名前、まだ伺っていませんでしたね。",
+       "3": "8か月もたつのに、ワンちゃんの名前しか知らなくて。"
+      },
+      "keys": [
+       "お名前",
+       "伺って",
+       "8か月"
+      ],
+      "next": "names",
+      "react": [
+       {
+        "en": "I call you \"the running shoes\". At home. Sorry.",
+        "ja": "家では「ランニングシューズの人」と呼んでました。すみません。",
+        "ms": "Di rumah saya panggil awak \"kasut lari\". Maaf ya."
+       }
+      ]
+     },
+     "back": {
+      "en": "We were doing names. After eight months.",
+      "ja": "名前の話でしたね。8か月目にして。",
+      "ms": "Tadi kita cakap pasal nama. Lepas lapan bulan."
+     }
+    },
+    {
+     "id": "day",
+     "label": {
+      "en": "The rest of the day",
+      "ja": "朝のあと",
+      "ms": "Selepas pagi"
+     },
+     "start": "both",
+     "beats": [
+      {
+       "id": "long",
+       "say": [
+        {
+         "en": "I worked for forty-one years. Nobody tells you how long a Wednesday is.",
+         "ja": "41年働きました。水曜日がこんなに長いなんて、誰も教えてくれなくて。",
+         "ms": "Empat puluh satu tahun saya bekerja. Tak ada orang beritahu betapa panjangnya hari Rabu."
+        }
+       ],
+       "replies": [
+        {
+         "id": "what",
+         "cue": {
+          "en": "Ask what they miss about work",
+          "ms": "Tanya apa yang dirindui tentang kerja"
+         },
+         "say": {
+          "1": "何が懐かしいですか？",
+          "2": "お仕事の、何が一番懐かしいですか？",
+          "3": "懐かしいのは仕事ですか、「おはよう」と言ってくれる人ですか？"
+         },
+         "keys": [
+          "懐かしい",
+          "おはよう"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "...The good mornings. You've just made my Wednesday shorter.",
+           "ja": "…「おはよう」のほうですね。今日の水曜は、少し短くなりました。",
+           "ms": "...Ucapan selamat pagi tu. Awak baru pendekkan hari Rabu saya."
+          }
+         ],
+         "note": {
+          "en": "You offer two answers and the second is the true one. Hearing it said is a relief.",
+          "ms": "Anda menawarkan dua jawapan, dan yang kedua itulah yang benar. Lega apabila ada orang menyebutnya."
+         }
+        },
+        {
+         "id": "class",
+         "cue": {
+          "en": "Mention that the library needs readers",
+          "ms": "Sebut perpustakaan perlukan pembaca cerita"
+         },
+         "say": {
+          "1": "図書館が人を探しています。",
+          "2": "図書館で、読み聞かせの人を募集していますよ。",
+          "3": "図書館が、小さい人たちに気長に付き合える方を探しているそうです。"
+         },
+         "keys": [
+          "図書館",
+          "読み聞かせ",
+          "気長"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "Do they allow dogs? She's an excellent listener.",
+           "ja": "犬もいいんでしょうか？この子、聞き上手なんです。",
+           "ms": "Anjing boleh masuk tak? Dia pendengar yang sangat baik."
+          }
+         ]
+        },
+        {
+         "id": "coffee",
+         "cue": {
+          "en": "Suggest coffee here on Wednesdays",
+          "ms": "Ajak minum kopi di sini setiap Rabu"
+         },
+         "say": {
+          "1": "水曜に、ここでコーヒーでも？",
+          "2": "水曜は、私がコーヒーを持ってきましょうか？",
+          "3": "水曜はこのベンチで、コーヒー二つ。それで10分は短くなりますよ。"
+         },
+         "keys": [
+          "コーヒー",
+          "水曜",
+          "ベンチ"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "I'll bring the cups. I've got forty-one years of office mugs.",
+           "ja": "カップは私が。41年分のマグカップがあるんです。",
+           "ms": "Saya bawa cawan. Saya ada koleksi cawan pejabat empat puluh satu tahun."
+          }
+         ],
+         "note": {
+          "en": "Not いつかお茶でも, but a day, a place and a number. It is small enough to happen.",
+          "ms": "Bukan いつかお茶でも (nanti kita minum), tetapi hari, tempat dan bilangan. Cukup kecil untuk benar-benar berlaku."
+         }
+        }
+       ],
+       "again": {
+        "en": "Wednesdays. I was complaining about Wednesdays.",
+        "ja": "水曜日の愚痴の途中でしたね。",
+        "ms": "Hari Rabu. Tadi saya merungut pasal hari Rabu."
+       }
+      }
+     ],
+     "asks": [],
+     "open": {
+      "id": "day",
+      "cue": {
+       "en": "Ask what they do after the walk",
+       "ms": "Tanya apa yang dibuat lepas berjalan"
+      },
+      "say": {
+       "1": "このあと、何をしますか？",
+       "2": "散歩のあとは、どう過ごされるんですか？",
+       "3": "公園のあと、その帽子はどこへ行くんですか？"
+      },
+      "keys": [
+       "このあと",
+       "散歩のあと",
+       "公園のあと"
+      ],
+      "next": "long",
+      "react": [
+       {
+        "en": "Home. Tea. Newspaper. And then it's half past eight.",
+        "ja": "帰って、お茶、新聞。それでまだ8時半です。",
+        "ms": "Balik. Teh. Surat khabar. Lepas tu baru pukul lapan setengah."
+       }
+      ]
+     },
+     "back": {
+      "en": "Wednesday's still going on, by the way.",
+      "ja": "ちなみに、水曜はまだ続いてますよ。",
+      "ms": "Hari Rabu ni masih belum habis, tau."
+     }
+    },
+    {
+     "id": "weather",
+     "label": {
+      "en": "The weather",
+      "ja": "天気",
+      "ms": "Cuaca"
+     },
+     "start": "them",
+     "beats": [
+      {
+       "id": "rainy",
+       "say": [
+        {
+         "en": "Eight months, and it's the rain that makes us talk.",
+         "ja": "8か月たって、話すきっかけが雨とは。",
+         "ms": "Lapan bulan, hujan juga yang buat kita berbual."
+        }
+       ],
+       "replies": [
+        {
+         "id": "nod",
+         "cue": {
+          "en": "Say you were too shy",
+          "ms": "Kata anda segan"
+         },
+         "say": {
+          "1": "照れくさくて！",
+          "2": "ずっと声をかけたかったんですが、照れくさくて。",
+          "3": "会釈には、かなり心を込めていたつもりです。"
+         },
+         "keys": [
+          "照れ",
+          "声をかけ",
+          "会釈"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "You did. I told my daughter about your nod.",
+           "ja": "ええ。娘に、あなたの会釈の話をしましたよ。",
+           "ms": "Betul. Saya cerita pada anak saya pasal anggukan awak."
+          }
+         ],
+         "note": {
+          "en": "It is funny because it is half true: the nod did mean something, to both of you.",
+          "ms": "Lucu kerana separuhnya benar: anggukan itu memang bermakna bagi kedua-duanya."
+         }
+        },
+        {
+         "id": "dance",
+         "cue": {
+          "en": "Suggest running for it",
+          "ms": "Ajak lari dalam hujan"
+         },
+         "say": {
+          "1": "走りますか？",
+          "2": "思い切って、走りましょうか？",
+          "3": "せーので行きますか？この子が一番でしょうけど。"
+         },
+         "keys": [
+          "走り",
+          "せーの"
+         ],
+         "tone": "casual",
+         "react": [
+          {
+           "en": "My running days are over. Hers never began.",
+           "ja": "私の走る時代は終わりました。この子のは、始まりもしませんでした。",
+           "ms": "Zaman saya berlari dah habis. Zaman dia tak pernah bermula."
+          }
+         ]
+        },
+        {
+         "id": "lend",
+         "cue": {
+          "en": "Offer your umbrella",
+          "ms": "Tawar payung anda"
+         },
+         "say": {
+          "1": "私の傘をどうぞ。",
+          "2": "傘、使ってください。うち、近いので。",
+          "3": "どうぞ。返すときに、また話せますから。"
+         },
+         "keys": [
+          "傘",
+          "どうぞ",
+          "近い",
+          "また話せ"
+         ],
+         "tone": "warm",
+         "react": [
+          {
+           "en": "That's very clever. And very kind. Tomorrow, then.",
+           "ja": "上手ですねえ。そして、ご親切に。では、また明日。",
+           "ms": "Bijak betul. Dan baik hati. Kalau begitu, esok."
+          }
+         ]
+        }
+       ],
+       "again": {
+        "en": "It's getting heavier. We may live here now.",
+        "ja": "強くなってきましたね。もうここに住むことになるかも。",
+        "ms": "Makin lebat. Mungkin kita kena tinggal sini."
+       }
+      }
+     ],
+     "asks": [],
+     "back": {
+      "en": "It's still raining. So we may as well talk.",
+      "ja": "まだ降ってますね。話すしかありません。",
+      "ms": "Masih hujan. Berbual sajalah kita."
+     }
+    }
+   ],
+   "floor": [
+    {
+     "en": "*looks at the dog* She wants you to say something.",
+     "ja": "*犬を見て* この子が、何か話してほしいそうです。",
+     "ms": "*pandang anjing* Dia nak awak cakap sesuatu."
+    },
+    {
+     "en": "No rush. The bench is free till nine.",
+     "ja": "急ぎませんよ。このベンチは9時まで空いてますから。",
+     "ms": "Tak perlu cepat. Bangku ni kosong sampai pukul sembilan."
+    }
+   ],
+   "lost": [
+    {
+     "en": "Sorry, she barked. What was that?",
+     "ja": "すみません、この子が吠えて。何ですって？",
+     "ms": "Maaf, dia menyalak. Apa tadi?"
+    },
+    {
+     "en": "I didn't quite catch it. My ears wake up at eight.",
+     "ja": "聞き取れませんでした。耳が起きるのは8時なので。",
+     "ms": "Saya tak berapa dengar. Telinga saya bangun pukul lapan."
+    }
+   ],
+   "moveOn": [
+    {
+     "en": "Never mind. We've got tomorrow.",
+     "ja": "いいんですよ。明日もありますから。",
+     "ms": "Tak apa. Esok pun ada."
+    }
+   ],
+   "wait": [
+    {
+     "en": "Take your time. Nobody's timing us.",
+     "ja": "ごゆっくり。誰も時間を計ってませんから。",
+     "ms": "Ambillah masa. Tak ada siapa mengira."
+    }
+   ],
+   "dropped": {
+    "en": "I asked you something and then a bird went by.",
+    "ja": "さっき何か聞いたんですが、鳥が通ってしまって。",
+    "ms": "Tadi saya tanya sesuatu, lepas tu burung lalu."
+   },
+   "wrap": {
+    "en": "Well. She wants her breakfast. We should let you get on.",
+    "ja": "さて、この子が朝ごはんだそうで。お引き止めしちゃいけませんね。",
+    "ms": "Baiklah. Dia nak sarapan. Kami tak nak ganggu awak lagi."
+   },
+   "hold": {
+    "en": "Oh, before you go.",
+    "ja": "あ、行かれる前に。",
+    "ms": "Oh, sebelum awak pergi."
+   },
+   "goodbye": [
+    {
+     "id": "tomorrow",
+     "cue": {
+      "en": "See you tomorrow, both of you",
+      "ms": "Jumpa esok, dua-dua"
+     },
+     "say": {
+      "1": "また明日！",
+      "2": "また明日。モモちゃんもね。",
+      "3": "また明日、同じ時間に。今度は、会釈だけじゃなく。"
+     },
+     "keys": [
+      "また明日",
+      "同じ時間",
+      "会釈"
+     ],
+     "react": [
+      {
+       "en": "We'll be here. We're always here.",
+       "ja": "ここにいますよ。いつもいますから。",
+       "ms": "Kami ada di sini. Memang selalu ada."
+      }
+     ],
+     "note": {
+      "en": "It names what was missing for eight months and promises to change it. Nothing sad needs to be said.",
+      "ms": "Anda menyebut apa yang kurang selama lapan bulan dan berjanji mengubahnya, tanpa perlu bersedih."
+     }
+    },
+    {
+     "id": "dog",
+     "cue": {
+      "en": "Say goodbye to the dog first",
+      "ms": "Ucap selamat tinggal kepada anjing dahulu"
+     },
+     "say": {
+      "1": "モモ、バイバイ！",
+      "2": "モモちゃん、またね。飼い主さんをよろしく。",
+      "3": "モモちゃん、足から下りてくれる？光栄でした。"
+     },
+     "keys": [
+      "バイバイ",
+      "またね",
+      "よろしく"
+     ],
+     "react": [
+      {
+       "en": "She says you may come again.",
+       "ja": "「また来てもいいわよ」だそうです。",
+       "ms": "Dia kata awak boleh datang lagi."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

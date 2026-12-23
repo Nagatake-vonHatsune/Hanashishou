@@ -86,15 +86,29 @@ export interface Situation {
   set?: Record<string, Line>;
 }
 
+/** Who someone is to the learner, for choosing among the places: it decides how they talk to each other. */
+export const PARTNER_KINDS = ['friend', 'work', 'service', 'meet'] as const;
+export type PartnerKind = (typeof PARTNER_KINDS)[number];
+
+/** Something worth trying with this partner. It is done once the learner has said any one of `hits`: "<topic>/open",
+ *  "<topic>/<question>" or "<topic>/<beat>/<reply>". Never needed to finish a talk. */
+export interface Goal {
+  id: string;
+  text: Text3;
+  hits: string[];
+}
+
 export interface Partner {
   id: string;
   name: string;
   avatar: string;
+  kind: PartnerKind;
   role: Text3;
   /** Who they are and what they want from this talk. */
   about: Text3;
   /** How people talk with someone like this, here. */
   style: Text3;
+  goals?: Goal[];
   situations: Situation[];
   /** The learner's first words when the learner starts. */
   greet: (Say & { react: Line[] })[];
