@@ -3,8 +3,8 @@
 // up something said earlier, start a topic of its own, or leave room for the learner. Pure apart from the random
 // source, so the same seed gives the same talk in a test.
 
-import { bestMatch, BYE, normal, REPEAT, TIME, type Candidate } from './match';
-import type { Band } from '../content/types';
+import { asksRepeat, bestMatch, buysTime, mostlyBye, normal, saysBye, type Candidate } from './match';
+import type { Band, TargetLang } from '../content/types';
 import type { Ask, Beat, Levels, Line, Move, Options, Partner, Reply, Say, Situation, TalkPartner, Topic, Turn } from './types';
 
 export const LENGTHS = { short: 7, long: 14 } as const;
@@ -55,11 +55,14 @@ export class ScriptedPartner implements TalkPartner {
   private readonly partner: Partner;
   private readonly situation: Situation;
   private readonly rng: () => number;
+  /** The language the learner is speaking, for understanding what they type. */
+  private readonly lang: TargetLang;
 
-  constructor(partner: Partner, situation: Situation, opts: { length?: TalkLength; rng?: () => number } = {}) {
+  constructor(partner: Partner, situation: Situation, opts: { length?: TalkLength; rng?: () => number; lang?: TargetLang } = {}) {
     this.partner = partner;
     this.situation = situation;
     this.rng = opts.rng ?? Math.random;
+    this.lang = opts.lang ?? 'en';
     this.topics = partner.topics.filter((t) => !situation.without?.includes(t.id));
     this.facts = { ...(situation.set ?? {}) };
     this.limit = LENGTHS[opts.length ?? 'short'];
@@ -217,19 +220,21 @@ export class ScriptedPartner implements TalkPartner {
 
   /** The move a typed line sounds like, or null. */
   interpret(text: string): Move | null {
-    const s = normal(text);
-    if (!s) return null;
-    if (REPEAT.test(s)) return { kind: 'repeat' };
+    if (!normal(text, this.lang)) return null;
+    if (asksRepeat(text, this.lang)) return { kind: 'repeat' };
     const o = this.options();
     const c: Candidate<Move>[] = [
       ...o.replies.map((r) => ({ item: r, value: r.move, weight: 1.3, question: false })),
       ...o.asks.map((a) => ({ item: a, value: a.move, weight: a.move.kind === 'ask' && a.move.topic === this.topic?.id ? 1.05 : 0.85, question: true })),
       ...o.topics.map((t) => ({ item: t, value: t.move, weight: 0.85 })),
     ];
-    const found = bestMatch(text, c);
-    if (BYE.test(s) && (!found || s.split(' ').length <= 8)) return this.stage === 'greeting' ? null : { kind: 'bye', id: this.partner.goodbye[0].id };
+    const found = bestMatch(text, c, this.lang);
+    if (saysBye(text, this.lang) && (!found || mostlyBye(text, this.lang))) {
+      if (this.stage === 'greeting') return found;
+      return bestMatch(text, o.byes.map((b) => ({ item: b, value: b.move, weight: 1 })), this.lang) ?? { kind: 'bye', id: this.partner.goodbye[0].id };
+    }
     if (found) return found;
-    if (TIME.test(s)) return { kind: 'time' };
+    if (buysTime(text, this.lang)) return { kind: 'time' };
     return null;
   }
 

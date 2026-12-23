@@ -1,5 +1,6 @@
 // Every Japanese text the app shows to a learner of Japanese outside the scenes: Focus packs, lessons, emails and talk cards, the
-// Level Check, the word deck, the ladders, minigames and model answers, and the Japanese quoted inside English and Malay notes.
+// Level Check, the word deck, the ladders, minigames and model answers, the free talks, and the Japanese quoted inside English and
+// Malay notes.
 // Used by scripts/furigana.mjs (to write their readings) and by the unit test (to check that none is missing).
 
 import fs from 'node:fs';
@@ -27,6 +28,7 @@ export function jaFiles(root) {
     path.join(root, 'content/levelcheck/ja.json'),
     path.join(root, 'content/targets/ja/ja.json'),
     path.join(root, 'content/buytime/ja.json'),
+    ...files(path.join(root, 'content/freetalk/ja')),
     ...fs.readdirSync(packs).sort().flatMap((p) => ['vocab', 'ladders', 'traps', 'minigames'].map((n) => path.join(packs, p, 'targets/ja', `${n}.json`)).filter((f) => fs.existsSync(f))),
   ];
 }
@@ -93,6 +95,31 @@ function walk(node, add, o = {}) {
   }
 }
 
+/** A free talk place (content/freetalk/ja): what the partner says is the `ja` of each line, with every fact it may hold filled in and
+ *  the actions in *asterisks* apart, as the screen shows them. The learner's lines, key words and notes are walked as usual. */
+function freeTalk(place, add) {
+  for (const p of place.partners) {
+    add({ full: p.name, parts: [[0, p.name.length]] });
+    const facts = {};
+    const spoken = [];
+    const collect = (n, key) => {
+      if (Array.isArray(n)) n.forEach((x) => collect(x, key));
+      else if (n && typeof n === 'object') {
+        if (key === 'set') for (const [k, v] of Object.entries(n)) (facts[k] ??= new Set()).add(v.ja);
+        else if (['say', 'react', 'answer', 'again', 'back', 'hello', 'floor', 'lost', 'moveOn', 'wait', 'dropped', 'wrap', 'hold'].includes(key) && typeof n.ja === 'string') spoken.push(n.ja);
+        else for (const [k, v] of Object.entries(n)) collect(v, k);
+      }
+    };
+    collect({ ...p, id: '' }, '');
+    const fill = (text) => {
+      const k = /\{(\w+)\}/.exec(text)?.[1];
+      return k ? [...(facts[k] ?? [])].flatMap((v) => fill(text.replaceAll(`{${k}}`, v))) : [text];
+    };
+    for (const line of spoken.flatMap(fill)) for (const part of line.split(/\*([^*]+)\*/).map((x) => x.trim())) if (HAN.test(part)) add({ full: part, parts: [[0, part.length]] });
+  }
+  walk(place.partners, add);
+}
+
 /** All texts of all files: [{ full, parts, file }]. */
 export function jaTexts(root) {
   const out = [];
@@ -100,6 +127,10 @@ export function jaTexts(root) {
     const file = path.relative(root, f);
     const data = json(f);
     const add = (s) => out.push({ ...s, file });
+    if (file.startsWith(path.join('content', 'freetalk'))) {
+      freeTalk(data, add);
+      continue;
+    }
     walk(data, add);
     // the words of the deck are keys
     if (f.endsWith('vocab.json')) for (const w of Object.keys(data)) if (HAN.test(w)) add({ full: w, parts: [[0, w.length]] });

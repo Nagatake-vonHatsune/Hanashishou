@@ -18,8 +18,10 @@ interface Ctx {
 
 /** Limits that keep a partner worth talking to more than once. */
 export const FREETALK_LIMITS = { situations: 2, topics: 3, replies: 2, greet: 2, goodbye: 2, floor: 2, lost: 2 } as const;
-/** Every line is said aloud and read in a chat bubble, so keep it short. */
+/** Every line is said aloud and read in a chat bubble, so keep it short. Japanese is counted in characters. */
 export const MAX_WORDS = 32;
+export const MAX_CHARS_JA = 60;
+const tooLong = (text: string, lang: string) => (lang === 'ja' ? text.length > MAX_CHARS_JA : text.split(/\s+/).length > MAX_WORDS);
 
 function strip(v: unknown): unknown {
   if (Array.isArray(v)) return v.map(strip);
@@ -27,11 +29,14 @@ function strip(v: unknown): unknown {
   return v;
 }
 
-/** Everything wrong with one partner, as "where: message" pairs. Exported for the tests. */
-export function checkPartner(p: Partner, where: string, need: string[], err: Ctx['err']) {
-  const text = (w: string, t: Text3 | undefined, what: string) => {
+/** Everything wrong with one partner, as "where: message" pairs. Exported for the tests. What is spoken and what the interface
+ *  shows need every language in `need`; explanations and cues need those a learner of `lang` can choose, so not `lang` itself.
+ *  English is always there, as the language everything falls back to. */
+export function checkPartner(p: Partner, where: string, need: string[], err: Ctx['err'], lang = 'en') {
+  const help = need.filter((l) => l === 'en' || l !== lang);
+  const text = (w: string, t: Text3 | undefined, what: string, langs = need) => {
     if (!t) return err(w, `${what} is missing`);
-    for (const l of need) if (!(t as unknown as Record<string, string>)[l]?.trim()) err(w, `${what} needs ${l} text`);
+    for (const l of langs) if (!(t as unknown as Record<string, string>)[l]?.trim()) err(w, `${what} needs ${l} text`);
   };
   const facts = new Set<string>(p.situations.flatMap((s) => Object.keys(s.set ?? {})));
   for (const t of p.topics) for (const b of [...t.beats, ...(t.later ?? [])]) for (const r of b.replies) for (const k of Object.keys(r.set ?? {})) facts.add(k);
@@ -40,26 +45,27 @@ export function checkPartner(p: Partner, where: string, need: string[], err: Ctx
     if ((ls?.length ?? 0) < min) return err(w, `needs ${min} ${what}`);
     for (const l of ls!) {
       text(w, l, what);
-      if (l.en.split(/\s+/).length > MAX_WORDS) err(w, `${what} is over ${MAX_WORDS} words: "${l.en}"`);
+      const spoken = (l as unknown as Record<string, string>)[lang] ?? l.en;
+      if (tooLong(spoken, lang)) err(w, `${what} is too long to say in one breath: "${spoken}"`);
       for (const f of uses(l)) if (!known.includes(f)) err(w, `${what} uses {${f}}, which is not in "needs"`);
     }
   };
   const say = (w: string, s: Say) => {
-    text(w, s.cue, 'cue');
+    text(w, s.cue, 'cue', help);
     const lv = Object.entries(s.say);
     if (!lv.length) err(w, 'needs a line to say');
     for (const [k, v] of lv) {
       if (!['1', '2', '3', '4'].includes(k)) err(w, `unknown level "${k}"`);
       if (!v?.trim()) err(w, `level ${k} is empty`);
-      if ((v ?? '').split(/\s+/).length > MAX_WORDS) err(w, `level ${k} is over ${MAX_WORDS} words`);
+      if (tooLong(v ?? '', lang)) err(w, `level ${k} is too long to say in one breath`);
     }
     if (new Set(lv.map(([, v]) => v)).size !== lv.length) err(w, 'two levels have the same line');
     if (!s.keys?.length || s.keys.some((k) => !k.trim())) err(w, 'needs key words for typed answers');
-    if (s.note) text(w, s.note, 'note');
+    if (s.note) text(w, s.note, 'note', help);
   };
   text(where, p.role, 'role');
-  text(where, p.about, 'about');
-  text(where, p.style, 'style');
+  text(where, p.about, 'about', help);
+  text(where, p.style, 'style', help);
   if (!p.name?.trim() || !p.avatar?.trim()) err(where, 'needs a name and an avatar');
   if (p.situations.length < FREETALK_LIMITS.situations) err(where, `needs at least ${FREETALK_LIMITS.situations} situations`);
   if (p.topics.length < FREETALK_LIMITS.topics) err(where, `needs at least ${FREETALK_LIMITS.topics} topics`);
@@ -128,7 +134,7 @@ export function checkPartner(p: Partner, where: string, need: string[], err: Ctx
         lines(rw, r.react, 'reaction', b.needs);
         link(rw, r.next);
         if (r.tone && !(TONES as readonly string[]).includes(r.tone)) err(rw, `unknown tone "${r.tone}"`);
-        if (r.off) text(rw, r.off, '"off" note');
+        if (r.off) text(rw, r.off, '"off" note', help);
         if (!r.off && Object.keys(r.say).length < 2) err(rw, 'needs at least two levels');
         for (const [k, v] of Object.entries(r.set ?? {})) text(rw, v, `fact "${k}"`);
       }
@@ -161,7 +167,7 @@ export function buildFreeTalk(ctx: Ctx): { places: number; partners: number; lin
       if (new Set(place.partners.map((p) => p.id)).size !== place.partners.length) ctx.err(where, 'two partners share an id');
       if (place.partners.length < 2) ctx.err(where, 'needs at least two partners, so the same place can feel different');
       for (const p of place.partners) {
-        checkPartner(p, `${where} ${p.id}`, ctx.languages, ctx.err);
+        checkPartner(p, `${where} ${p.id}`, ctx.languages, ctx.err, lang);
         partners++;
         lines += JSON.stringify(p).split('"say":{').length - 1;
       }

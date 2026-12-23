@@ -406,6 +406,17 @@ const OVERRIDES = {
   月曜着: [['月曜', 'げつよう'], ['着', 'ちゃく']],
   空いてるうち: [['空', 'す']],
   辛く: [['辛', 'から']],
+  // the free talks
+  この辺: [['辺', 'へん']],
+  逆だったら: [['逆', 'ぎゃく']],
+  角の下: [['角', 'かど'], ['下', 'した']],
+  一回分です: [['一回', 'いっかい'], ['分', 'ぶん']],
+  全部開いてます: [['全部', 'ぜんぶ'], ['開', 'あ']],
+  皆さんこう: [['皆', 'みな']],
+  鶏だけ: [['鶏', 'とり']],
+  一つ後にし: [['一', 'ひと'], ['後', 'あと']],
+  '、後にして': [['後', 'あと']],
+  さっき話そら: [['話', 'はなし']],
 };
 
 /** Counters after a figure, whose sound depends on the number: [figure + counter, reading of the counter or of the whole]. */
@@ -456,7 +467,7 @@ function applyCounters(text, spans) {
 const LONGEST_FIRST = Object.entries(OVERRIDES).sort(([a], [b]) => b.length - a.length);
 
 /** Words the app also shows with nothing round them, where the tokenizer has no context to go by. */
-const ALONE = { 何時: ['何時', 'なんじ'], 開いています: ['開', 'あ'], 開いている: ['開', 'あ'], 泊: ['泊', 'はく'], 万: ['万', 'まん'], 千: ['千', 'せん'], 様: ['様', 'さま'], 名様: ['名様', 'めいさま'], 角: ['角', 'かど'], 端: ['端', 'はし'], 本: ['本', 'ほん'], 働: ['働', 'はたら'], 働ん: ['働', 'はたら'] };
+const ALONE = { 何時: ['何時', 'なんじ'], 開いています: ['開', 'あ'], 開いている: ['開', 'あ'], 泊: ['泊', 'はく'], 万: ['万', 'まん'], 千: ['千', 'せん'], 様: ['様', 'さま'], 名様: ['名様', 'めいさま'], 角: ['角', 'かど'], 端: ['端', 'はし'], 本: ['本', 'ほん'], 働: ['働', 'はたら'], 働ん: ['働', 'はたら'], 金: ['金', 'かね'], 逆だったら: ['逆', 'ぎゃく'], 見直: ['見直', 'みなお'], 鶏: ['鶏', 'とり'] };
 
 function applyOverrides(text, tokens) {
   const alone = Object.hasOwn(ALONE, text) && ALONE[text];

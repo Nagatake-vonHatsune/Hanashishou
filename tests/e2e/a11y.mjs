@@ -63,8 +63,8 @@ const SCREENS = [
 ];
 
 // Screens only learners of Japanese or Malay see.
-const JA_SCREENS = [['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/2?mode=practice'], ['exam-reading', '#/exam/7?mode=practice'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print']];
-const MS_SCREENS = [['primer', '#/primer'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/4?mode=practice'], ['focus', '#/focus'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print']];
+const JA_SCREENS = [['arena-talk', '#/arena/izakaya/staff', 'arena'], ['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/2?mode=practice'], ['exam-reading', '#/exam/7?mode=practice'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print']];
+const MS_SCREENS = [['arena-talk', '#/arena/mamak/staff', 'arena'], ['primer', '#/primer'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/4?mode=practice'], ['focus', '#/focus'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print']];
 
 const CONFIGS = [];
 for (const scheme of ['light', 'dark']) for (const theme of ['lion', 'teal', 'neon', 'flame']) CONFIGS.push({ scheme, theme, uiLang: 'en', contrast: 'normal' });
