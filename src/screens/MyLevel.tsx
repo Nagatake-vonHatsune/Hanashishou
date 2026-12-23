@@ -1,6 +1,6 @@
 import { href, useProfile } from '../app/hooks';
 import { t, cl } from '../i18n';
-import { currentTarget, update } from '../store';
+import { learn, currentTarget, update } from '../store';
 import { TARGET_LANGS } from '../content/types';
 import { lastCheckLabel } from './LevelCheck';
 
@@ -34,7 +34,7 @@ export function MyLevel() {
               {now ? (
                 <span class="chip on">{t('lvl.learningNow')}</span>
               ) : (
-                <button type="button" class="chip" onClick={() => update('settings', (s) => ({ ...s, targetLang: lang }))}>
+                <button type="button" class="chip" onClick={() => update('settings', (s) => learn(s, lang))}>
                   {t('lvl.switchTo', { language: t(`lang.name.${lang}`) })}
                 </button>
               )}

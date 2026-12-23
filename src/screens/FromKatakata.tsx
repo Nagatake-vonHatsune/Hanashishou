@@ -7,7 +7,7 @@ import { KATAKATA_URL, parseKatakata, planImport, type ImportPlan, type Katakata
 import { loadIndex, loadPack } from '../content/loader';
 import { t } from '../i18n';
 import { initialLevel } from '../level';
-import { deckKey, getProfile, update } from '../store';
+import { learn, deckKey, getProfile, update } from '../store';
 
 type View = { name: 'pick' } | { name: 'preview'; lib: KatakataLibrary; plan: ImportPlan } | { name: 'done'; added: number; band: number };
 
@@ -65,7 +65,7 @@ export function FromKatakata({ ui }: { ui?: string }) {
     lastDone = { name: 'done', added: plan.add.length, band: plan.band };
     const firstRun = !getProfile().settings.firstRunDone;
     update('settings', (s) => {
-      const next = { ...s, targetLang: 'ms' as const };
+      const next = learn(s, 'ms');
       if (firstRun && lib.uiLang) {
         next.uiLang = lib.uiLang;
         next.supportLang = lib.uiLang === 'ms' ? 'en' : lib.uiLang;

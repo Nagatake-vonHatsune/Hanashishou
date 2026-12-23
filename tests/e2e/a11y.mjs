@@ -63,8 +63,8 @@ const SCREENS = [
 ];
 
 // Screens only learners of Japanese or Malay see.
-const JA_SCREENS = [['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/2?mode=practice'], ['exam-reading', '#/exam/7?mode=practice'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2']];
-const MS_SCREENS = [['primer', '#/primer'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/4?mode=practice'], ['focus', '#/focus']];
+const JA_SCREENS = [['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/2?mode=practice'], ['exam-reading', '#/exam/7?mode=practice'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print']];
+const MS_SCREENS = [['primer', '#/primer'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/4?mode=practice'], ['focus', '#/focus'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print']];
 
 const CONFIGS = [];
 for (const scheme of ['light', 'dark']) for (const theme of ['lion', 'teal', 'neon', 'flame']) CONFIGS.push({ scheme, theme, uiLang: 'en', contrast: 'normal' });
@@ -129,6 +129,14 @@ const putSettings = (page, patch) =>
 async function reach(page, hash, how) {
   await page.evaluate((h) => (location.hash = h), hash);
   await page.waitForTimeout(600);
+  if (how === 'print') {
+    // The booklet as the printer gets it goes with the report, to look over by eye.
+    await page.locator('.cp-section').first().waitFor({ timeout: 10000 });
+    const lang = await page.locator('.cp-paper').getAttribute('lang');
+    fs.mkdirSync('test-results', { recursive: true });
+    await page.pdf({ path: `test-results/booklet-${lang}.pdf`, format: 'A4', printBackground: true, margin: { top: '12mm', bottom: '12mm', left: '12mm', right: '12mm' } });
+    return;
+  }
   if (how === 'roleplay') {
     await page.getByTestId('rp-start').click();
     await page.getByTestId('rp-turn').waitFor();

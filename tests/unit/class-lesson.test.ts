@@ -77,17 +77,18 @@ describe('class lessons', () => {
       }
     }
   });
-  it('Malay and Japanese have the same lessons, on their own packs, lessons and talk cards, and no English exam', () => {
+  it('Malay and Japanese have the same lessons, on their own packs, lessons, talk cards and exam practice', () => {
     for (const target of ['ms', 'ja'] as const) {
       const dir = `focus/targets/${target}`;
       const talk: string[] = json(`${dir}/${target}-talk.json`).cards.map((c: { id: string }) => c.id);
       const ls = classLessons(packs, target);
       expect(ls.map((l) => [l.id, l.episodes, l.minutes])).toEqual(lessons.map((l) => [l.id, l.episodes, l.minutes]));
+      expect(json(`exam/${target}/part5.json`).sets.length, target).toBeGreaterThanOrEqual(10);
       expect(Object.keys(CLASS_FIT[target].chapters)).toEqual(Object.keys(CHAPTER_FIT));
       for (const l of ls) {
         const grammar: string[] = [];
         for (const step of l.stages.flatMap((s) => s.steps)) {
-          expect(step.kind, l.id).not.toBe('exam');
+          if (step.kind === 'exam') expect(parseRoute(stepHref(step))).toMatchObject({ name: 'exam', kind: '5', mode: 'practice' });
           if (step.kind === 'episode') expect(fs.existsSync(path.join(CONTENT, 'packs', step.packId, 'targets', target, 'story', `${step.episodeId}.ink`)), step.episodeId).toBe(true);
           if (step.kind === 'roleplay') expect(json(`roleplays/${step.packId}.json`)[step.episodeId].targets[target], step.episodeId).toBeTruthy();
           if (step.kind === 'lesson') expect(fs.existsSync(path.join(CONTENT, dir, 'lessons', `${step.id}.json`)), step.id).toBe(true);
@@ -100,8 +101,9 @@ describe('class lessons', () => {
             grammar.push(step.pack);
           }
         }
-        // The warm-up, the trouble spot and the exit check are three different rounds.
-        expect(new Set(grammar).size, l.id).toBe(3);
+        // The warm-up and the trouble spot are different rounds; the exit check is the language's own exam practice.
+        expect(new Set(grammar).size, l.id).toBe(2);
+        expect(l.stages.at(-1)!.steps.map((x) => x.kind), l.id).toEqual(['exam']);
       }
     }
   });

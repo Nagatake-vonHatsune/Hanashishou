@@ -1,7 +1,7 @@
 // Switches and stage pickers for play options. Used in Settings, onboarding and the in-scene options sheet.
 
 import { has, t } from '../i18n';
-import { update, type Settings } from '../store';
+import { learn, update, type Settings } from '../store';
 import { useProfile } from './hooks';
 import { OPTION_VALUES, type OptionKey } from './options';
 
@@ -15,10 +15,9 @@ export function OptionRows({ rows, compact = false }: { rows: OptionKey[]; compa
         const current = settings[key];
         const set = (v: Settings[typeof key]) =>
           update('settings', (s) => {
-            const next = { ...s, [key]: v };
-            // Explanations in the language being learnt add nothing: move them to the interface language (or English).
-            if (key === 'targetLang' && next.supportLang === v) next.supportLang = next.uiLang !== v ? next.uiLang : 'en';
-            return next;
+            if (key === 'targetLang') return learn(s, v as Settings['targetLang']);
+            // A choice of their own replaces what was set aside.
+            return { ...s, [key]: v, ...(key === 'supportLang' ? { supportBefore: undefined } : {}) };
           });
         // Explanations are never offered in the language being learnt (they would only repeat it).
         const values = (OPTION_VALUES[key] as Settings[typeof key][]).filter((v) => key !== 'supportLang' || v === 'en' || v !== settings.targetLang);

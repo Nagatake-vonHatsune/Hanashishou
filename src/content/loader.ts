@@ -63,8 +63,8 @@ export const loadPrimerChapter = (id: string, target: string = currentTarget()) 
   fetchJson<import('../primer/types').PrimerChapterOut>(`primer/${target}/${encodeURIComponent(id)}.json`);
 /** The kana and first-kanji sets (Japanese learners), written by scripts/kana-content.ts. */
 export const loadKana = () => fetchJson<import('../kana/types').KanaBank>('kana/ja.json');
-/** An English pack's episodes on paper, for the class booklets (scripts/paper-content.ts). */
-export const loadPaper = (packId: string) => fetchJson<import('../classlesson/paper').PaperPack>(`paper/${encodeURIComponent(packId)}.json`);
+/** A pack's episodes on paper in a learnt language, for the class booklets (scripts/paper-content.ts). */
+export const loadPaper = (packId: string, target: string = currentTarget()) => fetchJson<import('../classlesson/paper').PaperPack>(`paper/${target}/${encodeURIComponent(packId)}.json`);
 
 /** The free talk arena: every place and partner for the language being learnt, written by scripts/freetalk-content.ts
  *  (an empty list for a language that has none yet). */

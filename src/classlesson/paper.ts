@@ -5,7 +5,7 @@
 // ({stopping: …}, {rel_x >= 1: A|B}) print their first branch, the one a good conversation reaches; a callback to an earlier
 // episode ({mem_x != "": …}) prints its first-time branch.
 //
-// Pure: scripts/paper-content.ts runs it over content/packs/*/story/en/*.ink at build time and writes public/content/paper/<pack>.json;
+// Pure: scripts/paper-content.ts runs it over every learnt language's stories at build time and writes public/content/paper/<lang>/<pack>.json;
 // the booklet screen (src/screens/ClassPrint.tsx) only reads that file.
 import type { Opener } from '../content/types';
 import { parseTag, type Tag } from '../engine/tags';
@@ -35,7 +35,7 @@ export interface PaperScene {
   lines: PaperLine[];
 }
 
-/** public/content/paper/<pack>.json: the pack's English episodes on paper. */
+/** public/content/paper/<lang>/<pack>.json: the pack's episodes on paper, in a learnt language. */
 export interface PaperPack {
   /** Speaker keys in the stories → the names the app shows. */
   characters: Record<string, string>;
@@ -43,7 +43,8 @@ export interface PaperPack {
 }
 
 const VAR_WORDS = /^(rel_|mem_|band\b|stopping|cycle|shuffle|once|not\b)/;
-const isCond = (s: string) => /[<>=!]/.test(s) || VAR_WORDS.test(s.trim());
+/** A test before the colon: a comparison, a known variable, or a bare lower-case one ({iced: ais|panas}). */
+const isCond = (s: string) => /[<>=!]/.test(s) || VAR_WORDS.test(s.trim()) || /^[a-z]\w*$/.test(s.trim());
 
 /** Split on `|` at brace depth 0. */
 function topSplit(s: string): string[] {
@@ -96,8 +97,9 @@ function splitTags(line: string): { text: string; tags: Tag[] } {
 
 const clean = (s: string) => resolveInline(s.replace(/->\s*[\w.]+\s*$/, '').replace(/<>/g, '')).replace(/\s+/g, ' ').trim();
 
-/** "Name: text", a speaker of the scene (a short name before the colon). */
+/** "Name: text", a speaker of the scene (a short name before the colon). Japanese: 「名前：文」 (as splitSpeaker in engine/tags.ts). */
 const SAY = /^([A-Z][\w'’.\- ()]{0,30}?):\s+(.+)$/;
+const SAY_JA = /^([^\s：:]{1,15})：\s*(.+)$/u;
 
 function choiceOption(raw: string): PaperOption | null {
   // `* {band <= 2} [text #tags]`, `+ (label) {cond} text [more #tags]`: the choice shows the text before and inside the brackets.
@@ -124,8 +126,9 @@ function option(text: string, tags: Tag[]): PaperOption | null {
   return o;
 }
 
-/** An ink story as scenes on paper. `scenes` (the pack's scene ids for the episode) keeps only those knots, in that order. */
-export function inkToPaper(src: string, scenes?: string[]): PaperScene[] {
+/** An ink story as scenes on paper. `scenes` (the pack's scene ids for the episode) keeps only those knots, in that order.
+ *  `speakers` (the pack's characters, and You) tells a line somebody says from narration with a colon ("Your friend texts: …"). */
+export function inkToPaper(src: string, scenes?: string[], speakers?: string[]): PaperScene[] {
   const out: PaperScene[] = [];
   let scene: PaperScene | null = null;
   let group: PaperOption[] | null = null;
@@ -147,8 +150,8 @@ export function inkToPaper(src: string, scenes?: string[]): PaperScene[] {
     if (tags.some((x) => x.key === 'game')) return;
     const s = clean(t);
     if (!s) return;
-    const m = SAY.exec(s);
-    scene.lines.push(m ? { t: 'say', who: m[1].trim(), text: m[2].trim() } : { t: 'narr', text: s });
+    const m = SAY.exec(s) ?? SAY_JA.exec(s);
+    scene.lines.push(m && (!speakers || speakers.includes(m[1].trim())) ? { t: 'say', who: m[1].trim(), text: m[2].trim() } : { t: 'narr', text: s });
   };
 
   for (const rawLine of src.split('\n')) {
