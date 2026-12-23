@@ -269,7 +269,7 @@ function ListenCard({ set, mode, done, played }: { set: ExamSet; mode: ExamMode;
           {!once && !written && <button type="button" class="btn ghost" onClick={() => setWords(true)} data-testid="exam-words">{t('exam.listen.words')}</button>}
         </div>
       ) : (
-        <p class="muted small" data-testid="exam-no-voice">{t('exam.listen.noVoice')}</p>
+        <p class="muted small" data-testid="exam-no-voice">{t('exam.listen.noVoice', { language: t(`lang.name.${currentTarget()}`) })}</p>
       )}
       {once && voice && <p class="muted small">{t(plays ? 'exam.listen.played' : 'exam.listen.once')}</p>}
       {written && <Transcript set={set} />}

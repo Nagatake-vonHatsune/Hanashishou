@@ -64,6 +64,7 @@ describe('deriving concepts', () => {
   it('email gaps, exam questions, Level Check, scene games and recall checks', () => {
     expect(emailGapConcept('en', { part: 'softener' })).toBe('email:en:softener');
     expect(examConcept({ skill: 'inference' })).toBe('exam:inference');
+    expect(examConcept({ skill: 'inference' }, 'ja')).toBe('exam:ja:inference'); // each language keeps its own record
     expect(checkConcept('ms', { skill: 'words', level: 'B1' })).toBe('levelcheck:ms:words:B1');
     expect(sceneGameConcept('ja', { type: 'phrase_fit' })).toBe('scene-game:ja:phrase_fit');
     expect(recallConcept('en', 'daily-life', 'airport_checkin', 'gate')).toBe('recall:en:daily-life/airport_checkin/gate');

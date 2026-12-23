@@ -64,13 +64,16 @@ function focusQuestions(target: string): Question[] {
   return out;
 }
 
-function examQuestions(): Question[] {
+function examQuestions(target: string): Question[] {
   const out: Question[] = [];
-  for (const f of jsonFiles(C('exam', 'en'))) {
+  for (const f of jsonFiles(C('exam', target))) {
+    if (path.basename(f) === 'furigana.json') continue;
     const bank = readJson<ExamBank>(f);
     for (const set of bank.sets)
-      for (const q of set.questions)
-        out.push({ kind: 'exam', target: 'en', id: q.id, concept: examConcept(q), text: norm(`${q.prompt ?? set.id} ${q.options.join('|')}`), source: rel(f) });
+      for (const q of set.questions) {
+        const asks = q.prompt ?? (set.part === 2 ? set.script?.map((l) => l.text).join(' ') : undefined) ?? set.id;
+        out.push({ kind: 'exam', target, id: q.id, concept: examConcept(q, target), text: norm(`${asks} ${q.options.join('|')}`), source: rel(f) });
+      }
   }
   return out;
 }
@@ -137,7 +140,7 @@ function sceneQuestions(target: string): Question[] {
 
 /** Every question in the content, in a stable order. */
 export function allQuestions(): Question[] {
-  return [...TARGETS.flatMap((t) => [...focusQuestions(t), ...checkQuestions(t), ...sceneQuestions(t), ...primerQuestions(t)]), ...examQuestions()];
+  return [...TARGETS.flatMap((t) => [...focusQuestions(t), ...checkQuestions(t), ...sceneQuestions(t), ...primerQuestions(t)]), ...TARGETS.flatMap(examQuestions)];
 }
 
 export interface ConceptCount {

@@ -46,6 +46,7 @@ const SCREENS = [
   ['focus-lesson', '#/focus/lesson/tenses-lesson'],
   ['exam', '#/exam'],
   ['exam-reading', '#/exam/7?mode=practice'],
+  ['exam-listening', '#/exam/3?mode=practice'],
   ['exam-timed', '#/exam/6?mode=timed'],
   ['exam-mixed', '#/exam/mixed-20'],
   ['primer', '#/primer'],
@@ -62,8 +63,8 @@ const SCREENS = [
 ];
 
 // Screens only learners of Japanese or Malay see.
-const JA_SCREENS = [['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2']];
-const MS_SCREENS = [['primer', '#/primer'], ['class', '#/class'], ['focus', '#/focus']];
+const JA_SCREENS = [['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/2?mode=practice'], ['exam-reading', '#/exam/7?mode=practice'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2']];
+const MS_SCREENS = [['primer', '#/primer'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/4?mode=practice'], ['focus', '#/focus']];
 
 const CONFIGS = [];
 for (const scheme of ['light', 'dark']) for (const theme of ['lion', 'teal', 'neon', 'flame']) CONFIGS.push({ scheme, theme, uiLang: 'en', contrast: 'normal' });

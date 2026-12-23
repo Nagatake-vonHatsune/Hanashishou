@@ -10,7 +10,7 @@ const KIND_TITLE: Record<QuestionKind, string> = {
   grammar: 'Focus grammar packs and trouble spots',
   lesson: 'Lesson items',
   'email-gap': 'Finish the email: gaps',
-  exam: 'Exam practice (TOEIC-style reading)',
+  exam: 'Exam practice (reading and listening)',
   levelcheck: 'Level Check',
   'scene-game': 'Minigames in scenes',
   recall: 'Recall checks in scenes',

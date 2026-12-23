@@ -137,6 +137,7 @@ const EXERCISES = [
   '#/focus/lesson/tenses-lesson',
   '#/exam/5?mode=practice',
   '#/exam/7?mode=practice',
+  '#/exam/3?mode=practice',
   '#/exam/mixed-20',
   '#/warmup',
   '#/primer/hello',

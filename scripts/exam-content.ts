@@ -1,7 +1,7 @@
 // Exam practice: content/exam/<lang>/part<N>.json → public/content/exam/<lang>/bank.json. Checks every set so writers find
 // mistakes before learners do: the right number of options, one right answer, the answer letters spread out, the right
 // option not usually the longest, Part 6 blanks that match their questions, and scripts for the listening parts.
-// Japanese texts may carry readings, {漢字|かんじ}; the rest come from content/exam/ja/furigana.json (scripts/exam-furigana.mjs).
+// Japanese texts may carry readings, {漢字|かんじ}; the rest come from content/exam/ja/furigana.json (scripts/exam-furigana.ts).
 // Called from build-content.ts.
 
 import fs from 'node:fs';
