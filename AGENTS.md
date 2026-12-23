@@ -27,6 +27,9 @@ Kept for the record; Phase 1 is finished.
 ## Rules
 
 - Zero running cost. No paid services, no runtime server, no runtime network calls, no analytics.
+  One exception (Sam, 22 Dec 2026): the ⚑ feedback button posts a report to the teacher's Google Form, only when someone
+  presses Send, with the six fields in [docs/FEEDBACK-LEDGER.md](docs/FEEDBACK-LEDGER.md) and nothing else. Keep it that way:
+  no other address, no automatic sending, no learner data. Fixes from that sheet are made only when Sam says "review the ledger".
 - Offline-first: everything bundled and cached by the service worker. No external fonts or scripts at runtime.
 - All text stored by language from day one. Content (ink stories, language files) kept separate from code.
 - Support languages (Japanese, Malay): Sam asked on 30 Oct 2026 for full first-draft translations instead of placeholders. Keep `docs/translation-review.md` current (`npm run lang:review`, with JA back-translations in `content/review/ja.backtranslation.json`). All Japanese and Malay still needs native-speaker review before public release.

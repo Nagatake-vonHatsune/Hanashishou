@@ -1268,3 +1268,16 @@ mark.focus-sound { font-weight: 700; }
 .arena-off { background: var(--accent-soft); border-radius: 12px; padding: 8px 12px; }
 .arena-prompt-text { font: inherit; font-size: 0.95rem; line-height: 1.45; width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); resize: vertical; }
 .screen.focus-class .arena-ideas .choice { font-size: 1.05em; }
+
+/* ⚑ flag: a slim tab on the left edge of every screen (feedback/FlagButton.tsx). Small enough to sit beside the
+   content's padding, large enough to tap (24 × 44 px). */
+.flag-fab {
+  position: fixed; left: 0; top: 58%; z-index: 25;
+  width: 26px; height: 44px; padding: 0 0 0 2px;
+  border: 1px solid var(--line); border-left: 0; border-radius: 0 12px 12px 0;
+  background: var(--surface-2); color: var(--text); opacity: 0.85;
+  font-size: 1rem; line-height: 1; cursor: pointer; box-shadow: var(--shadow);
+}
+.flag-fab:hover, .flag-fab:focus-visible { opacity: 1; }
+.flag-fab:focus-visible { outline: 3px solid var(--accent-3); outline-offset: 2px; }
+@media print { .flag-fab { display: none; } }
