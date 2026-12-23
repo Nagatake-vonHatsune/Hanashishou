@@ -22,6 +22,9 @@ describe('safeBack (the return-chip allowlist)', () => {
     '#/main',
     '#/main/cari',
     '#/jambatan',
+    '#/en/sedia/5',
+    '#/en/bacaan/5',
+    '#/en/latihan/c05/a',
   ])('accepts %s', (v) => expect(safeBack(v)).toBe(v));
 
   it.each([
@@ -52,6 +55,10 @@ describe('safeBack (the return-chip allowlist)', () => {
     ['too many segments', '#/kala/a/b/c/d'],
     ['jambatan with a tail', '#/jambatan/x'],
     ['sedia without a chapter', '#/sedia'],
+    ['the English course without a chapter', '#/en/sedia'],
+    ['another course', '#/xx/sedia/5'],
+    ['a teacher page of the English course', '#/en/guru/5'],
+    ['the English course with too many segments', '#/en/latihan/c05/a/b'],
     ['very long', `#/kala/${'a'.repeat(200)}`],
     ['empty', ''],
     ['whitespace', ' '],
@@ -82,6 +89,11 @@ describe('parseLinkParams', () => {
       topic: 'pp_ps',
       chip: { back: '#/kala/ms/sudah', concept: 'tense-aspect' },
     });
+  });
+  it('a chapter of Kata-Kata\'s English course opens First steps with a way back', () => {
+    const hash = '#/primer/food?target=en&from=katakata&back=%23%2Fen%2Fsedia%2F5';
+    expect(parseRoute(hash)).toEqual({ name: 'primer', chapter: 'food' });
+    expect(parseLink(hash)).toEqual({ target: 'en', chip: { back: '#/en/sedia/5' } });
   });
   it('accepts an unencoded back (a second # inside the hash)', () => {
     expect(parseLinkParams(q('from=katakata&back=#/nombor/masa')).chip).toEqual({ back: '#/nombor/masa' });
