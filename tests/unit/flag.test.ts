@@ -58,6 +58,13 @@ describe('⚑ report', () => {
 });
 
 describe('⚑ outbox', () => {
+
+  it('an empty flush at start-up does not hold back later sends', async () => {
+    expect(await flushOutbox(form, async () => {})).toBe(0);
+    const posts: string[] = [];
+    expect(await sendReport(report, form, async (u) => void posts.push(u))).toBe('sent');
+    expect(posts).toEqual([form.action]);
+  });
   it('sends at once when online and leaves nothing behind', async () => {
     const posts: [string, URLSearchParams][] = [];
     const r = await sendReport(report, form, async (u, b) => void posts.push([u, b]));
