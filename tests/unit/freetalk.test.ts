@@ -3,21 +3,27 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { checkPartner } from '../../scripts/freetalk-content';
 import { lineAbove, lineAt, nextSkill, review, ScriptedPartner, skillsUsed } from '../../src/freetalk/engine';
-import { isQuestion, normal, polarity } from '../../src/freetalk/match';
+import { asksRepeat, buysTime, isQuestion, normal, polarity, saysBye } from '../../src/freetalk/match';
+import type { TargetLang } from '../../src/content/types';
 import type { Move, Partner, Place } from '../../src/freetalk/types';
 import { buildPrompt, ownName, parseWords, wordsToPractise, type PromptChoice } from '../../src/freetalk/prompt';
 import { keyWords, parts, spoken } from '../../src/freetalk/words';
 import type { VocabEntry } from '../../src/store';
 
-const DIR = path.resolve(import.meta.dirname, '../../content/freetalk/en');
-const places = fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')) as Place);
+const LANGS: TargetLang[] = ['en', 'ms', 'ja'];
+const read = (lang: TargetLang) => {
+  const dir = path.resolve(import.meta.dirname, '../../content/freetalk', lang);
+  return fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) as Place);
+};
+const all = Object.fromEntries(LANGS.map((l) => [l, read(l)])) as Record<TargetLang, Place[]>;
+const places = all.en;
 const partner = (place: string, id: string) => places.find((p) => p.id === place)!.partners.find((p) => p.id === id)!;
 const seeded = (seed: number) => {
   let s = seed;
   return () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
 };
-const talk = (p: Partner, situation: string, seed = 5, length: 'short' | 'long' = 'short') =>
-  new ScriptedPartner(p, p.situations.find((s) => s.id === situation)!, { rng: seeded(seed), length });
+const talk = (p: Partner, situation: string, seed = 5, length: 'short' | 'long' = 'short', lang: TargetLang = 'en') =>
+  new ScriptedPartner(p, p.situations.find((s) => s.id === situation)!, { rng: seeded(seed), length, lang });
 
 /** Plays a talk to its end with random choices; throws on a dead end, an endless talk or an unfilled fact. */
 function play(p: Partner, situation: string, seed: number, length: 'short' | 'long') {
@@ -44,16 +50,73 @@ function play(p: Partner, situation: string, seed: number, length: 'short' | 'lo
   return { said, circles };
 }
 
-describe('free talk content', () => {
-  it('starts with the mamak and its staff, stranger, colleague and friend', () => {
-    expect(places[0].id).toBe('mamak');
-    expect(places[0].partners.map((p) => p.id)).toEqual(['staff', 'stranger', 'colleague', 'friend']);
+describe.each(LANGS)('free talk content (%s)', (lang) => {
+  const mine = all[lang];
+  it('starts with a place to eat and its staff, stranger, colleague and friend', () => {
+    expect(mine[0].id).toBe(lang === 'ja' ? 'izakaya' : 'mamak');
+    expect(mine[0].partners.map((p) => p.id)).toEqual(['staff', 'stranger', 'colleague', 'friend']);
+  });
+  it('has as many places, people and ideas as English', () => {
+    const count = (ps: Place[]) => ps.map((pl) => pl.partners.map((p) => [p.id, p.topics.length, p.situations.length, p.topics.flatMap((t) => [...t.beats, ...(t.later ?? [])].flatMap((b) => b.replies)).length]));
+    expect(count(mine)).toEqual(count(places));
   });
   it('passes the content checks', () => {
     const errors: string[] = [];
-    for (const pl of places) for (const p of pl.partners) checkPartner(p, `${pl.id}/${p.id}`, ['en', 'ja', 'ms'], (w, m) => errors.push(`${w}: ${m}`));
+    for (const pl of mine) for (const p of pl.partners) checkPartner(p, `${pl.id}/${p.id}`, ['en', 'ja', 'ms'], (w, m) => errors.push(`${w}: ${m}`), lang);
     expect(errors).toEqual([]);
   });
+  it('the learner speaks the language being learnt, and every note teaches that language', () => {
+    const say = JSON.stringify(mine.map((pl) => pl.partners.map((p) => [p.greet, p.goodbye, p.topics].flat(9)))).match(/"say":\{"1":"[^"]+"/g)!;
+    const han = say.filter((x) => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(x.slice(12)));
+    expect(han.length).toBe(lang === 'ja' ? say.length : 0);
+    if (lang !== 'en') {
+      const eng = all.en.flatMap((pl) => pl.partners).flatMap((p) => p.topics).flatMap((t) => [...t.beats, ...(t.later ?? [])]).flatMap((b) => b.replies).map((r) => r.note?.en ?? r.off?.en).filter(Boolean);
+      const notes = mine.flatMap((pl) => pl.partners).flatMap((p) => p.topics).flatMap((t) => [...t.beats, ...(t.later ?? [])]).flatMap((b) => b.replies).map((r) => r.note?.en ?? r.off?.en).filter(Boolean);
+      expect(notes.filter((n) => eng.includes(n) && /"[A-Z]/.test(n!))).toEqual([]);
+    }
+  });
+  it('finds the idea behind its own lines when they are typed: at least 97 in 100', () => {
+    let right = 0;
+    let n = 0;
+    const missed: string[] = [];
+    for (const pl of mine) for (const p of pl.partners) for (const t of p.topics) for (const b of [...t.beats, ...(t.later ?? [])]) {
+      const partnerNow = new ScriptedPartner(p, p.situations[0], { rng: () => 0.5, lang });
+      Object.assign(partnerNow, { stage: 'talk', topic: t, pending: b, visited: [t.id] }); // straight to this question
+      for (const r of b.replies) for (const line of Object.values(r.say)) {
+        n++;
+        const m = partnerNow.interpret(line!);
+        if (m?.kind === 'reply' && m.id === r.id) right++;
+        else missed.push(`${p.id}/${t.id}/${b.id}/${r.id}: ${line}`);
+      }
+    }
+    expect(right / n, missed.join('\n')).toBeGreaterThan(0.97);
+  });
+  it('a higher level is not just a longer line, and many carry a note on why it works', () => {
+    const len = (x: string) => (lang === 'ja' ? x.length / 2.5 : x.split(/\s+/).length);
+    const both = mine.flatMap((x) => x.partners).flatMap((p) => p.topics.flatMap((t) => [...t.beats, ...(t.later ?? [])]).flatMap((b) => b.replies)).filter((r) => r.say[2] && r.say[3]);
+    expect(both.length).toBeGreaterThan(100);
+    expect(both.reduce((k, r) => k + len(r.say[3]!) - len(r.say[2]!), 0) / both.length).toBeLessThanOrEqual(2.5);
+    expect(both.filter((r) => r.note).length / both.length).toBeGreaterThan(0.4);
+  });
+  it('shows a few key words that the idea really uses, none inside another', () => {
+    for (const p of mine.flatMap((x) => x.partners)) for (const r of p.topics.flatMap((t) => t.beats).flatMap((b) => b.replies)) {
+      const k = keyWords(r, 3, lang);
+      expect(k.length).toBeGreaterThan(0);
+      expect(k.length).toBeLessThanOrEqual(3);
+      expect(k.some((a) => k.some((b) => a !== b && b.includes(a)))).toBe(false);
+    }
+  });
+  it('talks always end, never get stuck, never show an empty fact, and nearly all differ', () => {
+    for (const p of mine.flatMap((x) => x.partners)) {
+      for (const s of p.situations) for (let seed = 1; seed <= 40; seed++) play(p, s.id, seed, seed % 3 ? 'short' : 'long');
+      const runs = Array.from({ length: 40 }, (_, i) => play(p, p.situations[0].id, i + 1, 'long'));
+      expect(new Set(runs.map((r) => r.said.join('|'))).size).toBeGreaterThan(30);
+      expect(runs.filter((r) => r.circles > 0).length).toBeGreaterThan(10);
+    }
+  });
+});
+
+describe('the content checks', () => {
   it('the checks catch a broken link, an unknown fact and a missing meaning', () => {
     const p = structuredClone(partner('mamak', 'staff'));
     p.topics[0].beats[0].replies[0].next = 'nowhere';
@@ -64,27 +127,9 @@ describe('free talk content', () => {
     expect(errors.some((e) => e.includes('{ghost}'))).toBe(true);
     expect(errors.some((e) => e.includes('needs ms text'))).toBe(true);
   });
-  it('a higher level is not just a longer line: level 3 adds only two or three words on average, and many carry a note on why it works', () => {
-    const words = (x: string) => x.split(/\s+/).length;
-    const both = places.flatMap((x) => x.partners).flatMap((p) => p.topics.flatMap((t) => [...t.beats, ...(t.later ?? [])]).flatMap((b) => b.replies)).filter((r) => r.say[2] && r.say[3]);
-    const added = both.reduce((n, r) => n + words(r.say[3]!) - words(r.say[2]!), 0) / both.length;
-    expect(both.length).toBeGreaterThan(100);
-    expect(added).toBeLessThanOrEqual(2.5);
-    expect(both.filter((r) => r.note).length / both.length).toBeGreaterThan(0.4);
-  });
 });
 
 describe('a talk', () => {
-  it('always ends, never gets stuck and never shows an empty fact, whoever starts', () => {
-    for (const p of places.flatMap((x) => x.partners)) for (const s of p.situations) for (let seed = 1; seed <= 40; seed++) play(p, s.id, seed, seed % 3 ? 'short' : 'long');
-  });
-  it('is not one fixed script: 40 talks with the same partner are nearly all different, and most partners circle back', () => {
-    for (const p of places.flatMap((x) => x.partners)) {
-      const runs = Array.from({ length: 40 }, (_, i) => play(p, p.situations[0].id, i + 1, 'long'));
-      expect(new Set(runs.map((r) => r.said.join('|'))).size).toBeGreaterThan(30);
-      expect(runs.filter((r) => r.circles > 0).length).toBeGreaterThan(10);
-    }
-  });
   it('the same place opens differently with each partner', () => {
     const hellos = places[0].partners.flatMap((p) => p.situations.map((s) => s.hello.en));
     expect(new Set(hellos).size).toBe(hellos.length);
@@ -192,6 +237,45 @@ describe("the learner's own words", () => {
     expect(p.moveOn.some((l) => l.en === second.lines[0].en)).toBe(true);
     expect(t.over).toBe(false);
   });
+  it('understands typed Malay', () => {
+    const ms = (id: string, partnerId: string, situation: string, text: string) => {
+      const t = talk(all.ms.find((x) => x.id === id)!.partners.find((x) => x.id === partnerId)!, situation, 5, 'short', 'ms');
+      t.start('them');
+      return t.interpret(text);
+    };
+    expect(ms('mamak', 'staff', 'rush', 'nak roti canai')).toEqual({ kind: 'reply', id: 'roti' });
+    expect(ms('mamak', 'staff', 'rush', 'apa yang sedap kat sini?')).toEqual({ kind: 'reply', id: 'rec' });
+    expect(ms('mamak', 'staff', 'rush', 'lama ke?')).toEqual({ kind: 'ask', topic: 'order', id: 'long' });
+    expect(ms('mamak', 'friend', 'late', 'sori, mesyuarat aku lambat habis')).toEqual({ kind: 'reply', id: 'sorry' });
+    expect(ms('condo', 'neighbour', 'party', 'maaf puan, kami bising sangat')).toEqual({ kind: 'reply', id: 'sorry' });
+    expect(ms('mamak', 'stranger', 'rain', 'Maaf, boleh ulang?')).toEqual({ kind: 'repeat' });
+    expect(ms('mamak', 'stranger', 'rain', 'hmm, biar saya fikir')).toEqual({ kind: 'time' });
+    expect(ms('mamak', 'stranger', 'rain', 'Okey, saya kena balik. Jumpa lagi!')?.kind).toBe('bye');
+    expect([polarity('Tak naklah', 'ms'), polarity('Boleh!', 'ms'), polarity('Tak apa', 'ms'), polarity('Boleh tak?', 'ms')]).toEqual(['no', 'yes', null, null]);
+    expect([isQuestion('awak kerja di mana', 'ms'), isQuestion('saya suka teh', 'ms')]).toEqual([true, false]);
+  });
+  it('understands typed Japanese, which has no spaces', () => {
+    const ja = (id: string, partnerId: string, situation: string, text: string) => {
+      const t = talk(all.ja.find((x) => x.id === id)!.partners.find((x) => x.id === partnerId)!, situation, 5, 'short', 'ja');
+      t.start('them');
+      return t.interpret(text);
+    };
+    expect(ja('izakaya', 'staff', 'rush', 'ビールを一杯もらえますか')).toEqual({ kind: 'reply', id: 'beer' });
+    expect(ja('izakaya', 'staff', 'rush', '何がおすすめ？')).toEqual({ kind: 'reply', id: 'rec' });
+    expect(ja('izakaya', 'friend', 'late', 'ごめん、会議が長引いて')).toEqual({ kind: 'reply', id: 'sorry' });
+    expect(ja('mansion', 'neighbour', 'party', '本当にすみません、うるさかったですよね')).toEqual({ kind: 'reply', id: 'sorry' });
+    expect(ja('izakaya', 'stranger', 'rain', 'すみません、もう一度お願いします。')).toEqual({ kind: 'repeat' });
+    expect(ja('izakaya', 'stranger', 'rain', 'ええと、ちょっと考えさせてください')).toEqual({ kind: 'time' });
+    expect(ja('izakaya', 'stranger', 'rain', 'そろそろ帰ります')?.kind).toBe('bye');
+    expect([polarity('いいえ、行きません', 'ja'), polarity('はい、行きます', 'ja'), polarity('大丈夫です', 'ja'), polarity('行きませんか？', 'ja')]).toEqual(['no', 'yes', null, null]);
+    expect([isQuestion('どこに住んでいますか', 'ja'), isQuestion('いつもお茶です', 'ja')]).toEqual([true, false]);
+    expect(normal('ＯＫ、行く！', 'ja')).toBe('ok行く');
+  });
+  it('the lines the buttons say for the learner are understood as what they are', () => {
+    for (const [lang, again, time] of [['en', 'Sorry, could you say that again?', 'Hmm, let me think for a second.'], ['ms', 'Maaf, boleh ulang sekali lagi?', 'Hmm, biar saya fikir sekejap.'], ['ja', 'すみません、もう一度お願いします。', 'ええと、ちょっと考えさせてください。']] as const) {
+      expect([asksRepeat(again, lang), buysTime(time, lang), saysBye(again, lang)]).toEqual([true, true, false]);
+    }
+  });
   it('reads yes, no and questions', () => {
     expect(polarity("I don't think so")).toBe('no');
     expect(polarity('Sure, why not')).toBe('yes');
@@ -223,15 +307,7 @@ describe('after the talk', () => {
   });
 });
 
-describe('key words and speech', () => {
-  it('shows a few key words that the idea really uses, none inside another', () => {
-    for (const p of places.flatMap((x) => x.partners)) for (const r of p.topics.flatMap((t) => t.beats).flatMap((b) => b.replies)) {
-      const k = keyWords(r);
-      expect(k.length).toBeGreaterThan(0);
-      expect(k.length).toBeLessThanOrEqual(3);
-      expect(k.some((a) => k.some((b) => a !== b && b.includes(a)))).toBe(false);
-    }
-  });
+describe('speech', () => {
   it('does not read stage directions aloud', () => {
     expect(spoken('*stirs her tea* Mm. This is good.')).toBe('Mm. This is good.');
     expect(parts('*waits* It is slow.')).toEqual([{ text: 'waits', action: true }, { text: 'It is slow.', action: false }]);
@@ -270,7 +346,7 @@ describe('the practice prompt', () => {
     expect(buildPrompt({ ...choice, notes: true }, 'ja')).toContain('学習者の私');
     expect(buildPrompt({ ...choice, notes: true }, 'ms')).toContain('bermaksud saya');
     expect(buildPrompt({ ...choice, words: [] }, 'en')).not.toContain('my words');
-    expect([ownName('Wei Jie', 'A friend'), ownName('Waiter', 'The waiter'), ownName('Person at your table', 'A stranger')]).toEqual(['Wei Jie', '', '']);
+    expect([ownName('Wei Jie', 'A friend'), ownName('Waiter', 'The waiter'), ownName('Person at your table', 'A stranger'), ownName('健太', 'A friend'), ownName('店員さん', 'The waiter', '店員さん')]).toEqual(['Wei Jie', '', '', '健太', '']);
   });
   it('reads typed words with any comma and drops repeats', () => {
     expect(parseWords('order, bill、 bill ;less sweet,,')).toEqual(['order', 'bill', 'less sweet']);

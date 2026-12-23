@@ -586,7 +586,9 @@ People to have an open conversation with (SPEC 8.8). One file per place, `NN-<id
 - **Levels in `say`:** 1 is a short correct line, 2 everyday, 3 what a fluent speaker would choose with this person, 4 (optional) finer still. Higher is not longer or rarer. If level 3 only adds words, rewrite it. Say why it works in `note`.
 - **`keys`:** words or short phrases that show the idea in a line typed freely. Prefer words that only this idea would use; give the simple words too.
 - **Stage directions** go in `*asterisks*`: shown, never read aloud. The partner speaks in short turns. Malaysian English particles are fine for the partner and never for the learner's model lines.
-- **Text:** every partner line needs `en`, `ja` and `ms`; explanations (`about`, `style`, `note`, `off`) also carry `ja_en`. Japanese and Malay are drafts until a native speaker has read them.
+- **Text:** every partner line, place, role and label needs `en`, `ja` and `ms`; `en` is always the fallback. What explains or prompts (`cue`, `about`, `style`, `note`, `off`) needs `en` and the other support languages, not the learnt one: a Japanese file has no `ja` there. English files also carry `ja_en`. Japanese and Malay are drafts until a native speaker has read them.
+- **Malay and Japanese files** have the same places, partners, topics and number of ideas as English, but they are not translations of it. `say` and `keys` are in the learnt language, `note` and `off` explain that language (name instead of «awak» to a boss, ちょっと… as a no), and a line that jars in English may be fine elsewhere and the other way round. Quote Malay in «», Japanese as it is. Length limits: 32 words a line, 60 characters in Japanese. Japanese `keys` are matched anywhere in the text, so give the shortest form that is still clear (冷め, not 冷めています).
+- **Readings:** after any change to a Japanese file run `node scripts/furigana.mjs` (it needs kuromoji: see the top of the script). It fills in every fact a line may hold and splits off the actions, as the screen does. Look over the new readings; wrong ones go in its `OVERRIDES`.
 
 ## Support languages (Japanese, Malay)
 

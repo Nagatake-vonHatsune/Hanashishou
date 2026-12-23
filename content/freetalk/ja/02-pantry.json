@@ -1,0 +1,2214 @@
+{
+ "id": "pantry",
+ "order": 2,
+ "icon": "☕",
+ "title": {
+  "en": "The office pantry",
+  "ja": "会社の給湯室",
+  "ms": "Pantri pejabat"
+ },
+ "scene": {
+  "en": "A coffee machine, two chairs and thin walls. Most talks here last three minutes.",
+  "ja": "コーヒーメーカー、椅子が二つ、薄い壁。ここでの会話はたいてい3分です。",
+  "ms": "Mesin kopi, dua kerusi dan dinding nipis. Kebanyakan perbualan di sini tiga minit sahaja."
+ },
+ "partners": [
+  {
+   "id": "boss",
+   "name": "高橋部長",
+   "avatar": "🗂️",
+   "role": {
+    "en": "Your boss",
+    "ja": "上司の高橋部長",
+    "ms": "Ketua anda"
+   },
+   "about": {
+    "en": "Busy, fair and a little shy about small talk. Uses pantry chats to find out how people really are.",
+    "ms": "Sibuk, adil dan agak segan berbual kosong. Menggunakan perbualan di pantri untuk mengetahui keadaan sebenar orang."
+   },
+   "style": {
+    "en": "です and ます, plus a few honorifics (お時間, 〜ていただけますか). Give the answer first, then one reason, and don't apologise more than once.",
+    "ms": "Guna です dan ます, dengan sedikit bahasa hormat (お時間, 〜ていただけますか). Beri jawapan dahulu, kemudian satu sebab, dan jangan minta maaf lebih daripada sekali."
+   },
+   "situations": [
+    {
+     "id": "monday",
+     "label": {
+      "en": "Monday morning coffee",
+      "ja": "月曜の朝のコーヒー",
+      "ms": "Kopi pagi Isnin"
+     },
+     "scene": {
+      "en": "Monday, 8:50 am. Takahashi-bucho is waiting for the coffee machine. There are two minutes and no phone to hide behind.",
+      "ja": "月曜、朝8時50分。高橋部長がコーヒーを待っています。2分間、スマホに逃げることもできません。",
+      "ms": "Isnin, pukul 8:50 pagi. Takahashi-bucho menunggu mesin kopi. Ada dua minit dan tiada telefon untuk bersembunyi."
+     },
+     "hello": {
+      "en": "Morning. How was your weekend?",
+      "ja": "おはよう。週末はどうだった？",
+      "ms": "Selamat pagi. Macam mana hujung minggu?"
+     },
+     "topic": "weekend"
+    },
+    {
+     "id": "deadline",
+     "label": {
+      "en": "Before the deadline",
+      "ja": "締め切り前",
+      "ms": "Sebelum tarikh akhir"
+     },
+     "scene": {
+      "en": "The client report is due tomorrow. Takahashi-bucho looks up from a cup of tea when you walk in.",
+      "ja": "お客様への報告書の締め切りは明日。給湯室に入ると、お茶を飲んでいた高橋部長が顔を上げました。",
+      "ms": "Laporan pelanggan perlu dihantar esok. Takahashi-bucho mengangkat muka daripada tehnya apabila anda masuk."
+     },
+     "hello": {
+      "en": "Ah, I was just looking for you.",
+      "ja": "ああ、ちょうど探してたんだ。",
+      "ms": "Ah, memang saya tengah cari awak."
+     },
+     "topic": "report",
+     "without": [
+      "weekend"
+     ]
+    }
+   ],
+   "greet": [
+    {
+     "id": "morning",
+     "cue": {
+      "en": "Say good morning",
+      "ms": "Ucap selamat pagi"
+     },
+     "say": {
+      "1": "部長、おはようございます。",
+      "2": "おはようございます。今日は冷えますね。",
+      "3": "おはようございます。その機械、今日は機嫌いいですか？"
+     },
+     "keys": [
+      "おはようございます",
+      "部長",
+      "冷え",
+      "機械",
+      "機嫌"
+     ],
+     "react": [
+      {
+       "en": "Morning. Not bad. Once this coffee is ready.",
+       "ja": "おはよう。まあまあだよ。このコーヒーができればね。",
+       "ms": "Selamat pagi. Bolehlah. Selepas kopi ini siap."
+      }
+     ],
+     "note": {
+      "en": "A line about the weather or the machine gives a shy boss something easy to answer. Keep おはようございます in full.",
+      "ms": "Ayat tentang cuaca atau mesin memberi ketua yang segan sesuatu yang mudah dijawab. Kekalkan おはようございます yang penuh."
+     }
+    },
+    {
+     "id": "hey",
+     "cue": {
+      "en": "Greet your boss like a friend",
+      "ms": "Sapa ketua seperti kawan"
+     },
+     "say": {
+      "1": "部長、元気？"
+     },
+     "keys": [
+      "元気",
+      "よう",
+      "おつかれ"
+     ],
+     "react": [
+      {
+       "en": "Er... yes. Good morning.",
+       "ja": "え…ああ、うん。おはよう。",
+       "ms": "Er... ya. Selamat pagi."
+      }
+     ]
+    }
+   ],
+   "topics": [
+    {
+     "id": "weekend",
+     "label": {
+      "en": "The weekend",
+      "ja": "週末",
+      "ms": "Hujung minggu"
+     },
+     "start": "both",
+     "open": {
+      "id": "ask",
+      "cue": {
+       "en": "Ask about your boss's weekend first",
+       "ms": "Tanya hujung minggu ketua dahulu"
+      },
+      "say": {
+       "1": "週末はいかがでしたか？",
+       "2": "週末はゆっくりできましたか？",
+       "3": "週末、少しは休めましたか？"
+      },
+      "keys": [
+       "週末",
+       "いかが",
+       "ゆっくり",
+       "休め"
+      ],
+      "react": [
+       {
+        "en": "Well, somehow. And yours?",
+        "ja": "まあ、なんとかね。そっちは？",
+        "ms": "Bolehlah. Awak pula?"
+       }
+      ],
+      "next": "yours",
+      "note": {
+       "en": "少しは休めましたか (did you get at least a little rest?) shows that you know your boss is busy. It is kind without being personal.",
+       "ms": "少しは休めましたか (dapat berehat sikit?) menunjukkan anda tahu ketua sibuk. Ia prihatin tanpa terlalu peribadi."
+      }
+     },
+     "beats": [
+      {
+       "id": "yours",
+       "say": [
+        {
+         "en": "Did you do anything nice?",
+         "ja": "何か楽しいことした？",
+         "ms": "Ada buat apa-apa yang seronok?"
+        }
+       ],
+       "again": {
+        "en": "So, did you do anything at the weekend?",
+        "ja": "それで、週末は何かした？",
+        "ms": "Jadi, hujung minggu ada buat apa-apa?"
+       },
+       "replies": [
+        {
+         "id": "trip",
+         "cue": {
+          "en": "Say you went somewhere, and ask back",
+          "ms": "Kata anda berjalan, dan tanya balik"
+         },
+         "say": {
+          "1": "はい、鎌倉に行きました。部長は？",
+          "2": "友だちと鎌倉に行きました。部長はいかがでしたか？",
+          "3": "鎌倉に行ってきました。ほとんど食べ歩きですけど。部長は？"
+         },
+         "keys": [
+          "鎌倉",
+          "行きました",
+          "行って",
+          "部長は",
+          "食べ歩き"
+         ],
+         "react": [
+          {
+           "en": "I put up a shelf. It leans a little.",
+           "ja": "棚を組み立てたよ。少し傾いてるけど。",
+           "ms": "Saya pasang rak. Senget sikit."
+          }
+         ],
+         "set": {
+          "shelf": {
+           "en": "that shelf",
+           "ja": "あの棚",
+           "ms": "rak itu"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "One fact, then the question back. Use 部長は？ and never あなたは？ to someone above you.",
+          "ms": "Satu fakta, kemudian balas soalan. Guna 部長は？ dan jangan sekali-kali あなたは？ kepada orang atasan."
+         }
+        },
+        {
+         "id": "rest",
+         "cue": {
+          "en": "Say you rested",
+          "ms": "Kata berehat"
+         },
+         "say": {
+          "1": "たくさん寝ました。",
+          "2": "家でゆっくりしました。よかったです。",
+          "3": "何もしませんでした。最高でした。"
+         },
+         "keys": [
+          "寝ま",
+          "ゆっくり",
+          "何もし",
+          "休み",
+          "家で"
+         ],
+         "react": [
+          {
+           "en": "Good. I tell everybody to do that, but I never manage it.",
+           "ja": "いいね。みんなにそう勧めてるけど、自分はできないんだ。",
+           "ms": "Bagus. Saya suruh semua orang buat begitu, tapi saya sendiri tak dapat."
+          }
+         ],
+         "tone": "warm"
+        },
+        {
+         "id": "fine",
+         "cue": {
+          "en": "Answer with one word",
+          "ms": "Jawab satu perkataan"
+         },
+         "say": {
+          "1": "普通です。",
+          "2": "まあまあです。"
+         },
+         "keys": [
+          "普通",
+          "まあまあ",
+          "別に"
+         ],
+         "react": [
+          {
+           "en": "I see. ...I see.",
+           "ja": "そうか。…そうか。",
+           "ms": "Begitu. ...Begitu."
+          }
+         ],
+         "tone": "blunt",
+         "off": {
+          "en": "Correct, but the talk stops and your boss has to start again. Add one small thing: ゆっくりできました。やっとあのラーメン屋に行けました。",
+          "ms": "Betul, tetapi perbualan terhenti dan ketua terpaksa mula semula. Tambah satu perkara kecil: ゆっくりできました。やっとあのラーメン屋に行けました。"
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [
+      {
+       "id": "his",
+       "cue": {
+        "en": "Ask about your boss's weekend",
+        "ms": "Tanya hujung minggu ketua"
+       },
+       "say": {
+        "1": "部長は週末、何をしましたか？",
+        "2": "部長は、週末は何をされてたんですか？",
+        "3": "部長こそ、ちゃんと休まれましたか？"
+       },
+       "keys": [
+        "部長は",
+        "部長こそ",
+        "何をされ",
+        "何をし",
+        "休まれ"
+       ],
+       "answer": [
+        {
+         "en": "My daughter made me watch the same cartoon four times.",
+         "ja": "娘に同じアニメを4回見せられたよ。",
+         "ms": "Anak saya suruh saya tengok kartun sama empat kali."
+        }
+       ],
+       "note": {
+        "en": "部長こそ (you, of all people) turns the care back to your boss. 休まれましたか is a light honorific, enough for a chat in the pantry.",
+        "ms": "部長こそ (tuan sendiri pula) memulangkan keprihatinan kepada ketua. 休まれましたか ialah bahasa hormat ringan yang cukup untuk perbualan di pantri."
+       }
+      }
+     ],
+     "later": [
+      {
+       "id": "lean",
+       "say": [
+        {
+         "en": "I looked at {shelf} again this morning, and it leans even more.",
+         "ja": "今朝また{shelf}を見たら、もっと傾いてた。",
+         "ms": "Pagi tadi saya tengok {shelf} lagi, makin senget."
+        }
+       ],
+       "needs": [
+        "shelf"
+       ],
+       "replies": [
+        {
+         "id": "joke",
+         "cue": {
+          "en": "Make a gentle joke",
+          "ms": "Bergurau dengan lembut"
+         },
+         "say": {
+          "1": "床が悪いんですよ！",
+          "2": "棚じゃなくて、床が傾いてるんじゃないですか？",
+          "3": "もう、そういうデザインということで。"
+         },
+         "keys": [
+          "床",
+          "デザイン",
+          "傾いて"
+         ],
+         "react": [
+          {
+           "en": "Ha! I'll tell my wife that.",
+           "ja": "はは！妻にそう言っておくよ。",
+           "ms": "Ha! Saya beritahu isteri saya begitu."
+          }
+         ],
+         "tone": "casual",
+         "note": {
+          "en": "Joke about the floor, not about your boss's skill. ということで (let's call it that) offers a way out with a smile.",
+          "ms": "Bergurau tentang lantai, bukan kemahiran ketua. ということで (kita kira begitu sajalah) memberi jalan keluar sambil tersenyum."
+         }
+        },
+        {
+         "id": "help",
+         "cue": {
+          "en": "Offer a tip",
+          "ms": "Beri petua"
+         },
+         "say": {
+          "1": "下に紙を入れてください。",
+          "2": "角の下に、折った紙を入れるといいですよ。",
+          "3": "段ボールを一枚かませると、意外と直りますよ。"
+         },
+         "keys": [
+          "紙",
+          "段ボール",
+          "下に",
+          "角"
+         ],
+         "react": [
+          {
+           "en": "Cardboard. That's cheaper than a new shelf.",
+           "ja": "段ボールか。新しい棚より安いな。",
+           "ms": "Kadbod. Lebih murah daripada rak baharu."
+          }
+         ],
+         "tone": "warm"
+        }
+       ]
+      }
+     ],
+     "back": {
+      "en": "Ah, the weekend. It feels long ago.",
+      "ja": "ああ、週末ね。もう昔のことみたいだ。",
+      "ms": "Ah, hujung minggu. Rasa lama sudah."
+     }
+    },
+    {
+     "id": "report",
+     "label": {
+      "en": "The client report",
+      "ja": "お客様への報告書",
+      "ms": "Laporan pelanggan"
+     },
+     "start": "both",
+     "open": {
+      "id": "update",
+      "cue": {
+       "en": "Give your boss a quick update",
+       "ms": "Beri laporan ringkas kepada ketua"
+      },
+      "say": {
+       "1": "報告書のことで、お話があります。",
+       "2": "報告書の件で、少しお時間いただけますか？",
+       "3": "報告書の件、30秒だけいいですか？"
+      },
+      "keys": [
+       "報告書",
+       "お時間",
+       "30秒",
+       "いいですか"
+      ],
+      "react": [
+       {
+        "en": "Go ahead.",
+        "ja": "どうぞ。",
+        "ms": "Silakan."
+       }
+      ],
+      "next": "status",
+      "note": {
+       "en": "〜の件で (about...) and the length (30秒だけ) let your boss decide in a second.",
+       "ms": "〜の件で (tentang...) dan tempohnya (30秒だけ) membolehkan ketua membuat keputusan dalam sesaat."
+      }
+     },
+     "beats": [
+      {
+       "id": "status",
+       "say": [
+        {
+         "en": "How is the report coming along?",
+         "ja": "報告書、進み具合はどう？",
+         "ms": "Laporan itu, sudah sampai mana?"
+        }
+       ],
+       "again": {
+        "en": "And the report? Will it be ready for tomorrow?",
+        "ja": "それで報告書は？明日、大丈夫かな？",
+        "ms": "Dan laporan itu? Esok boleh?"
+       },
+       "replies": [
+        {
+         "id": "ontrack",
+         "cue": {
+          "en": "Say it is on track, and what is left",
+          "ms": "Kata berjalan lancar, dan apa yang tinggal"
+         },
+         "say": {
+          "1": "もうすぐ終わります。あとは要約だけです。",
+          "2": "順調です。あとは要約を書くだけです。",
+          "3": "順調です。残りは要約だけなので、4時までにお送りします。"
+         },
+         "keys": [
+          "順調",
+          "要約",
+          "もうすぐ",
+          "4時",
+          "だけ",
+          "終わり"
+         ],
+         "react": [
+          {
+           "en": "By four is good. I'll read it on the train home.",
+           "ja": "4時なら助かる。帰りの電車で読むよ。",
+           "ms": "Pukul empat bagus. Saya baca dalam tren balik nanti."
+          }
+         ],
+         "set": {
+          "when": {
+           "en": "four o'clock",
+           "ja": "4時",
+           "ms": "pukul empat"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "Status, what is left, and a time: three facts in one breath. Your boss has nothing more to ask.",
+          "ms": "Status, apa yang tinggal, dan masa: tiga fakta dalam satu nafas. Ketua tiada apa lagi untuk ditanya."
+         }
+        },
+        {
+         "id": "late",
+         "cue": {
+          "en": "Say there is a problem, with an idea",
+          "ms": "Sebut masalah bersama satu idea"
+         },
+         "say": {
+          "1": "数字が一つありません。今日、山田さんに聞きます。",
+          "2": "まだ数字が一つ足りません。今朝、山田さんに確認します。",
+          "3": "一つだけ、数字が確認待ちです。昼までに間に合わなければ、注をつけてお送りしてもよろしいですか？"
+         },
+         "keys": [
+          "数字",
+          "足りません",
+          "山田さん",
+          "確認",
+          "注",
+          "間に合わ"
+         ],
+         "react": [
+          {
+           "en": "Good that you told me now. Send it with a note if you need to.",
+           "ja": "今言ってくれてよかった。必要なら注をつけて送っていいよ。",
+           "ms": "Bagus awak beritahu sekarang. Kalau perlu, hantar dengan nota."
+          }
+         ],
+         "set": {
+          "when": {
+           "en": "noon",
+           "ja": "正午",
+           "ms": "tengah hari"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "Bring the problem with a plan and a time. 〜してもよろしいですか leaves the last word to your boss.",
+          "ms": "Bawa masalah bersama rancangan dan masa. 〜してもよろしいですか menyerahkan keputusan kepada ketua."
+         }
+        },
+        {
+         "id": "vague",
+         "cue": {
+          "en": "Say you are doing your best",
+          "ms": "Kata sedang cuba sedaya upaya"
+         },
+         "say": {
+          "1": "頑張ります。",
+          "2": "精一杯頑張ります。"
+         },
+         "keys": [
+          "頑張",
+          "がんば",
+          "努力",
+          "難しい"
+         ],
+         "react": [
+          {
+           "en": "I know you are. But will it be ready?",
+           "ja": "頑張ってるのはわかってる。で、間に合いそう？",
+           "ms": "Saya tahu awak berusaha. Tapi sempat tak?"
+          }
+         ],
+         "next": "ready",
+         "tone": "formal",
+         "off": {
+          "en": "頑張ります shows spirit, but it doesn't answer the question. Give a time as well: 4時までに終わらせます。",
+          "ms": "頑張ります menunjukkan semangat, tetapi tidak menjawab soalan. Beri masa juga: 4時までに終わらせます。"
+         }
+        }
+       ]
+      },
+      {
+       "id": "ready",
+       "say": [
+        {
+         "en": "Give me a time. A rough one is fine.",
+         "ja": "時間を教えて。大体でいいから。",
+         "ms": "Beri saya masa. Anggaran pun boleh."
+        }
+       ],
+       "replies": [
+        {
+         "id": "four",
+         "cue": {
+          "en": "Give a time",
+          "ms": "Beri masa"
+         },
+         "say": {
+          "1": "今日の4時です。",
+          "2": "今日の4時までにお送りします。",
+          "3": "4時には。遅くとも5時にはお送りします。"
+         },
+         "keys": [
+          "4時",
+          "四時",
+          "5時",
+          "今日の",
+          "遅くとも"
+         ],
+         "react": [
+          {
+           "en": "Four. Thank you. Now I can enjoy my tea.",
+           "ja": "4時ね。ありがとう。これで安心してお茶が飲める。",
+           "ms": "Pukul empat. Terima kasih. Sekarang tenang saya minum teh."
+          }
+         ],
+         "set": {
+          "when": {
+           "en": "four o'clock",
+           "ja": "4時",
+           "ms": "pukul empat"
+          }
+         },
+         "tone": "warm"
+        },
+        {
+         "id": "help",
+         "cue": {
+          "en": "Ask for help with one part",
+          "ms": "Minta bantuan untuk satu bahagian"
+         },
+         "say": {
+          "1": "グラフを手伝ってもらえますか？",
+          "2": "グラフを誰かに手伝ってもらえれば、4時に終わります。",
+          "3": "グラフだけ小川さんにお願いできれば、4時には終わります。"
+         },
+         "keys": [
+          "グラフ",
+          "手伝",
+          "小川さん",
+          "お願いできれば"
+         ],
+         "react": [
+          {
+           "en": "Ask Ogawa-san. Say that I said yes.",
+           "ja": "小川さんに頼んで。私がいいと言ったって伝えて。",
+           "ms": "Minta Ogawa-san. Beritahu saya sudah setuju."
+          }
+         ],
+         "set": {
+          "when": {
+           "en": "four o'clock",
+           "ja": "4時",
+           "ms": "pukul empat"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "Naming one exact part (グラフだけ) makes the help easy to give. 忙しいです alone would leave your boss to solve it.",
+          "ms": "Menyebut satu bahagian yang tepat (グラフだけ) memudahkan bantuan diberi. 忙しいです sahaja menyerahkan masalah kepada ketua."
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [
+      {
+       "id": "need",
+       "cue": {
+        "en": "Ask what matters most in it",
+        "ms": "Tanya apa yang paling penting"
+       },
+       "say": {
+        "1": "何が一番大切ですか？",
+        "2": "特に力を入れたほうがいいところはありますか？",
+        "3": "お客様が1ページしか読まないとしたら、どこでしょうか？"
+       },
+       "keys": [
+        "一番大切",
+        "一番",
+        "力を入れ",
+        "1ページ",
+        "どこ",
+        "特に"
+       ],
+       "answer": [
+        {
+         "en": "The costs. They always look at the costs first.",
+         "ja": "費用だね。必ず費用から見るから。",
+         "ms": "Kos. Mereka selalu tengok kos dahulu."
+        }
+       ],
+       "note": {
+        "en": "The \"one page\" question makes your boss choose. You save a day of work on the wrong part.",
+        "ms": "Soalan \"satu halaman\" memaksa ketua memilih. Anda menjimatkan sehari kerja pada bahagian yang salah."
+       }
+      }
+     ],
+     "later": [
+      {
+       "id": "sure",
+       "say": [
+        {
+         "en": "So, {when} for the report. I'll write it down.",
+         "ja": "じゃあ、報告書は{when}だね。メモしておくよ。",
+         "ms": "Jadi, {when} untuk laporan. Saya catat."
+        }
+       ],
+       "needs": [
+        "when"
+       ],
+       "replies": [
+        {
+         "id": "yes",
+         "cue": {
+          "en": "Confirm",
+          "ms": "Sahkan"
+         },
+         "say": {
+          "1": "はい、そうです。",
+          "2": "はい。終わりましたらメールします。",
+          "3": "はい。もし遅れそうなら、早めにご連絡します。"
+         },
+         "keys": [
+          "はい",
+          "そうです",
+          "メール",
+          "連絡",
+          "早めに"
+         ],
+         "react": [
+          {
+           "en": "That's all I need.",
+           "ja": "それで十分だ。",
+           "ms": "Itu sudah cukup."
+          }
+         ],
+         "tone": "warm",
+         "pol": "yes",
+         "note": {
+          "en": "早めにご連絡します (I'll tell you early) is worth more than a promise that nothing will go wrong.",
+          "ms": "早めにご連絡します (saya beritahu awal) lebih bernilai daripada janji bahawa tiada masalah."
+         }
+        },
+        {
+         "id": "more",
+         "cue": {
+          "en": "Ask for a little more time",
+          "ms": "Minta masa sedikit lagi"
+         },
+         "say": {
+          "1": "あと1時間いただけますか？",
+          "2": "見直したいので、あと1時間いただけますか？",
+          "3": "あと1時間だけよろしいですか？少し寝かせてから、もう一度見直したくて。"
+         },
+         "keys": [
+          "1時間",
+          "見直",
+          "もう少し"
+         ],
+         "react": [
+          {
+           "en": "One hour. For checking, that's fine.",
+           "ja": "1時間ね。見直しのためなら、いいよ。",
+           "ms": "Sejam. Untuk semakan, boleh."
+          }
+         ],
+         "tone": "warm",
+         "pol": "no"
+        }
+       ]
+      }
+     ],
+     "back": {
+      "en": "Back to the report, then.",
+      "ja": "じゃあ、報告書の話に戻ろう。",
+      "ms": "Balik kepada laporan, kalau begitu."
+     }
+    },
+    {
+     "id": "leave",
+     "label": {
+      "en": "Asking for a day off",
+      "ja": "休みを頼む",
+      "ms": "Minta cuti"
+     },
+     "start": "you",
+     "open": {
+      "id": "off",
+      "cue": {
+       "en": "Ask for a day off",
+       "ms": "Minta cuti sehari"
+      },
+      "say": {
+       "1": "休みを取ってもいいですか？",
+       "2": "来週、一日お休みをいただいてもよろしいですか？",
+       "3": "来週、一日お休みをいただきたいんですが、今ご相談しても大丈夫ですか？"
+      },
+      "keys": [
+       "休み",
+       "お休み",
+       "いただ",
+       "来週",
+       "有休"
+      ],
+      "react": [
+       {
+        "en": "Now is fine.",
+        "ja": "今で大丈夫だよ。",
+        "ms": "Sekarang boleh."
+       }
+      ],
+      "next": "when",
+      "note": {
+       "en": "お休みをいただく (to receive a day off) is the set phrase at work. ご相談 says that the plan is still open.",
+       "ms": "お休みをいただく (menerima cuti) ialah ungkapan tetap di tempat kerja. ご相談 menyatakan rancangan itu masih boleh dibincangkan."
+      }
+     },
+     "beats": [
+      {
+       "id": "when",
+       "say": [
+        {
+         "en": "Which day?",
+         "ja": "いつ？",
+         "ms": "Hari apa?"
+        }
+       ],
+       "again": {
+        "en": "And the day off, when was it?",
+        "ja": "それで休みは、いつだっけ？",
+        "ms": "Dan cuti itu, hari apa tadi?"
+       },
+       "replies": [
+        {
+         "id": "friday",
+         "cue": {
+          "en": "Say which day, and how work is covered",
+          "ms": "Sebut hari dan siapa ganti"
+         },
+         "say": {
+          "1": "金曜日です。仕事は終わらせます。",
+          "2": "来週の金曜です。電話は鈴木さんが代わってくれます。",
+          "3": "来週の金曜です。電話は鈴木さんにお願いして、ほかは木曜までに終わらせます。"
+         },
+         "keys": [
+          "金曜",
+          "鈴木さん",
+          "代わって",
+          "終わらせ",
+          "木曜"
+         ],
+         "react": [
+          {
+           "en": "If Suzuki-san is covering, no problem. Enjoy it.",
+           "ja": "鈴木さんが代わるなら問題ない。楽しんできて。",
+           "ms": "Kalau Suzuki-san ganti, tiada masalah. Bercutilah."
+          }
+         ],
+         "set": {
+          "off": {
+           "en": "Friday",
+           "ja": "金曜",
+           "ms": "hari Jumaat"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "Say how the work is covered before your boss asks. Then all that is left is to agree.",
+          "ms": "Nyatakan bagaimana kerja diganti sebelum ketua bertanya. Yang tinggal hanyalah bersetuju."
+         }
+        },
+        {
+         "id": "reason",
+         "cue": {
+          "en": "Say it is a family matter",
+          "ms": "Kata urusan keluarga"
+         },
+         "say": {
+          "1": "金曜日です。家族の用事です。",
+          "2": "来週の金曜です。家の用事がありまして。",
+          "3": "来週の金曜です。私用で。大したことではないので、ご心配なく。"
+         },
+         "keys": [
+          "金曜",
+          "家族",
+          "用事",
+          "私用",
+          "家の"
+         ],
+         "react": [
+          {
+           "en": "Of course. Have a good rest.",
+           "ja": "もちろん。ゆっくり休んで。",
+           "ms": "Sudah tentu. Berehatlah."
+          }
+         ],
+         "set": {
+          "off": {
+           "en": "Friday",
+           "ja": "金曜",
+           "ms": "hari Jumaat"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "私用で (for a private matter) is a complete reason in Japan. ご心配なく stops your boss from worrying.",
+          "ms": "私用で (urusan peribadi) ialah sebab yang lengkap di Jepun. ご心配なく menghalang ketua daripada risau."
+         }
+        }
+       ]
+      }
+     ],
+     "asks": []
+    },
+    {
+     "id": "howru",
+     "label": {
+      "en": "How work is going",
+      "ja": "仕事の調子",
+      "ms": "Keadaan kerja"
+     },
+     "start": "them",
+     "beats": [
+      {
+       "id": "load",
+       "say": [
+        {
+         "en": "You've been staying late recently. Is it too much work?",
+         "ja": "最近、遅くまで残ってるね。仕事、多すぎる？",
+         "ms": "Kebelakangan ini awak balik lewat. Terlalu banyak kerja?"
+        }
+       ],
+       "again": {
+        "en": "You didn't answer me. Isn't it too much work?",
+        "ja": "さっきの答え、まだだよ。仕事、多すぎない？",
+        "ms": "Awak belum jawab tadi. Kerja tak terlalu banyak?"
+       },
+       "replies": [
+        {
+         "id": "honest",
+         "cue": {
+          "en": "Be honest, and suggest one change",
+          "ms": "Jujur, dan cadangkan satu perubahan"
+         },
+         "say": {
+          "1": "はい、少し。一つ、後にしてもいいですか？",
+          "2": "正直、今月は少し多いです。社内報は1月でもいいですか？",
+          "3": "今月は正直きついです。一つ延ばせるなら、社内報だと思うんですが。"
+         },
+         "keys": [
+          "少し",
+          "多い",
+          "きつい",
+          "社内報",
+          "1月",
+          "延ばせ",
+          "はい"
+         ],
+         "react": [
+          {
+           "en": "The newsletter can wait. Thank you for telling me.",
+           "ja": "社内報は後でいい。言ってくれてありがとう。",
+           "ms": "Surat berita boleh tunggu. Terima kasih sebab beritahu."
+          }
+         ],
+         "set": {
+          "wait": {
+           "en": "the newsletter",
+           "ja": "社内報",
+           "ms": "surat berita"
+          }
+         },
+         "tone": "warm",
+         "pol": "yes",
+         "note": {
+          "en": "Honest, with one clear suggestion. 〜と思うんですが leaves the decision open, so you are helping, not refusing.",
+          "ms": "Jujur, dengan satu cadangan yang jelas. 〜と思うんですが membiarkan keputusan terbuka, jadi anda membantu, bukan menolak."
+         }
+        },
+        {
+         "id": "ok",
+         "cue": {
+          "en": "Say you are fine",
+          "ms": "Kata okey"
+         },
+         "say": {
+          "1": "いいえ、大丈夫です。",
+          "2": "大丈夫です。今週だけなので。",
+          "3": "今週だけなので、大丈夫です。きつくなったら、早めに言います。"
+         },
+         "keys": [
+          "大丈夫",
+          "いいえ",
+          "今週だけ",
+          "早めに言い"
+         ],
+         "react": [
+          {
+           "en": "Good. But go home before me today.",
+           "ja": "それならよかった。でも、今日は私より先に帰ること。",
+           "ms": "Baguslah. Tapi hari ini balik sebelum saya."
+          }
+         ],
+         "tone": "warm",
+         "pol": "no"
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "later": [
+      {
+       "id": "news",
+       "say": [
+        {
+         "en": "I told them {wait} moves to January.",
+         "ja": "{wait}は1月に延ばすって、伝えておいたよ。",
+         "ms": "Saya sudah beritahu mereka, {wait} dialihkan ke Januari."
+        }
+       ],
+       "needs": [
+        "wait"
+       ],
+       "replies": [
+        {
+         "id": "thanks",
+         "cue": {
+          "en": "Say thank you, briefly",
+          "ms": "Ucap terima kasih, ringkas"
+         },
+         "say": {
+          "1": "ありがとうございます。",
+          "2": "ありがとうございます。とても助かります。",
+          "3": "ありがとうございます。早いですね、助かります。"
+         },
+         "keys": [
+          "ありがとう",
+          "助かり",
+          "早い"
+         ],
+         "react": [
+          {
+           "en": "Being quick is my only talent.",
+           "ja": "早いのだけが取り柄でね。",
+           "ms": "Pantas saja kebolehan saya."
+          }
+         ],
+         "tone": "warm"
+        },
+        {
+         "id": "sorry",
+         "cue": {
+          "en": "Apologise for the trouble",
+          "ms": "Minta maaf kerana menyusahkan"
+         },
+         "say": {
+          "1": "ご迷惑をおかけして、申し訳ありません。",
+          "2": "申し訳ありません。私のせいで、本当にすみません。"
+         },
+         "keys": [
+          "申し訳",
+          "すみません",
+          "迷惑",
+          "私のせい"
+         ],
+         "react": [
+          {
+           "en": "Trouble? It was one email. Don't worry about it.",
+           "ja": "迷惑？メール一通だよ。気にしないで。",
+           "ms": "Susah apa? Satu e-mel saja. Jangan risau."
+          }
+         ],
+         "tone": "formal",
+         "off": {
+          "en": "One すみません is natural in Japanese, but two apologies make your boss comfort you. End on thanks: すみません、ありがとうございます。助かります。",
+          "ms": "Satu すみません memang biasa dalam bahasa Jepun, tetapi dua kali maaf membuat ketua terpaksa memujuk anda. Akhiri dengan terima kasih: すみません、ありがとうございます。助かります。"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "floor": [
+    {
+     "en": "*waits for the machine* It's slow today.",
+     "ja": "*コーヒーを待ちながら* 今日は遅いな。",
+     "ms": "*menunggu mesin* Lambat hari ini."
+    },
+    {
+     "en": "Hmm. So.",
+     "ja": "うーん。それで。",
+     "ms": "Hmm. Jadi."
+    }
+   ],
+   "lost": [
+    {
+     "en": "Sorry, once more?",
+     "ja": "ごめん、もう一度？",
+     "ms": "Maaf, sekali lagi?"
+    },
+    {
+     "en": "I didn't quite follow. What do you mean?",
+     "ja": "ちょっとわからなかった。どういう意味？",
+     "ms": "Saya kurang faham. Maksudnya?"
+    }
+   ],
+   "moveOn": [
+    {
+     "en": "I see. I'll think about it.",
+     "ja": "なるほど。考えておくよ。",
+     "ms": "Begitu. Biar saya fikirkan."
+    }
+   ],
+   "wait": [
+    {
+     "en": "Take your time. The coffee isn't ready either.",
+     "ja": "ゆっくりでいいよ。コーヒーもまだだし。",
+     "ms": "Ambil masa. Kopi pun belum siap."
+    }
+   ],
+   "dropped": {
+    "en": "About what I asked earlier.",
+    "ja": "さっき聞いたことだけど。",
+    "ms": "Pasal soalan saya tadi."
+   },
+   "wrap": {
+    "en": "Right, I have a meeting at nine.",
+    "ja": "さて、9時から会議だ。",
+    "ms": "Baik, pukul sembilan saya ada mesyuarat."
+   },
+   "hold": {
+    "en": "Oh, before you go.",
+    "ja": "あ、行く前に。",
+    "ms": "Oh, sebelum pergi."
+   },
+   "goodbye": [
+    {
+     "id": "day",
+     "cue": {
+      "en": "Let your boss go to the meeting",
+      "ms": "Beri laluan kepada ketua untuk mesyuarat"
+     },
+     "say": {
+      "1": "では、失礼します。",
+      "2": "会議、頑張ってください。では、失礼します。",
+      "3": "お引き止めしてすみません。会議、いってらっしゃいませ。"
+     },
+     "keys": [
+      "失礼",
+      "会議",
+      "お引き止め",
+      "いってらっしゃい"
+     ],
+     "react": [
+      {
+       "en": "Thank you. Let's have a good day.",
+       "ja": "ありがとう。今日もよろしく。",
+       "ms": "Terima kasih. Selamat bekerja."
+      }
+     ],
+     "note": {
+      "en": "お引き止めしてすみません (sorry to have kept you) lets a busy person go and sounds considerate.",
+      "ms": "お引き止めしてすみません (maaf menahan masa) melepaskan orang yang sibuk dan kedengaran bertimbang rasa."
+     }
+    },
+    {
+     "id": "thanks",
+     "cue": {
+      "en": "Say thank you for the time",
+      "ms": "Ucap terima kasih atas masanya"
+     },
+     "say": {
+      "1": "お時間、ありがとうございました。",
+      "2": "お時間いただいて、ありがとうございました。",
+      "3": "ありがとうございました。おかげではっきりしました。"
+     },
+     "keys": [
+      "ありがとう",
+      "お時間",
+      "おかげ",
+      "はっきり"
+     ],
+     "react": [
+      {
+       "en": "Any time. Well, before nine.",
+       "ja": "いつでも。まあ、9時前ならね。",
+       "ms": "Bila-bila masa. Maksud saya, sebelum pukul sembilan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "newbie",
+   "name": "小川さん",
+   "avatar": "🌱",
+   "role": {
+    "en": "A new colleague",
+    "ja": "新人の小川さん",
+    "ms": "Rakan sekerja baharu"
+   },
+   "about": {
+    "en": "Started on Monday and knows nobody. Has many questions but does not want to be a burden.",
+    "ms": "Baru mula hari Isnin dan tidak kenal sesiapa. Banyak soalan, tetapi tidak mahu menyusahkan orang."
+   },
+   "style": {
+    "en": "You are the 先輩 this time. Keep です and ます, but light: offer small useful things, share one mistake of your own, and make it easy to ask again.",
+    "ms": "Kali ini anda 先輩 (orang lama). Kekalkan です dan ます, tetapi ringan: tawarkan bantuan kecil, kongsi satu kesilapan anda, dan mudahkan dia bertanya lagi."
+   },
+   "situations": [
+    {
+     "id": "lost",
+     "label": {
+      "en": "Lost in the pantry",
+      "ja": "給湯室で困っている",
+      "ms": "Buntu di pantri"
+     },
+     "scene": {
+      "en": "Ogawa-san is standing in front of the coffee machine, pressing the same button again and again.",
+      "ja": "小川さんがコーヒーメーカーの前で、同じボタンを何度も押しています。",
+      "ms": "Ogawa-san berdiri di depan mesin kopi, menekan butang yang sama berulang kali."
+     },
+     "hello": {
+      "en": "Sorry, is this broken, or is it me?",
+      "ja": "すみません、これ、壊れてますか？それとも私のせいですか？",
+      "ms": "Maaf, ini rosak, atau saya yang salah?"
+     },
+     "topic": "machine"
+    },
+    {
+     "id": "lunch",
+     "label": {
+      "en": "Lunch alone",
+      "ja": "一人でお昼",
+      "ms": "Makan seorang diri"
+     },
+     "scene": {
+      "en": "Ogawa-san is having lunch alone in the pantry, looking at a phone that has no messages.",
+      "ja": "小川さんが給湯室で一人でお昼を食べながら、通知のないスマホを見ています。",
+      "ms": "Ogawa-san makan tengah hari seorang diri di pantri, memandang telefon yang tiada mesej."
+     },
+     "hello": {
+      "en": "Oh, hello. Do you need this table?",
+      "ja": "あ、お疲れさまです。この席、使いますか？",
+      "ms": "Oh, hai. Nak guna meja ini?"
+     },
+     "topic": "first",
+     "without": [
+      "machine"
+     ]
+    }
+   ],
+   "greet": [
+    {
+     "id": "intro",
+     "cue": {
+      "en": "Introduce yourself",
+      "ms": "Perkenalkan diri"
+     },
+     "say": {
+      "1": "こんにちは。営業の者です。小川さんですか？",
+      "2": "小川さんですよね。営業です。二列後ろに座ってます。",
+      "3": "小川さんですよね。後ろの席の、キーボードがうるさい人です。"
+     },
+     "keys": [
+      "小川さん",
+      "営業",
+      "後ろ",
+      "キーボード",
+      "よろしく"
+     ],
+     "react": [
+      {
+       "en": "Oh, yes! Finally, a face to go with the keyboard.",
+       "ja": "あ、はい！やっとお顔とキーボードの音が一致しました。",
+       "ms": "Oh, ya! Akhirnya kenal juga orang di sebalik papan kekunci itu."
+      }
+     ],
+     "note": {
+      "en": "Joking about your own noisy keyboard makes you easy to remember. Add よろしくお願いします and the introduction is complete.",
+      "ms": "Bergurau tentang papan kekunci anda yang bising membuat anda mudah diingati. Tambah よろしくお願いします dan perkenalan pun lengkap."
+     }
+    },
+    {
+     "id": "week",
+     "cue": {
+      "en": "Ask how the first week is going",
+      "ms": "Tanya macam mana minggu pertama"
+     },
+     "say": {
+      "1": "お疲れさまです。もう慣れましたか？",
+      "2": "お疲れさまです。最初の週、どうですか？",
+      "3": "最初の週、もう何人の名前を覚えました？"
+     },
+     "keys": [
+      "慣れ",
+      "最初の週",
+      "どうですか",
+      "名前",
+      "お疲れ"
+     ],
+     "react": [
+      {
+       "en": "Going well! I think. I've met forty people and remember three.",
+       "ja": "順調です！たぶん。40人に会って、覚えたのは3人です。",
+       "ms": "Lancar! Rasanya. Jumpa empat puluh orang, ingat tiga."
+      }
+     ]
+    }
+   ],
+   "topics": [
+    {
+     "id": "machine",
+     "label": {
+      "en": "The coffee machine",
+      "ja": "コーヒーメーカー",
+      "ms": "Mesin kopi"
+     },
+     "start": "both",
+     "open": {
+      "id": "coffee",
+      "cue": {
+       "en": "Offer to make a coffee",
+       "ms": "Tawarkan untuk buatkan kopi"
+      },
+      "say": {
+       "1": "コーヒー、飲みますか？",
+       "2": "コーヒー、いれましょうか？",
+       "3": "ちょうどいれるところなんです。一緒にどうですか？"
+      },
+      "keys": [
+       "コーヒー",
+       "いれ",
+       "飲みます",
+       "一緒に"
+      ],
+      "react": [
+       {
+        "en": "Really? That machine scares me a little.",
+        "ja": "いいんですか？あの機械、ちょっと怖くて。",
+        "ms": "Boleh ke? Saya takut sikit dengan mesin itu."
+       }
+      ],
+      "next": "how"
+     },
+     "beats": [
+      {
+       "id": "how",
+       "say": [
+        {
+         "en": "I pressed the green button. Four times. Nothing happened.",
+         "ja": "緑のボタンを押したんです。4回。何も起きなくて。",
+         "ms": "Saya tekan butang hijau. Empat kali. Tiada apa-apa."
+        }
+       ],
+       "again": {
+        "en": "So, this machine. What should I do?",
+        "ja": "それで、この機械、どうすればいいですか？",
+        "ms": "Jadi, mesin ini. Macam mana nak buat?"
+       },
+       "replies": [
+        {
+         "id": "show",
+         "cue": {
+          "en": "Show how it works",
+          "ms": "Tunjukkan caranya"
+         },
+         "say": {
+          "1": "まず赤いボタンを押してください。",
+          "2": "先に赤を押して、それから緑です。",
+          "3": "コツがあるんです。赤、待つ、緑。誰も教えてくれないんですよね。"
+         },
+         "keys": [
+          "赤",
+          "先に",
+          "まず",
+          "緑",
+          "コツ"
+         ],
+         "react": [
+          {
+           "en": "Red first! Why is red first?",
+           "ja": "赤が先！なんで赤が先なんですか？",
+           "ms": "Merah dulu! Kenapa merah dulu?"
+          }
+         ],
+         "set": {
+          "coffee": {
+           "en": "red, wait, green",
+           "ja": "赤、待つ、緑",
+           "ms": "merah, tunggu, hijau"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "誰も教えてくれないんですよね puts the fault on the office, not on the new colleague.",
+          "ms": "誰も教えてくれないんですよね meletakkan kesalahan pada pejabat, bukan pada orang baharu."
+         }
+        },
+        {
+         "id": "me",
+         "cue": {
+          "en": "Say it took you a week too",
+          "ms": "Kata anda pun ambil seminggu"
+         },
+         "say": {
+          "1": "私もです！一週間かかりました。",
+          "2": "私も、わかるまで一週間かかりました。",
+          "3": "私なんて、一週間お湯だけ飲んでましたよ。"
+         },
+         "keys": [
+          "私も",
+          "一週間",
+          "お湯",
+          "私なんて"
+         ],
+         "react": [
+          {
+           "en": "Really? That makes me feel so much better.",
+           "ja": "本当ですか？すごく気が楽になりました。",
+           "ms": "Betul ke? Lega rasanya."
+          }
+         ],
+         "set": {
+          "coffee": {
+           "en": "red, wait, green",
+           "ja": "赤、待つ、緑",
+           "ms": "merah, tunggu, hijau"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "私なんて introduces your own small failure. It is the quickest way to make a new person relax.",
+          "ms": "私なんて memperkenalkan kegagalan kecil anda sendiri. Itulah cara paling cepat melegakan orang baharu."
+         }
+        },
+        {
+         "id": "read",
+         "cue": {
+          "en": "Say to read the sign",
+          "ms": "Suruh baca tanda"
+         },
+         "say": {
+          "1": "説明を読んでください。",
+          "2": "壁に書いてありますよ。"
+         },
+         "keys": [
+          "説明",
+          "壁",
+          "書いてあり",
+          "読んで"
+         ],
+         "react": [
+          {
+           "en": "Oh... yes. Sorry.",
+           "ja": "あ…はい。すみません。",
+           "ms": "Oh... ya. Maaf."
+          }
+         ],
+         "tone": "blunt",
+         "off": {
+          "en": "Correct and cold. There won't be a second question. Point to the sign and smile: 書いてあるんですけど、誰も読めないんですよ。",
+          "ms": "Betul tetapi dingin. Tiada soalan kedua selepas itu. Tunjuk tanda itu sambil tersenyum: 書いてあるんですけど、誰も読めないんですよ。"
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "later": [
+      {
+       "id": "memo",
+       "say": [
+        {
+         "en": "Can I check? {coffee}, right?",
+         "ja": "確認してもいいですか。{coffee}、ですよね？",
+         "ms": "Boleh saya semak? {coffee}, kan?"
+        }
+       ],
+       "needs": [
+        "coffee"
+       ],
+       "replies": [
+        {
+         "id": "yes",
+         "cue": {
+          "en": "Say yes, a real expert now",
+          "ms": "Kata ya, sudah jadi pakar"
+         },
+         "say": {
+          "1": "はい、そうです！",
+          "2": "そうです。もう専門家ですね。",
+          "3": "完璧です。これで正式に仲間入りですね。"
+         },
+         "keys": [
+          "はい",
+          "そうです",
+          "完璧",
+          "専門家",
+          "仲間"
+         ],
+         "react": [
+          {
+           "en": "I'll put it on my CV.",
+           "ja": "履歴書に書いておきます。",
+           "ms": "Saya tulis dalam resume."
+          }
+         ],
+         "tone": "warm",
+         "pol": "yes"
+        },
+        {
+         "id": "extra",
+         "cue": {
+          "en": "Add one more tip",
+          "ms": "Tambah satu petua"
+         },
+         "say": {
+          "1": "はい。でも9時は使わないほうがいいです。",
+          "2": "はい。あと、9時は避けたほうがいいですよ。並ぶので。",
+          "3": "はい。ただし9時はだめです。行列と部長の冗談がお好きなら別ですけど。"
+         },
+         "keys": [
+          "9時",
+          "九時",
+          "避け",
+          "並ぶ",
+          "行列",
+          "使わない"
+         ],
+         "react": [
+          {
+           "en": "Got it. Not at nine.",
+           "ja": "了解です。9時は避けます。",
+           "ms": "Faham. Elak pukul sembilan."
+          }
+         ],
+         "tone": "casual"
+        }
+       ]
+      }
+     ],
+     "back": {
+      "en": "That machine is still looking at me.",
+      "ja": "あの機械、まだこっちを見てます。",
+      "ms": "Mesin itu masih memandang saya."
+     }
+    },
+    {
+     "id": "first",
+     "label": {
+      "en": "The first week",
+      "ja": "最初の一週間",
+      "ms": "Minggu pertama"
+     },
+     "start": "both",
+     "open": {
+      "id": "join",
+      "cue": {
+       "en": "Ask if you can sit there too",
+       "ms": "Tanya boleh duduk sekali"
+      },
+      "say": {
+       "1": "ここ、いいですか？",
+       "2": "ご一緒してもいいですか？",
+       "3": "静かに食べたい席ですか？それとも、おじゃましていいですか？"
+      },
+      "keys": [
+       "いいですか",
+       "一緒",
+       "座って",
+       "おじゃま",
+       "静か"
+      ],
+      "react": [
+       {
+        "en": "Please do, and make it lively!",
+        "ja": "どうぞ、にぎやかにしてください！",
+        "ms": "Silakan, riuhkan!"
+       }
+      ],
+      "next": "feel"
+     },
+     "beats": [
+      {
+       "id": "feel",
+       "say": [
+        {
+         "en": "Can I be honest? I feel as if I'm always in the way.",
+         "ja": "正直に言っていいですか？いつも邪魔してる気がして。",
+         "ms": "Boleh saya jujur? Saya rasa macam sentiasa menghalang orang."
+        }
+       ],
+       "again": {
+        "en": "Did you ever feel in the way here?",
+        "ja": "ここで「邪魔かな」って思うこと、ありませんでしたか？",
+        "ms": "Awak pernah rasa menghalang orang di sini?"
+       },
+       "replies": [
+        {
+         "id": "normal",
+         "cue": {
+          "en": "Say everyone feels that at first",
+          "ms": "Kata semua orang rasa begitu mula-mula"
+         },
+         "say": {
+          "1": "大丈夫です。みんなそうです。",
+          "2": "最初はみんなそうですよ。私もそうでした。",
+          "3": "みんな最初の一か月はそうですよ。そのうち、おいしいお菓子の場所がわかります。"
+         },
+         "keys": [
+          "みんな",
+          "最初は",
+          "私もそう",
+          "大丈夫",
+          "一か月",
+          "お菓子"
+         ],
+         "react": [
+          {
+           "en": "There are good snacks?",
+           "ja": "おいしいお菓子があるんですか？",
+           "ms": "Ada snek sedap ke?"
+          }
+         ],
+         "set": {
+          "biscuits": {
+           "en": "the good snacks",
+           "ja": "おいしいお菓子",
+           "ms": "snek sedap itu"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "You accept the feeling, say how long it lasts, and end with a snack. The message is that it passes.",
+          "ms": "Anda menerima perasaan itu, menyatakan berapa lama, dan mengakhiri dengan snek. Mesejnya: ia akan berlalu."
+         }
+        },
+        {
+         "id": "why",
+         "cue": {
+          "en": "Ask what happened",
+          "ms": "Tanya apa yang berlaku"
+         },
+         "say": {
+          "1": "どうしましたか？",
+          "2": "何かあったんですか？",
+          "3": "何かあったみたいですね。"
+         },
+         "keys": [
+          "どうし",
+          "何かあった",
+          "なぜ"
+         ],
+         "react": [
+          {
+           "en": "I sat in somebody's chair. Nobody said anything, they just... stood there.",
+           "ja": "誰かの席に座っちゃったんです。誰も何も言わず、ただ…立ってて。",
+           "ms": "Saya duduk di kerusi orang. Tiada siapa cakap apa-apa, cuma... berdiri."
+          }
+         ],
+         "next": "chair",
+         "tone": "warm",
+         "note": {
+          "en": "何かあったみたいですね is not a question, so Ogawa-san can tell you or let it go.",
+          "ms": "何かあったみたいですね bukan soalan, jadi Ogawa-san boleh bercerita atau membiarkannya."
+         }
+        },
+        {
+         "id": "fix",
+         "cue": {
+          "en": "Say not to think like that",
+          "ms": "Kata jangan fikir begitu"
+         },
+         "say": {
+          "1": "そんなこと考えないでください。",
+          "2": "考えすぎですよ。"
+         },
+         "keys": [
+          "考えすぎ",
+          "考えないで",
+          "気にし"
+         ],
+         "react": [
+          {
+           "en": "Right... sorry.",
+           "ja": "ですよね…すみません。",
+           "ms": "Ya... maaf."
+          }
+         ],
+         "tone": "blunt",
+         "off": {
+          "en": "Meant kindly, but 考えすぎですよ tells someone that the feeling is wrong. Accept it first: わかります、その気持ち。",
+          "ms": "Niatnya baik, tetapi 考えすぎですよ mengatakan perasaan itu salah. Terima dahulu: わかります、その気持ち。"
+         }
+        }
+       ]
+      },
+      {
+       "id": "chair",
+       "say": [
+        {
+         "en": "Whose chair do you think it was?",
+         "ja": "誰の席だったと思います？",
+         "ms": "Agaknya kerusi siapa?"
+        }
+       ],
+       "replies": [
+        {
+         "id": "priya",
+         "cue": {
+          "en": "Guess, and make it light",
+          "ms": "Teka dengan santai"
+         },
+         "say": {
+          "1": "たぶん山田さんです。",
+          "2": "窓側ですか？山田さんの席ですね。怒ってないですよ。",
+          "3": "窓側？山田さんですね。いい人ですけど、あの席は聖域です。"
+         },
+         "keys": [
+          "山田さん",
+          "窓側",
+          "窓",
+          "聖域",
+          "怒って"
+         ],
+         "react": [
+          {
+           "en": "Sacred! OK. I'll take a coffee over to say sorry.",
+           "ja": "聖域！わかりました。お詫びにコーヒーを持って行きます。",
+           "ms": "Suci! Okey. Saya bawakan kopi untuk minta maaf."
+          }
+         ],
+         "tone": "warm"
+        },
+        {
+         "id": "tell",
+         "cue": {
+          "en": "Offer to introduce the team",
+          "ms": "Tawarkan untuk kenalkan dengan pasukan"
+         },
+         "say": {
+          "1": "みんなに紹介します。",
+          "2": "お昼のあと、みんなに紹介しましょうか？",
+          "3": "お昼のあと、一緒に回りましょう。案内つきのほうが、名前も覚えやすいですし。"
+         },
+         "keys": [
+          "紹介",
+          "お昼のあと",
+          "一緒に回",
+          "案内"
+         ],
+         "react": [
+          {
+           "en": "Would you? That would help a lot.",
+           "ja": "いいんですか？すごく助かります。",
+           "ms": "Boleh ke? Bagusnya."
+          }
+         ],
+         "set": {
+          "tour": {
+           "en": "the introductions",
+           "ja": "みんなへの紹介",
+           "ms": "sesi berkenalan itu"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "Offer a time and a plan, not only 何かあったら言ってください. A newcomer rarely dares to take that up.",
+          "ms": "Tawarkan masa dan rancangan, bukan sekadar 何かあったら言ってください. Orang baharu jarang berani meminta."
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [
+      {
+       "id": "before",
+       "cue": {
+        "en": "Ask about the job before this",
+        "ms": "Tanya kerja sebelum ini"
+       },
+       "say": {
+        "1": "前の仕事は何でしたか？",
+        "2": "前はどんなお仕事をされてたんですか？",
+        "3": "うちの会社、小川さんをどこから引き抜いてきたんですか？"
+       },
+       "keys": [
+        "前の仕事",
+        "前は",
+        "お仕事",
+        "引き抜い",
+        "どこから"
+       ],
+       "answer": [
+        {
+         "en": "A bank. The coffee was good, and the people... less than the coffee.",
+         "ja": "銀行です。コーヒーはおいしくて、人は…コーヒーほどでは。",
+         "ms": "Bank. Kopinya sedap, orangnya... tak sesedap kopi."
+        }
+       ],
+       "note": {
+        "en": "引き抜く (to poach) jokes that the company stole someone good. A question and a compliment together.",
+        "ms": "引き抜く (memikat pekerja) bergurau bahawa syarikat mencuri orang yang hebat. Soalan dan pujian serentak."
+       }
+      },
+      {
+       "id": "live",
+       "cue": {
+        "en": "Ask about the journey to work",
+        "ms": "Tanya tentang perjalanan ke tempat kerja"
+       },
+       "say": {
+        "1": "家は遠いですか？",
+        "2": "通勤はどのくらいかかりますか？",
+        "3": "通勤、大変じゃないですか？"
+       },
+       "keys": [
+        "遠い",
+        "通勤",
+        "どのくらい",
+        "電車",
+        "家は"
+       ],
+       "answer": [
+        {
+         "en": "An hour by train. I've started reading again, so that's nice.",
+         "ja": "電車で1時間です。また本を読むようになったので、それはよかったです。",
+         "ms": "Sejam naik tren. Saya mula membaca semula, itu yang seronok."
+        }
+       ]
+      }
+     ],
+     "later": [
+      {
+       "id": "bisc",
+       "say": [
+        {
+         "en": "About {biscuits}: I need details.",
+         "ja": "{biscuits}の話、詳しくお願いします。",
+         "ms": "Pasal {biscuits}: saya perlukan butirannya."
+        }
+       ],
+       "needs": [
+        "biscuits"
+       ],
+       "replies": [
+        {
+         "id": "tell",
+         "cue": {
+          "en": "Say where they are",
+          "ms": "Beritahu di mana"
+         },
+         "say": {
+          "1": "上の棚です。お茶の後ろです。",
+          "2": "一番上の棚の、緑茶の後ろです。",
+          "3": "一番上の棚、緑茶の後ろです。私から聞いたのは内緒ですよ。"
+         },
+         "keys": [
+          "棚",
+          "緑茶",
+          "後ろ",
+          "上の",
+          "内緒"
+         ],
+         "react": [
+          {
+           "en": "Your secret is safe. Mostly.",
+           "ja": "秘密は守ります。だいたい。",
+           "ms": "Rahsia awak selamat. Lebih kurang."
+          }
+         ],
+         "tone": "casual",
+         "note": {
+          "en": "内緒ですよ (it's a secret) makes a small bond between you. A shared secret is a quick welcome.",
+          "ms": "内緒ですよ (ini rahsia) mewujudkan ikatan kecil. Rahsia bersama ialah sambutan yang cepat."
+         }
+        },
+        {
+         "id": "trade",
+         "cue": {
+          "en": "Offer a trade",
+          "ms": "Tawar pertukaran"
+         },
+         "say": {
+          "1": "先に、何か教えてください！",
+          "2": "明日一緒にお昼を食べてくれたら、教えます。",
+          "3": "この情報はお昼一回分です。明日、12時半でどうですか？"
+         },
+         "keys": [
+          "明日",
+          "お昼",
+          "一緒に",
+          "情報",
+          "先に"
+         ],
+         "react": [
+          {
+           "en": "Deal! I'll put it in my calendar right now.",
+           "ja": "決まりです！今すぐ予定に入れます。",
+           "ms": "Setuju! Saya masukkan dalam kalendar sekarang."
+          }
+         ],
+         "tone": "warm"
+        }
+       ]
+      }
+     ],
+     "back": {
+      "en": "So, about my first week.",
+      "ja": "それで、最初の一週間なんですけど。",
+      "ms": "Jadi, pasal minggu pertama saya."
+     }
+    },
+    {
+     "id": "tips",
+     "label": {
+      "en": "Tips about the office",
+      "ja": "職場の豆知識",
+      "ms": "Petua pejabat"
+     },
+     "start": "them",
+     "beats": [
+      {
+       "id": "lim",
+       "say": [
+        {
+         "en": "What is Takahashi-bucho like? I have my first meeting at three.",
+         "ja": "高橋部長って、どんな方ですか？3時に初めての面談なんです。",
+         "ms": "Takahashi-bucho macam mana orangnya? Pukul tiga saya ada perjumpaan pertama."
+        }
+       ],
+       "again": {
+        "en": "So, is Takahashi-bucho... scary?",
+        "ja": "それで、高橋部長は…怖い方ですか？",
+        "ms": "Jadi, Takahashi-bucho... garang ke?"
+       },
+       "replies": [
+        {
+         "id": "kind",
+         "cue": {
+          "en": "Say \"a kind person\", and give a tip",
+          "ms": "Kata orangnya baik, dan beri petua"
+         },
+         "say": {
+          "1": "優しい人です。短く話してください。",
+          "2": "優しい方ですよ。結論から話すといいです。",
+          "3": "見た目より優しいですよ。結論を先に言って、そこで止まる。それだけです。"
+         },
+         "keys": [
+          "優し",
+          "短く",
+          "結論",
+          "見た目",
+          "いい人"
+         ],
+         "react": [
+          {
+           "en": "Conclusion first, then stop. I can do that. Maybe.",
+           "ja": "結論が先、そこで止まる。できます。たぶん。",
+           "ms": "Kesimpulan dulu, lepas itu berhenti. Boleh. Mungkin."
+          }
+         ],
+         "set": {
+          "meeting": {
+           "en": "the meeting with Takahashi-bucho",
+           "ja": "高橋部長との面談",
+           "ms": "perjumpaan dengan Takahashi-bucho"
+          }
+         },
+         "tone": "warm",
+         "note": {
+          "en": "結論から (start from the conclusion) is the advice every Japanese office gives. Here it is short enough to remember at three o'clock.",
+          "ms": "結論から (mula dengan kesimpulan) ialah nasihat di setiap pejabat Jepun. Di sini ia cukup pendek untuk diingati pukul tiga nanti."
+         }
+        },
+        {
+         "id": "ask",
+         "cue": {
+          "en": "Suggest one question to ask",
+          "ms": "Cadangkan satu soalan untuk ditanya"
+         },
+         "say": {
+          "1": "チームのことを聞いてください。",
+          "2": "最初の一か月に何を期待してるか、聞いてみるといいですよ。",
+          "3": "「いい一か月目って、どんな一か月ですか」って聞いてみてください。部長、その質問が好きなんです。"
+         },
+         "keys": [
+          "聞いて",
+          "チーム",
+          "期待",
+          "一か月",
+          "質問"
+         ],
+         "react": [
+          {
+           "en": "Oh, I'll write that down.",
+           "ja": "わあ、メモします。",
+           "ms": "Wah, saya catat."
+          }
+         ],
+         "set": {
+          "meeting": {
+           "en": "the meeting with Takahashi-bucho",
+           "ja": "高橋部長との面談",
+           "ms": "perjumpaan dengan Takahashi-bucho"
+          }
+         },
+         "tone": "warm"
+        },
+        {
+         "id": "bad",
+         "cue": {
+          "en": "Say something negative about the boss",
+          "ms": "Kata sesuatu yang buruk tentang ketua"
+         },
+         "say": {
+          "1": "怖い人です。",
+          "2": "正直、面倒な人ですよ。"
+         },
+         "keys": [
+          "怖い",
+          "面倒",
+          "難しい人",
+          "厳しい"
+         ],
+         "react": [
+          {
+           "en": "Oh no. Now I'm nervous.",
+           "ja": "ええっ。緊張してきました。",
+           "ms": "Alamak. Sekarang saya gementar."
+          }
+         ],
+         "set": {
+          "meeting": {
+           "en": "the meeting with Takahashi-bucho",
+           "ja": "高橋部長との面談",
+           "ms": "perjumpaan dengan Takahashi-bucho"
+          }
+         },
+         "tone": "blunt",
+         "off": {
+          "en": "A newcomer cannot use this, and it may be repeated. Turn it into advice: 短い答えが好きな方ですよ。",
+          "ms": "Orang baharu tidak dapat menggunakannya, dan ia mungkin tersebar. Jadikan nasihat: 短い答えが好きな方ですよ。"
+         }
+        }
+       ]
+      }
+     ],
+     "asks": [],
+     "later": [
+      {
+       "id": "luck",
+       "say": [
+        {
+         "en": "I'm still worried about {meeting}.",
+         "ja": "まだ{meeting}が不安です。",
+         "ms": "Saya masih risau tentang {meeting}."
+        }
+       ],
+       "needs": [
+        "meeting"
+       ],
+       "replies": [
+        {
+         "id": "luck",
+         "cue": {
+          "en": "Encourage Ogawa-san",
+          "ms": "Beri semangat kepada Ogawa-san"
+         },
+         "say": {
+          "1": "大丈夫です！できます！",
+          "2": "大丈夫ですよ。部長も楽しみにしてます。",
+          "3": "大丈夫ですよ。部長のほうが緊張してましたから。"
+         },
+         "keys": [
+          "大丈夫",
+          "できます",
+          "楽しみ",
+          "緊張",
+          "頑張って"
+         ],
+         "react": [
+          {
+           "en": "The boss? Nervous? That helps a lot.",
+           "ja": "部長が？緊張？それ、すごく助かります。",
+           "ms": "Ketua? Gementar? Lega sangat dengar itu."
+          }
+         ],
+         "tone": "warm",
+         "note": {
+          "en": "Saying that the boss is nervous too makes the two equal for a moment. It calms more than 頑張ってください.",
+          "ms": "Mengatakan ketua pun gementar menjadikan mereka setaraf seketika. Ia lebih melegakan daripada 頑張ってください."
+         }
+        },
+        {
+         "id": "after",
+         "cue": {
+          "en": "Offer a coffee afterwards",
+          "ms": "Ajak minum kopi selepas itu"
+         },
+         "say": {
+          "1": "終わったら、コーヒーを飲みましょう。",
+          "2": "終わったら来てください。コーヒーを飲みましょう。",
+          "3": "終わったら寄ってください。良くても悪くても、コーヒーはありますから。"
+         },
+         "keys": [
+          "コーヒー",
+          "終わったら",
+          "寄って",
+          "来て"
+         ],
+         "react": [
+          {
+           "en": "Red, wait, green. I'll make it!",
+           "ja": "赤、待つ、緑。私がいれます！",
+           "ms": "Merah, tunggu, hijau. Biar saya buat!"
+          }
+         ],
+         "tone": "warm"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "floor": [
+    {
+     "en": "*looks around the pantry* It's a nice office.",
+     "ja": "*給湯室を見回して* いい職場ですね。",
+     "ms": "*memandang sekeliling pantri* Pejabat yang selesa."
+    },
+    {
+     "en": "Um. So... yes.",
+     "ja": "えっと。それで…はい。",
+     "ms": "Um. Jadi... ya."
+    }
+   ],
+   "lost": [
+    {
+     "en": "Sorry, once more? I'm still learning everything.",
+     "ja": "すみません、もう一度いいですか？まだ何もかも勉強中で。",
+     "ms": "Maaf, sekali lagi? Saya masih belajar semuanya."
+    },
+    {
+     "en": "Sorry, what do you mean?",
+     "ja": "すみません、どういうことですか？",
+     "ms": "Maaf, maksudnya?"
+    }
+   ],
+   "moveOn": [
+    {
+     "en": "Oh, yes. I'll remember that.",
+     "ja": "あ、はい。覚えておきます。",
+     "ms": "Oh, ya. Saya akan ingat."
+    }
+   ],
+   "wait": [
+    {
+     "en": "Take your time.",
+     "ja": "ゆっくりで大丈夫ですよ。",
+     "ms": "Tak perlu gopoh."
+    }
+   ],
+   "dropped": {
+    "en": "Sorry, can I go back to what we were saying?",
+    "ja": "すみません、さっきの話に戻ってもいいですか？",
+    "ms": "Maaf, boleh saya balik kepada cerita tadi?"
+   },
+   "wrap": {
+    "en": "I should go back. I don't want to be late in my first week.",
+    "ja": "そろそろ戻りますね。最初の週から遅れたくないので。",
+    "ms": "Saya patut balik. Tak mahu lambat dalam minggu pertama."
+   },
+   "hold": {
+    "en": "Oh, wait. Just one question!",
+    "ja": "あ、待ってください。一つだけ質問！",
+    "ms": "Oh, sekejap. Satu soalan saja!"
+   },
+   "goodbye": [
+    {
+     "id": "ask",
+     "cue": {
+      "en": "Say to ask you any time",
+      "ms": "Kata boleh tanya bila-bila masa"
+     },
+     "say": {
+      "1": "いつでも聞いてください。では、また。",
+      "2": "何でも、いつでも聞いてくださいね。",
+      "3": "二列後ろにいます。キーボードの音をたどってください。"
+     },
+     "keys": [
+      "いつでも",
+      "何でも",
+      "聞いて",
+      "二列後ろ",
+      "キーボード"
+     ],
+     "react": [
+      {
+       "en": "Thank you, really. I'm glad I came in today.",
+       "ja": "ありがとうございます、本当に。今日、来てよかったです。",
+       "ms": "Terima kasih, betul-betul. Lega saya datang hari ini."
+      }
+     ],
+     "note": {
+      "en": "Say where you are, and a newcomer can find you without a second thought.",
+      "ms": "Beritahu tempat duduk anda, dan orang baharu boleh mencari anda tanpa teragak-agak."
+     }
+    },
+    {
+     "id": "welcome",
+     "cue": {
+      "en": "Welcome Ogawa-san to the team",
+      "ms": "Alu-alukan Ogawa-san ke dalam pasukan"
+     },
+     "say": {
+      "1": "これからよろしくお願いします！",
+      "2": "ようこそ、うちのチームへ。よろしくお願いします。",
+      "3": "来てくれてよかったです。質問してくれる人、待ってたんです。"
+     },
+     "keys": [
+      "よろしく",
+      "ようこそ",
+      "来てくれて",
+      "チーム"
+     ],
+     "react": [
+      {
+       "en": "Thank you, I look forward to working with you!",
+       "ja": "こちらこそ、よろしくお願いします！",
+       "ms": "Terima kasih, saya pun gembira bekerja dengan awak!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

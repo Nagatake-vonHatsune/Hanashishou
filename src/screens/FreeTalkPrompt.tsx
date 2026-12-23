@@ -35,7 +35,7 @@ export function FreeTalkPrompt({ index, from }: { index: FreeTalkIndex; from?: s
   const [state, setState] = useState<'copied' | 'failed' | null>(null);
 
   const scene = chosen
-    ? { place: `${txIn(chosen.place.title, ui)}${ui === 'ja' ? '。' : '. '}${txIn(chosen.place.scene, ui)}`, partner: `${[txIn(chosen.partner.role, ui), ownName(chosen.partner.name, chosen.partner.role.en)].filter(Boolean).join(ui === 'ja' ? '、' : ', ')}${ui === 'ja' ? '。' : '. '}${txIn(chosen.partner.about, ui)}`, situation: txIn(chosen.partner.situations[sit]?.scene, ui) }
+    ? { place: `${txIn(chosen.place.title, ui)}${ui === 'ja' ? '。' : '. '}${txIn(chosen.place.scene, ui)}`, partner: `${[txIn(chosen.partner.role, ui), ownName(chosen.partner.name, chosen.partner.role.en, txIn(chosen.partner.role, target))].filter(Boolean).join(ui === 'ja' ? '、' : ', ')}${ui === 'ja' ? '。' : '. '}${txIn(chosen.partner.about, ui)}`, situation: txIn(chosen.partner.situations[sit]?.scene, ui) }
     : own;
   const list = [...new Set([...words, ...parseWords(more)])].slice(0, MAX_WORDS);
   const built = buildPrompt({ target, support: s.supportLang === target ? (ui === target ? 'en' : ui) : s.supportLang, band, ...scene, notes: !!chosen, words: list, aid, correct }, ui);

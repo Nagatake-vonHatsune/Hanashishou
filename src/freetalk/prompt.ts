@@ -126,9 +126,10 @@ const TEXT: Record<UiLang, Lines> = {
   },
 };
 
-/** A partner's own name, or nothing for one known only by what they do ("Waiter", "Person at your table"). */
-export const ownName = (name: string, role: string): string =>
-  name.split(' ').every((w) => /^[A-Z]/.test(w)) && !role.toLowerCase().includes(name.toLowerCase()) ? name : '';
+/** A partner's own name, or nothing for one known only by what they do ("Waiter", "Person at your table"): `role` in English and,
+ *  when given, in the language the name is written in (店員さん is a job, 健太 a name). */
+export const ownName = (name: string, role: string, roleHere = ''): string =>
+  name.split(' ').every((w) => /^[A-Z\p{Script=Han}\p{Script=Katakana}]/u.test(w)) && !role.toLowerCase().includes(name.toLowerCase()) && !(/^[A-Z]/.test(name) ? roleHere.toLowerCase().includes(name.toLowerCase()) : roleHere === name) ? name : '';
 
 /** The whole prompt, in the interface language so the learner can read what they are about to share. */
 export function buildPrompt(c: PromptChoice, ui: UiLang): string {
