@@ -75,7 +75,7 @@ try {
     await go('#/');
     await page.getByTestId('home-exam').click();
     await page.getByTestId('exam-disclaimer').waitFor({ timeout: 8000 });
-    for (const k of ['5', '6', '7', 'mini', '2', '3', '4', 'listen']) check(await vis(page.getByTestId(`exam-kind-${k}`)), `[${lang}] exam practice offers ${k}`);
+    for (const k of ['5', '6', '7', 'mini', '1', '2', '3', '4', 'listen']) check(await vis(page.getByTestId(`exam-kind-${k}`)), `[${lang}] exam practice offers ${k}`);
     const home = await page.getByTestId('exam-home').innerText();
     check(/TOEIC/.test(home) === (lang === 'en'), `[${lang}] ${lang === 'en' ? 'names the test it follows' : 'names no test'}`);
     check(!/exam\.[a-z]/.test(home), `[${lang}] every label has words`);
@@ -89,6 +89,24 @@ try {
     await answerSet();
     check((await page.getByTestId('exam-feedback').count()) === 4, `[${lang}] each answer gets its reason`);
     await shot(`exam-${lang}-text`);
+
+    // A picture and four spoken sentences: the picture loads, the letters stand for what is heard, the words come on request
+    await go('#/exam/1?mode=practice');
+    await page.locator('[data-testid=exam-set][data-part="1"]').waitFor();
+    const photo = page.getByTestId('exam-photo');
+    await photo.evaluate((img) => img.complete || new Promise((r) => (img.onload = img.onerror = r)));
+    check(await photo.evaluate((img) => img.naturalWidth === 960 && img.alt.length > 5), `[${lang}] the picture shows, with a description`);
+    check((await photo.boundingBox()).y + (await photo.boundingBox()).height < 844, `[${lang}] and fits on the phone's screen`);
+    await said();
+    await page.getByTestId('exam-play').click();
+    const four = await said();
+    check(four.length === 4 && four.every((u) => u.lang.startsWith(lang)), `[${lang}] it plays four sentences`);
+    check(/^\(A\)$/.test((await page.getByTestId('exam-option').first().innerText()).trim()), `[${lang}] which are only heard`);
+    await page.getByTestId('exam-words').click();
+    check((await page.locator('[data-testid=exam-script] p').count()) === 4, `[${lang}] until the words are asked for`);
+    await shot(`exam-${lang}-photo`);
+    await answerSet();
+    check(!(await vis(page.getByTestId('exam-script'))) && (await page.getByTestId('exam-option').first().innerText()).length > 4, `[${lang}] and once it is answered the buttons show them`);
 
     // A short spoken question: letters until it is answered
     await go('#/exam/2?mode=practice');
@@ -126,13 +144,13 @@ try {
     await onward();
     await page.getByTestId('exam-back').click();
     check(await page.getByTestId('exam-play').isDisabled(), `[${lang}] and going back does not play it again`);
-    for (let i = 0; i < 12 && !(await vis(page.getByTestId('exam-results'))); i++) {
+    for (let i = 0; i < 15 && !(await vis(page.getByTestId('exam-results'))); i++) {
       await answerSet(i !== 0);
       await onward();
     }
     await page.getByTestId('exam-score').waitFor();
-    check((await page.getByTestId('exam-miss').count()) === 1 && (await vis(page.locator('[data-testid=exam-miss] [data-testid=exam-script]'))), `[${lang}] the review shows what was said`);
-    check((await page.locator('.exam-parts li').count()) === 3, `[${lang}] and the three parts`);
+    check((await page.getByTestId('exam-miss').count()) === 1 && (await vis(page.locator('[data-testid=exam-miss] [data-testid=exam-photo]'))), `[${lang}] the review shows the picture again`);
+    check((await page.locator('.exam-parts li').count()) === 4, `[${lang}] and the four parts`);
     await shot(`exam-${lang}-results`);
 
     // The mixed test, then the slips in Redo

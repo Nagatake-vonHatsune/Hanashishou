@@ -139,7 +139,7 @@ export interface PrimerRecord {
  *  played, so a session takes sets the learner has not seen first. */
 export interface ExamRun {
   at: number;
-  kind: 2 | 3 | 4 | 5 | 6 | 7 | 'mini' | 'listen' | 'mixed'; // 'mixed': the mixed test (src/exam/mixed.ts), always timed
+  kind: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 'mini' | 'listen' | 'mixed' | 'mock'; // always timed: the mixed test (src/exam/mixed.ts) and the full mock (src/exam/mock.ts)
   target?: TargetLang; // the learnt language; absent: English (runs saved before 23 Dec 2026)
   size?: number; // mixed test: 20 or 40 questions
   /** Mixed test: right and total for each concept asked (src/concepts). */
@@ -148,7 +148,7 @@ export interface ExamRun {
   right: number;
   total: number;
   seconds: number;
-  byPart: Partial<Record<2 | 3 | 4 | 5 | 6 | 7, { right: number; total: number }>>;
+  byPart: Partial<Record<1 | 2 | 3 | 4 | 5 | 6 | 7, { right: number; total: number }>>;
 }
 export interface ExamProgress {
   runs: ExamRun[];

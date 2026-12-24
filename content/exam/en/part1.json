@@ -1,0 +1,580 @@
+{
+  "sets": [
+    {
+      "id": "p1-001",
+      "part": 1,
+      "band": 2,
+      "picture": "watering",
+      "questions": [
+        {
+          "id": "p1-001-q1",
+          "options": [
+            "She is watering a plant.",
+            "She is planting a tree outside.",
+            "She is washing the window.",
+            "She is wearing a watch."
+          ],
+          "answer": 0,
+          "skill": "photo-people",
+          "why": {
+            "en": "She is holding a watering can over the plant. \"Watering\" and \"wearing a watch\" sound alike, but no watch can be seen.",
+            "ja": "じょうろで植物に水をやっています。watering と wearing a watch は音が似ていますが、腕時計は見えません。",
+            "ms": "Dia memegang bekas penyiram di atas pokok. \"Watering\" dan \"wearing a watch\" (memakai jam) bunyinya hampir sama, tetapi tiada jam tangan kelihatan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-002",
+      "part": 1,
+      "band": 2,
+      "picture": "boxstairs",
+      "questions": [
+        {
+          "id": "p1-002-q1",
+          "options": [
+            "He is staring at the box office.",
+            "He is painting the handrail.",
+            "He is carrying a box up the stairs.",
+            "He is sitting on a cardboard box."
+          ],
+          "answer": 2,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is going up with a box in his arms. \"Stairs\" and \"staring\" sound alike, and he is not sitting or painting.",
+            "ja": "箱を抱えて階段を上がっています。stairs と staring は音が似ているだけで、座っても塗ってもいません。",
+            "ms": "Dia menaiki tangga sambil membawa kotak. \"Stairs\" (tangga) dan \"staring\" (merenung) bunyinya hampir sama, dan dia tidak duduk atau mengecat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-003",
+      "part": 1,
+      "band": 2,
+      "picture": "pouring",
+      "questions": [
+        {
+          "id": "p1-003-q1",
+          "options": [
+            "She is boring a hole in the wall.",
+            "She is pouring tea into a glass.",
+            "She is eating at the counter.",
+            "She is putting cups on the shelf."
+          ],
+          "answer": 1,
+          "skill": "photo-people",
+          "why": {
+            "en": "Tea is going from the pot into the glass. The cups are already on the shelf; she is not putting them there. \"Boring\" only sounds like \"pouring\".",
+            "ja": "ポットからグラスにお茶を注いでいます。棚のカップはすでに置いてあり、今置いているのではありません。boring は pouring と音が似ているだけです。",
+            "ms": "Teh mengalir dari teko ke dalam gelas. Cawan memang sudah ada di atas rak; dia tidak sedang meletakkannya. \"Boring\" (menebuk lubang) hanya bunyinya seperti \"pouring\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-004",
+      "part": 1,
+      "band": 3,
+      "picture": "bikerepair",
+      "questions": [
+        {
+          "id": "p1-004-q1",
+          "options": [
+            "He is riding through a park.",
+            "The bicycle is leaning against a tree.",
+            "He is walking with a bicycle.",
+            "He is working on a bicycle."
+          ],
+          "answer": 3,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is kneeling with a tool in his hand, so he is working on it. \"Working\" and \"walking\" are easy to mix up, and the bicycle is upside down, not against a tree.",
+            "ja": "ひざをついて工具を持ち、自転車を直しています。working と walking は聞き間違えやすい音です。自転車は逆さまで、木に立てかけてはありません。",
+            "ms": "Dia melutut sambil memegang alat, jadi dia sedang membaikinya. \"Working\" dan \"walking\" mudah tertukar bunyinya, dan basikal itu terbalik, bukan bersandar pada pokok."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-005",
+      "part": 1,
+      "band": 2,
+      "picture": "handshake",
+      "questions": [
+        {
+          "id": "p1-005-q1",
+          "options": [
+            "They are waving to each other.",
+            "They are taking a stand at a fair.",
+            "One of them is opening the door.",
+            "They are shaking hands."
+          ],
+          "answer": 3,
+          "skill": "photo-people",
+          "why": {
+            "en": "Their right hands are joined. \"Taking a stand\" only sounds like \"shaking hands\", and nobody is touching the door.",
+            "ja": "二人は握手しています。taking a stand は shaking hands と音が似ているだけです。ドアに触れている人もいません。",
+            "ms": "Tangan mereka bertaut. \"Taking a stand\" (menyewa gerai) hanya bunyinya seperti \"shaking hands\", dan tiada sesiapa menyentuh pintu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-006",
+      "part": 1,
+      "band": 3,
+      "picture": "lightbulb",
+      "questions": [
+        {
+          "id": "p1-006-q1",
+          "options": [
+            "She is hanging a picture on the wall.",
+            "She is changing a light bulb.",
+            "She is folding up the ladder.",
+            "She is chatting with a neighbour."
+          ],
+          "answer": 1,
+          "skill": "photo-people",
+          "why": {
+            "en": "She is on the ladder with a bulb under the lamp. The picture is already on the wall, and she cannot fold a ladder she is standing on.",
+            "ja": "はしごに乗って照明の電球を替えています。絵はすでに壁に掛かっています。自分が乗っているはしごはたためません。",
+            "ms": "Dia berdiri di atas tangga sambil memegang mentol di bawah lampu. Gambar memang sudah tergantung, dan tangga yang dipijak tidak boleh dilipat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-007",
+      "part": 1,
+      "band": 3,
+      "picture": "busqueue",
+      "questions": [
+        {
+          "id": "p1-007-q1",
+          "options": [
+            "Some people are standing in line.",
+            "A line is being painted on the road.",
+            "Some people are getting off a bus.",
+            "They are all sitting on the bench."
+          ],
+          "answer": 0,
+          "skill": "photo-people",
+          "why": {
+            "en": "Four people are waiting one behind another. No bus has come, the bench is empty, and the only \"line\" is the queue.",
+            "ja": "四人が並んで待っています。バスはまだ来ておらず、ベンチには誰も座っていません。ここでの line は人の列です。",
+            "ms": "Empat orang menunggu seorang di belakang seorang. Bas belum tiba, bangku kosong, dan \"line\" di sini ialah barisan orang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-008",
+      "part": 1,
+      "band": 2,
+      "picture": "sweeping",
+      "questions": [
+        {
+          "id": "p1-008-q1",
+          "options": [
+            "He is locking the front door.",
+            "He is sleeping under a tree.",
+            "He is sweeping up some leaves.",
+            "The leaves are being put into a bag."
+          ],
+          "answer": 2,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is using a broom on the leaves. \"Sweeping\" and \"sleeping\" differ by one sound, and there is no bag.",
+            "ja": "ほうきで落ち葉を掃いています。sweeping と sleeping は一音違いです。袋は見えません。",
+            "ms": "Dia menyapu daun dengan penyapu. \"Sweeping\" dan \"sleeping\" (tidur) berbeza satu bunyi sahaja, dan tiada beg kelihatan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-009",
+      "part": 1,
+      "band": 2,
+      "picture": "cooking",
+      "questions": [
+        {
+          "id": "p1-009-q1",
+          "options": [
+            "He is taking food out of the fridge.",
+            "He is looking for a frame.",
+            "He is cooking over a flame.",
+            "The pans are being washed."
+          ],
+          "answer": 2,
+          "skill": "photo-people",
+          "why": {
+            "en": "There is fire under the wok and he is stirring the food. \"Looking for a frame\" copies the sounds of \"cooking over a flame\".",
+            "ja": "中華鍋の下に火があり、料理をしています。looking for a frame は cooking over a flame と音をまねた選択肢です。",
+            "ms": "Ada api di bawah kuali dan dia mengacau makanan. \"Looking for a frame\" meniru bunyi \"cooking over a flame\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-010",
+      "part": 1,
+      "band": 3,
+      "picture": "topshelf",
+      "questions": [
+        {
+          "id": "p1-010-q1",
+          "options": [
+            "She is reaching for a book on the top shelf.",
+            "She is teaching from a textbook.",
+            "She is reading a book in an armchair.",
+            "Some books are piled on the floor."
+          ],
+          "answer": 0,
+          "skill": "photo-people",
+          "why": {
+            "en": "Her arm is stretched up to a book. \"Reaching\", \"reading\" and \"teaching\" sound alike, so check what she is doing.",
+            "ja": "腕を伸ばして本を取ろうとしています。reaching, reading, teaching は音が似ているので、動作をよく見ましょう。",
+            "ms": "Tangannya dihulurkan ke atas untuk mengambil buku. \"Reaching\", \"reading\" dan \"teaching\" bunyinya hampir sama, jadi lihat perbuatannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-011",
+      "part": 1,
+      "band": 3,
+      "picture": "presenting",
+      "questions": [
+        {
+          "id": "p1-011-q1",
+          "options": [
+            "Everyone is standing around the table.",
+            "The audience is leaving the room.",
+            "A woman is painting a cart.",
+            "A woman is pointing at a chart."
+          ],
+          "answer": 3,
+          "skill": "photo-people",
+          "why": {
+            "en": "Her arm points to the bar chart. \"Painting a cart\" copies the sounds, and the three listeners are sitting down.",
+            "ja": "女性は棒グラフを指しています。painting a cart は音をまねた選択肢で、聞いている三人は座っています。",
+            "ms": "Tangannya menunjuk ke arah carta bar. \"Painting a cart\" (mengecat kereta sorong) meniru bunyinya, dan tiga pendengar itu sedang duduk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-012",
+      "part": 1,
+      "band": 3,
+      "picture": "mechanic",
+      "questions": [
+        {
+          "id": "p1-012-q1",
+          "options": [
+            "He is getting into the driver's seat.",
+            "He is checking under the hood of a car.",
+            "He is choosing some wood for a cart.",
+            "The tools are lying on the floor."
+          ],
+          "answer": 1,
+          "skill": "photo-people",
+          "why": {
+            "en": "The hood is open and he is leaning over the engine. The tools hang on the wall, and \"wood for a cart\" only copies the sounds.",
+            "ja": "ボンネットが開いていて、エンジンをのぞき込んでいます。工具は壁に掛かっています。wood for a cart は音をまねた選択肢です。",
+            "ms": "Bonet terbuka dan dia membongkok melihat enjin. Alat tergantung di dinding, dan \"wood for a cart\" (kayu untuk kereta sorong) hanya meniru bunyi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-013",
+      "part": 1,
+      "band": 2,
+      "picture": "readingmap",
+      "questions": [
+        {
+          "id": "p1-013-q1",
+          "options": [
+            "They are taking a nap.",
+            "They are holding a map.",
+            "They are entering a building.",
+            "They are crossing the street."
+          ],
+          "answer": 1,
+          "skill": "photo-people",
+          "why": {
+            "en": "Both of them have the map in their hands. \"Map\" and \"nap\" differ by one sound, and they are standing still.",
+            "ja": "二人で地図を持っています。map と nap は一音違いです。二人は立ち止まっています。",
+            "ms": "Kedua-duanya memegang peta. \"Map\" dan \"nap\" (tidur sekejap) berbeza satu bunyi, dan mereka berdiri di tempat yang sama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-014",
+      "part": 1,
+      "band": 2,
+      "picture": "laptop",
+      "questions": [
+        {
+          "id": "p1-014-q1",
+          "options": [
+            "He is closing the window.",
+            "He is putting a cup on his lap.",
+            "He is drinking from a mug.",
+            "He is using a laptop at a desk."
+          ],
+          "answer": 3,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is typing with headphones on. The mug is on the desk, not in his hand, and \"laptop\" is not \"lap\".",
+            "ja": "ヘッドホンをつけてノートパソコンを使っています。マグカップは机の上で、手には持っていません。laptop と lap は別の言葉です。",
+            "ms": "Dia menaip sambil memakai fon kepala. Cawan ada di atas meja, bukan di tangannya, dan \"laptop\" bukan \"lap\" (riba)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-015",
+      "part": 1,
+      "band": 3,
+      "picture": "stackedchairs",
+      "questions": [
+        {
+          "id": "p1-015-q1",
+          "options": [
+            "Some chairs are arranged around the table.",
+            "Some cherries are in a sack.",
+            "Some chairs have been stacked up.",
+            "A table is being set for lunch."
+          ],
+          "answer": 2,
+          "skill": "photo-things",
+          "why": {
+            "en": "The chairs are on top of one another. Nobody is in the picture, so nothing \"is being\" done. \"Cherries\" and \"sack\" only sound like \"chairs\" and \"stack\".",
+            "ja": "いすが重ねて置いてあります。人がいないので、is being（〜されているところ）は合いません。cherries と sack は音が似ているだけです。",
+            "ms": "Kerusi diletakkan bertindih. Tiada orang dalam gambar, jadi tiada apa yang sedang dilakukan (\"is being\"). \"Cherries\" dan \"sack\" hanya bunyinya seperti \"chairs\" dan \"stack\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-016",
+      "part": 1,
+      "band": 2,
+      "picture": "bikerow",
+      "questions": [
+        {
+          "id": "p1-016-q1",
+          "options": [
+            "Some bicycles are parked in a row.",
+            "The fence is being painted white.",
+            "Some bicycles are being ridden in a park.",
+            "Some people are rowing on a lake."
+          ],
+          "answer": 0,
+          "skill": "photo-things",
+          "why": {
+            "en": "Four bicycles stand side by side with no riders. \"Park\" and \"row\" come back with other meanings, and nobody is painting.",
+            "ja": "自転車が四台、一列に止めてあります。乗っている人はいません。park と row は別の意味で使われていて、フェンスを塗っている人もいません。",
+            "ms": "Empat buah basikal tersusun sebaris tanpa penunggang. \"Park\" dan \"row\" digunakan semula dengan maksud lain, dan tiada orang mengecat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-017",
+      "part": 1,
+      "band": 3,
+      "picture": "boats",
+      "questions": [
+        {
+          "id": "p1-017-q1",
+          "options": [
+            "Some boats are tied up at a pier.",
+            "Some boats are racing across the bay.",
+            "Some coats are hanging by the door.",
+            "Passengers are boarding a ferry."
+          ],
+          "answer": 0,
+          "skill": "photo-things",
+          "why": {
+            "en": "Ropes join the boats to the pier, so they are not moving. \"Coats\" only sounds like \"boats\", and no passengers can be seen.",
+            "ja": "船はロープで桟橋につながれていて、動いていません。coats は boats と音が似ているだけで、乗客もいません。",
+            "ms": "Bot diikat pada jeti dengan tali, jadi bot itu tidak bergerak. \"Coats\" hanya bunyinya seperti \"boats\", dan tiada penumpang kelihatan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-018",
+      "part": 1,
+      "band": 3,
+      "picture": "meetingroom",
+      "questions": [
+        {
+          "id": "p1-018-q1",
+          "options": [
+            "Some tablets are lying on the chairs.",
+            "A laptop has been left on the table.",
+            "The chairs are stacked by the window.",
+            "A meeting is being held in the room."
+          ],
+          "answer": 1,
+          "skill": "photo-things",
+          "why": {
+            "en": "There is one open laptop and nobody around, so no meeting is being held. The chairs stand around the table.",
+            "ja": "開いたノートパソコンが一台あるだけで人はいないので、会議中ではありません。いすはテーブルの周りにあります。",
+            "ms": "Hanya ada sebuah komputer riba yang terbuka dan tiada orang, jadi mesyuarat tidak sedang berlangsung. Kerusi mengelilingi meja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-019",
+      "part": 1,
+      "band": 2,
+      "picture": "fruitstall",
+      "questions": [
+        {
+          "id": "p1-019-q1",
+          "options": [
+            "A basketball is on the counter.",
+            "Customers are filling their baskets.",
+            "A vendor is weighing some fruit.",
+            "Fruit is displayed in baskets."
+          ],
+          "answer": 3,
+          "skill": "photo-things",
+          "why": {
+            "en": "Three baskets of fruit are on show, but no seller or customer is there. The scale is empty, and \"basketball\" only sounds like \"basket\".",
+            "ja": "果物がかごに並べてあります。店員も客もおらず、はかりは空です。basketball は basket と音が似ているだけです。",
+            "ms": "Tiga bakul buah dipamerkan, tetapi tiada penjual atau pelanggan. Penimbang kosong, dan \"basketball\" hanya bunyinya seperti \"basket\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-020",
+      "part": 1,
+      "band": 3,
+      "picture": "shoerack",
+      "questions": [
+        {
+          "id": "p1-020-q1",
+          "options": [
+            "A man is polishing his boots.",
+            "Some shoes are scattered on the floor.",
+            "An umbrella is leaning against a shoe rack.",
+            "The door has been left wide open."
+          ],
+          "answer": 2,
+          "skill": "photo-things",
+          "why": {
+            "en": "The closed umbrella rests against the side of the rack. The shoes are all on the shelves, and the door is shut.",
+            "ja": "閉じた傘が靴の棚に立てかけてあります。靴はすべて棚の上で、ドアは閉まっています。",
+            "ms": "Payung yang tertutup bersandar pada tepi rak. Semua kasut ada di atas rak, dan pintu tertutup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-021",
+      "part": 1,
+      "band": 3,
+      "picture": "van",
+      "questions": [
+        {
+          "id": "p1-021-q1",
+          "options": [
+            "The road is blocked by a fallen tree.",
+            "The back doors of the van are shut.",
+            "The van is loaded with boxes.",
+            "The van is being unloaded by two workers."
+          ],
+          "answer": 2,
+          "skill": "photo-things",
+          "why": {
+            "en": "The open van is full of boxes and no workers can be seen, so nobody is unloading. \"Road\" and \"blocked\" only echo \"loaded\" and \"box\".",
+            "ja": "開いたバンに箱が積まれています。作業員は見えないので、降ろしているところではありません。road と blocked は loaded と box の音に似せたものです。",
+            "ms": "Van yang terbuka itu penuh dengan kotak dan tiada pekerja kelihatan, jadi tiada orang memunggah. \"Road\" dan \"blocked\" hanya meniru bunyi \"loaded\" dan \"box\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-022",
+      "part": 1,
+      "band": 2,
+      "picture": "desk",
+      "questions": [
+        {
+          "id": "p1-022-q1",
+          "options": [
+            "The drawer has been pulled open.",
+            "A stamp is being put on a letter.",
+            "A picture is lying on the desk.",
+            "A lamp has been turned on."
+          ],
+          "answer": 3,
+          "skill": "photo-things",
+          "why": {
+            "en": "Light is coming from the lamp. \"Stamp\" only sounds like \"lamp\", the drawer is shut, and the picture is on the wall.",
+            "ja": "ランプがついています。stamp は lamp と音が似ているだけで、引き出しは閉まり、絵は壁に掛かっています。",
+            "ms": "Cahaya keluar dari lampu. \"Stamp\" hanya bunyinya seperti \"lamp\", laci tertutup, dan gambar ada di dinding."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-023",
+      "part": 1,
+      "band": 2,
+      "picture": "laundry",
+      "questions": [
+        {
+          "id": "p1-023-q1",
+          "options": [
+            "Some people are waiting in a line.",
+            "Some clothes are hanging on a line.",
+            "Some clothes are being folded.",
+            "The balcony door is being closed."
+          ],
+          "answer": 1,
+          "skill": "photo-things",
+          "why": {
+            "en": "The clothes are pegged to a line to dry. Nobody is folding them or waiting; here \"line\" is a rope.",
+            "ja": "服が物干しロープに掛かっています。たたんでいる人も並んでいる人もいません。この line は「ロープ」です。",
+            "ms": "Pakaian disepit pada tali untuk dikeringkan. Tiada orang melipatnya atau beratur; \"line\" di sini ialah tali."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1-024",
+      "part": 1,
+      "band": 3,
+      "picture": "bridge",
+      "questions": [
+        {
+          "id": "p1-024-q1",
+          "options": [
+            "A bridge crosses the river.",
+            "A fridge is being delivered.",
+            "A ship is passing under the bridge.",
+            "People are fishing from the bridge."
+          ],
+          "answer": 0,
+          "skill": "photo-things",
+          "why": {
+            "en": "The bridge goes from one bank to the other. No ship or people can be seen, and \"fridge\" only sounds like \"bridge\".",
+            "ja": "川に橋がかかっています。船も人も見えません。fridge は bridge と音が似ているだけです。",
+            "ms": "Jambatan itu menghubungkan kedua-dua tebing. Tiada kapal atau orang kelihatan, dan \"fridge\" (peti sejuk) hanya bunyinya seperti \"bridge\"."
+          }
+        }
+      ]
+    }
+  ]
+}

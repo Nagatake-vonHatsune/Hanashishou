@@ -1,6 +1,6 @@
 # Exam practice (試験対策): authoring guide
 
-Exam practice gives learners of English, Malay and Japanese reading and listening practice in exam formats. English follows the layout of the TOEIC Listening & Reading test (Parts 2 to 7); Malay and Japanese use the same six formats as general practice, with no exam named. It is reached from Home (the "Exam practice" tile) and from `#/exam`.
+Exam practice gives learners of English, Malay and Japanese reading and listening practice in exam formats. English follows the layout of the TOEIC Listening & Reading test (Parts 1 to 7); Malay and Japanese use the same seven formats as general practice, with no exam named. It is reached from Home (the "Exam practice" tile) and from `#/exam`.
 
 ## Ground rules
 
@@ -12,7 +12,8 @@ Exam practice gives learners of English, Malay and Japanese reading and listenin
 
 ## Files
 
-- `content/exam/<language>/part2.json` to `part7.json`: each `{ "sets": [...] }`. The build (`scripts/exam-content.ts`, called by `npm run content`) checks them and writes `public/content/exam/<language>/bank.json`. Malay and Japanese set ids start with `ms-` and `ja-`.
+- `content/exam/<language>/part1.json` to `part7.json`: each `{ "sets": [...] }`. The build (`scripts/exam-content.ts`, called by `npm run content`) checks them and writes `public/content/exam/<language>/bank.json`. Malay and Japanese set ids start with `ms-` and `ja-`.
+- `content/exam/pictures.json`: the Part 1 pictures with their alt text; see "Pictures" below.
 - `content/exam/ja/furigana.json`: the readings shown over the Japanese. Generated: after changing a Japanese text run `npx tsx scripts/exam-furigana.ts` (`--list` prints every word with its reading, to check by eye). It takes readings from the app's other Japanese texts, then from `scripts/exam-readings.json`, and stops at a kanji it cannot read. A unit test fails when a kanji has no reading.
 - Types: `src/exam/types.ts`. Logic (picking, timing, scoring): `src/exam/logic.ts`. Records: `src/exam/record.ts`. Screen: `src/screens/Exam.tsx`.
 
@@ -27,7 +28,7 @@ Exam practice gives learners of English, Malay and Japanese reading and listenin
 
 - `band` 2 to 4 (about B1 to C1), as elsewhere in the app.
 - `docs[].kind`: email, notice, ad, article, chat, schedule, form, letter, memo, review, invoice, web. Paragraphs are split by a blank line.
-- `skill`: see `EXAM_SKILLS` in `src/exam/types.ts`. Shared: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference. Malay: affix, passive, classifier. Japanese: particle, verb-form, pattern, keigo. Listening: respond, listen-main, listen-detail, listen-inference, listen-next. The skill is the question's concept (`exam:<skill>`, or `exam:<language>:<skill>` for Malay and Japanese, src/concepts): a wrong answer goes to Redo my mistakes, which asks another question of the same skill, so keep at least 6 questions per skill in each language (`tests/unit/variety.test.ts`, `docs/variety.md`). An optional `concept` on a question overrides it.
+- `skill`: see `EXAM_SKILLS` in `src/exam/types.ts`. Shared: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference. Malay: affix, passive, classifier. Japanese: particle, verb-form, pattern, keigo. Listening: photo-people, photo-things, respond, listen-main, listen-detail, listen-inference, listen-next. The skill is the question's concept (`exam:<skill>`, or `exam:<language>:<skill>` for Malay and Japanese, src/concepts): a wrong answer goes to Redo my mistakes, which asks another question of the same skill, so keep at least 6 questions per skill in each language (`tests/unit/variety.test.ts`, `docs/variety.md`). An optional `concept` on a question overrides it.
 - `why`: the English bank has English, Japanese and Malay; the Malay bank has English and Japanese; the Japanese bank has English and Malay (`WHY_LANGS`; a unit test checks them; Japanese and Malay are drafts for native review).
 - Listening sets have `script` (lines with `text`, and `who` in a conversation) and, for Parts 3 and 4, `scene`: who is talking and where, in the support languages. Write for the ear: short sentences, one idea a line, names that are easy to tell apart. No recordings; the device's voice reads it.
 - In a Malay reason, keep quoted English in English, with its meaning in brackets where it is long. Explain the rule or point to the line in the text, in a sentence or two.
@@ -37,14 +38,25 @@ Exam practice gives learners of English, Malay and Japanese reading and listenin
 - **Part 5:** one question, no docs, a prompt with exactly one `___`.
 - **Part 6:** one doc with blanks `{{1}}` to `{{4}}` in order, four questions with no prompt, and at least one `insert` question (a whole sentence that fits the gap).
 - **Part 7:** one to three docs, two to five questions, each with a prompt. A set with two or more docs needs at least one `cross-reference` question that can only be answered from both texts.
+- **Part 1:** a `picture` (its name in `content/exam/pictures.json`), one question with no prompt and no script, four options (spoken, not shown until answered). Each picture has one question per language.
 - **Part 2:** one spoken line, one question with no prompt, three options (spoken, not shown until answered).
 - **Part 3:** a conversation of four lines or more with two or more named speakers; **Part 4:** a talk by one person. Both: a scene line and three questions.
 - Four different options (three in Part 2); unique set and question ids.
 - **Spread:** in each part, each answer letter is right in 15 to 35 percent of questions, and the right option is the single longest option in at most 40 percent. In Part 2 each letter is right in 22 to 45 percent. Shuffle options or lengthen wrong ones to stay inside.
 
+## Pictures
+
+The pictures of Part 1 are drawn in code (`scripts/exam-pictures/`: `kit.py` has the figures and props, `scenes.py` one function per picture), so they are original, cost nothing and stay small (about 12 KB each; the build stops at 60). Draw them with `python3 scripts/exam-pictures/scenes.py [name ...]` (needs Pillow); it writes `public/visuals/photos/<name>.webp`, 960 by 720. Canva, used for the scene pictures, had no free credits left for these (24 Dec 2026).
+
+- Look at every picture before you write its sentences, and again after a change. Exactly one sentence may fit in each language.
+- No words, letters or logos in a picture, and no real person or known character.
+- The three languages share the pictures, and each has its own sentences and its own traps: sound-alikes in English («map» / «nap»), affixes and «sedang» against a finished state in Malay, ている / てある / ところ in Japanese. Do not translate word for word.
+- `alt` (English, Malay, Japanese) says where it is and roughly what is there. It never says what the person is doing or what state things are in, because that is the answer.
+- Skills: `photo-people` (what people are doing) and `photo-things` (where things are and what state they are in).
+
 ## Sessions
 
-Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets; Part 2: 10 questions; Parts 3 and 4: 3 sets), a mini test of the three reading parts or a short listening test. Sets the learner has not seen come first, then the ones seen longest ago. Each session shuffles every question's options, so a set met again is not answered from where the right option sat last time; the spread rules below still keep the bank itself balanced. Practice mode shows the answer and the why after each question; timed mode allows 45 seconds a question (the reading section's pace; 25 for Part 2), plays each recording once, lets the learner move back and forward, and finishes by itself when time runs out.
+Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets; Part 1: 6 pictures; Part 2: 10 questions; Parts 3 and 4: 3 sets), a mini test of the three reading parts or a short listening test. Sets the learner has not seen come first, then the ones seen longest ago. Each session shuffles every question's options, so a set met again is not answered from where the right option sat last time; the spread rules below still keep the bank itself balanced. Practice mode shows the answer and the why after each question; timed mode allows 45 seconds a question (the reading section's pace; 30 for Part 1, 25 for Part 2), plays each recording once, lets the learner move back and forward, and finishes by itself when time runs out.
 
 ## Mixed test
 
@@ -52,18 +64,18 @@ A timed set across concepts for pre-test revision: 20 questions in 12 minutes or
 
 So that every concept stays usable here, keep each exam skill at 6 or more questions (the variety check) and give a new skill an `exam.skill.<skill>` name in English, Japanese and Malay (`tests/unit/mixed.test.ts` checks it). A new grammar topic needs its topic name in all three languages.
 
-## Size of the bank (23 Dec 2026)
+## Size of the bank (24 Dec 2026)
 
-1,039 questions in all, the same number in each part for the three languages (Japanese has one more in Part 7).
+1,111 questions in all, the same number in each part for the three languages (Japanese has one more in Part 7).
 
-| Questions | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 | Part 7 | All |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| English | 44 | 48 | 48 | 80 | 52 | 74 | 346 |
-| Malay | 44 | 48 | 48 | 80 | 52 | 74 | 346 |
-| Japanese | 44 | 48 | 48 | 80 | 52 | 75 | 347 |
+| Questions | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 | Part 7 | All |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| English | 24 | 44 | 48 | 48 | 80 | 52 | 74 | 370 |
+| Malay | 24 | 44 | 48 | 48 | 80 | 52 | 74 | 370 |
+| Japanese | 24 | 44 | 48 | 48 | 80 | 52 | 75 | 371 |
 
 Set ids never change or move: new sets go at the end of each file with the next number, because saved runs and Redo my mistakes point to them.
 
 ## Next steps
 
-More items per part, Part 1 (a picture and four spoken sentences) once there are pictures for it, and Malay (SKBMW) and Japanese (JLPT, BJT) layouts after their formats are checked against official pages.
+More items per part, and Malay (SKBMW) and Japanese (JLPT, BJT) layouts after their formats are checked against official pages.

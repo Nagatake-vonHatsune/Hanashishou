@@ -6,7 +6,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { EXAM_PARTS, EXAM_SKILLS, isListening, optionCount, type ExamBank, type ExamPart, type ExamSet } from '../src/exam/types';
+import { EXAM_PARTS, EXAM_SKILLS, isListening, optionCount, type ExamBank, type ExamPart, type ExamPicture, type ExamSet } from '../src/exam/types';
 import type { Text3 } from '../src/focus/types';
 import { splitRuby, type RubySpans } from '../src/i18n/ruby';
 
@@ -30,6 +30,27 @@ export const LETTER_SHARE_3: [number, number] = [0.22, 0.45];
 /** The right option may be the single longest in at most this share of a part's questions. */
 export const MAX_LONGEST_SHARE = 0.4;
 
+const PICTURE_LANGS = ['en', 'ms', 'ja'];
+/** A picture is drawn flat, so it stays small: the app keeps every one offline. */
+export const MAX_PICTURE_KB = 60;
+
+/** The Part 1 pictures (content/exam/pictures.json): alt text in each interface language and a small file for each. */
+function readPictures(ctx: Ctx): Record<string, ExamPicture> {
+  const label = 'exam/pictures.json';
+  const file = path.join(ctx.src, 'exam', 'pictures.json');
+  if (!fs.existsSync(file)) return {};
+  const all = (JSON.parse(fs.readFileSync(file, 'utf8')) as { pictures: Record<string, { alt: Record<string, string> }> }).pictures;
+  const out: Record<string, ExamPicture> = {};
+  for (const [name, p] of Object.entries(all)) {
+    for (const l of PICTURE_LANGS) if (!p.alt?.[l]?.trim()) ctx.err(`${label} ${name}`, `has no alt text in "${l}"`);
+    const f = path.join(ctx.src, '..', 'public', 'visuals', 'photos', `${name}.webp`);
+    if (!fs.existsSync(f)) ctx.err(`${label} ${name}`, `public/visuals/photos/${name}.webp is missing`);
+    else if (fs.statSync(f).size > MAX_PICTURE_KB * 1024) ctx.err(`${label} ${name}`, `the picture is over ${MAX_PICTURE_KB} KB`);
+    out[name] = { file: name, alt: p.alt };
+  }
+  return out;
+}
+
 /** Drops the reviewers' back-translations and takes the inline readings out of every text into `ruby`. */
 function strip(v: unknown, ruby: Record<string, RubySpans>): unknown {
   if (typeof v === 'string') {
@@ -45,15 +66,16 @@ function strip(v: unknown, ruby: Record<string, RubySpans>): unknown {
 
 export function buildExam(ctx: Ctx, langs: readonly string[] = EXAM_LANGS): { sets: number; questions: number } {
   const total = { sets: 0, questions: 0 };
+  const pictures = readPictures(ctx);
   for (const lang of langs) {
-    const r = buildLang(ctx, lang);
+    const r = buildLang(ctx, lang, pictures);
     total.sets += r.sets;
     total.questions += r.questions;
   }
   return total;
 }
 
-function buildLang(ctx: Ctx, lang: string): { sets: number; questions: number } {
+function buildLang(ctx: Ctx, lang: string, pictures: Record<string, ExamPicture>): { sets: number; questions: number } {
   const dir = path.join(ctx.src, 'exam', lang);
   const outDir = path.join(ctx.out, 'exam', lang);
   fs.mkdirSync(outDir, { recursive: true });
@@ -61,6 +83,7 @@ function buildLang(ctx: Ctx, lang: string): { sets: number; questions: number } 
   const { err, warn } = ctx;
   const setIds = new Set<string>();
   const qIds = new Set<string>();
+  const shownPictures = new Set<string>();
   const missing: Record<string, number> = {};
   const text = (where: string, t: Text3 | undefined, what: string) => {
     if (!t?.en?.trim()) err(where, `needs an English ${what}`);
@@ -99,12 +122,20 @@ function buildLang(ctx: Ctx, lang: string): { sets: number; questions: number } 
       if (!isListening(part) && script.length) err(w, 'only the listening parts have a script');
       if (isListening(part)) {
         if (docs.length) err(w, 'a listening set has no text to read');
+        if (part === 1) {
+          const name = set.picture as unknown as string; // the content file has the picture's name; the bank gets the picture
+          if (script.length || set.questions.length !== 1) err(w, 'a Part 1 set is one picture and one question, with no script');
+          if (!pictures[name]) err(w, `no picture "${name}" in content/exam/pictures.json`);
+          if (shownPictures.has(name)) err(w, `the picture "${name}" already has a question`);
+          shownPictures.add(name);
+          set.picture = pictures[name];
+        } else if (set.picture) err(w, 'only Part 1 has a picture');
         if (script.some((l) => !l.text?.trim())) err(w, 'a line of the script is empty');
         const speakers = new Set(script.map((l) => l.who ?? ''));
         if (part === 2 && (script.length !== 1 || set.questions.length !== 1)) err(w, 'a Part 2 set is one spoken line and one question');
         if (part === 3 && (speakers.size < 2 || script.some((l) => !l.who?.trim()) || script.length < 4)) err(w, 'a Part 3 set is a conversation: four lines or more, two named speakers or more');
         if (part === 4 && speakers.size !== 1) err(w, 'a Part 4 set is a talk by one person');
-        if (part !== 2) {
+        if (part > 2) {
           if (set.questions.length !== 3) err(w, 'a conversation or a talk has three questions');
           text(w, set.scene, 'scene line');
         }
@@ -133,6 +164,7 @@ function buildLang(ctx: Ctx, lang: string): { sets: number; questions: number } 
         if (!(EXAM_SKILLS as readonly string[]).includes(q.skill)) err(qw, `unknown skill "${q.skill}"`);
         if (part === 5 && (q.prompt?.match(/___/g) ?? []).length !== 1) err(qw, 'prompt needs exactly one ___');
         if (part === 6 && q.prompt) err(qw, 'Part 6 questions have no prompt (the blank is the question)');
+        if (part === 1 && q.prompt) err(qw, 'Part 1 questions have no prompt (the picture is the question)');
         if (part === 2 && q.prompt) err(qw, 'Part 2 questions have no prompt (the spoken line is the question)');
         if ((part === 3 || part === 4 || part === 7) && !q.prompt?.trim()) err(qw, 'needs a question');
         text(qw, q.why, 'explanation');

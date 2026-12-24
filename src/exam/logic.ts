@@ -5,17 +5,18 @@ import type { ExamBank, ExamKind, ExamPart, ExamQuestion, ExamSet } from './type
 /** Seconds per question in timed mode: the reading section's 75 minutes for 100 questions. */
 export const SECONDS_PER_QUESTION = 45;
 /** A short question and its three answers take less; a conversation or talk takes as long as reading. */
-export const secondsFor = (part: ExamPart) => (part === 2 ? 25 : SECONDS_PER_QUESTION);
+export const secondsFor = (part: ExamPart) => (part === 1 ? 30 : part === 2 ? 25 : SECONDS_PER_QUESTION);
 /** How many sets one session takes from each part. */
 export const SESSION_SETS: Record<ExamKind, Partial<Record<ExamPart, number>>> = {
   5: { 5: 10 },
   6: { 6: 2 },
   7: { 7: 3 },
   mini: { 5: 10, 6: 2, 7: 3 },
+  1: { 1: 6 },
   2: { 2: 10 },
   3: { 3: 3 },
   4: { 4: 3 },
-  listen: { 2: 6, 3: 2, 4: 2 },
+  listen: { 1: 3, 2: 6, 3: 2, 4: 2 },
 };
 
 export type Rng = () => number;
