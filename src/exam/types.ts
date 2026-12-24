@@ -75,7 +75,8 @@ export interface ExamBank {
 
 export const EXAM_SKILLS = [
   'word-form', 'tense', 'agreement', 'preposition', 'conjunction', 'pronoun', 'vocabulary', 'comparison', // grammar and words
-  'affix', 'passive', 'classifier', // Malay
+  'quantity', 'negation', // how many or how much; no, not, without (English and Malay)
+  'affix', 'aspect', 'passive', 'classifier', // Malay (the last two in Japanese as well, passive in English too)
   'particle', 'verb-form', 'pattern', 'keigo', // Japanese
   'insert', // Part 6: choose the sentence that fits
   'main-idea', 'detail', 'inference', 'not-true', 'synonym', 'purpose', 'cross-reference', // reading

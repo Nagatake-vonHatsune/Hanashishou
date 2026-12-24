@@ -1260,6 +1260,8 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `exam.skill.pronoun` | Pronouns | 代名詞 |  | Kata ganti nama |
 | `exam.skill.vocabulary` | Vocabulary in context | 文脈に合う語彙 |  | Kosa kata dalam konteks |
 | `exam.skill.comparison` | Comparisons | 比較 |  | Perbandingan |
+| `exam.skill.quantity` | How many and how much | 量や数の言い方 |  | Kuantiti (semua, beberapa, setiap...) |
+| `exam.skill.negation` | No, not and without | 否定の言い方 |  | Ayat nafi (tidak, bukan, tanpa...) |
 | `exam.skill.insert` | The sentence that fits the text | 文章に合う一文 |  | Ayat yang sesuai dengan teks |
 | `exam.skill.main-idea` | The main idea of a text | 文章の主旨 |  | Idea utama teks |
 | `exam.skill.detail` | Finding details | 細かい情報を探す |  | Mencari butiran |
@@ -1304,6 +1306,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `exam.guide.building.general` | Building up: start with Sentences in practice mode. | これから：まずは練習モードで短文穴埋めから始めましょう。 |  | Sedang membina: mula dengan Ayat dalam mod latihan. |
 | `exam.notScore.general` | This is a practice result, not an official test score. | これは練習の結果で、公式の試験の点数ではありません。 |  | Ini keputusan latihan, bukan skor ujian rasmi. |
 | `exam.skill.affix` | Affixes (meN-, di-, ber-, -kan...) | 接辞（meN-, di-, ber-, -kan など） |  | Imbuhan (meN-, di-, ber-, -kan...) |
+| `exam.skill.aspect` | Done, not yet, still (sudah, belum, masih...) | もう・まだ・〜ている（sudah, belum, masih など） |  | Kata aspek (sudah, belum, masih...) |
 | `exam.skill.passive` | Passive sentences | 受け身の文 |  | Ayat pasif |
 | `exam.skill.classifier` | Counting words | 助数詞 |  | Penjodoh bilangan |
 | `exam.skill.particle` | Particles | 助詞 |  | Partikel |

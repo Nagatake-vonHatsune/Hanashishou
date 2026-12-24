@@ -1839,6 +1839,558 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p5-081",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ms-p5-081-q1",
+          "prompt": "Encik Rahman tidak dapat menjawab telefon sekarang kerana ___ memandu.",
+          "options": [
+            "bakal",
+            "belum",
+            "sedang",
+            "pernah"
+          ],
+          "answer": 2,
+          "skill": "aspect",
+          "why": {
+            "en": "«Sedang» shows an action going on now.",
+            "ja": "sedang は今していることを表します。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-082",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ms-p5-082-q1",
+          "prompt": "Saya ___ makan tengah hari. Jom kita makan bersama-sama!",
+          "options": [
+            "sedang",
+            "belum",
+            "pernah",
+            "sudah"
+          ],
+          "answer": 1,
+          "skill": "aspect",
+          "why": {
+            "en": "«Belum» is «not yet», so there is still time to eat together. «Sudah» is already.",
+            "ja": "belum は「まだ〜していない」です。sudah は「もう〜した」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-083",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ms-p5-083-q1",
+          "prompt": "Awak ___ makan durian? Kalau belum, cuba yang ini.",
+          "options": [
+            "masih",
+            "pernah",
+            "akan",
+            "sedang"
+          ],
+          "answer": 1,
+          "skill": "aspect",
+          "why": {
+            "en": "«Pernah» asks whether someone has ever done it.",
+            "ja": "pernah は「〜したことがある」と経験を聞きます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-084",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ms-p5-084-q1",
+          "prompt": "Kedai itu ___ dibuka minggu lepas, jadi ramai orang datang melihatnya.",
+          "options": [
+            "belum",
+            "baru",
+            "sedang",
+            "akan"
+          ],
+          "answer": 1,
+          "skill": "aspect",
+          "why": {
+            "en": "«Baru» is «only just»: it opened last week.",
+            "ja": "baru は「〜したばかり」です。先週開店したので合います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-085",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ms-p5-085-q1",
+          "prompt": "Walaupun sudah pukul sepuluh malam, Puan Siti ___ bekerja di pejabat.",
+          "options": [
+            "pernah",
+            "jarang",
+            "masih",
+            "belum"
+          ],
+          "answer": 2,
+          "skill": "aspect",
+          "why": {
+            "en": "«Masih» is «still»: it goes on, although it is late.",
+            "ja": "masih は「まだ〜している」です。遅い時間でも続いています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-086",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ms-p5-086-q1",
+          "prompt": "Apabila kami tiba di stesen, kereta api itu ___ bertolak, jadi kami terpaksa menunggu yang berikutnya.",
+          "options": [
+            "masih",
+            "jarang",
+            "sudah",
+            "belum"
+          ],
+          "answer": 2,
+          "skill": "aspect",
+          "why": {
+            "en": "«Sudah» shows that it had left before we came.",
+            "ja": "sudah は、着く前にもう出発していたことを示します。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-087",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ms-p5-087-q1",
+          "prompt": "Jambatan baharu itu ___ siap sepenuhnya menjelang akhir tahun depan.",
+          "options": [
+            "akan",
+            "pernah",
+            "sedang",
+            "telah"
+          ],
+          "answer": 0,
+          "skill": "aspect",
+          "why": {
+            "en": "The end of next year is still to come, so «akan». «Telah» is for what is done.",
+            "ja": "来年末はこれからなので akan です。telah は終わったことに使います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-088",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ms-p5-088-q1",
+          "prompt": "Laporan itu ___ sahaja dihantar apabila pengurus meminta beberapa perubahan.",
+          "options": [
+            "baru",
+            "masih",
+            "akan",
+            "belum"
+          ],
+          "answer": 0,
+          "skill": "aspect",
+          "why": {
+            "en": "«Baru sahaja» is «had only just», a moment before the next thing happened.",
+            "ja": "baru sahaja は「ちょうど〜したところ」で、直後に次のことが起きています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-089",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ms-p5-089-q1",
+          "prompt": "Ini ___ beg saya. Beg saya berwarna merah.",
+          "options": [
+            "jangan",
+            "belum",
+            "bukan",
+            "tidak"
+          ],
+          "answer": 2,
+          "skill": "negation",
+          "why": {
+            "en": "Before a noun, use «bukan».",
+            "ja": "名詞の否定には bukan を使います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-090",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ms-p5-090-q1",
+          "prompt": "Saya ___ tahu alamat pejabat baharu mereka.",
+          "options": [
+            "jangan",
+            "tiada",
+            "bukan",
+            "tidak"
+          ],
+          "answer": 3,
+          "skill": "negation",
+          "why": {
+            "en": "Before a verb, use «tidak».",
+            "ja": "動詞の否定には tidak を使います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-091",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ms-p5-091-q1",
+          "prompt": "___ letak kereta di sini. Ini tempat ambulans.",
+          "options": [
+            "Tidak",
+            "Belum",
+            "Bukan",
+            "Jangan"
+          ],
+          "answer": 3,
+          "skill": "negation",
+          "why": {
+            "en": "«Jangan» tells someone not to do it.",
+            "ja": "「〜しないで」と言うときは jangan です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-092",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ms-p5-092-q1",
+          "prompt": "___ sesiapa di pejabat selepas pukul tujuh malam.",
+          "options": [
+            "Tidak",
+            "Tiada",
+            "Jangan",
+            "Bukan"
+          ],
+          "answer": 1,
+          "skill": "negation",
+          "why": {
+            "en": "«Tiada sesiapa» is «there is nobody».",
+            "ja": "tiada sesiapa は「だれもいない」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-093",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ms-p5-093-q1",
+          "prompt": "Masalahnya ___ harga, tetapi mutu barang itu.",
+          "options": [
+            "tanpa",
+            "tidak",
+            "jangan",
+            "bukan"
+          ],
+          "answer": 3,
+          "skill": "negation",
+          "why": {
+            "en": "«Bukan A tetapi B» corrects an idea: not the price, but the quality.",
+            "ja": "bukan A tetapi B は「A ではなく B」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-094",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ms-p5-094-q1",
+          "prompt": "Dia keluar dari bilik mesyuarat ___ berkata apa-apa.",
+          "options": [
+            "tiada",
+            "jangan",
+            "tanpa",
+            "bukan"
+          ],
+          "answer": 2,
+          "skill": "negation",
+          "why": {
+            "en": "«Tanpa» and a verb say «without doing».",
+            "ja": "tanpa と動詞で「〜しないで」という意味になります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-095",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ms-p5-095-q1",
+          "prompt": "___ semua pelanggan berpuas hati dengan perubahan itu; ada beberapa yang mengadu.",
+          "options": [
+            "Tiada",
+            "Tidak",
+            "Tanpa",
+            "Jangan"
+          ],
+          "answer": 1,
+          "skill": "negation",
+          "why": {
+            "en": "«Tidak semua» is «not all»: some are happy and some are not.",
+            "ja": "tidak semua は「全員が〜というわけではない」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-096",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ms-p5-096-q1",
+          "prompt": "Peserta ___ merakam sesi ini tanpa kebenaran penganjur.",
+          "options": [
+            "dijemput",
+            "dilarang",
+            "digalakkan",
+            "diwajibkan"
+          ],
+          "answer": 1,
+          "skill": "negation",
+          "why": {
+            "en": "«Dilarang» is «must not», in notices and rules.",
+            "ja": "dilarang は規則や掲示で「〜してはいけない」という意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-097",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ms-p5-097-q1",
+          "prompt": "___ pelajar di kelas itu hadir, jadi tiada kerusi kosong.",
+          "options": [
+            "Sedikit",
+            "Separuh",
+            "Beberapa",
+            "Semua"
+          ],
+          "answer": 3,
+          "skill": "quantity",
+          "why": {
+            "en": "No seat is empty, so everyone came: «semua».",
+            "ja": "空席がないので「全員」の semua です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-098",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ms-p5-098-q1",
+          "prompt": "Saya hanya ada ___ wang, tidak cukup untuk tambang teksi.",
+          "options": [
+            "setiap",
+            "semua",
+            "sedikit",
+            "banyak"
+          ],
+          "answer": 2,
+          "skill": "quantity",
+          "why": {
+            "en": "«Hanya» and «tidak cukup» point to a small amount: «sedikit».",
+            "ja": "hanya と tidak cukup から「少し」の sedikit です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-099",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ms-p5-099-q1",
+          "prompt": "Kedai itu tidak pernah tutup; ia dibuka ___ hari.",
+          "options": [
+            "setiap",
+            "beberapa",
+            "segala",
+            "separuh"
+          ],
+          "answer": 0,
+          "skill": "quantity",
+          "why": {
+            "en": "«Setiap hari» is every day, with no day left out.",
+            "ja": "setiap hari は「毎日」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-100",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ms-p5-100-q1",
+          "prompt": "___ penduduk menyokong cadangan itu; hanya dua orang membantah.",
+          "options": [
+            "Kebanyakan",
+            "Beberapa",
+            "Segelintir",
+            "Sedikit"
+          ],
+          "answer": 0,
+          "skill": "quantity",
+          "why": {
+            "en": "Only two were against it, so «kebanyakan», most of them.",
+            "ja": "反対は二人だけなので「ほとんどの」の kebanyakan です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-101",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ms-p5-101-q1",
+          "prompt": "Majlis itu dihadiri oleh ___ guru dari seluruh Johor.",
+          "options": [
+            "para",
+            "sesuatu",
+            "sebuah",
+            "seorang"
+          ],
+          "answer": 0,
+          "skill": "quantity",
+          "why": {
+            "en": "«Para» makes a group of people. «Seorang» is one person.",
+            "ja": "para は人の集まりを表します。seorang は一人です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-102",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ms-p5-102-q1",
+          "prompt": "Sudah ___ kali saya mengingatkannya, tetapi dia tetap lupa.",
+          "options": [
+            "segala",
+            "setiap",
+            "semua",
+            "beberapa"
+          ],
+          "answer": 3,
+          "skill": "quantity",
+          "why": {
+            "en": "«Beberapa kali» is several times.",
+            "ja": "beberapa kali は「何回か」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-103",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ms-p5-103-q1",
+          "prompt": "___ daripada dua orang calon itu akan dipilih sebagai setiausaha.",
+          "options": [
+            "Salah seorang",
+            "Kedua-dua",
+            "Masing-masing",
+            "Setiap orang"
+          ],
+          "answer": 0,
+          "skill": "quantity",
+          "why": {
+            "en": "One post and two people: «salah seorang», one of them.",
+            "ja": "役職は一つなので「二人のうちの一人」の salah seorang です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p5-104",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ms-p5-104-q1",
+          "prompt": "Laporan itu menunjukkan bahawa hampir ___ pekerja, iaitu 48 peratus, pulang lewat setiap hari.",
+          "options": [
+            "sepertiga",
+            "sesetengah",
+            "semua",
+            "separuh"
+          ],
+          "answer": 3,
+          "skill": "quantity",
+          "why": {
+            "en": "48 per cent is almost a half: «hampir separuh».",
+            "ja": "48% は「ほぼ半分」なので hampir separuh です。"
+          }
+        }
+      ]
     }
   ]
 }
