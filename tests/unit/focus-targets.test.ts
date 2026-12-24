@@ -82,7 +82,7 @@ describe('Focus for each learnt language', () => {
 // Trouble spots for the other two learnt languages (Sam, 22 Dec 2026: the three languages at equal content and quality).
 describe('trouble spots in Japanese and Malay', () => {
   const SPOTS = {
-    ja: { drills: ['ja-forms', 'ja-pairs', 'ja-counters', 'ja-giving'], sounds: 'ja-sounds' },
+    ja: { drills: ['ja-forms', 'ja-pairs', 'ja-counters', 'ja-giving', 'ja-joining', 'ja-passive', 'ja-negation', 'ja-must-might', 'ja-describing', 'ja-telling', 'ja-amounts', 'ja-names', 'ja-word-building', 'ja-idioms'], sounds: 'ja-sounds' },
     ms: { drills: ['ms-affixes', 'ms-passive', 'ms-linkers', 'ms-change', 'ms-giving', 'ms-negation', 'ms-amounts', 'ms-describing'], sounds: 'ms-sounds' },
   } as const;
   const read = (lang: string, id: string) => JSON.parse(fs.readFileSync(path.join(CONTENT, 'focus', 'targets', lang, `${id}.json`), 'utf8')) as GrammarPack;

@@ -11,7 +11,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Kind | Questions | Concepts | Fewest per concept | Below 6 (allowlisted) |
 |---|---:|---:|---:|---:|
-| Focus grammar packs and trouble spots | 1813 | 162 | 6 | 0 (0) |
+| Focus grammar packs and trouble spots | 2286 | 206 | 6 | 0 (0) |
 | Lesson items | 1340 | 27 | 20 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
 | Exam practice (reading and listening) | 1365 | 67 | 6 | 0 (0) |
@@ -19,7 +19,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **5624** | **570** | | |
+| **All** | **6097** | **614** | | |
 
 ## Allowlist
 
@@ -62,6 +62,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `in-on-at:time` | English | 12 |
 | `in-on-at:transport` | English | 6 |
 | `in-on-at:zero` | English | 6 |
+| `ja-amounts:big` | Japanese | 9 |
+| `ja-amounts:lengths` | Japanese | 9 |
+| `ja-amounts:limits` | Japanese | 9 |
+| `ja-amounts:many` | Japanese | 10 |
+| `ja-amounts:shares` | Japanese | 10 |
 | `ja-aspect:plans` | Japanese | 9 |
 | `ja-aspect:progress` | Japanese | 11 |
 | `ja-aspect:state` | Japanese | 10 |
@@ -70,6 +75,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ja-counters:people_days` | Japanese | 12 |
 | `ja-counters:things` | Japanese | 15 |
 | `ja-counters:time_money` | Japanese | 10 |
+| `ja-describing:degree` | Japanese | 11 |
+| `ja-describing:done` | Japanese | 8 |
+| `ja-describing:feelings` | Japanese | 9 |
+| `ja-describing:looks` | Japanese | 11 |
+| `ja-describing:manner` | Japanese | 9 |
 | `ja-forms:i_na` | Japanese | 12 |
 | `ja-forms:modifiers` | Japanese | 12 |
 | `ja-forms:nai_ta` | Japanese | 14 |
@@ -78,6 +88,26 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ja-giving:favours` | Japanese | 14 |
 | `ja-giving:polite` | Japanese | 9 |
 | `ja-giving:things` | Japanese | 10 |
+| `ja-idioms:body` | Japanese | 12 |
+| `ja-idioms:eye` | Japanese | 11 |
+| `ja-idioms:hand` | Japanese | 11 |
+| `ja-idioms:head` | Japanese | 11 |
+| `ja-joining:condition` | Japanese | 11 |
+| `ja-joining:contrast` | Japanese | 13 |
+| `ja-joining:reason` | Japanese | 14 |
+| `ja-joining:time` | Japanese | 14 |
+| `ja-must-might:advice` | Japanese | 11 |
+| `ja-must-might:may` | Japanese | 12 |
+| `ja-must-might:must` | Japanese | 13 |
+| `ja-must-might:sure` | Japanese | 11 |
+| `ja-names:inout` | Japanese | 11 |
+| `ja-names:person` | Japanese | 12 |
+| `ja-names:style` | Japanese | 12 |
+| `ja-names:titles` | Japanese | 10 |
+| `ja-negation:answers` | Japanese | 11 |
+| `ja-negation:naide` | Japanese | 14 |
+| `ja-negation:partial` | Japanese | 13 |
+| `ja-negation:shika` | Japanese | 10 |
 | `ja-pairs:blame` | Japanese | 9 |
 | `ja-pairs:pairs` | Japanese | 15 |
 | `ja-pairs:state` | Japanese | 14 |
@@ -86,6 +116,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ja-particles:people` | Japanese | 12 |
 | `ja-particles:time` | Japanese | 11 |
 | `ja-particles:wa_ga` | Japanese | 10 |
+| `ja-passive:doer` | Japanese | 9 |
+| `ja-passive:form` | Japanese | 10 |
+| `ja-passive:notices` | Japanese | 10 |
+| `ja-passive:person` | Japanese | 10 |
+| `ja-passive:trouble` | Japanese | 10 |
 | `ja-polite:cushion` | Japanese | 7 |
 | `ja-polite:keigo` | Japanese | 16 |
 | `ja-polite:requests` | Japanese | 12 |
@@ -94,6 +129,15 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ja-sounds:n_yo` | Japanese | 10 |
 | `ja-sounds:small_tsu` | Japanese | 14 |
 | `ja-sounds:tsu` | Japanese | 9 |
+| `ja-telling:ask` | Japanese | 12 |
+| `ja-telling:pass` | Japanese | 11 |
+| `ja-telling:quote` | Japanese | 12 |
+| `ja-telling:say` | Japanese | 11 |
+| `ja-word-building:not` | Japanese | 8 |
+| `ja-word-building:nouns` | Japanese | 10 |
+| `ja-word-building:people` | Japanese | 9 |
+| `ja-word-building:shapes` | Japanese | 9 |
+| `ja-word-building:verbs` | Japanese | 10 |
 | `joining:contrast` | English | 11 |
 | `joining:reason` | English | 12 |
 | `joining:relative` | English | 13 |

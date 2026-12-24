@@ -1,0 +1,1914 @@
+{
+ "id": "ja-telling",
+ "kind": "grammar",
+ "icon": "💬",
+ "order": 14,
+ "group": "trouble",
+ "title": {
+  "en": "Saying, asking and passing on words",
+  "ja": "言う・聞く・頼む・伝える",
+  "ja_en": "Say, ask, request, convey",
+  "ms": "Berkata, bertanya, meminta, menyampaikan"
+ },
+ "summary": {
+  "en": "と言う, と聞く, ように言う, って. Who said it, who asked, and how to pass a message on. Malay kata, tanya and minta come first; in Japanese the words come first and と follows.",
+  "ja": "「と言う」「と聞く」「ように言う」「って」。だれが言い、だれに伝えるか。マレー語は kata, tanya, minta が先、日本語は言った内容が先です。",
+  "ja_en": "to iu, to kiku, you ni iu, tte. Malay kata/tanya/minta come first; in Japanese the content comes first, then to.",
+  "ms": "と言う, と聞く, ように言う, って. \"Kata\", \"tanya\" dan \"minta\" datang dahulu dalam bahasa Melayu; dalam bahasa Jepun kandungannya dahulu, kemudian と."
+ },
+ "topics": {
+  "say": {
+   "en": "Say, tell, talk, speak",
+   "ja": "言う・話す・伝える・教える",
+   "ja_en": "Say, talk, convey, tell",
+   "ms": "Berkata, bercakap, memberitahu"
+  },
+  "quote": {
+   "en": "What someone said: と, って",
+   "ja": "人が言ったこと：と・って",
+   "ja_en": "What someone said",
+   "ms": "Apa yang dikatakan orang: と, って"
+  },
+  "ask": {
+   "en": "Asking a question, asking for something",
+   "ja": "聞く・頼む",
+   "ja_en": "Ask, request",
+   "ms": "Bertanya dan meminta"
+  },
+  "pass": {
+   "en": "Passing on requests and orders",
+   "ja": "頼まれたこと・指示を伝える",
+   "ja_en": "Conveying requests and orders",
+   "ms": "Menyampaikan permintaan dan arahan"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-telling-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "say",
+   "context": "Talking about a colleague",
+   "prompt": "メイさんは日本語をとても上手に___。",
+   "options": [
+    {
+     "text": "話します",
+     "meaning": {
+      "en": "話します = speaks, talks",
+      "ms": "話します = bercakap, bertutur"
+     },
+     "why": {
+      "en": "話します is the right word for this kind of speaking.",
+      "ms": "話します ialah perkataan yang betul untuk jenis percakapan ini."
+     }
+    },
+    {
+     "text": "言います",
+     "meaning": {
+      "en": "言います = says",
+      "ms": "言います = berkata"
+     },
+     "why": {
+      "en": "For a language, use 話す, not 言います.",
+      "ms": "Untuk bahasa, guna 話す, bukan 言います."
+     }
+    },
+    {
+     "text": "伝えます",
+     "meaning": {
+      "en": "伝えます = passes on",
+      "ms": "伝えます = menyampaikan"
+     },
+     "why": {
+      "en": "伝えます has a different meaning here.",
+      "ms": "伝えます maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "say",
+   "context": "Asking for a phone number",
+   "prompt": "すみません、電話番号を___ください。",
+   "options": [
+    {
+     "text": "教えて",
+     "meaning": {
+      "en": "教えて = telling, teaching",
+      "ms": "教えて = memberitahu, mengajar"
+     },
+     "why": {
+      "en": "教えて is the right word for this kind of speaking.",
+      "ms": "教えて ialah perkataan yang betul untuk jenis percakapan ini."
+     }
+    },
+    {
+     "text": "話して",
+     "meaning": {
+      "en": "話して = talking",
+      "ms": "話して = bercakap"
+     },
+     "why": {
+      "en": "話して has a different meaning here.",
+      "ms": "話して maknanya lain di sini."
+     }
+    },
+    {
+     "text": "言われて",
+     "meaning": {
+      "en": "言われて = being told",
+      "ms": "言われて = diberitahu"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "say",
+   "context": "Going into a shop in Japan",
+   "prompt": "店に入ると、店員が「いらっしゃいませ」と___。",
+   "options": [
+    {
+     "text": "言いました",
+     "meaning": {
+      "en": "言いました = said",
+      "ms": "言いました = berkata"
+     },
+     "why": {
+      "en": "言いました is the right word for this kind of speaking.",
+      "ms": "言いました ialah perkataan yang betul untuk jenis percakapan ini."
+     }
+    },
+    {
+     "text": "話しました",
+     "meaning": {
+      "en": "話しました = talked",
+      "ms": "話しました = bercakap"
+     },
+     "why": {
+      "en": "話しました has a different meaning here.",
+      "ms": "話しました maknanya lain di sini."
+     }
+    },
+    {
+     "text": "教えました",
+     "meaning": {
+      "en": "教えました = told, taught",
+      "ms": "教えました = memberitahu, mengajar"
+     },
+     "why": {
+      "en": "教えました has a different meaning here.",
+      "ms": "教えました maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "say",
+   "context": "Leaving a message with a receptionist",
+   "prompt": "田中さんに、会議は三時からだと___ください。",
+   "options": [
+    {
+     "text": "伝えて",
+     "meaning": {
+      "en": "伝えて = passing on",
+      "ms": "伝えて = menyampaikan"
+     },
+     "why": {
+      "en": "伝えて is the right word for this kind of speaking.",
+      "ms": "伝えて ialah perkataan yang betul untuk jenis percakapan ini."
+     }
+    },
+    {
+     "text": "話せて",
+     "meaning": {
+      "en": "話せて = able to talk, and",
+      "ms": "話せて = dapat bercakap, lalu"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "相談して",
+     "meaning": {
+      "en": "相談して = asking for advice",
+      "ms": "相談して = meminta nasihat"
+     },
+     "why": {
+      "en": "相談して has a different meaning here.",
+      "ms": "相談して maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "say",
+   "context": "A colleague has a problem",
+   "prompt": "困ったときは、一人で悩まないで、だれかに___ください。",
+   "options": [
+    {
+     "text": "相談して",
+     "meaning": {
+      "en": "相談して = asking for advice",
+      "ms": "相談して = meminta nasihat"
+     },
+     "why": {
+      "en": "相談して is the right word for this kind of speaking.",
+      "ms": "相談して ialah perkataan yang betul untuk jenis percakapan ini."
+     }
+    },
+    {
+     "text": "言われて",
+     "meaning": {
+      "en": "言われて = being told",
+      "ms": "言われて = diberitahu"
+     },
+     "why": {
+      "en": "言われて makes the wrong person ask or speak.",
+      "ms": "言われて menjadikan orang yang salah bertanya atau bercakap."
+     }
+    },
+    {
+     "text": "教わって",
+     "meaning": {
+      "en": "教わって = being taught by someone",
+      "ms": "教わって = belajar daripada seseorang"
+     },
+     "why": {
+      "en": "教わって has a different meaning here.",
+      "ms": "教わって maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "say",
+   "context": "Talking about a friend",
+   "sentence": "リーさんは 英語と 中国語を [言えます]。",
+   "options": [
+    {
+     "text": "話せます",
+     "meaning": {
+      "en": "話せます = can speak",
+      "ms": "話せます = boleh bertutur"
+     },
+     "why": {
+      "en": "話せます is the right word for this kind of speaking.",
+      "ms": "話せます ialah perkataan yang betul untuk jenis percakapan ini."
+     }
+    },
+    {
+     "text": "伝えられます",
+     "meaning": {
+      "en": "伝えられます = can be passed on",
+      "ms": "伝えられます = boleh disampaikan"
+     },
+     "why": {
+      "en": "伝えられます has a different meaning here.",
+      "ms": "伝えられます maknanya lain di sini."
+     }
+    },
+    {
+     "text": "教われます",
+     "meaning": {
+      "en": "教われます = can be taught",
+      "ms": "教われます = boleh belajar daripada orang"
+     },
+     "why": {
+      "en": "教われます has a different meaning here.",
+      "ms": "教われます maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "リーさんは 英語と 中国語を 話せます。",
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "say",
+   "context": "Asking for directions by phone",
+   "sentence": "駅からの 行き方を [話して] いただけませんか。",
+   "options": [
+    {
+     "text": "教えて",
+     "meaning": {
+      "en": "教えて = telling, teaching",
+      "ms": "教えて = memberitahu, mengajar"
+     },
+     "why": {
+      "en": "教えて is the right word for this kind of speaking.",
+      "ms": "教えて ialah perkataan yang betul untuk jenis percakapan ini."
+     }
+    },
+    {
+     "text": "言われて",
+     "meaning": {
+      "en": "言われて = being told",
+      "ms": "言われて = diberitahu"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "相談して",
+     "meaning": {
+      "en": "相談して = asking for advice",
+      "ms": "相談して = meminta nasihat"
+     },
+     "why": {
+      "en": "相談して has a different meaning here.",
+      "ms": "相談して maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "駅からの 行き方を 教えて いただけませんか。",
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-08",
+   "type": "fix",
+   "band": 4,
+   "topic": "say",
+   "context": "An email after a meeting",
+   "sentence": "本日の 結果は、 私から 上司に [返事して] おきます。",
+   "options": [
+    {
+     "text": "報告して",
+     "meaning": {
+      "en": "報告して = reporting",
+      "ms": "報告して = melaporkan"
+     },
+     "why": {
+      "en": "報告して is the right word for this kind of speaking.",
+      "ms": "報告して ialah perkataan yang betul untuk jenis percakapan ini."
+     }
+    },
+    {
+     "text": "相談されて",
+     "meaning": {
+      "en": "相談されて = being asked for advice",
+      "ms": "相談されて = diminta nasihat"
+     },
+     "why": {
+      "en": "相談されて makes the wrong person ask or speak.",
+      "ms": "相談されて menjadikan orang yang salah bertanya atau bercakap."
+     }
+    },
+    {
+     "text": "言われて",
+     "meaning": {
+      "en": "言われて = being told",
+      "ms": "言われて = diberitahu"
+     },
+     "why": {
+      "en": "言われて makes the wrong person ask or speak.",
+      "ms": "言われて menjadikan orang yang salah bertanya atau bercakap."
+     }
+    }
+   ],
+   "corrected": "本日の 結果は、 私から 上司に 報告して おきます。",
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-09",
+   "type": "choose",
+   "band": 4,
+   "topic": "say",
+   "context": "A formal letter",
+   "prompt": "ご意見は、担当部署に確かに___ます。",
+   "options": [
+    {
+     "text": "申し伝え",
+     "meaning": {
+      "en": "申し伝え = pass on (humble)",
+      "ms": "申し伝え = menyampaikan (merendah diri)"
+     },
+     "why": {
+      "en": "申し伝え is the right word for this kind of speaking.",
+      "ms": "申し伝え ialah perkataan yang betul untuk jenis percakapan ini."
+     }
+    },
+    {
+     "text": "申し上げられ",
+     "meaning": {
+      "en": "申し上げられ = a wrong form here",
+      "ms": "申し上げられ = bentuk salah di sini"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "お話しになり",
+     "meaning": {
+      "en": "お話しになり = talk (honouring the other person)",
+      "ms": "お話しになり = bercakap (menghormati orang itu)"
+     },
+     "why": {
+      "en": "お話しになり has a different meaning here.",
+      "ms": "お話しになり maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-10",
+   "type": "build",
+   "band": 2,
+   "topic": "say",
+   "context": "Talking about a call",
+   "target": "母に電話で その ことを 話しました。",
+   "distractors": [
+    "話しれました。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-11",
+   "type": "build",
+   "band": 4,
+   "topic": "say",
+   "context": "Closing a call with a client",
+   "target": "佐藤が 戻りましたら、 その ように 申し伝えます。",
+   "distractors": [
+    "おっしゃいます。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice.",
+    "ms": "言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat."
+   }
+  },
+  {
+   "id": "ja-telling-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "quote",
+   "context": "Rina told you, \"明日は行きません。\"",
+   "prompt": "リナさんは明日行かない___言っていました。",
+   "options": [
+    {
+     "text": "と",
+     "meaning": {
+      "en": "と = marks what was said",
+      "ms": "と = menanda kata-kata yang disebut"
+     },
+     "why": {
+      "en": "と is the right form before or after the words that are passed on.",
+      "ms": "と ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the thing",
+      "ms": "を = menanda benda"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = marks the subject",
+      "ms": "が = menanda subjek"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-13",
+   "type": "choose",
+   "band": 2,
+   "topic": "quote",
+   "context": "A shop assistant told you, \"明日は休みです。\"",
+   "prompt": "店の人は、明日は___言っていました。",
+   "options": [
+    {
+     "text": "休みだと",
+     "meaning": {
+      "en": "休みだと = that it's a holiday",
+      "ms": "休みだと = bahawa ia cuti"
+     },
+     "why": {
+      "en": "休みだと is the right form before or after the words that are passed on.",
+      "ms": "休みだと ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "休みと",
+     "meaning": {
+      "en": "休みと = a form without だ",
+      "ms": "休みと = bentuk tanpa だ"
+     },
+     "why": {
+      "en": "A noun or な-adjective needs だ before と.",
+      "ms": "Kata nama atau kata adjektif な memerlukan だ sebelum と."
+     }
+    },
+    {
+     "text": "休みのと",
+     "meaning": {
+      "en": "休みのと = a wrong form",
+      "ms": "休みのと = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-14",
+   "type": "choose",
+   "band": 2,
+   "topic": "quote",
+   "context": "Hafiz told you, \"今日は忙しいです。\"",
+   "prompt": "ハフィズさんは今日___言っていました。",
+   "options": [
+    {
+     "text": "忙しいと",
+     "meaning": {
+      "en": "忙しいと = that they are busy",
+      "ms": "忙しいと = bahawa sibuk"
+     },
+     "why": {
+      "en": "忙しいと is the right form before or after the words that are passed on.",
+      "ms": "忙しいと ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "忙しいだと",
+     "meaning": {
+      "en": "忙しいだと = a wrong form",
+      "ms": "忙しいだと = bentuk salah"
+     },
+     "why": {
+      "en": "A verb or い-adjective takes と with no だ.",
+      "ms": "Kata kerja atau kata adjektif い tidak memerlukan だ sebelum と."
+     }
+    },
+    {
+     "text": "忙しくと",
+     "meaning": {
+      "en": "忙しくと = a wrong form",
+      "ms": "忙しくと = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "quote",
+   "context": "Chatting with a friend about the news",
+   "prompt": "ねえ、田中さん、来月結婚する___。",
+   "options": [
+    {
+     "text": "って",
+     "meaning": {
+      "en": "って = casual form of と",
+      "ms": "って = bentuk santai bagi と"
+     },
+     "why": {
+      "en": "って is the right form before or after the words that are passed on.",
+      "ms": "って ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the thing",
+      "ms": "を = menanda benda"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "かどうか",
+     "meaning": {
+      "en": "かどうか = whether or not",
+      "ms": "かどうか = sama ada atau tidak"
+     },
+     "why": {
+      "en": "かどうか has a different meaning here.",
+      "ms": "かどうか maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "quote",
+   "context": "Passing on what a client said: \"金曜日に来ます。\"",
+   "prompt": "お客様は金曜日に___おっしゃっていました。",
+   "options": [
+    {
+     "text": "来ると",
+     "meaning": {
+      "en": "来ると = that they will come",
+      "ms": "来ると = bahawa akan datang"
+     },
+     "why": {
+      "en": "来ると is the right form before or after the words that are passed on.",
+      "ms": "来ると ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "来るだと",
+     "meaning": {
+      "en": "来るだと = a wrong form",
+      "ms": "来るだと = bentuk salah"
+     },
+     "why": {
+      "en": "A verb or い-adjective takes と with no だ.",
+      "ms": "Kata kerja atau kata adjektif い tidak memerlukan だ sebelum と."
+     }
+    },
+    {
+     "text": "来てと",
+     "meaning": {
+      "en": "来てと = \"come!\", as an order",
+      "ms": "来てと = \"datanglah\", sebagai arahan"
+     },
+     "why": {
+      "en": "来てと has a different meaning here.",
+      "ms": "来てと maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-17",
+   "type": "fix",
+   "band": 2,
+   "topic": "quote",
+   "context": "Talking about a film",
+   "sentence": "みんな この 映画は [おもしろいだと] 言って います。",
+   "options": [
+    {
+     "text": "おもしろいと",
+     "meaning": {
+      "en": "おもしろいと = that it is interesting",
+      "ms": "おもしろいと = bahawa ia menarik"
+     },
+     "why": {
+      "en": "おもしろいと is the right form before or after the words that are passed on.",
+      "ms": "おもしろいと ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "おもしろいを",
+     "meaning": {
+      "en": "おもしろいを = a wrong form",
+      "ms": "おもしろいを = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "おもしろくと",
+     "meaning": {
+      "en": "おもしろくと = a wrong form",
+      "ms": "おもしろくと = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "corrected": "みんな この 映画は おもしろいと 言って います。",
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "quote",
+   "context": "Talking about a new shop",
+   "sentence": "友だちが あの 店の 料理は [有名と] 言って いました。",
+   "options": [
+    {
+     "text": "有名だと",
+     "meaning": {
+      "en": "有名だと = that it is famous",
+      "ms": "有名だと = bahawa ia terkenal"
+     },
+     "why": {
+      "en": "有名だと is the right form before or after the words that are passed on.",
+      "ms": "有名だと ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "有名なと",
+     "meaning": {
+      "en": "有名なと = a wrong form",
+      "ms": "有名なと = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "有名いと",
+     "meaning": {
+      "en": "有名いと = a wrong form",
+      "ms": "有名いと = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "corrected": "友だちが あの 店の 料理は 有名だと 言って いました。",
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-19",
+   "type": "fix",
+   "band": 4,
+   "topic": "quote",
+   "context": "Reporting a supplier's reply",
+   "sentence": "先方からは、 納期の 短縮は [難しいだ] との 返答が ありました。",
+   "options": [
+    {
+     "text": "難しい",
+     "meaning": {
+      "en": "難しい = difficult",
+      "ms": "難しい = sukar"
+     },
+     "why": {
+      "en": "難しい is the right form before or after the words that are passed on.",
+      "ms": "難しい ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "難しく",
+     "meaning": {
+      "en": "難しく = a wrong form here",
+      "ms": "難しく = bentuk salah di sini"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "難しさ",
+     "meaning": {
+      "en": "難しさ = difficulty",
+      "ms": "難しさ = kesukaran"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "corrected": "先方からは、 納期の 短縮は 難しい との 返答が ありました。",
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-20",
+   "type": "choose",
+   "band": 4,
+   "topic": "quote",
+   "context": "Reporting a client's message by email",
+   "prompt": "先方の部長が、ぜひ一度お会いしたい___ことです。",
+   "options": [
+    {
+     "text": "との",
+     "meaning": {
+      "en": "との = that ... (before a noun)",
+      "ms": "との = bahawa ... (sebelum kata nama)"
+     },
+     "why": {
+      "en": "との is the right form before or after the words that are passed on.",
+      "ms": "との ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "とか",
+     "meaning": {
+      "en": "とか = such as; I hear vaguely",
+      "ms": "とか = seperti; dengarnya"
+     },
+     "why": {
+      "en": "とか has a different meaning here.",
+      "ms": "とか maknanya lain di sini."
+     }
+    },
+    {
+     "text": "をの",
+     "meaning": {
+      "en": "をの = a wrong form",
+      "ms": "をの = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-21",
+   "type": "build",
+   "band": 3,
+   "topic": "quote",
+   "context": "Talking about the weather",
+   "target": "天気予報では 午後から雨が 降ると 言って いました。",
+   "distractors": [
+    "降るだと",
+    "降りと"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-22",
+   "type": "build",
+   "band": 4,
+   "topic": "quote",
+   "context": "A report on a meeting",
+   "target": "会議では 予算を 見直すべきだと いう 意見が 出ました。",
+   "distractors": [
+    "見直すべきと",
+    "いって"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  },
+  {
+   "id": "ja-telling-23",
+   "type": "choose",
+   "band": 2,
+   "topic": "ask",
+   "context": "You don't know the time",
+   "prompt": "受付の人に、会議は何時からか___。",
+   "options": [
+    {
+     "text": "聞きました",
+     "meaning": {
+      "en": "聞きました = asked; heard",
+      "ms": "聞きました = bertanya; mendengar"
+     },
+     "why": {
+      "en": "聞きました fits the question or the request here.",
+      "ms": "聞きました sesuai dengan soalan atau permintaan di sini."
+     }
+    },
+    {
+     "text": "頼みました",
+     "meaning": {
+      "en": "頼みました = asked someone to do it",
+      "ms": "頼みました = meminta orang melakukannya"
+     },
+     "why": {
+      "en": "頼みました has a different meaning here.",
+      "ms": "頼みました maknanya lain di sini."
+     }
+    },
+    {
+     "text": "答えました",
+     "meaning": {
+      "en": "答えました = answered",
+      "ms": "答えました = menjawab"
+     },
+     "why": {
+      "en": "答えました makes the wrong person ask or speak.",
+      "ms": "答えました menjadikan orang yang salah bertanya atau bercakap."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-24",
+   "type": "choose",
+   "band": 2,
+   "topic": "ask",
+   "context": "You need help with a heavy box",
+   "prompt": "重かったので、友だちに手伝いを___。",
+   "options": [
+    {
+     "text": "頼みました",
+     "meaning": {
+      "en": "頼みました = asked someone to do it",
+      "ms": "頼みました = meminta orang melakukannya"
+     },
+     "why": {
+      "en": "頼みました fits the question or the request here.",
+      "ms": "頼みました sesuai dengan soalan atau permintaan di sini."
+     }
+    },
+    {
+     "text": "聞きました",
+     "meaning": {
+      "en": "聞きました = asked; heard",
+      "ms": "聞きました = bertanya; mendengar"
+     },
+     "why": {
+      "en": "聞きました has a different meaning here.",
+      "ms": "聞きました maknanya lain di sini."
+     }
+    },
+    {
+     "text": "答えました",
+     "meaning": {
+      "en": "答えました = answered",
+      "ms": "答えました = menjawab"
+     },
+     "why": {
+      "en": "答えました has a different meaning here.",
+      "ms": "答えました maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "ask",
+   "context": "Asking about a visitor",
+   "prompt": "お客様がいつ___、教えてください。",
+   "options": [
+    {
+     "text": "来るか",
+     "meaning": {
+      "en": "来るか = when/who will come (question)",
+      "ms": "来るか = (soalan) datang"
+     },
+     "why": {
+      "en": "来るか fits the question or the request here.",
+      "ms": "来るか sesuai dengan soalan atau permintaan di sini."
+     }
+    },
+    {
+     "text": "来るかどうか",
+     "meaning": {
+      "en": "来るかどうか = whether they will come",
+      "ms": "来るかどうか = sama ada akan datang"
+     },
+     "why": {
+      "en": "With a question word such as いつ, use か, not かどうか.",
+      "ms": "Dengan kata tanya seperti いつ, guna か, bukan かどうか."
+     }
+    },
+    {
+     "text": "来ると",
+     "meaning": {
+      "en": "来ると = that they will come",
+      "ms": "来ると = bahawa akan datang"
+     },
+     "why": {
+      "en": "来ると passes on a statement. Here it is a question.",
+      "ms": "来ると menyampaikan pernyataan. Di sini ia soalan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-26",
+   "type": "choose",
+   "band": 3,
+   "topic": "ask",
+   "context": "You aren't sure about a shop",
+   "prompt": "あの店が日曜日も___、電話で聞いてみます。",
+   "options": [
+    {
+     "text": "開いているかどうか",
+     "meaning": {
+      "en": "開いているかどうか = whether it is open",
+      "ms": "開いているかどうか = sama ada dibuka"
+     },
+     "why": {
+      "en": "開いているかどうか fits the question or the request here.",
+      "ms": "開いているかどうか sesuai dengan soalan atau permintaan di sini."
+     }
+    },
+    {
+     "text": "開いていると",
+     "meaning": {
+      "en": "開いていると = that it is open",
+      "ms": "開いていると = bahawa ia dibuka"
+     },
+     "why": {
+      "en": "開いていると passes on a statement. Here it is a question.",
+      "ms": "開いていると menyampaikan pernyataan. Di sini ia soalan."
+     }
+    },
+    {
+     "text": "開いているを",
+     "meaning": {
+      "en": "開いているを = a wrong form",
+      "ms": "開いているを = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-27",
+   "type": "fix",
+   "band": 2,
+   "topic": "ask",
+   "context": "Talking about a new colleague",
+   "sentence": "あの 人の 名前は 何 [と] 知って いますか。",
+   "options": [
+    {
+     "text": "か",
+     "meaning": {
+      "en": "か = marks a question",
+      "ms": "か = menanda soalan"
+     },
+     "why": {
+      "en": "か fits the question or the request here.",
+      "ms": "か sesuai dengan soalan atau permintaan di sini."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the thing",
+      "ms": "を = menanda benda"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "かどうか",
+     "meaning": {
+      "en": "かどうか = whether or not",
+      "ms": "かどうか = sama ada atau tidak"
+     },
+     "why": {
+      "en": "With a question word such as いつ, use か, not かどうか.",
+      "ms": "Dengan kata tanya seperti いつ, guna か, bukan かどうか."
+     }
+    }
+   ],
+   "corrected": "あの 人の 名前は 何 か 知って いますか。",
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-28",
+   "type": "fix",
+   "band": 3,
+   "topic": "ask",
+   "context": "Checking a plan",
+   "sentence": "田中さんが 参加する [と]、 まだ 分かりません。",
+   "options": [
+    {
+     "text": "かどうか",
+     "meaning": {
+      "en": "かどうか = whether or not",
+      "ms": "かどうか = sama ada atau tidak"
+     },
+     "why": {
+      "en": "かどうか fits the question or the request here.",
+      "ms": "かどうか sesuai dengan soalan atau permintaan di sini."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the thing",
+      "ms": "を = menanda benda"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "って",
+     "meaning": {
+      "en": "って = casual form of と",
+      "ms": "って = bentuk santai bagi と"
+     },
+     "why": {
+      "en": "って passes on a statement. Here it is a question.",
+      "ms": "って menyampaikan pernyataan. Di sini ia soalan."
+     }
+    }
+   ],
+   "corrected": "田中さんが 参加する かどうか、 まだ 分かりません。",
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-29",
+   "type": "choose",
+   "band": 4,
+   "topic": "ask",
+   "context": "Writing to a client",
+   "prompt": "ご都合が___、お知らせいただけますと幸いです。",
+   "options": [
+    {
+     "text": "よろしいかどうか",
+     "meaning": {
+      "en": "よろしいかどうか = whether it suits you (polite)",
+      "ms": "よろしいかどうか = sama ada sesuai (sopan)"
+     },
+     "why": {
+      "en": "よろしいかどうか fits the question or the request here.",
+      "ms": "よろしいかどうか sesuai dengan soalan atau permintaan di sini."
+     }
+    },
+    {
+     "text": "よろしいだと",
+     "meaning": {
+      "en": "よろしいだと = a wrong form",
+      "ms": "よろしいだと = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "よろしいのを",
+     "meaning": {
+      "en": "よろしいのを = a wrong form",
+      "ms": "よろしいのを = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-30",
+   "type": "fix",
+   "band": 4,
+   "topic": "ask",
+   "context": "Asking about a cause in a report",
+   "sentence": "なぜ 誤差が 生じた [と]、 現在 調査して おります。",
+   "options": [
+    {
+     "text": "のか",
+     "meaning": {
+      "en": "のか = why/what it is that",
+      "ms": "のか = (soalan) mengapa atau apa"
+     },
+     "why": {
+      "en": "のか fits the question or the request here.",
+      "ms": "のか sesuai dengan soalan atau permintaan di sini."
+     }
+    },
+    {
+     "text": "かどうか",
+     "meaning": {
+      "en": "かどうか = whether or not",
+      "ms": "かどうか = sama ada atau tidak"
+     },
+     "why": {
+      "en": "With a question word such as いつ, use か, not かどうか.",
+      "ms": "Dengan kata tanya seperti いつ, guna か, bukan かどうか."
+     }
+    },
+    {
+     "text": "って",
+     "meaning": {
+      "en": "って = casual form of と",
+      "ms": "って = bentuk santai bagi と"
+     },
+     "why": {
+      "en": "って is too casual here.",
+      "ms": "って terlalu santai di sini."
+     }
+    }
+   ],
+   "corrected": "なぜ 誤差が 生じた のか、 現在 調査して おります。",
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-31",
+   "type": "build",
+   "band": 2,
+   "topic": "ask",
+   "context": "Asking a colleague",
+   "target": "トイレが どこにあるか 教えて ください。",
+   "distractors": [
+    "どこにあるかどうか"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-32",
+   "type": "build",
+   "band": 3,
+   "topic": "ask",
+   "context": "Talking about a test",
+   "target": "試験に 合格したか どうか、 来週分かります。",
+   "distractors": [
+    "合格すると"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-33",
+   "type": "build",
+   "band": 4,
+   "topic": "ask",
+   "context": "Writing to a partner",
+   "target": "御社の ご要望に 沿えるか どうか、 社内で検討いたします。",
+   "distractors": [
+    "沿えると"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-34",
+   "type": "choose",
+   "band": 2,
+   "topic": "pass",
+   "context": "The nurse said, \"ここで待ってください。\"",
+   "prompt": "看護師さんにここで___言われました。",
+   "options": [
+    {
+     "text": "待つように",
+     "meaning": {
+      "en": "待つように = to wait",
+      "ms": "待つように = supaya menunggu"
+     },
+     "why": {
+      "en": "待つように passes on the request in the right form.",
+      "ms": "待つように menyampaikan permintaan dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "待つを",
+     "meaning": {
+      "en": "待つを = a wrong form",
+      "ms": "待つを = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "待ってように",
+     "meaning": {
+      "en": "待ってように = a wrong form",
+      "ms": "待ってように = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-35",
+   "type": "choose",
+   "band": 3,
+   "topic": "pass",
+   "context": "The technician said, \"このボタンは触らないでください。\"",
+   "prompt": "技術者に、このボタンは___言われました。",
+   "options": [
+    {
+     "text": "触らないように",
+     "meaning": {
+      "en": "触らないように = not to touch",
+      "ms": "触らないように = supaya tidak menyentuh"
+     },
+     "why": {
+      "en": "触らないように passes on the request in the right form.",
+      "ms": "触らないように menyampaikan permintaan dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "触るように",
+     "meaning": {
+      "en": "触るように = to touch",
+      "ms": "触るように = supaya menyentuh"
+     },
+     "why": {
+      "en": "触るように says the opposite.",
+      "ms": "触るように bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "触らなくように",
+     "meaning": {
+      "en": "触らなくように = a wrong form",
+      "ms": "触らなくように = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-36",
+   "type": "choose",
+   "band": 3,
+   "topic": "pass",
+   "context": "Your manager asked you to join a call",
+   "prompt": "部長に、会議に出るように___。",
+   "options": [
+    {
+     "text": "言われました",
+     "meaning": {
+      "en": "言われました = was told",
+      "ms": "言われました = diberitahu, disuruh"
+     },
+     "why": {
+      "en": "言われました passes on the request in the right form.",
+      "ms": "言われました menyampaikan permintaan dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "言わせました",
+     "meaning": {
+      "en": "言わせました = made someone say",
+      "ms": "言わせました = menyuruh orang berkata"
+     },
+     "why": {
+      "en": "言わせました makes the wrong person ask or speak.",
+      "ms": "言わせました menjadikan orang yang salah bertanya atau bercakap."
+     }
+    },
+    {
+     "text": "言いました",
+     "meaning": {
+      "en": "言いました = said",
+      "ms": "言いました = berkata"
+     },
+     "why": {
+      "en": "言いました makes the wrong person ask or speak.",
+      "ms": "言いました menjadikan orang yang salah bertanya atau bercakap."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-37",
+   "type": "fix",
+   "band": 2,
+   "topic": "pass",
+   "context": "The doctor said, \"お酒を飲まないでください。\"",
+   "sentence": "医者に お酒を [飲む] ように 言われました。",
+   "options": [
+    {
+     "text": "飲まない",
+     "meaning": {
+      "en": "飲まない = not drink",
+      "ms": "飲まない = tidak minum"
+     },
+     "why": {
+      "en": "飲まない passes on the request in the right form.",
+      "ms": "飲まない menyampaikan permintaan dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "飲んで",
+     "meaning": {
+      "en": "飲んで = drinking, and",
+      "ms": "飲んで = minum, lalu"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "飲まなく",
+     "meaning": {
+      "en": "飲まなく = a wrong form here",
+      "ms": "飲まなく = bentuk salah di sini"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "corrected": "医者に お酒を 飲まない ように 言われました。",
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-38",
+   "type": "fix",
+   "band": 3,
+   "topic": "pass",
+   "context": "Passing on your manager's words",
+   "sentence": "田中さんに、 後で 私に [電話して] ように 伝えて ください。",
+   "options": [
+    {
+     "text": "電話する",
+     "meaning": {
+      "en": "電話する = to call; the right form before ように",
+      "ms": "電話する = menelefon; bentuk betul sebelum ように"
+     },
+     "why": {
+      "en": "電話する passes on the request in the right form.",
+      "ms": "電話する menyampaikan permintaan dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "電話した",
+     "meaning": {
+      "en": "電話した = called",
+      "ms": "電話した = telah menelefon"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "電話",
+     "meaning": {
+      "en": "電話 = a phone call",
+      "ms": "電話 = panggilan telefon"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "corrected": "田中さんに、 後で 私に 電話する ように 伝えて ください。",
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-39",
+   "type": "choose",
+   "band": 4,
+   "topic": "pass",
+   "context": "Reporting an instruction from head office",
+   "prompt": "本社から、経費の削減に努める___指示がありました。",
+   "options": [
+    {
+     "text": "よう",
+     "meaning": {
+      "en": "よう = so as to (formal ように)",
+      "ms": "よう = supaya (bentuk rasmi ように)"
+     },
+     "why": {
+      "en": "よう passes on the request in the right form.",
+      "ms": "よう menyampaikan permintaan dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "そう",
+     "meaning": {
+      "en": "そう = I hear that",
+      "ms": "そう = dengarnya"
+     },
+     "why": {
+      "en": "そう has a different meaning here.",
+      "ms": "そう maknanya lain di sini."
+     }
+    },
+    {
+     "text": "こと",
+     "meaning": {
+      "en": "こと = a thing, a matter",
+      "ms": "こと = perkara"
+     },
+     "why": {
+      "en": "A verb needs という before こと here: 努めるという指示.",
+      "ms": "Kata kerja memerlukan という di sini: 努めるという指示."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-40",
+   "type": "fix",
+   "band": 4,
+   "topic": "pass",
+   "context": "Passing on a client's wish",
+   "sentence": "お客様から、 今月中に [納品すると] ほしいとの ご依頼です。",
+   "options": [
+    {
+     "text": "納品して",
+     "meaning": {
+      "en": "納品して = deliver; the right form before ほしい",
+      "ms": "納品して = menghantar barang; bentuk betul sebelum ほしい"
+     },
+     "why": {
+      "en": "納品して passes on the request in the right form.",
+      "ms": "納品して menyampaikan permintaan dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "納品した",
+     "meaning": {
+      "en": "納品した = delivered",
+      "ms": "納品した = telah menghantar barang"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "納品するを",
+     "meaning": {
+      "en": "納品するを = a wrong form",
+      "ms": "納品するを = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "corrected": "お客様から、 今月中に 納品して ほしいとの ご依頼です。",
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-41",
+   "type": "build",
+   "band": 2,
+   "topic": "pass",
+   "context": "Passing on a message to a friend",
+   "target": "リサさんに 早く来るように 言って ください。",
+   "distractors": [
+    "早く来てように"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-42",
+   "type": "build",
+   "band": 3,
+   "topic": "pass",
+   "context": "Talking about a parent",
+   "target": "母は 私に 野菜を食べるように 言います。",
+   "distractors": [
+    "野菜を食べてように",
+    "言われます。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-43",
+   "type": "build",
+   "band": 4,
+   "topic": "pass",
+   "context": "Minutes of a meeting",
+   "target": "各部署に、 書類を月末までに 提出するよう 依頼しました。",
+   "distractors": [
+    "提出しよう"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-44",
+   "type": "choose",
+   "band": 4,
+   "topic": "pass",
+   "context": "Writing to a client who asked for silence",
+   "prompt": "本件は社外に漏らさ___お願い申し上げます。",
+   "options": [
+    {
+     "text": "ないよう",
+     "meaning": {
+      "en": "ないよう = so as not to (formal)",
+      "ms": "ないよう = supaya tidak (rasmi)"
+     },
+     "why": {
+      "en": "ないよう passes on the request in the right form.",
+      "ms": "ないよう menyampaikan permintaan dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "なくよう",
+     "meaning": {
+      "en": "なくよう = a wrong form",
+      "ms": "なくよう = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "ずよう",
+     "meaning": {
+      "en": "ずよう = a wrong form",
+      "ms": "ずよう = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to.",
+    "ms": "Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak."
+   }
+  },
+  {
+   "id": "ja-telling-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "ask",
+   "context": "An email about a meeting place",
+   "prompt": "会場を___については、改めてご相談いたします。",
+   "options": [
+    {
+     "text": "どこにするか",
+     "meaning": {
+      "en": "どこにするか = where to hold it",
+      "ms": "どこにするか = di mana hendak diadakan"
+     },
+     "why": {
+      "en": "どこにするか fits the question or the request here.",
+      "ms": "どこにするか sesuai dengan soalan atau permintaan di sini."
+     }
+    },
+    {
+     "text": "どこにするかどうか",
+     "meaning": {
+      "en": "どこにするかどうか = a wrong form with a question word",
+      "ms": "どこにするかどうか = bentuk salah dengan kata tanya"
+     },
+     "why": {
+      "en": "With a question word such as いつ, use か, not かどうか.",
+      "ms": "Dengan kata tanya seperti いつ, guna か, bukan かどうか."
+     }
+    },
+    {
+     "text": "どこにすると",
+     "meaning": {
+      "en": "どこにすると = that ... where (not a question)",
+      "ms": "どこにすると = bukan bentuk soalan"
+     },
+     "why": {
+      "en": "どこにすると passes on a statement. Here it is a question.",
+      "ms": "どこにすると menyampaikan pernyataan. Di sini ia soalan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it.",
+    "ms": "Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya."
+   }
+  },
+  {
+   "id": "ja-telling-46",
+   "type": "choose",
+   "band": 4,
+   "topic": "quote",
+   "context": "A report on a survey",
+   "prompt": "回答者の七割が、現在の制度に満足している___答えた。",
+   "options": [
+    {
+     "text": "と",
+     "meaning": {
+      "en": "と = marks what was said",
+      "ms": "と = menanda kata-kata yang disebut"
+     },
+     "why": {
+      "en": "と is the right form before or after the words that are passed on.",
+      "ms": "と ialah bentuk yang betul untuk kata-kata yang disampaikan."
+     }
+    },
+    {
+     "text": "か",
+     "meaning": {
+      "en": "か = marks a question",
+      "ms": "か = menanda soalan"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the thing",
+      "ms": "を = menanda benda"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form.",
+    "ms": "Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai."
+   }
+  }
+ ]
+}
