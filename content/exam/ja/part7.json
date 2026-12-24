@@ -444,6 +444,38 @@
             "en": "材料費込み means the ingredients are included.",
             "ms": "材料費込み bermaksud kos bahan sudah termasuk."
           }
+        },
+        {
+          "id": "ja-p7-007-q4",
+          "prompt": "大野さんは、なぜAに参加できませんか。",
+          "options": [
+            "六十歳以上ではないから",
+            "仕事の時間と重なるから",
+            "お金が足りないから",
+            "字を書くのが嫌いだから"
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "A is on Tuesday morning, and Ohno works until 6:30 on weekdays.",
+            "ms": "A pada pagi Selasa, dan 大野さん bekerja hingga 6.30 pada hari biasa."
+          }
+        },
+        {
+          "id": "ja-p7-007-q5",
+          "prompt": "大野さんは、メールで何を聞いていますか。",
+          "options": [
+            "道具を貸してもらえるか。",
+            "駐車場があるか。",
+            "抽選に外れたら、お金が戻るか。",
+            "土曜日の講座があるか。"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "It asks whether the money is returned if the draw is lost.",
+            "ms": "Dia bertanya sama ada wang dipulangkan jika tidak terpilih."
+          }
         }
       ]
     },
@@ -804,6 +836,22 @@
             "en": "ご遠慮ください sounds soft, but it means please do not.",
             "ms": "ご遠慮ください berbunyi lembut, tetapi maksudnya «jangan»."
           }
+        },
+        {
+          "id": "ja-p7-012-q5",
+          "prompt": "チャンさんは、なぜ写真を撮りたいのですか。",
+          "options": [
+            "思い出にしたいから",
+            "会社で見せたいから",
+            "工場の宣伝をしたいから",
+            "通訳に送りたいから"
+          ],
+          "answer": 1,
+          "skill": "inference",
+          "why": {
+            "en": "社内での報告に使いたい: for a report at the company.",
+            "ms": "社内での報告に使いたい: untuk laporan di syarikat."
+          }
         }
       ]
     },
@@ -1155,6 +1203,22 @@
             "en": "Leaving by the stairs, using an extinguisher and trying emergency food are all practice for a disaster.",
             "ms": "Turun tangga, menggunakan alat pemadam api dan merasa makanan kecemasan ialah latihan untuk bencana."
           }
+        },
+        {
+          "id": "ja-p7-017-q5",
+          "prompt": "参加できない人は、どうしなければなりませんか。",
+          "options": [
+            "非常食を返す。",
+            "八日に電話する。",
+            "家族に頼む。",
+            "三十日までに連絡する。"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "三十日までに管理室へご連絡ください.",
+            "ms": "三十日までに管理室へご連絡ください: hubungi pejabat pengurusan sebelum 30 hari bulan."
+          }
         }
       ]
     },
@@ -1412,6 +1476,38 @@
             "en": "見送る can mean to let something pass: no caps this time.",
             "ms": "見送る juga bermaksud tidak mengambil sesuatu buat masa ini: tiada topi kali ini."
           }
+        },
+        {
+          "id": "ja-p7-021-q4",
+          "prompt": "大会は、いつですか。",
+          "options": [
+            "九月二十八日",
+            "九月三日",
+            "九月二十一日",
+            "九月十七日"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "大会が九月二十八日にあります. The shirts should come a week before that.",
+            "ms": "大会が九月二十八日にあります. Baju perlu sampai seminggu sebelumnya."
+          }
+        },
+        {
+          "id": "ja-p7-021-q5",
+          "prompt": "松田さんの注文では、名前を入れる料金はどうなりますか。",
+          "options": [
+            "半分になる。",
+            "五百円かかる。",
+            "かからない。",
+            "六千円かかる。"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "Orders of ten or more get the name for free, and he orders twelve.",
+            "ms": "Pesanan sepuluh helai atau lebih, nama dicetak percuma, dan dia memesan dua belas."
+          }
         }
       ]
     },
@@ -1527,6 +1623,38 @@
             "en": "He wonders whether he had the day wrong, and wants to join next time.",
             "ms": "Dia tertanya-tanya sama ada dia tersalah hari, dan mahu menyertainya lain kali."
           }
+        },
+        {
+          "id": "ja-p7-023-q4",
+          "prompt": "ハリムさんは、次に何時に公園へ行けばいいですか。",
+          "options": [
+            "八時",
+            "六時",
+            "九時",
+            "七時"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "From June to September it starts at six.",
+            "ms": "Dari Jun hingga September, kerja bermula pukul enam."
+          }
+        },
+        {
+          "id": "ja-p7-023-q5",
+          "prompt": "ハリムさんについて、何が分かりますか。",
+          "options": [
+            "掃除が嫌いだ。",
+            "長い間、三丁目に住んでいる。",
+            "公園で働いている。",
+            "近所の人と仲よくしたいと思っている。"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "Halim has just moved in and wants to join in with everyone.",
+            "ms": "Halim baru berpindah dan mahu menyertai jiran-jiran."
+          }
         }
       ]
     },
@@ -1588,6 +1716,615 @@
           "why": {
             "en": "The line keeps the memory of the grandfather: 線は、少しも薄くならない.",
             "ms": "Garis itu menyimpan kenangan tentang datuk: 線は、少しも薄くならない."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-025",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "エレベーター点検のお知らせ",
+          "body": "六月十二日（水）午前九時から十一時まで、エレベーターの点検を行います。この間、エレベーターは使えません。階段をご利用ください。\n\n荷物の配達を頼む方は、この時間を避けてください。階段の上り下りが難しい方は、前の日までに管理室へご連絡ください。係の者がお手伝いします。\n\nひばりマンション管理室"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-025-q1",
+          "prompt": "エレベーターが使えないのは、いつですか。",
+          "options": [
+            "水曜日の午前中の二時間",
+            "六月の毎週水曜日",
+            "前の日の午前中",
+            "水曜日の一日中"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "From nine to eleven on Wednesday, 12 June.",
+            "ms": "Dari pukul sembilan hingga sebelas pada hari Rabu, 12 Jun."
+          }
+        },
+        {
+          "id": "ja-p7-025-q2",
+          "prompt": "足が悪い人は、どうすればいいですか。",
+          "options": [
+            "エレベーターの前で待つ。",
+            "配達の人に頼む。",
+            "前もって管理室に知らせる。",
+            "十一時に管理室へ行く。"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "People who find stairs hard should tell the office by the day before.",
+            "ms": "Orang yang sukar menggunakan tangga perlu memberitahu pejabat sebelum hari itu."
+          }
+        },
+        {
+          "id": "ja-p7-025-q3",
+          "prompt": "「この時間を避けてください」は、どういう意味ですか。",
+          "options": [
+            "時間を計ってください。",
+            "この時間に来てください。",
+            "この時間を守ってください。",
+            "ほかの時間にしてください。"
+          ],
+          "answer": 3,
+          "skill": "synonym",
+          "why": {
+            "en": "避ける means to avoid: choose another time.",
+            "ms": "避ける bermaksud mengelak: pilih masa lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-026",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "ad",
+          "title": "写真教室「ひかり」　生徒募集",
+          "body": "一日コース　日曜　10:00～16:00　九千円（昼食付き）\n\n夜コース　金曜　19:00～21:00　全四回　一万二千円\n\n入門コース　土曜　13:00～15:00　全三回　八千円\n\nカメラがない方には、無料でお貸しします。二人で申し込むと、一人千円引きです。"
+        },
+        {
+          "kind": "chat",
+          "title": "写真教室の相談",
+          "body": "リサ（20:10）：写真、一緒に習わない？\n\n美香（20:12）：いいね。でも、金曜の夜は残業が多いんだ。\n\nリサ（20:13）：私は、日曜は家族と過ごしたいな。\n\n美香（20:15）：じゃあ、残るのは一つだね。\n\nリサ（20:16）：カメラ、持ってる？\n\n美香（20:17）：ううん。スマホだけ。リサは？\n\nリサ（20:18）：父の古いのがある。申し込みは、私がしておくね。"
+        },
+        {
+          "kind": "email",
+          "head": [
+            "差出人：写真教室「ひかり」",
+            "宛先：リサ様",
+            "日付：五月九日",
+            "件名：お申し込みありがとうございます"
+          ],
+          "body": "リサ様\n\nお二人分のお申し込みを受け付けました。一回目は五月十八日です。\n\nお父様のカメラをお使いになりたいとのこと、とてもすてきですね。ただ、フィルムのカメラですと、その場で写真を確認できません。一回目だけは、教室のカメラをお使いになってはいかがでしょうか。二回目からは、ぜひお持ちください。\n\n当日は、三回分の料金をまとめてお支払いください。\n\n写真教室「ひかり」　小林"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-026-q1",
+          "prompt": "二人は、どのコースに申し込みましたか。",
+          "options": [
+            "入門コース",
+            "一日コース",
+            "夜コース",
+            "夜コースと入門コース"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Friday nights and Sundays are out, so only the Saturday course is left.",
+            "ms": "Malam Jumaat dan hari Ahad tidak sesuai, jadi tinggal kursus hari Sabtu."
+          }
+        },
+        {
+          "id": "ja-p7-026-q2",
+          "prompt": "二人は、全部でいくら払いますか。",
+          "options": [
+            "一万六千円",
+            "一万四千円",
+            "七千円",
+            "二万四千円"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "8,000 yen less 1,000 each for two people.",
+            "ms": "8,000 yen tolak 1,000 seorang, untuk dua orang."
+          }
+        },
+        {
+          "id": "ja-p7-026-q3",
+          "prompt": "一回目に、教室のカメラを使うのはだれですか。",
+          "options": [
+            "リサさんだけ",
+            "どちらも使わない",
+            "美香さんだけ",
+            "二人とも"
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "美香 has only a phone, and the school suggests that リサ borrow one the first time.",
+            "ms": "美香 hanya ada telefon, dan kelas mencadangkan リサ meminjam kamera untuk kali pertama."
+          }
+        },
+        {
+          "id": "ja-p7-026-q4",
+          "prompt": "リサさんのお父さんのカメラについて、何が分かりますか。",
+          "options": [
+            "教室では使えない。",
+            "とても重い。",
+            "撮った写真をすぐに見られない。",
+            "壊れている。"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "It is a film camera, so you can't check the picture on the spot.",
+            "ms": "Itu kamera filem, jadi gambar tidak dapat dilihat serta-merta."
+          }
+        },
+        {
+          "id": "ja-p7-026-q5",
+          "prompt": "料金は、いつ払いますか。",
+          "options": [
+            "一回目の日",
+            "毎回",
+            "申し込みの日",
+            "三回目が終わったあと"
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "当日 with the first class on 18 May: all three together.",
+            "ms": "Pada hari pertama, 18 Mei, bayaran untuk ketiga-tiga kelas dibuat sekali."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-027",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "schedule",
+          "title": "高速バス　東京駅→富士山口",
+          "body": "１便　7:00発　9:20着　二千円\n\n２便　8:30発　10:50着　二千円\n\n３便　10:00発　12:20着　二千円\n\n乗車券は、出発の二日前まで変更できます。変更は無料です。当日の変更はできません。"
+        },
+        {
+          "kind": "web",
+          "title": "富士の里　そば打ち体験",
+          "body": "自分で打ったそばを、その場で食べられます。\n\n時間：11:30～13:00\n\n料金：二千五百円（大人）、千五百円（小学生）\n\n場所：富士山口から歩いて十五分\n\n開始の十分前までにお越しください。前の日の午後五時を過ぎてからのキャンセルは、全額いただきます。"
+        },
+        {
+          "kind": "email",
+          "head": [
+            "差出人：加藤",
+            "宛先：アミール",
+            "日付：十月三日（水）"
+          ],
+          "body": "アミールさん\n\n土曜日のそば打ち、楽しみですね。バスの切符、三便を二枚買っておきました。\n\nところで、さっきホームページを見たら、そば打ちは十一時半に始まるそうです。十二時だと思い込んでいました。すみません。今日中に、切符を変えておきます。\n\n七時は早すぎますよね。真ん中の便にしましょう。帰りは、温泉に寄ってもいいかなと思っています。タオルを忘れずに。\n\n加藤"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-027-q1",
+          "prompt": "加藤さんは、なぜバスを変えますか。",
+          "options": [
+            "席がないから",
+            "そば打ちに間に合わないから",
+            "値段が高いから",
+            "アミールさんに頼まれたから"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Bus 3 arrives at 12:20, but the class starts at 11:30.",
+            "ms": "Bas 3 tiba pada 12.20, tetapi kelas bermula pada 11.30."
+          }
+        },
+        {
+          "id": "ja-p7-027-q2",
+          "prompt": "二人は、土曜日の何時ごろ富士山口に着きますか。",
+          "options": [
+            "十時五十分",
+            "九時二十分",
+            "十一時半",
+            "十二時二十分"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The middle bus is number 2, arriving at 10:50.",
+            "ms": "Bas yang di tengah ialah Bas 2, tiba pada 10.50."
+          }
+        },
+        {
+          "id": "ja-p7-027-q3",
+          "prompt": "切符の変更について、正しいものはどれですか。",
+          "options": [
+            "土曜日の朝でもできる。",
+            "できるが、千五百円かかる。",
+            "もう間に合わない。",
+            "まだ間に合い、お金もかからない。"
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Changes are free up to two days before; it is Wednesday and the trip is on Saturday.",
+            "ms": "Pertukaran percuma sehingga dua hari sebelumnya; hari ini Rabu dan perjalanan pada hari Sabtu."
+          }
+        },
+        {
+          "id": "ja-p7-027-q4",
+          "prompt": "加藤さんは、帰りに何をしたいですか。",
+          "options": [
+            "山に登る",
+            "そばを買う",
+            "お風呂に入る",
+            "写真を撮る"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "温泉に寄る, and bring a towel: a hot spring bath.",
+            "ms": "温泉に寄る dan bawa tuala: mandi air panas."
+          }
+        },
+        {
+          "id": "ja-p7-027-q5",
+          "prompt": "金曜日の夜にそば打ちをキャンセルすると、どうなりますか。",
+          "options": [
+            "別の日に変えられる。",
+            "料金を全部払う。",
+            "半分だけ払う。",
+            "何も払わなくていい。"
+          ],
+          "answer": 1,
+          "skill": "detail",
+          "why": {
+            "en": "After 5 p.m. the day before, the full fee is charged.",
+            "ms": "Selepas pukul 5 petang sehari sebelumnya, bayaran penuh dikenakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-028",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "memo",
+          "title": "社内連絡",
+          "head": [
+            "宛先：全社員",
+            "差出人：総務部",
+            "日付：二月一日"
+          ],
+          "body": "四月から、社員食堂の営業を週三日（月・水・金）に減らします。在宅勤務が増え、火曜と木曜の利用者が一日三十人を下回っているためです。\n\n火曜と木曜は、食堂の場所を、打ち合わせや休憩に自由にお使いください。電子レンジも使えます。\n\nご意見は、二月十五日までに総務部へお寄せください。"
+        },
+        {
+          "kind": "email",
+          "head": [
+            "差出人：製造部　岡田",
+            "宛先：総務部",
+            "日付：二月八日"
+          ],
+          "body": "総務部御中\n\n食堂の件で、一つお願いがあります。\n\n製造部は在宅勤務ができず、二十二人が毎日出社しています。工場の近くには店がなく、昼休みは四十五分です。火曜と木曜も、せめて弁当だけでも買えるようにしていただけないでしょうか。\n\n岡田"
+        },
+        {
+          "kind": "email",
+          "head": [
+            "差出人：総務部　三浦",
+            "宛先：製造部　岡田様",
+            "日付：二月十四日"
+          ],
+          "body": "岡田様\n\nご意見ありがとうございました。お恥ずかしい話ですが、利用者の数だけを見て、それがだれなのかを見ていませんでした。\n\n近くの弁当店「はな」に相談したところ、二十個以上なら配達できるとのことです。前の日の三時までに人数をまとめていただければ、火曜と木曜の十二時に、工場の入り口まで届きます。一つ六百円で、うち二百円は会社が負担します。\n\n三浦"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-028-q1",
+          "prompt": "社内連絡の内容は何ですか。",
+          "options": [
+            "在宅勤務をやめること",
+            "食堂の値段を上げること",
+            "新しい食堂を作ること",
+            "食堂を開ける日を減らすこと"
+          ],
+          "answer": 3,
+          "skill": "main-idea",
+          "why": {
+            "en": "The canteen will open three days a week instead of every day.",
+            "ms": "Kantin akan dibuka tiga hari seminggu sahaja."
+          }
+        },
+        {
+          "id": "ja-p7-028-q2",
+          "prompt": "火曜と木曜に食堂を使っていたのは、主にだれだと考えられますか。",
+          "options": [
+            "在宅勤務の人",
+            "製造部の人",
+            "弁当店の人",
+            "総務部の人"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Fewer than thirty used it, and the 22 production staff come in every day.",
+            "ms": "Kurang daripada tiga puluh orang menggunakannya, dan 22 pekerja pengeluaran datang setiap hari."
+          }
+        },
+        {
+          "id": "ja-p7-028-q3",
+          "prompt": "三浦さんは、何を反省していますか。",
+          "options": [
+            "数字の後ろにいる人を考えなかったこと",
+            "返事が遅くなったこと",
+            "食堂を開けすぎたこと",
+            "弁当店に連絡しなかったこと"
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "They looked at how many people there were, not who they were.",
+            "ms": "Mereka melihat jumlah sahaja, bukan siapa orangnya."
+          }
+        },
+        {
+          "id": "ja-p7-028-q4",
+          "prompt": "社員は、弁当一つにいくら払いますか。",
+          "options": [
+            "二百円",
+            "八百円",
+            "四百円",
+            "六百円"
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "600 yen, and the company pays 200 of it.",
+            "ms": "600 yen, dan syarikat menanggung 200 yen."
+          }
+        },
+        {
+          "id": "ja-p7-028-q5",
+          "prompt": "製造部で弁当を頼む人が十五人の日は、どうなると考えられますか。",
+          "options": [
+            "食堂が開く。",
+            "三時に届く。",
+            "会社が全額払う。",
+            "配達してもらえない。"
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The shop delivers only for twenty or more.",
+            "ms": "Kedai itu hanya menghantar untuk dua puluh atau lebih."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-029",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "form",
+          "title": "落とし物の届け　さくら駅",
+          "body": "届けた日：十一月五日\n\n品物：手袋（片方だけ、右手）\n\n色：赤\n\n拾った場所：二番線のベンチ\n\n特徴：手首のところに、白い糸で小さな鳥が縫ってある。"
+        },
+        {
+          "kind": "letter",
+          "head": [
+            "さくら駅の皆様"
+          ],
+          "body": "手袋を見つけてくださって、本当にありがとうございました。\n\nあの鳥は、祖母が縫ってくれたものです。祖母は去年亡くなり、もう同じ物は作れません。片方だけでは使えないと思われたかもしれませんが、左手は、ずっとかばんに入れて持っていました。\n\n先日、駅員さんに「届けてくれたのは、小学生の男の子ですよ」と伺いました。もしまた会うことがあれば、この手紙と、小さな包みを渡していただけないでしょうか。\n\n高橋"
+        },
+        {
+          "kind": "chat",
+          "title": "さくら駅　駅員グループ",
+          "body": "森（16:40）：例の男の子、今日の電車に乗ってたよ。\n\n原（16:42）：手紙、渡せた？\n\n森（16:43）：うん。その場で読んで、ちょっと赤くなってた。\n\n原（16:44）：包みは何だったの？\n\n森（16:45）：手袋。青で、手首に白い鳥。高橋さんが自分で縫ったんだって。\n\n原（16:47）：おばあさんに習ったのかな。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-029-q1",
+          "prompt": "高橋さんがかばんに入れていたのは、何ですか。",
+          "options": [
+            "左手の手袋",
+            "右手の手袋",
+            "青い手袋",
+            "祖母の手紙"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The right one was lost; she kept the left one in her bag.",
+            "ms": "Yang hilang ialah sebelah kanan; yang kiri disimpan di dalam begnya."
+          }
+        },
+        {
+          "id": "ja-p7-029-q2",
+          "prompt": "手袋は、なぜ大切なのですか。",
+          "options": [
+            "男の子にもらったから",
+            "値段が高かったから",
+            "祖母が作った物で、もう作れないから",
+            "冬の仕事に必要だから"
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "Her grandmother sewed the bird, and she died last year.",
+            "ms": "Neneknya yang menjahit burung itu, dan nenek meninggal dunia tahun lepas."
+          }
+        },
+        {
+          "id": "ja-p7-029-q3",
+          "prompt": "手袋を拾ったのは、だれですか。",
+          "options": [
+            "高橋さんの祖母",
+            "小学生の男の子",
+            "駅員の原さん",
+            "駅員の森さん"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The letter says a schoolboy handed it in.",
+            "ms": "Surat itu menyatakan seorang murid sekolah rendah yang menyerahkannya."
+          }
+        },
+        {
+          "id": "ja-p7-029-q4",
+          "prompt": "男の子がもらった手袋は、落とし物の手袋とどこが同じですか。",
+          "options": [
+            "祖母が縫ったところ",
+            "片方だけのところ",
+            "白い鳥がついているところ",
+            "色"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Both have a white bird at the wrist; the new pair is blue and 高橋さん sewed it.",
+            "ms": "Kedua-duanya ada burung putih di pergelangan; yang baharu berwarna biru dan dijahit oleh 高橋さん."
+          }
+        },
+        {
+          "id": "ja-p7-029-q5",
+          "prompt": "手紙の「伺いました」は、ここではどういう意味ですか。",
+          "options": [
+            "行きました",
+            "もらいました",
+            "見ました",
+            "聞きました"
+          ],
+          "answer": 3,
+          "skill": "synonym",
+          "why": {
+            "en": "伺う is the humble form of both «to hear» and «to visit». Here she heard it from the staff.",
+            "ms": "伺う ialah bentuk rendah diri bagi «mendengar» dan «melawat». Di sini dia mendengarnya daripada petugas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p7-030",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "赤字の路線を救った弁当",
+          "body": "海沿いを走る青浜鉄道は、五年前、廃線まであと一年と言われていた。乗客は一日二百人。社長の松井さんが最初にしたのは、電車の本数を増やすことでも、運賃を下げることでもなかった。\n\n沿線の漁師の妻たちに、弁当を頼んだのだ。その日に捕れた魚で中身が変わるため、写真は出せない。「何が入っているか分からない弁当」は、かえって評判になり、週末には弁当を食べるために電車に乗る人が増えた。\n\n「電車に乗る理由がないなら、理由のほうを作ればいい」と松井さんは言う。"
+        },
+        {
+          "kind": "web",
+          "title": "青浜鉄道　お弁当列車",
+          "body": "運転日：土曜・日曜\n\n青浜駅 11:00発 → 岬駅 12:10着\n\n料金：三千二百円（運賃と弁当を含む）\n\n予約：三日前まで\n\n※中身は当日のお楽しみです。魚が捕れなかった日は、野菜の弁当になります。魚が食べられない方は、予約のときにお知らせください。"
+        },
+        {
+          "kind": "review",
+          "title": "外れの日？",
+          "head": [
+            "投稿者：旅するパン屋"
+          ],
+          "body": "土曜日に乗りました。前の日まで海が荒れていたそうで、ふたを開けると、大根と里芋と卵焼き。隣の席の人は、少しがっかりしていました。\n\nでも、食べてみて驚きました。大根に、しっかり魚のだしがしみていたんです。聞けば、漁に出られない日のために、骨まで取っておくのだとか。\n\nもう一度乗ります。次は、晴れた日の弁当と比べてみたいので。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p7-030-q1",
+          "prompt": "松井さんの考え方に合っているものはどれですか。",
+          "options": [
+            "電車で行きたくなる目的を作る。",
+            "写真がなければ、売れない。",
+            "安くすれば、客は増える。",
+            "電車の数を増やすのが一番だ。"
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "理由のほうを作ればいい: give people a reason to ride.",
+            "ms": "理由のほうを作ればいい: beri orang sebab untuk naik."
+          }
+        },
+        {
+          "id": "ja-p7-030-q2",
+          "prompt": "投稿した人の弁当に魚が入っていなかったのは、なぜですか。",
+          "options": [
+            "魚が嫌いだと伝えたから",
+            "漁ができなかったから",
+            "日曜日だったから",
+            "予約が遅かったから"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The sea was rough, and the website says a vegetable lunch is served when there is no catch.",
+            "ms": "Laut bergelora, dan laman web menyatakan bekal sayur dihidangkan apabila tiada tangkapan."
+          }
+        },
+        {
+          "id": "ja-p7-030-q3",
+          "prompt": "記事の「かえって評判になり」は、どういう意味ですか。",
+          "options": [
+            "逆に、人気が出た",
+            "評判が元に戻った",
+            "すぐに、悪く言われた",
+            "家に帰って、話した"
+          ],
+          "answer": 0,
+          "skill": "synonym",
+          "why": {
+            "en": "かえって: the opposite of what you might expect. No photo made it more popular.",
+            "ms": "かえって: sebaliknya daripada jangkaan. Tanpa gambar, ia lebih popular."
+          }
+        },
+        {
+          "id": "ja-p7-030-q4",
+          "prompt": "投稿した人は、三千二百円で何を得ましたか。",
+          "options": [
+            "弁当だけ",
+            "電車の運賃と弁当",
+            "弁当二つ",
+            "往復の切符"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The price covers the fare and the lunch.",
+            "ms": "Harga itu termasuk tambang dan bekal."
+          }
+        },
+        {
+          "id": "ja-p7-030-q5",
+          "prompt": "投稿した人は、弁当をどう思いましたか。",
+          "options": [
+            "値段が高すぎた。",
+            "量が少なかった。",
+            "魚がなくて残念だった。",
+            "工夫に感心した。"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "The daikon was cooked in stock from saved fish bones; the reviewer was impressed. It was the next passenger who was disappointed.",
+            "ms": "Lobak itu dimasak dengan air rebusan tulang ikan yang disimpan; pengulas kagum. Yang kecewa ialah penumpang di sebelah."
           }
         }
       ]

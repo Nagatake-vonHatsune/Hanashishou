@@ -613,6 +613,23 @@
             "ja": "用紙、トナー、配送料は記載されています。プリンター用紙はありますが、プリンター本体はありません。",
             "ms": "Kertas, toner dan penghantaran disenaraikan. Ada kertas pencetak, tetapi tiada pencetak."
           }
+        },
+        {
+          "id": "p7-008-q5",
+          "prompt": "In the email, the word \"settled\" is closest in meaning to",
+          "options": [
+            "sent",
+            "counted",
+            "seated",
+            "solved"
+          ],
+          "answer": 3,
+          "skill": "synonym",
+          "why": {
+            "en": "She will pay once the problem is dealt with.",
+            "ja": "問題が解決したら支払う、という意味です。",
+            "ms": "Dia akan membayar apabila masalah itu selesai."
+          }
         }
       ]
     },
@@ -873,6 +890,23 @@
             "en": "The website gives the group size, the start week and the fees, but it never says the courses are online.",
             "ja": "ウェブサイトにはクラスの人数、開始週、料金は書かれていますが、オンライン授業とは書かれていません。",
             "ms": "Laman web menyatakan saiz kumpulan, minggu mula dan yuran, tetapi tidak pernah menyatakan bahawa kursus itu dalam talian."
+          }
+        },
+        {
+          "id": "p7-011-q5",
+          "prompt": "How much will the company most likely pay in all?",
+          "options": [
+            "RM3,060",
+            "RM3,600",
+            "RM900",
+            "RM4,080"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Four people on Level 1 (RM900 each) is RM3,600, less 15 percent.",
+            "ja": "Level 1 の RM900 を 4 人分で RM3,600、そこから 15% 引きです。",
+            "ms": "Empat orang di Level 1 (RM900 seorang) ialah RM3,600, ditolak 15 peratus."
           }
         }
       ]
@@ -1546,6 +1580,23 @@
             "ja": "病院は 20 台以上で 15% 引きです。電池の保証は 2 年だけです。",
             "ms": "Hospital mendapat diskaun 15% bagi 20 lampu atau lebih. Bateri hanya dijamin selama dua tahun."
           }
+        },
+        {
+          "id": "p7-019-q5",
+          "prompt": "What did Ms. Rosnah offer the lamp company?",
+          "options": [
+            "A place to build a factory",
+            "A share of the hospital's budget",
+            "The names of eleven other hospitals",
+            "Honest opinions from the people who use the path"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "She offered \"200 tired, honest people\" who would say what was wrong.",
+            "ja": "実際に使う 200 人の正直な意見を提供しました。",
+            "ms": "Dia menawarkan pendapat jujur daripada 200 orang yang menggunakan laluan itu."
+          }
         }
       ]
     },
@@ -1620,6 +1671,698 @@
             "en": "\"Any day except Thursday\", because deliveries come then.",
             "ja": "配達が来る木曜以外なら、いつでもいいと言っています。",
             "ms": "Mana-mana hari kecuali Khamis, kerana barang dihantar pada hari itu."
+          }
+        },
+        {
+          "id": "p7-020-q4",
+          "prompt": "What is indicated about unit 3?",
+          "options": [
+            "The shop can wait to have it repaired.",
+            "It needs a new motor.",
+            "It is in the main part of the shop.",
+            "It was cleaned last week."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "She asks them to leave unit 3 for now, because it will be moved next year.",
+            "ja": "来年移す予定なので、3 号機は今はそのままでよいと書いています。",
+            "ms": "Dia meminta unit 3 dibiarkan dahulu kerana akan dipindahkan tahun depan."
+          }
+        },
+        {
+          "id": "p7-020-q5",
+          "prompt": "Is Ms. Chew's reply in time for the prices on the estimate?",
+          "options": [
+            "No, because the prices changed on 10 August.",
+            "No, because she is four days late.",
+            "Yes, because the estimate has no end date.",
+            "Yes, because fewer than 14 days have passed."
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The estimate is good for 14 days from 4 August, and she writes on 12 August.",
+            "ja": "見積もりは 8 月 4 日から 14 日間有効で、返事は 8 月 12 日です。",
+            "ms": "Sebut harga sah selama 14 hari dari 4 Ogos, dan dia menulis pada 12 Ogos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-021",
+      "part": 7,
+      "band": 2,
+      "docs": [
+        {
+          "kind": "notice",
+          "title": "Car park closed this weekend",
+          "body": "The car park at Wisma Kenanga will be closed from 6 p.m. on Friday, 12 June, to 6 a.m. on Monday, 15 June. New lines will be painted on all three levels.\n\nPlease move your car before 6 p.m. on Friday. Cars left inside cannot be taken out until Monday.\n\nDuring the weekend, staff with a parking card may use the car park at Menara Kenanga across the road at no cost. Visitors will pay the usual rate there."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-021-q1",
+          "prompt": "Why will the car park be closed?",
+          "options": [
+            "It will be painted.",
+            "There is a public holiday.",
+            "A level will be added.",
+            "It is being sold."
+          ],
+          "answer": 0,
+          "skill": "purpose",
+          "why": {
+            "en": "\"New lines will be painted on all three levels.\"",
+            "ja": "3 つの階すべてに新しい線を引くためです。",
+            "ms": "Garisan baharu akan dicat di ketiga-tiga tingkat."
+          }
+        },
+        {
+          "id": "p7-021-q2",
+          "prompt": "What will happen to a car left inside on Friday night?",
+          "options": [
+            "It will be painted by mistake.",
+            "It will be moved across the road.",
+            "It must stay there until Monday.",
+            "Its owner will have to pay."
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "\"Cars left inside cannot be taken out until Monday.\"",
+            "ja": "月曜まで出せないと書かれています。",
+            "ms": "Kereta itu tidak boleh dikeluarkan sehingga hari Isnin."
+          }
+        },
+        {
+          "id": "p7-021-q3",
+          "prompt": "Who can park at Menara Kenanga for free?",
+          "options": [
+            "Anyone who comes on Friday",
+            "All visitors",
+            "People who paint the lines",
+            "Staff with a parking card"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "Staff with a card pay nothing; visitors pay the usual rate.",
+            "ja": "駐車カードを持つ社員は無料、来客は通常料金です。",
+            "ms": "Kakitangan yang ada kad tidak perlu membayar; pelawat membayar kadar biasa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-022",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "email",
+          "head": [
+            "From: Joanne Lee, Rimba Books",
+            "To: Kenta Mori",
+            "Date: 3 August",
+            "Subject: Your talk on 21 August"
+          ],
+          "body": "Dear Mr. Mori,\n\nWe are delighted that you will talk about your new cookbook at our shop. So far, 46 people have signed up, and our reading corner seats 40. I would therefore like to move the talk to the café upstairs, which is larger but has no projector. Would you be able to manage without your photographs?\n\nIf not, we could stay in the reading corner and add a second talk at 4 p.m. on the same day. I am happy with either plan, but I do need to print the posters on Friday.\n\nKind regards,\nJoanne Lee"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-022-q1",
+          "prompt": "What is the main purpose of the email?",
+          "options": [
+            "To cancel a talk",
+            "To invite Mr. Mori to a café opening",
+            "To ask Mr. Mori to choose a plan",
+            "To order more copies of a book"
+          ],
+          "answer": 2,
+          "skill": "purpose",
+          "why": {
+            "en": "She offers the café or a second talk and needs his answer.",
+            "ja": "会場を変えるか、2 回行うかを選んでもらうためです。",
+            "ms": "Dia menawarkan dua pilihan dan memerlukan jawapan."
+          }
+        },
+        {
+          "id": "p7-022-q2",
+          "prompt": "What does Mr. Mori probably plan to do in his talk?",
+          "options": [
+            "Speak for two hours",
+            "Sell his old books",
+            "Cook for the guests",
+            "Show some pictures"
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "She asks if he can manage \"without your photographs\".",
+            "ja": "写真なしでもできるか聞いているので、写真を見せる予定だと分かります。",
+            "ms": "Dia bertanya sama ada Mr. Mori boleh bercakap tanpa gambarnya."
+          }
+        },
+        {
+          "id": "p7-022-q3",
+          "prompt": "The word \"manage\" in the first paragraph is closest in meaning to",
+          "options": [
+            "cope",
+            "reach",
+            "own",
+            "direct"
+          ],
+          "answer": 0,
+          "skill": "synonym",
+          "why": {
+            "en": "\"Manage without\" something means to do well enough without it. It isn't about being a boss here.",
+            "ja": "manage without は「〜なしで何とかする」です。「経営する」ではありません。",
+            "ms": "\"Manage without\" bermaksud dapat melakukannya tanpa sesuatu, bukan mengurus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-023",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "The hour nobody books",
+          "body": "Kelab Raket Damai has eight badminton courts and, until last year, one stubborn problem. Every evening the courts were full. Between two and five in the afternoon, they stood empty, with the lights on.\n\nThe manager, Leela Nair, tried halving the price. Nobody came. \"The people who play at eight don't have a cheaper job at three,\" she says. So she stopped looking at her members and started looking at the neighbourhood. There were two schools, a retirement home and a hospital whose night staff finish their sleep at two.\n\nToday the nurses play on Mondays, the retired on Wednesdays, and the schools take the rest. The club charges them the full price. What it gives them instead is tea, a coach, and the feeling that the hour was made for them."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-023-q1",
+          "prompt": "What is the article mainly about?",
+          "options": [
+            "How a club cut the cost of its lights",
+            "Why badminton is popular with nurses",
+            "Why members left a sports club",
+            "How a club found people for its quiet hours"
+          ],
+          "answer": 3,
+          "skill": "main-idea",
+          "why": {
+            "en": "The club filled its empty afternoons by looking for new groups nearby.",
+            "ja": "空いていた午後の時間に、近所の新しい利用者を見つけた話です。",
+            "ms": "Kelab itu mengisi waktu petang yang kosong dengan kumpulan baharu di kawasan itu."
+          }
+        },
+        {
+          "id": "p7-023-q2",
+          "prompt": "What does Ms. Nair mean by \"don't have a cheaper job at three\"?",
+          "options": [
+            "The price was still too high.",
+            "Members earn less than before.",
+            "Evening players are at work in the afternoon.",
+            "Staff should be paid by the hour."
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "A lower price can't help people who are busy at that time.",
+            "ja": "その時間は仕事なので、安くしても来られないという意味です。",
+            "ms": "Harga murah tidak membantu orang yang sedang bekerja pada waktu itu."
+          }
+        },
+        {
+          "id": "p7-023-q3",
+          "prompt": "What is NOT offered to the afternoon groups?",
+          "options": [
+            "A lower price",
+            "Regular days",
+            "A coach",
+            "Tea"
+          ],
+          "answer": 0,
+          "skill": "not-true",
+          "why": {
+            "en": "They pay the full price, and get tea, a coach and their own days.",
+            "ja": "料金は通常どおりです。お茶、コーチ、決まった曜日があります。",
+            "ms": "Mereka membayar harga penuh, tetapi mendapat teh, jurulatih dan hari tetap."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-024",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "ad",
+          "title": "Kampung Weekend: Stay with a family in Sekinchan",
+          "body": "Two days and one night among the rice fields, two hours from Kuala Lumpur.\n\nPrice: RM180 for each adult, RM90 for children under 12. This includes dinner, breakfast and a bicycle for each guest.\n\nChoose one activity: fishing at dawn, cooking with your host, or a walk through the rice fields. A second activity costs RM30 per person.\n\nGroups of eight or more receive a free boat trip."
+        },
+        {
+          "kind": "form",
+          "title": "Kampung Weekend: Booking form",
+          "body": "Name: Shalini Pillai\n\nAdults: 6\n\nChildren under 12: 2\n\nDates: 5 and 6 July\n\nActivity: Cooking with your host\n\nSecond activity: Fishing at dawn (2 people only)\n\nNotes: One of us does not eat fish."
+        },
+        {
+          "kind": "email",
+          "head": [
+            "From: Kampung Weekend",
+            "To: Shalini Pillai",
+            "Date: 20 June",
+            "Subject: Your booking"
+          ],
+          "body": "Dear Shalini,\n\nThank you for your booking. Everything is arranged, and the family is looking forward to meeting you. They will prepare a chicken curry as well, so that everybody can enjoy dinner.\n\nThere is one change. The rice will be cut early this year, so the fields will be busy with machines on Saturday. The boat trip will start from the harbour instead of the river, at 4 p.m. It will be a little longer than usual, so bring a hat.\n\nSee you in July!\nHafiz"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-024-q1",
+          "prompt": "What is included in the price?",
+          "options": [
+            "A second activity",
+            "Transport from Kuala Lumpur",
+            "Lunch",
+            "A bicycle"
+          ],
+          "answer": 3,
+          "skill": "detail",
+          "why": {
+            "en": "Dinner, breakfast and a bicycle are included. Lunch isn't mentioned.",
+            "ja": "夕食、朝食、自転車が含まれています。昼食の記載はありません。",
+            "ms": "Makan malam, sarapan dan basikal termasuk. Makan tengah hari tidak disebut."
+          }
+        },
+        {
+          "id": "p7-024-q2",
+          "prompt": "How much will the group pay for the second activity?",
+          "options": [
+            "RM60",
+            "Nothing",
+            "RM30",
+            "RM240"
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "It costs RM30 a person, and two people will go fishing.",
+            "ja": "1 人 RM30 で、釣りに行くのは 2 人です。",
+            "ms": "Harganya RM30 seorang, dan dua orang akan memancing."
+          }
+        },
+        {
+          "id": "p7-024-q3",
+          "prompt": "Why will Ms. Pillai's group go on a boat?",
+          "options": [
+            "The fields are closed.",
+            "They chose it on the form.",
+            "There are eight of them.",
+            "They paid extra for it."
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Six adults and two children make eight, so the trip is free.",
+            "ja": "大人 6 人と子ども 2 人で 8 人なので、無料の船が付きます。",
+            "ms": "Enam dewasa dan dua kanak-kanak ialah lapan orang, jadi perjalanan bot percuma."
+          }
+        },
+        {
+          "id": "p7-024-q4",
+          "prompt": "Why will the family make a chicken curry?",
+          "options": [
+            "The fishing trip was cancelled.",
+            "A guest doesn't eat fish.",
+            "It is part of the cooking activity.",
+            "The children asked for it."
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The form says one person doesn't eat fish, and the email wants \"everybody\" to enjoy dinner.",
+            "ja": "フォームに「魚を食べない人が 1 人いる」とあるからです。",
+            "ms": "Borang menyatakan seorang tidak makan ikan."
+          }
+        },
+        {
+          "id": "p7-024-q5",
+          "prompt": "What is different about the boat trip this time?",
+          "options": [
+            "It starts from another place.",
+            "It has been moved to Sunday.",
+            "It will be shorter.",
+            "It is for adults only."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "It will leave from the harbour instead of the river.",
+            "ja": "川ではなく港から出発します。",
+            "ms": "Bot akan bertolak dari pelabuhan, bukan sungai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-025",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "memo",
+          "head": [
+            "To: All team leaders",
+            "From: Grace Ong, Facilities",
+            "Date: 1 April",
+            "Re: Desk sharing"
+          ],
+          "body": "From 1 June, Level 6 will be closed and all teams will share the desks on Levels 4 and 5. Our records show that on a normal day, only 55 percent of desks are used.\n\nEach team will have two fixed days a week when its members sit together. On other days, staff may book any free desk in the app from 6 p.m. the evening before.\n\nPlease send me your team's first and second choice of days by 15 April. Teams of more than ten people cannot have Tuesday, as the large area is used for training."
+        },
+        {
+          "kind": "email",
+          "head": [
+            "From: Rashid Karim, Design",
+            "To: Grace Ong",
+            "Date: 9 April",
+            "Subject: Our days"
+          ],
+          "body": "Hi Grace,\n\nThe Design team (12 people) would like Tuesday and Thursday. If that isn't possible, Wednesday and Thursday would suit us as well.\n\nMay I raise one concern? Three of us use large drawing screens that take twenty minutes to set up. Moving them every day would cost us more than the rent we save. Could those three keep the same desks all week?\n\nRashid"
+        },
+        {
+          "kind": "email",
+          "head": [
+            "From: Grace Ong",
+            "To: Rashid Karim",
+            "Date: 10 April",
+            "Subject: Re: Our days"
+          ],
+          "body": "Hi Rashid,\n\nThanks for being the first to reply. Your second choice is fine.\n\nAs for the screens, you've made a fair point, and you aren't the only team it affects. I can't give fixed desks to people, but I can give them to equipment. We'll put four desks by the window on Level 4 with drawing screens that stay there. Anyone may book them, but designers will be able to do so from noon.\n\nGrace"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-025-q1",
+          "prompt": "What is the purpose of the memo?",
+          "options": [
+            "To report a problem with an app",
+            "To explain how desks will be used",
+            "To announce a new rent",
+            "To invite staff to training"
+          ],
+          "answer": 1,
+          "skill": "purpose",
+          "why": {
+            "en": "Level 6 closes and teams will share desks.",
+            "ja": "6 階を閉め、机を共有する新しい使い方を説明しています。",
+            "ms": "Tingkat 6 ditutup dan pasukan akan berkongsi meja."
+          }
+        },
+        {
+          "id": "p7-025-q2",
+          "prompt": "Why can't the Design team have its first choice?",
+          "options": [
+            "It replied too late.",
+            "Another team has Thursday.",
+            "It has too many people for Tuesday.",
+            "It needs special screens."
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Teams of more than ten can't have Tuesday, and Design has 12 people.",
+            "ja": "10 人を超えるチームは火曜を選べず、デザインは 12 人です。",
+            "ms": "Pasukan lebih daripada sepuluh orang tidak boleh memilih Selasa; pasukan Reka Bentuk ada 12 orang."
+          }
+        },
+        {
+          "id": "p7-025-q3",
+          "prompt": "In the first email, the word \"raise\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "increase",
+            "lift",
+            "collect",
+            "mention"
+          ],
+          "answer": 3,
+          "skill": "synonym",
+          "why": {
+            "en": "To raise a concern is to bring it up.",
+            "ja": "raise a concern は「懸念を伝える」です。",
+            "ms": "\"Raise a concern\" bermaksud menyebut kebimbangan."
+          }
+        },
+        {
+          "id": "p7-025-q4",
+          "prompt": "How much earlier than other staff can designers book the special desks?",
+          "options": [
+            "One day",
+            "A week",
+            "Six hours",
+            "Twenty minutes"
+          ],
+          "answer": 2,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Others book from 6 p.m. the evening before; designers can book from noon.",
+            "ja": "ほかの人は前日の午後 6 時から、デザイナーは正午からです。",
+            "ms": "Kakitangan lain boleh menempah dari pukul 6 petang; pereka dari tengah hari."
+          }
+        },
+        {
+          "id": "p7-025-q5",
+          "prompt": "What is suggested about Grace Ong?",
+          "options": [
+            "She changes a plan when there is a good reason.",
+            "She thinks Rashid's team should be smaller.",
+            "She wants fewer people in the office.",
+            "She works on Level 6."
+          ],
+          "answer": 0,
+          "skill": "inference",
+          "why": {
+            "en": "She calls his point fair and finds a way to help within the rule.",
+            "ja": "もっともな意見だと認め、決まりの中で解決策を出しています。",
+            "ms": "Dia mengakui hujah Rashid wajar dan mencari jalan penyelesaian."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-026",
+      "part": 7,
+      "band": 3,
+      "docs": [
+        {
+          "kind": "schedule",
+          "title": "Shuttle to Taman Botani, Saturdays",
+          "body": "Leaves the station: 8.30, 9.30, 10.30, 11.30\n\nArrives at the gardens: 8.50, 9.50, 10.50, 11.50\n\nLast shuttle back: 4.00 p.m.\n\nThe shuttle has 20 seats. Please be at the stop five minutes early. No bicycles, please."
+        },
+        {
+          "kind": "web",
+          "title": "Taman Botani: Orchid Weekend, 10 and 11 October",
+          "body": "Guided walks: 10 a.m. and 2 p.m., free with your ticket, 15 people each. No booking: put your name on the list at the gate.\n\nWorkshop: Look after your orchids, 11.30 a.m., RM25. Take a small plant home.\n\nTickets: adults RM10, over-60s free. The gardens are open from 8 a.m. to 5 p.m."
+        },
+        {
+          "kind": "chat",
+          "body": "Aisyah (9:12): Morning! I'm at the station. Where are you?\n\nWen (9:14): Still on the train, sorry. I won't make the 9.30.\n\nAisyah (9:15): Shall I wait for you?\n\nWen (9:16): No, go ahead and put our names on the list for the morning walk. I'll take the next one and find you.\n\nAisyah (9:17): But you'll miss the start.\n\nWen (9:18): I'll catch the end of it. The workshop is the part I really want. My last three orchids died!"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-026-q1",
+          "prompt": "When will Wen probably arrive at the gardens?",
+          "options": [
+            "At 10.30",
+            "At 10.50",
+            "At 9.50",
+            "At 11.50"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Wen will miss the 9.30 and take the next one, at 10.30, which arrives at 10.50.",
+            "ja": "9:30 に間に合わず、次の 10:30 に乗るので 10:50 着です。",
+            "ms": "Wen terlepas bas 9.30 dan menaiki bas 10.30, yang tiba pada 10.50."
+          }
+        },
+        {
+          "id": "p7-026-q2",
+          "prompt": "What will Aisyah do at the gate?",
+          "options": [
+            "Buy a ticket for the shuttle",
+            "Wait for Wen",
+            "Pay for a workshop",
+            "Sign up for a guided walk"
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Names for the walk go on a list at the gate, and Wen asks her to add theirs.",
+            "ja": "ガイドツアーは入口の名簿に名前を書きます。",
+            "ms": "Nama untuk jalan-jalan berpandu ditulis di pintu masuk."
+          }
+        },
+        {
+          "id": "p7-026-q3",
+          "prompt": "How much will Wen's favourite part of the day cost?",
+          "options": [
+            "Nothing",
+            "RM25",
+            "RM35",
+            "RM10"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "Wen most wants the workshop, which costs RM25.",
+            "ja": "一番楽しみなのは RM25 の講習です。",
+            "ms": "Wen paling mahu menyertai bengkel, yang berharga RM25."
+          }
+        },
+        {
+          "id": "p7-026-q4",
+          "prompt": "What is suggested about Wen?",
+          "options": [
+            "Wen has a bicycle.",
+            "Wen works at the gardens.",
+            "Wen is over 60.",
+            "Wen has trouble keeping plants alive."
+          ],
+          "answer": 3,
+          "skill": "inference",
+          "why": {
+            "en": "\"My last three orchids died!\"",
+            "ja": "育てたランが 3 つとも枯れたと言っています。",
+            "ms": "Tiga pokok orkidnya yang terakhir mati."
+          }
+        },
+        {
+          "id": "p7-026-q5",
+          "prompt": "What is true of the shuttle?",
+          "options": [
+            "It doesn't carry bicycles.",
+            "It is free for over-60s.",
+            "It must be booked the day before.",
+            "It runs until 5 p.m."
+          ],
+          "answer": 0,
+          "skill": "detail",
+          "why": {
+            "en": "\"No bicycles, please.\" The last one back is at 4 p.m.",
+            "ja": "自転車は載せられません。帰りの最終は 4 時です。",
+            "ms": "Basikal tidak dibenarkan. Bas terakhir balik ialah pukul 4 petang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7-027",
+      "part": 7,
+      "band": 4,
+      "docs": [
+        {
+          "kind": "article",
+          "title": "A second life for school desks",
+          "body": "When Sekolah Bukit Damar replaced its wooden desks last January, 300 old ones were waiting for the rubbish truck. Carpenter Amir Hassan asked if he could take ten. He returned a week later for the rest.\n\nHis small workshop in Kajang now turns them into shelves, stools and picture frames. He leaves the marks that pupils cut into the wood, including names, hearts and one very careful drawing of a cat. \"People ask me to sand them off,\" he says. \"I tell them there's a furniture shop next door.\"\n\nPart of every sale goes back to the school library."
+        },
+        {
+          "kind": "web",
+          "title": "Amir Hassan Workshop: Shop",
+          "body": "Stool: RM120\n\nShelf, small: RM150\n\nShelf, large: RM260\n\nPicture frame: RM45\n\nEvery piece carries a number that shows which classroom it came from. RM10 from each item goes to Sekolah Bukit Damar. Free delivery in Kajang and Bangi. Other areas: RM25."
+        },
+        {
+          "kind": "review",
+          "title": "Exactly what I hoped for",
+          "head": [
+            "By: Lim Siew Har, Ipoh"
+          ],
+          "body": "I bought a stool and a frame. When the stool arrived, I turned it over and found the number 4C. That was my own classroom, thirty years ago! The marks are still there, and so, I'm fairly sure, is my cat.\n\nThe frame has a small crack at the back, but Mr. Amir answered my message in an hour and offered me a new one. I'm keeping it. It seems right."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p7-027-q1",
+          "prompt": "What does Mr. Amir suggest by mentioning the furniture shop next door?",
+          "options": [
+            "He used to work in a big shop.",
+            "His neighbour sells cheaper stools.",
+            "People who want perfect wood should buy elsewhere.",
+            "He will soon move his workshop."
+          ],
+          "answer": 2,
+          "skill": "inference",
+          "why": {
+            "en": "He keeps the marks on purpose, so buyers who dislike them should go elsewhere.",
+            "ja": "傷を残すのが彼のやり方なので、きれいな物がほしい人は別の店へ、という意味です。",
+            "ms": "Dia sengaja mengekalkan kesan itu; orang yang tidak suka boleh membeli di tempat lain."
+          }
+        },
+        {
+          "id": "p7-027-q2",
+          "prompt": "How much did Ms. Lim pay in all?",
+          "options": [
+            "RM210",
+            "RM165",
+            "RM145",
+            "RM190"
+          ],
+          "answer": 3,
+          "skill": "cross-reference",
+          "why": {
+            "en": "A stool (120), a frame (45) and delivery to Ipoh (25) make 190.",
+            "ja": "スツール 120、額 45、イポーへの配送 25 で 190 です。",
+            "ms": "Bangku RM120, bingkai RM45 dan penghantaran ke Ipoh RM25 ialah RM190."
+          }
+        },
+        {
+          "id": "p7-027-q3",
+          "prompt": "What is most likely true about Ms. Lim?",
+          "options": [
+            "She cut a drawing into a school desk.",
+            "She taught in classroom 4C.",
+            "She is a customer from Kajang.",
+            "She works in the school library."
+          ],
+          "answer": 0,
+          "skill": "cross-reference",
+          "why": {
+            "en": "The article mentions a careful drawing of a cat, and she writes about \"my cat\".",
+            "ja": "記事の「猫の絵」を、本人が「私の猫」と書いています。",
+            "ms": "Artikel menyebut lukisan kucing, dan dia menulis \"my cat\" (kucing saya)."
+          }
+        },
+        {
+          "id": "p7-027-q4",
+          "prompt": "How much money did her order give the school?",
+          "options": [
+            "RM10",
+            "RM20",
+            "RM45",
+            "RM25"
+          ],
+          "answer": 1,
+          "skill": "cross-reference",
+          "why": {
+            "en": "RM10 goes to the school for each item, and she bought two.",
+            "ja": "1 点につき RM10 で、2 点買っています。",
+            "ms": "RM10 bagi setiap barang, dan dia membeli dua."
+          }
+        },
+        {
+          "id": "p7-027-q5",
+          "prompt": "What is wrong with the frame?",
+          "options": [
+            "It has no number.",
+            "It is the wrong size.",
+            "It is slightly damaged.",
+            "It arrived late."
+          ],
+          "answer": 2,
+          "skill": "detail",
+          "why": {
+            "en": "It has \"a small crack at the back\".",
+            "ja": "裏に小さなひびがあります。",
+            "ms": "Ada retak kecil di bahagian belakang."
           }
         }
       ]

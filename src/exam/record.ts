@@ -5,6 +5,7 @@ import { missExam, missFocus, rightOnConcept } from '../mistakes';
 import { examConcept } from '../concepts';
 import type { ExamSet } from './types';
 import type { MixedQuestion } from './mixed';
+import { mockSeconds, scoreMock, type MockState } from './mock';
 import type { TargetLang } from '../content/types';
 
 export function saveRun(run: ExamRun, setIds: string[]) {
@@ -32,6 +33,35 @@ export function recordExamAnswers(sets: ExamSet[], answers: Record<string, numbe
       if (a === q.answer) rightOnConcept(target, examConcept(q, target), q.id);
       else missExam({ target, setId: set.id, questionId: q.id, concept: examConcept(q, target) });
     }
+}
+
+// ---------- Full mock (src/exam/mock.ts) ----------
+
+/** The full mock under way in a language, or the last one finished there. */
+export const savedMock = (target: TargetLang): MockState | undefined => getProfile().exam?.mocks?.[target];
+export const saveMock = (target: TargetLang, state: MockState | undefined) =>
+  update('exam', (e) => ({ ...e, runs: e?.runs ?? [], seen: e?.seen ?? {}, mocks: { ...e?.mocks, [target]: state } }));
+
+/** Mark sets as seen, so the next mock and practice take others first. */
+const markSeen = (sets: ExamSet[], at: number) =>
+  update('exam', (e) => ({ ...e, runs: e?.runs ?? [], seen: { ...e?.seen, ...Object.fromEntries(sets.map((s) => [s.id, at])) } }));
+
+/** A finished mock: its run in the recent results, its sets seen, its answers to Redo my mistakes, and itself kept for its results. */
+export function finishMock(target: TargetLang, state: MockState, sets: ExamSet[], at = Date.now()): MockState {
+  const done: MockState = { ...state, finishedAt: at };
+  const score = scoreMock(sets, state.answers, target);
+  const byConcept = Object.fromEntries(score.byConcept.map((c) => [c.concept, { right: c.right, total: c.total }]));
+  const run: ExamRun = { at, kind: 'mock', target, size: score.total, mode: 'timed', right: score.right, total: score.total, seconds: mockSeconds(state), byPart: score.byPart, byConcept };
+  saveRun(run, sets.map((s) => s.id));
+  recordExamAnswers(sets, state.answers, target);
+  saveMock(target, done);
+  return done;
+}
+
+/** A mock thrown away: no result, but the sets the learner has met count as seen. */
+export function dropMock(target: TargetLang, state: MockState, sets: ExamSet[], at = Date.now()) {
+  markSeen(sets.filter((s) => state.played.includes(s.id) || s.questions.some((q) => state.answers[q.id] !== undefined)), at);
+  saveMock(target, undefined);
 }
 
 // ---------- Mixed test (src/exam/mixed.ts) ----------

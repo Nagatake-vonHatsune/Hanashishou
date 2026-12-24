@@ -1383,6 +1383,884 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p3-017",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a petrol station shop",
+        "ja": "ガソリンスタンドの売店で"
+      },
+      "script": [
+        {
+          "who": "Juruwang",
+          "text": "Selamat pagi. Pam nombor berapa?"
+        },
+        {
+          "who": "Hafiz",
+          "text": "Nombor empat, lima puluh ringgit. Dan air mineral ini."
+        },
+        {
+          "who": "Juruwang",
+          "text": "Semua sekali lima puluh dua ringgit. Ada kad ahli?"
+        },
+        {
+          "who": "Hafiz",
+          "text": "Ada, tapi tertinggal di rumah."
+        },
+        {
+          "who": "Juruwang",
+          "text": "Tak apa. Beri nombor telefon pun boleh."
+        },
+        {
+          "who": "Hafiz",
+          "text": "Oh, senangnya. Kosong satu dua..."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-017-q1",
+          "prompt": "Berapakah harga air mineral itu?",
+          "options": [
+            "RM2",
+            "RM52",
+            "RM4",
+            "RM50"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Fifty for petrol and fifty-two in all, so the water is two ringgit.",
+            "ja": "ガソリンが 50、合計が 52 なので、水は 2 リンギットです。"
+          }
+        },
+        {
+          "id": "ms-p3-017-q2",
+          "prompt": "Di manakah kad ahli Hafiz?",
+          "options": [
+            "Di pejabat",
+            "Di dalam kereta",
+            "Di rumah",
+            "Di kaunter"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Tertinggal di rumah»: he left it at home.",
+            "ja": "家に忘れてきたと言っています。"
+          }
+        },
+        {
+          "id": "ms-p3-017-q3",
+          "prompt": "Apakah yang akan dilakukan oleh Hafiz?",
+          "options": [
+            "Mengisi borang ahli baharu",
+            "Membayar dengan kad",
+            "Pulang mengambil kad",
+            "Memberikan nombor telefonnya"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "He has begun to say his number: «Kosong satu dua...»",
+            "ja": "電話番号を言い始めています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p3-018",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "Two friends plan a badminton game",
+        "ja": "バドミントンの予定を決める友人二人"
+      },
+      "script": [
+        {
+          "who": "Mei Ling",
+          "text": "Jadi tak main badminton malam ni?"
+        },
+        {
+          "who": "Azlan",
+          "text": "Jadi. Gelanggang dah tempah, pukul lapan."
+        },
+        {
+          "who": "Mei Ling",
+          "text": "Siapa lagi ikut?"
+        },
+        {
+          "who": "Azlan",
+          "text": "Kumar tak dapat datang, kakinya sakit. Jadi kita bertiga saja."
+        },
+        {
+          "who": "Mei Ling",
+          "text": "Saya boleh ajak adik saya. Dia rajin main."
+        },
+        {
+          "who": "Azlan",
+          "text": "Bagus! Baru cukup empat orang."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-018-q1",
+          "prompt": "Apakah yang dibincangkan oleh mereka?",
+          "options": [
+            "Harga gelanggang",
+            "Permainan pada malam ini",
+            "Kelas badminton untuk kanak-kanak",
+            "Kecederaan Mei Ling"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "They check the time and the players for tonight's game.",
+            "ja": "今夜の試合の時間と人数を確認しています。"
+          }
+        },
+        {
+          "id": "ms-p3-018-q2",
+          "prompt": "Mengapakah Kumar tidak dapat datang?",
+          "options": [
+            "Kakinya sakit.",
+            "Dia sudah ada janji lain.",
+            "Dia perlu bekerja.",
+            "Dia tidak suka badminton."
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Kakinya sakit.»",
+            "ja": "足が痛いからです。"
+          }
+        },
+        {
+          "id": "ms-p3-018-q3",
+          "prompt": "Apakah yang akan dilakukan oleh Mei Ling?",
+          "options": [
+            "Membeli raket baharu",
+            "Mengajak adiknya",
+            "Membatalkan tempahan",
+            "Menghubungi Kumar"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "She will bring her younger brother or sister to make four.",
+            "ja": "弟か妹を誘って四人にします。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p3-019",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a post office counter",
+        "ja": "郵便局の窓口で"
+      },
+      "script": [
+        {
+          "who": "Pelanggan",
+          "text": "Saya nak pos bungkusan ini ke Jepun."
+        },
+        {
+          "who": "Kerani",
+          "text": "Pos biasa atau pos laju?"
+        },
+        {
+          "who": "Pelanggan",
+          "text": "Apa bezanya?"
+        },
+        {
+          "who": "Kerani",
+          "text": "Pos laju lima hari, seratus sepuluh ringgit. Pos biasa tiga minggu, enam puluh ringgit."
+        },
+        {
+          "who": "Pelanggan",
+          "text": "Hari jadi emak saya minggu depan. Jadi tak ada pilihanlah."
+        },
+        {
+          "who": "Kerani",
+          "text": "Baik. Sila isi borang ini dalam bahasa Inggeris, ya."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-019-q1",
+          "prompt": "Berapa lamakah pos biasa akan mengambil masa?",
+          "options": [
+            "Enam hari",
+            "Lima hari",
+            "Tiga minggu",
+            "Seminggu"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Pos biasa tiga minggu.» Five days is for express post.",
+            "ja": "普通便は三週間です。五日は速達です。"
+          }
+        },
+        {
+          "id": "ms-p3-019-q2",
+          "prompt": "Berapakah yang akan dibayar oleh pelanggan itu?",
+          "options": [
+            "RM170",
+            "RM60",
+            "RM50",
+            "RM110"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The birthday is next week, so she has to use express post.",
+            "ja": "来週の誕生日に間に合わせるには、速達しかありません。"
+          }
+        },
+        {
+          "id": "ms-p3-019-q3",
+          "prompt": "Apakah yang perlu dilakukan oleh pelanggan itu sekarang?",
+          "options": [
+            "Menelefon emaknya",
+            "Mengisi borang",
+            "Membeli hadiah",
+            "Membuka bungkusan itu"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "The clerk asks her to fill in a form.",
+            "ja": "用紙に記入するように言われています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p3-020",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "Two colleagues after a workshop",
+        "ja": "研修のあとの同僚二人"
+      },
+      "script": [
+        {
+          "who": "Farid",
+          "text": "Macam mana kursus tadi, Puan Rohani?"
+        },
+        {
+          "who": "Rohani",
+          "text": "Penceramahnya bagus. Cuma, setengah hari terlalu singkat."
+        },
+        {
+          "who": "Farid",
+          "text": "Betul. Saya baru nak faham bahagian ketiga, dia dah tutup buku."
+        },
+        {
+          "who": "Rohani",
+          "text": "Slaidnya akan dihantar petang nanti. Tapi slaid tak boleh menjawab soalan."
+        },
+        {
+          "who": "Farid",
+          "text": "Apa kata kita jemput dia ke pejabat? Pasukan jualan pun perlukan ilmu ini."
+        },
+        {
+          "who": "Rohani",
+          "text": "Cadangan yang baik. Awak carikan tarikh, saya minta peruntukan."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-020-q1",
+          "prompt": "Apakah pendapat mereka tentang kursus itu?",
+          "options": [
+            "Bagus, tetapi masanya tidak cukup.",
+            "Penceramahnya tidak bersedia.",
+            "Terlalu mudah bagi mereka.",
+            "Tidak berkaitan dengan kerja mereka."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The speaker was good, but half a day was too short.",
+            "ja": "講師は良かったが、半日では短すぎたと話しています。"
+          }
+        },
+        {
+          "id": "ms-p3-020-q2",
+          "prompt": "Apakah maksud Puan Rohani apabila berkata, «Slaid tak boleh menjawab soalan»?",
+          "options": [
+            "Dia tidak mahu menerima slaid itu.",
+            "Slaid itu lambat dihantar.",
+            "Membaca slaid sahaja tidak memadai.",
+            "Slaid itu ada banyak kesilapan."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Slides help, but they can't replace asking the speaker.",
+            "ja": "スライドだけでは足りず、直接質問したいという意味です。"
+          }
+        },
+        {
+          "id": "ms-p3-020-q3",
+          "prompt": "Apakah tugas Farid selepas ini?",
+          "options": [
+            "Meminta wang daripada pengurus",
+            "Menghantar slaid",
+            "Menyediakan ceramah untuk pasukan jualan",
+            "Mencari tarikh yang sesuai"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "Rohani: «Awak carikan tarikh, saya minta peruntukan.»",
+            "ja": "ファリドさんは日程を探し、ロハニさんは予算を頼みます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p3-021",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A tenant asks about a flat",
+        "ja": "部屋について問い合わせる人"
+      },
+      "script": [
+        {
+          "who": "Penyewa",
+          "text": "Helo, saya nampak iklan bilik di Bangsar. Masih kosong?"
+        },
+        {
+          "who": "Tuan rumah",
+          "text": "Masih. Awak kerja di mana?"
+        },
+        {
+          "who": "Penyewa",
+          "text": "Dekat KL Sentral. Jauh tak dari situ?"
+        },
+        {
+          "who": "Tuan rumah",
+          "text": "Dua stesen saja. Tapi terus terang, bilik itu menghadap jalan besar."
+        },
+        {
+          "who": "Penyewa",
+          "text": "Bising ke waktu malam?"
+        },
+        {
+          "who": "Tuan rumah",
+          "text": "Sampai pukul sebelas. Sebab itulah saya sewakan murah."
+        },
+        {
+          "who": "Penyewa",
+          "text": "Saya kerja syif malam, jadi tak jadi masalah. Boleh saya tengok esok?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-021-q1",
+          "prompt": "Apakah kelemahan bilik itu?",
+          "options": [
+            "Bunyi dari jalan",
+            "Tiada tingkap",
+            "Jauh dari stesen",
+            "Sewanya mahal"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The room faces a main road and is noisy until eleven.",
+            "ja": "大通りに面していて、十一時までうるさいそうです。"
+          }
+        },
+        {
+          "id": "ms-p3-021-q2",
+          "prompt": "Mengapakah penyewa itu tidak risau?",
+          "options": [
+            "Dia hanya tinggal sebulan.",
+            "Dia akan memasang tingkap baharu.",
+            "Dia suka suasana yang meriah.",
+            "Dia tidak tidur pada waktu itu."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He works the night shift, so he isn't there or asleep at that time.",
+            "ja": "夜勤なので、その時間は寝ていません。"
+          }
+        },
+        {
+          "id": "ms-p3-021-q3",
+          "prompt": "Apakah yang akan berlaku esok?",
+          "options": [
+            "Penyewa itu akan berpindah masuk.",
+            "Penyewa itu akan melihat bilik.",
+            "Tuan rumah akan menurunkan sewa.",
+            "Tuan rumah akan menyiarkan iklan baharu."
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "He asks to see the room tomorrow.",
+            "ja": "明日、部屋を見せてもらうよう頼んでいます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p3-022",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "Two siblings talk about their father",
+        "ja": "父のことを話すきょうだい二人"
+      },
+      "script": [
+        {
+          "who": "Kakak",
+          "text": "Ayah asyik kata dia sihat. Tapi semalam dia berhenti dua kali masa naik tangga."
+        },
+        {
+          "who": "Adik",
+          "text": "Dia tak mahu kita risau."
+        },
+        {
+          "who": "Kakak",
+          "text": "Doktor suruh dia berjalan setiap pagi. Awak rasa dia buat?"
+        },
+        {
+          "who": "Adik",
+          "text": "Saya tengok kasut sukannya masih bersih macam baru."
+        },
+        {
+          "who": "Kakak",
+          "text": "Hah, itu jawapannya."
+        },
+        {
+          "who": "Adik",
+          "text": "Kalau kita suruh, dia degil. Tapi kalau cucu yang ajak..."
+        },
+        {
+          "who": "Kakak",
+          "text": "Pandai awak! Saya hantar Danish ke sana hujung minggu ini."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-022-q1",
+          "prompt": "Apakah yang merisaukan mereka?",
+          "options": [
+            "Danish yang tidak mahu bersenam",
+            "Kasut ayah yang hilang",
+            "Kesihatan ayah mereka",
+            "Tangga rumah yang rosak"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "Their father says he is fine, but he stopped twice on the stairs.",
+            "ja": "父は元気だと言うが、階段で二回も休んだと心配しています。"
+          }
+        },
+        {
+          "id": "ms-p3-022-q2",
+          "prompt": "Apakah yang ditunjukkan oleh kasut yang bersih itu?",
+          "options": [
+            "Ayah baru membeli kasut.",
+            "Ayah tidak berjalan setiap pagi.",
+            "Ayah rajin mencuci kasut.",
+            "Ayah berjalan di dalam rumah sahaja."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "If he walked every morning, the shoes would not look new.",
+            "ja": "毎朝歩いていれば、靴が新品のようにきれいなはずはありません。"
+          }
+        },
+        {
+          "id": "ms-p3-022-q3",
+          "prompt": "Apakah rancangan mereka?",
+          "options": [
+            "Cucu akan mengajak ayah berjalan.",
+            "Mereka akan membeli kasut baharu.",
+            "Ayah akan tinggal bersama mereka.",
+            "Doktor akan datang ke rumah."
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "He won't listen to them, but he will to his grandson.",
+            "ja": "自分たちの言うことは聞かないので、孫に誘わせます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p3-023",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A customer and a tailor",
+        "ja": "客と仕立屋"
+      },
+      "script": [
+        {
+          "who": "Pelanggan",
+          "text": "Cik, baju kurung ini nak dipakai hari Sabtu, tapi lengannya panjang sangat."
+        },
+        {
+          "who": "Tukang jahit",
+          "text": "Cuba pakai sekejap. Hmm, kena potong dua inci."
+        },
+        {
+          "who": "Pelanggan",
+          "text": "Boleh siap esok?"
+        },
+        {
+          "who": "Tukang jahit",
+          "text": "Esok saya tutup. Lusa petang, boleh?"
+        },
+        {
+          "who": "Pelanggan",
+          "text": "Lusa hari Jumaat, kan? Cukup-cukup masa."
+        },
+        {
+          "who": "Tukang jahit",
+          "text": "Jangan risau. Kalau siap awal, saya mesej."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-023-q1",
+          "prompt": "Apakah masalah baju itu?",
+          "options": [
+            "Butangnya tercabut.",
+            "Saiznya terlalu kecil.",
+            "Lengannya terlalu panjang.",
+            "Warnanya sudah pudar."
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Lengannya panjang sangat.»",
+            "ja": "袖が長すぎるのです。"
+          }
+        },
+        {
+          "id": "ms-p3-023-q2",
+          "prompt": "Hari ini hari apa?",
+          "options": [
+            "Jumaat",
+            "Khamis",
+            "Selasa",
+            "Rabu"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Lusa» (the day after tomorrow) is Friday, so today is Wednesday.",
+            "ja": "«lusa»（あさって）が金曜なので、今日は水曜です。"
+          }
+        },
+        {
+          "id": "ms-p3-023-q3",
+          "prompt": "Apakah yang dimaksudkan oleh pelanggan dengan «cukup-cukup masa»?",
+          "options": [
+            "Dia sudah tidak sabar menunggu.",
+            "Dia mahu baju itu siap hari ini.",
+            "Masanya cukup, tetapi tidak berlebihan.",
+            "Tukang jahit itu bekerja terlalu lama."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Friday afternoon is just in time for Saturday.",
+            "ja": "土曜に着るので、金曜の午後ならぎりぎり間に合います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p3-024",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "A reporter interviews a restaurant owner",
+        "ja": "レストランの経営者に聞く記者"
+      },
+      "script": [
+        {
+          "who": "Wartawan",
+          "text": "Encik Suresh, mengapa encik hanya menjual tiga jenis makanan?"
+        },
+        {
+          "who": "Suresh",
+          "text": "Dulu ada empat puluh. Dapur saya macam pasar malam."
+        },
+        {
+          "who": "Wartawan",
+          "text": "Pelanggan tidak merungut?"
+        },
+        {
+          "who": "Suresh",
+          "text": "Bulan pertama, ramai yang keluar semula. Bulan ketiga, mereka beratur."
+        },
+        {
+          "who": "Wartawan",
+          "text": "Apa rahsianya?"
+        },
+        {
+          "who": "Suresh",
+          "text": "Tak ada rahsia. Kalau hari-hari masak benda yang sama, takkanlah tak jadi pandai."
+        },
+        {
+          "who": "Wartawan",
+          "text": "Ada rancangan untuk menambah menu?"
+        },
+        {
+          "who": "Suresh",
+          "text": "Isteri saya tanya soalan yang sama. Saya jawab, tambah meja, boleh."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-024-q1",
+          "prompt": "Apakah topik utama temu bual ini?",
+          "options": [
+            "Cara membuka gerai pasar malam",
+            "Aduan tentang harga makanan",
+            "Masalah mencari tukang masak",
+            "Keputusan untuk mengecilkan menu"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "He went from forty dishes to three, and explains why it works.",
+            "ja": "メニューを四十から三つに減らした話です。"
+          }
+        },
+        {
+          "id": "ms-p3-024-q2",
+          "prompt": "Apakah maksud Encik Suresh dengan «dapur saya macam pasar malam»?",
+          "options": [
+            "Makanannya murah.",
+            "Dapurnya sibuk dan tidak teratur.",
+            "Dapurnya terletak di pasar.",
+            "Dapurnya dibuka pada waktu malam."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "With forty dishes the kitchen was crowded and chaotic.",
+            "ja": "料理が多すぎて、厨房がごちゃごちゃだったという意味です。"
+          }
+        },
+        {
+          "id": "ms-p3-024-q3",
+          "prompt": "Apakah yang mungkin dilakukan oleh Encik Suresh pada masa hadapan?",
+          "options": [
+            "Menerima lebih banyak pelanggan",
+            "Menutup restorannya",
+            "Menjual lebih banyak jenis makanan",
+            "Mengajar isterinya memasak"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He won't add dishes, but he would add tables.",
+            "ja": "料理は増やさないが、テーブルなら増やすと言っています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p3-025",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "Two colleagues talk about a resignation",
+        "ja": "退職について話す同僚二人"
+      },
+      "script": [
+        {
+          "who": "Lim",
+          "text": "Betul ke Salmah nak berhenti?"
+        },
+        {
+          "who": "Aida",
+          "text": "Dia dah hantar surat pagi tadi. Sebulan lagi."
+        },
+        {
+          "who": "Lim",
+          "text": "Sayangnya. Gaji di tempat baru lebih tinggi ke?"
+        },
+        {
+          "who": "Aida",
+          "text": "Lebih rendah, kalau tak silap. Tapi dia boleh kerja dari rumah tiga hari."
+        },
+        {
+          "who": "Lim",
+          "text": "Anaknya masih kecil, kan. Kenapa dia tak minta saja di sini?"
+        },
+        {
+          "who": "Aida",
+          "text": "Dia minta dua kali. Kali kedua, bos tak balas pun."
+        },
+        {
+          "who": "Lim",
+          "text": "Kalau begitu, bukan dia yang meninggalkan kita."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-025-q1",
+          "prompt": "Mengapakah Salmah memilih kerja baharunya?",
+          "options": [
+            "Pejabatnya lebih dekat.",
+            "Rakannya bekerja di sana.",
+            "Gajinya lebih tinggi.",
+            "Dia boleh bekerja dari rumah."
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The pay is lower, but she can work from home three days a week.",
+            "ja": "給料は低いが、週三日は在宅で働けます。"
+          }
+        },
+        {
+          "id": "ms-p3-025-q2",
+          "prompt": "Apakah maksud Lim apabila berkata, «Bukan dia yang meninggalkan kita»?",
+          "options": [
+            "Syarikat yang bersalah.",
+            "Mereka juga akan berhenti.",
+            "Salmah belum membuat keputusan.",
+            "Salmah akan kembali."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "She asked twice and was ignored, so he blames the company.",
+            "ja": "二度も頼んで無視されたのだから、悪いのは会社だという意味です。"
+          }
+        },
+        {
+          "id": "ms-p3-025-q3",
+          "prompt": "Bilakah Salmah akan berhenti kerja?",
+          "options": [
+            "Pagi ini",
+            "Minggu hadapan",
+            "Dalam masa sebulan",
+            "Tiga hari lagi"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Sebulan lagi.»",
+            "ja": "あと一か月です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p3-026",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "Three people plan a community dinner",
+        "ja": "地域の食事会を計画する三人"
+      },
+      "script": [
+        {
+          "who": "Puan Tan",
+          "text": "Tahun lepas kita tempah makanan untuk dua ratus orang. Yang datang seratus dua puluh."
+        },
+        {
+          "who": "Encik Zaki",
+          "text": "Yang selebihnya terbuang. Sakit hati saya tengok."
+        },
+        {
+          "who": "Priya",
+          "text": "Bagaimana kalau setiap rumah bawa satu hidangan?"
+        },
+        {
+          "who": "Puan Tan",
+          "text": "Nanti semua orang bawa mi goreng."
+        },
+        {
+          "who": "Priya",
+          "text": "Kita sediakan senarai. Siapa daftar dulu, dia pilih dulu."
+        },
+        {
+          "who": "Encik Zaki",
+          "text": "Yang tak pandai memasak macam mana?"
+        },
+        {
+          "who": "Priya",
+          "text": "Bawa buah, atau tolong basuh pinggan."
+        },
+        {
+          "who": "Puan Tan",
+          "text": "Saya suka. Saya buat senarai itu malam ini juga."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p3-026-q1",
+          "prompt": "Apakah masalah yang mereka cuba selesaikan?",
+          "options": [
+            "Jiran yang tidak mesra",
+            "Makanan yang dibazirkan",
+            "Kekurangan pinggan mangkuk",
+            "Harga makanan yang naik"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "Last year food for eighty people was thrown away.",
+            "ja": "去年は八十人分の料理が無駄になりました。"
+          }
+        },
+        {
+          "id": "ms-p3-026-q2",
+          "prompt": "Mengapakah Puan Tan menyebut mi goreng?",
+          "options": [
+            "Dia bimbang hidangan akan sama sahaja.",
+            "Dia mahu memasaknya sendiri.",
+            "Itulah hidangan tahun lepas.",
+            "Dia tidak suka makanan pedas."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "She fears that everyone would bring the same dish.",
+            "ja": "みんなが同じ料理を持ってくるのではと心配しています。"
+          }
+        },
+        {
+          "id": "ms-p3-026-q3",
+          "prompt": "Apakah yang akan dilakukan oleh Puan Tan?",
+          "options": [
+            "Menempah makanan",
+            "Menyediakan senarai hidangan",
+            "Membasuh pinggan",
+            "Membeli buah-buahan"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "«Saya buat senarai itu malam ini juga.»",
+            "ja": "今夜さっそくリストを作ると言っています。"
+          }
+        }
+      ]
     }
   ]
 }

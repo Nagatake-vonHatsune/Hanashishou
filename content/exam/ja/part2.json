@@ -1143,6 +1143,162 @@
           }
         }
       ]
+    },
+    {
+      "id": "ja-p2-045",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "すみません、この席、空いていますか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-045-q1",
+          "options": [
+            "ええ、どうぞ。",
+            "いいえ、立っていません。",
+            "はい、少し寒いです。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "The person asks if the seat is free. ええ、どうぞ lets them have it.",
+            "ms": "Orang itu bertanya sama ada tempat duduk itu kosong. ええ、どうぞ bermaksud silakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-046",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "郵便局まで、歩いてどのくらいですか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-046-q1",
+          "options": [
+            "切手を二枚ください。",
+            "五分もかかりませんよ。",
+            "九時から五時までです。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "どのくらい asks how long it takes on foot. The other two only fit the word 郵便局.",
+            "ms": "どのくらい bertanya berapa lama jika berjalan kaki. Dua yang lain hanya berkaitan dengan 郵便局."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-047",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "コピー機、また紙が詰まっちゃった。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-047-q1",
+          "options": [
+            "じゃあ、もう少し詰めて座ろうか。",
+            "はい、かみは昨日切りました。",
+            "この前直したばかりなのに。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "It is a complaint that the copier has jammed again. 詰めて and かみ (hair) only repeat sounds.",
+            "ms": "Ini rungutan bahawa mesin fotokopi tersekat lagi. 詰めて dan かみ (rambut) hanya mengulang bunyi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-048",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "会議、三時からに変えてもらえないかな。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-048-q1",
+          "options": [
+            "聞いてみるけど、難しいと思うよ。",
+            "新しい会議室は広いですよ。",
+            "うん、三時間もかかったね。"
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "It is a request to move the meeting. The reply agrees to ask but is not hopeful.",
+            "ms": "Ini permintaan supaya mesyuarat ditukar. Jawapannya setuju untuk bertanya, tetapi kurang yakin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-049",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "部長がお見えになったら、知らせていただけますか。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-049-q1",
+          "options": [
+            "ええ、もうお知らせを読みました。",
+            "はい、よく見えますよ。",
+            "承知しました。すぐお電話します。"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "お見えになる is a respectful way to say someone comes. It has nothing to do with being able to see.",
+            "ms": "お見えになる ialah cara hormat untuk mengatakan seseorang datang, bukan berkaitan dengan melihat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p2-050",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "あれだけ練習したのに、負けるとはね。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p2-050-q1",
+          "options": [
+            "うん、紙をあと一枚ください。",
+            "相手が一枚上だったんだよ。",
+            "じゃあ、練習しなくてよかったね。"
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "The speaker is disappointed. 一枚上 means the other side was a little better.",
+            "ms": "Penutur kecewa. 一枚上 bermaksud pihak lawan sedikit lebih baik."
+          }
+        }
+      ]
     }
   ]
 }

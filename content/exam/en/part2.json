@@ -1187,6 +1187,168 @@
           }
         }
       ]
+    },
+    {
+      "id": "p2-045",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Which counter do I go to for a refund?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-045-q1",
+          "options": [
+            "The one next to the escalator.",
+            "No, I paid by card.",
+            "About fifteen ringgit."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"Which counter\" asks for a place. The price and the card only go with the word refund.",
+            "ja": "どのカウンターかを聞いているので、場所で答えます。金額やカードは refund から連想させるだけです。",
+            "ms": "\"Which counter\" bertanya tentang tempat. Harga dan kad hanya berkaitan dengan perkataan refund."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-046",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "How long have you been waiting?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-046-q1",
+          "options": [
+            "It's two metres long.",
+            "For the number 12 bus.",
+            "Since a quarter past nine."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"How long\" asks about time here, not length. «Since» gives the starting point.",
+            "ja": "ここでの how long は時間です。since で「いつから」を答えています。",
+            "ms": "\"How long\" di sini bertanya tentang masa, bukan panjang. \"Since\" memberi masa mula."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-047",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "The air conditioner in here isn't cooling at all."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-047-q1",
+          "options": [
+            "The hair salon is downstairs.",
+            "I'll ask the building office to send someone.",
+            "Yes, it was a cool idea."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It is a complaint, so an offer to fix it fits. \"Cool\" and \"hair\" only repeat sounds.",
+            "ja": "苦情なので、対応を申し出る返事が合います。cool と hair は音を繰り返しているだけです。",
+            "ms": "Ini aduan, jadi tawaran untuk membaikinya sesuai. \"Cool\" dan \"hair\" hanya mengulang bunyi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-048",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Should I print the handouts, or will you email them?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-048-q1",
+          "options": [
+            "Everyone prefers paper, I think.",
+            "The printer was made in Japan.",
+            "Yes, by email or on paper."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "Choosing paper answers the question: print them. \"Yes\" cannot answer an either-or question.",
+            "ja": "「紙がいい」は「印刷して」という答えです。二択の質問に yes では答えられません。",
+            "ms": "\"Paper\" bermaksud cetaklah. Soalan pilihan tidak boleh dijawab dengan \"yes\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-049",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Didn't Farid already book the van?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-049-q1",
+          "options": [
+            "The band starts at eight.",
+            "He was going to, but they'd run out.",
+            "Yes, it's a very good book."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It says he tried and there were no vans left. \"Book\" is a verb in the question, and \"band\" only sounds like \"van\".",
+            "ja": "予約しようとしたが車がなかった、という答えです。質問の book は動詞で、band は van と音が似ているだけです。",
+            "ms": "Dia cuba menempah tetapi van sudah habis. \"Book\" dalam soalan ialah kata kerja, dan \"band\" hanya bunyinya seperti \"van\"."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-050",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "I wonder if we should put the launch off until March."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-050-q1",
+          "options": [
+            "That would give us time to fix the last few bugs.",
+            "Just switch it off at the wall, please.",
+            "Lunch is usually from twelve to one."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"Put off\" means delay, and the reply gives a reason to agree. \"Lunch\" and \"switch off\" only echo the words.",
+            "ja": "put off は「延期する」です。延期に賛成する理由を述べています。lunch と switch off は音や語をまねただけです。",
+            "ms": "\"Put off\" bermaksud menangguhkan, dan jawapan memberi sebab untuk bersetuju. \"Lunch\" dan \"switch off\" hanya meniru perkataan."
+          }
+        }
+      ]
     }
   ]
 }
