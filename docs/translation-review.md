@@ -1200,6 +1200,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `exam.home` | Exam practice | 試験対策へ |  | Latihan peperiksaan |
 | `exam.again` | Try another set | 別の問題に挑戦 |  | Cuba set lain |
 | `exam.tryTimed` | When you feel ready, try timed mode. | 慣れてきたら、時間制限モードに挑戦しましょう。 |  | Apabila sudah bersedia, cuba mod bermasa. |
+| `exam.kind.mock` | Full mock test | 模擬テスト（全200問） |  | Ujian percubaan penuh |
 | `exam.kind.mixed` | Mixed test | ミックステスト |  | Ujian campuran |
 | `exam.mixed.heading` | Mixed test: find your weak spots | ミックステスト：苦手を見つける |  | Ujian campuran: cari titik lemah anda |
 | `exam.mixed.intro` | Grammar and reading questions on every idea, timed like a real test, with no answers until the end. Your results show which ideas to work on next. | 文法と読解の問題をすべての項目から出題します。本番と同じように時間を計り、答えは最後に表示します。結果で、次に練習すべき項目が分かります。 |  | Soalan tatabahasa dan bacaan tentang setiap idea, bermasa seperti ujian sebenar, tanpa jawapan sehingga tamat. Keputusan menunjukkan idea yang perlu anda latih seterusnya. |

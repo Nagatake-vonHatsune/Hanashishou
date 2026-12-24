@@ -24,7 +24,7 @@ const parseKind = (k?: string): ExamKind | undefined => (k === 'mini' || k === '
 /** A string that names the English test, or its general version for a language whose practice follows no test. */
 export const examText = (key: string, vars?: Record<string, string | number>, target: string = currentTarget()) => t(target === 'en' ? key : `${key}.general`, vars);
 /** "Part 5: Sentences" for English, "Sentences" for the others. */
-export const kindName = (kind: ExamKind | 'mixed', target: string = currentTarget()) => (typeof kind === 'number' ? examText(`exam.kind.${kind}`, undefined, target) : t(`exam.kind.${kind}`));
+export const kindName = (kind: ExamKind | 'mixed' | 'mock', target: string = currentTarget()) => (typeof kind === 'number' ? examText(`exam.kind.${kind}`, undefined, target) : t(`exam.kind.${kind}`));
 const parseMode = (m?: string): ExamMode => (m === 'timed' ? 'timed' : 'practice');
 
 function Head({ title, back }: { title: string; back: string }) {
