@@ -1,0 +1,2609 @@
+{
+ "id": "joining",
+ "kind": "grammar",
+ "icon": "🔗",
+ "order": 11,
+ "group": "trouble",
+ "title": {
+  "en": "Joining ideas: who, because, although, unless",
+  "ja": "文をつなぐ：who・because・although・unless",
+  "ja_en": "Joining sentences: who, because, although, unless",
+  "ms": "Menyambung idea: who, because, although, unless"
+ },
+ "summary": {
+  "en": "Adding a description with who or which, giving reasons and results, contrast, and when, until or unless. In English the joining word comes first, not last.",
+  "ja": "who や which で説明を足す、理由と結果、対比、when・until・unless。英語ではつなぐ言葉が前に来ます。",
+  "ja_en": "Adding a description with who/which, reason and result, contrast, when/until/unless. In English the joining word comes in front.",
+  "ms": "Menambah penerangan dengan who atau which, sebab dan akibat, pertentangan, serta when, until dan unless. Dalam bahasa Inggeris kata hubung di hadapan."
+ },
+ "topics": {
+  "relative": {
+   "en": "who, which, that, whose, where",
+   "ja": "who, which, that, whose, where",
+   "ja_en": "who, which, that, whose, where",
+   "ms": "who, which, that, whose, where"
+  },
+  "reason": {
+   "en": "Reason, result, purpose",
+   "ja": "理由・結果・目的",
+   "ja_en": "Reason, result, purpose",
+   "ms": "Sebab, akibat, tujuan"
+  },
+  "contrast": {
+   "en": "Contrast: although, but, despite, however",
+   "ja": "対比：although, but, despite, however",
+   "ja_en": "Contrast: although, but, despite, however",
+   "ms": "Pertentangan: although, but, despite, however"
+  },
+  "time_if": {
+   "en": "when, while, until, unless, as soon as",
+   "ja": "when, while, until, unless, as soon as",
+   "ja_en": "when, while, until, unless, as soon as",
+   "ms": "when, while, until, unless, as soon as"
+  }
+ },
+ "items": [
+  {
+   "id": "joining-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "relative",
+   "context": "Introducing a new colleague",
+   "prompt": "This is Farah, ___ looks after our Penang clients.",
+   "options": [
+    {
+     "text": "who",
+     "meaning": {
+      "en": "who = the person that does it",
+      "ja": "who ＝ 〜する人",
+      "ja_en": "who = the person who ~",
+      "ms": "who = orang yang"
+     },
+     "why": {
+      "en": "who fits what comes before it, and the description follows.",
+      "ja": "who は前の言葉に合い、その後に説明が続きます。",
+      "ja_en": "who matches the word before it, and a description follows.",
+      "ms": "who sesuai dengan perkataan sebelumnya, dan penerangan menyusul."
+     }
+    },
+    {
+     "text": "which",
+     "meaning": {
+      "en": "which = the thing that",
+      "ja": "which ＝ 〜する物",
+      "ja_en": "which = the thing that ~",
+      "ms": "which = benda yang"
+     },
+     "why": {
+      "en": "This describes a person, so use who or that.",
+      "ja": "人の説明なので who か that を使います。",
+      "ja_en": "It describes a person, so use who or that.",
+      "ms": "Ini menerangkan orang, jadi guna who atau that."
+     }
+    },
+    {
+     "text": "what",
+     "meaning": {
+      "en": "what = the thing that; also a question word",
+      "ja": "what ＝ 〜するもの、何",
+      "ja_en": "what = the thing that ~, what",
+      "ms": "what = benda yang; juga kata tanya"
+     },
+     "why": {
+      "en": "what is not used after a noun. It means \"the thing that\".",
+      "ja": "what は名詞の後には使いません。「〜するもの」という意味です。",
+      "ja_en": "what is not used after a noun. It means \"the thing that ~\".",
+      "ms": "what tidak digunakan selepas kata nama. Maksudnya \"benda yang\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "relative",
+   "context": "Asking about equipment",
+   "prompt": "Do you have the key ___ opens the store room?",
+   "options": [
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = the person or thing being described",
+      "ja": "that ＝ 説明している人や物",
+      "ja_en": "that = the person or thing being described",
+      "ms": "that = orang atau benda yang diterangkan"
+     },
+     "why": {
+      "en": "that fits what comes before it, and the description follows.",
+      "ja": "that は前の言葉に合い、その後に説明が続きます。",
+      "ja_en": "that matches the word before it, and a description follows.",
+      "ms": "that sesuai dengan perkataan sebelumnya, dan penerangan menyusul."
+     }
+    },
+    {
+     "text": "who",
+     "meaning": {
+      "en": "who = the person that does it",
+      "ja": "who ＝ 〜する人",
+      "ja_en": "who = the person who ~",
+      "ms": "who = orang yang"
+     },
+     "why": {
+      "en": "This describes a thing, not a person.",
+      "ja": "人ではなく物の説明です。",
+      "ja_en": "It describes a thing, not a person.",
+      "ms": "Ini menerangkan benda, bukan orang."
+     }
+    },
+    {
+     "text": "what",
+     "meaning": {
+      "en": "what = the thing that; also a question word",
+      "ja": "what ＝ 〜するもの、何",
+      "ja_en": "what = the thing that ~, what",
+      "ms": "what = benda yang; juga kata tanya"
+     },
+     "why": {
+      "en": "what is not used after a noun. It means \"the thing that\".",
+      "ja": "what は名詞の後には使いません。「〜するもの」という意味です。",
+      "ja_en": "what is not used after a noun. It means \"the thing that ~\".",
+      "ms": "what tidak digunakan selepas kata nama. Maksudnya \"benda yang\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "relative",
+   "context": "Explaining a tool",
+   "sentence": "This is the app [we use it] to book meeting rooms.",
+   "options": [
+    {
+     "text": "we use",
+     "meaning": {
+      "en": "we use = the description, with nothing extra",
+      "ja": "we use ＝ 余分な言葉のない説明",
+      "ja_en": "we use = a description with no extra words",
+      "ms": "we use = penerangan tanpa perkataan tambahan"
+     },
+     "why": {
+      "en": "The description is complete without repeating the person or thing.",
+      "ja": "人や物をくり返さなくても、説明は完成しています。",
+      "ja_en": "The description is complete without repeating the person or thing.",
+      "ms": "Penerangan sudah lengkap tanpa mengulang orang atau benda itu."
+     }
+    },
+    {
+     "text": "we are use",
+     "meaning": {
+      "en": "we are use = a verb form that doesn't exist",
+      "ja": "we are use ＝ ない動詞の形",
+      "ja_en": "we are use = a nonexistent verb form",
+      "ms": "we are use = bentuk kata kerja yang tidak wujud"
+     },
+     "why": {
+      "en": "who, which or that already does this job, so the extra word is one too many.",
+      "ja": "who, which, that がすでにその役目をしているので、余分です。",
+      "ja_en": "who, which, that already do that job, so it is extra.",
+      "ms": "who, which atau that sudah menjalankan tugas itu, jadi perkataan ini berlebihan."
+     }
+    },
+    {
+     "text": "which we use it",
+     "meaning": {
+      "en": "which we use it = the description + the thing again",
+      "ja": "which we use it ＝ 説明に同じ物をもう一度足した形",
+      "ja_en": "which we use it = the description with the same thing added again",
+      "ms": "which we use it = penerangan + benda itu sekali lagi"
+     },
+     "why": {
+      "en": "who, which or that already does this job, so the extra word is one too many.",
+      "ja": "who, which, that がすでにその役目をしているので、余分です。",
+      "ja_en": "who, which, that already do that job, so it is extra.",
+      "ms": "who, which atau that sudah menjalankan tugas itu, jadi perkataan ini berlebihan."
+     }
+    }
+   ],
+   "corrected": "This is the app we use to book meeting rooms.",
+   "rule": {
+    "en": "The joining word already stands for the person or thing, so don't add he, it or them again.",
+    "ja": "つなぐ言葉がすでに人や物を表すので、he, it, them をもう一度入れません。",
+    "ja_en": "The joining word already represents the person or thing, so he, it, them are not put in again.",
+    "ms": "Kata hubung sudah mewakili orang atau benda itu, jadi jangan tambah he, it atau them lagi."
+   }
+  },
+  {
+   "id": "joining-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "relative",
+   "context": "Talking about suppliers",
+   "prompt": "We only work with companies ___ staff are properly trained.",
+   "options": [
+    {
+     "text": "whose",
+     "meaning": {
+      "en": "whose = belonging to that person or company",
+      "ja": "whose ＝ その人・会社の",
+      "ja_en": "whose = belonging to that person/company",
+      "ms": "whose = milik orang atau syarikat itu"
+     },
+     "why": {
+      "en": "whose fits what comes before it, and the description follows.",
+      "ja": "whose は前の言葉に合い、その後に説明が続きます。",
+      "ja_en": "whose matches the word before it, and a description follows.",
+      "ms": "whose sesuai dengan perkataan sebelumnya, dan penerangan menyusul."
+     }
+    },
+    {
+     "text": "who",
+     "meaning": {
+      "en": "who = the person that does it",
+      "ja": "who ＝ 〜する人",
+      "ja_en": "who = the person who ~",
+      "ms": "who = orang yang"
+     },
+     "why": {
+      "en": "The next word belongs to the person or company, so use whose.",
+      "ja": "後の言葉はその人・会社のものなので whose です。",
+      "ja_en": "The next word belongs to that person or company, so whose.",
+      "ms": "Perkataan selepasnya milik orang atau syarikat itu, jadi guna whose."
+     }
+    },
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = the person or thing being described",
+      "ja": "that ＝ 説明している人や物",
+      "ja_en": "that = the person or thing being described",
+      "ms": "that = orang atau benda yang diterangkan"
+     },
+     "why": {
+      "en": "The next word belongs to the person or company, so use whose.",
+      "ja": "後の言葉はその人・会社のものなので whose です。",
+      "ja_en": "The next word belongs to that person or company, so whose.",
+      "ms": "Perkataan selepasnya milik orang atau syarikat itu, jadi guna whose."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "relative",
+   "context": "Recommending a café",
+   "prompt": "That's the café ___ we met Mr Lim last month.",
+   "options": [
+    {
+     "text": "where",
+     "meaning": {
+      "en": "where = the place in which something happens",
+      "ja": "where ＝ 〜する場所",
+      "ja_en": "where = the place where ~ is done",
+      "ms": "where = tempat sesuatu berlaku"
+     },
+     "why": {
+      "en": "where fits what comes before it, and the description follows.",
+      "ja": "where は前の言葉に合い、その後に説明が続きます。",
+      "ja_en": "where matches the word before it, and a description follows.",
+      "ms": "where sesuai dengan perkataan sebelumnya, dan penerangan menyusul."
+     }
+    },
+    {
+     "text": "which",
+     "meaning": {
+      "en": "which = the thing that",
+      "ja": "which ＝ 〜する物",
+      "ja_en": "which = the thing that ~",
+      "ms": "which = benda yang"
+     },
+     "why": {
+      "en": "A full sentence follows about what happens there, so use where.",
+      "ja": "そこで何をするかの文が続くので where です。",
+      "ja_en": "A sentence about what is done there follows, so where.",
+      "ms": "Ayat penuh tentang apa yang berlaku di situ menyusul, jadi guna where."
+     }
+    },
+    {
+     "text": "what",
+     "meaning": {
+      "en": "what = the thing that; also a question word",
+      "ja": "what ＝ 〜するもの、何",
+      "ja_en": "what = the thing that ~, what",
+      "ms": "what = benda yang; juga kata tanya"
+     },
+     "why": {
+      "en": "what is not used after a noun. It means \"the thing that\".",
+      "ja": "what は名詞の後には使いません。「〜するもの」という意味です。",
+      "ja_en": "what is not used after a noun. It means \"the thing that ~\".",
+      "ms": "what tidak digunakan selepas kata nama. Maksudnya \"benda yang\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "relative",
+   "context": "Talking about a customer",
+   "sentence": "I spoke to a customer [who she] wants a refund.",
+   "options": [
+    {
+     "text": "who",
+     "meaning": {
+      "en": "who = the person that does it",
+      "ja": "who ＝ 〜する人",
+      "ja_en": "who = the person who ~",
+      "ms": "who = orang yang"
+     },
+     "why": {
+      "en": "The description is complete without repeating the person or thing.",
+      "ja": "人や物をくり返さなくても、説明は完成しています。",
+      "ja_en": "The description is complete without repeating the person or thing.",
+      "ms": "Penerangan sudah lengkap tanpa mengulang orang atau benda itu."
+     }
+    },
+    {
+     "text": "which",
+     "meaning": {
+      "en": "which = the thing that",
+      "ja": "which ＝ 〜する物",
+      "ja_en": "which = the thing that ~",
+      "ms": "which = benda yang"
+     },
+     "why": {
+      "en": "This describes a person, so use who or that.",
+      "ja": "人の説明なので who か that を使います。",
+      "ja_en": "It describes a person, so use who or that.",
+      "ms": "Ini menerangkan orang, jadi guna who atau that."
+     }
+    },
+    {
+     "text": "what",
+     "meaning": {
+      "en": "what = the thing that; also a question word",
+      "ja": "what ＝ 〜するもの、何",
+      "ja_en": "what = the thing that ~, what",
+      "ms": "what = benda yang; juga kata tanya"
+     },
+     "why": {
+      "en": "what is not used after a noun. It means \"the thing that\".",
+      "ja": "what は名詞の後には使いません。「〜するもの」という意味です。",
+      "ja_en": "what is not used after a noun. It means \"the thing that ~\".",
+      "ms": "what tidak digunakan selepas kata nama. Maksudnya \"benda yang\"."
+     }
+    }
+   ],
+   "corrected": "I spoke to a customer who wants a refund.",
+   "rule": {
+    "en": "The joining word already stands for the person or thing, so don't add he, it or them again.",
+    "ja": "つなぐ言葉がすでに人や物を表すので、he, it, them をもう一度入れません。",
+    "ja_en": "The joining word already represents the person or thing, so he, it, them are not put in again.",
+    "ms": "Kata hubung sudah mewakili orang atau benda itu, jadi jangan tambah he, it atau them lagi."
+   }
+  },
+  {
+   "id": "joining-07",
+   "type": "choose",
+   "band": 3,
+   "topic": "relative",
+   "context": "Describing a hotel for visitors",
+   "prompt": "It's a small hotel ___ has free parking.",
+   "options": [
+    {
+     "text": "which",
+     "meaning": {
+      "en": "which = the thing that",
+      "ja": "which ＝ 〜する物",
+      "ja_en": "which = the thing that ~",
+      "ms": "which = benda yang"
+     },
+     "why": {
+      "en": "which fits what comes before it, and the description follows.",
+      "ja": "which は前の言葉に合い、その後に説明が続きます。",
+      "ja_en": "which matches the word before it, and a description follows.",
+      "ms": "which sesuai dengan perkataan sebelumnya, dan penerangan menyusul."
+     }
+    },
+    {
+     "text": "where",
+     "meaning": {
+      "en": "where = the place in which something happens",
+      "ja": "where ＝ 〜する場所",
+      "ja_en": "where = the place where ~ is done",
+      "ms": "where = tempat sesuatu berlaku"
+     },
+     "why": {
+      "en": "The description says what the place is or has, so use which or that.",
+      "ja": "その場所が何か、何があるかの説明なので which か that です。",
+      "ja_en": "It explains what the place is or has, so which or that.",
+      "ms": "Penerangan menyatakan apa tempat itu, jadi guna which atau that."
+     }
+    },
+    {
+     "text": "who",
+     "meaning": {
+      "en": "who = the person that does it",
+      "ja": "who ＝ 〜する人",
+      "ja_en": "who = the person who ~",
+      "ms": "who = orang yang"
+     },
+     "why": {
+      "en": "This describes a thing, not a person.",
+      "ja": "人ではなく物の説明です。",
+      "ja_en": "It describes a thing, not a person.",
+      "ms": "Ini menerangkan benda, bukan orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-08",
+   "type": "fix",
+   "band": 3,
+   "topic": "relative",
+   "context": "An email about a delayed order",
+   "sentence": "The parts [what] we ordered in March have finally arrived.",
+   "options": [
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = the person or thing being described",
+      "ja": "that ＝ 説明している人や物",
+      "ja_en": "that = the person or thing being described",
+      "ms": "that = orang atau benda yang diterangkan"
+     },
+     "why": {
+      "en": "that fits what comes before it, and the description follows.",
+      "ja": "that は前の言葉に合い、その後に説明が続きます。",
+      "ja_en": "that matches the word before it, and a description follows.",
+      "ms": "that sesuai dengan perkataan sebelumnya, dan penerangan menyusul."
+     }
+    },
+    {
+     "text": "who",
+     "meaning": {
+      "en": "who = the person that does it",
+      "ja": "who ＝ 〜する人",
+      "ja_en": "who = the person who ~",
+      "ms": "who = orang yang"
+     },
+     "why": {
+      "en": "This describes a thing, not a person.",
+      "ja": "人ではなく物の説明です。",
+      "ja_en": "It describes a thing, not a person.",
+      "ms": "Ini menerangkan benda, bukan orang."
+     }
+    },
+    {
+     "text": "where",
+     "meaning": {
+      "en": "where = the place in which something happens",
+      "ja": "where ＝ 〜する場所",
+      "ja_en": "where = the place where ~ is done",
+      "ms": "where = tempat sesuatu berlaku"
+     },
+     "why": {
+      "en": "This describes a thing, not a person.",
+      "ja": "人ではなく物の説明です。",
+      "ja_en": "It describes a thing, not a person.",
+      "ms": "Ini menerangkan benda, bukan orang."
+     }
+    }
+   ],
+   "corrected": "The parts that we ordered in March have finally arrived.",
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-09",
+   "type": "choose",
+   "band": 4,
+   "topic": "relative",
+   "context": "A company profile",
+   "prompt": "Tan Seng Foods, ___ was founded in 1968, still belongs to the same family.",
+   "options": [
+    {
+     "text": "which",
+     "meaning": {
+      "en": "which = the thing that",
+      "ja": "which ＝ 〜する物",
+      "ja_en": "which = the thing that ~",
+      "ms": "which = benda yang"
+     },
+     "why": {
+      "en": "which fits what comes before it, and the description follows.",
+      "ja": "which は前の言葉に合い、その後に説明が続きます。",
+      "ja_en": "which matches the word before it, and a description follows.",
+      "ms": "which sesuai dengan perkataan sebelumnya, dan penerangan menyusul."
+     }
+    },
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = the person or thing being described",
+      "ja": "that ＝ 説明している人や物",
+      "ja_en": "that = the person or thing being described",
+      "ms": "that = orang atau benda yang diterangkan"
+     },
+     "why": {
+      "en": "With commas around extra information, use which, not that.",
+      "ja": "コンマで情報を足すときは that ではなく which です。",
+      "ja_en": "When adding information with commas, which rather than that.",
+      "ms": "Untuk maklumat tambahan dalam koma, guna which, bukan that."
+     }
+    },
+    {
+     "text": "what",
+     "meaning": {
+      "en": "what = the thing that; also a question word",
+      "ja": "what ＝ 〜するもの、何",
+      "ja_en": "what = the thing that ~, what",
+      "ms": "what = benda yang; juga kata tanya"
+     },
+     "why": {
+      "en": "what is not used after a noun. It means \"the thing that\".",
+      "ja": "what は名詞の後には使いません。「〜するもの」という意味です。",
+      "ja_en": "what is not used after a noun. It means \"the thing that ~\".",
+      "ms": "what tidak digunakan selepas kata nama. Maksudnya \"benda yang\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-10",
+   "type": "choose",
+   "band": 4,
+   "topic": "relative",
+   "context": "Writing about a former manager",
+   "prompt": "Ms Devi, under ___ leadership the team doubled, retires this year.",
+   "options": [
+    {
+     "text": "whose",
+     "meaning": {
+      "en": "whose = belonging to that person or company",
+      "ja": "whose ＝ その人・会社の",
+      "ja_en": "whose = belonging to that person/company",
+      "ms": "whose = milik orang atau syarikat itu"
+     },
+     "why": {
+      "en": "whose fits what comes before it, and the description follows.",
+      "ja": "whose は前の言葉に合い、その後に説明が続きます。",
+      "ja_en": "whose matches the word before it, and a description follows.",
+      "ms": "whose sesuai dengan perkataan sebelumnya, dan penerangan menyusul."
+     }
+    },
+    {
+     "text": "who",
+     "meaning": {
+      "en": "who = the person that does it",
+      "ja": "who ＝ 〜する人",
+      "ja_en": "who = the person who ~",
+      "ms": "who = orang yang"
+     },
+     "why": {
+      "en": "The next word belongs to the person or company, so use whose.",
+      "ja": "後の言葉はその人・会社のものなので whose です。",
+      "ja_en": "The next word belongs to that person or company, so whose.",
+      "ms": "Perkataan selepasnya milik orang atau syarikat itu, jadi guna whose."
+     }
+    },
+    {
+     "text": "which",
+     "meaning": {
+      "en": "which = the thing that",
+      "ja": "which ＝ 〜する物",
+      "ja_en": "which = the thing that ~",
+      "ms": "which = benda yang"
+     },
+     "why": {
+      "en": "The next word belongs to the person or company, so use whose.",
+      "ja": "後の言葉はその人・会社のものなので whose です。",
+      "ja_en": "The next word belongs to that person or company, so whose.",
+      "ms": "Perkataan selepasnya milik orang atau syarikat itu, jadi guna whose."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-11",
+   "type": "build",
+   "band": 2,
+   "topic": "relative",
+   "context": "Pointing someone out",
+   "target": "The man who is talking to Puan Siti is our new director.",
+   "distractors": [
+    "which",
+    "he"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-12",
+   "type": "build",
+   "band": 3,
+   "topic": "relative",
+   "context": "Giving feedback on a training day",
+   "target": "The part that helped me most was the group practice.",
+   "distractors": [
+    "what",
+    "it"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-13",
+   "type": "build",
+   "band": 4,
+   "topic": "relative",
+   "context": "Describing a problem in a report",
+   "target": "We found a fault that nobody had noticed before the test.",
+   "distractors": [
+    "it",
+    "what"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   }
+  },
+  {
+   "id": "joining-14",
+   "type": "choose",
+   "band": 2,
+   "topic": "reason",
+   "context": "Calling in",
+   "prompt": "I'm working from home today ___ my car broke down.",
+   "options": [
+    {
+     "text": "because",
+     "meaning": {
+      "en": "because = for this reason (+ sentence)",
+      "ja": "because ＝ 〜から（＋文）",
+      "ja_en": "because = because (+ sentence)",
+      "ms": "because = kerana (+ ayat)"
+     },
+     "why": {
+      "en": "because fits the words after it, and it is the only joining word here.",
+      "ja": "because は後に続く形に合い、つなぐ言葉はこれ一つです。",
+      "ja_en": "because fits the form that follows, and it is the only joining word.",
+      "ms": "because sesuai dengan perkataan selepasnya, dan ia satu-satunya kata hubung di sini."
+     }
+    },
+    {
+     "text": "because of",
+     "meaning": {
+      "en": "because of = for this reason (+ noun)",
+      "ja": "because of ＝ 〜のため（＋名詞）",
+      "ja_en": "because of = because of (+ noun)",
+      "ms": "because of = disebabkan (+ kata nama)"
+     },
+     "why": {
+      "en": "because of takes a noun: because of my car. Here a full sentence follows.",
+      "ja": "because of の後は名詞です：because of my car。ここは文が続きます。",
+      "ja_en": "After because of comes a noun: because of my car. Here a sentence follows.",
+      "ms": "because of diikuti kata nama: because of my car. Di sini ayat penuh menyusul."
+     }
+    },
+    {
+     "text": "so",
+     "meaning": {
+      "en": "so = with this result",
+      "ja": "so ＝ だから、それで",
+      "ja_en": "so = therefore, so",
+      "ms": "so = jadi"
+     },
+     "why": {
+      "en": "so swaps the cause and the result.",
+      "ja": "so だと原因と結果が逆になります。",
+      "ja_en": "With so, cause and result are reversed.",
+      "ms": "so menterbalikkan sebab dan akibat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "because + a sentence; because of or due to + a noun. so + the result. Use one joining word, not two.",
+    "ja": "because＋文、because of / due to＋名詞。so＋結果。つなぐ言葉は一つだけ使います。",
+    "ja_en": "because + sentence, because of / due to + noun. so + result. Use only one joining word.",
+    "ms": "because + ayat; because of atau due to + kata nama. so + akibat. Guna satu kata hubung sahaja, bukan dua."
+   }
+  },
+  {
+   "id": "joining-15",
+   "type": "choose",
+   "band": 2,
+   "topic": "reason",
+   "context": "Explaining a late train",
+   "prompt": "We were late ___ the heavy rain.",
+   "options": [
+    {
+     "text": "because of",
+     "meaning": {
+      "en": "because of = for this reason (+ noun)",
+      "ja": "because of ＝ 〜のため（＋名詞）",
+      "ja_en": "because of = because of (+ noun)",
+      "ms": "because of = disebabkan (+ kata nama)"
+     },
+     "why": {
+      "en": "because of fits the words after it, and it is the only joining word here.",
+      "ja": "because of は後に続く形に合い、つなぐ言葉はこれ一つです。",
+      "ja_en": "because of fits the form that follows, and it is the only joining word.",
+      "ms": "because of sesuai dengan perkataan selepasnya, dan ia satu-satunya kata hubung di sini."
+     }
+    },
+    {
+     "text": "because",
+     "meaning": {
+      "en": "because = for this reason (+ sentence)",
+      "ja": "because ＝ 〜から（＋文）",
+      "ja_en": "because = because (+ sentence)",
+      "ms": "because = kerana (+ ayat)"
+     },
+     "why": {
+      "en": "because needs a full sentence after it, with a subject and verb.",
+      "ja": "because の後には主語と動詞のある文が必要です。",
+      "ja_en": "After because, a sentence with subject and verb is needed.",
+      "ms": "because memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    },
+    {
+     "text": "so",
+     "meaning": {
+      "en": "so = with this result",
+      "ja": "so ＝ だから、それで",
+      "ja_en": "so = therefore, so",
+      "ms": "so = jadi"
+     },
+     "why": {
+      "en": "so needs a full sentence after it, with a subject and verb.",
+      "ja": "so の後には主語と動詞のある文が必要です。",
+      "ja_en": "After so, a sentence with subject and verb is needed.",
+      "ms": "so memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    }
+   ],
+   "rule": {
+    "en": "because + a sentence; because of or due to + a noun. so + the result. Use one joining word, not two.",
+    "ja": "because＋文、because of / due to＋名詞。so＋結果。つなぐ言葉は一つだけ使います。",
+    "ja_en": "because + sentence, because of / due to + noun. so + result. Use only one joining word.",
+    "ms": "because + ayat; because of atau due to + kata nama. so + akibat. Guna satu kata hubung sahaja, bukan dua."
+   }
+  },
+  {
+   "id": "joining-16",
+   "type": "fix",
+   "band": 2,
+   "topic": "reason",
+   "context": "Talking about a busy week",
+   "sentence": "Because the printer was broken, [so] I used the one upstairs.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "(nothing) = no word is needed here",
+      "ja": "(nothing) ＝ ここに言葉はいらない",
+      "ja_en": "(nothing) = no word is needed here",
+      "ms": "(nothing) = tiada perkataan diperlukan di sini"
+     },
+     "why": {
+      "en": "(nothing) fits the words after it, and it is the only joining word here.",
+      "ja": "(nothing) は後に続く形に合い、つなぐ言葉はこれ一つです。",
+      "ja_en": "(nothing) fits the form that follows, and it is the only joining word.",
+      "ms": "(nothing) sesuai dengan perkataan selepasnya, dan ia satu-satunya kata hubung di sini."
+     }
+    },
+    {
+     "text": "but",
+     "meaning": {
+      "en": "but = on the other hand",
+      "ja": "but ＝ でも、しかし",
+      "ja_en": "but = but, however",
+      "ms": "but = tetapi"
+     },
+     "why": {
+      "en": "English uses one joining word for two ideas. Japanese speakers often add a second one.",
+      "ja": "英語では二つの文に、つなぐ言葉は一つです。日本語話者は二つ入れがちです。",
+      "ja_en": "In English one joining word for two sentences. Japanese speakers tend to put in two.",
+      "ms": "Bahasa Inggeris guna satu kata hubung untuk dua idea. Jangan tambah satu lagi."
+     }
+    },
+    {
+     "text": "because",
+     "meaning": {
+      "en": "because = for this reason (+ sentence)",
+      "ja": "because ＝ 〜から（＋文）",
+      "ja_en": "because = because (+ sentence)",
+      "ms": "because = kerana (+ ayat)"
+     },
+     "why": {
+      "en": "English uses one joining word for two ideas. Japanese speakers often add a second one.",
+      "ja": "英語では二つの文に、つなぐ言葉は一つです。日本語話者は二つ入れがちです。",
+      "ja_en": "In English one joining word for two sentences. Japanese speakers tend to put in two.",
+      "ms": "Bahasa Inggeris guna satu kata hubung untuk dua idea. Jangan tambah satu lagi."
+     }
+    }
+   ],
+   "corrected": "Because the printer was broken, I used the one upstairs.",
+   "rule": {
+    "en": "because + a sentence; because of or due to + a noun. so + the result. Use one joining word, not two.",
+    "ja": "because＋文、because of / due to＋名詞。so＋結果。つなぐ言葉は一つだけ使います。",
+    "ja_en": "because + sentence, because of / due to + noun. so + result. Use only one joining word.",
+    "ms": "because + ayat; because of atau due to + kata nama. so + akibat. Guna satu kata hubung sahaja, bukan dua."
+   }
+  },
+  {
+   "id": "joining-17",
+   "type": "choose",
+   "band": 2,
+   "topic": "reason",
+   "context": "Leaving the office",
+   "prompt": "I'm going downstairs ___ some coffee.",
+   "options": [
+    {
+     "text": "to get",
+     "meaning": {
+      "en": "to get = for this purpose (+ verb)",
+      "ja": "to get ＝ 〜するために（＋動詞）",
+      "ja_en": "to get = in order to (+ verb)",
+      "ms": "to get = untuk (+ kata kerja)"
+     },
+     "why": {
+      "en": "to get gives the purpose: what the action is for.",
+      "ja": "to get は目的、つまり何のためにするのかを表します。",
+      "ja_en": "to get expresses the purpose, i.e. what it is done for.",
+      "ms": "to get menyatakan tujuan: untuk apa perbuatan itu dilakukan."
+     }
+    },
+    {
+     "text": "for get",
+     "meaning": {
+      "en": "for get = for + a plain verb, which English doesn't use",
+      "ja": "for get ＝ for＋動詞の原形（英語にない形）",
+      "ja_en": "for get = for + base verb (a form English doesn't have)",
+      "ms": "for get = for + kata dasar, bentuk yang tiada"
+     },
+     "why": {
+      "en": "for + -ing says what a thing is used for. For why you did something, use to + verb.",
+      "ja": "for＋-ing は物の用途です。何のためにしたかは to＋動詞で言います。",
+      "ja_en": "for + -ing is a thing's use. Why you did it is said with to + verb.",
+      "ms": "for + -ing menyatakan kegunaan benda. Untuk tujuan perbuatan, guna to + kata kerja."
+     }
+    },
+    {
+     "text": "for getting",
+     "meaning": {
+      "en": "for getting = for the use of getting",
+      "ja": "for getting ＝ 得るための（用途）",
+      "ja_en": "for getting = for getting (use)",
+      "ms": "for getting = untuk kegunaan mendapatkan"
+     },
+     "why": {
+      "en": "for + -ing says what a thing is used for. For why you did something, use to + verb.",
+      "ja": "for＋-ing は物の用途です。何のためにしたかは to＋動詞で言います。",
+      "ja_en": "for + -ing is a thing's use. Why you did it is said with to + verb.",
+      "ms": "for + -ing menyatakan kegunaan benda. Untuk tujuan perbuatan, guna to + kata kerja."
+     }
+    }
+   ],
+   "rule": {
+    "en": "to + verb or in order to + verb: your own purpose. so that + a sentence with can, will or could: so someone else can.",
+    "ja": "to / in order to＋動詞：自分の目的。so that＋can・will・could のある文：ほかの人が〜できるように。",
+    "ja_en": "to / in order to + verb: one's own purpose. so that + sentence with can/will/could: so that others can.",
+    "ms": "to atau in order to + kata kerja: tujuan sendiri. so that + ayat dengan can, will atau could: supaya orang lain boleh."
+   }
+  },
+  {
+   "id": "joining-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "reason",
+   "context": "Planning a client visit",
+   "prompt": "I'll send the map today ___ they can find the entrance easily.",
+   "options": [
+    {
+     "text": "so that",
+     "meaning": {
+      "en": "so that = with the aim that someone can",
+      "ja": "so that ＝ 〜できるように",
+      "ja_en": "so that = so that ~ can",
+      "ms": "so that = supaya"
+     },
+     "why": {
+      "en": "so that gives the purpose: what the action is for.",
+      "ja": "so that は目的、つまり何のためにするのかを表します。",
+      "ja_en": "so that expresses the purpose, i.e. what it is done for.",
+      "ms": "so that menyatakan tujuan: untuk apa perbuatan itu dilakukan."
+     }
+    },
+    {
+     "text": "in order to",
+     "meaning": {
+      "en": "in order to = for this purpose (+ verb), a little formal",
+      "ja": "in order to ＝ 〜するために（少しかたい）",
+      "ja_en": "in order to = in order to (a little stiff)",
+      "ms": "in order to = untuk (+ kata kerja), agak formal"
+     },
+     "why": {
+      "en": "Someone else does the second action, so it needs so that + a sentence.",
+      "ja": "後の動作をするのは別の人なので、so that＋文が必要です。",
+      "ja_en": "Someone else does the latter action, so so that + sentence is needed.",
+      "ms": "Orang lain melakukan perbuatan kedua, jadi perlu so that + ayat."
+     }
+    },
+    {
+     "text": "because of",
+     "meaning": {
+      "en": "because of = for this reason (+ noun)",
+      "ja": "because of ＝ 〜のため（＋名詞）",
+      "ja_en": "because of = because of (+ noun)",
+      "ms": "because of = disebabkan (+ kata nama)"
+     },
+     "why": {
+      "en": "because of takes a noun or an -ing form, not a full sentence.",
+      "ja": "because of の後は名詞か -ing で、文は来ません。",
+      "ja_en": "After because of comes a noun or -ing, not a sentence.",
+      "ms": "because of diikuti kata nama atau bentuk -ing, bukan ayat penuh."
+     }
+    }
+   ],
+   "rule": {
+    "en": "to + verb or in order to + verb: your own purpose. so that + a sentence with can, will or could: so someone else can.",
+    "ja": "to / in order to＋動詞：自分の目的。so that＋can・will・could のある文：ほかの人が〜できるように。",
+    "ja_en": "to / in order to + verb: one's own purpose. so that + sentence with can/will/could: so that others can.",
+    "ms": "to atau in order to + kata kerja: tujuan sendiri. so that + ayat dengan can, will atau could: supaya orang lain boleh."
+   }
+  },
+  {
+   "id": "joining-19",
+   "type": "fix",
+   "band": 3,
+   "topic": "reason",
+   "context": "A notice to residents",
+   "sentence": "The pool is closed [because] maintenance work.",
+   "options": [
+    {
+     "text": "due to",
+     "meaning": {
+      "en": "due to = because of (+ noun), a little formal",
+      "ja": "due to ＝ 〜のため（＋名詞、少しかたい）",
+      "ja_en": "due to = because of (+ noun, a little stiff)",
+      "ms": "due to = disebabkan (+ kata nama), agak formal"
+     },
+     "why": {
+      "en": "due to fits the words after it, and it is the only joining word here.",
+      "ja": "due to は後に続く形に合い、つなぐ言葉はこれ一つです。",
+      "ja_en": "due to fits the form that follows, and it is the only joining word.",
+      "ms": "due to sesuai dengan perkataan selepasnya, dan ia satu-satunya kata hubung di sini."
+     }
+    },
+    {
+     "text": "so",
+     "meaning": {
+      "en": "so = with this result",
+      "ja": "so ＝ だから、それで",
+      "ja_en": "so = therefore, so",
+      "ms": "so = jadi"
+     },
+     "why": {
+      "en": "so needs a full sentence after it, with a subject and verb.",
+      "ja": "so の後には主語と動詞のある文が必要です。",
+      "ja_en": "After so, a sentence with subject and verb is needed.",
+      "ms": "so memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    },
+    {
+     "text": "in order to",
+     "meaning": {
+      "en": "in order to = for this purpose (+ verb), a little formal",
+      "ja": "in order to ＝ 〜するために（少しかたい）",
+      "ja_en": "in order to = in order to (a little stiff)",
+      "ms": "in order to = untuk (+ kata kerja), agak formal"
+     },
+     "why": {
+      "en": "in order to is followed by a verb: in order to clean.",
+      "ja": "in order to の後は動詞です：in order to clean。",
+      "ja_en": "After in order to comes a verb: in order to clean.",
+      "ms": "in order to diikuti kata kerja: in order to clean."
+     }
+    }
+   ],
+   "corrected": "The pool is closed due to maintenance work.",
+   "rule": {
+    "en": "because + a sentence; because of or due to + a noun. so + the result. Use one joining word, not two.",
+    "ja": "because＋文、because of / due to＋名詞。so＋結果。つなぐ言葉は一つだけ使います。",
+    "ja_en": "because + sentence, because of / due to + noun. so + result. Use only one joining word.",
+    "ms": "because + ayat; because of atau due to + kata nama. so + akibat. Guna satu kata hubung sahaja, bukan dua."
+   }
+  },
+  {
+   "id": "joining-20",
+   "type": "choose",
+   "band": 3,
+   "topic": "reason",
+   "context": "Explaining a decision",
+   "prompt": "The first quotation was too high, ___ we asked two more companies.",
+   "options": [
+    {
+     "text": "so",
+     "meaning": {
+      "en": "so = with this result",
+      "ja": "so ＝ だから、それで",
+      "ja_en": "so = therefore, so",
+      "ms": "so = jadi"
+     },
+     "why": {
+      "en": "so fits the words after it, and it is the only joining word here.",
+      "ja": "so は後に続く形に合い、つなぐ言葉はこれ一つです。",
+      "ja_en": "so fits the form that follows, and it is the only joining word.",
+      "ms": "so sesuai dengan perkataan selepasnya, dan ia satu-satunya kata hubung di sini."
+     }
+    },
+    {
+     "text": "because",
+     "meaning": {
+      "en": "because = for this reason (+ sentence)",
+      "ja": "because ＝ 〜から（＋文）",
+      "ja_en": "because = because (+ sentence)",
+      "ms": "because = kerana (+ ayat)"
+     },
+     "why": {
+      "en": "because swaps the cause and the result.",
+      "ja": "because だと原因と結果が逆になります。",
+      "ja_en": "With because, cause and result are reversed.",
+      "ms": "because menterbalikkan sebab dan akibat."
+     }
+    },
+    {
+     "text": "although",
+     "meaning": {
+      "en": "although = even though this is true (+ sentence)",
+      "ja": "although ＝ 〜けれども（＋文）",
+      "ja_en": "although = although (+ sentence)",
+      "ms": "although = walaupun (+ ayat)"
+     },
+     "why": {
+      "en": "although shows a contrast, but the second idea is what you'd expect.",
+      "ja": "although は対比を表しますが、後の内容は予想どおりのことです。",
+      "ja_en": "although expresses contrast, but the latter content is as expected.",
+      "ms": "although menunjukkan pertentangan, tetapi idea kedua memang dijangka."
+     }
+    }
+   ],
+   "rule": {
+    "en": "because + a sentence; because of or due to + a noun. so + the result. Use one joining word, not two.",
+    "ja": "because＋文、because of / due to＋名詞。so＋結果。つなぐ言葉は一つだけ使います。",
+    "ja_en": "because + sentence, because of / due to + noun. so + result. Use only one joining word.",
+    "ms": "because + ayat; because of atau due to + kata nama. so + akibat. Guna satu kata hubung sahaja, bukan dua."
+   }
+  },
+  {
+   "id": "joining-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "reason",
+   "context": "A project plan",
+   "prompt": "We tested the system at night ___ avoid disturbing customers.",
+   "options": [
+    {
+     "text": "in order to",
+     "meaning": {
+      "en": "in order to = for this purpose (+ verb), a little formal",
+      "ja": "in order to ＝ 〜するために（少しかたい）",
+      "ja_en": "in order to = in order to (a little stiff)",
+      "ms": "in order to = untuk (+ kata kerja), agak formal"
+     },
+     "why": {
+      "en": "in order to gives the purpose: what the action is for.",
+      "ja": "in order to は目的、つまり何のためにするのかを表します。",
+      "ja_en": "in order to expresses the purpose, i.e. what it is done for.",
+      "ms": "in order to menyatakan tujuan: untuk apa perbuatan itu dilakukan."
+     }
+    },
+    {
+     "text": "so that",
+     "meaning": {
+      "en": "so that = with the aim that someone can",
+      "ja": "so that ＝ 〜できるように",
+      "ja_en": "so that = so that ~ can",
+      "ms": "so that = supaya"
+     },
+     "why": {
+      "en": "A plain verb follows, so so that doesn't fit.",
+      "ja": "後が動詞の原形なので so that は合いません。",
+      "ja_en": "A base verb follows, so so that doesn't fit.",
+      "ms": "Kata kerja dasar menyusul, jadi so that tidak sesuai."
+     }
+    },
+    {
+     "text": "because of",
+     "meaning": {
+      "en": "because of = for this reason (+ noun)",
+      "ja": "because of ＝ 〜のため（＋名詞）",
+      "ja_en": "because of = because of (+ noun)",
+      "ms": "because of = disebabkan (+ kata nama)"
+     },
+     "why": {
+      "en": "A plain verb follows, so because of doesn't fit.",
+      "ja": "後が動詞の原形なので because of は合いません。",
+      "ja_en": "A base verb follows, so because of doesn't fit.",
+      "ms": "Kata kerja dasar menyusul, jadi because of tidak sesuai."
+     }
+    }
+   ],
+   "rule": {
+    "en": "to + verb or in order to + verb: your own purpose. so that + a sentence with can, will or could: so someone else can.",
+    "ja": "to / in order to＋動詞：自分の目的。so that＋can・will・could のある文：ほかの人が〜できるように。",
+    "ja_en": "to / in order to + verb: one's own purpose. so that + sentence with can/will/could: so that others can.",
+    "ms": "to atau in order to + kata kerja: tujuan sendiri. so that + ayat dengan can, will atau could: supaya orang lain boleh."
+   }
+  },
+  {
+   "id": "joining-22",
+   "type": "choose",
+   "band": 4,
+   "topic": "reason",
+   "context": "A formal letter",
+   "prompt": "The flight was cancelled. ___, the workshop will take place online.",
+   "options": [
+    {
+     "text": "Therefore",
+     "meaning": {
+      "en": "Therefore = for this reason, formal",
+      "ja": "Therefore ＝ したがって（かたい言い方）",
+      "ja_en": "Therefore = therefore (stiff)",
+      "ms": "Therefore = oleh itu, formal"
+     },
+     "why": {
+      "en": "Therefore fits the words after it, and it is the only joining word here.",
+      "ja": "Therefore は後に続く形に合い、つなぐ言葉はこれ一つです。",
+      "ja_en": "Therefore fits the form that follows, and it is the only joining word.",
+      "ms": "Therefore sesuai dengan perkataan selepasnya, dan ia satu-satunya kata hubung di sini."
+     }
+    },
+    {
+     "text": "Because",
+     "meaning": {
+      "en": "Because = for this reason (+ sentence)",
+      "ja": "Because ＝ 〜から（＋文）",
+      "ja_en": "Because = because (+ sentence)",
+      "ms": "Because = kerana (+ ayat)"
+     },
+     "why": {
+      "en": "Because needs a full sentence after it, with a subject and verb.",
+      "ja": "Because の後には主語と動詞のある文が必要です。",
+      "ja_en": "After Because, a sentence with subject and verb is needed.",
+      "ms": "Because memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    },
+    {
+     "text": "Whereas",
+     "meaning": {
+      "en": "Whereas = while the other one is different",
+      "ja": "Whereas ＝ 一方で",
+      "ja_en": "Whereas = on the other hand",
+      "ms": "Whereas = manakala"
+     },
+     "why": {
+      "en": "Whereas needs a full sentence after it, with a subject and verb.",
+      "ja": "Whereas の後には主語と動詞のある文が必要です。",
+      "ja_en": "After Whereas, a sentence with subject and verb is needed.",
+      "ms": "Whereas memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    }
+   ],
+   "rule": {
+    "en": "because + a sentence; because of or due to + a noun. so + the result. Use one joining word, not two.",
+    "ja": "because＋文、because of / due to＋名詞。so＋結果。つなぐ言葉は一つだけ使います。",
+    "ja_en": "because + sentence, because of / due to + noun. so + result. Use only one joining word.",
+    "ms": "because + ayat; because of atau due to + kata nama. so + akibat. Guna satu kata hubung sahaja, bukan dua."
+   }
+  },
+  {
+   "id": "joining-23",
+   "type": "fix",
+   "band": 4,
+   "topic": "reason",
+   "context": "Instructions for a new branch",
+   "sentence": "Please label every box [for] the night team can sort them quickly.",
+   "options": [
+    {
+     "text": "so that",
+     "meaning": {
+      "en": "so that = with the aim that someone can",
+      "ja": "so that ＝ 〜できるように",
+      "ja_en": "so that = so that ~ can",
+      "ms": "so that = supaya"
+     },
+     "why": {
+      "en": "so that gives the purpose: what the action is for.",
+      "ja": "so that は目的、つまり何のためにするのかを表します。",
+      "ja_en": "so that expresses the purpose, i.e. what it is done for.",
+      "ms": "so that menyatakan tujuan: untuk apa perbuatan itu dilakukan."
+     }
+    },
+    {
+     "text": "in order to",
+     "meaning": {
+      "en": "in order to = for this purpose (+ verb), a little formal",
+      "ja": "in order to ＝ 〜するために（少しかたい）",
+      "ja_en": "in order to = in order to (a little stiff)",
+      "ms": "in order to = untuk (+ kata kerja), agak formal"
+     },
+     "why": {
+      "en": "Someone else does the second action, so it needs so that + a sentence.",
+      "ja": "後の動作をするのは別の人なので、so that＋文が必要です。",
+      "ja_en": "Someone else does the latter action, so so that + sentence is needed.",
+      "ms": "Orang lain melakukan perbuatan kedua, jadi perlu so that + ayat."
+     }
+    },
+    {
+     "text": "due to",
+     "meaning": {
+      "en": "due to = because of (+ noun), a little formal",
+      "ja": "due to ＝ 〜のため（＋名詞、少しかたい）",
+      "ja_en": "due to = because of (+ noun, a little stiff)",
+      "ms": "due to = disebabkan (+ kata nama), agak formal"
+     },
+     "why": {
+      "en": "due to takes a noun or an -ing form, not a full sentence.",
+      "ja": "due to の後は名詞か -ing で、文は来ません。",
+      "ja_en": "After due to comes a noun or -ing, not a sentence.",
+      "ms": "due to diikuti kata nama atau bentuk -ing, bukan ayat penuh."
+     }
+    }
+   ],
+   "corrected": "Please label every box so that the night team can sort them quickly.",
+   "rule": {
+    "en": "to + verb or in order to + verb: your own purpose. so that + a sentence with can, will or could: so someone else can.",
+    "ja": "to / in order to＋動詞：自分の目的。so that＋can・will・could のある文：ほかの人が〜できるように。",
+    "ja_en": "to / in order to + verb: one's own purpose. so that + sentence with can/will/could: so that others can.",
+    "ms": "to atau in order to + kata kerja: tujuan sendiri. so that + ayat dengan can, will atau could: supaya orang lain boleh."
+   }
+  },
+  {
+   "id": "joining-24",
+   "type": "build",
+   "band": 3,
+   "topic": "reason",
+   "context": "Explaining a change",
+   "target": "We moved the meeting so that everyone could join.",
+   "distractors": [
+    "for",
+    "because"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "to + verb or in order to + verb: your own purpose. so that + a sentence with can, will or could: so someone else can.",
+    "ja": "to / in order to＋動詞：自分の目的。so that＋can・will・could のある文：ほかの人が〜できるように。",
+    "ja_en": "to / in order to + verb: one's own purpose. so that + sentence with can/will/could: so that others can.",
+    "ms": "to atau in order to + kata kerja: tujuan sendiri. so that + ayat dengan can, will atau could: supaya orang lain boleh."
+   }
+  },
+  {
+   "id": "joining-25",
+   "type": "build",
+   "band": 2,
+   "topic": "reason",
+   "context": "Explaining an absence",
+   "target": "Kenji isn't here because he has a dental appointment.",
+   "distractors": [
+    "so",
+    "because of"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "because + a sentence; because of or due to + a noun. so + the result. Use one joining word, not two.",
+    "ja": "because＋文、because of / due to＋名詞。so＋結果。つなぐ言葉は一つだけ使います。",
+    "ja_en": "because + sentence, because of / due to + noun. so + result. Use only one joining word.",
+    "ms": "because + ayat; because of atau due to + kata nama. so + akibat. Guna satu kata hubung sahaja, bukan dua."
+   }
+  },
+  {
+   "id": "joining-26",
+   "type": "choose",
+   "band": 2,
+   "topic": "contrast",
+   "context": "Reviewing a restaurant",
+   "prompt": "___ the food was good, the service was slow.",
+   "options": [
+    {
+     "text": "Although",
+     "meaning": {
+      "en": "Although = even though this is true (+ sentence)",
+      "ja": "Although ＝ 〜けれども（＋文）",
+      "ja_en": "Although = although (+ sentence)",
+      "ms": "Although = walaupun (+ ayat)"
+     },
+     "why": {
+      "en": "Although sets one fact against another and fits the words after it.",
+      "ja": "Although は二つの事実を対比し、後に続く形にも合います。",
+      "ja_en": "Although contrasts two facts and also fits the form that follows.",
+      "ms": "Although membezakan dua fakta dan sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "Despite",
+     "meaning": {
+      "en": "Despite = without being stopped by (+ noun)",
+      "ja": "Despite ＝ 〜にもかかわらず（＋名詞）",
+      "ja_en": "Despite = despite (+ noun)",
+      "ms": "Despite = walaupun ada (+ kata nama)"
+     },
+     "why": {
+      "en": "Despite takes a noun or an -ing form, not a full sentence.",
+      "ja": "Despite の後は名詞か -ing で、文は来ません。",
+      "ja_en": "After Despite comes a noun or -ing, not a sentence.",
+      "ms": "Despite diikuti kata nama atau bentuk -ing, bukan ayat penuh."
+     }
+    },
+    {
+     "text": "But",
+     "meaning": {
+      "en": "But = on the other hand",
+      "ja": "But ＝ でも、しかし",
+      "ja_en": "But = but, however",
+      "ms": "But = tetapi"
+     },
+     "why": {
+      "en": "But joins the second idea to the first. It can't open the first one here.",
+      "ja": "But は後の文をつなぐ言葉で、ここの前半の初めには使えません。",
+      "ja_en": "But joins the later sentence; it can't start the first half here.",
+      "ms": "But menyambung idea kedua, tidak boleh memulakan idea pertama di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-27",
+   "type": "fix",
+   "band": 2,
+   "topic": "contrast",
+   "context": "Talking about a trip",
+   "sentence": "Although it rained every day, [but] we enjoyed the trip.",
+   "options": [
+    {
+     "text": "",
+     "meaning": {
+      "en": "(nothing) = no word is needed here",
+      "ja": "(nothing) ＝ ここに言葉はいらない",
+      "ja_en": "(nothing) = no word is needed here",
+      "ms": "(nothing) = tiada perkataan diperlukan di sini"
+     },
+     "why": {
+      "en": "(nothing) sets one fact against another and fits the words after it.",
+      "ja": "(nothing) は二つの事実を対比し、後に続く形にも合います。",
+      "ja_en": "(nothing) contrasts two facts and also fits the form that follows.",
+      "ms": "(nothing) membezakan dua fakta dan sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "so",
+     "meaning": {
+      "en": "so = with this result",
+      "ja": "so ＝ だから、それで",
+      "ja_en": "so = therefore, so",
+      "ms": "so = jadi"
+     },
+     "why": {
+      "en": "English uses one joining word for two ideas. Japanese speakers often add a second one.",
+      "ja": "英語では二つの文に、つなぐ言葉は一つです。日本語話者は二つ入れがちです。",
+      "ja_en": "In English one joining word for two sentences. Japanese speakers tend to put in two.",
+      "ms": "Bahasa Inggeris guna satu kata hubung untuk dua idea. Jangan tambah satu lagi."
+     }
+    },
+    {
+     "text": "however",
+     "meaning": {
+      "en": "however = but, at the start of a new sentence",
+      "ja": "however ＝ しかし（新しい文の初め）",
+      "ja_en": "however = however (start of a new sentence)",
+      "ms": "however = walau bagaimanapun, di awal ayat baharu"
+     },
+     "why": {
+      "en": "English uses one joining word for two ideas. Japanese speakers often add a second one.",
+      "ja": "英語では二つの文に、つなぐ言葉は一つです。日本語話者は二つ入れがちです。",
+      "ja_en": "In English one joining word for two sentences. Japanese speakers tend to put in two.",
+      "ms": "Bahasa Inggeris guna satu kata hubung untuk dua idea. Jangan tambah satu lagi."
+     }
+    }
+   ],
+   "corrected": "Although it rained every day, we enjoyed the trip.",
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-28",
+   "type": "choose",
+   "band": 4,
+   "topic": "contrast",
+   "context": "A project summary",
+   "prompt": "___ the delay, we finished on budget.",
+   "options": [
+    {
+     "text": "Despite",
+     "meaning": {
+      "en": "Despite = without being stopped by (+ noun)",
+      "ja": "Despite ＝ 〜にもかかわらず（＋名詞）",
+      "ja_en": "Despite = despite (+ noun)",
+      "ms": "Despite = walaupun ada (+ kata nama)"
+     },
+     "why": {
+      "en": "Despite sets one fact against another and fits the words after it.",
+      "ja": "Despite は二つの事実を対比し、後に続く形にも合います。",
+      "ja_en": "Despite contrasts two facts and also fits the form that follows.",
+      "ms": "Despite membezakan dua fakta dan sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "Although",
+     "meaning": {
+      "en": "Although = even though this is true (+ sentence)",
+      "ja": "Although ＝ 〜けれども（＋文）",
+      "ja_en": "Although = although (+ sentence)",
+      "ms": "Although = walaupun (+ ayat)"
+     },
+     "why": {
+      "en": "Although needs a full sentence after it, with a subject and verb.",
+      "ja": "Although の後には主語と動詞のある文が必要です。",
+      "ja_en": "After Although, a sentence with subject and verb is needed.",
+      "ms": "Although memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    },
+    {
+     "text": "Even though",
+     "meaning": {
+      "en": "Even though = although, a little stronger",
+      "ja": "Even though ＝ 〜なのに（although より強い）",
+      "ja_en": "Even though = although (stronger)",
+      "ms": "Even though = walaupun, lebih kuat"
+     },
+     "why": {
+      "en": "Even though needs a full sentence after it, with a subject and verb.",
+      "ja": "Even though の後には主語と動詞のある文が必要です。",
+      "ja_en": "After Even though, a sentence with subject and verb is needed.",
+      "ms": "Even though memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    }
+   ],
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-29",
+   "type": "choose",
+   "band": 3,
+   "topic": "contrast",
+   "context": "An email to head office",
+   "prompt": "Sales in Johor are up. ___, sales in Perak are still falling.",
+   "options": [
+    {
+     "text": "However",
+     "meaning": {
+      "en": "However = but, at the start of a new sentence",
+      "ja": "However ＝ しかし（新しい文の初め）",
+      "ja_en": "However = however (start of a new sentence)",
+      "ms": "However = walau bagaimanapun, di awal ayat baharu"
+     },
+     "why": {
+      "en": "However sets one fact against another and fits the words after it.",
+      "ja": "However は二つの事実を対比し、後に続く形にも合います。",
+      "ja_en": "However contrasts two facts and also fits the form that follows.",
+      "ms": "However membezakan dua fakta dan sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "Although",
+     "meaning": {
+      "en": "Although = even though this is true (+ sentence)",
+      "ja": "Although ＝ 〜けれども（＋文）",
+      "ja_en": "Although = although (+ sentence)",
+      "ms": "Although = walaupun (+ ayat)"
+     },
+     "why": {
+      "en": "Although needs a full sentence after it, with a subject and verb.",
+      "ja": "Although の後には主語と動詞のある文が必要です。",
+      "ja_en": "After Although, a sentence with subject and verb is needed.",
+      "ms": "Although memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    },
+    {
+     "text": "Despite",
+     "meaning": {
+      "en": "Despite = without being stopped by (+ noun)",
+      "ja": "Despite ＝ 〜にもかかわらず（＋名詞）",
+      "ja_en": "Despite = despite (+ noun)",
+      "ms": "Despite = walaupun ada (+ kata nama)"
+     },
+     "why": {
+      "en": "Despite takes a noun or an -ing form, not a full sentence.",
+      "ja": "Despite の後は名詞か -ing で、文は来ません。",
+      "ja_en": "After Despite comes a noun or -ing, not a sentence.",
+      "ms": "Despite diikuti kata nama atau bentuk -ing, bukan ayat penuh."
+     }
+    }
+   ],
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-30",
+   "type": "choose",
+   "band": 3,
+   "topic": "contrast",
+   "context": "Talking about a new system",
+   "prompt": "She still uses paper forms, ___ the online form is faster.",
+   "options": [
+    {
+     "text": "even though",
+     "meaning": {
+      "en": "even though = although, a little stronger",
+      "ja": "even though ＝ 〜なのに（although より強い）",
+      "ja_en": "even though = although (stronger)",
+      "ms": "even though = walaupun, lebih kuat"
+     },
+     "why": {
+      "en": "even though sets one fact against another and fits the words after it.",
+      "ja": "even though は二つの事実を対比し、後に続く形にも合います。",
+      "ja_en": "even though contrasts two facts and also fits the form that follows.",
+      "ms": "even though membezakan dua fakta dan sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "despite",
+     "meaning": {
+      "en": "despite = without being stopped by (+ noun)",
+      "ja": "despite ＝ 〜にもかかわらず（＋名詞）",
+      "ja_en": "despite = despite (+ noun)",
+      "ms": "despite = walaupun ada (+ kata nama)"
+     },
+     "why": {
+      "en": "despite takes a noun or an -ing form, not a full sentence.",
+      "ja": "despite の後は名詞か -ing で、文は来ません。",
+      "ja_en": "After despite comes a noun or -ing, not a sentence.",
+      "ms": "despite diikuti kata nama atau bentuk -ing, bukan ayat penuh."
+     }
+    },
+    {
+     "text": "because",
+     "meaning": {
+      "en": "because = for this reason (+ sentence)",
+      "ja": "because ＝ 〜から（＋文）",
+      "ja_en": "because = because (+ sentence)",
+      "ms": "because = kerana (+ ayat)"
+     },
+     "why": {
+      "en": "because gives a reason, but these two facts pull in opposite directions.",
+      "ja": "because は理由を表しますが、この二つは反対の内容です。",
+      "ja_en": "because expresses reason, but these two are opposite.",
+      "ms": "because memberi sebab, tetapi dua fakta ini bertentangan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-31",
+   "type": "fix",
+   "band": 3,
+   "topic": "contrast",
+   "context": "Talking about a colleague",
+   "sentence": "He came to work [despite he was] ill.",
+   "options": [
+    {
+     "text": "even though he was",
+     "meaning": {
+      "en": "even though he was = although, a little stronger",
+      "ja": "even though he was ＝ 〜なのに（although より強い）",
+      "ja_en": "even though he was = although (stronger)",
+      "ms": "even though he was = walaupun, lebih kuat"
+     },
+     "why": {
+      "en": "even though he was sets one fact against another and fits the words after it.",
+      "ja": "even though he was は二つの事実を対比し、後に続く形にも合います。",
+      "ja_en": "even though he was contrasts two facts and also fits the form that follows.",
+      "ms": "even though he was membezakan dua fakta dan sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "despite was",
+     "meaning": {
+      "en": "despite was = without being stopped by (+ noun)",
+      "ja": "despite was ＝ 〜にもかかわらず（＋名詞）",
+      "ja_en": "despite was = despite (+ noun)",
+      "ms": "despite was = walaupun ada (+ kata nama)"
+     },
+     "why": {
+      "en": "despite was takes a noun or an -ing form, not a full sentence.",
+      "ja": "despite was の後は名詞か -ing で、文は来ません。",
+      "ja_en": "After despite was comes a noun or -ing, not a sentence.",
+      "ms": "despite was diikuti kata nama atau bentuk -ing, bukan ayat penuh."
+     }
+    },
+    {
+     "text": "because he was",
+     "meaning": {
+      "en": "because he was = for this reason (+ sentence)",
+      "ja": "because he was ＝ 〜から（＋文）",
+      "ja_en": "because he was = because (+ sentence)",
+      "ms": "because he was = kerana (+ ayat)"
+     },
+     "why": {
+      "en": "because he was gives a reason, but these two facts pull in opposite directions.",
+      "ja": "because he was は理由を表しますが、この二つは反対の内容です。",
+      "ja_en": "because he was expresses reason, but these two are opposite.",
+      "ms": "because he was memberi sebab, tetapi dua fakta ini bertentangan."
+     }
+    }
+   ],
+   "corrected": "He came to work even though he was ill.",
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-32",
+   "type": "choose",
+   "band": 4,
+   "topic": "contrast",
+   "context": "Comparing two branches",
+   "prompt": "The Ipoh branch serves mostly families, ___ the KL branch serves office workers.",
+   "options": [
+    {
+     "text": "whereas",
+     "meaning": {
+      "en": "whereas = while the other one is different",
+      "ja": "whereas ＝ 一方で",
+      "ja_en": "whereas = on the other hand",
+      "ms": "whereas = manakala"
+     },
+     "why": {
+      "en": "whereas sets one fact against another and fits the words after it.",
+      "ja": "whereas は二つの事実を対比し、後に続く形にも合います。",
+      "ja_en": "whereas contrasts two facts and also fits the form that follows.",
+      "ms": "whereas membezakan dua fakta dan sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "despite",
+     "meaning": {
+      "en": "despite = without being stopped by (+ noun)",
+      "ja": "despite ＝ 〜にもかかわらず（＋名詞）",
+      "ja_en": "despite = despite (+ noun)",
+      "ms": "despite = walaupun ada (+ kata nama)"
+     },
+     "why": {
+      "en": "despite takes a noun or an -ing form, not a full sentence.",
+      "ja": "despite の後は名詞か -ing で、文は来ません。",
+      "ja_en": "After despite comes a noun or -ing, not a sentence.",
+      "ms": "despite diikuti kata nama atau bentuk -ing, bukan ayat penuh."
+     }
+    },
+    {
+     "text": "therefore",
+     "meaning": {
+      "en": "therefore = for this reason, formal",
+      "ja": "therefore ＝ したがって（かたい言い方）",
+      "ja_en": "therefore = therefore (stiff)",
+      "ms": "therefore = oleh itu, formal"
+     },
+     "why": {
+      "en": "therefore gives a result, but this sentence compares two branches.",
+      "ja": "therefore は結果を表しますが、ここは二つの支店の比較です。",
+      "ja_en": "therefore expresses result, but here two branches are compared.",
+      "ms": "therefore menyatakan akibat, tetapi ayat ini membandingkan dua cawangan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-33",
+   "type": "choose",
+   "band": 4,
+   "topic": "contrast",
+   "context": "A performance report",
+   "prompt": "___ being the smallest team, they handled the most cases.",
+   "options": [
+    {
+     "text": "In spite of",
+     "meaning": {
+      "en": "In spite of = despite (+ noun)",
+      "ja": "In spite of ＝ 〜にもかかわらず（＋名詞）",
+      "ja_en": "In spite of = despite (+ noun)",
+      "ms": "In spite of = walaupun ada (+ kata nama)"
+     },
+     "why": {
+      "en": "In spite of sets one fact against another and fits the words after it.",
+      "ja": "In spite of は二つの事実を対比し、後に続く形にも合います。",
+      "ja_en": "In spite of contrasts two facts and also fits the form that follows.",
+      "ms": "In spite of membezakan dua fakta dan sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "Although of",
+     "meaning": {
+      "en": "Although of = a mix of although and in spite of",
+      "ja": "Although of ＝ although と in spite of を混ぜた形",
+      "ja_en": "Although of = a mix of although and in spite of",
+      "ms": "Although of = campuran although dan in spite of"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    },
+    {
+     "text": "Even though",
+     "meaning": {
+      "en": "Even though = although, a little stronger",
+      "ja": "Even though ＝ 〜なのに（although より強い）",
+      "ja_en": "Even though = although (stronger)",
+      "ms": "Even though = walaupun, lebih kuat"
+     },
+     "why": {
+      "en": "Even though needs a full sentence after it, with a subject and verb.",
+      "ja": "Even though の後には主語と動詞のある文が必要です。",
+      "ja_en": "After Even though, a sentence with subject and verb is needed.",
+      "ms": "Even though memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    }
+   ],
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-34",
+   "type": "fix",
+   "band": 4,
+   "topic": "contrast",
+   "context": "A report to the board",
+   "sentence": "[However] costs rose, profit stayed the same.",
+   "options": [
+    {
+     "text": "Although",
+     "meaning": {
+      "en": "Although = even though this is true (+ sentence)",
+      "ja": "Although ＝ 〜けれども（＋文）",
+      "ja_en": "Although = although (+ sentence)",
+      "ms": "Although = walaupun (+ ayat)"
+     },
+     "why": {
+      "en": "Although sets one fact against another and fits the words after it.",
+      "ja": "Although は二つの事実を対比し、後に続く形にも合います。",
+      "ja_en": "Although contrasts two facts and also fits the form that follows.",
+      "ms": "Although membezakan dua fakta dan sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "Despite",
+     "meaning": {
+      "en": "Despite = without being stopped by (+ noun)",
+      "ja": "Despite ＝ 〜にもかかわらず（＋名詞）",
+      "ja_en": "Despite = despite (+ noun)",
+      "ms": "Despite = walaupun ada (+ kata nama)"
+     },
+     "why": {
+      "en": "Despite takes a noun or an -ing form, not a full sentence.",
+      "ja": "Despite の後は名詞か -ing で、文は来ません。",
+      "ja_en": "After Despite comes a noun or -ing, not a sentence.",
+      "ms": "Despite diikuti kata nama atau bentuk -ing, bukan ayat penuh."
+     }
+    },
+    {
+     "text": "But",
+     "meaning": {
+      "en": "But = on the other hand",
+      "ja": "But ＝ でも、しかし",
+      "ja_en": "But = but, however",
+      "ms": "But = tetapi"
+     },
+     "why": {
+      "en": "But joins the second idea to the first. It can't open the first one here.",
+      "ja": "But は後の文をつなぐ言葉で、ここの前半の初めには使えません。",
+      "ja_en": "But joins the later sentence; it can't start the first half here.",
+      "ms": "But menyambung idea kedua, tidak boleh memulakan idea pertama di sini."
+     }
+    }
+   ],
+   "corrected": "Although costs rose, profit stayed the same.",
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-35",
+   "type": "build",
+   "band": 3,
+   "topic": "contrast",
+   "context": "Giving feedback",
+   "target": "The room was a bit small, but the location was perfect.",
+   "distractors": [
+    "although",
+    "despite"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-36",
+   "type": "build",
+   "band": 4,
+   "topic": "contrast",
+   "context": "A report on a pilot project",
+   "target": "Despite several problems, the pilot project was a success.",
+   "distractors": [
+    "although",
+    "but"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   }
+  },
+  {
+   "id": "joining-37",
+   "type": "choose",
+   "band": 2,
+   "topic": "time_if",
+   "context": "Waiting for a visitor",
+   "prompt": "I'll call you when Mr Goh ___.",
+   "options": [
+    {
+     "text": "arrives",
+     "meaning": {
+      "en": "arrives = the present, used after when for the future",
+      "ja": "arrives ＝ 現在形（when の後の未来）",
+      "ja_en": "arrives = present (future after when)",
+      "ms": "arrives = present, untuk masa depan selepas when"
+     },
+     "why": {
+      "en": "arrives fits the time meaning of the sentence.",
+      "ja": "arrives は文の時の意味に合います。",
+      "ja_en": "arrives fits the time meaning of the sentence.",
+      "ms": "arrives sesuai dengan makna masa dalam ayat."
+     }
+    },
+    {
+     "text": "will arrive",
+     "meaning": {
+      "en": "will arrive = the future with will",
+      "ja": "will arrive ＝ will の未来形",
+      "ja_en": "will arrive = the will future",
+      "ms": "will arrive = masa depan dengan will"
+     },
+     "why": {
+      "en": "After a time word, English uses the present, even for tomorrow.",
+      "ja": "時の言葉の後は、明日のことでも現在形です。",
+      "ja_en": "After a time word, present even for tomorrow.",
+      "ms": "Selepas kata masa, bahasa Inggeris guna present, walaupun untuk esok."
+     }
+    },
+    {
+     "text": "arrived",
+     "meaning": {
+      "en": "arrived = the past",
+      "ja": "arrived ＝ 過去形",
+      "ja_en": "arrived = past tense",
+      "ms": "arrived = bentuk lampau"
+     },
+     "why": {
+      "en": "The action hasn't happened yet, so the past doesn't fit.",
+      "ja": "まだ起きていないので、過去形は合いません。",
+      "ja_en": "It hasn't happened yet, so past tense doesn't fit.",
+      "ms": "Perkara itu belum berlaku, jadi bentuk lampau tidak sesuai."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After when, until, before and as soon as, use the present for the future: when he arrives, not when he will arrive.",
+    "ja": "when, until, before, as soon as の後は、未来のことでも現在形：when he arrives（when he will arrive ではない）。",
+    "ja_en": "After when, until, before, as soon as, use present even for the future: when he arrives (not when he will arrive).",
+    "ms": "Selepas when, until, before dan as soon as, guna present untuk masa depan: when he arrives, bukan when he will arrive."
+   }
+  },
+  {
+   "id": "joining-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "time_if",
+   "context": "Talking about lunch",
+   "prompt": "Let's wait here ___ the rain stops.",
+   "options": [
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = up to that time and then it stops",
+      "ja": "until ＝ その時までずっと",
+      "ja_en": "until = continuously up to that time",
+      "ms": "until = sehingga waktu itu"
+     },
+     "why": {
+      "en": "until fits the time meaning of the sentence.",
+      "ja": "until は文の時の意味に合います。",
+      "ja_en": "until fits the time meaning of the sentence.",
+      "ms": "until sesuai dengan makna masa dalam ayat."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = no later than",
+      "ja": "by ＝ 〜までに",
+      "ja_en": "by = by ~",
+      "ms": "by = sebelum atau pada"
+     },
+     "why": {
+      "en": "by doesn't fit something that continues up to that time.",
+      "ja": "by はその時まで続くことには使えません。",
+      "ja_en": "by can't be used for something that continues up to that time.",
+      "ms": "by tidak sesuai untuk perkara yang berterusan sehingga waktu itu."
+     }
+    },
+    {
+     "text": "while",
+     "meaning": {
+      "en": "while = during the same time",
+      "ja": "while ＝ 〜している間に",
+      "ja_en": "while = while ~",
+      "ms": "while = semasa, sambil"
+     },
+     "why": {
+      "en": "The waiting ends when the rain stops, so say until.",
+      "ja": "雨がやむまで待つので until です。",
+      "ja_en": "You wait until the rain stops, so until.",
+      "ms": "Menunggu berakhir apabila hujan berhenti, jadi guna until."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After when, until, before and as soon as, use the present for the future: when he arrives, not when he will arrive.",
+    "ja": "when, until, before, as soon as の後は、未来のことでも現在形：when he arrives（when he will arrive ではない）。",
+    "ja_en": "After when, until, before, as soon as, use present even for the future: when he arrives (not when he will arrive).",
+    "ms": "Selepas when, until, before dan as soon as, guna present untuk masa depan: when he arrives, bukan when he will arrive."
+   }
+  },
+  {
+   "id": "joining-39",
+   "type": "fix",
+   "band": 2,
+   "topic": "time_if",
+   "context": "Arranging a call",
+   "sentence": "I'll send you the file as soon as I [will finish] it.",
+   "options": [
+    {
+     "text": "finish",
+     "meaning": {
+      "en": "finish = the present, used for the future after as soon as",
+      "ja": "finish ＝ 現在形（as soon as の後の未来）",
+      "ja_en": "finish = present (future after as soon as)",
+      "ms": "finish = present, untuk masa depan selepas as soon as"
+     },
+     "why": {
+      "en": "After as soon as, the present is used for the future.",
+      "ja": "as soon as の後は、未来のことでも現在形です。",
+      "ja_en": "After as soon as, present even for the future.",
+      "ms": "Selepas as soon as, guna present untuk masa depan."
+     }
+    },
+    {
+     "text": "finished",
+     "meaning": {
+      "en": "finished = the past",
+      "ja": "finished ＝ 過去形",
+      "ja_en": "finished = past tense",
+      "ms": "finished = bentuk lampau"
+     },
+     "why": {
+      "en": "The action hasn't happened yet, so the past doesn't fit.",
+      "ja": "まだ起きていないので、過去形は合いません。",
+      "ja_en": "It hasn't happened yet, so past tense doesn't fit.",
+      "ms": "Perkara itu belum berlaku, jadi bentuk lampau tidak sesuai."
+     }
+    },
+    {
+     "text": "am finish",
+     "meaning": {
+      "en": "am finish = a mix of two verb forms",
+      "ja": "am finish ＝ 二つの動詞の形を混ぜたもの",
+      "ja_en": "am finish = a mix of two verb forms",
+      "ms": "am finish = campuran dua bentuk kata kerja"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "corrected": "I'll send you the file as soon as I finish it.",
+   "rule": {
+    "en": "After when, until, before and as soon as, use the present for the future: when he arrives, not when he will arrive.",
+    "ja": "when, until, before, as soon as の後は、未来のことでも現在形：when he arrives（when he will arrive ではない）。",
+    "ja_en": "After when, until, before, as soon as, use present even for the future: when he arrives (not when he will arrive).",
+    "ms": "Selepas when, until, before dan as soon as, guna present untuk masa depan: when he arrives, bukan when he will arrive."
+   }
+  },
+  {
+   "id": "joining-40",
+   "type": "choose",
+   "band": 3,
+   "topic": "time_if",
+   "context": "Rules for a car park",
+   "prompt": "You can't park here ___ you have a staff pass.",
+   "options": [
+    {
+     "text": "unless",
+     "meaning": {
+      "en": "unless = if not",
+      "ja": "unless ＝ 〜でなければ",
+      "ja_en": "unless = if not",
+      "ms": "unless = melainkan"
+     },
+     "why": {
+      "en": "unless gives the right condition here.",
+      "ja": "unless はここで正しい条件を表します。",
+      "ja_en": "unless expresses the right condition here.",
+      "ms": "unless memberikan syarat yang betul di sini."
+     }
+    },
+    {
+     "text": "if",
+     "meaning": {
+      "en": "if = on condition that",
+      "ja": "if ＝ もし〜なら",
+      "ja_en": "if = if",
+      "ms": "if = jika"
+     },
+     "why": {
+      "en": "if would say the opposite of what is meant.",
+      "ja": "if だと言いたいことと反対になります。",
+      "ja_en": "With if it becomes the opposite of what is meant.",
+      "ms": "if membawa maksud yang bertentangan."
+     }
+    },
+    {
+     "text": "in case",
+     "meaning": {
+      "en": "in case = because it might happen",
+      "ja": "in case ＝ 〜かもしれないので",
+      "ja_en": "in case = because it might ~",
+      "ms": "in case = kalau-kalau"
+     },
+     "why": {
+      "en": "in case means \"because it might happen\", which is not the condition here.",
+      "ja": "in case は「〜かもしれないので」で、ここの条件に合いません。",
+      "ja_en": "in case means \"because it might ~\", which doesn't fit the condition here.",
+      "ms": "in case bermaksud \"kalau-kalau berlaku\", bukan syarat di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "unless = if not. in case = because something might happen. while = during the same time. until = up to that time.",
+    "ja": "unless ＝ もし〜でなければ。in case ＝ 〜かもしれないので。while ＝ 〜している間。until ＝ 〜まで。",
+    "ja_en": "unless = if not. in case = because it might ~. while = during ~. until = up to ~.",
+    "ms": "unless = jika tidak. in case = kalau-kalau berlaku. while = semasa. until = sehingga."
+   }
+  },
+  {
+   "id": "joining-41",
+   "type": "choose",
+   "band": 3,
+   "topic": "time_if",
+   "context": "Preparing for an outdoor event",
+   "prompt": "Take an umbrella ___ it rains.",
+   "options": [
+    {
+     "text": "in case",
+     "meaning": {
+      "en": "in case = because it might happen",
+      "ja": "in case ＝ 〜かもしれないので",
+      "ja_en": "in case = because it might ~",
+      "ms": "in case = kalau-kalau"
+     },
+     "why": {
+      "en": "in case gives the right condition here.",
+      "ja": "in case はここで正しい条件を表します。",
+      "ja_en": "in case expresses the right condition here.",
+      "ms": "in case memberikan syarat yang betul di sini."
+     }
+    },
+    {
+     "text": "unless",
+     "meaning": {
+      "en": "unless = if not",
+      "ja": "unless ＝ 〜でなければ",
+      "ja_en": "unless = if not",
+      "ms": "unless = melainkan"
+     },
+     "why": {
+      "en": "unless would say the opposite of what is meant.",
+      "ja": "unless だと言いたいことと反対になります。",
+      "ja_en": "With unless it becomes the opposite of what is meant.",
+      "ms": "unless membawa maksud yang bertentangan."
+     }
+    },
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = up to that time and then it stops",
+      "ja": "until ＝ その時までずっと",
+      "ja_en": "until = continuously up to that time",
+      "ms": "until = sehingga waktu itu"
+     },
+     "why": {
+      "en": "until means something continues up to that time, which isn't the meaning here.",
+      "ja": "until は「その時までずっと」で、ここの意味ではありません。",
+      "ja_en": "until means \"continuously up to that time\", not the meaning here.",
+      "ms": "until bermaksud berterusan sehingga waktu itu, bukan makna di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "unless = if not. in case = because something might happen. while = during the same time. until = up to that time.",
+    "ja": "unless ＝ もし〜でなければ。in case ＝ 〜かもしれないので。while ＝ 〜している間。until ＝ 〜まで。",
+    "ja_en": "unless = if not. in case = because it might ~. while = during ~. until = up to ~.",
+    "ms": "unless = jika tidak. in case = kalau-kalau berlaku. while = semasa. until = sehingga."
+   }
+  },
+  {
+   "id": "joining-42",
+   "type": "choose",
+   "band": 3,
+   "topic": "time_if",
+   "context": "Telling a story at lunch",
+   "prompt": "My phone rang ___ I was giving my presentation.",
+   "options": [
+    {
+     "text": "while",
+     "meaning": {
+      "en": "while = during the same time",
+      "ja": "while ＝ 〜している間に",
+      "ja_en": "while = while ~",
+      "ms": "while = semasa, sambil"
+     },
+     "why": {
+      "en": "while fits the time meaning of the sentence.",
+      "ja": "while は文の時の意味に合います。",
+      "ja_en": "while fits the time meaning of the sentence.",
+      "ms": "while sesuai dengan makna masa dalam ayat."
+     }
+    },
+    {
+     "text": "during",
+     "meaning": {
+      "en": "during = in that period (+ noun)",
+      "ja": "during ＝ 〜の間に（＋名詞）",
+      "ja_en": "during = during (+ noun)",
+      "ms": "during = semasa (+ kata nama)"
+     },
+     "why": {
+      "en": "during takes a noun or an -ing form, not a full sentence.",
+      "ja": "during の後は名詞か -ing で、文は来ません。",
+      "ja_en": "After during comes a noun or -ing, not a sentence.",
+      "ms": "during diikuti kata nama atau bentuk -ing, bukan ayat penuh."
+     }
+    },
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = up to that time and then it stops",
+      "ja": "until ＝ その時までずっと",
+      "ja_en": "until = continuously up to that time",
+      "ms": "until = sehingga waktu itu"
+     },
+     "why": {
+      "en": "until means something continues up to that time, which isn't the meaning here.",
+      "ja": "until は「その時までずっと」で、ここの意味ではありません。",
+      "ja_en": "until means \"continuously up to that time\", not the meaning here.",
+      "ms": "until bermaksud berterusan sehingga waktu itu, bukan makna di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After when, until, before and as soon as, use the present for the future: when he arrives, not when he will arrive.",
+    "ja": "when, until, before, as soon as の後は、未来のことでも現在形：when he arrives（when he will arrive ではない）。",
+    "ja_en": "After when, until, before, as soon as, use present even for the future: when he arrives (not when he will arrive).",
+    "ms": "Selepas when, until, before dan as soon as, guna present untuk masa depan: when he arrives, bukan when he will arrive."
+   }
+  },
+  {
+   "id": "joining-43",
+   "type": "fix",
+   "band": 3,
+   "topic": "time_if",
+   "context": "Talking about a workshop",
+   "sentence": "I took a lot of notes [while] the workshop.",
+   "options": [
+    {
+     "text": "during",
+     "meaning": {
+      "en": "during = in that period (+ noun)",
+      "ja": "during ＝ 〜の間に（＋名詞）",
+      "ja_en": "during = during (+ noun)",
+      "ms": "during = semasa (+ kata nama)"
+     },
+     "why": {
+      "en": "during fits the time meaning of the sentence.",
+      "ja": "during は文の時の意味に合います。",
+      "ja_en": "during fits the time meaning of the sentence.",
+      "ms": "during sesuai dengan makna masa dalam ayat."
+     }
+    },
+    {
+     "text": "when",
+     "meaning": {
+      "en": "when = at the time that",
+      "ja": "when ＝ 〜とき",
+      "ja_en": "when = when ~",
+      "ms": "when = apabila"
+     },
+     "why": {
+      "en": "when needs a full sentence after it, with a subject and verb.",
+      "ja": "when の後には主語と動詞のある文が必要です。",
+      "ja_en": "After when, a sentence with subject and verb is needed.",
+      "ms": "when memerlukan ayat penuh selepasnya, dengan subjek dan kata kerja."
+     }
+    },
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = up to that time and then it stops",
+      "ja": "until ＝ その時までずっと",
+      "ja_en": "until = continuously up to that time",
+      "ms": "until = sehingga waktu itu"
+     },
+     "why": {
+      "en": "until means something continues up to that time, which isn't the meaning here.",
+      "ja": "until は「その時までずっと」で、ここの意味ではありません。",
+      "ja_en": "until means \"continuously up to that time\", not the meaning here.",
+      "ms": "until bermaksud berterusan sehingga waktu itu, bukan makna di sini."
+     }
+    }
+   ],
+   "corrected": "I took a lot of notes during the workshop.",
+   "rule": {
+    "en": "After when, until, before and as soon as, use the present for the future: when he arrives, not when he will arrive.",
+    "ja": "when, until, before, as soon as の後は、未来のことでも現在形：when he arrives（when he will arrive ではない）。",
+    "ja_en": "After when, until, before, as soon as, use present even for the future: when he arrives (not when he will arrive).",
+    "ms": "Selepas when, until, before dan as soon as, guna present untuk masa depan: when he arrives, bukan when he will arrive."
+   }
+  },
+  {
+   "id": "joining-44",
+   "type": "choose",
+   "band": 4,
+   "topic": "time_if",
+   "context": "Handing over work",
+   "prompt": "Please don't change anything ___ I've spoken to the client.",
+   "options": [
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = up to that time and then it stops",
+      "ja": "until ＝ その時までずっと",
+      "ja_en": "until = continuously up to that time",
+      "ms": "until = sehingga waktu itu"
+     },
+     "why": {
+      "en": "until fits the time meaning of the sentence.",
+      "ja": "until は文の時の意味に合います。",
+      "ja_en": "until fits the time meaning of the sentence.",
+      "ms": "until sesuai dengan makna masa dalam ayat."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = no later than",
+      "ja": "by ＝ 〜までに",
+      "ja_en": "by = by ~",
+      "ms": "by = sebelum atau pada"
+     },
+     "why": {
+      "en": "by doesn't fit something that continues up to that time.",
+      "ja": "by はその時まで続くことには使えません。",
+      "ja_en": "by can't be used for something that continues up to that time.",
+      "ms": "by tidak sesuai untuk perkara yang berterusan sehingga waktu itu."
+     }
+    },
+    {
+     "text": "while",
+     "meaning": {
+      "en": "while = during the same time",
+      "ja": "while ＝ 〜している間に",
+      "ja_en": "while = while ~",
+      "ms": "while = semasa, sambil"
+     },
+     "why": {
+      "en": "while means at the same time. You want them to wait first.",
+      "ja": "while は「同時に」です。ここは先に待ってほしいという意味です。",
+      "ja_en": "while means \"at the same time\". Here you want them to wait first.",
+      "ms": "while bermaksud pada masa yang sama. Di sini anda mahu mereka tunggu dahulu."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After when, until, before and as soon as, use the present for the future: when he arrives, not when he will arrive.",
+    "ja": "when, until, before, as soon as の後は、未来のことでも現在形：when he arrives（when he will arrive ではない）。",
+    "ja_en": "After when, until, before, as soon as, use present even for the future: when he arrives (not when he will arrive).",
+    "ms": "Selepas when, until, before dan as soon as, guna present untuk masa depan: when he arrives, bukan when he will arrive."
+   }
+  },
+  {
+   "id": "joining-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "time_if",
+   "context": "A supplier contract",
+   "prompt": "We will renew the contract ___ either side gives notice.",
+   "options": [
+    {
+     "text": "unless",
+     "meaning": {
+      "en": "unless = if not",
+      "ja": "unless ＝ 〜でなければ",
+      "ja_en": "unless = if not",
+      "ms": "unless = melainkan"
+     },
+     "why": {
+      "en": "unless gives the right condition here.",
+      "ja": "unless はここで正しい条件を表します。",
+      "ja_en": "unless expresses the right condition here.",
+      "ms": "unless memberikan syarat yang betul di sini."
+     }
+    },
+    {
+     "text": "in case",
+     "meaning": {
+      "en": "in case = because it might happen",
+      "ja": "in case ＝ 〜かもしれないので",
+      "ja_en": "in case = because it might ~",
+      "ms": "in case = kalau-kalau"
+     },
+     "why": {
+      "en": "in case means \"because it might happen\", which is not the condition here.",
+      "ja": "in case は「〜かもしれないので」で、ここの条件に合いません。",
+      "ja_en": "in case means \"because it might ~\", which doesn't fit the condition here.",
+      "ms": "in case bermaksud \"kalau-kalau berlaku\", bukan syarat di sini."
+     }
+    },
+    {
+     "text": "if",
+     "meaning": {
+      "en": "if = on condition that",
+      "ja": "if ＝ もし〜なら",
+      "ja_en": "if = if",
+      "ms": "if = jika"
+     },
+     "why": {
+      "en": "if would say the opposite of what is meant.",
+      "ja": "if だと言いたいことと反対になります。",
+      "ja_en": "With if it becomes the opposite of what is meant.",
+      "ms": "if membawa maksud yang bertentangan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "unless = if not. in case = because something might happen. while = during the same time. until = up to that time.",
+    "ja": "unless ＝ もし〜でなければ。in case ＝ 〜かもしれないので。while ＝ 〜している間。until ＝ 〜まで。",
+    "ja_en": "unless = if not. in case = because it might ~. while = during ~. until = up to ~.",
+    "ms": "unless = jika tidak. in case = kalau-kalau berlaku. while = semasa. until = sehingga."
+   }
+  },
+  {
+   "id": "joining-46",
+   "type": "fix",
+   "band": 4,
+   "topic": "time_if",
+   "context": "Safety instructions",
+   "sentence": "Do not open the panel [if] a qualified technician is present.",
+   "options": [
+    {
+     "text": "unless",
+     "meaning": {
+      "en": "unless = if not",
+      "ja": "unless ＝ 〜でなければ",
+      "ja_en": "unless = if not",
+      "ms": "unless = melainkan"
+     },
+     "why": {
+      "en": "unless gives the right condition here.",
+      "ja": "unless はここで正しい条件を表します。",
+      "ja_en": "unless expresses the right condition here.",
+      "ms": "unless memberikan syarat yang betul di sini."
+     }
+    },
+    {
+     "text": "in case",
+     "meaning": {
+      "en": "in case = because it might happen",
+      "ja": "in case ＝ 〜かもしれないので",
+      "ja_en": "in case = because it might ~",
+      "ms": "in case = kalau-kalau"
+     },
+     "why": {
+      "en": "in case means \"because it might happen\", which is not the condition here.",
+      "ja": "in case は「〜かもしれないので」で、ここの条件に合いません。",
+      "ja_en": "in case means \"because it might ~\", which doesn't fit the condition here.",
+      "ms": "in case bermaksud \"kalau-kalau berlaku\", bukan syarat di sini."
+     }
+    },
+    {
+     "text": "while",
+     "meaning": {
+      "en": "while = during the same time",
+      "ja": "while ＝ 〜している間に",
+      "ja_en": "while = while ~",
+      "ms": "while = semasa, sambil"
+     },
+     "why": {
+      "en": "while would say the opposite of what is meant.",
+      "ja": "while だと言いたいことと反対になります。",
+      "ja_en": "With while it becomes the opposite of what is meant.",
+      "ms": "while membawa maksud yang bertentangan."
+     }
+    }
+   ],
+   "corrected": "Do not open the panel unless a qualified technician is present.",
+   "rule": {
+    "en": "unless = if not. in case = because something might happen. while = during the same time. until = up to that time.",
+    "ja": "unless ＝ もし〜でなければ。in case ＝ 〜かもしれないので。while ＝ 〜している間。until ＝ 〜まで。",
+    "ja_en": "unless = if not. in case = because it might ~. while = during ~. until = up to ~.",
+    "ms": "unless = jika tidak. in case = kalau-kalau berlaku. while = semasa. until = sehingga."
+   }
+  },
+  {
+   "id": "joining-47",
+   "type": "build",
+   "band": 2,
+   "topic": "time_if",
+   "context": "Before leaving the office",
+   "target": "Please lock the front door before you leave the office.",
+   "distractors": [
+    "until",
+    "by"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "After when, until, before and as soon as, use the present for the future: when he arrives, not when he will arrive.",
+    "ja": "when, until, before, as soon as の後は、未来のことでも現在形：when he arrives（when he will arrive ではない）。",
+    "ja_en": "After when, until, before, as soon as, use present even for the future: when he arrives (not when he will arrive).",
+    "ms": "Selepas when, until, before dan as soon as, guna present untuk masa depan: when he arrives, bukan when he will arrive."
+   }
+  },
+  {
+   "id": "joining-48",
+   "type": "build",
+   "band": 4,
+   "topic": "time_if",
+   "context": "Handing over a task",
+   "target": "I'll update you as soon as I hear from the bank.",
+   "distractors": [
+    "will hear",
+    "until"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "After when, until, before and as soon as, use the present for the future: when he arrives, not when he will arrive.",
+    "ja": "when, until, before, as soon as の後は、未来のことでも現在形：when he arrives（when he will arrive ではない）。",
+    "ja_en": "After when, until, before, as soon as, use present even for the future: when he arrives (not when he will arrive).",
+    "ms": "Selepas when, until, before dan as soon as, guna present untuk masa depan: when he arrives, bukan when he will arrive."
+   }
+  }
+ ]
+}

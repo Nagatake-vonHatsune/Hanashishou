@@ -128,7 +128,7 @@ describe('booklet draws', () => {
   });
   it('a grammar round on paper has 8 different items mixing the pack’s item types', () => {
     const own = (target: 'ms' | 'ja') => [...CLASS_FIT[target].warmup, ...CLASS_FIT[target].trouble].map((f) => `focus/targets/${target}/${f}.json`);
-    for (const f of [...['tenses', 'prepositions', 'softening', 'articles', 'countables', 'in-on-at', 'present-perfect', 'sounds'].map((x) => `focus/${x}.json`), ...own('ms'), ...own('ja')]) {
+    for (const f of [...[...CLASS_FIT.en.warmup, ...CLASS_FIT.en.trouble].map((x) => `focus/${x}.json`), ...own('ms'), ...own('ja')]) {
       const pack = json(f) as GrammarPack;
       const items = paperGrammar(pack, 8, seeded(7));
       expect(items.length, f).toBe(8);

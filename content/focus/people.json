@@ -1,0 +1,2516 @@
+{
+ "id": "people",
+ "kind": "grammar",
+ "icon": "🤝",
+ "order": 20,
+ "group": "trouble",
+ "title": {
+  "en": "Names, titles and formal words",
+  "ja": "名前・敬称・改まった言葉",
+  "ja_en": "Names, titles, formal words",
+  "ms": "Nama, gelaran dan perkataan formal"
+ },
+ "summary": {
+  "en": "Mr, Ms and Dr, who I, we and they point to, and the word that fits an email to a client. English has no さん: use a title and family name, or only the first name.",
+  "ja": "Mr・Ms・Dr、I・we・they がだれを指すか、お客様へのメールに合う言葉。英語に「さん」はなく、敬称＋名字か、下の名前だけで呼びます。",
+  "ja_en": "Mr, Ms, Dr; who I, we, they refer to; words fitting an email to a client. English has no \"san\": title + family name, or first name only.",
+  "ms": "Mr, Ms dan Dr, siapa yang dirujuk oleh I, we dan they, serta perkataan yang sesuai untuk emel kepada pelanggan. Mr dan Ms diikuti nama keluarga, bukan nama diri seperti \"Encik Ahmad\"."
+ },
+ "topics": {
+  "titles": {
+   "en": "Mr, Ms, Dr, sir, madam",
+   "ja": "敬称と呼び方",
+   "ja_en": "Titles and address",
+   "ms": "Gelaran dan panggilan"
+  },
+  "pronouns": {
+   "en": "Who is it? I, me, mine, they, each other",
+   "ja": "だれのこと？ I・me・mine・they・each other",
+   "ja_en": "Who is it? I, me, mine, they, each other",
+   "ms": "Siapa? I, me, mine, they, each other"
+  },
+  "formal": {
+   "en": "Everyday word or formal word?",
+   "ja": "ふだんの言葉か改まった言葉か",
+   "ja_en": "Everyday word or formal word",
+   "ms": "Perkataan harian atau formal?"
+  }
+ },
+ "items": [
+  {
+   "id": "people-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "titles",
+   "context": "Writing to a new client, Tan Mei Ling",
+   "prompt": "Good morning, ___.",
+   "options": [
+    {
+     "text": "Ms Tan",
+     "meaning": {
+      "en": "Ms Tan = title + family name",
+      "ja": "Ms Tan ＝ 敬称＋名字",
+      "ja_en": "Ms Tan = title + family name",
+      "ms": "Ms Tan = gelaran + nama keluarga"
+     },
+     "why": {
+      "en": "The title and the name are in the right order and the right pair.",
+      "ja": "敬称と名前の組み合わせも順番も正しいです。",
+      "ja_en": "The pairing and order of title and name are right.",
+      "ms": "Gelaran dan nama berpasangan dengan betul dan dalam susunan yang betul."
+     }
+    },
+    {
+     "text": "Ms Mei Ling",
+     "meaning": {
+      "en": "Ms Mei Ling = title + first name only",
+      "ja": "Ms Mei Ling ＝ 敬称＋下の名前だけ",
+      "ja_en": "Ms Mei Ling = title + first name only",
+      "ms": "Ms Mei Ling = gelaran + nama diri sahaja"
+     },
+     "why": {
+      "en": "Ms Mei Ling puts the title with the first name. You'll hear it in Malaysia, but in a business email use the family name.",
+      "ja": "Ms Mei Ling は下の名前に敬称をつけた形です。マレーシアでは耳にしますが、仕事のメールでは名字につけます。",
+      "ja_en": "Ms Mei Ling attaches the title to the first name. Heard in Malaysia, but in business email use the family name.",
+      "ms": "Ms Mei Ling meletakkan gelaran pada nama diri. Biasa didengar di Malaysia, tetapi dalam emel perniagaan gunakan nama keluarga."
+     }
+    },
+    {
+     "text": "Tan Ms",
+     "meaning": {
+      "en": "Tan Ms = the title after the name",
+      "ja": "Tan Ms ＝ 敬称が名前の後",
+      "ja_en": "Tan Ms = title after the name",
+      "ms": "Tan Ms = gelaran selepas nama"
+     },
+     "why": {
+      "en": "The title goes before the name, not after it.",
+      "ja": "敬称は名前の後ではなく前に置きます。",
+      "ja_en": "The title goes before the name, not after.",
+      "ms": "Gelaran diletakkan sebelum nama, bukan selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mr, Ms and Dr go before the family name or the full name, never before the first name only, and never before your own name when you introduce yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ja": "Mr, Ms, Dr は名字か氏名の前に。下の名前だけにはつけず、自己紹介で自分にもつけません。（マレー人の名前には名字がないので、Mr Ahmad で正しいです。）",
+    "ja_en": "Mr, Ms, Dr go before the family name or full name. Not with first name only, nor for yourself when introducing yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ms": "Mr, Ms dan Dr diletakkan sebelum nama keluarga atau nama penuh, bukan nama diri sahaja, dan bukan untuk diri sendiri. (Di Malaysia, Mr Ahmad biasa, kerana tiada nama keluarga.)"
+   }
+  },
+  {
+   "id": "people-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "titles",
+   "context": "Kenji Sato meets a client",
+   "prompt": "Hello, I'm ___ from Aozora Electronics.",
+   "options": [
+    {
+     "text": "Kenji Sato",
+     "meaning": {
+      "en": "Kenji Sato = full name, no title",
+      "ja": "Kenji Sato ＝ 敬称なしの氏名",
+      "ja_en": "Kenji Sato = full name without title",
+      "ms": "Kenji Sato = nama penuh tanpa gelaran"
+     },
+     "why": {
+      "en": "The title and the name are in the right order and the right pair.",
+      "ja": "敬称と名前の組み合わせも順番も正しいです。",
+      "ja_en": "The pairing and order of title and name are right.",
+      "ms": "Gelaran dan nama berpasangan dengan betul dan dalam susunan yang betul."
+     }
+    },
+    {
+     "text": "Mr Sato",
+     "meaning": {
+      "en": "Mr Sato = a title for yourself",
+      "ja": "Mr Sato ＝ 自分に敬称をつけた形",
+      "ja_en": "Mr Sato = title on oneself",
+      "ms": "Mr Sato = gelaran untuk diri sendiri"
+     },
+     "why": {
+      "en": "Don't give yourself a title when you introduce yourself.",
+      "ja": "自己紹介で自分に敬称はつけません。",
+      "ja_en": "Don't attach a title to yourself when introducing yourself.",
+      "ms": "Jangan beri gelaran kepada diri sendiri semasa memperkenalkan diri."
+     }
+    },
+    {
+     "text": "Sato-san",
+     "meaning": {
+      "en": "Sato-san = さん for yourself",
+      "ja": "Sato-san ＝ 自分に「さん」をつけた形",
+      "ja_en": "Sato-san = \"san\" on oneself",
+      "ms": "Sato-san = san untuk diri sendiri"
+     },
+     "why": {
+      "en": "Don't give yourself a title when you introduce yourself.",
+      "ja": "自己紹介で自分に敬称はつけません。",
+      "ja_en": "Don't attach a title to yourself when introducing yourself.",
+      "ms": "Jangan beri gelaran kepada diri sendiri semasa memperkenalkan diri."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mr, Ms and Dr go before the family name or the full name, never before the first name only, and never before your own name when you introduce yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ja": "Mr, Ms, Dr は名字か氏名の前に。下の名前だけにはつけず、自己紹介で自分にもつけません。（マレー人の名前には名字がないので、Mr Ahmad で正しいです。）",
+    "ja_en": "Mr, Ms, Dr go before the family name or full name. Not with first name only, nor for yourself when introducing yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ms": "Mr, Ms dan Dr diletakkan sebelum nama keluarga atau nama penuh, bukan nama diri sahaja, dan bukan untuk diri sendiri. (Di Malaysia, Mr Ahmad biasa, kerana tiada nama keluarga.)"
+   }
+  },
+  {
+   "id": "people-03",
+   "type": "choose",
+   "band": 3,
+   "topic": "titles",
+   "context": "Calling a stranger who dropped his wallet",
+   "prompt": "___! You dropped this.",
+   "options": [
+    {
+     "text": "Excuse me, sir",
+     "meaning": {
+      "en": "Excuse me, sir = a polite way to call a man you don't know",
+      "ja": "Excuse me, sir ＝ 知らない男性をていねいに呼ぶ言い方",
+      "ja_en": "Excuse me, sir = a polite way to call an unknown man",
+      "ms": "Excuse me, sir = cara sopan memanggil lelaki tidak dikenali"
+     },
+     "why": {
+      "en": "This is how English speakers call someone politely here.",
+      "ja": "英語では、ここでこのようにていねいに呼びます。",
+      "ja_en": "In English this is a polite way to call someone here.",
+      "ms": "Begini cara sopan memanggil seseorang dalam bahasa Inggeris."
+     }
+    },
+    {
+     "text": "You there",
+     "meaning": {
+      "en": "You there = a rude way to call someone",
+      "ja": "You there ＝ 失礼な呼び方",
+      "ja_en": "You there = a rude way to call",
+      "ms": "You there = cara memanggil yang biadab"
+     },
+     "why": {
+      "en": "This sounds rude or too familiar here.",
+      "ja": "ここでは失礼、またはなれなれしく聞こえます。",
+      "ja_en": "Here it sounds rude or too familiar.",
+      "ms": "Ini kedengaran biadab atau terlalu mesra di sini."
+     }
+    },
+    {
+     "text": "Hey, uncle",
+     "meaning": {
+      "en": "Hey, uncle = used in Malaysia, but rude in most countries",
+      "ja": "Hey, uncle ＝ マレーシアでは使うが、多くの国では失礼",
+      "ja_en": "Hey, uncle = used in Malaysia but rude in many countries",
+      "ms": "Hey, uncle = biasa di Malaysia, tetapi biadab di kebanyakan negara"
+     },
+     "why": {
+      "en": "This sounds rude or too familiar here.",
+      "ja": "ここでは失礼、またはなれなれしく聞こえます。",
+      "ja_en": "Here it sounds rude or too familiar.",
+      "ms": "Ini kedengaran biadab atau terlalu mesra di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Don't call people by their job (Teacher! Manager!). Use a name, or sir / madam to a stranger, or Excuse me.",
+    "ja": "仕事の名前（Teacher! Manager!）では呼びません。名前か、知らない人なら sir / madam、または Excuse me です。",
+    "ja_en": "Don't call by job name (Teacher! Manager!). Use a name, sir/madam for strangers, or Excuse me.",
+    "ms": "Jangan panggil orang dengan nama pekerjaan (Teacher! Manager!). Guna nama, atau sir / madam untuk orang tidak dikenali, atau Excuse me."
+   }
+  },
+  {
+   "id": "people-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "titles",
+   "context": "A parent speaks to Mrs Lee, a teacher in England",
+   "prompt": "Good afternoon, ___. How is Yuki doing?",
+   "options": [
+    {
+     "text": "Mrs Lee",
+     "meaning": {
+      "en": "Mrs Lee = a teacher's title + family name",
+      "ja": "Mrs Lee ＝ 先生の敬称＋名字",
+      "ja_en": "Mrs Lee = teacher's title + family name",
+      "ms": "Mrs Lee = gelaran guru + nama keluarga"
+     },
+     "why": {
+      "en": "This is how English speakers call someone politely here.",
+      "ja": "英語では、ここでこのようにていねいに呼びます。",
+      "ja_en": "In English this is a polite way to call someone here.",
+      "ms": "Begini cara sopan memanggil seseorang dalam bahasa Inggeris."
+     }
+    },
+    {
+     "text": "Teacher",
+     "meaning": {
+      "en": "Teacher = the job only",
+      "ja": "Teacher ＝ 仕事の名前だけ",
+      "ja_en": "Teacher = only the job name",
+      "ms": "Teacher = nama pekerjaan sahaja"
+     },
+     "why": {
+      "en": "English speakers don't use this job name to call someone.",
+      "ja": "英語では、この仕事の名前で人を呼びません。",
+      "ja_en": "In English, people aren't called by this job name.",
+      "ms": "Penutur bahasa Inggeris tidak memanggil orang dengan nama pekerjaan ini."
+     }
+    },
+    {
+     "text": "Lee teacher",
+     "meaning": {
+      "en": "Lee teacher = the Japanese order: リー先生",
+      "ja": "Lee teacher ＝ 日本語の順（リー先生）",
+      "ja_en": "Lee teacher = the Japanese order",
+      "ms": "Lee teacher = susunan bahasa Jepun"
+     },
+     "why": {
+      "en": "English speakers don't use this job name to call someone.",
+      "ja": "英語では、この仕事の名前で人を呼びません。",
+      "ja_en": "In English, people aren't called by this job name.",
+      "ms": "Penutur bahasa Inggeris tidak memanggil orang dengan nama pekerjaan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Don't call people by their job (Teacher! Manager!). Use a name, or sir / madam to a stranger, or Excuse me.",
+    "ja": "仕事の名前（Teacher! Manager!）では呼びません。名前か、知らない人なら sir / madam、または Excuse me です。",
+    "ja_en": "Don't call by job name (Teacher! Manager!). Use a name, sir/madam for strangers, or Excuse me.",
+    "ms": "Jangan panggil orang dengan nama pekerjaan (Teacher! Manager!). Guna nama, atau sir / madam untuk orang tidak dikenali, atau Excuse me."
+   }
+  },
+  {
+   "id": "people-05",
+   "type": "fix",
+   "band": 2,
+   "topic": "titles",
+   "context": "Making an appointment for Puan Aida",
+   "sentence": "I'd like an appointment with [Mr Dr Rahman].",
+   "options": [
+    {
+     "text": "Dr Rahman",
+     "meaning": {
+      "en": "Dr Rahman = a doctor + family name",
+      "ja": "Dr Rahman ＝ Dr＋名字",
+      "ja_en": "Dr Rahman = Dr + family name",
+      "ms": "Dr Rahman = Dr + nama keluarga"
+     },
+     "why": {
+      "en": "The title and the name are in the right order and the right pair.",
+      "ja": "敬称と名前の組み合わせも順番も正しいです。",
+      "ja_en": "The pairing and order of title and name are right.",
+      "ms": "Gelaran dan nama berpasangan dengan betul dan dalam susunan yang betul."
+     }
+    },
+    {
+     "text": "Rahman Dr",
+     "meaning": {
+      "en": "Rahman Dr = the title after the name",
+      "ja": "Rahman Dr ＝ 敬称が名前の後",
+      "ja_en": "Rahman Dr = title after the name",
+      "ms": "Rahman Dr = gelaran selepas nama"
+     },
+     "why": {
+      "en": "The title goes before the name, not after it.",
+      "ja": "敬称は名前の後ではなく前に置きます。",
+      "ja_en": "The title goes before the name, not after.",
+      "ms": "Gelaran diletakkan sebelum nama, bukan selepasnya."
+     }
+    },
+    {
+     "text": "Doctor",
+     "meaning": {
+      "en": "Doctor = the job only",
+      "ja": "Doctor ＝ 仕事の名前だけ",
+      "ja_en": "Doctor = only the job name",
+      "ms": "Doctor = nama pekerjaan sahaja"
+     },
+     "why": {
+      "en": "English speakers don't use this job name to call someone.",
+      "ja": "英語では、この仕事の名前で人を呼びません。",
+      "ja_en": "In English, people aren't called by this job name.",
+      "ms": "Penutur bahasa Inggeris tidak memanggil orang dengan nama pekerjaan ini."
+     }
+    }
+   ],
+   "corrected": "I'd like an appointment with Dr Rahman.",
+   "rule": {
+    "en": "Mr, Ms and Dr go before the family name or the full name, never before the first name only, and never before your own name when you introduce yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ja": "Mr, Ms, Dr は名字か氏名の前に。下の名前だけにはつけず、自己紹介で自分にもつけません。（マレー人の名前には名字がないので、Mr Ahmad で正しいです。）",
+    "ja_en": "Mr, Ms, Dr go before the family name or full name. Not with first name only, nor for yourself when introducing yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ms": "Mr, Ms dan Dr diletakkan sebelum nama keluarga atau nama penuh, bukan nama diri sahaja, dan bukan untuk diri sendiri. (Di Malaysia, Mr Ahmad biasa, kerana tiada nama keluarga.)"
+   }
+  },
+  {
+   "id": "people-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "titles",
+   "context": "An email to a hotel, no name on the website",
+   "prompt": "___,",
+   "options": [
+    {
+     "text": "Dear Sir or Madam",
+     "meaning": {
+      "en": "Dear Sir or Madam = an opening when you don't know the reader",
+      "ja": "Dear Sir or Madam ＝ 相手が分からないときの書き出し",
+      "ja_en": "Dear Sir or Madam = an opening when the reader is unknown",
+      "ms": "Dear Sir or Madam = pembukaan apabila pembaca tidak diketahui"
+     },
+     "why": {
+      "en": "This opening fits what the writer knows about the reader.",
+      "ja": "書く人が相手を知っているかどうかに合った書き出しです。",
+      "ja_en": "It's an opening suited to what the writer knows of the reader.",
+      "ms": "Pembukaan ini sesuai dengan perkara yang penulis tahu tentang pembaca."
+     }
+    },
+    {
+     "text": "Dear customer service san",
+     "meaning": {
+      "en": "Dear customer service san = さん added to a department",
+      "ja": "Dear customer service san ＝ 部署に「さん」をつけた形",
+      "ja_en": "Dear customer service san = \"san\" attached to a department",
+      "ms": "Dear customer service san = san pada nama jabatan"
+     },
+     "why": {
+      "en": "さん isn't used in English emails outside a Japanese team.",
+      "ja": "日本人のチーム以外では、英語のメールに san は使いません。",
+      "ja_en": "Outside a Japanese team, san isn't used in English emails.",
+      "ms": "san tidak digunakan dalam emel bahasa Inggeris di luar pasukan Jepun."
+     }
+    },
+    {
+     "text": "Hey guys",
+     "meaning": {
+      "en": "Hey guys = a greeting for close friends",
+      "ja": "Hey guys ＝ 親しい友達へのあいさつ",
+      "ja_en": "Hey guys = a greeting to close friends",
+      "ms": "Hey guys = sapaan untuk kawan rapat"
+     },
+     "why": {
+      "en": "This sounds rude or too familiar here.",
+      "ja": "ここでは失礼、またはなれなれしく聞こえます。",
+      "ja_en": "Here it sounds rude or too familiar.",
+      "ms": "Ini kedengaran biadab atau terlalu mesra di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dear Ms Tan with a name. Dear Sir or Madam when you don't know who reads it. Not Dear Customer Service san or Dear Tan Mei Ling Ms.",
+    "ja": "名前が分かれば Dear Ms Tan、だれが読むか分からなければ Dear Sir or Madam です。",
+    "ja_en": "If you know the name, Dear Ms Tan; if you don't know who reads it, Dear Sir or Madam.",
+    "ms": "Dear Ms Tan jika tahu nama. Dear Sir or Madam jika tidak tahu siapa pembacanya."
+   }
+  },
+  {
+   "id": "people-07",
+   "type": "choose",
+   "band": 3,
+   "topic": "titles",
+   "context": "An email to Tan Mei Ling, the sales manager",
+   "prompt": "___,",
+   "options": [
+    {
+     "text": "Dear Ms Tan",
+     "meaning": {
+      "en": "Dear Ms Tan = an opening with the name",
+      "ja": "Dear Ms Tan ＝ 名前を入れた書き出し",
+      "ja_en": "Dear Ms Tan = an opening with the name",
+      "ms": "Dear Ms Tan = pembukaan dengan nama"
+     },
+     "why": {
+      "en": "This opening fits what the writer knows about the reader.",
+      "ja": "書く人が相手を知っているかどうかに合った書き出しです。",
+      "ja_en": "It's an opening suited to what the writer knows of the reader.",
+      "ms": "Pembukaan ini sesuai dengan perkara yang penulis tahu tentang pembaca."
+     }
+    },
+    {
+     "text": "Dear Sir or Madam",
+     "meaning": {
+      "en": "Dear Sir or Madam = an opening when you don't know the reader",
+      "ja": "Dear Sir or Madam ＝ 相手が分からないときの書き出し",
+      "ja_en": "Dear Sir or Madam = an opening when the reader is unknown",
+      "ms": "Dear Sir or Madam = pembukaan apabila pembaca tidak diketahui"
+     },
+     "why": {
+      "en": "You know the name, so use it.",
+      "ja": "名前が分かっているので、名前を書きます。",
+      "ja_en": "The name is known, so write the name.",
+      "ms": "Anda tahu namanya, jadi gunakan."
+     }
+    },
+    {
+     "text": "Hey guys",
+     "meaning": {
+      "en": "Hey guys = a greeting for close friends",
+      "ja": "Hey guys ＝ 親しい友達へのあいさつ",
+      "ja_en": "Hey guys = a greeting to close friends",
+      "ms": "Hey guys = sapaan untuk kawan rapat"
+     },
+     "why": {
+      "en": "This sounds rude or too familiar here.",
+      "ja": "ここでは失礼、またはなれなれしく聞こえます。",
+      "ja_en": "Here it sounds rude or too familiar.",
+      "ms": "Ini kedengaran biadab atau terlalu mesra di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dear Ms Tan with a name. Dear Sir or Madam when you don't know who reads it. Not Dear Customer Service san or Dear Tan Mei Ling Ms.",
+    "ja": "名前が分かれば Dear Ms Tan、だれが読むか分からなければ Dear Sir or Madam です。",
+    "ja_en": "If you know the name, Dear Ms Tan; if you don't know who reads it, Dear Sir or Madam.",
+    "ms": "Dear Ms Tan jika tahu nama. Dear Sir or Madam jika tidak tahu siapa pembacanya."
+   }
+  },
+  {
+   "id": "people-08",
+   "type": "fix",
+   "band": 4,
+   "topic": "titles",
+   "context": "Introducing two speakers at a conference",
+   "sentence": "Our first speaker is [David Mr] Wong, from Penang.",
+   "options": [
+    {
+     "text": "Mr David",
+     "meaning": {
+      "en": "Mr David = title + full name",
+      "ja": "Mr David ＝ 敬称＋氏名",
+      "ja_en": "Mr David = title + full name",
+      "ms": "Mr David = gelaran + nama penuh"
+     },
+     "why": {
+      "en": "The title and the name are in the right order and the right pair.",
+      "ja": "敬称と名前の組み合わせも順番も正しいです。",
+      "ja_en": "The pairing and order of title and name are right.",
+      "ms": "Gelaran dan nama berpasangan dengan betul dan dalam susunan yang betul."
+     }
+    },
+    {
+     "text": "David Ms",
+     "meaning": {
+      "en": "David Ms = the title after the name",
+      "ja": "David Ms ＝ 敬称が名前の後",
+      "ja_en": "David Ms = title after the name",
+      "ms": "David Ms = gelaran selepas nama"
+     },
+     "why": {
+      "en": "The title goes before the name, not after it.",
+      "ja": "敬称は名前の後ではなく前に置きます。",
+      "ja_en": "The title goes before the name, not after.",
+      "ms": "Gelaran diletakkan sebelum nama, bukan selepasnya."
+     }
+    },
+    {
+     "text": "Mr David san",
+     "meaning": {
+      "en": "Mr David san = two titles together",
+      "ja": "Mr David san ＝ 敬称が二つ",
+      "ja_en": "Mr David san = two titles",
+      "ms": "Mr David san = dua gelaran bersama"
+     },
+     "why": {
+      "en": "さん isn't used in English emails outside a Japanese team.",
+      "ja": "日本人のチーム以外では、英語のメールに san は使いません。",
+      "ja_en": "Outside a Japanese team, san isn't used in English emails.",
+      "ms": "san tidak digunakan dalam emel bahasa Inggeris di luar pasukan Jepun."
+     }
+    }
+   ],
+   "corrected": "Our first speaker is Mr David Wong, from Penang.",
+   "rule": {
+    "en": "Mr, Ms and Dr go before the family name or the full name, never before the first name only, and never before your own name when you introduce yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ja": "Mr, Ms, Dr は名字か氏名の前に。下の名前だけにはつけず、自己紹介で自分にもつけません。（マレー人の名前には名字がないので、Mr Ahmad で正しいです。）",
+    "ja_en": "Mr, Ms, Dr go before the family name or full name. Not with first name only, nor for yourself when introducing yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ms": "Mr, Ms dan Dr diletakkan sebelum nama keluarga atau nama penuh, bukan nama diri sahaja, dan bukan untuk diri sendiri. (Di Malaysia, Mr Ahmad biasa, kerana tiada nama keluarga.)"
+   }
+  },
+  {
+   "id": "people-09",
+   "type": "build",
+   "band": 2,
+   "topic": "titles",
+   "context": "Introducing a client to your manager",
+   "target": "This is Ms Lim from our Penang office.",
+   "distractors": [
+    "san",
+    "she"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Mr, Ms and Dr go before the family name or the full name, never before the first name only, and never before your own name when you introduce yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ja": "Mr, Ms, Dr は名字か氏名の前に。下の名前だけにはつけず、自己紹介で自分にもつけません。（マレー人の名前には名字がないので、Mr Ahmad で正しいです。）",
+    "ja_en": "Mr, Ms, Dr go before the family name or full name. Not with first name only, nor for yourself when introducing yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ms": "Mr, Ms dan Dr diletakkan sebelum nama keluarga atau nama penuh, bukan nama diri sahaja, dan bukan untuk diri sendiri. (Di Malaysia, Mr Ahmad biasa, kerana tiada nama keluarga.)"
+   }
+  },
+  {
+   "id": "people-10",
+   "type": "build",
+   "band": 4,
+   "topic": "titles",
+   "context": "At a formal dinner",
+   "target": "May I take your coat, madam?",
+   "distractors": [
+    "teacher",
+    "Mrs"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Don't call people by their job (Teacher! Manager!). Use a name, or sir / madam to a stranger, or Excuse me.",
+    "ja": "仕事の名前（Teacher! Manager!）では呼びません。名前か、知らない人なら sir / madam、または Excuse me です。",
+    "ja_en": "Don't call by job name (Teacher! Manager!). Use a name, sir/madam for strangers, or Excuse me.",
+    "ms": "Jangan panggil orang dengan nama pekerjaan (Teacher! Manager!). Guna nama, atau sir / madam untuk orang tidak dikenali, atau Excuse me."
+   }
+  },
+  {
+   "id": "people-11",
+   "type": "build",
+   "band": 3,
+   "topic": "titles",
+   "context": "The opening of a formal letter",
+   "target": "Dear Mr Wong, thank you for your letter.",
+   "distractors": [
+    "Sir",
+    "san"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Dear Ms Tan with a name. Dear Sir or Madam when you don't know who reads it. Not Dear Customer Service san or Dear Tan Mei Ling Ms.",
+    "ja": "名前が分かれば Dear Ms Tan、だれが読むか分からなければ Dear Sir or Madam です。",
+    "ja_en": "If you know the name, Dear Ms Tan; if you don't know who reads it, Dear Sir or Madam.",
+    "ms": "Dear Ms Tan jika tahu nama. Dear Sir or Madam jika tidak tahu siapa pembacanya."
+   }
+  },
+  {
+   "id": "people-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "pronouns",
+   "context": "Talking about lunch",
+   "prompt": "Farah and ___ are going to the mamak.",
+   "options": [
+    {
+     "text": "I",
+     "meaning": {
+      "en": "I = the person who does it",
+      "ja": "I ＝ 私は・私が",
+      "ja_en": "I = I (doer)",
+      "ms": "I = saya, pelaku"
+     },
+     "why": {
+      "en": "I has the right form for its job in the sentence.",
+      "ja": "文の中の働きに I の形が合っています。",
+      "ja_en": "The form I matches its role in the sentence.",
+      "ms": "I bentuk yang betul untuk tugasnya dalam ayat."
+     }
+    },
+    {
+     "text": "me",
+     "meaning": {
+      "en": "me = the person who receives it",
+      "ja": "me ＝ 私を・私に",
+      "ja_en": "me = me (receiver)",
+      "ms": "me = saya, penerima"
+     },
+     "why": {
+      "en": "me is for the person who receives the action, or after a preposition.",
+      "ja": "me は動作を受ける人や、前置詞の後に使う形です。",
+      "ja_en": "me is the form for the receiver or after a preposition.",
+      "ms": "me untuk penerima perbuatan, atau selepas kata sendi."
+     }
+    },
+    {
+     "text": "my",
+     "meaning": {
+      "en": "my = belonging to me, before a noun",
+      "ja": "my ＝ 私の（名詞の前）",
+      "ja_en": "my = my (before a noun)",
+      "ms": "my = saya, sebelum kata nama"
+     },
+     "why": {
+      "en": "my needs a noun after it.",
+      "ja": "my の後には名詞が必要です。",
+      "ja_en": "my needs a noun after it.",
+      "ms": "my memerlukan kata nama selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "I, he, she, they do the action. me, him, her, them receive it or follow a preposition. mine, yours, hers, ours stand alone.",
+    "ja": "I, he, she, they ＝ する人。me, him, her, them ＝ される人、前置詞の後。mine, yours, hers, ours は一語で使います。",
+    "ja_en": "I, he, she, they = the doer. me, him, her, them = the receiver, after prepositions. mine, yours, hers, ours stand alone.",
+    "ms": "I, he, she, they = pelaku. me, him, her, them = penerima, atau selepas kata sendi. mine, yours, hers, ours berdiri sendiri."
+   }
+  },
+  {
+   "id": "people-13",
+   "type": "choose",
+   "band": 2,
+   "topic": "pronouns",
+   "context": "Two umbrellas in the stand",
+   "prompt": "The blue one is yours, and the black one is ___.",
+   "options": [
+    {
+     "text": "mine",
+     "meaning": {
+      "en": "mine = the one that belongs to me",
+      "ja": "mine ＝ 私のもの",
+      "ja_en": "mine = mine",
+      "ms": "mine = milik saya"
+     },
+     "why": {
+      "en": "mine has the right form for its job in the sentence.",
+      "ja": "文の中の働きに mine の形が合っています。",
+      "ja_en": "The form mine matches its role in the sentence.",
+      "ms": "mine bentuk yang betul untuk tugasnya dalam ayat."
+     }
+    },
+    {
+     "text": "my",
+     "meaning": {
+      "en": "my = belonging to me, before a noun",
+      "ja": "my ＝ 私の（名詞の前）",
+      "ja_en": "my = my (before a noun)",
+      "ms": "my = saya, sebelum kata nama"
+     },
+     "why": {
+      "en": "my needs a noun after it.",
+      "ja": "my の後には名詞が必要です。",
+      "ja_en": "my needs a noun after it.",
+      "ms": "my memerlukan kata nama selepasnya."
+     }
+    },
+    {
+     "text": "me",
+     "meaning": {
+      "en": "me = the person who receives it",
+      "ja": "me ＝ 私を・私に",
+      "ja_en": "me = me (receiver)",
+      "ms": "me = saya, penerima"
+     },
+     "why": {
+      "en": "me is for the person who receives the action, or after a preposition.",
+      "ja": "me は動作を受ける人や、前置詞の後に使う形です。",
+      "ja_en": "me is the form for the receiver or after a preposition.",
+      "ms": "me untuk penerima perbuatan, atau selepas kata sendi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "I, he, she, they do the action. me, him, her, them receive it or follow a preposition. mine, yours, hers, ours stand alone.",
+    "ja": "I, he, she, they ＝ する人。me, him, her, them ＝ される人、前置詞の後。mine, yours, hers, ours は一語で使います。",
+    "ja_en": "I, he, she, they = the doer. me, him, her, them = the receiver, after prepositions. mine, yours, hers, ours stand alone.",
+    "ms": "I, he, she, they = pelaku. me, him, her, them = penerima, atau selepas kata sendi. mine, yours, hers, ours berdiri sendiri."
+   }
+  },
+  {
+   "id": "people-14",
+   "type": "fix",
+   "band": 2,
+   "topic": "pronouns",
+   "context": "Asking for a file",
+   "sentence": "Please send the file to Aiman and [I].",
+   "options": [
+    {
+     "text": "me",
+     "meaning": {
+      "en": "me = the person who receives it",
+      "ja": "me ＝ 私を・私に",
+      "ja_en": "me = me (receiver)",
+      "ms": "me = saya, penerima"
+     },
+     "why": {
+      "en": "me has the right form for its job in the sentence.",
+      "ja": "文の中の働きに me の形が合っています。",
+      "ja_en": "The form me matches its role in the sentence.",
+      "ms": "me bentuk yang betul untuk tugasnya dalam ayat."
+     }
+    },
+    {
+     "text": "my",
+     "meaning": {
+      "en": "my = belonging to me, before a noun",
+      "ja": "my ＝ 私の（名詞の前）",
+      "ja_en": "my = my (before a noun)",
+      "ms": "my = saya, sebelum kata nama"
+     },
+     "why": {
+      "en": "my needs a noun after it.",
+      "ja": "my の後には名詞が必要です。",
+      "ja_en": "my needs a noun after it.",
+      "ms": "my memerlukan kata nama selepasnya."
+     }
+    },
+    {
+     "text": "mine",
+     "meaning": {
+      "en": "mine = the one that belongs to me",
+      "ja": "mine ＝ 私のもの",
+      "ja_en": "mine = mine",
+      "ms": "mine = milik saya"
+     },
+     "why": {
+      "en": "mine means the thing that belongs to me. Here it is the person.",
+      "ja": "mine は「私のもの」です。ここは人を指します。",
+      "ja_en": "mine is \"my thing\". Here a person is meant.",
+      "ms": "mine bermaksud benda milik saya. Di sini maksudnya orang."
+     }
+    }
+   ],
+   "corrected": "Please send the file to Aiman and me.",
+   "rule": {
+    "en": "I, he, she, they do the action. me, him, her, them receive it or follow a preposition. mine, yours, hers, ours stand alone.",
+    "ja": "I, he, she, they ＝ する人。me, him, her, them ＝ される人、前置詞の後。mine, yours, hers, ours は一語で使います。",
+    "ja_en": "I, he, she, they = the doer. me, him, her, them = the receiver, after prepositions. mine, yours, hers, ours stand alone.",
+    "ms": "I, he, she, they = pelaku. me, him, her, them = penerima, atau selepas kata sendi. mine, yours, hers, ours berdiri sendiri."
+   }
+  },
+  {
+   "id": "people-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "pronouns",
+   "context": "An umbrella left in the lobby",
+   "prompt": "Someone left ___ umbrella here.",
+   "options": [
+    {
+     "text": "their",
+     "meaning": {
+      "en": "their = belonging to them, or to one unknown person",
+      "ja": "their ＝ 彼らの、性別の分からない人の",
+      "ja_en": "their = their, or of a person of unknown gender",
+      "ms": "their = milik mereka, atau milik seseorang yang tidak diketahui"
+     },
+     "why": {
+      "en": "their fits one person you can't name as he or she.",
+      "ja": "he か she か分からない一人の人に their が合います。",
+      "ja_en": "their fits one person not known as he or she.",
+      "ms": "their sesuai untuk seorang yang tidak pasti he atau she."
+     }
+    },
+    {
+     "text": "his",
+     "meaning": {
+      "en": "his = belonging to him",
+      "ja": "his ＝ 彼の",
+      "ja_en": "his = his",
+      "ms": "his = miliknya"
+     },
+     "why": {
+      "en": "You don't know if it is a man or a woman, so this leaves people out.",
+      "ja": "男性か女性か分からないので、決めつけることになります。",
+      "ja_en": "You don't know if man or woman, so it assumes.",
+      "ms": "Anda tidak tahu lelaki atau perempuan, jadi ini membuat andaian."
+     }
+    },
+    {
+     "text": "its",
+     "meaning": {
+      "en": "its = belonging to a thing",
+      "ja": "its ＝ 物の",
+      "ja_en": "its = of a thing",
+      "ms": "its = milik benda"
+     },
+     "why": {
+      "en": "it is for things. For a person it sounds rude.",
+      "ja": "it は物に使います。人に使うと失礼です。",
+      "ja_en": "it is for things. Rude for a person.",
+      "ms": "it untuk benda. Untuk orang, ia kedengaran biadab."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Use they for one person when you don't know if it is a man or a woman: Someone left their umbrella.",
+    "ja": "男性か女性か分からない一人の人にも they を使います：Someone left their umbrella。",
+    "ja_en": "Also use they for one person whose gender is unknown: Someone left their umbrella.",
+    "ms": "Guna they untuk seorang yang tidak diketahui lelaki atau perempuan: Someone left their umbrella."
+   }
+  },
+  {
+   "id": "people-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "pronouns",
+   "context": "A new manager is coming. You don't know who.",
+   "prompt": "When the new manager arrives, please show ___ the office.",
+   "options": [
+    {
+     "text": "them",
+     "meaning": {
+      "en": "them = the people who receive it",
+      "ja": "them ＝ 彼らを・彼らに",
+      "ja_en": "them = them (receiver)",
+      "ms": "them = mereka, penerima"
+     },
+     "why": {
+      "en": "them fits one person you can't name as he or she.",
+      "ja": "he か she か分からない一人の人に them が合います。",
+      "ja_en": "them fits one person not known as he or she.",
+      "ms": "them sesuai untuk seorang yang tidak pasti he atau she."
+     }
+    },
+    {
+     "text": "him",
+     "meaning": {
+      "en": "him = the man who receives it",
+      "ja": "him ＝ 彼を・彼に",
+      "ja_en": "him = him (receiver)",
+      "ms": "him = dia, penerima"
+     },
+     "why": {
+      "en": "You don't know if it is a man or a woman, so this leaves people out.",
+      "ja": "男性か女性か分からないので、決めつけることになります。",
+      "ja_en": "You don't know if man or woman, so it assumes.",
+      "ms": "Anda tidak tahu lelaki atau perempuan, jadi ini membuat andaian."
+     }
+    },
+    {
+     "text": "it",
+     "meaning": {
+      "en": "it = a thing",
+      "ja": "it ＝ 物を指す",
+      "ja_en": "it = refers to a thing",
+      "ms": "it = benda"
+     },
+     "why": {
+      "en": "it is for things. For a person it sounds rude.",
+      "ja": "it は物に使います。人に使うと失礼です。",
+      "ja_en": "it is for things. Rude for a person.",
+      "ms": "it untuk benda. Untuk orang, ia kedengaran biadab."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Use they for one person when you don't know if it is a man or a woman: Someone left their umbrella.",
+    "ja": "男性か女性か分からない一人の人にも they を使います：Someone left their umbrella。",
+    "ja_en": "Also use they for one person whose gender is unknown: Someone left their umbrella.",
+    "ms": "Guna they untuk seorang yang tidak diketahui lelaki atau perempuan: Someone left their umbrella."
+   }
+  },
+  {
+   "id": "people-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "pronouns",
+   "context": "Two colleagues have worked together for years",
+   "prompt": "They know ___ very well.",
+   "options": [
+    {
+     "text": "each other",
+     "meaning": {
+      "en": "each other = one to the other",
+      "ja": "each other ＝ おたがいに",
+      "ja_en": "each other = mutually",
+      "ms": "each other = antara satu sama lain"
+     },
+     "why": {
+      "en": "each other points at the right people.",
+      "ja": "each other が指す人が合っています。",
+      "ja_en": "The people each other refers to are right.",
+      "ms": "each other merujuk kepada orang yang betul."
+     }
+    },
+    {
+     "text": "themselves",
+     "meaning": {
+      "en": "themselves = their own selves",
+      "ja": "themselves ＝ 自分自身を",
+      "ja_en": "themselves = themselves",
+      "ms": "themselves = diri mereka sendiri"
+     },
+     "why": {
+      "en": "themselves means that each one did it to himself or herself.",
+      "ja": "themselves だと、それぞれが自分自身にしたことになります。",
+      "ja_en": "themselves means each did it to themselves.",
+      "ms": "themselves bermaksud setiap orang melakukannya pada diri sendiri."
+     }
+    },
+    {
+     "text": "their",
+     "meaning": {
+      "en": "their = belonging to them, or to one unknown person",
+      "ja": "their ＝ 彼らの、性別の分からない人の",
+      "ja_en": "their = their, or of a person of unknown gender",
+      "ms": "their = milik mereka, atau milik seseorang yang tidak diketahui"
+     },
+     "why": {
+      "en": "their needs a noun after it.",
+      "ja": "their の後には名詞が必要です。",
+      "ja_en": "their needs a noun after it.",
+      "ms": "their memerlukan kata nama selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "each other = one to another. themselves = to their own self. by myself = alone.",
+    "ja": "each other ＝ おたがいに。themselves ＝ 自分自身を。by myself ＝ 一人で。",
+    "ja_en": "each other = mutually. themselves = own selves. by myself = alone.",
+    "ms": "each other = antara satu sama lain. themselves = diri mereka sendiri. by myself = seorang diri."
+   }
+  },
+  {
+   "id": "people-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "pronouns",
+   "context": "Talking about a trip alone",
+   "sentence": "I went to Osaka [by me] last month.",
+   "options": [
+    {
+     "text": "by myself",
+     "meaning": {
+      "en": "by myself = alone",
+      "ja": "by myself ＝ 一人で",
+      "ja_en": "by myself = alone",
+      "ms": "by myself = seorang diri"
+     },
+     "why": {
+      "en": "by myself points at the right people.",
+      "ja": "by myself が指す人が合っています。",
+      "ja_en": "The people by myself refers to are right.",
+      "ms": "by myself merujuk kepada orang yang betul."
+     }
+    },
+    {
+     "text": "by mine",
+     "meaning": {
+      "en": "by mine = a form that isn't used",
+      "ja": "by mine ＝ 使わない形",
+      "ja_en": "by mine = a form not used",
+      "ms": "by mine = bentuk yang tidak digunakan"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    },
+    {
+     "text": "by oneself",
+     "meaning": {
+      "en": "by oneself = alone, for people in general",
+      "ja": "by oneself ＝ （一般に）一人で",
+      "ja_en": "by oneself = alone (in general)",
+      "ms": "by oneself = seorang diri, secara umum"
+     },
+     "why": {
+      "en": "This is for people in general. For yourself, say by myself.",
+      "ja": "一般の人についての言い方です。自分のことは by myself です。",
+      "ja_en": "It's for people in general. For oneself, by myself.",
+      "ms": "Ini untuk orang secara umum. Untuk diri sendiri, sebut by myself."
+     }
+    }
+   ],
+   "corrected": "I went to Osaka by myself last month.",
+   "rule": {
+    "en": "each other = one to another. themselves = to their own self. by myself = alone.",
+    "ja": "each other ＝ おたがいに。themselves ＝ 自分自身を。by myself ＝ 一人で。",
+    "ja_en": "each other = mutually. themselves = own selves. by myself = alone.",
+    "ms": "each other = antara satu sama lain. themselves = diri mereka sendiri. by myself = seorang diri."
+   }
+  },
+  {
+   "id": "people-19",
+   "type": "choose",
+   "band": 4,
+   "topic": "pronouns",
+   "context": "Comparing two offers",
+   "prompt": "Their price is lower, but ___ includes delivery.",
+   "options": [
+    {
+     "text": "ours",
+     "meaning": {
+      "en": "ours = the one that belongs to us",
+      "ja": "ours ＝ 私たちのもの",
+      "ja_en": "ours = ours",
+      "ms": "ours = milik kami"
+     },
+     "why": {
+      "en": "ours has the right form for its job in the sentence.",
+      "ja": "文の中の働きに ours の形が合っています。",
+      "ja_en": "The form ours matches its role in the sentence.",
+      "ms": "ours bentuk yang betul untuk tugasnya dalam ayat."
+     }
+    },
+    {
+     "text": "our",
+     "meaning": {
+      "en": "our = belonging to us, before a noun",
+      "ja": "our ＝ 私たちの（名詞の前）",
+      "ja_en": "our = our (before a noun)",
+      "ms": "our = kami, sebelum kata nama"
+     },
+     "why": {
+      "en": "our needs a noun after it.",
+      "ja": "our の後には名詞が必要です。",
+      "ja_en": "our needs a noun after it.",
+      "ms": "our memerlukan kata nama selepasnya."
+     }
+    },
+    {
+     "text": "us",
+     "meaning": {
+      "en": "us = the people who receive it, with me",
+      "ja": "us ＝ 私たちを・私たちに",
+      "ja_en": "us = us (receiver)",
+      "ms": "us = kami, penerima"
+     },
+     "why": {
+      "en": "us is for the person who receives the action, or after a preposition.",
+      "ja": "us は動作を受ける人や、前置詞の後に使う形です。",
+      "ja_en": "us is the form for the receiver or after a preposition.",
+      "ms": "us untuk penerima perbuatan, atau selepas kata sendi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "I, he, she, they do the action. me, him, her, them receive it or follow a preposition. mine, yours, hers, ours stand alone.",
+    "ja": "I, he, she, they ＝ する人。me, him, her, them ＝ される人、前置詞の後。mine, yours, hers, ours は一語で使います。",
+    "ja_en": "I, he, she, they = the doer. me, him, her, them = the receiver, after prepositions. mine, yours, hers, ours stand alone.",
+    "ms": "I, he, she, they = pelaku. me, him, her, them = penerima, atau selepas kata sendi. mine, yours, hers, ours berdiri sendiri."
+   }
+  },
+  {
+   "id": "people-20",
+   "type": "choose",
+   "band": 4,
+   "topic": "pronouns",
+   "context": "A formal invitation",
+   "prompt": "Please reply to Ms Devi or ___ by Friday.",
+   "options": [
+    {
+     "text": "me",
+     "meaning": {
+      "en": "me = the person who receives it",
+      "ja": "me ＝ 私を・私に",
+      "ja_en": "me = me (receiver)",
+      "ms": "me = saya, penerima"
+     },
+     "why": {
+      "en": "me has the right form for its job in the sentence.",
+      "ja": "文の中の働きに me の形が合っています。",
+      "ja_en": "The form me matches its role in the sentence.",
+      "ms": "me bentuk yang betul untuk tugasnya dalam ayat."
+     }
+    },
+    {
+     "text": "I",
+     "meaning": {
+      "en": "I = the person who does it",
+      "ja": "I ＝ 私は・私が",
+      "ja_en": "I = I (doer)",
+      "ms": "I = saya, pelaku"
+     },
+     "why": {
+      "en": "I is for the person who does the action.",
+      "ja": "I は動作をする人に使う形です。",
+      "ja_en": "I is the form for the doer.",
+      "ms": "I untuk orang yang melakukan perbuatan."
+     }
+    },
+    {
+     "text": "mine",
+     "meaning": {
+      "en": "mine = the one that belongs to me",
+      "ja": "mine ＝ 私のもの",
+      "ja_en": "mine = mine",
+      "ms": "mine = milik saya"
+     },
+     "why": {
+      "en": "mine means the thing that belongs to me. Here it is the person.",
+      "ja": "mine は「私のもの」です。ここは人を指します。",
+      "ja_en": "mine is \"my thing\". Here a person is meant.",
+      "ms": "mine bermaksud benda milik saya. Di sini maksudnya orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "I, he, she, they do the action. me, him, her, them receive it or follow a preposition. mine, yours, hers, ours stand alone.",
+    "ja": "I, he, she, they ＝ する人。me, him, her, them ＝ される人、前置詞の後。mine, yours, hers, ours は一語で使います。",
+    "ja_en": "I, he, she, they = the doer. me, him, her, them = the receiver, after prepositions. mine, yours, hers, ours stand alone.",
+    "ms": "I, he, she, they = pelaku. me, him, her, them = penerima, atau selepas kata sendi. mine, yours, hers, ours berdiri sendiri."
+   }
+  },
+  {
+   "id": "people-21",
+   "type": "fix",
+   "band": 4,
+   "topic": "pronouns",
+   "context": "A policy on visitors",
+   "sentence": "Each visitor must wear [its] badge at all times.",
+   "options": [
+    {
+     "text": "their",
+     "meaning": {
+      "en": "their = belonging to them, or to one unknown person",
+      "ja": "their ＝ 彼らの、性別の分からない人の",
+      "ja_en": "their = their, or of a person of unknown gender",
+      "ms": "their = milik mereka, atau milik seseorang yang tidak diketahui"
+     },
+     "why": {
+      "en": "their fits one person you can't name as he or she.",
+      "ja": "he か she か分からない一人の人に their が合います。",
+      "ja_en": "their fits one person not known as he or she.",
+      "ms": "their sesuai untuk seorang yang tidak pasti he atau she."
+     }
+    },
+    {
+     "text": "theirs",
+     "meaning": {
+      "en": "theirs = the one that belongs to them",
+      "ja": "theirs ＝ 彼らのもの",
+      "ja_en": "theirs = theirs",
+      "ms": "theirs = milik mereka"
+     },
+     "why": {
+      "en": "theirs stands alone, but a noun follows here.",
+      "ja": "theirs は一語で使う形ですが、後に名詞があります。",
+      "ja_en": "theirs is used alone, but a noun follows here.",
+      "ms": "theirs berdiri sendiri, tetapi di sini ada kata nama selepasnya."
+     }
+    },
+    {
+     "text": "them",
+     "meaning": {
+      "en": "them = the people who receive it",
+      "ja": "them ＝ 彼らを・彼らに",
+      "ja_en": "them = them (receiver)",
+      "ms": "them = mereka, penerima"
+     },
+     "why": {
+      "en": "them is for the person who receives the action, or after a preposition.",
+      "ja": "them は動作を受ける人や、前置詞の後に使う形です。",
+      "ja_en": "them is the form for the receiver or after a preposition.",
+      "ms": "them untuk penerima perbuatan, atau selepas kata sendi."
+     }
+    }
+   ],
+   "corrected": "Each visitor must wear their badge at all times.",
+   "rule": {
+    "en": "Use they for one person when you don't know if it is a man or a woman: Someone left their umbrella.",
+    "ja": "男性か女性か分からない一人の人にも they を使います：Someone left their umbrella。",
+    "ja_en": "Also use they for one person whose gender is unknown: Someone left their umbrella.",
+    "ms": "Guna they untuk seorang yang tidak diketahui lelaki atau perempuan: Someone left their umbrella."
+   }
+  },
+  {
+   "id": "people-22",
+   "type": "build",
+   "band": 2,
+   "topic": "pronouns",
+   "context": "Finding a phone in a meeting room",
+   "target": "Is this phone yours or hers?",
+   "distractors": [
+    "your",
+    "her"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "I, he, she, they do the action. me, him, her, them receive it or follow a preposition. mine, yours, hers, ours stand alone.",
+    "ja": "I, he, she, they ＝ する人。me, him, her, them ＝ される人、前置詞の後。mine, yours, hers, ours は一語で使います。",
+    "ja_en": "I, he, she, they = the doer. me, him, her, them = the receiver, after prepositions. mine, yours, hers, ours stand alone.",
+    "ms": "I, he, she, they = pelaku. me, him, her, them = penerima, atau selepas kata sendi. mine, yours, hers, ours berdiri sendiri."
+   }
+  },
+  {
+   "id": "people-23",
+   "type": "build",
+   "band": 3,
+   "topic": "pronouns",
+   "context": "Talking about a small team",
+   "target": "We help each other when it gets busy.",
+   "distractors": [
+    "ourselves",
+    "us"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "each other = one to another. themselves = to their own self. by myself = alone.",
+    "ja": "each other ＝ おたがいに。themselves ＝ 自分自身を。by myself ＝ 一人で。",
+    "ja_en": "each other = mutually. themselves = own selves. by myself = alone.",
+    "ms": "each other = antara satu sama lain. themselves = diri mereka sendiri. by myself = seorang diri."
+   }
+  },
+  {
+   "id": "people-24",
+   "type": "build",
+   "band": 4,
+   "topic": "pronouns",
+   "context": "Advice on hiring",
+   "target": "Ask each candidate why they want the job.",
+   "distractors": [
+    "he",
+    "it"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Use they for one person when you don't know if it is a man or a woman: Someone left their umbrella.",
+    "ja": "男性か女性か分からない一人の人にも they を使います：Someone left their umbrella。",
+    "ja_en": "Also use they for one person whose gender is unknown: Someone left their umbrella.",
+    "ms": "Guna they untuk seorang yang tidak diketahui lelaki atau perempuan: Someone left their umbrella."
+   }
+  },
+  {
+   "id": "people-25",
+   "type": "choose",
+   "band": 2,
+   "topic": "formal",
+   "context": "A chat with a close colleague",
+   "prompt": "Can you ___ me a coffee when you go down?",
+   "options": [
+    {
+     "text": "get",
+     "meaning": {
+      "en": "get = bring or receive, everyday",
+      "ja": "get ＝ 取ってくる、もらう（ふだんの言葉）",
+      "ja_en": "get = get (everyday)",
+      "ms": "get = ambil, dapat, harian"
+     },
+     "why": {
+      "en": "get fits a chat with someone you know well.",
+      "ja": "get は親しい人との会話に合います。",
+      "ja_en": "get suits a conversation with someone close.",
+      "ms": "get sesuai untuk perbualan dengan orang yang rapat."
+     }
+    },
+    {
+     "text": "obtain",
+     "meaning": {
+      "en": "obtain = get, very formal",
+      "ja": "obtain ＝ 入手する",
+      "ja_en": "obtain = obtain",
+      "ms": "obtain = memperoleh, sangat formal"
+     },
+     "why": {
+      "en": "obtain is correct, but it sounds cold with a friend.",
+      "ja": "obtain は正しいですが、友達には冷たく聞こえます。",
+      "ja_en": "obtain is correct but sounds cold with a friend.",
+      "ms": "obtain betul, tetapi kedengaran dingin dengan kawan."
+     }
+    },
+    {
+     "text": "acquire",
+     "meaning": {
+      "en": "acquire = get or buy, very formal",
+      "ja": "acquire ＝ 取得する",
+      "ja_en": "acquire = acquire",
+      "ms": "acquire = memperoleh, sangat formal"
+     },
+     "why": {
+      "en": "acquire is correct, but it sounds cold with a friend.",
+      "ja": "acquire は正しいですが、友達には冷たく聞こえます。",
+      "ja_en": "acquire is correct but sounds cold with a friend.",
+      "ms": "acquire betul, tetapi kedengaran dingin dengan kawan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "With friends and close colleagues, formal words sound cold. Say get, ask, tell, help, buy, need, and use short forms: I'll, can't.",
+    "ja": "友達や親しい同僚には、改まった言葉は冷たく聞こえます。get, ask, tell, help, buy, need や I'll, can't を使います。",
+    "ja_en": "With friends and close colleagues, formal words sound cold. Use get, ask, tell, help, buy, need and I'll, can't.",
+    "ms": "Dengan kawan dan rakan sekerja rapat, perkataan formal kedengaran dingin. Guna get, ask, tell, help, buy, need, dan bentuk pendek: I'll, can't."
+   }
+  },
+  {
+   "id": "people-26",
+   "type": "choose",
+   "band": 2,
+   "topic": "formal",
+   "context": "A text to a friend",
+   "prompt": "Sorry, I ___ come tonight.",
+   "options": [
+    {
+     "text": "can't",
+     "meaning": {
+      "en": "can't = cannot, in speech",
+      "ja": "can't ＝ できない（話し言葉）",
+      "ja_en": "can't = cannot (spoken)",
+      "ms": "can't = tidak boleh, lisan"
+     },
+     "why": {
+      "en": "can't fits a chat with someone you know well.",
+      "ja": "can't は親しい人との会話に合います。",
+      "ja_en": "can't suits a conversation with someone close.",
+      "ms": "can't sesuai untuk perbualan dengan orang yang rapat."
+     }
+    },
+    {
+     "text": "am unable to",
+     "meaning": {
+      "en": "am unable to = can't, formal",
+      "ja": "am unable to ＝ できない（改まって）",
+      "ja_en": "am unable to = be unable to (formal)",
+      "ms": "am unable to = tidak dapat, formal"
+     },
+     "why": {
+      "en": "am unable to is correct, but it sounds cold with a friend.",
+      "ja": "am unable to は正しいですが、友達には冷たく聞こえます。",
+      "ja_en": "am unable to is correct but sounds cold with a friend.",
+      "ms": "am unable to betul, tetapi kedengaran dingin dengan kawan."
+     }
+    },
+    {
+     "text": "no can",
+     "meaning": {
+      "en": "no can = a wrong order",
+      "ja": "no can ＝ まちがった語順",
+      "ja_en": "no can = wrong order",
+      "ms": "no can = susunan salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "rule": {
+    "en": "With friends and close colleagues, formal words sound cold. Say get, ask, tell, help, buy, need, and use short forms: I'll, can't.",
+    "ja": "友達や親しい同僚には、改まった言葉は冷たく聞こえます。get, ask, tell, help, buy, need や I'll, can't を使います。",
+    "ja_en": "With friends and close colleagues, formal words sound cold. Use get, ask, tell, help, buy, need and I'll, can't.",
+    "ms": "Dengan kawan dan rakan sekerja rapat, perkataan formal kedengaran dingin. Guna get, ask, tell, help, buy, need, dan bentuk pendek: I'll, can't."
+   }
+  },
+  {
+   "id": "people-27",
+   "type": "choose",
+   "band": 3,
+   "topic": "formal",
+   "context": "A letter to a client",
+   "prompt": "We have ___ your letter of 3 May.",
+   "options": [
+    {
+     "text": "received",
+     "meaning": {
+      "en": "received = got, formal",
+      "ja": "received ＝ 受け取った（改まって）",
+      "ja_en": "received = received (formal)",
+      "ms": "received = menerima, formal"
+     },
+     "why": {
+      "en": "received fits a formal letter or notice.",
+      "ja": "received は改まった手紙やお知らせに合います。",
+      "ja_en": "received suits a formal letter or notice.",
+      "ms": "received sesuai untuk surat atau notis rasmi."
+     }
+    },
+    {
+     "text": "got",
+     "meaning": {
+      "en": "got = received, everyday",
+      "ja": "got ＝ もらった、受け取った（ふだんの言葉）",
+      "ja_en": "got = got (everyday)",
+      "ms": "got = dapat, harian"
+     },
+     "why": {
+      "en": "got is fine in a chat, but too casual in this letter.",
+      "ja": "got は会話ならよいですが、この手紙にはくだけすぎです。",
+      "ja_en": "got is fine in conversation but too casual for this letter.",
+      "ms": "got sesuai untuk berbual, tetapi terlalu santai untuk surat ini."
+     }
+    },
+    {
+     "text": "gotten",
+     "meaning": {
+      "en": "gotten = the American past participle of get",
+      "ja": "gotten ＝ get のアメリカ式の過去分詞",
+      "ja_en": "gotten = American past participle of get",
+      "ms": "gotten = past participle Amerika bagi get"
+     },
+     "why": {
+      "en": "gotten is fine in a chat, but too casual in this letter.",
+      "ja": "gotten は会話ならよいですが、この手紙にはくだけすぎです。",
+      "ja_en": "gotten is fine in conversation but too casual for this letter.",
+      "ms": "gotten sesuai untuk berbual, tetapi terlalu santai untuk surat ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-28",
+   "type": "choose",
+   "band": 3,
+   "topic": "formal",
+   "context": "A letter to customers",
+   "prompt": "We are writing to ___ you of a change in our prices.",
+   "options": [
+    {
+     "text": "inform",
+     "meaning": {
+      "en": "inform = tell, formal",
+      "ja": "inform ＝ 知らせる（改まって）",
+      "ja_en": "inform = inform (formal)",
+      "ms": "inform = memaklumkan, formal"
+     },
+     "why": {
+      "en": "inform fits a formal letter or notice.",
+      "ja": "inform は改まった手紙やお知らせに合います。",
+      "ja_en": "inform suits a formal letter or notice.",
+      "ms": "inform sesuai untuk surat atau notis rasmi."
+     }
+    },
+    {
+     "text": "tell",
+     "meaning": {
+      "en": "tell = give information, everyday",
+      "ja": "tell ＝ 伝える（ふだんの言葉）",
+      "ja_en": "tell = tell (everyday)",
+      "ms": "tell = beritahu, harian"
+     },
+     "why": {
+      "en": "tell is too casual here, and it doesn't go with of like this.",
+      "ja": "tell はくだけすぎで、of とのつながりも合いません。",
+      "ja_en": "tell is too casual and doesn't go with of this way.",
+      "ms": "tell terlalu santai, dan tidak sesuai dengan of di sini."
+     }
+    },
+    {
+     "text": "say to",
+     "meaning": {
+      "en": "say to = use words to, not for news like this",
+      "ja": "say to ＝ 〜に言う（知らせるときは使わない）",
+      "ja_en": "say to = say to (not for informing)",
+      "ms": "say to = berkata kepada, bukan untuk makluman"
+     },
+     "why": {
+      "en": "say to has a different meaning, or needs another word with it.",
+      "ja": "say to は意味がちがうか、ほかの言葉が必要です。",
+      "ja_en": "say to differs in meaning or needs another word.",
+      "ms": "say to maknanya lain, atau memerlukan perkataan lain bersamanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-29",
+   "type": "fix",
+   "band": 3,
+   "topic": "formal",
+   "context": "A notice at a service counter",
+   "sentence": "Our staff will be happy to [give a hand] you.",
+   "options": [
+    {
+     "text": "assist",
+     "meaning": {
+      "en": "assist = help, formal",
+      "ja": "assist ＝ 手伝う（改まって）",
+      "ja_en": "assist = assist (formal)",
+      "ms": "assist = membantu, formal"
+     },
+     "why": {
+      "en": "assist fits a formal letter or notice.",
+      "ja": "assist は改まった手紙やお知らせに合います。",
+      "ja_en": "assist suits a formal letter or notice.",
+      "ms": "assist sesuai untuk surat atau notis rasmi."
+     }
+    },
+    {
+     "text": "assist to",
+     "meaning": {
+      "en": "assist to = help, formal",
+      "ja": "assist to ＝ 手伝う（改まって）",
+      "ja_en": "assist to = assist (formal)",
+      "ms": "assist to = membantu, formal"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    },
+    {
+     "text": "request",
+     "meaning": {
+      "en": "request = ask for, formal",
+      "ja": "request ＝ 依頼する（改まって）",
+      "ja_en": "request = request (formal)",
+      "ms": "request = memohon, formal"
+     },
+     "why": {
+      "en": "request has a different meaning, or needs another word with it.",
+      "ja": "request は意味がちがうか、ほかの言葉が必要です。",
+      "ja_en": "request differs in meaning or needs another word.",
+      "ms": "request maknanya lain, atau memerlukan perkataan lain bersamanya."
+     }
+    }
+   ],
+   "corrected": "Our staff will be happy to assist you.",
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-30",
+   "type": "choose",
+   "band": 4,
+   "topic": "formal",
+   "context": "The end of a formal letter",
+   "prompt": "Should you ___ further details, please contact us.",
+   "options": [
+    {
+     "text": "require",
+     "meaning": {
+      "en": "require = need, formal",
+      "ja": "require ＝ 必要とする（改まって）",
+      "ja_en": "require = require (formal)",
+      "ms": "require = memerlukan, formal"
+     },
+     "why": {
+      "en": "require fits a formal letter or notice.",
+      "ja": "require は改まった手紙やお知らせに合います。",
+      "ja_en": "require suits a formal letter or notice.",
+      "ms": "require sesuai untuk surat atau notis rasmi."
+     }
+    },
+    {
+     "text": "want",
+     "meaning": {
+      "en": "want = wish for; sounds direct",
+      "ja": "want ＝ ほしい（直接的）",
+      "ja_en": "want = want (direct)",
+      "ms": "want = mahu, kedengaran terus terang"
+     },
+     "why": {
+      "en": "want is fine in a chat, but too casual in this letter.",
+      "ja": "want は会話ならよいですが、この手紙にはくだけすぎです。",
+      "ja_en": "want is fine in conversation but too casual for this letter.",
+      "ms": "want sesuai untuk berbual, tetapi terlalu santai untuk surat ini."
+     }
+    },
+    {
+     "text": "acquire",
+     "meaning": {
+      "en": "acquire = get or buy, very formal",
+      "ja": "acquire ＝ 取得する",
+      "ja_en": "acquire = acquire",
+      "ms": "acquire = memperoleh, sangat formal"
+     },
+     "why": {
+      "en": "acquire has a different meaning, or needs another word with it.",
+      "ja": "acquire は意味がちがうか、ほかの言葉が必要です。",
+      "ja_en": "acquire differs in meaning or needs another word.",
+      "ms": "acquire maknanya lain, atau memerlukan perkataan lain bersamanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-31",
+   "type": "choose",
+   "band": 4,
+   "topic": "formal",
+   "context": "An apology from a hotel",
+   "prompt": "We sincerely ___ for the noise during your stay.",
+   "options": [
+    {
+     "text": "apologise",
+     "meaning": {
+      "en": "apologise = say sorry, formal",
+      "ja": "apologise ＝ お詫びする",
+      "ja_en": "apologise = apologise",
+      "ms": "apologise = memohon maaf, formal"
+     },
+     "why": {
+      "en": "apologise fits a formal letter or notice.",
+      "ja": "apologise は改まった手紙やお知らせに合います。",
+      "ja_en": "apologise suits a formal letter or notice.",
+      "ms": "apologise sesuai untuk surat atau notis rasmi."
+     }
+    },
+    {
+     "text": "are sorry",
+     "meaning": {
+      "en": "are sorry = feel bad about it, everyday",
+      "ja": "are sorry ＝ 申し訳なく思う（ふだんの言葉）",
+      "ja_en": "are sorry = are sorry (everyday)",
+      "ms": "are sorry = minta maaf, harian"
+     },
+     "why": {
+      "en": "sincerely are sorry is the wrong order, and too casual for this letter.",
+      "ja": "sincerely are sorry は語順が合わず、この手紙にはくだけています。",
+      "ja_en": "sincerely are sorry has the wrong order and is casual for this letter.",
+      "ms": "sincerely are sorry susunannya salah dan terlalu santai untuk surat ini."
+     }
+    },
+    {
+     "text": "feel bad",
+     "meaning": {
+      "en": "feel bad = feel sorry, casual",
+      "ja": "feel bad ＝ 悪いと思う（くだけた言い方）",
+      "ja_en": "feel bad = feel bad (casual)",
+      "ms": "feel bad = rasa bersalah, santai"
+     },
+     "why": {
+      "en": "feel bad is fine in a chat, but too casual in this letter.",
+      "ja": "feel bad は会話ならよいですが、この手紙にはくだけすぎです。",
+      "ja_en": "feel bad is fine in conversation but too casual for this letter.",
+      "ms": "feel bad sesuai untuk berbual, tetapi terlalu santai untuk surat ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-32",
+   "type": "fix",
+   "band": 4,
+   "topic": "formal",
+   "context": "A letter about an event",
+   "sentence": "We have decided to [push back] the seminar until June.",
+   "options": [
+    {
+     "text": "postpone",
+     "meaning": {
+      "en": "postpone = move to a later date, formal",
+      "ja": "postpone ＝ 延期する",
+      "ja_en": "postpone = postpone",
+      "ms": "postpone = menangguhkan, formal"
+     },
+     "why": {
+      "en": "postpone fits a formal letter or notice.",
+      "ja": "postpone は改まった手紙やお知らせに合います。",
+      "ja_en": "postpone suits a formal letter or notice.",
+      "ms": "postpone sesuai untuk surat atau notis rasmi."
+     }
+    },
+    {
+     "text": "require",
+     "meaning": {
+      "en": "require = need, formal",
+      "ja": "require ＝ 必要とする（改まって）",
+      "ja_en": "require = require (formal)",
+      "ms": "require = memerlukan, formal"
+     },
+     "why": {
+      "en": "require has a different meaning, or needs another word with it.",
+      "ja": "require は意味がちがうか、ほかの言葉が必要です。",
+      "ja_en": "require differs in meaning or needs another word.",
+      "ms": "require maknanya lain, atau memerlukan perkataan lain bersamanya."
+     }
+    },
+    {
+     "text": "postpone to",
+     "meaning": {
+      "en": "postpone to = move to a later date, formal",
+      "ja": "postpone to ＝ 延期する",
+      "ja_en": "postpone to = postpone",
+      "ms": "postpone to = menangguhkan, formal"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "corrected": "We have decided to postpone the seminar until June.",
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-33",
+   "type": "fix",
+   "band": 2,
+   "topic": "formal",
+   "context": "Talking to a friend on the phone",
+   "sentence": "[It is my intention to] call you later, OK?",
+   "options": [
+    {
+     "text": "I'll",
+     "meaning": {
+      "en": "I'll = I will, in speech",
+      "ja": "I'll ＝ 〜するよ（話し言葉）",
+      "ja_en": "I'll = I'll (spoken)",
+      "ms": "I'll = saya akan, lisan"
+     },
+     "why": {
+      "en": "I'll fits a chat with someone you know well.",
+      "ja": "I'll は親しい人との会話に合います。",
+      "ja_en": "I'll suits a conversation with someone close.",
+      "ms": "I'll sesuai untuk perbualan dengan orang yang rapat."
+     }
+    },
+    {
+     "text": "I shall",
+     "meaning": {
+      "en": "I shall = I will, very formal",
+      "ja": "I shall ＝ 〜いたします（とても改まって）",
+      "ja_en": "I shall = I shall (very formal)",
+      "ms": "I shall = saya akan, sangat formal"
+     },
+     "why": {
+      "en": "I shall is correct, but it sounds cold with a friend.",
+      "ja": "I shall は正しいですが、友達には冷たく聞こえます。",
+      "ja_en": "I shall is correct but sounds cold with a friend.",
+      "ms": "I shall betul, tetapi kedengaran dingin dengan kawan."
+     }
+    },
+    {
+     "text": "I'm",
+     "meaning": {
+      "en": "I'm = I am; it can't join a plain verb",
+      "ja": "I'm ＝ I am（動詞の原形は続かない）",
+      "ja_en": "I'm = I am (a base verb can't follow)",
+      "ms": "I'm = I am; tidak boleh diikuti kata kerja dasar"
+     },
+     "why": {
+      "en": "After I'm you need going to or a verb with -ing, not a plain verb.",
+      "ja": "I'm の後には going to か -ing の形が必要で、動詞の原形は続きません。",
+      "ja_en": "After I'm comes going to or an -ing form, not a base verb.",
+      "ms": "Selepas I'm mesti ada going to atau kata kerja -ing, bukan kata kerja dasar."
+     }
+    }
+   ],
+   "corrected": "I'll call you later, OK?",
+   "rule": {
+    "en": "With friends and close colleagues, formal words sound cold. Say get, ask, tell, help, buy, need, and use short forms: I'll, can't.",
+    "ja": "友達や親しい同僚には、改まった言葉は冷たく聞こえます。get, ask, tell, help, buy, need や I'll, can't を使います。",
+    "ja_en": "With friends and close colleagues, formal words sound cold. Use get, ask, tell, help, buy, need and I'll, can't.",
+    "ms": "Dengan kawan dan rakan sekerja rapat, perkataan formal kedengaran dingin. Guna get, ask, tell, help, buy, need, dan bentuk pendek: I'll, can't."
+   }
+  },
+  {
+   "id": "people-34",
+   "type": "build",
+   "band": 3,
+   "topic": "formal",
+   "context": "A letter with a request",
+   "target": "I am writing to request a copy of the report.",
+   "distractors": [
+    "ask",
+    "want"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-35",
+   "type": "build",
+   "band": 4,
+   "topic": "formal",
+   "context": "A formal letter on a contract",
+   "target": "We would like to discuss the terms with you.",
+   "distractors": [
+    "about",
+    "talk"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-36",
+   "type": "build",
+   "band": 2,
+   "topic": "formal",
+   "context": "Asking a friend for help",
+   "target": "Can you help me move this table?",
+   "distractors": [
+    "assist",
+    "moving"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "With friends and close colleagues, formal words sound cold. Say get, ask, tell, help, buy, need, and use short forms: I'll, can't.",
+    "ja": "友達や親しい同僚には、改まった言葉は冷たく聞こえます。get, ask, tell, help, buy, need や I'll, can't を使います。",
+    "ja_en": "With friends and close colleagues, formal words sound cold. Use get, ask, tell, help, buy, need and I'll, can't.",
+    "ms": "Dengan kawan dan rakan sekerja rapat, perkataan formal kedengaran dingin. Guna get, ask, tell, help, buy, need, dan bentuk pendek: I'll, can't."
+   }
+  },
+  {
+   "id": "people-37",
+   "type": "choose",
+   "band": 2,
+   "topic": "titles",
+   "context": "A receptionist checks a visitor's name",
+   "prompt": "Are you ___? Mr Lim is waiting for you.",
+   "options": [
+    {
+     "text": "Ms Tan",
+     "meaning": {
+      "en": "Ms Tan = title + family name",
+      "ja": "Ms Tan ＝ 敬称＋名字",
+      "ja_en": "Ms Tan = title + family name",
+      "ms": "Ms Tan = gelaran + nama keluarga"
+     },
+     "why": {
+      "en": "The title and the name are in the right order and the right pair.",
+      "ja": "敬称と名前の組み合わせも順番も正しいです。",
+      "ja_en": "The pairing and order of title and name are right.",
+      "ms": "Gelaran dan nama berpasangan dengan betul dan dalam susunan yang betul."
+     }
+    },
+    {
+     "text": "Tan Ms",
+     "meaning": {
+      "en": "Tan Ms = the title after the name",
+      "ja": "Tan Ms ＝ 敬称が名前の後",
+      "ja_en": "Tan Ms = title after the name",
+      "ms": "Tan Ms = gelaran selepas nama"
+     },
+     "why": {
+      "en": "The title goes before the name, not after it.",
+      "ja": "敬称は名前の後ではなく前に置きます。",
+      "ja_en": "The title goes before the name, not after.",
+      "ms": "Gelaran diletakkan sebelum nama, bukan selepasnya."
+     }
+    },
+    {
+     "text": "Ms Mei Ling",
+     "meaning": {
+      "en": "Ms Mei Ling = title + first name only",
+      "ja": "Ms Mei Ling ＝ 敬称＋下の名前だけ",
+      "ja_en": "Ms Mei Ling = title + first name only",
+      "ms": "Ms Mei Ling = gelaran + nama diri sahaja"
+     },
+     "why": {
+      "en": "Ms Mei Ling puts the title with the first name. You'll hear it in Malaysia, but in a business email use the family name.",
+      "ja": "Ms Mei Ling は下の名前に敬称をつけた形です。マレーシアでは耳にしますが、仕事のメールでは名字につけます。",
+      "ja_en": "Ms Mei Ling attaches the title to the first name. Heard in Malaysia, but in business email use the family name.",
+      "ms": "Ms Mei Ling meletakkan gelaran pada nama diri. Biasa didengar di Malaysia, tetapi dalam emel perniagaan gunakan nama keluarga."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mr, Ms and Dr go before the family name or the full name, never before the first name only, and never before your own name when you introduce yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ja": "Mr, Ms, Dr は名字か氏名の前に。下の名前だけにはつけず、自己紹介で自分にもつけません。（マレー人の名前には名字がないので、Mr Ahmad で正しいです。）",
+    "ja_en": "Mr, Ms, Dr go before the family name or full name. Not with first name only, nor for yourself when introducing yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ms": "Mr, Ms dan Dr diletakkan sebelum nama keluarga atau nama penuh, bukan nama diri sahaja, dan bukan untuk diri sendiri. (Di Malaysia, Mr Ahmad biasa, kerana tiada nama keluarga.)"
+   }
+  },
+  {
+   "id": "people-38",
+   "type": "choose",
+   "band": 3,
+   "topic": "titles",
+   "context": "Introducing your old university teacher",
+   "prompt": "This is ___, who taught me statistics.",
+   "options": [
+    {
+     "text": "Professor Okada",
+     "meaning": {
+      "en": "Professor Okada = a professor + family name",
+      "ja": "Professor Okada ＝ 教授＋名字",
+      "ja_en": "Professor Okada = professor + family name",
+      "ms": "Professor Okada = profesor + nama keluarga"
+     },
+     "why": {
+      "en": "The title and the name are in the right order and the right pair.",
+      "ja": "敬称と名前の組み合わせも順番も正しいです。",
+      "ja_en": "The pairing and order of title and name are right.",
+      "ms": "Gelaran dan nama berpasangan dengan betul dan dalam susunan yang betul."
+     }
+    },
+    {
+     "text": "Mr Okada Professor",
+     "meaning": {
+      "en": "Mr Okada Professor = the Japanese order: 岡田教授",
+      "ja": "Mr Okada Professor ＝ 日本語の順（岡田教授）",
+      "ja_en": "Mr Okada Professor = the Japanese order",
+      "ms": "Mr Okada Professor = susunan bahasa Jepun"
+     },
+     "why": {
+      "en": "Mr Okada Professor puts the words in an order English doesn't use.",
+      "ja": "Mr Okada Professor は英語の語順ではありません。",
+      "ja_en": "Mr Okada Professor isn't English word order.",
+      "ms": "Mr Okada Professor bukan susunan kata bahasa Inggeris."
+     }
+    },
+    {
+     "text": "Okada",
+     "meaning": {
+      "en": "Okada = the family name with no title",
+      "ja": "Okada ＝ 敬称のない名字",
+      "ja_en": "Okada = family name with no title",
+      "ms": "Okada = nama keluarga tanpa gelaran"
+     },
+     "why": {
+      "en": "This sounds rude or too familiar here.",
+      "ja": "ここでは失礼、またはなれなれしく聞こえます。",
+      "ja_en": "Here it sounds rude or too familiar.",
+      "ms": "Ini kedengaran biadab atau terlalu mesra di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mr, Ms and Dr go before the family name or the full name, never before the first name only, and never before your own name when you introduce yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ja": "Mr, Ms, Dr は名字か氏名の前に。下の名前だけにはつけず、自己紹介で自分にもつけません。（マレー人の名前には名字がないので、Mr Ahmad で正しいです。）",
+    "ja_en": "Mr, Ms, Dr go before the family name or full name. Not with first name only, nor for yourself when introducing yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ms": "Mr, Ms dan Dr diletakkan sebelum nama keluarga atau nama penuh, bukan nama diri sahaja, dan bukan untuk diri sendiri. (Di Malaysia, Mr Ahmad biasa, kerana tiada nama keluarga.)"
+   }
+  },
+  {
+   "id": "people-39",
+   "type": "choose",
+   "band": 4,
+   "topic": "titles",
+   "context": "Writing to Tan Mei Ling. You don't know if she is married.",
+   "prompt": "Please forward this to ___.",
+   "options": [
+    {
+     "text": "Ms Tan",
+     "meaning": {
+      "en": "Ms Tan = title + family name",
+      "ja": "Ms Tan ＝ 敬称＋名字",
+      "ja_en": "Ms Tan = title + family name",
+      "ms": "Ms Tan = gelaran + nama keluarga"
+     },
+     "why": {
+      "en": "The title and the name are in the right order and the right pair.",
+      "ja": "敬称と名前の組み合わせも順番も正しいです。",
+      "ja_en": "The pairing and order of title and name are right.",
+      "ms": "Gelaran dan nama berpasangan dengan betul dan dalam susunan yang betul."
+     }
+    },
+    {
+     "text": "Miss Tan",
+     "meaning": {
+      "en": "Miss Tan = title for an unmarried woman",
+      "ja": "Miss Tan ＝ 未婚の女性への敬称",
+      "ja_en": "Miss Tan = title for an unmarried woman",
+      "ms": "Miss Tan = gelaran untuk wanita belum berkahwin"
+     },
+     "why": {
+      "en": "Miss is only for an unmarried woman or a schoolteacher. Ms is the safe choice.",
+      "ja": "Miss は未婚の女性や学校の先生に使います。Ms なら安全です。",
+      "ja_en": "Miss is for unmarried women or schoolteachers. Ms is safe.",
+      "ms": "Miss untuk wanita belum berkahwin atau guru sekolah. Ms lebih selamat."
+     }
+    },
+    {
+     "text": "Tan Ms",
+     "meaning": {
+      "en": "Tan Ms = the title after the name",
+      "ja": "Tan Ms ＝ 敬称が名前の後",
+      "ja_en": "Tan Ms = title after the name",
+      "ms": "Tan Ms = gelaran selepas nama"
+     },
+     "why": {
+      "en": "The title goes before the name, not after it.",
+      "ja": "敬称は名前の後ではなく前に置きます。",
+      "ja_en": "The title goes before the name, not after.",
+      "ms": "Gelaran diletakkan sebelum nama, bukan selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Mr, Ms and Dr go before the family name or the full name, never before the first name only, and never before your own name when you introduce yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ja": "Mr, Ms, Dr は名字か氏名の前に。下の名前だけにはつけず、自己紹介で自分にもつけません。（マレー人の名前には名字がないので、Mr Ahmad で正しいです。）",
+    "ja_en": "Mr, Ms, Dr go before the family name or full name. Not with first name only, nor for yourself when introducing yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ms": "Mr, Ms dan Dr diletakkan sebelum nama keluarga atau nama penuh, bukan nama diri sahaja, dan bukan untuk diri sendiri. (Di Malaysia, Mr Ahmad biasa, kerana tiada nama keluarga.)"
+   }
+  },
+  {
+   "id": "people-40",
+   "type": "fix",
+   "band": 3,
+   "topic": "titles",
+   "context": "Speaking to your manager, Mr Wong, in an English office",
+   "sentence": "Good morning, [Manager]. Do you have a minute?",
+   "options": [
+    {
+     "text": "Mr Wong",
+     "meaning": {
+      "en": "Mr Wong = title + family name",
+      "ja": "Mr Wong ＝ 敬称＋名字",
+      "ja_en": "Mr Wong = title + family name",
+      "ms": "Mr Wong = gelaran + nama keluarga"
+     },
+     "why": {
+      "en": "This is how English speakers call someone politely here.",
+      "ja": "英語では、ここでこのようにていねいに呼びます。",
+      "ja_en": "In English this is a polite way to call someone here.",
+      "ms": "Begini cara sopan memanggil seseorang dalam bahasa Inggeris."
+     }
+    },
+    {
+     "text": "Wong Mr",
+     "meaning": {
+      "en": "Wong Mr = the title after the name",
+      "ja": "Wong Mr ＝ 敬称が名前の後",
+      "ja_en": "Wong Mr = title after the name",
+      "ms": "Wong Mr = gelaran selepas nama"
+     },
+     "why": {
+      "en": "The title goes before the name, not after it.",
+      "ja": "敬称は名前の後ではなく前に置きます。",
+      "ja_en": "The title goes before the name, not after.",
+      "ms": "Gelaran diletakkan sebelum nama, bukan selepasnya."
+     }
+    },
+    {
+     "text": "Boss-san",
+     "meaning": {
+      "en": "Boss-san = two forms of address together",
+      "ja": "Boss-san ＝ 呼び方が二つ重なった形",
+      "ja_en": "Boss-san = two address forms together",
+      "ms": "Boss-san = dua panggilan bersama"
+     },
+     "why": {
+      "en": "さん isn't used in English emails outside a Japanese team.",
+      "ja": "日本人のチーム以外では、英語のメールに san は使いません。",
+      "ja_en": "Outside a Japanese team, san isn't used in English emails.",
+      "ms": "san tidak digunakan dalam emel bahasa Inggeris di luar pasukan Jepun."
+     }
+    }
+   ],
+   "corrected": "Good morning, Mr Wong. Do you have a minute?",
+   "rule": {
+    "en": "Don't call people by their job (Teacher! Manager!). Use a name, or sir / madam to a stranger, or Excuse me.",
+    "ja": "仕事の名前（Teacher! Manager!）では呼びません。名前か、知らない人なら sir / madam、または Excuse me です。",
+    "ja_en": "Don't call by job name (Teacher! Manager!). Use a name, sir/madam for strangers, or Excuse me.",
+    "ms": "Jangan panggil orang dengan nama pekerjaan (Teacher! Manager!). Guna nama, atau sir / madam untuk orang tidak dikenali, atau Excuse me."
+   }
+  },
+  {
+   "id": "people-41",
+   "type": "choose",
+   "band": 4,
+   "topic": "pronouns",
+   "context": "A notice about passwords",
+   "prompt": "No one should share a password, even if a colleague asks ___ to.",
+   "options": [
+    {
+     "text": "them",
+     "meaning": {
+      "en": "them = the people who receive it",
+      "ja": "them ＝ 彼らを・彼らに",
+      "ja_en": "them = them (receiver)",
+      "ms": "them = mereka, penerima"
+     },
+     "why": {
+      "en": "them fits one person you can't name as he or she.",
+      "ja": "he か she か分からない一人の人に them が合います。",
+      "ja_en": "them fits one person not known as he or she.",
+      "ms": "them sesuai untuk seorang yang tidak pasti he atau she."
+     }
+    },
+    {
+     "text": "him",
+     "meaning": {
+      "en": "him = the man who receives it",
+      "ja": "him ＝ 彼を・彼に",
+      "ja_en": "him = him (receiver)",
+      "ms": "him = dia, penerima"
+     },
+     "why": {
+      "en": "You don't know if it is a man or a woman, so this leaves people out.",
+      "ja": "男性か女性か分からないので、決めつけることになります。",
+      "ja_en": "You don't know if man or woman, so it assumes.",
+      "ms": "Anda tidak tahu lelaki atau perempuan, jadi ini membuat andaian."
+     }
+    },
+    {
+     "text": "it",
+     "meaning": {
+      "en": "it = a thing",
+      "ja": "it ＝ 物を指す",
+      "ja_en": "it = refers to a thing",
+      "ms": "it = benda"
+     },
+     "why": {
+      "en": "it is for things. For a person it sounds rude.",
+      "ja": "it は物に使います。人に使うと失礼です。",
+      "ja_en": "it is for things. Rude for a person.",
+      "ms": "it untuk benda. Untuk orang, ia kedengaran biadab."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Use they for one person when you don't know if it is a man or a woman: Someone left their umbrella.",
+    "ja": "男性か女性か分からない一人の人にも they を使います：Someone left their umbrella。",
+    "ja_en": "Also use they for one person whose gender is unknown: Someone left their umbrella.",
+    "ms": "Guna they untuk seorang yang tidak diketahui lelaki atau perempuan: Someone left their umbrella."
+   }
+  },
+  {
+   "id": "people-42",
+   "type": "choose",
+   "band": 4,
+   "topic": "pronouns",
+   "context": "A speech about two partner companies",
+   "prompt": "The two teams have learnt a great deal from ___.",
+   "options": [
+    {
+     "text": "one another",
+     "meaning": {
+      "en": "one another = each other, a little more formal",
+      "ja": "one another ＝ おたがいに（やや改まって）",
+      "ja_en": "one another = mutually (slightly formal)",
+      "ms": "one another = antara satu sama lain, lebih formal"
+     },
+     "why": {
+      "en": "one another points at the right people.",
+      "ja": "one another が指す人が合っています。",
+      "ja_en": "The people one another refers to are right.",
+      "ms": "one another merujuk kepada orang yang betul."
+     }
+    },
+    {
+     "text": "themselves",
+     "meaning": {
+      "en": "themselves = their own selves",
+      "ja": "themselves ＝ 自分自身を",
+      "ja_en": "themselves = themselves",
+      "ms": "themselves = diri mereka sendiri"
+     },
+     "why": {
+      "en": "themselves means that each one did it to himself or herself.",
+      "ja": "themselves だと、それぞれが自分自身にしたことになります。",
+      "ja_en": "themselves means each did it to themselves.",
+      "ms": "themselves bermaksud setiap orang melakukannya pada diri sendiri."
+     }
+    },
+    {
+     "text": "ourselves",
+     "meaning": {
+      "en": "ourselves = our own selves",
+      "ja": "ourselves ＝ 私たち自身",
+      "ja_en": "ourselves = ourselves",
+      "ms": "ourselves = diri kami sendiri"
+     },
+     "why": {
+      "en": "ourselves means that each one did it to himself or herself.",
+      "ja": "ourselves だと、それぞれが自分自身にしたことになります。",
+      "ja_en": "ourselves means each did it to themselves.",
+      "ms": "ourselves bermaksud setiap orang melakukannya pada diri sendiri."
+     }
+    }
+   ],
+   "rule": {
+    "en": "each other = one to another. themselves = to their own self. by myself = alone.",
+    "ja": "each other ＝ おたがいに。themselves ＝ 自分自身を。by myself ＝ 一人で。",
+    "ja_en": "each other = mutually. themselves = own selves. by myself = alone.",
+    "ms": "each other = antara satu sama lain. themselves = diri mereka sendiri. by myself = seorang diri."
+   }
+  },
+  {
+   "id": "people-43",
+   "type": "choose",
+   "band": 2,
+   "topic": "pronouns",
+   "context": "A bag on a chair",
+   "prompt": "___ bag is this? It's in the way.",
+   "options": [
+    {
+     "text": "Whose",
+     "meaning": {
+      "en": "Whose = belonging to which person",
+      "ja": "Whose ＝ だれの",
+      "ja_en": "Whose = whose",
+      "ms": "Whose = milik siapa"
+     },
+     "why": {
+      "en": "Whose has the right form for its job in the sentence.",
+      "ja": "文の中の働きに Whose の形が合っています。",
+      "ja_en": "The form Whose matches its role in the sentence.",
+      "ms": "Whose bentuk yang betul untuk tugasnya dalam ayat."
+     }
+    },
+    {
+     "text": "Who's",
+     "meaning": {
+      "en": "Who's = who is",
+      "ja": "Who's ＝ who is の短い形",
+      "ja_en": "Who's = short for who is",
+      "ms": "Who's = who is"
+     },
+     "why": {
+      "en": "Who's doesn't show who owns it. Before a noun, use whose.",
+      "ja": "Who's では持ち主を聞けません。名詞の前は whose です。",
+      "ja_en": "Who's can't ask about the owner. Before a noun, whose.",
+      "ms": "Who's tidak bertanya siapa pemiliknya. Sebelum kata nama, guna whose."
+     }
+    },
+    {
+     "text": "Who",
+     "meaning": {
+      "en": "Who = the person who does it",
+      "ja": "Who ＝ だれが",
+      "ja_en": "Who = who (doer)",
+      "ms": "Who = siapa, pelaku"
+     },
+     "why": {
+      "en": "Who doesn't show who owns it. Before a noun, use whose.",
+      "ja": "Who では持ち主を聞けません。名詞の前は whose です。",
+      "ja_en": "Who can't ask about the owner. Before a noun, whose.",
+      "ms": "Who tidak bertanya siapa pemiliknya. Sebelum kata nama, guna whose."
+     }
+    }
+   ],
+   "rule": {
+    "en": "I, he, she, they do the action. me, him, her, them receive it or follow a preposition. mine, yours, hers, ours stand alone.",
+    "ja": "I, he, she, they ＝ する人。me, him, her, them ＝ される人、前置詞の後。mine, yours, hers, ours は一語で使います。",
+    "ja_en": "I, he, she, they = the doer. me, him, her, them = the receiver, after prepositions. mine, yours, hers, ours stand alone.",
+    "ms": "I, he, she, they = pelaku. me, him, her, them = penerima, atau selepas kata sendi. mine, yours, hers, ours berdiri sendiri."
+   }
+  },
+  {
+   "id": "people-44",
+   "type": "choose",
+   "band": 4,
+   "topic": "formal",
+   "context": "A formal notice on safety",
+   "prompt": "Please ___ that all doors are locked before you leave.",
+   "options": [
+    {
+     "text": "ensure",
+     "meaning": {
+      "en": "ensure = make sure, formal",
+      "ja": "ensure ＝ 確実にする（改まって）",
+      "ja_en": "ensure = ensure (formal)",
+      "ms": "ensure = memastikan, formal"
+     },
+     "why": {
+      "en": "ensure fits a formal letter or notice.",
+      "ja": "ensure は改まった手紙やお知らせに合います。",
+      "ja_en": "ensure suits a formal letter or notice.",
+      "ms": "ensure sesuai untuk surat atau notis rasmi."
+     }
+    },
+    {
+     "text": "insure",
+     "meaning": {
+      "en": "insure = pay for insurance",
+      "ja": "insure ＝ 保険をかける",
+      "ja_en": "insure = insure",
+      "ms": "insure = menginsuranskan"
+     },
+     "why": {
+      "en": "insure has a different meaning, or needs another word with it.",
+      "ja": "insure は意味がちがうか、ほかの言葉が必要です。",
+      "ja_en": "insure differs in meaning or needs another word.",
+      "ms": "insure maknanya lain, atau memerlukan perkataan lain bersamanya."
+     }
+    },
+    {
+     "text": "need",
+     "meaning": {
+      "en": "need = must have, everyday",
+      "ja": "need ＝ 必要だ（ふだんの言葉）",
+      "ja_en": "need = need (everyday)",
+      "ms": "need = perlu, harian"
+     },
+     "why": {
+      "en": "need has a different meaning, or needs another word with it.",
+      "ja": "need は意味がちがうか、ほかの言葉が必要です。",
+      "ja_en": "need differs in meaning or needs another word.",
+      "ms": "need maknanya lain, atau memerlukan perkataan lain bersamanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-45",
+   "type": "choose",
+   "band": 3,
+   "topic": "formal",
+   "context": "A letter sent with a brochure",
+   "prompt": "Please find our new price list ___.",
+   "options": [
+    {
+     "text": "enclosed",
+     "meaning": {
+      "en": "enclosed = put in the same envelope, formal",
+      "ja": "enclosed ＝ 同封の",
+      "ja_en": "enclosed = enclosed",
+      "ms": "enclosed = disertakan"
+     },
+     "why": {
+      "en": "enclosed fits a formal letter or notice.",
+      "ja": "enclosed は改まった手紙やお知らせに合います。",
+      "ja_en": "enclosed suits a formal letter or notice.",
+      "ms": "enclosed sesuai untuk surat atau notis rasmi."
+     }
+    },
+    {
+     "text": "stuck in",
+     "meaning": {
+      "en": "stuck in = put in quickly, casual",
+      "ja": "stuck in ＝ つっこんだ（くだけた言い方）",
+      "ja_en": "stuck in = stuffed in (casual)",
+      "ms": "stuck in = disumbat, santai"
+     },
+     "why": {
+      "en": "stuck in is fine in a chat, but too casual in this letter.",
+      "ja": "stuck in は会話ならよいですが、この手紙にはくだけすぎです。",
+      "ja_en": "stuck in is fine in conversation but too casual for this letter.",
+      "ms": "stuck in sesuai untuk berbual, tetapi terlalu santai untuk surat ini."
+     }
+    },
+    {
+     "text": "closed",
+     "meaning": {
+      "en": "closed = not open",
+      "ja": "closed ＝ 閉まっている",
+      "ja_en": "closed = closed",
+      "ms": "closed = ditutup"
+     },
+     "why": {
+      "en": "closed has a different meaning, or needs another word with it.",
+      "ja": "closed は意味がちがうか、ほかの言葉が必要です。",
+      "ja_en": "closed differs in meaning or needs another word.",
+      "ms": "closed maknanya lain, atau memerlukan perkataan lain bersamanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-46",
+   "type": "choose",
+   "band": 3,
+   "topic": "formal",
+   "context": "Telling a friend about a video",
+   "prompt": "You should ___ this video. It's so funny.",
+   "options": [
+    {
+     "text": "check out",
+     "meaning": {
+      "en": "check out = look at, casual",
+      "ja": "check out ＝ 見てみる（くだけた言い方）",
+      "ja_en": "check out = check out (casual)",
+      "ms": "check out = tengok, santai"
+     },
+     "why": {
+      "en": "check out fits a chat with someone you know well.",
+      "ja": "check out は親しい人との会話に合います。",
+      "ja_en": "check out suits a conversation with someone close.",
+      "ms": "check out sesuai untuk perbualan dengan orang yang rapat."
+     }
+    },
+    {
+     "text": "peruse",
+     "meaning": {
+      "en": "peruse = read with care, very formal",
+      "ja": "peruse ＝ 熟読する",
+      "ja_en": "peruse = peruse",
+      "ms": "peruse = meneliti, sangat formal"
+     },
+     "why": {
+      "en": "peruse is correct, but it sounds cold with a friend.",
+      "ja": "peruse は正しいですが、友達には冷たく聞こえます。",
+      "ja_en": "peruse is correct but sounds cold with a friend.",
+      "ms": "peruse betul, tetapi kedengaran dingin dengan kawan."
+     }
+    },
+    {
+     "text": "examine",
+     "meaning": {
+      "en": "examine = look at closely, formal",
+      "ja": "examine ＝ 検査する",
+      "ja_en": "examine = examine",
+      "ms": "examine = memeriksa, formal"
+     },
+     "why": {
+      "en": "examine is correct, but it sounds cold with a friend.",
+      "ja": "examine は正しいですが、友達には冷たく聞こえます。",
+      "ja_en": "examine is correct but sounds cold with a friend.",
+      "ms": "examine betul, tetapi kedengaran dingin dengan kawan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "With friends and close colleagues, formal words sound cold. Say get, ask, tell, help, buy, need, and use short forms: I'll, can't.",
+    "ja": "友達や親しい同僚には、改まった言葉は冷たく聞こえます。get, ask, tell, help, buy, need や I'll, can't を使います。",
+    "ja_en": "With friends and close colleagues, formal words sound cold. Use get, ask, tell, help, buy, need and I'll, can't.",
+    "ms": "Dengan kawan dan rakan sekerja rapat, perkataan formal kedengaran dingin. Guna get, ask, tell, help, buy, need, dan bentuk pendek: I'll, can't."
+   }
+  },
+  {
+   "id": "people-47",
+   "type": "build",
+   "band": 4,
+   "topic": "formal",
+   "context": "The last line of a formal email",
+   "target": "We look forward to receiving your reply.",
+   "distractors": [
+    "get",
+    "receive"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "In letters to clients, use one formal verb: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ja": "お客様への手紙では改まった動詞を使います：receive（get）、request（ask for）、inform（tell）、assist（help）、purchase（buy）、require（need）。",
+    "ja_en": "In letters to clients use formal verbs: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need).",
+    "ms": "Dalam surat kepada pelanggan, guna kata kerja formal: receive (get), request (ask for), inform (tell), assist (help), purchase (buy), require (need)."
+   }
+  },
+  {
+   "id": "people-48",
+   "type": "build",
+   "band": 2,
+   "topic": "titles",
+   "context": "Leaving a message at reception",
+   "target": "Please tell Dr Rahman that I called.",
+   "distractors": [
+    "doctor",
+    "Mr"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Mr, Ms and Dr go before the family name or the full name, never before the first name only, and never before your own name when you introduce yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ja": "Mr, Ms, Dr は名字か氏名の前に。下の名前だけにはつけず、自己紹介で自分にもつけません。（マレー人の名前には名字がないので、Mr Ahmad で正しいです。）",
+    "ja_en": "Mr, Ms, Dr go before the family name or full name. Not with first name only, nor for yourself when introducing yourself. (Malay names have no family name, so Mr Ahmad is right.)",
+    "ms": "Mr, Ms dan Dr diletakkan sebelum nama keluarga atau nama penuh, bukan nama diri sahaja, dan bukan untuk diri sendiri. (Di Malaysia, Mr Ahmad biasa, kerana tiada nama keluarga.)"
+   }
+  }
+ ]
+}

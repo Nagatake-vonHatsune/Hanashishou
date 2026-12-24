@@ -65,7 +65,11 @@ export const DEFAULT_FIT = { lessons: ['daily-social', 'softening-lesson'], talk
 
 /** Warm-up rounds (core grammar packs) and trouble-spot rounds, taken in turn across all lessons. */
 export const WARMUP_PACKS = ['tenses', 'prepositions', 'softening'];
-export const TROUBLE_PACKS = ['articles', 'countables', 'in-on-at', 'present-perfect', 'sounds'];
+export const TROUBLE_PACKS = [
+  'articles', 'countables', 'in-on-at', 'present-perfect', 'sounds',
+  // Ideas the Malay and Japanese questions tested first (Sam, 24 Dec 2026: carry each idea into every language it fits).
+  'joining', 'passive', 'giving', 'negation', 'must-might', 'describing', 'amounts', 'word-building', 'idioms', 'people',
+];
 
 type Fit = { lessons: string[]; talk: string[] };
 /** What a learnt language's class lessons draw on. The exit check is the same for all: Part 5 of its exam practice. */

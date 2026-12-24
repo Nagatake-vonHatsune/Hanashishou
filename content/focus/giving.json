@@ -1,0 +1,2670 @@
+{
+ "id": "giving",
+ "kind": "grammar",
+ "icon": "🎁",
+ "order": 13,
+ "group": "trouble",
+ "title": {
+  "en": "Lend, bring, let and tell",
+  "ja": "貸す・持ってくる・させる・伝える",
+  "ja_en": "Lend, bring, let, tell",
+  "ms": "Memberi, meminjam, membenarkan, memberitahu"
+ },
+ "summary": {
+  "en": "lend or borrow, bring or take, asking for help, let and make, say and tell, and passing on a message. One Japanese verb often covers two English ones.",
+  "ja": "lend と borrow、bring と take、手伝いの頼み方、let と make、say と tell、伝言。日本語では一つの動詞が、英語では二つに分かれることがよくあります。",
+  "ja_en": "lend and borrow, bring and take, asking for help, let and make, say and tell, messages. What is one verb in Japanese is often split into two in English.",
+  "ms": "lend atau borrow, bring atau take, meminta bantuan, let dan make, say dan tell, serta menyampaikan pesan. Dalam bahasa Melayu, \"pinjam\" sahaja merangkumi lend dan borrow."
+ },
+ "topics": {
+  "things": {
+   "en": "Give, lend, borrow, bring, take",
+   "ja": "give, lend, borrow, bring, take",
+   "ja_en": "give, lend, borrow, bring, take",
+   "ms": "give, lend, borrow, bring, take"
+  },
+  "favours": {
+   "en": "Helping and asking for help",
+   "ja": "手伝う・手伝ってもらう",
+   "ja_en": "Helping and getting help",
+   "ms": "Membantu dan meminta bantuan"
+  },
+  "letting": {
+   "en": "let, make, have, get",
+   "ja": "let, make, have, get",
+   "ja_en": "let, make, have, get",
+   "ms": "let, make, have, get"
+  },
+  "saying": {
+   "en": "say, tell, speak, talk",
+   "ja": "say, tell, speak, talk",
+   "ja_en": "say, tell, speak, talk",
+   "ms": "say, tell, speak, talk"
+  },
+  "passed_on": {
+   "en": "Passing on what someone said",
+   "ja": "人の言葉を伝える",
+   "ja_en": "Passing on someone's words",
+   "ms": "Menyampaikan kata-kata orang"
+  }
+ },
+ "items": [
+  {
+   "id": "giving-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "things",
+   "context": "Asking a colleague at your desk",
+   "prompt": "Could you ___ me your charger for an hour?",
+   "options": [
+    {
+     "text": "lend",
+     "meaning": {
+      "en": "lend = give for a short time",
+      "ja": "lend ＝ 貸す",
+      "ja_en": "lend = to loan out",
+      "ms": "lend = memberi pinjam"
+     },
+     "why": {
+      "en": "The direction is right: who gives it and who gets it.",
+      "ja": "貸す側・借りる側の向きが合っています。",
+      "ja_en": "The direction of lender/borrower is right.",
+      "ms": "Arahnya betul: siapa memberi dan siapa menerima."
+     }
+    },
+    {
+     "text": "borrow",
+     "meaning": {
+      "en": "borrow = take for a short time",
+      "ja": "borrow ＝ 借りる",
+      "ja_en": "borrow = to take on loan",
+      "ms": "borrow = meminjam"
+     },
+     "why": {
+      "en": "borrow goes the other way: Malay \"pinjam\" covers both, but English splits them.",
+      "ja": "borrow だと貸し借りの向きが逆です。",
+      "ja_en": "With borrow the direction of lending and borrowing is reversed.",
+      "ms": "borrow arahnya terbalik. \"Pinjam\" merangkumi kedua-duanya, tetapi bahasa Inggeris membezakannya."
+     }
+    },
+    {
+     "text": "return",
+     "meaning": {
+      "en": "return = give back",
+      "ja": "return ＝ 返す",
+      "ja_en": "return = to give back",
+      "ms": "return = memulangkan"
+     },
+     "why": {
+      "en": "return is for something that stays there or that you pay for, not this.",
+      "ja": "return は意味が合いません。返す約束で持っていくのではないからです。",
+      "ja_en": "return doesn't fit in meaning, since it isn't taken with a promise to return.",
+      "ms": "return tidak sesuai maknanya di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "lend = give for a while (lend me). borrow = take for a while (borrow from you). The thing comes back in both.",
+    "ja": "lend ＝ 貸す（lend me）。borrow ＝ 借りる（borrow from you）。どちらも後で返します。",
+    "ja_en": "lend = to loan out (lend me). borrow = to take on loan (borrow from you). Both are returned later.",
+    "ms": "lend = memberi pinjam (lend me). borrow = meminjam (borrow from you). Kedua-duanya dipulangkan kemudian."
+   }
+  },
+  {
+   "id": "giving-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "things",
+   "context": "At the office library",
+   "prompt": "Can I ___ this book until Monday?",
+   "options": [
+    {
+     "text": "borrow",
+     "meaning": {
+      "en": "borrow = take for a short time",
+      "ja": "borrow ＝ 借りる",
+      "ja_en": "borrow = to take on loan",
+      "ms": "borrow = meminjam"
+     },
+     "why": {
+      "en": "The direction is right: who gives it and who gets it.",
+      "ja": "貸す側・借りる側の向きが合っています。",
+      "ja_en": "The direction of lender/borrower is right.",
+      "ms": "Arahnya betul: siapa memberi dan siapa menerima."
+     }
+    },
+    {
+     "text": "lend",
+     "meaning": {
+      "en": "lend = give for a short time",
+      "ja": "lend ＝ 貸す",
+      "ja_en": "lend = to loan out",
+      "ms": "lend = memberi pinjam"
+     },
+     "why": {
+      "en": "lend goes the other way: Malay \"pinjam\" covers both, but English splits them.",
+      "ja": "lend だと貸し借りの向きが逆です。",
+      "ja_en": "With lend the direction of lending and borrowing is reversed.",
+      "ms": "lend arahnya terbalik. \"Pinjam\" merangkumi kedua-duanya, tetapi bahasa Inggeris membezakannya."
+     }
+    },
+    {
+     "text": "bring",
+     "meaning": {
+      "en": "bring = come here with it",
+      "ja": "bring ＝ 持ってくる",
+      "ja_en": "bring = to bring here",
+      "ms": "bring = bawa ke sini"
+     },
+     "why": {
+      "en": "bring is for something that stays there or that you pay for, not this.",
+      "ja": "bring は意味が合いません。返す約束で持っていくのではないからです。",
+      "ja_en": "bring doesn't fit in meaning, since it isn't taken with a promise to return.",
+      "ms": "bring tidak sesuai maknanya di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "lend = give for a while (lend me). borrow = take for a while (borrow from you). The thing comes back in both.",
+    "ja": "lend ＝ 貸す（lend me）。borrow ＝ 借りる（borrow from you）。どちらも後で返します。",
+    "ja_en": "lend = to loan out (lend me). borrow = to take on loan (borrow from you). Both are returned later.",
+    "ms": "lend = memberi pinjam (lend me). borrow = meminjam (borrow from you). Kedua-duanya dipulangkan kemudian."
+   }
+  },
+  {
+   "id": "giving-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "things",
+   "context": "Talking about an umbrella",
+   "sentence": "Aiman [borrowed me] his umbrella yesterday.",
+   "options": [
+    {
+     "text": "lent me",
+     "meaning": {
+      "en": "lent me = give for a short time",
+      "ja": "lent me ＝ 貸す",
+      "ja_en": "lent me = to loan out",
+      "ms": "lent me = memberi pinjam"
+     },
+     "why": {
+      "en": "The direction is right: who gives it and who gets it.",
+      "ja": "貸す側・借りる側の向きが合っています。",
+      "ja_en": "The direction of lender/borrower is right.",
+      "ms": "Arahnya betul: siapa memberi dan siapa menerima."
+     }
+    },
+    {
+     "text": "rented me",
+     "meaning": {
+      "en": "rented me = pay to use",
+      "ja": "rented me ＝ お金を払って借りる",
+      "ja_en": "rented me = to pay to use",
+      "ms": "rented me = menyewa"
+     },
+     "why": {
+      "en": "rented me is for something that stays there or that you pay for, not this.",
+      "ja": "rented me は意味が合いません。返す約束で持っていくのではないからです。",
+      "ja_en": "rented me doesn't fit in meaning, since it isn't taken with a promise to return.",
+      "ms": "rented me tidak sesuai maknanya di sini."
+     }
+    },
+    {
+     "text": "returned me",
+     "meaning": {
+      "en": "returned me = give back",
+      "ja": "returned me ＝ 返す",
+      "ja_en": "returned me = to give back",
+      "ms": "returned me = memulangkan"
+     },
+     "why": {
+      "en": "returned me is for something that stays there or that you pay for, not this.",
+      "ja": "returned me は意味が合いません。返す約束で持っていくのではないからです。",
+      "ja_en": "returned me doesn't fit in meaning, since it isn't taken with a promise to return.",
+      "ms": "returned me tidak sesuai maknanya di sini."
+     }
+    }
+   ],
+   "corrected": "Aiman lent me his umbrella yesterday.",
+   "rule": {
+    "en": "lend = give for a while (lend me). borrow = take for a while (borrow from you). The thing comes back in both.",
+    "ja": "lend ＝ 貸す（lend me）。borrow ＝ 借りる（borrow from you）。どちらも後で返します。",
+    "ja_en": "lend = to loan out (lend me). borrow = to take on loan (borrow from you). Both are returned later.",
+    "ms": "lend = memberi pinjam (lend me). borrow = meminjam (borrow from you). Kedua-duanya dipulangkan kemudian."
+   }
+  },
+  {
+   "id": "giving-04",
+   "type": "choose",
+   "band": 2,
+   "topic": "things",
+   "context": "Inviting a colleague to your home",
+   "prompt": "Come at seven, and please ___ your children.",
+   "options": [
+    {
+     "text": "bring",
+     "meaning": {
+      "en": "bring = come here with it",
+      "ja": "bring ＝ 持ってくる",
+      "ja_en": "bring = to bring here",
+      "ms": "bring = bawa ke sini"
+     },
+     "why": {
+      "en": "bring fits the direction, seen from the speaker.",
+      "ja": "話している人から見た向きに bring が合っています。",
+      "ja_en": "bring matches the direction seen from the speaker.",
+      "ms": "bring sesuai dengan arah, dilihat dari penutur."
+     }
+    },
+    {
+     "text": "take",
+     "meaning": {
+      "en": "take = go there with it",
+      "ja": "take ＝ 持っていく",
+      "ja_en": "take = to take there",
+      "ms": "take = bawa ke sana"
+     },
+     "why": {
+      "en": "take goes the wrong way for where the speaker is.",
+      "ja": "話している人の位置から見て、向きが逆です。",
+      "ja_en": "Seen from the speaker's position, the direction is reversed.",
+      "ms": "take arahnya salah dari kedudukan penutur."
+     }
+    },
+    {
+     "text": "carry",
+     "meaning": {
+      "en": "carry = hold it while moving",
+      "ja": "carry ＝ 運ぶ、持ち歩く",
+      "ja_en": "carry = to carry",
+      "ms": "carry = membawa, mengangkat"
+     },
+     "why": {
+      "en": "carry doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に carry を使いません。",
+      "ja_en": "English doesn't use carry in this phrase.",
+      "ms": "carry tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "bring = come here with it. take = go there with it. pick up = go and collect. drop off = leave it there.",
+    "ja": "bring ＝ ここへ持ってくる。take ＝ あちらへ持っていく。pick up ＝ 取りに・迎えに行く。drop off ＝ 届ける・降ろす。",
+    "ja_en": "bring = bring here. take = take there. pick up = go to fetch. drop off = deliver, let off.",
+    "ms": "bring = bawa ke sini. take = bawa ke sana. pick up = pergi ambil. drop off = hantar dan tinggalkan."
+   }
+  },
+  {
+   "id": "giving-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "things",
+   "context": "Leaving the office for a client visit",
+   "prompt": "I'm going to the client now. Should I ___ the samples with me?",
+   "options": [
+    {
+     "text": "take",
+     "meaning": {
+      "en": "take = go there with it",
+      "ja": "take ＝ 持っていく",
+      "ja_en": "take = to take there",
+      "ms": "take = bawa ke sana"
+     },
+     "why": {
+      "en": "take fits the direction, seen from the speaker.",
+      "ja": "話している人から見た向きに take が合っています。",
+      "ja_en": "take matches the direction seen from the speaker.",
+      "ms": "take sesuai dengan arah, dilihat dari penutur."
+     }
+    },
+    {
+     "text": "get off",
+     "meaning": {
+      "en": "get off = leave a bus or train",
+      "ja": "get off ＝ （バスや電車を）降りる",
+      "ja_en": "get off = to get off (a bus/train)",
+      "ms": "get off = turun dari bas atau tren"
+     },
+     "why": {
+      "en": "get off doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に get off を使いません。",
+      "ja_en": "English doesn't use get off in this phrase.",
+      "ms": "get off tidak digunakan dalam ungkapan ini."
+     }
+    },
+    {
+     "text": "drop off",
+     "meaning": {
+      "en": "drop off = leave someone or something there",
+      "ja": "drop off ＝ 降ろす、届ける",
+      "ja_en": "drop off = to let off, deliver",
+      "ms": "drop off = hantar dan tinggalkan"
+     },
+     "why": {
+      "en": "drop off doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に drop off を使いません。",
+      "ja_en": "English doesn't use drop off in this phrase.",
+      "ms": "drop off tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "bring = come here with it. take = go there with it. pick up = go and collect. drop off = leave it there.",
+    "ja": "bring ＝ ここへ持ってくる。take ＝ あちらへ持っていく。pick up ＝ 取りに・迎えに行く。drop off ＝ 届ける・降ろす。",
+    "ja_en": "bring = bring here. take = take there. pick up = go to fetch. drop off = deliver, let off.",
+    "ms": "bring = bawa ke sini. take = bawa ke sana. pick up = pergi ambil. drop off = hantar dan tinggalkan."
+   }
+  },
+  {
+   "id": "giving-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "things",
+   "context": "Planning a school run",
+   "prompt": "I'll ___ my son from school at five, then come back.",
+   "options": [
+    {
+     "text": "pick up",
+     "meaning": {
+      "en": "pick up = go and collect",
+      "ja": "pick up ＝ 取りに・迎えに行く",
+      "ja_en": "pick up = to go fetch",
+      "ms": "pick up = pergi mengambil"
+     },
+     "why": {
+      "en": "pick up fits the direction, seen from the speaker.",
+      "ja": "話している人から見た向きに pick up が合っています。",
+      "ja_en": "pick up matches the direction seen from the speaker.",
+      "ms": "pick up sesuai dengan arah, dilihat dari penutur."
+     }
+    },
+    {
+     "text": "pick off",
+     "meaning": {
+      "en": "pick off = remove small pieces one by one",
+      "ja": "pick off ＝ 一つずつ取り除く",
+      "ja_en": "pick off = to remove one by one",
+      "ms": "pick off = menanggalkan satu demi satu"
+     },
+     "why": {
+      "en": "pick off doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に pick off を使いません。",
+      "ja_en": "English doesn't use pick off in this phrase.",
+      "ms": "pick off tidak digunakan dalam ungkapan ini."
+     }
+    },
+    {
+     "text": "get off",
+     "meaning": {
+      "en": "get off = leave a bus or train",
+      "ja": "get off ＝ （バスや電車を）降りる",
+      "ja_en": "get off = to get off (a bus/train)",
+      "ms": "get off = turun dari bas atau tren"
+     },
+     "why": {
+      "en": "get off doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に get off を使いません。",
+      "ja_en": "English doesn't use get off in this phrase.",
+      "ms": "get off tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "bring = come here with it. take = go there with it. pick up = go and collect. drop off = leave it there.",
+    "ja": "bring ＝ ここへ持ってくる。take ＝ あちらへ持っていく。pick up ＝ 取りに・迎えに行く。drop off ＝ 届ける・降ろす。",
+    "ja_en": "bring = bring here. take = take there. pick up = go to fetch. drop off = deliver, let off.",
+    "ms": "bring = bawa ke sini. take = bawa ke sana. pick up = pergi ambil. drop off = hantar dan tinggalkan."
+   }
+  },
+  {
+   "id": "giving-07",
+   "type": "choose",
+   "band": 3,
+   "topic": "things",
+   "context": "Looking at a photo",
+   "prompt": "Can you ___ the picture again?",
+   "options": [
+    {
+     "text": "show me",
+     "meaning": {
+      "en": "show me = let me see (+ thing)",
+      "ja": "show me ＝ 私に見せる",
+      "ja_en": "show me = show to me",
+      "ms": "show me = tunjukkan kepada saya"
+     },
+     "why": {
+      "en": "The person and the thing are in an order that this verb allows.",
+      "ja": "この動詞で使える「人」と「物」の順番です。",
+      "ja_en": "It is an order of person and thing usable with this verb.",
+      "ms": "Susunan orang dan benda ini dibenarkan dengan kata kerja ini."
+     }
+    },
+    {
+     "text": "show to me",
+     "meaning": {
+      "en": "show to me = to is used only after the thing: show it to me",
+      "ja": "show to me ＝ 物の後に使う形（show it to me）",
+      "ja_en": "show to me = a form used after the thing (show it to me)",
+      "ms": "show to me = digunakan selepas benda: show it to me"
+     },
+     "why": {
+      "en": "With show, give and send, use show me the picture, or show the picture to me.",
+      "ja": "show, give, send は show me the picture か show the picture to me です。",
+      "ja_en": "With show, give, send: show me the picture or show the picture to me.",
+      "ms": "Dengan show, give dan send, guna show me the picture, atau show the picture to me."
+     }
+    },
+    {
+     "text": "show for me",
+     "meaning": {
+      "en": "show for me = for my sake, which isn't the meaning",
+      "ja": "show for me ＝ 「私のために見せる」で意味がちがう",
+      "ja_en": "show for me = \"show for my sake\", a different meaning",
+      "ms": "show for me = untuk pihak saya, makna yang lain"
+     },
+     "why": {
+      "en": "show for me doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に show for me を使いません。",
+      "ja_en": "English doesn't use show for me in this phrase.",
+      "ms": "show for me tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "give me the file, or give the file to me. With explain, suggest and say, only the second way: explain it to me.",
+    "ja": "give me the file か give the file to me。explain, suggest, say は後の形だけ：explain it to me。",
+    "ja_en": "give me the file or give the file to me. With explain, suggest, say, only the latter: explain it to me.",
+    "ms": "give me the file, atau give the file to me. Dengan explain, suggest dan say, hanya cara kedua: explain it to me."
+   }
+  },
+  {
+   "id": "giving-08",
+   "type": "fix",
+   "band": 3,
+   "topic": "things",
+   "context": "Asking about a new form",
+   "sentence": "I don't understand this form. Can you [explain me it]?",
+   "options": [
+    {
+     "text": "explain it to me",
+     "meaning": {
+      "en": "explain it to me = make it clear to me",
+      "ja": "explain it to me ＝ それを私に説明する",
+      "ja_en": "explain it to me = explain it to me",
+      "ms": "explain it to me = jelaskannya kepada saya"
+     },
+     "why": {
+      "en": "The person and the thing are in an order that this verb allows.",
+      "ja": "この動詞で使える「人」と「物」の順番です。",
+      "ja_en": "It is an order of person and thing usable with this verb.",
+      "ms": "Susunan orang dan benda ini dibenarkan dengan kata kerja ini."
+     }
+    },
+    {
+     "text": "explain to me it",
+     "meaning": {
+      "en": "explain to me it = a wrong order: it comes first",
+      "ja": "explain to me it ＝ まちがった語順（it が先）",
+      "ja_en": "explain to me it = wrong order (it comes first)",
+      "ms": "explain to me it = susunan salah: it dahulu"
+     },
+     "why": {
+      "en": "The thing comes first, then to + the person: explain it to me.",
+      "ja": "物が先、その後に to＋人です：explain it to me。",
+      "ja_en": "The thing first, then to + person: explain it to me.",
+      "ms": "Benda dahulu, kemudian to + orang: explain it to me."
+     }
+    },
+    {
+     "text": "explain for me it",
+     "meaning": {
+      "en": "explain for me it = a wrong order: it comes first",
+      "ja": "explain for me it ＝ まちがった語順（it が先）",
+      "ja_en": "explain for me it = wrong order (it comes first)",
+      "ms": "explain for me it = susunan salah: it dahulu"
+     },
+     "why": {
+      "en": "The thing comes first, then to + the person: explain it to me.",
+      "ja": "物が先、その後に to＋人です：explain it to me。",
+      "ja_en": "The thing first, then to + person: explain it to me.",
+      "ms": "Benda dahulu, kemudian to + orang: explain it to me."
+     }
+    }
+   ],
+   "corrected": "I don't understand this form. Can you explain it to me?",
+   "rule": {
+    "en": "give me the file, or give the file to me. With explain, suggest and say, only the second way: explain it to me.",
+    "ja": "give me the file か give the file to me。explain, suggest, say は後の形だけ：explain it to me。",
+    "ja_en": "give me the file or give the file to me. With explain, suggest, say, only the latter: explain it to me.",
+    "ms": "give me the file, atau give the file to me. Dengan explain, suggest dan say, hanya cara kedua: explain it to me."
+   }
+  },
+  {
+   "id": "giving-09",
+   "type": "build",
+   "band": 2,
+   "topic": "things",
+   "context": "At the front desk",
+   "target": "Could you lend me a pen for a minute?",
+   "distractors": [
+    "borrow",
+    "to"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "lend = give for a while (lend me). borrow = take for a while (borrow from you). The thing comes back in both.",
+    "ja": "lend ＝ 貸す（lend me）。borrow ＝ 借りる（borrow from you）。どちらも後で返します。",
+    "ja_en": "lend = to loan out (lend me). borrow = to take on loan (borrow from you). Both are returned later.",
+    "ms": "lend = memberi pinjam (lend me). borrow = meminjam (borrow from you). Kedua-duanya dipulangkan kemudian."
+   }
+  },
+  {
+   "id": "giving-10",
+   "type": "build",
+   "band": 4,
+   "topic": "things",
+   "context": "Planning a site visit",
+   "target": "The driver will drop you off at the main gate.",
+   "distractors": [
+    "bring",
+    "take"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "bring = come here with it. take = go there with it. pick up = go and collect. drop off = leave it there.",
+    "ja": "bring ＝ ここへ持ってくる。take ＝ あちらへ持っていく。pick up ＝ 取りに・迎えに行く。drop off ＝ 届ける・降ろす。",
+    "ja_en": "bring = bring here. take = take there. pick up = go to fetch. drop off = deliver, let off.",
+    "ms": "bring = bawa ke sini. take = bawa ke sana. pick up = pergi ambil. drop off = hantar dan tinggalkan."
+   }
+  },
+  {
+   "id": "giving-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "favours",
+   "context": "Moving to a new desk",
+   "prompt": "Can you help me ___ to the lift?",
+   "options": [
+    {
+     "text": "carry this",
+     "meaning": {
+      "en": "carry this = move this",
+      "ja": "carry this ＝ これを運ぶ",
+      "ja_en": "carry this = carry this",
+      "ms": "carry this = mengangkat ini"
+     },
+     "why": {
+      "en": "help + person + plain verb, or with + noun.",
+      "ja": "help＋人＋動詞の原形、または with＋名詞です。",
+      "ja_en": "help + person + base verb, or with + noun.",
+      "ms": "help + orang + kata dasar, atau with + kata nama."
+     }
+    },
+    {
+     "text": "carrying this",
+     "meaning": {
+      "en": "carrying this = the -ing form",
+      "ja": "carrying this ＝ -ing の形",
+      "ja_en": "carrying this = the -ing form",
+      "ms": "carrying this = bentuk -ing"
+     },
+     "why": {
+      "en": "An -ing form doesn't follow this pattern.",
+      "ja": "この形の後に -ing は使いません。",
+      "ja_en": "-ing isn't used after this pattern.",
+      "ms": "Bentuk -ing tidak digunakan selepas pola ini."
+     }
+    },
+    {
+     "text": "for carry this",
+     "meaning": {
+      "en": "for carry this = for + a plain verb, not English",
+      "ja": "for carry this ＝ for＋原形（英語にない形）",
+      "ja_en": "for carry this = for + base form (not in English)",
+      "ms": "for carry this = for + kata dasar, tiada dalam bahasa Inggeris"
+     },
+     "why": {
+      "en": "for carry this doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に for carry this を使いません。",
+      "ja_en": "English doesn't use for carry this in this phrase.",
+      "ms": "for carry this tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ja": "help＋人＋動詞、または help＋人＋with＋名詞：help me carry it, help me with the boxes。",
+    "ja_en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ms": "help + orang + kata kerja, atau help + orang + with + kata nama: help me carry it, help me with the boxes."
+   }
+  },
+  {
+   "id": "giving-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "favours",
+   "context": "Asking a teammate",
+   "prompt": "Could you help ___ this afternoon?",
+   "options": [
+    {
+     "text": "me with my report",
+     "meaning": {
+      "en": "me with my report = help + person + with + task",
+      "ja": "me with my report ＝ 人＋with＋仕事",
+      "ja_en": "me with my report = person + with + task",
+      "ms": "me with my report = orang + with + kerja"
+     },
+     "why": {
+      "en": "help + person + plain verb, or with + noun.",
+      "ja": "help＋人＋動詞の原形、または with＋名詞です。",
+      "ja_en": "help + person + base verb, or with + noun.",
+      "ms": "help + orang + kata dasar, atau with + kata nama."
+     }
+    },
+    {
+     "text": "my report",
+     "meaning": {
+      "en": "my report = the task only",
+      "ja": "my report ＝ 仕事だけ",
+      "ja_en": "my report = only the task",
+      "ms": "my report = kerja sahaja"
+     },
+     "why": {
+      "en": "help takes a person, not a task: help me with my work, not help my work.",
+      "ja": "help の後は仕事ではなく人です：help me with my work。",
+      "ja_en": "After help comes a person, not the task: help me with my work.",
+      "ms": "help diikuti orang, bukan kerja: help me with my work, bukan help my work."
+     }
+    },
+    {
+     "text": "to my report",
+     "meaning": {
+      "en": "to my report = to + the task",
+      "ja": "to my report ＝ to＋仕事",
+      "ja_en": "to my report = to + the task",
+      "ms": "to my report = to + kerja"
+     },
+     "why": {
+      "en": "help takes a person, not a task: help me with my work, not help my work.",
+      "ja": "help の後は仕事ではなく人です：help me with my work。",
+      "ja_en": "After help comes a person, not the task: help me with my work.",
+      "ms": "help diikuti orang, bukan kerja: help me with my work, bukan help my work."
+     }
+    }
+   ],
+   "rule": {
+    "en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ja": "help＋人＋動詞、または help＋人＋with＋名詞：help me carry it, help me with the boxes。",
+    "ja_en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ms": "help + orang + kata kerja, atau help + orang + with + kata nama: help me carry it, help me with the boxes."
+   }
+  },
+  {
+   "id": "giving-13",
+   "type": "choose",
+   "band": 2,
+   "topic": "favours",
+   "context": "Asking a friend",
+   "prompt": "Could you ___? I need a lift to the station.",
+   "options": [
+    {
+     "text": "do me a favour",
+     "meaning": {
+      "en": "do me a favour = do something kind for me",
+      "ja": "do me a favour ＝ お願いを聞く",
+      "ja_en": "do me a favour = do a favour for me",
+      "ms": "do me a favour = tolong saya"
+     },
+     "why": {
+      "en": "This is the usual phrase for a favour.",
+      "ja": "頼みごとや手伝いの決まった言い方です。",
+      "ja_en": "It is a set phrase for requests and help.",
+      "ms": "Ini ungkapan biasa untuk bantuan."
+     }
+    },
+    {
+     "text": "make me a favour",
+     "meaning": {
+      "en": "make me a favour = the wrong verb for favour",
+      "ja": "make me a favour ＝ 動詞がちがう",
+      "ja_en": "make me a favour = the verb is wrong",
+      "ms": "make me a favour = kata kerja yang salah"
+     },
+     "why": {
+      "en": "make me a favour doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に make me a favour を使いません。",
+      "ja_en": "English doesn't use make me a favour in this phrase.",
+      "ms": "make me a favour tidak digunakan dalam ungkapan ini."
+     }
+    },
+    {
+     "text": "give me a favour",
+     "meaning": {
+      "en": "give me a favour = the wrong verb for favour",
+      "ja": "give me a favour ＝ 動詞がちがう",
+      "ja_en": "give me a favour = the verb is wrong",
+      "ms": "give me a favour = kata kerja yang salah"
+     },
+     "why": {
+      "en": "give me a favour doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に give me a favour を使いません。",
+      "ja_en": "English doesn't use give me a favour in this phrase.",
+      "ms": "give me a favour tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "do me a favour, give me a hand, do the shopping for her. for shows who it helps.",
+    "ja": "do me a favour, give me a hand, do the shopping for her。for は「〜のために」です。",
+    "ja_en": "do me a favour, give me a hand, do the shopping for her. for is \"for the sake of ~\".",
+    "ms": "do me a favour, give me a hand, do the shopping for her. for menunjukkan siapa yang dibantu."
+   }
+  },
+  {
+   "id": "giving-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "favours",
+   "context": "Setting up a room",
+   "prompt": "Can you give me ___ with these tables?",
+   "options": [
+    {
+     "text": "a hand",
+     "meaning": {
+      "en": "a hand = help with something",
+      "ja": "a hand ＝ 手伝い",
+      "ja_en": "a hand = help",
+      "ms": "a hand = bantuan"
+     },
+     "why": {
+      "en": "This is the usual phrase for a favour.",
+      "ja": "頼みごとや手伝いの決まった言い方です。",
+      "ja_en": "It is a set phrase for requests and help.",
+      "ms": "Ini ungkapan biasa untuk bantuan."
+     }
+    },
+    {
+     "text": "a help",
+     "meaning": {
+      "en": "a help = help has no a",
+      "ja": "a help ＝ help に a はつかない",
+      "ja_en": "a help = help doesn't take a",
+      "ms": "a help = help tidak mengambil a"
+     },
+     "why": {
+      "en": "a help doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に a help を使いません。",
+      "ja_en": "English doesn't use a help in this phrase.",
+      "ms": "a help tidak digunakan dalam ungkapan ini."
+     }
+    },
+    {
+     "text": "an arm",
+     "meaning": {
+      "en": "an arm = part of the body",
+      "ja": "an arm ＝ 腕",
+      "ja_en": "an arm = arm",
+      "ms": "an arm = lengan"
+     },
+     "why": {
+      "en": "an arm doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に an arm を使いません。",
+      "ja_en": "English doesn't use an arm in this phrase.",
+      "ms": "an arm tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "do me a favour, give me a hand, do the shopping for her. for shows who it helps.",
+    "ja": "do me a favour, give me a hand, do the shopping for her。for は「〜のために」です。",
+    "ja_en": "do me a favour, give me a hand, do the shopping for her. for is \"for the sake of ~\".",
+    "ms": "do me a favour, give me a hand, do the shopping for her. for menunjukkan siapa yang dibantu."
+   }
+  },
+  {
+   "id": "giving-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "favours",
+   "context": "Talking about a neighbour",
+   "prompt": "She isn't well, so I did the shopping ___ her.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = to help this person",
+      "ja": "for ＝ 〜のために",
+      "ja_en": "for = for the sake of ~",
+      "ms": "for = untuk, bagi pihak"
+     },
+     "why": {
+      "en": "This is the usual phrase for a favour.",
+      "ja": "頼みごとや手伝いの決まった言い方です。",
+      "ja_en": "It is a set phrase for requests and help.",
+      "ms": "Ini ungkapan biasa untuk bantuan."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = in the direction of",
+      "ja": "to ＝ 〜へ",
+      "ja_en": "to = toward ~",
+      "ms": "to = kepada"
+     },
+     "why": {
+      "en": "to doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に to を使いません。",
+      "ja_en": "English doesn't use to in this phrase.",
+      "ms": "to tidak digunakan dalam ungkapan ini."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person who did it",
+      "ja": "by ＝ 〜によって",
+      "ja_en": "by = by ~",
+      "ms": "by = oleh"
+     },
+     "why": {
+      "en": "by doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に by を使いません。",
+      "ja_en": "English doesn't use by in this phrase.",
+      "ms": "by tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "do me a favour, give me a hand, do the shopping for her. for shows who it helps.",
+    "ja": "do me a favour, give me a hand, do the shopping for her。for は「〜のために」です。",
+    "ja_en": "do me a favour, give me a hand, do the shopping for her. for is \"for the sake of ~\".",
+    "ms": "do me a favour, give me a hand, do the shopping for her. for menunjukkan siapa yang dibantu."
+   }
+  },
+  {
+   "id": "giving-16",
+   "type": "fix",
+   "band": 2,
+   "topic": "favours",
+   "context": "Thanking a colleague",
+   "sentence": "Thank you for helping [my work] yesterday.",
+   "options": [
+    {
+     "text": "me with my work",
+     "meaning": {
+      "en": "me with my work = help + person + with + task",
+      "ja": "me with my work ＝ 人＋with＋仕事",
+      "ja_en": "me with my work = person + with + task",
+      "ms": "me with my work = orang + with + kerja"
+     },
+     "why": {
+      "en": "help + person + plain verb, or with + noun.",
+      "ja": "help＋人＋動詞の原形、または with＋名詞です。",
+      "ja_en": "help + person + base verb, or with + noun.",
+      "ms": "help + orang + kata dasar, atau with + kata nama."
+     }
+    },
+    {
+     "text": "to my work",
+     "meaning": {
+      "en": "to my work = to + the task",
+      "ja": "to my work ＝ to＋仕事",
+      "ja_en": "to my work = to + the task",
+      "ms": "to my work = to + kerja"
+     },
+     "why": {
+      "en": "help takes a person, not a task: help me with my work, not help my work.",
+      "ja": "help の後は仕事ではなく人です：help me with my work。",
+      "ja_en": "After help comes a person, not the task: help me with my work.",
+      "ms": "help diikuti orang, bukan kerja: help me with my work, bukan help my work."
+     }
+    },
+    {
+     "text": "me my work",
+     "meaning": {
+      "en": "me my work = with is missing before the task",
+      "ja": "me my work ＝ with がない形",
+      "ja_en": "me my work = the form without with",
+      "ms": "me my work = tiada with sebelum kerja"
+     },
+     "why": {
+      "en": "help takes a person, not a task: help me with my work, not help my work.",
+      "ja": "help の後は仕事ではなく人です：help me with my work。",
+      "ja_en": "After help comes a person, not the task: help me with my work.",
+      "ms": "help diikuti orang, bukan kerja: help me with my work, bukan help my work."
+     }
+    }
+   ],
+   "corrected": "Thank you for helping me with my work yesterday.",
+   "rule": {
+    "en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ja": "help＋人＋動詞、または help＋人＋with＋名詞：help me carry it, help me with the boxes。",
+    "ja_en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ms": "help + orang + kata kerja, atau help + orang + with + kata nama: help me carry it, help me with the boxes."
+   }
+  },
+  {
+   "id": "giving-17",
+   "type": "fix",
+   "band": 4,
+   "topic": "favours",
+   "context": "An email to a partner",
+   "sentence": "We would be grateful if you could [make] us a favour.",
+   "options": [
+    {
+     "text": "do",
+     "meaning": {
+      "en": "do = do something kind for me",
+      "ja": "do ＝ お願いを聞く",
+      "ja_en": "do = do a favour for me",
+      "ms": "do = tolong saya"
+     },
+     "why": {
+      "en": "This is the usual phrase for a favour.",
+      "ja": "頼みごとや手伝いの決まった言い方です。",
+      "ja_en": "It is a set phrase for requests and help.",
+      "ms": "Ini ungkapan biasa untuk bantuan."
+     }
+    },
+    {
+     "text": "give",
+     "meaning": {
+      "en": "give = the wrong verb for favour",
+      "ja": "give ＝ 動詞がちがう",
+      "ja_en": "give = the verb is wrong",
+      "ms": "give = kata kerja yang salah"
+     },
+     "why": {
+      "en": "give doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に give を使いません。",
+      "ja_en": "English doesn't use give in this phrase.",
+      "ms": "give tidak digunakan dalam ungkapan ini."
+     }
+    },
+    {
+     "text": "have",
+     "meaning": {
+      "en": "have = arrange for someone to do it",
+      "ja": "have ＝ してもらう",
+      "ja_en": "have = have someone do",
+      "ms": "have = mengatur supaya"
+     },
+     "why": {
+      "en": "have doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に have を使いません。",
+      "ja_en": "English doesn't use have in this phrase.",
+      "ms": "have tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "corrected": "We would be grateful if you could do us a favour.",
+   "rule": {
+    "en": "do me a favour, give me a hand, do the shopping for her. for shows who it helps.",
+    "ja": "do me a favour, give me a hand, do the shopping for her。for は「〜のために」です。",
+    "ja_en": "do me a favour, give me a hand, do the shopping for her. for is \"for the sake of ~\".",
+    "ms": "do me a favour, give me a hand, do the shopping for her. for menunjukkan siapa yang dibantu."
+   }
+  },
+  {
+   "id": "giving-18",
+   "type": "build",
+   "band": 2,
+   "topic": "favours",
+   "context": "After a team lunch",
+   "target": "Thank you for helping me with the bill.",
+   "distractors": [
+    "my",
+    "to"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ja": "help＋人＋動詞、または help＋人＋with＋名詞：help me carry it, help me with the boxes。",
+    "ja_en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ms": "help + orang + kata kerja, atau help + orang + with + kata nama: help me carry it, help me with the boxes."
+   }
+  },
+  {
+   "id": "giving-19",
+   "type": "build",
+   "band": 3,
+   "topic": "favours",
+   "context": "Talking about a kind colleague",
+   "target": "Farah booked the tickets for all of us.",
+   "distractors": [
+    "to",
+    "by"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "do me a favour, give me a hand, do the shopping for her. for shows who it helps.",
+    "ja": "do me a favour, give me a hand, do the shopping for her。for は「〜のために」です。",
+    "ja_en": "do me a favour, give me a hand, do the shopping for her. for is \"for the sake of ~\".",
+    "ms": "do me a favour, give me a hand, do the shopping for her. for menunjukkan siapa yang dibantu."
+   }
+  },
+  {
+   "id": "giving-20",
+   "type": "build",
+   "band": 4,
+   "topic": "favours",
+   "context": "A thank-you message",
+   "target": "Your advice helped us avoid a costly mistake.",
+   "distractors": [
+    "avoiding",
+    "for"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ja": "help＋人＋動詞、または help＋人＋with＋名詞：help me carry it, help me with the boxes。",
+    "ja_en": "help + person + verb, or help + person + with + noun: help me carry it, help me with the boxes.",
+    "ms": "help + orang + kata kerja, atau help + orang + with + kata nama: help me carry it, help me with the boxes."
+   }
+  },
+  {
+   "id": "giving-21",
+   "type": "choose",
+   "band": 2,
+   "topic": "letting",
+   "context": "Talking about a kind manager",
+   "prompt": "I asked nicely, and my manager ___ me leave early on Friday.",
+   "options": [
+    {
+     "text": "let",
+     "meaning": {
+      "en": "let = allow",
+      "ja": "let ＝ 許す、〜させてあげる",
+      "ja_en": "let = allow, let do",
+      "ms": "let = membenarkan"
+     },
+     "why": {
+      "en": "let gives the right meaning and the right verb form after the person.",
+      "ja": "意味も、人の後の動詞の形も合っています。",
+      "ja_en": "Both the meaning and the verb form after the person are right.",
+      "ms": "Makna dan bentuk kata kerja selepas orang itu betul."
+     }
+    },
+    {
+     "text": "allowed",
+     "meaning": {
+      "en": "allowed = let, but it needs to + verb",
+      "ja": "allowed ＝ 許した（to＋動詞が必要）",
+      "ja_en": "allowed = permitted (needs to + verb)",
+      "ms": "allowed = membenarkan, perlu to + kata kerja"
+     },
+     "why": {
+      "en": "This verb needs to before the next verb.",
+      "ja": "この動詞は、次の動詞の前に to が必要です。",
+      "ja_en": "This verb needs to before the next verb.",
+      "ms": "Kata kerja ini memerlukan to sebelum kata kerja berikutnya."
+     }
+    },
+    {
+     "text": "made",
+     "meaning": {
+      "en": "made = gave no choice",
+      "ja": "made ＝ 無理にさせた",
+      "ja_en": "made = forced to do",
+      "ms": "made = memaksa"
+     },
+     "why": {
+      "en": "made says there was no choice. Here someone was kind or gave permission.",
+      "ja": "made は無理にさせる意味です。ここは許可や親切です。",
+      "ja_en": "made means forcing. Here it's permission or kindness.",
+      "ms": "made bermaksud memaksa. Di sini ia kebenaran atau kebaikan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "let = allow. make = give no choice. have = arrange. All three + person + plain verb. get + person + to + verb.",
+    "ja": "let ＝ 許す。make ＝ 無理にさせる。have ＝ してもらう。三つとも＋人＋動詞の原形。get だけ＋人＋to＋動詞。",
+    "ja_en": "let = permit. make = force. have = have done. All three + person + base verb. Only get + person + to + verb.",
+    "ms": "let = benarkan. make = paksa. have = atur supaya. Ketiga-tiganya + orang + kata dasar. get + orang + to + kata kerja."
+   }
+  },
+  {
+   "id": "giving-22",
+   "type": "choose",
+   "band": 2,
+   "topic": "letting",
+   "context": "A child's story",
+   "prompt": "It was raining, so Mum ___ us wear raincoats. We didn't want to.",
+   "options": [
+    {
+     "text": "made",
+     "meaning": {
+      "en": "made = gave no choice",
+      "ja": "made ＝ 無理にさせた",
+      "ja_en": "made = forced to do",
+      "ms": "made = memaksa"
+     },
+     "why": {
+      "en": "made gives the right meaning and the right verb form after the person.",
+      "ja": "意味も、人の後の動詞の形も合っています。",
+      "ja_en": "Both the meaning and the verb form after the person are right.",
+      "ms": "Makna dan bentuk kata kerja selepas orang itu betul."
+     }
+    },
+    {
+     "text": "let",
+     "meaning": {
+      "en": "let = allow",
+      "ja": "let ＝ 許す、〜させてあげる",
+      "ja_en": "let = allow, let do",
+      "ms": "let = membenarkan"
+     },
+     "why": {
+      "en": "let says it was allowed. Here there was no choice.",
+      "ja": "let は許可の意味です。ここは選べませんでした。",
+      "ja_en": "let means permission. Here there was no choice.",
+      "ms": "let bermaksud dibenarkan. Di sini tiada pilihan."
+     }
+    },
+    {
+     "text": "allowed",
+     "meaning": {
+      "en": "allowed = let, but it needs to + verb",
+      "ja": "allowed ＝ 許した（to＋動詞が必要）",
+      "ja_en": "allowed = permitted (needs to + verb)",
+      "ms": "allowed = membenarkan, perlu to + kata kerja"
+     },
+     "why": {
+      "en": "This verb needs to before the next verb.",
+      "ja": "この動詞は、次の動詞の前に to が必要です。",
+      "ja_en": "This verb needs to before the next verb.",
+      "ms": "Kata kerja ini memerlukan to sebelum kata kerja berikutnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "let = allow. make = give no choice. have = arrange. All three + person + plain verb. get + person + to + verb.",
+    "ja": "let ＝ 許す。make ＝ 無理にさせる。have ＝ してもらう。三つとも＋人＋動詞の原形。get だけ＋人＋to＋動詞。",
+    "ja_en": "let = permit. make = force. have = have done. All three + person + base verb. Only get + person + to + verb.",
+    "ms": "let = benarkan. make = paksa. have = atur supaya. Ketiga-tiganya + orang + kata dasar. get + orang + to + kata kerja."
+   }
+  },
+  {
+   "id": "giving-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "letting",
+   "context": "Calling back a customer",
+   "prompt": "I'll ___ our technician call you this afternoon.",
+   "options": [
+    {
+     "text": "have",
+     "meaning": {
+      "en": "have = arrange for someone to do it",
+      "ja": "have ＝ してもらう",
+      "ja_en": "have = have someone do",
+      "ms": "have = mengatur supaya"
+     },
+     "why": {
+      "en": "have gives the right meaning and the right verb form after the person.",
+      "ja": "意味も、人の後の動詞の形も合っています。",
+      "ja_en": "Both the meaning and the verb form after the person are right.",
+      "ms": "Makna dan bentuk kata kerja selepas orang itu betul."
+     }
+    },
+    {
+     "text": "get",
+     "meaning": {
+      "en": "get = persuade, but it needs to + verb",
+      "ja": "get ＝ してもらう（to＋動詞が必要）",
+      "ja_en": "get = have done (needs to + verb)",
+      "ms": "get = memujuk, perlu to + kata kerja"
+     },
+     "why": {
+      "en": "This verb needs to before the next verb.",
+      "ja": "この動詞は、次の動詞の前に to が必要です。",
+      "ja_en": "This verb needs to before the next verb.",
+      "ms": "Kata kerja ini memerlukan to sebelum kata kerja berikutnya."
+     }
+    },
+    {
+     "text": "allow",
+     "meaning": {
+      "en": "allow = let, but it needs to + verb",
+      "ja": "allow ＝ 許す（to＋動詞が必要）",
+      "ja_en": "allow = permit (needs to + verb)",
+      "ms": "allow = membenarkan, perlu to + kata kerja"
+     },
+     "why": {
+      "en": "This verb needs to before the next verb.",
+      "ja": "この動詞は、次の動詞の前に to が必要です。",
+      "ja_en": "This verb needs to before the next verb.",
+      "ms": "Kata kerja ini memerlukan to sebelum kata kerja berikutnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "let = allow. make = give no choice. have = arrange. All three + person + plain verb. get + person + to + verb.",
+    "ja": "let ＝ 許す。make ＝ 無理にさせる。have ＝ してもらう。三つとも＋人＋動詞の原形。get だけ＋人＋to＋動詞。",
+    "ja_en": "let = permit. make = force. have = have done. All three + person + base verb. Only get + person + to + verb.",
+    "ms": "let = benarkan. make = paksa. have = atur supaya. Ketiga-tiganya + orang + kata dasar. get + orang + to + kata kerja."
+   }
+  },
+  {
+   "id": "giving-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "letting",
+   "context": "Visitor rules",
+   "prompt": "We don't allow visitors ___ here.",
+   "options": [
+    {
+     "text": "to park",
+     "meaning": {
+      "en": "to park = to + the plain verb",
+      "ja": "to park ＝ to＋原形",
+      "ja_en": "to park = to + base form",
+      "ms": "to park = to + kata dasar"
+     },
+     "why": {
+      "en": "This verb takes person + to + verb.",
+      "ja": "この動詞は＋人＋to＋動詞です。",
+      "ja_en": "This verb takes + person + to + verb.",
+      "ms": "Kata kerja ini mengambil orang + to + kata kerja."
+     }
+    },
+    {
+     "text": "park",
+     "meaning": {
+      "en": "park = the plain verb",
+      "ja": "park ＝ 原形",
+      "ja_en": "park = base form",
+      "ms": "park = kata dasar"
+     },
+     "why": {
+      "en": "This verb needs to before the next verb.",
+      "ja": "この動詞は、次の動詞の前に to が必要です。",
+      "ja_en": "This verb needs to before the next verb.",
+      "ms": "Kata kerja ini memerlukan to sebelum kata kerja berikutnya."
+     }
+    },
+    {
+     "text": "parking",
+     "meaning": {
+      "en": "parking = the -ing form",
+      "ja": "parking ＝ -ing の形",
+      "ja_en": "parking = the -ing form",
+      "ms": "parking = bentuk -ing"
+     },
+     "why": {
+      "en": "An -ing form doesn't follow this pattern.",
+      "ja": "この形の後に -ing は使いません。",
+      "ja_en": "-ing isn't used after this pattern.",
+      "ms": "Bentuk -ing tidak digunakan selepas pola ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "allow, ask, tell, want and get + person + to + verb: She allowed me to leave early.",
+    "ja": "allow, ask, tell, want, get＋人＋to＋動詞：She allowed me to leave early。",
+    "ja_en": "allow, ask, tell, want, get + person + to + verb: She allowed me to leave early.",
+    "ms": "allow, ask, tell, want dan get + orang + to + kata kerja: She allowed me to leave early."
+   }
+  },
+  {
+   "id": "giving-25",
+   "type": "fix",
+   "band": 2,
+   "topic": "letting",
+   "context": "Asking for permission",
+   "sentence": "Please let me [to check] the date.",
+   "options": [
+    {
+     "text": "check",
+     "meaning": {
+      "en": "check = the plain verb",
+      "ja": "check ＝ 原形",
+      "ja_en": "check = base form",
+      "ms": "check = kata dasar"
+     },
+     "why": {
+      "en": "check gives the right meaning and the right verb form after the person.",
+      "ja": "意味も、人の後の動詞の形も合っています。",
+      "ja_en": "Both the meaning and the verb form after the person are right.",
+      "ms": "Makna dan bentuk kata kerja selepas orang itu betul."
+     }
+    },
+    {
+     "text": "checking",
+     "meaning": {
+      "en": "checking = the -ing form",
+      "ja": "checking ＝ -ing の形",
+      "ja_en": "checking = the -ing form",
+      "ms": "checking = bentuk -ing"
+     },
+     "why": {
+      "en": "An -ing form doesn't follow this pattern.",
+      "ja": "この形の後に -ing は使いません。",
+      "ja_en": "-ing isn't used after this pattern.",
+      "ms": "Bentuk -ing tidak digunakan selepas pola ini."
+     }
+    },
+    {
+     "text": "to checking",
+     "meaning": {
+      "en": "to checking = the -ing form",
+      "ja": "to checking ＝ -ing の形",
+      "ja_en": "to checking = the -ing form",
+      "ms": "to checking = bentuk -ing"
+     },
+     "why": {
+      "en": "An -ing form doesn't follow this pattern.",
+      "ja": "この形の後に -ing は使いません。",
+      "ja_en": "-ing isn't used after this pattern.",
+      "ms": "Bentuk -ing tidak digunakan selepas pola ini."
+     }
+    }
+   ],
+   "corrected": "Please let me check the date.",
+   "rule": {
+    "en": "let = allow. make = give no choice. have = arrange. All three + person + plain verb. get + person + to + verb.",
+    "ja": "let ＝ 許す。make ＝ 無理にさせる。have ＝ してもらう。三つとも＋人＋動詞の原形。get だけ＋人＋to＋動詞。",
+    "ja_en": "let = permit. make = force. have = have done. All three + person + base verb. Only get + person + to + verb.",
+    "ms": "let = benarkan. make = paksa. have = atur supaya. Ketiga-tiganya + orang + kata dasar. get + orang + to + kata kerja."
+   }
+  },
+  {
+   "id": "giving-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "letting",
+   "context": "Talking about a long queue",
+   "sentence": "They made us [to wait] outside for an hour.",
+   "options": [
+    {
+     "text": "wait",
+     "meaning": {
+      "en": "wait = the plain verb",
+      "ja": "wait ＝ 原形",
+      "ja_en": "wait = base form",
+      "ms": "wait = kata dasar"
+     },
+     "why": {
+      "en": "wait gives the right meaning and the right verb form after the person.",
+      "ja": "意味も、人の後の動詞の形も合っています。",
+      "ja_en": "Both the meaning and the verb form after the person are right.",
+      "ms": "Makna dan bentuk kata kerja selepas orang itu betul."
+     }
+    },
+    {
+     "text": "waiting",
+     "meaning": {
+      "en": "waiting = the -ing form",
+      "ja": "waiting ＝ -ing の形",
+      "ja_en": "waiting = the -ing form",
+      "ms": "waiting = bentuk -ing"
+     },
+     "why": {
+      "en": "An -ing form doesn't follow this pattern.",
+      "ja": "この形の後に -ing は使いません。",
+      "ja_en": "-ing isn't used after this pattern.",
+      "ms": "Bentuk -ing tidak digunakan selepas pola ini."
+     }
+    },
+    {
+     "text": "waited",
+     "meaning": {
+      "en": "waited = the past",
+      "ja": "waited ＝ 過去形",
+      "ja_en": "waited = past tense",
+      "ms": "waited = bentuk lampau"
+     },
+     "why": {
+      "en": "After make and the person, use the plain verb, even about the past.",
+      "ja": "make＋人の後は、過去の話でも原形です。",
+      "ja_en": "After make + person, the base form even about the past.",
+      "ms": "Selepas make dan orang, guna kata dasar walaupun tentang masa lampau."
+     }
+    }
+   ],
+   "corrected": "They made us wait outside for an hour.",
+   "rule": {
+    "en": "let = allow. make = give no choice. have = arrange. All three + person + plain verb. get + person + to + verb.",
+    "ja": "let ＝ 許す。make ＝ 無理にさせる。have ＝ してもらう。三つとも＋人＋動詞の原形。get だけ＋人＋to＋動詞。",
+    "ja_en": "let = permit. make = force. have = have done. All three + person + base verb. Only get + person + to + verb.",
+    "ms": "let = benarkan. make = paksa. have = atur supaya. Ketiga-tiganya + orang + kata dasar. get + orang + to + kata kerja."
+   }
+  },
+  {
+   "id": "giving-27",
+   "type": "choose",
+   "band": 4,
+   "topic": "letting",
+   "context": "Convincing a supplier",
+   "prompt": "We finally ___ them to reduce the price.",
+   "options": [
+    {
+     "text": "got",
+     "meaning": {
+      "en": "got = persuaded, with to + verb",
+      "ja": "got ＝ （説得して）してもらった",
+      "ja_en": "got = (persuaded and) had done",
+      "ms": "got = berjaya memujuk"
+     },
+     "why": {
+      "en": "This verb takes person + to + verb.",
+      "ja": "この動詞は＋人＋to＋動詞です。",
+      "ja_en": "This verb takes + person + to + verb.",
+      "ms": "Kata kerja ini mengambil orang + to + kata kerja."
+     }
+    },
+    {
+     "text": "made",
+     "meaning": {
+      "en": "made = gave no choice",
+      "ja": "made ＝ 無理にさせた",
+      "ja_en": "made = forced to do",
+      "ms": "made = memaksa"
+     },
+     "why": {
+      "en": "made takes the plain verb with no to, but here to follows.",
+      "ja": "made の後は to のない原形ですが、ここには to があります。",
+      "ja_en": "After made is the base form without to, but here there is to.",
+      "ms": "made mengambil kata dasar tanpa to, tetapi di sini ada to."
+     }
+    },
+    {
+     "text": "had",
+     "meaning": {
+      "en": "had = arrange for someone to do it",
+      "ja": "had ＝ してもらう",
+      "ja_en": "had = have someone do",
+      "ms": "had = mengatur supaya"
+     },
+     "why": {
+      "en": "had takes the plain verb with no to, but here to follows.",
+      "ja": "had の後は to のない原形ですが、ここには to があります。",
+      "ja_en": "After had is the base form without to, but here there is to.",
+      "ms": "had mengambil kata dasar tanpa to, tetapi di sini ada to."
+     }
+    }
+   ],
+   "rule": {
+    "en": "allow, ask, tell, want and get + person + to + verb: She allowed me to leave early.",
+    "ja": "allow, ask, tell, want, get＋人＋to＋動詞：She allowed me to leave early。",
+    "ja_en": "allow, ask, tell, want, get + person + to + verb: She allowed me to leave early.",
+    "ms": "allow, ask, tell, want dan get + orang + to + kata kerja: She allowed me to leave early."
+   }
+  },
+  {
+   "id": "giving-28",
+   "type": "build",
+   "band": 3,
+   "topic": "letting",
+   "context": "Talking about a new policy",
+   "target": "The company allows us to work from home on Fridays.",
+   "distractors": [
+    "let",
+    "working"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "allow, ask, tell, want and get + person + to + verb: She allowed me to leave early.",
+    "ja": "allow, ask, tell, want, get＋人＋to＋動詞：She allowed me to leave early。",
+    "ja_en": "allow, ask, tell, want, get + person + to + verb: She allowed me to leave early.",
+    "ms": "allow, ask, tell, want dan get + orang + to + kata kerja: She allowed me to leave early."
+   }
+  },
+  {
+   "id": "giving-29",
+   "type": "build",
+   "band": 4,
+   "topic": "letting",
+   "context": "A meeting about safety",
+   "target": "We should not let anyone enter without a badge.",
+   "distractors": [
+    "to",
+    "allow"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "let = allow. make = give no choice. have = arrange. All three + person + plain verb. get + person + to + verb.",
+    "ja": "let ＝ 許す。make ＝ 無理にさせる。have ＝ してもらう。三つとも＋人＋動詞の原形。get だけ＋人＋to＋動詞。",
+    "ja_en": "let = permit. make = force. have = have done. All three + person + base verb. Only get + person + to + verb.",
+    "ms": "let = benarkan. make = paksa. have = atur supaya. Ketiga-tiganya + orang + kata dasar. get + orang + to + kata kerja."
+   }
+  },
+  {
+   "id": "giving-30",
+   "type": "choose",
+   "band": 2,
+   "topic": "saying",
+   "context": "After a phone call",
+   "prompt": "Mr Raj ___ that the parcel is ready.",
+   "options": [
+    {
+     "text": "said",
+     "meaning": {
+      "en": "said = used words",
+      "ja": "said ＝ 言った",
+      "ja_en": "said = said",
+      "ms": "said = berkata"
+     },
+     "why": {
+      "en": "said fits what follows it.",
+      "ja": "後に続く言葉に said が合っています。",
+      "ja_en": "said matches the words that follow.",
+      "ms": "said sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "told",
+     "meaning": {
+      "en": "told = gave information to someone",
+      "ja": "told ＝ （人に）伝えた",
+      "ja_en": "told = told (a person)",
+      "ms": "told = memberitahu"
+     },
+     "why": {
+      "en": "tell needs the person right after it: tell me, tell us.",
+      "ja": "tell のすぐ後には人が必要です：tell me, tell us。",
+      "ja_en": "Right after tell a person is needed: tell me, tell us.",
+      "ms": "tell memerlukan orang sejurus selepasnya: tell me, tell us."
+     }
+    },
+    {
+     "text": "talked",
+     "meaning": {
+      "en": "talked = had a conversation",
+      "ja": "talked ＝ 話し合った",
+      "ja_en": "talked = had a conversation",
+      "ms": "talked = berbual"
+     },
+     "why": {
+      "en": "talked isn't used here: speak is for languages and formal talks, talk is for a conversation.",
+      "ja": "talked は合いません。speak は言語や改まった話、talk は会話です。",
+      "ja_en": "talked doesn't fit. speak is for languages or formal talks, talk is for conversation.",
+      "ms": "talked tidak sesuai. speak untuk bahasa dan ucapan rasmi, talk untuk perbualan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "say something (to someone). tell someone something. talk to someone about something. speak a language, or speak formally.",
+    "ja": "say＋言葉（to 人）。tell＋人＋内容。talk to 人 about 話題。speak＋言語、または改まって話す。",
+    "ja_en": "say + words (to person). tell + person + content. talk to person about topic. speak + language, or speak formally.",
+    "ms": "say + kata-kata (to orang). tell + orang + perkara. talk to orang about topik. speak + bahasa, atau bercakap secara rasmi."
+   }
+  },
+  {
+   "id": "giving-31",
+   "type": "choose",
+   "band": 2,
+   "topic": "saying",
+   "context": "Asking for directions",
+   "prompt": "Excuse me, can you ___ me where the toilet is?",
+   "options": [
+    {
+     "text": "tell",
+     "meaning": {
+      "en": "tell = give information to someone",
+      "ja": "tell ＝ （人に）伝える",
+      "ja_en": "tell = to tell (a person)",
+      "ms": "tell = memberitahu"
+     },
+     "why": {
+      "en": "tell fits what follows it.",
+      "ja": "後に続く言葉に tell が合っています。",
+      "ja_en": "tell matches the words that follow.",
+      "ms": "tell sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "say",
+     "meaning": {
+      "en": "say = use words",
+      "ja": "say ＝ 言う",
+      "ja_en": "say = to say",
+      "ms": "say = berkata"
+     },
+     "why": {
+      "en": "say can't have the person right after it. Use tell, or say … to me.",
+      "ja": "say のすぐ後に人は置けません。tell か say … to me です。",
+      "ja_en": "A person can't be put right after say. tell, or say … to me.",
+      "ms": "say tidak boleh diikuti orang terus. Guna tell, atau say … to me."
+     }
+    },
+    {
+     "text": "speak",
+     "meaning": {
+      "en": "speak = use a language, or talk formally",
+      "ja": "speak ＝ （言語を）話す、改まって話す",
+      "ja_en": "speak = speak (a language), speak formally",
+      "ms": "speak = bertutur, bercakap secara rasmi"
+     },
+     "why": {
+      "en": "speak isn't used here: speak is for languages and formal talks, talk is for a conversation.",
+      "ja": "speak は合いません。speak は言語や改まった話、talk は会話です。",
+      "ja_en": "speak doesn't fit. speak is for languages or formal talks, talk is for conversation.",
+      "ms": "speak tidak sesuai. speak untuk bahasa dan ucapan rasmi, talk untuk perbualan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "say something (to someone). tell someone something. talk to someone about something. speak a language, or speak formally.",
+    "ja": "say＋言葉（to 人）。tell＋人＋内容。talk to 人 about 話題。speak＋言語、または改まって話す。",
+    "ja_en": "say + words (to person). tell + person + content. talk to person about topic. speak + language, or speak formally.",
+    "ms": "say + kata-kata (to orang). tell + orang + perkara. talk to orang about topik. speak + bahasa, atau bercakap secara rasmi."
+   }
+  },
+  {
+   "id": "giving-32",
+   "type": "fix",
+   "band": 2,
+   "topic": "saying",
+   "context": "Talking about a meeting",
+   "sentence": "She [said me] the meeting was at ten.",
+   "options": [
+    {
+     "text": "told me",
+     "meaning": {
+      "en": "told me = gave information to someone",
+      "ja": "told me ＝ （人に）伝えた",
+      "ja_en": "told me = told (a person)",
+      "ms": "told me = memberitahu"
+     },
+     "why": {
+      "en": "told me fits what follows it.",
+      "ja": "後に続く言葉に told me が合っています。",
+      "ja_en": "told me matches the words that follow.",
+      "ms": "told me sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "said to",
+     "meaning": {
+      "en": "said to = used words",
+      "ja": "said to ＝ 言った",
+      "ja_en": "said to = said",
+      "ms": "said to = berkata"
+     },
+     "why": {
+      "en": "say can't have the person right after it. Use tell, or say … to me.",
+      "ja": "say のすぐ後に人は置けません。tell か say … to me です。",
+      "ja_en": "A person can't be put right after say. tell, or say … to me.",
+      "ms": "say tidak boleh diikuti orang terus. Guna tell, atau say … to me."
+     }
+    },
+    {
+     "text": "spoke me",
+     "meaning": {
+      "en": "spoke me = talked, more formal",
+      "ja": "spoke me ＝ 話した（改まって）",
+      "ja_en": "spoke me = spoke (formally)",
+      "ms": "spoke me = bercakap, lebih formal"
+     },
+     "why": {
+      "en": "spoke me isn't used here: speak is for languages and formal talks, talk is for a conversation.",
+      "ja": "spoke me は合いません。speak は言語や改まった話、talk は会話です。",
+      "ja_en": "spoke me doesn't fit. speak is for languages or formal talks, talk is for conversation.",
+      "ms": "spoke me tidak sesuai. speak untuk bahasa dan ucapan rasmi, talk untuk perbualan."
+     }
+    }
+   ],
+   "corrected": "She told me the meeting was at ten.",
+   "rule": {
+    "en": "say something (to someone). tell someone something. talk to someone about something. speak a language, or speak formally.",
+    "ja": "say＋言葉（to 人）。tell＋人＋内容。talk to 人 about 話題。speak＋言語、または改まって話す。",
+    "ja_en": "say + words (to person). tell + person + content. talk to person about topic. speak + language, or speak formally.",
+    "ms": "say + kata-kata (to orang). tell + orang + perkara. talk to orang about topik. speak + bahasa, atau bercakap secara rasmi."
+   }
+  },
+  {
+   "id": "giving-33",
+   "type": "choose",
+   "band": 3,
+   "topic": "saying",
+   "context": "At a hotel desk",
+   "prompt": "Is there anyone here who can ___ Japanese?",
+   "options": [
+    {
+     "text": "speak",
+     "meaning": {
+      "en": "speak = use a language, or talk formally",
+      "ja": "speak ＝ （言語を）話す、改まって話す",
+      "ja_en": "speak = speak (a language), speak formally",
+      "ms": "speak = bertutur, bercakap secara rasmi"
+     },
+     "why": {
+      "en": "speak fits what follows it.",
+      "ja": "後に続く言葉に speak が合っています。",
+      "ja_en": "speak matches the words that follow.",
+      "ms": "speak sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "say",
+     "meaning": {
+      "en": "say = use words",
+      "ja": "say ＝ 言う",
+      "ja_en": "say = to say",
+      "ms": "say = berkata"
+     },
+     "why": {
+      "en": "say isn't used here: speak is for languages and formal talks, talk is for a conversation.",
+      "ja": "say は合いません。speak は言語や改まった話、talk は会話です。",
+      "ja_en": "say doesn't fit. speak is for languages or formal talks, talk is for conversation.",
+      "ms": "say tidak sesuai. speak untuk bahasa dan ucapan rasmi, talk untuk perbualan."
+     }
+    },
+    {
+     "text": "tell",
+     "meaning": {
+      "en": "tell = give information to someone",
+      "ja": "tell ＝ （人に）伝える",
+      "ja_en": "tell = to tell (a person)",
+      "ms": "tell = memberitahu"
+     },
+     "why": {
+      "en": "tell isn't used here: speak is for languages and formal talks, talk is for a conversation.",
+      "ja": "tell は合いません。speak は言語や改まった話、talk は会話です。",
+      "ja_en": "tell doesn't fit. speak is for languages or formal talks, talk is for conversation.",
+      "ms": "tell tidak sesuai. speak untuk bahasa dan ucapan rasmi, talk untuk perbualan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "say something (to someone). tell someone something. talk to someone about something. speak a language, or speak formally.",
+    "ja": "say＋言葉（to 人）。tell＋人＋内容。talk to 人 about 話題。speak＋言語、または改まって話す。",
+    "ja_en": "say + words (to person). tell + person + content. talk to person about topic. speak + language, or speak formally.",
+    "ms": "say + kata-kata (to orang). tell + orang + perkara. talk to orang about topik. speak + bahasa, atau bercakap secara rasmi."
+   }
+  },
+  {
+   "id": "giving-34",
+   "type": "choose",
+   "band": 3,
+   "topic": "saying",
+   "context": "Looking at two samples",
+   "prompt": "I can't ___ the difference between these two.",
+   "options": [
+    {
+     "text": "tell",
+     "meaning": {
+      "en": "tell = give information to someone",
+      "ja": "tell ＝ （人に）伝える",
+      "ja_en": "tell = to tell (a person)",
+      "ms": "tell = memberitahu"
+     },
+     "why": {
+      "en": "It is a fixed phrase, so learn it as one piece.",
+      "ja": "決まった言い方なので、まとめて覚えましょう。",
+      "ja_en": "It is a set phrase, so learn it as a unit.",
+      "ms": "Ini ungkapan tetap, jadi pelajari sebagai satu unit."
+     }
+    },
+    {
+     "text": "say",
+     "meaning": {
+      "en": "say = use words",
+      "ja": "say ＝ 言う",
+      "ja_en": "say = to say",
+      "ms": "say = berkata"
+     },
+     "why": {
+      "en": "say doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に say を使いません。",
+      "ja_en": "English doesn't use say in this phrase.",
+      "ms": "say tidak digunakan dalam ungkapan ini."
+     }
+    },
+    {
+     "text": "speak",
+     "meaning": {
+      "en": "speak = use a language, or talk formally",
+      "ja": "speak ＝ （言語を）話す、改まって話す",
+      "ja_en": "speak = speak (a language), speak formally",
+      "ms": "speak = bertutur, bercakap secara rasmi"
+     },
+     "why": {
+      "en": "speak doesn't go with this phrase in English.",
+      "ja": "英語ではこの言い方に speak を使いません。",
+      "ja_en": "English doesn't use speak in this phrase.",
+      "ms": "speak tidak digunakan dalam ungkapan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases take only tell: tell the truth, tell a joke, tell the time, tell the difference.",
+    "ja": "tell だけを使う言い方：tell the truth, tell a joke, tell the time, tell the difference。",
+    "ja_en": "Expressions using only tell: tell the truth, tell a joke, tell the time, tell the difference.",
+    "ms": "Ungkapan yang hanya guna tell: tell the truth, tell a joke, tell the time, tell the difference."
+   }
+  },
+  {
+   "id": "giving-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "saying",
+   "context": "Talking about a difficult situation",
+   "prompt": "To ___ you the truth, we were not ready.",
+   "options": [
+    {
+     "text": "tell",
+     "meaning": {
+      "en": "tell = give information to someone",
+      "ja": "tell ＝ （人に）伝える",
+      "ja_en": "tell = to tell (a person)",
+      "ms": "tell = memberitahu"
+     },
+     "why": {
+      "en": "It is a fixed phrase, so learn it as one piece.",
+      "ja": "決まった言い方なので、まとめて覚えましょう。",
+      "ja_en": "It is a set phrase, so learn it as a unit.",
+      "ms": "Ini ungkapan tetap, jadi pelajari sebagai satu unit."
+     }
+    },
+    {
+     "text": "say",
+     "meaning": {
+      "en": "say = use words",
+      "ja": "say ＝ 言う",
+      "ja_en": "say = to say",
+      "ms": "say = berkata"
+     },
+     "why": {
+      "en": "say can't have the person right after it. Use tell, or say … to me.",
+      "ja": "say のすぐ後に人は置けません。tell か say … to me です。",
+      "ja_en": "A person can't be put right after say. tell, or say … to me.",
+      "ms": "say tidak boleh diikuti orang terus. Guna tell, atau say … to me."
+     }
+    },
+    {
+     "text": "talk",
+     "meaning": {
+      "en": "talk = have a conversation",
+      "ja": "talk ＝ 話し合う",
+      "ja_en": "talk = to converse",
+      "ms": "talk = berbual"
+     },
+     "why": {
+      "en": "talk isn't used here: speak is for languages and formal talks, talk is for a conversation.",
+      "ja": "talk は合いません。speak は言語や改まった話、talk は会話です。",
+      "ja_en": "talk doesn't fit. speak is for languages or formal talks, talk is for conversation.",
+      "ms": "talk tidak sesuai. speak untuk bahasa dan ucapan rasmi, talk untuk perbualan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some phrases take only tell: tell the truth, tell a joke, tell the time, tell the difference.",
+    "ja": "tell だけを使う言い方：tell the truth, tell a joke, tell the time, tell the difference。",
+    "ja_en": "Expressions using only tell: tell the truth, tell a joke, tell the time, tell the difference.",
+    "ms": "Ungkapan yang hanya guna tell: tell the truth, tell a joke, tell the time, tell the difference."
+   }
+  },
+  {
+   "id": "giving-36",
+   "type": "fix",
+   "band": 4,
+   "topic": "saying",
+   "context": "An email about a complaint",
+   "sentence": "I would like to [say] with you about last week's order.",
+   "options": [
+    {
+     "text": "talk",
+     "meaning": {
+      "en": "talk = have a conversation",
+      "ja": "talk ＝ 話し合う",
+      "ja_en": "talk = to converse",
+      "ms": "talk = berbual"
+     },
+     "why": {
+      "en": "talk fits what follows it.",
+      "ja": "後に続く言葉に talk が合っています。",
+      "ja_en": "talk matches the words that follow.",
+      "ms": "talk sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "tell",
+     "meaning": {
+      "en": "tell = give information to someone",
+      "ja": "tell ＝ （人に）伝える",
+      "ja_en": "tell = to tell (a person)",
+      "ms": "tell = memberitahu"
+     },
+     "why": {
+      "en": "tell needs the person right after it: tell me, tell us.",
+      "ja": "tell のすぐ後には人が必要です：tell me, tell us。",
+      "ja_en": "Right after tell a person is needed: tell me, tell us.",
+      "ms": "tell memerlukan orang sejurus selepasnya: tell me, tell us."
+     }
+    },
+    {
+     "text": "say to",
+     "meaning": {
+      "en": "say to = use words",
+      "ja": "say to ＝ 言う",
+      "ja_en": "say to = to say",
+      "ms": "say to = berkata"
+     },
+     "why": {
+      "en": "say can't have the person right after it. Use tell, or say … to me.",
+      "ja": "say のすぐ後に人は置けません。tell か say … to me です。",
+      "ja_en": "A person can't be put right after say. tell, or say … to me.",
+      "ms": "say tidak boleh diikuti orang terus. Guna tell, atau say … to me."
+     }
+    }
+   ],
+   "corrected": "I would like to talk with you about last week's order.",
+   "rule": {
+    "en": "say something (to someone). tell someone something. talk to someone about something. speak a language, or speak formally.",
+    "ja": "say＋言葉（to 人）。tell＋人＋内容。talk to 人 about 話題。speak＋言語、または改まって話す。",
+    "ja_en": "say + words (to person). tell + person + content. talk to person about topic. speak + language, or speak formally.",
+    "ms": "say + kata-kata (to orang). tell + orang + perkara. talk to orang about topik. speak + bahasa, atau bercakap secara rasmi."
+   }
+  },
+  {
+   "id": "giving-37",
+   "type": "build",
+   "band": 2,
+   "topic": "saying",
+   "context": "Asking about a phone call",
+   "target": "What did he tell you about the price?",
+   "distractors": [
+    "say",
+    "speak"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "say something (to someone). tell someone something. talk to someone about something. speak a language, or speak formally.",
+    "ja": "say＋言葉（to 人）。tell＋人＋内容。talk to 人 about 話題。speak＋言語、または改まって話す。",
+    "ja_en": "say + words (to person). tell + person + content. talk to person about topic. speak + language, or speak formally.",
+    "ms": "say + kata-kata (to orang). tell + orang + perkara. talk to orang about topik. speak + bahasa, atau bercakap secara rasmi."
+   }
+  },
+  {
+   "id": "giving-38",
+   "type": "build",
+   "band": 4,
+   "topic": "saying",
+   "context": "Small talk after dinner",
+   "target": "He always tells the best jokes at our dinners.",
+   "distractors": [
+    "says",
+    "speaks"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Some phrases take only tell: tell the truth, tell a joke, tell the time, tell the difference.",
+    "ja": "tell だけを使う言い方：tell the truth, tell a joke, tell the time, tell the difference。",
+    "ja_en": "Expressions using only tell: tell the truth, tell a joke, tell the time, tell the difference.",
+    "ms": "Ungkapan yang hanya guna tell: tell the truth, tell a joke, tell the time, tell the difference."
+   }
+  },
+  {
+   "id": "giving-39",
+   "type": "choose",
+   "band": 3,
+   "topic": "passed_on",
+   "context": "Yesterday Mr Lim said, \"I am busy.\"",
+   "prompt": "Mr Lim said ___ busy.",
+   "options": [
+    {
+     "text": "he was",
+     "meaning": {
+      "en": "he was = he, seen from now",
+      "ja": "he was ＝ 彼は〜だった",
+      "ja_en": "he was = he was ~",
+      "ms": "he was = dia (adalah), dilihat dari sekarang"
+     },
+     "why": {
+      "en": "The words are told from where you are now.",
+      "ja": "今の自分の立場から言い直しています。",
+      "ja_en": "It's restated from your current standpoint.",
+      "ms": "Kata-kata itu disampaikan dari sudut anda sekarang."
+     }
+    },
+    {
+     "text": "I am",
+     "meaning": {
+      "en": "I am = the speaker's own words",
+      "ja": "I am ＝ 本人の言葉そのまま",
+      "ja_en": "I am = the person's own words",
+      "ms": "I am = kata-kata asal penutur"
+     },
+     "why": {
+      "en": "I am points at the wrong person: it isn't your own bag, name or plan.",
+      "ja": "I am だと別の人のことになります。",
+      "ja_en": "With I am it becomes about a different person.",
+      "ms": "I am merujuk kepada orang yang salah."
+     }
+    },
+    {
+     "text": "he be",
+     "meaning": {
+      "en": "he be = a plain verb after he, not English",
+      "ja": "he be ＝ he の後に原形（英語にない形）",
+      "ja_en": "he be = base form after he (not in English)",
+      "ms": "he be = kata dasar selepas he, salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Passing it on: He said (that) he was busy. The tense often moves one step back, and I, you and here change with the speaker.",
+    "ja": "伝えるとき：He said (that) he was busy。時制は一つ前に下がることが多く、I, you, here も立場に合わせて変わります。",
+    "ja_en": "When passing on: He said (that) he was busy. Tense often moves one back, and I, you, here change with the standpoint.",
+    "ms": "Apabila menyampaikan: He said (that) he was busy. Masa selalunya mundur satu langkah, dan I, you, here berubah mengikut penutur."
+   }
+  },
+  {
+   "id": "giving-40",
+   "type": "choose",
+   "band": 3,
+   "topic": "passed_on",
+   "context": "Ms Tan said, \"I left my bag in the taxi.\"",
+   "prompt": "Ms Tan said she had left ___ in the taxi.",
+   "options": [
+    {
+     "text": "her bag",
+     "meaning": {
+      "en": "her bag = the bag of the woman who spoke",
+      "ja": "her bag ＝ 話した女性のかばん",
+      "ja_en": "her bag = the bag of the woman who spoke",
+      "ms": "her bag = beg perempuan yang bercakap itu"
+     },
+     "why": {
+      "en": "The words are told from where you are now.",
+      "ja": "今の自分の立場から言い直しています。",
+      "ja_en": "It's restated from your current standpoint.",
+      "ms": "Kata-kata itu disampaikan dari sudut anda sekarang."
+     }
+    },
+    {
+     "text": "my bag",
+     "meaning": {
+      "en": "my bag = the bag of the person speaking now",
+      "ja": "my bag ＝ 今話している人のかばん",
+      "ja_en": "my bag = the bag of the person now speaking",
+      "ms": "my bag = beg orang yang bercakap sekarang"
+     },
+     "why": {
+      "en": "my bag points at the wrong person: it isn't your own bag, name or plan.",
+      "ja": "my bag だと別の人のことになります。",
+      "ja_en": "With my bag it becomes about a different person.",
+      "ms": "my bag merujuk kepada orang yang salah."
+     }
+    },
+    {
+     "text": "your bag",
+     "meaning": {
+      "en": "your bag = the listener's bag",
+      "ja": "your bag ＝ 聞いている人のかばん",
+      "ja_en": "your bag = the listener's bag",
+      "ms": "your bag = beg pendengar"
+     },
+     "why": {
+      "en": "your bag points at the wrong person: it isn't your own bag, name or plan.",
+      "ja": "your bag だと別の人のことになります。",
+      "ja_en": "With your bag it becomes about a different person.",
+      "ms": "your bag merujuk kepada orang yang salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Passing it on: He said (that) he was busy. The tense often moves one step back, and I, you and here change with the speaker.",
+    "ja": "伝えるとき：He said (that) he was busy。時制は一つ前に下がることが多く、I, you, here も立場に合わせて変わります。",
+    "ja_en": "When passing on: He said (that) he was busy. Tense often moves one back, and I, you, here change with the standpoint.",
+    "ms": "Apabila menyampaikan: He said (that) he was busy. Masa selalunya mundur satu langkah, dan I, you, here berubah mengikut penutur."
+   }
+  },
+  {
+   "id": "giving-41",
+   "type": "choose",
+   "band": 2,
+   "topic": "passed_on",
+   "context": "Taking a message for a colleague",
+   "prompt": "Your wife rang. She asked you ___ her back.",
+   "options": [
+    {
+     "text": "to call",
+     "meaning": {
+      "en": "to call = the request: please call",
+      "ja": "to call ＝ 「電話して」という頼み",
+      "ja_en": "to call = the request \"please call\"",
+      "ms": "to call = permintaan: tolong telefon"
+     },
+     "why": {
+      "en": "ask or tell + person + (not) to + verb passes on a request.",
+      "ja": "ask / tell＋人＋(not) to＋動詞で頼みごとを伝えます。",
+      "ja_en": "ask/tell + person + (not) to + verb passes on a request.",
+      "ms": "ask atau tell + orang + (not) to + kata kerja menyampaikan permintaan."
+     }
+    },
+    {
+     "text": "call",
+     "meaning": {
+      "en": "call = a plain verb with no to",
+      "ja": "call ＝ to のない原形",
+      "ja_en": "call = base form without to",
+      "ms": "call = kata dasar tanpa to"
+     },
+     "why": {
+      "en": "This verb needs to before the next verb.",
+      "ja": "この動詞は、次の動詞の前に to が必要です。",
+      "ja_en": "This verb needs to before the next verb.",
+      "ms": "Kata kerja ini memerlukan to sebelum kata kerja berikutnya."
+     }
+    },
+    {
+     "text": "that I call",
+     "meaning": {
+      "en": "that I call = that + a sentence",
+      "ja": "that I call ＝ that＋文",
+      "ja_en": "that I call = that + sentence",
+      "ms": "that I call = that + ayat"
+     },
+     "why": {
+      "en": "This verb needs to before the next verb.",
+      "ja": "この動詞は、次の動詞の前に to が必要です。",
+      "ja_en": "This verb needs to before the next verb.",
+      "ms": "Kata kerja ini memerlukan to sebelum kata kerja berikutnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Passing on a request: She asked me to call back. Passing on a no: He told us not to wait.",
+    "ja": "頼みごとを伝える：She asked me to call back。「〜しないで」：He told us not to wait。",
+    "ja_en": "Passing on a request: She asked me to call back. \"Don't ~\": He told us not to wait.",
+    "ms": "Menyampaikan permintaan: She asked me to call back. Larangan: He told us not to wait."
+   }
+  },
+  {
+   "id": "giving-42",
+   "type": "choose",
+   "band": 3,
+   "topic": "passed_on",
+   "context": "Passing on a warning",
+   "prompt": "The technician told us ___ this lift today.",
+   "options": [
+    {
+     "text": "not to use",
+     "meaning": {
+      "en": "not to use = the request: please don't do it",
+      "ja": "not to use ＝ 「しないで」という頼み",
+      "ja_en": "not to use = the request \"please don't do it\"",
+      "ms": "not to use = permintaan: jangan buat"
+     },
+     "why": {
+      "en": "ask or tell + person + (not) to + verb passes on a request.",
+      "ja": "ask / tell＋人＋(not) to＋動詞で頼みごとを伝えます。",
+      "ja_en": "ask/tell + person + (not) to + verb passes on a request.",
+      "ms": "ask atau tell + orang + (not) to + kata kerja menyampaikan permintaan."
+     }
+    },
+    {
+     "text": "don't use",
+     "meaning": {
+      "en": "don't use = an order said directly",
+      "ja": "don't use ＝ 直接の命令",
+      "ja_en": "don't use = a direct order",
+      "ms": "don't use = arahan terus"
+     },
+     "why": {
+      "en": "Inside a passed-on request, use not to, not don't.",
+      "ja": "伝える文の中では don't ではなく not to です。",
+      "ja_en": "Inside a reported sentence, not to rather than don't.",
+      "ms": "Dalam permintaan yang disampaikan, guna not to, bukan don't."
+     }
+    },
+    {
+     "text": "to not using",
+     "meaning": {
+      "en": "to not using = a wrong form",
+      "ja": "to not using ＝ まちがった形",
+      "ja_en": "to not using = wrong form",
+      "ms": "to not using = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Passing on a request: She asked me to call back. Passing on a no: He told us not to wait.",
+    "ja": "頼みごとを伝える：She asked me to call back。「〜しないで」：He told us not to wait。",
+    "ja_en": "Passing on a request: She asked me to call back. \"Don't ~\": He told us not to wait.",
+    "ms": "Menyampaikan permintaan: She asked me to call back. Larangan: He told us not to wait."
+   }
+  },
+  {
+   "id": "giving-43",
+   "type": "choose",
+   "band": 3,
+   "topic": "passed_on",
+   "context": "A customer asked, \"Are you open on Sunday?\"",
+   "prompt": "A customer asked ___ we were open on Sunday.",
+   "options": [
+    {
+     "text": "if",
+     "meaning": {
+      "en": "if = yes or no?, inside a sentence",
+      "ja": "if ＝ 〜かどうか",
+      "ja_en": "if = whether ~ or not",
+      "ms": "if = sama ada"
+     },
+     "why": {
+      "en": "The question becomes part of the sentence, in normal word order.",
+      "ja": "質問が文の一部になり、普通の語順になります。",
+      "ja_en": "The question becomes part of the sentence, in normal order.",
+      "ms": "Soalan menjadi sebahagian ayat, dengan susunan biasa."
+     }
+    },
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = joins a statement",
+      "ja": "that ＝ 〜ということ",
+      "ja_en": "that = that ~",
+      "ms": "that = bahawa"
+     },
+     "why": {
+      "en": "that joins a statement. A yes or no question takes if or whether.",
+      "ja": "that は普通の文に使います。はい・いいえの質問は if か whether です。",
+      "ja_en": "that is for statements. For yes/no questions, if or whether.",
+      "ms": "that untuk penyata. Soalan ya atau tidak guna if atau whether."
+     }
+    },
+    {
+     "text": "do",
+     "meaning": {
+      "en": "do = question word order",
+      "ja": "do ＝ 疑問文の do",
+      "ja_en": "do = the do of questions",
+      "ms": "do = do dalam soalan"
+     },
+     "why": {
+      "en": "Question order is only for a direct question, not inside another sentence.",
+      "ja": "疑問の語順は直接の質問だけです。文の中では使いません。",
+      "ja_en": "Question order is only for direct questions. It's not used inside a sentence.",
+      "ms": "Susunan soalan hanya untuk soalan terus, bukan di dalam ayat lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Passing on a question: He asked if we were open. He asked where the office was (no do, no question order).",
+    "ja": "質問を伝える：He asked if we were open。He asked where the office was（do も疑問の語順も使いません）。",
+    "ja_en": "Passing on a question: He asked if we were open. He asked where the office was (no do, no question order).",
+    "ms": "Menyampaikan soalan: He asked if we were open. He asked where the office was (tiada do, tiada susunan soalan)."
+   }
+  },
+  {
+   "id": "giving-44",
+   "type": "fix",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "Passing on a visitor's question",
+   "sentence": "He asked me where [was the office].",
+   "options": [
+    {
+     "text": "the office was",
+     "meaning": {
+      "en": "the office was = normal word order",
+      "ja": "the office was ＝ 普通の語順",
+      "ja_en": "the office was = normal word order",
+      "ms": "the office was = susunan biasa"
+     },
+     "why": {
+      "en": "The question becomes part of the sentence, in normal word order.",
+      "ja": "質問が文の一部になり、普通の語順になります。",
+      "ja_en": "The question becomes part of the sentence, in normal order.",
+      "ms": "Soalan menjadi sebahagian ayat, dengan susunan biasa."
+     }
+    },
+    {
+     "text": "did the office",
+     "meaning": {
+      "en": "did the office = question word order with did",
+      "ja": "did the office ＝ did を使った疑問の語順",
+      "ja_en": "did the office = question order with did",
+      "ms": "did the office = susunan soalan dengan did"
+     },
+     "why": {
+      "en": "Question order is only for a direct question, not inside another sentence.",
+      "ja": "疑問の語順は直接の質問だけです。文の中では使いません。",
+      "ja_en": "Question order is only for direct questions. It's not used inside a sentence.",
+      "ms": "Susunan soalan hanya untuk soalan terus, bukan di dalam ayat lain."
+     }
+    },
+    {
+     "text": "the office did",
+     "meaning": {
+      "en": "the office did = question word order with did",
+      "ja": "the office did ＝ did を使った疑問の語順",
+      "ja_en": "the office did = question order with did",
+      "ms": "the office did = susunan soalan dengan did"
+     },
+     "why": {
+      "en": "Question order is only for a direct question, not inside another sentence.",
+      "ja": "疑問の語順は直接の質問だけです。文の中では使いません。",
+      "ja_en": "Question order is only for direct questions. It's not used inside a sentence.",
+      "ms": "Susunan soalan hanya untuk soalan terus, bukan di dalam ayat lain."
+     }
+    }
+   ],
+   "corrected": "He asked me where the office was.",
+   "rule": {
+    "en": "Passing on a question: He asked if we were open. He asked where the office was (no do, no question order).",
+    "ja": "質問を伝える：He asked if we were open。He asked where the office was（do も疑問の語順も使いません）。",
+    "ja_en": "Passing on a question: He asked if we were open. He asked where the office was (no do, no question order).",
+    "ms": "Menyampaikan soalan: He asked if we were open. He asked where the office was (tiada do, tiada susunan soalan)."
+   }
+  },
+  {
+   "id": "giving-45",
+   "type": "fix",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "On Monday the supplier said, \"The parts will be here on Friday.\"",
+   "sentence": "The supplier told us the parts [will being] there on Friday.",
+   "options": [
+    {
+     "text": "would be",
+     "meaning": {
+      "en": "would be = \"will be\", seen from later",
+      "ja": "would be ＝ will be を後から見た形",
+      "ja_en": "would be = will be seen from later",
+      "ms": "would be = will be, dilihat dari kemudian"
+     },
+     "why": {
+      "en": "The words are told from where you are now.",
+      "ja": "今の自分の立場から言い直しています。",
+      "ja_en": "It's restated from your current standpoint.",
+      "ms": "Kata-kata itu disampaikan dari sudut anda sekarang."
+     }
+    },
+    {
+     "text": "was been",
+     "meaning": {
+      "en": "was been = a wrong form",
+      "ja": "was been ＝ まちがった形",
+      "ja_en": "was been = wrong form",
+      "ms": "was been = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    },
+    {
+     "text": "be",
+     "meaning": {
+      "en": "be = a plain verb after he, not English",
+      "ja": "be ＝ he の後に原形（英語にない形）",
+      "ja_en": "be = base form after he (not in English)",
+      "ms": "be = kata dasar selepas he, salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "corrected": "The supplier told us the parts would be there on Friday.",
+   "rule": {
+    "en": "Passing it on: He said (that) he was busy. The tense often moves one step back, and I, you and here change with the speaker.",
+    "ja": "伝えるとき：He said (that) he was busy。時制は一つ前に下がることが多く、I, you, here も立場に合わせて変わります。",
+    "ja_en": "When passing on: He said (that) he was busy. Tense often moves one back, and I, you, here change with the standpoint.",
+    "ms": "Apabila menyampaikan: He said (that) he was busy. Masa selalunya mundur satu langkah, dan I, you, here berubah mengikut penutur."
+   }
+  },
+  {
+   "id": "giving-46",
+   "type": "choose",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "Reporting back from a client meeting",
+   "prompt": "They wanted to know ___ we could deliver before the holiday.",
+   "options": [
+    {
+     "text": "whether",
+     "meaning": {
+      "en": "whether = yes or no?, a little more formal",
+      "ja": "whether ＝ 〜かどうか（少し改まって）",
+      "ja_en": "whether = whether (a little formal)",
+      "ms": "whether = sama ada, agak formal"
+     },
+     "why": {
+      "en": "The question becomes part of the sentence, in normal word order.",
+      "ja": "質問が文の一部になり、普通の語順になります。",
+      "ja_en": "The question becomes part of the sentence, in normal order.",
+      "ms": "Soalan menjadi sebahagian ayat, dengan susunan biasa."
+     }
+    },
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = joins a statement",
+      "ja": "that ＝ 〜ということ",
+      "ja_en": "that = that ~",
+      "ms": "that = bahawa"
+     },
+     "why": {
+      "en": "that joins a statement. A yes or no question takes if or whether.",
+      "ja": "that は普通の文に使います。はい・いいえの質問は if か whether です。",
+      "ja_en": "that is for statements. For yes/no questions, if or whether.",
+      "ms": "that untuk penyata. Soalan ya atau tidak guna if atau whether."
+     }
+    },
+    {
+     "text": "do",
+     "meaning": {
+      "en": "do = question word order",
+      "ja": "do ＝ 疑問文の do",
+      "ja_en": "do = the do of questions",
+      "ms": "do = do dalam soalan"
+     },
+     "why": {
+      "en": "Question order is only for a direct question, not inside another sentence.",
+      "ja": "疑問の語順は直接の質問だけです。文の中では使いません。",
+      "ja_en": "Question order is only for direct questions. It's not used inside a sentence.",
+      "ms": "Susunan soalan hanya untuk soalan terus, bukan di dalam ayat lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Passing on a question: He asked if we were open. He asked where the office was (no do, no question order).",
+    "ja": "質問を伝える：He asked if we were open。He asked where the office was（do も疑問の語順も使いません）。",
+    "ja_en": "Passing on a question: He asked if we were open. He asked where the office was (no do, no question order).",
+    "ms": "Menyampaikan soalan: He asked if we were open. He asked where the office was (tiada do, tiada susunan soalan)."
+   }
+  },
+  {
+   "id": "giving-47",
+   "type": "build",
+   "band": 2,
+   "topic": "passed_on",
+   "context": "Passing on a message",
+   "target": "He asked me to send the file again.",
+   "distractors": [
+    "sent",
+    "that"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Passing on a request: She asked me to call back. Passing on a no: He told us not to wait.",
+    "ja": "頼みごとを伝える：She asked me to call back。「〜しないで」：He told us not to wait。",
+    "ja_en": "Passing on a request: She asked me to call back. \"Don't ~\": He told us not to wait.",
+    "ms": "Menyampaikan permintaan: She asked me to call back. Larangan: He told us not to wait."
+   }
+  },
+  {
+   "id": "giving-48",
+   "type": "build",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "Reporting a manager's instruction",
+   "target": "She told everyone not to share the password.",
+   "distractors": [
+    "don't",
+    "said"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Passing on a request: She asked me to call back. Passing on a no: He told us not to wait.",
+    "ja": "頼みごとを伝える：She asked me to call back。「〜しないで」：He told us not to wait。",
+    "ja_en": "Passing on a request: She asked me to call back. \"Don't ~\": He told us not to wait.",
+    "ms": "Menyampaikan permintaan: She asked me to call back. Larangan: He told us not to wait."
+   }
+  },
+  {
+   "id": "giving-49",
+   "type": "choose",
+   "band": 4,
+   "topic": "letting",
+   "context": "A report on a failed inspection",
+   "prompt": "The inspector ___ the kitchen close for two days.",
+   "options": [
+    {
+     "text": "made",
+     "meaning": {
+      "en": "made = gave no choice",
+      "ja": "made ＝ 無理にさせた",
+      "ja_en": "made = forced to do",
+      "ms": "made = memaksa"
+     },
+     "why": {
+      "en": "made gives the right meaning and the right verb form after the person.",
+      "ja": "意味も、人の後の動詞の形も合っています。",
+      "ja_en": "Both the meaning and the verb form after the person are right.",
+      "ms": "Makna dan bentuk kata kerja selepas orang itu betul."
+     }
+    },
+    {
+     "text": "got",
+     "meaning": {
+      "en": "got = persuaded, with to + verb",
+      "ja": "got ＝ （説得して）してもらった",
+      "ja_en": "got = (persuaded and) had done",
+      "ms": "got = berjaya memujuk"
+     },
+     "why": {
+      "en": "This verb needs to before the next verb.",
+      "ja": "この動詞は、次の動詞の前に to が必要です。",
+      "ja_en": "This verb needs to before the next verb.",
+      "ms": "Kata kerja ini memerlukan to sebelum kata kerja berikutnya."
+     }
+    },
+    {
+     "text": "let",
+     "meaning": {
+      "en": "let = allow",
+      "ja": "let ＝ 許す、〜させてあげる",
+      "ja_en": "let = allow, let do",
+      "ms": "let = membenarkan"
+     },
+     "why": {
+      "en": "let says it was allowed. Here there was no choice.",
+      "ja": "let は許可の意味です。ここは選べませんでした。",
+      "ja_en": "let means permission. Here there was no choice.",
+      "ms": "let bermaksud dibenarkan. Di sini tiada pilihan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "let = allow. make = give no choice. have = arrange. All three + person + plain verb. get + person + to + verb.",
+    "ja": "let ＝ 許す。make ＝ 無理にさせる。have ＝ してもらう。三つとも＋人＋動詞の原形。get だけ＋人＋to＋動詞。",
+    "ja_en": "let = permit. make = force. have = have done. All three + person + base verb. Only get + person + to + verb.",
+    "ms": "let = benarkan. make = paksa. have = atur supaya. Ketiga-tiganya + orang + kata dasar. get + orang + to + kata kerja."
+   }
+  },
+  {
+   "id": "giving-50",
+   "type": "choose",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "Reporting a client's wishes",
+   "prompt": "The client asked us ___ the price with anyone else.",
+   "options": [
+    {
+     "text": "not to discuss",
+     "meaning": {
+      "en": "not to discuss = the request: please don't do it",
+      "ja": "not to discuss ＝ 「しないで」という頼み",
+      "ja_en": "not to discuss = the request \"please don't do it\"",
+      "ms": "not to discuss = permintaan: jangan buat"
+     },
+     "why": {
+      "en": "ask or tell + person + (not) to + verb passes on a request.",
+      "ja": "ask / tell＋人＋(not) to＋動詞で頼みごとを伝えます。",
+      "ja_en": "ask/tell + person + (not) to + verb passes on a request.",
+      "ms": "ask atau tell + orang + (not) to + kata kerja menyampaikan permintaan."
+     }
+    },
+    {
+     "text": "don't discuss",
+     "meaning": {
+      "en": "don't discuss = an order said directly",
+      "ja": "don't discuss ＝ 直接の命令",
+      "ja_en": "don't discuss = a direct order",
+      "ms": "don't discuss = arahan terus"
+     },
+     "why": {
+      "en": "Inside a passed-on request, use not to, not don't.",
+      "ja": "伝える文の中では don't ではなく not to です。",
+      "ja_en": "Inside a reported sentence, not to rather than don't.",
+      "ms": "Dalam permintaan yang disampaikan, guna not to, bukan don't."
+     }
+    },
+    {
+     "text": "to not discussing",
+     "meaning": {
+      "en": "to not discussing = a wrong form",
+      "ja": "to not discussing ＝ まちがった形",
+      "ja_en": "to not discussing = wrong form",
+      "ms": "to not discussing = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in English.",
+      "ja": "英語にこの形はありません。",
+      "ja_en": "This form doesn't exist in English.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Passing on a request: She asked me to call back. Passing on a no: He told us not to wait.",
+    "ja": "頼みごとを伝える：She asked me to call back。「〜しないで」：He told us not to wait。",
+    "ja_en": "Passing on a request: She asked me to call back. \"Don't ~\": He told us not to wait.",
+    "ms": "Menyampaikan permintaan: She asked me to call back. Larangan: He told us not to wait."
+   }
+  },
+  {
+   "id": "giving-51",
+   "type": "build",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "Summing up a meeting",
+   "target": "The director asked why the project was late.",
+   "distractors": [
+    "did",
+    "that"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Passing on a question: He asked if we were open. He asked where the office was (no do, no question order).",
+    "ja": "質問を伝える：He asked if we were open。He asked where the office was（do も疑問の語順も使いません）。",
+    "ja_en": "Passing on a question: He asked if we were open. He asked where the office was (no do, no question order).",
+    "ms": "Menyampaikan soalan: He asked if we were open. He asked where the office was (tiada do, tiada susunan soalan)."
+   }
+  }
+ ]
+}

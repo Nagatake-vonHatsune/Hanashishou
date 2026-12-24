@@ -1,0 +1,2523 @@
+{
+ "id": "negation",
+ "kind": "grammar",
+ "icon": "🚫",
+ "order": 14,
+ "group": "trouble",
+ "title": {
+  "en": "No, not, none and without",
+  "ja": "否定：no・not・none・without",
+  "ja_en": "Negation: no, not, none, without",
+  "ms": "Penafian: no, not, none dan without"
+ },
+ "summary": {
+  "en": "Answering \"Don't you ...?\", no or not, without doing, and not all or hardly. In Japanese はい agrees with the question. In English, yes and no go with the fact.",
+  "ja": "Don't you ...? への答え方、no と not、「〜しないで」、「全部ではない」「ほとんどない」。日本語の「はい」は質問に同意しますが、英語の yes と no は事実に合わせます。",
+  "ja_en": "How to answer Don't you ...?, no and not, \"without doing\", \"not all\", \"hardly any\". Japanese hai agrees with the question, but English yes and no match the fact.",
+  "ms": "Menjawab \"Don't you ...?\", no atau not, tanpa membuat sesuatu, serta tidak semua atau hampir tidak. Dalam bahasa Inggeris, yes dan no mengikut fakta, bukan mengikut soalan."
+ },
+ "topics": {
+  "answers": {
+   "en": "Yes or no to a negative question",
+   "ja": "否定の質問に yes か no か",
+   "ja_en": "Yes or no to a negative question",
+   "ms": "Yes atau no untuk soalan negatif"
+  },
+  "no_not": {
+   "en": "no, not, any, none, nobody",
+   "ja": "no, not, any, none, nobody",
+   "ja_en": "no, not, any, none, nobody",
+   "ms": "no, not, any, none, nobody"
+  },
+  "without": {
+   "en": "without, instead of, not doing",
+   "ja": "〜しないで・〜の代わりに",
+   "ja_en": "Without ~, instead of ~",
+   "ms": "Tanpa, sebaliknya, tidak membuat"
+  },
+  "partial": {
+   "en": "Not all, not always, hardly",
+   "ja": "全部ではない・いつもではない・ほとんどない",
+   "ja_en": "Not all, not always, hardly",
+   "ms": "Tidak semua, tidak selalu, hampir tidak"
+  }
+ },
+ "items": [
+  {
+   "id": "negation-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"Don't you drink coffee?\" You never drink it.",
+   "prompt": "___, I prefer tea.",
+   "options": [
+    {
+     "text": "No, I don't",
+     "meaning": {
+      "en": "No, I don't = the fact is negative",
+      "ja": "No, I don't ＝ 事実は「しない」",
+      "ja_en": "No, I don't = the fact is \"I don't\"",
+      "ms": "No, I don't = faktanya negatif: tidak"
+     },
+     "why": {
+      "en": "yes with a positive, no with a negative: the answer matches the fact.",
+      "ja": "yes は肯定、no は否定と組み、事実に合っています。",
+      "ja_en": "yes pairs with positive, no with negative; it matches the fact.",
+      "ms": "yes dengan positif, no dengan negatif: jawapan sepadan dengan fakta."
+     }
+    },
+    {
+     "text": "Yes, I don't",
+     "meaning": {
+      "en": "Yes, I don't = yes with a negative, not English",
+      "ja": "Yes, I don't ＝ yes と否定の組み合わせ（英語にない）",
+      "ja_en": "Yes, I don't = a pairing of yes and negative (not in English)",
+      "ms": "Yes, I don't = yes dengan negatif, salah"
+     },
+     "why": {
+      "en": "In English yes never goes with a negative sentence, or no with a positive one.",
+      "ja": "英語では yes と否定文、no と肯定文は組みません。",
+      "ja_en": "In English yes doesn't pair with a negative or no with a positive.",
+      "ms": "Dalam bahasa Inggeris yes tidak digabung dengan ayat negatif, atau no dengan ayat positif."
+     }
+    },
+    {
+     "text": "Yes, I do",
+     "meaning": {
+      "en": "Yes, I do = the fact is positive",
+      "ja": "Yes, I do ＝ 事実は「する・した」",
+      "ja_en": "Yes, I do = the fact is positive",
+      "ms": "Yes, I do = faktanya positif: memang ya"
+     },
+     "why": {
+      "en": "This gives the opposite fact from the one in the sentence that follows.",
+      "ja": "後の文の内容と反対の事実になります。",
+      "ja_en": "It becomes the fact opposite to the sentence that follows.",
+      "ms": "Ini menyatakan fakta yang bertentangan dengan ayat selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Answer the fact, not the question. Yes goes with a positive sentence (Yes, I do). No goes with a negative one (No, I don't).",
+    "ja": "質問ではなく事実に答えます。yes の後は肯定（Yes, I do）、no の後は否定（No, I don't）。",
+    "ja_en": "Answer the fact, not the question. After yes, positive (Yes, I do); after no, negative (No, I don't).",
+    "ms": "Jawab fakta, bukan soalan. Yes diikuti ayat positif (Yes, I do). No diikuti ayat negatif (No, I don't)."
+   }
+  },
+  {
+   "id": "negation-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"Don't you live in Subang?\" You live there.",
+   "prompt": "___, near the station.",
+   "options": [
+    {
+     "text": "Yes, I do",
+     "meaning": {
+      "en": "Yes, I do = the fact is positive",
+      "ja": "Yes, I do ＝ 事実は「する・した」",
+      "ja_en": "Yes, I do = the fact is positive",
+      "ms": "Yes, I do = faktanya positif: memang ya"
+     },
+     "why": {
+      "en": "yes with a positive, no with a negative: the answer matches the fact.",
+      "ja": "yes は肯定、no は否定と組み、事実に合っています。",
+      "ja_en": "yes pairs with positive, no with negative; it matches the fact.",
+      "ms": "yes dengan positif, no dengan negatif: jawapan sepadan dengan fakta."
+     }
+    },
+    {
+     "text": "No, I do",
+     "meaning": {
+      "en": "No, I do = no with a positive, not English",
+      "ja": "No, I do ＝ no と肯定の組み合わせ（英語にない）",
+      "ja_en": "No, I do = a pairing of no and positive (not in English)",
+      "ms": "No, I do = no dengan positif, salah"
+     },
+     "why": {
+      "en": "In English yes never goes with a negative sentence, or no with a positive one.",
+      "ja": "英語では yes と否定文、no と肯定文は組みません。",
+      "ja_en": "In English yes doesn't pair with a negative or no with a positive.",
+      "ms": "Dalam bahasa Inggeris yes tidak digabung dengan ayat negatif, atau no dengan ayat positif."
+     }
+    },
+    {
+     "text": "No, I don't",
+     "meaning": {
+      "en": "No, I don't = the fact is negative",
+      "ja": "No, I don't ＝ 事実は「しない」",
+      "ja_en": "No, I don't = the fact is \"I don't\"",
+      "ms": "No, I don't = faktanya negatif: tidak"
+     },
+     "why": {
+      "en": "This gives the opposite fact from the one in the sentence that follows.",
+      "ja": "後の文の内容と反対の事実になります。",
+      "ja_en": "It becomes the fact opposite to the sentence that follows.",
+      "ms": "Ini menyatakan fakta yang bertentangan dengan ayat selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Answer the fact, not the question. Yes goes with a positive sentence (Yes, I do). No goes with a negative one (No, I don't).",
+    "ja": "質問ではなく事実に答えます。yes の後は肯定（Yes, I do）、no の後は否定（No, I don't）。",
+    "ja_en": "Answer the fact, not the question. After yes, positive (Yes, I do); after no, negative (No, I don't).",
+    "ms": "Jawab fakta, bukan soalan. Yes diikuti ayat positif (Yes, I do). No diikuti ayat negatif (No, I don't)."
+   }
+  },
+  {
+   "id": "negation-03",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"Isn't Kenji coming to lunch?\" He is in a meeting.",
+   "prompt": "___. He's in a meeting.",
+   "options": [
+    {
+     "text": "No, he isn't",
+     "meaning": {
+      "en": "No, he isn't = the fact is negative",
+      "ja": "No, he isn't ＝ 事実は「ちがいます」",
+      "ja_en": "No, he isn't = the fact is \"he isn't\"",
+      "ms": "No, he isn't = faktanya negatif"
+     },
+     "why": {
+      "en": "yes with a positive, no with a negative: the answer matches the fact.",
+      "ja": "yes は肯定、no は否定と組み、事実に合っています。",
+      "ja_en": "yes pairs with positive, no with negative; it matches the fact.",
+      "ms": "yes dengan positif, no dengan negatif: jawapan sepadan dengan fakta."
+     }
+    },
+    {
+     "text": "Yes, he isn't",
+     "meaning": {
+      "en": "Yes, he isn't = yes with a negative, not English",
+      "ja": "Yes, he isn't ＝ yes と否定の組み合わせ（英語にない）",
+      "ja_en": "Yes, he isn't = a pairing of yes and negative (not in English)",
+      "ms": "Yes, he isn't = yes dengan negatif, salah"
+     },
+     "why": {
+      "en": "In English yes never goes with a negative sentence, or no with a positive one.",
+      "ja": "英語では yes と否定文、no と肯定文は組みません。",
+      "ja_en": "In English yes doesn't pair with a negative or no with a positive.",
+      "ms": "Dalam bahasa Inggeris yes tidak digabung dengan ayat negatif, atau no dengan ayat positif."
+     }
+    },
+    {
+     "text": "Yes, he is",
+     "meaning": {
+      "en": "Yes, he is = the fact is positive",
+      "ja": "Yes, he is ＝ 事実は「そうです」",
+      "ja_en": "Yes, he is = the fact is \"he is\"",
+      "ms": "Yes, he is = faktanya positif"
+     },
+     "why": {
+      "en": "This gives the opposite fact from the one in the sentence that follows.",
+      "ja": "後の文の内容と反対の事実になります。",
+      "ja_en": "It becomes the fact opposite to the sentence that follows.",
+      "ms": "Ini menyatakan fakta yang bertentangan dengan ayat selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Answer the fact, not the question. Yes goes with a positive sentence (Yes, I do). No goes with a negative one (No, I don't).",
+    "ja": "質問ではなく事実に答えます。yes の後は肯定（Yes, I do）、no の後は否定（No, I don't）。",
+    "ja_en": "Answer the fact, not the question. After yes, positive (Yes, I do); after no, negative (No, I don't).",
+    "ms": "Jawab fakta, bukan soalan. Yes diikuti ayat positif (Yes, I do). No diikuti ayat negatif (No, I don't)."
+   }
+  },
+  {
+   "id": "negation-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"Isn't he the new manager?\" He started last week.",
+   "prompt": "___. He started last week.",
+   "options": [
+    {
+     "text": "Yes, he is",
+     "meaning": {
+      "en": "Yes, he is = the fact is positive",
+      "ja": "Yes, he is ＝ 事実は「そうです」",
+      "ja_en": "Yes, he is = the fact is \"he is\"",
+      "ms": "Yes, he is = faktanya positif"
+     },
+     "why": {
+      "en": "yes with a positive, no with a negative: the answer matches the fact.",
+      "ja": "yes は肯定、no は否定と組み、事実に合っています。",
+      "ja_en": "yes pairs with positive, no with negative; it matches the fact.",
+      "ms": "yes dengan positif, no dengan negatif: jawapan sepadan dengan fakta."
+     }
+    },
+    {
+     "text": "No, he is",
+     "meaning": {
+      "en": "No, he is = no with a positive, not English",
+      "ja": "No, he is ＝ no と肯定の組み合わせ（英語にない）",
+      "ja_en": "No, he is = a pairing of no and positive (not in English)",
+      "ms": "No, he is = no dengan positif, salah"
+     },
+     "why": {
+      "en": "In English yes never goes with a negative sentence, or no with a positive one.",
+      "ja": "英語では yes と否定文、no と肯定文は組みません。",
+      "ja_en": "In English yes doesn't pair with a negative or no with a positive.",
+      "ms": "Dalam bahasa Inggeris yes tidak digabung dengan ayat negatif, atau no dengan ayat positif."
+     }
+    },
+    {
+     "text": "No, he isn't",
+     "meaning": {
+      "en": "No, he isn't = the fact is negative",
+      "ja": "No, he isn't ＝ 事実は「ちがいます」",
+      "ja_en": "No, he isn't = the fact is \"he isn't\"",
+      "ms": "No, he isn't = faktanya negatif"
+     },
+     "why": {
+      "en": "This gives the opposite fact from the one in the sentence that follows.",
+      "ja": "後の文の内容と反対の事実になります。",
+      "ja_en": "It becomes the fact opposite to the sentence that follows.",
+      "ms": "Ini menyatakan fakta yang bertentangan dengan ayat selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Answer the fact, not the question. Yes goes with a positive sentence (Yes, I do). No goes with a negative one (No, I don't).",
+    "ja": "質問ではなく事実に答えます。yes の後は肯定（Yes, I do）、no の後は否定（No, I don't）。",
+    "ja_en": "Answer the fact, not the question. After yes, positive (Yes, I do); after no, negative (No, I don't).",
+    "ms": "Jawab fakta, bukan soalan. Yes diikuti ayat positif (Yes, I do). No diikuti ayat negatif (No, I don't)."
+   }
+  },
+  {
+   "id": "negation-05",
+   "type": "choose",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"Would you mind if I opened the window?\" You are happy with that.",
+   "prompt": "___. It's hot in here.",
+   "options": [
+    {
+     "text": "Not at all",
+     "meaning": {
+      "en": "Not at all = it's no problem",
+      "ja": "Not at all ＝ かまいません",
+      "ja_en": "Not at all = I don't mind",
+      "ms": "Not at all = tiada masalah langsung"
+     },
+     "why": {
+      "en": "It says there is no problem.",
+      "ja": "「かまいません」という意味です。",
+      "ja_en": "It means \"I don't mind\".",
+      "ms": "Ini bermaksud tiada masalah."
+     }
+    },
+    {
+     "text": "Yes, I do mind",
+     "meaning": {
+      "en": "Yes, I do mind = it is a problem for me",
+      "ja": "Yes, I do mind ＝ はい、困ります",
+      "ja_en": "Yes, I do mind = yes, I mind",
+      "ms": "Yes, I do mind = ya, saya keberatan"
+     },
+     "why": {
+      "en": "Yes here says that you do mind, so it sounds like a refusal.",
+      "ja": "ここの Yes は「困ります」という意味で、断りに聞こえます。",
+      "ja_en": "Yes here means \"I do mind\" and sounds like a refusal.",
+      "ms": "Yes di sini bermaksud anda keberatan, jadi kedengaran seperti menolak."
+     }
+    },
+    {
+     "text": "Yes, of course",
+     "meaning": {
+      "en": "Yes, of course = here: of course I mind",
+      "ja": "Yes, of course ＝ ここでは「もちろん困ります」",
+      "ja_en": "Yes, of course = here \"of course I mind\"",
+      "ms": "Yes, of course = di sini: tentulah saya keberatan"
+     },
+     "why": {
+      "en": "Yes here says that you do mind, so it sounds like a refusal.",
+      "ja": "ここの Yes は「困ります」という意味で、断りに聞こえます。",
+      "ja_en": "Yes here means \"I do mind\" and sounds like a refusal.",
+      "ms": "Yes di sini bermaksud anda keberatan, jadi kedengaran seperti menolak."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Would you mind ...? asks \"is it a problem?\" So Not at all or No, go ahead means it is fine.",
+    "ja": "Would you mind ...? は「困りますか」という質問です。Not at all や No, go ahead で「いいですよ」になります。",
+    "ja_en": "Would you mind ...? asks \"is it a problem?\" Not at all or No, go ahead means \"it's fine\".",
+    "ms": "Would you mind ...? bertanya \"adakah ini masalah?\" Jadi Not at all atau No, go ahead bermaksud boleh."
+   }
+  },
+  {
+   "id": "negation-06",
+   "type": "fix",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"Do you mind if I sit here?\" The seat is free.",
+   "sentence": "[Yes, please], the seat is free.",
+   "options": [
+    {
+     "text": "Not at all",
+     "meaning": {
+      "en": "Not at all = it's no problem",
+      "ja": "Not at all ＝ かまいません",
+      "ja_en": "Not at all = I don't mind",
+      "ms": "Not at all = tiada masalah langsung"
+     },
+     "why": {
+      "en": "It says there is no problem.",
+      "ja": "「かまいません」という意味です。",
+      "ja_en": "It means \"I don't mind\".",
+      "ms": "Ini bermaksud tiada masalah."
+     }
+    },
+    {
+     "text": "Yes, I do mind",
+     "meaning": {
+      "en": "Yes, I do mind = it is a problem for me",
+      "ja": "Yes, I do mind ＝ はい、困ります",
+      "ja_en": "Yes, I do mind = yes, I mind",
+      "ms": "Yes, I do mind = ya, saya keberatan"
+     },
+     "why": {
+      "en": "Yes here says that you do mind, so it sounds like a refusal.",
+      "ja": "ここの Yes は「困ります」という意味で、断りに聞こえます。",
+      "ja_en": "Yes here means \"I do mind\" and sounds like a refusal.",
+      "ms": "Yes di sini bermaksud anda keberatan, jadi kedengaran seperti menolak."
+     }
+    },
+    {
+     "text": "Yes, of course",
+     "meaning": {
+      "en": "Yes, of course = here: of course I mind",
+      "ja": "Yes, of course ＝ ここでは「もちろん困ります」",
+      "ja_en": "Yes, of course = here \"of course I mind\"",
+      "ms": "Yes, of course = di sini: tentulah saya keberatan"
+     },
+     "why": {
+      "en": "Yes here says that you do mind, so it sounds like a refusal.",
+      "ja": "ここの Yes は「困ります」という意味で、断りに聞こえます。",
+      "ja_en": "Yes here means \"I do mind\" and sounds like a refusal.",
+      "ms": "Yes di sini bermaksud anda keberatan, jadi kedengaran seperti menolak."
+     }
+    }
+   ],
+   "corrected": "Not at all, the seat is free.",
+   "rule": {
+    "en": "Would you mind ...? asks \"is it a problem?\" So Not at all or No, go ahead means it is fine.",
+    "ja": "Would you mind ...? は「困りますか」という質問です。Not at all や No, go ahead で「いいですよ」になります。",
+    "ja_en": "Would you mind ...? asks \"is it a problem?\" Not at all or No, go ahead means \"it's fine\".",
+    "ms": "Would you mind ...? bertanya \"adakah ini masalah?\" Jadi Not at all atau No, go ahead bermaksud boleh."
+   }
+  },
+  {
+   "id": "negation-07",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"I don't like spicy food.\" You feel the same.",
+   "prompt": "___. Let's order something mild.",
+   "options": [
+    {
+     "text": "Neither do I",
+     "meaning": {
+      "en": "Neither do I = me too, after a negative with do",
+      "ja": "Neither do I ＝ 私も〜ない（do の文の後）",
+      "ja_en": "Neither do I = me neither (after a do sentence)",
+      "ms": "Neither do I = saya juga tidak, selepas ayat dengan do"
+     },
+     "why": {
+      "en": "Neither do I matches the sentence before it: positive with positive, negative with negative.",
+      "ja": "前の文の肯定・否定に Neither do I が合っています。",
+      "ja_en": "Neither do I matches the positive/negative of the previous sentence.",
+      "ms": "Neither do I sepadan dengan ayat sebelumnya: positif dengan positif, negatif dengan negatif."
+     }
+    },
+    {
+     "text": "So do I",
+     "meaning": {
+      "en": "So do I = me too, after a positive with do",
+      "ja": "So do I ＝ 私も（do の文の後）",
+      "ja_en": "So do I = me too (after a do sentence)",
+      "ms": "So do I = saya juga, selepas ayat positif dengan do"
+     },
+     "why": {
+      "en": "So do I agrees with a positive sentence, but this one is negative.",
+      "ja": "So do I は肯定の文に合わせる形ですが、前の文は否定です。",
+      "ja_en": "So do I goes with a positive sentence, but the previous one is negative.",
+      "ms": "So do I bersetuju dengan ayat positif, tetapi ayat ini negatif."
+     }
+    },
+    {
+     "text": "Neither am I",
+     "meaning": {
+      "en": "Neither am I = me too, after a negative with be",
+      "ja": "Neither am I ＝ 私も〜ない（be の文の後）",
+      "ja_en": "Neither am I = me neither (after a be sentence)",
+      "ms": "Neither am I = saya juga tidak, selepas ayat dengan be"
+     },
+     "why": {
+      "en": "The small verb must match the first sentence: like → do, am → am, was → was.",
+      "ja": "前の文の動詞に合わせます：like → do, am → am, was → was。",
+      "ja_en": "Match the verb of the first sentence: like → do, am → am, was → was.",
+      "ms": "Kata kerja kecil mesti sepadan dengan ayat pertama: like → do, am → am, was → was."
+     }
+    }
+   ],
+   "rule": {
+    "en": "So do I agrees with a positive sentence. Neither do I (or I don't either) agrees with a negative one.",
+    "ja": "So do I は肯定の文に、Neither do I（I don't either）は否定の文に「私も」と言うときです。",
+    "ja_en": "So do I says \"me too\" to a positive sentence; Neither do I (I don't either) to a negative one.",
+    "ms": "So do I bersetuju dengan ayat positif. Neither do I (atau I don't either) bersetuju dengan ayat negatif."
+   }
+  },
+  {
+   "id": "negation-08",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"I'm not free on Friday.\" You feel the same.",
+   "prompt": "___. How about Monday?",
+   "options": [
+    {
+     "text": "Neither am I",
+     "meaning": {
+      "en": "Neither am I = me too, after a negative with be",
+      "ja": "Neither am I ＝ 私も〜ない（be の文の後）",
+      "ja_en": "Neither am I = me neither (after a be sentence)",
+      "ms": "Neither am I = saya juga tidak, selepas ayat dengan be"
+     },
+     "why": {
+      "en": "Neither am I matches the sentence before it: positive with positive, negative with negative.",
+      "ja": "前の文の肯定・否定に Neither am I が合っています。",
+      "ja_en": "Neither am I matches the positive/negative of the previous sentence.",
+      "ms": "Neither am I sepadan dengan ayat sebelumnya: positif dengan positif, negatif dengan negatif."
+     }
+    },
+    {
+     "text": "Neither do I",
+     "meaning": {
+      "en": "Neither do I = me too, after a negative with do",
+      "ja": "Neither do I ＝ 私も〜ない（do の文の後）",
+      "ja_en": "Neither do I = me neither (after a do sentence)",
+      "ms": "Neither do I = saya juga tidak, selepas ayat dengan do"
+     },
+     "why": {
+      "en": "The small verb must match the first sentence: like → do, am → am, was → was.",
+      "ja": "前の文の動詞に合わせます：like → do, am → am, was → was。",
+      "ja_en": "Match the verb of the first sentence: like → do, am → am, was → was.",
+      "ms": "Kata kerja kecil mesti sepadan dengan ayat pertama: like → do, am → am, was → was."
+     }
+    },
+    {
+     "text": "So am I",
+     "meaning": {
+      "en": "So am I = me too, after a positive with be",
+      "ja": "So am I ＝ 私も（be の文の後）",
+      "ja_en": "So am I = me too (after a be sentence)",
+      "ms": "So am I = saya juga, selepas ayat positif dengan be"
+     },
+     "why": {
+      "en": "So am I agrees with a positive sentence, but this one is negative.",
+      "ja": "So am I は肯定の文に合わせる形ですが、前の文は否定です。",
+      "ja_en": "So am I goes with a positive sentence, but the previous one is negative.",
+      "ms": "So am I bersetuju dengan ayat positif, tetapi ayat ini negatif."
+     }
+    }
+   ],
+   "rule": {
+    "en": "So do I agrees with a positive sentence. Neither do I (or I don't either) agrees with a negative one.",
+    "ja": "So do I は肯定の文に、Neither do I（I don't either）は否定の文に「私も」と言うときです。",
+    "ja_en": "So do I says \"me too\" to a positive sentence; Neither do I (I don't either) to a negative one.",
+    "ms": "So do I bersetuju dengan ayat positif. Neither do I (atau I don't either) bersetuju dengan ayat negatif."
+   }
+  },
+  {
+   "id": "negation-09",
+   "type": "fix",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"I didn't see the email.\" You missed it as well.",
+   "sentence": "I didn't see it [too].",
+   "options": [
+    {
+     "text": "either",
+     "meaning": {
+      "en": "either = too, in a negative sentence",
+      "ja": "either ＝ （否定文で）〜も",
+      "ja_en": "either = (in negatives) also",
+      "ms": "either = juga, dalam ayat negatif"
+     },
+     "why": {
+      "en": "either matches the sentence before it: positive with positive, negative with negative.",
+      "ja": "前の文の肯定・否定に either が合っています。",
+      "ja_en": "either matches the positive/negative of the previous sentence.",
+      "ms": "either sepadan dengan ayat sebelumnya: positif dengan positif, negatif dengan negatif."
+     }
+    },
+    {
+     "text": "also",
+     "meaning": {
+      "en": "also = in addition, before the verb",
+      "ja": "also ＝ さらに（動詞の前）",
+      "ja_en": "also = in addition (before the verb)",
+      "ms": "also = juga, sebelum kata kerja"
+     },
+     "why": {
+      "en": "also agrees with a positive sentence, but this one is negative.",
+      "ja": "also は肯定の文に合わせる形ですが、前の文は否定です。",
+      "ja_en": "also goes with a positive sentence, but the previous one is negative.",
+      "ms": "also bersetuju dengan ayat positif, tetapi ayat ini negatif."
+     }
+    },
+    {
+     "text": "neither",
+     "meaning": {
+      "en": "neither = not one of the two",
+      "ja": "neither ＝ 二つともちがう",
+      "ja_en": "neither = neither of two",
+      "ms": "neither = kedua-duanya tidak"
+     },
+     "why": {
+      "en": "Two negative words. English needs only one.",
+      "ja": "否定が二つあります。英語では一つだけです。",
+      "ja_en": "There are two negatives. English needs only one.",
+      "ms": "Ada dua kata nafi. Bahasa Inggeris perlu satu sahaja."
+     }
+    }
+   ],
+   "corrected": "I didn't see it either.",
+   "rule": {
+    "en": "So do I agrees with a positive sentence. Neither do I (or I don't either) agrees with a negative one.",
+    "ja": "So do I は肯定の文に、Neither do I（I don't either）は否定の文に「私も」と言うときです。",
+    "ja_en": "So do I says \"me too\" to a positive sentence; Neither do I (I don't either) to a negative one.",
+    "ms": "So do I bersetuju dengan ayat positif. Neither do I (atau I don't either) bersetuju dengan ayat negatif."
+   }
+  },
+  {
+   "id": "negation-10",
+   "type": "choose",
+   "band": 4,
+   "topic": "answers",
+   "context": "\"You haven't signed the contract, have you?\" You have not signed it.",
+   "prompt": "___. I'm still checking page three.",
+   "options": [
+    {
+     "text": "No, I haven't",
+     "meaning": {
+      "en": "No, I haven't = the fact is negative",
+      "ja": "No, I haven't ＝ 事実は「しない」",
+      "ja_en": "No, I haven't = the fact is \"I don't\"",
+      "ms": "No, I haven't = faktanya negatif: tidak"
+     },
+     "why": {
+      "en": "yes with a positive, no with a negative: the answer matches the fact.",
+      "ja": "yes は肯定、no は否定と組み、事実に合っています。",
+      "ja_en": "yes pairs with positive, no with negative; it matches the fact.",
+      "ms": "yes dengan positif, no dengan negatif: jawapan sepadan dengan fakta."
+     }
+    },
+    {
+     "text": "Yes, I haven't",
+     "meaning": {
+      "en": "Yes, I haven't = yes with a negative, not English",
+      "ja": "Yes, I haven't ＝ yes と否定の組み合わせ（英語にない）",
+      "ja_en": "Yes, I haven't = a pairing of yes and negative (not in English)",
+      "ms": "Yes, I haven't = yes dengan negatif, salah"
+     },
+     "why": {
+      "en": "In English yes never goes with a negative sentence, or no with a positive one.",
+      "ja": "英語では yes と否定文、no と肯定文は組みません。",
+      "ja_en": "In English yes doesn't pair with a negative or no with a positive.",
+      "ms": "Dalam bahasa Inggeris yes tidak digabung dengan ayat negatif, atau no dengan ayat positif."
+     }
+    },
+    {
+     "text": "Yes, I have",
+     "meaning": {
+      "en": "Yes, I have = the fact is positive",
+      "ja": "Yes, I have ＝ 事実は「する・した」",
+      "ja_en": "Yes, I have = the fact is positive",
+      "ms": "Yes, I have = faktanya positif: memang ya"
+     },
+     "why": {
+      "en": "This gives the opposite fact from the one in the sentence that follows.",
+      "ja": "後の文の内容と反対の事実になります。",
+      "ja_en": "It becomes the fact opposite to the sentence that follows.",
+      "ms": "Ini menyatakan fakta yang bertentangan dengan ayat selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Answer the fact, not the question. Yes goes with a positive sentence (Yes, I do). No goes with a negative one (No, I don't).",
+    "ja": "質問ではなく事実に答えます。yes の後は肯定（Yes, I do）、no の後は否定（No, I don't）。",
+    "ja_en": "Answer the fact, not the question. After yes, positive (Yes, I do); after no, negative (No, I don't).",
+    "ms": "Jawab fakta, bukan soalan. Yes diikuti ayat positif (Yes, I do). No diikuti ayat negatif (No, I don't)."
+   }
+  },
+  {
+   "id": "negation-11",
+   "type": "build",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"Aren't you hungry?\" You ate already.",
+   "target": "No, I'm not, I had a late lunch.",
+   "distractors": [
+    "Yes",
+    "am"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Answer the fact, not the question. Yes goes with a positive sentence (Yes, I do). No goes with a negative one (No, I don't).",
+    "ja": "質問ではなく事実に答えます。yes の後は肯定（Yes, I do）、no の後は否定（No, I don't）。",
+    "ja_en": "Answer the fact, not the question. After yes, positive (Yes, I do); after no, negative (No, I don't).",
+    "ms": "Jawab fakta, bukan soalan. Yes diikuti ayat positif (Yes, I do). No diikuti ayat negatif (No, I don't)."
+   }
+  },
+  {
+   "id": "negation-12",
+   "type": "build",
+   "band": 4,
+   "topic": "answers",
+   "context": "Agreeing with a colleague's doubt",
+   "target": "I'm not sure about the date either.",
+   "distractors": [
+    "too",
+    "neither"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "So do I agrees with a positive sentence. Neither do I (or I don't either) agrees with a negative one.",
+    "ja": "So do I は肯定の文に、Neither do I（I don't either）は否定の文に「私も」と言うときです。",
+    "ja_en": "So do I says \"me too\" to a positive sentence; Neither do I (I don't either) to a negative one.",
+    "ms": "So do I bersetuju dengan ayat positif. Neither do I (atau I don't either) bersetuju dengan ayat negatif."
+   }
+  },
+  {
+   "id": "negation-13",
+   "type": "choose",
+   "band": 2,
+   "topic": "no_not",
+   "context": "Calling a taxi stand",
+   "prompt": "I'm sorry, there are ___ taxis at the moment.",
+   "options": [
+    {
+     "text": "no",
+     "meaning": {
+      "en": "no = zero, before a noun",
+      "ja": "no ＝ 〜がない（名詞の前）",
+      "ja_en": "no = there is no ~ (before a noun)",
+      "ms": "no = tiada, sebelum kata nama"
+     },
+     "why": {
+      "en": "no fits the kind of word that follows.",
+      "ja": "後に続く言葉の種類に no が合っています。",
+      "ja_en": "no matches the kind of word that follows.",
+      "ms": "no sesuai dengan jenis perkataan selepasnya."
+     }
+    },
+    {
+     "text": "not",
+     "meaning": {
+      "en": "not = the word that denies a verb or adjective",
+      "ja": "not ＝ 動詞・形容詞の否定",
+      "ja_en": "not = negation of a verb/adjective",
+      "ms": "not = tidak, untuk kata kerja atau adjektif"
+     },
+     "why": {
+      "en": "not can't stand straight before this noun. Use no, or not any.",
+      "ja": "not はこの名詞の前に直接置けません。no か not any です。",
+      "ja_en": "not can't be put directly before this noun. no or not any.",
+      "ms": "not tidak boleh terus sebelum kata nama ini. Guna no, atau not any."
+     }
+    },
+    {
+     "text": "none",
+     "meaning": {
+      "en": "none = not one, standing alone",
+      "ja": "none ＝ 一つもない（一語で）",
+      "ja_en": "none = not one (alone)",
+      "ms": "none = tiada satu pun, berdiri sendiri"
+     },
+     "why": {
+      "en": "none stands alone or before of. It can't go before a noun or a verb.",
+      "ja": "none は一語か none of の形で使い、名詞や動詞の前には置きません。",
+      "ja_en": "none is used alone or as none of; not before a noun or verb.",
+      "ms": "none berdiri sendiri atau sebelum of. Ia tidak boleh sebelum kata nama atau kata kerja."
+     }
+    }
+   ],
+   "rule": {
+    "en": "no + noun (no time). not + verb, adjective or a, the, any (not ready, not any time). none stands alone.",
+    "ja": "no＋名詞（no time）。not＋動詞・形容詞・a, the, any（not ready）。none は一語で使います。",
+    "ja_en": "no + noun (no time). not + verb, adjective, a, the, any (not ready). none is used by itself.",
+    "ms": "no + kata nama (no time). not + kata kerja, kata adjektif atau a, the, any (not ready). none berdiri sendiri."
+   }
+  },
+  {
+   "id": "negation-14",
+   "type": "choose",
+   "band": 2,
+   "topic": "no_not",
+   "context": "Checking on a room",
+   "prompt": "The room is ___ ready yet.",
+   "options": [
+    {
+     "text": "not",
+     "meaning": {
+      "en": "not = the word that denies a verb or adjective",
+      "ja": "not ＝ 動詞・形容詞の否定",
+      "ja_en": "not = negation of a verb/adjective",
+      "ms": "not = tidak, untuk kata kerja atau adjektif"
+     },
+     "why": {
+      "en": "not fits the kind of word that follows.",
+      "ja": "後に続く言葉の種類に not が合っています。",
+      "ja_en": "not matches the kind of word that follows.",
+      "ms": "not sesuai dengan jenis perkataan selepasnya."
+     }
+    },
+    {
+     "text": "no",
+     "meaning": {
+      "en": "no = zero, before a noun",
+      "ja": "no ＝ 〜がない（名詞の前）",
+      "ja_en": "no = there is no ~ (before a noun)",
+      "ms": "no = tiada, sebelum kata nama"
+     },
+     "why": {
+      "en": "no goes before a noun. Here a verb or an adjective follows, so use not.",
+      "ja": "no は名詞の前です。ここは動詞か形容詞なので not です。",
+      "ja_en": "no goes before a noun. Here it's a verb or adjective, so not.",
+      "ms": "no diletakkan sebelum kata nama. Di sini kata kerja atau adjektif menyusul, jadi guna not."
+     }
+    },
+    {
+     "text": "none",
+     "meaning": {
+      "en": "none = not one, standing alone",
+      "ja": "none ＝ 一つもない（一語で）",
+      "ja_en": "none = not one (alone)",
+      "ms": "none = tiada satu pun, berdiri sendiri"
+     },
+     "why": {
+      "en": "none stands alone or before of. It can't go before a noun or a verb.",
+      "ja": "none は一語か none of の形で使い、名詞や動詞の前には置きません。",
+      "ja_en": "none is used alone or as none of; not before a noun or verb.",
+      "ms": "none berdiri sendiri atau sebelum of. Ia tidak boleh sebelum kata nama atau kata kerja."
+     }
+    }
+   ],
+   "rule": {
+    "en": "no + noun (no time). not + verb, adjective or a, the, any (not ready, not any time). none stands alone.",
+    "ja": "no＋名詞（no time）。not＋動詞・形容詞・a, the, any（not ready）。none は一語で使います。",
+    "ja_en": "no + noun (no time). not + verb, adjective, a, the, any (not ready). none is used by itself.",
+    "ms": "no + kata nama (no time). not + kata kerja, kata adjektif atau a, the, any (not ready). none berdiri sendiri."
+   }
+  },
+  {
+   "id": "negation-15",
+   "type": "fix",
+   "band": 2,
+   "topic": "no_not",
+   "context": "At a customs counter",
+   "sentence": "I don't have [nothing] to declare.",
+   "options": [
+    {
+     "text": "anything",
+     "meaning": {
+      "en": "anything = one thing, after not",
+      "ja": "anything ＝ （否定で）何も",
+      "ja_en": "anything = (in negatives) anything",
+      "ms": "anything = apa-apa, selepas not"
+     },
+     "why": {
+      "en": "The sentence has exactly one negative word.",
+      "ja": "否定の言葉が一つだけです。",
+      "ja_en": "There's only one negative word.",
+      "ms": "Ayat ini mempunyai satu kata nafi sahaja."
+     }
+    },
+    {
+     "text": "something",
+     "meaning": {
+      "en": "something = one thing",
+      "ja": "something ＝ 何か",
+      "ja_en": "something = something",
+      "ms": "something = sesuatu"
+     },
+     "why": {
+      "en": "something makes the sentence positive, but the meaning is negative.",
+      "ja": "something だと肯定になりますが、言いたいことは否定です。",
+      "ja_en": "With something it becomes positive, but the meaning is negative.",
+      "ms": "something menjadikan ayat positif, tetapi maksudnya negatif."
+     }
+    },
+    {
+     "text": "none",
+     "meaning": {
+      "en": "none = not one, standing alone",
+      "ja": "none ＝ 一つもない（一語で）",
+      "ja_en": "none = not one (alone)",
+      "ms": "none = tiada satu pun, berdiri sendiri"
+     },
+     "why": {
+      "en": "Two negative words. English needs only one.",
+      "ja": "否定が二つあります。英語では一つだけです。",
+      "ja_en": "There are two negatives. English needs only one.",
+      "ms": "Ada dua kata nafi. Bahasa Inggeris perlu satu sahaja."
+     }
+    }
+   ],
+   "corrected": "I don't have anything to declare.",
+   "rule": {
+    "en": "One no-word is enough: I don't have anything, or I have nothing. Not: I don't have nothing.",
+    "ja": "否定の言葉は一つだけ：I don't have anything か I have nothing。I don't have nothing とは言いません。",
+    "ja_en": "Only one negative word: I don't have anything or I have nothing. Not: I don't have nothing.",
+    "ms": "Satu kata nafi sahaja: I don't have anything, atau I have nothing. Bukan: I don't have nothing."
+   }
+  },
+  {
+   "id": "negation-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "no_not",
+   "context": "Checking the office at night",
+   "prompt": "I looked in every room, but I didn't see ___.",
+   "options": [
+    {
+     "text": "anybody",
+     "meaning": {
+      "en": "anybody = one person, after not",
+      "ja": "anybody ＝ （否定で）だれも",
+      "ja_en": "anybody = (in negatives) anybody",
+      "ms": "anybody = sesiapa, selepas not"
+     },
+     "why": {
+      "en": "The sentence has exactly one negative word.",
+      "ja": "否定の言葉が一つだけです。",
+      "ja_en": "There's only one negative word.",
+      "ms": "Ayat ini mempunyai satu kata nafi sahaja."
+     }
+    },
+    {
+     "text": "nobody",
+     "meaning": {
+      "en": "nobody = not one person",
+      "ja": "nobody ＝ だれも〜ない",
+      "ja_en": "nobody = no one",
+      "ms": "nobody = tiada sesiapa"
+     },
+     "why": {
+      "en": "Two negative words. English needs only one.",
+      "ja": "否定が二つあります。英語では一つだけです。",
+      "ja_en": "There are two negatives. English needs only one.",
+      "ms": "Ada dua kata nafi. Bahasa Inggeris perlu satu sahaja."
+     }
+    },
+    {
+     "text": "somebody",
+     "meaning": {
+      "en": "somebody = one person",
+      "ja": "somebody ＝ だれか",
+      "ja_en": "somebody = someone",
+      "ms": "somebody = seseorang"
+     },
+     "why": {
+      "en": "somebody makes the sentence positive, but the meaning is negative.",
+      "ja": "somebody だと肯定になりますが、言いたいことは否定です。",
+      "ja_en": "With somebody it becomes positive, but the meaning is negative.",
+      "ms": "somebody menjadikan ayat positif, tetapi maksudnya negatif."
+     }
+    }
+   ],
+   "rule": {
+    "en": "One no-word is enough: I don't have anything, or I have nothing. Not: I don't have nothing.",
+    "ja": "否定の言葉は一つだけ：I don't have anything か I have nothing。I don't have nothing とは言いません。",
+    "ja_en": "Only one negative word: I don't have anything or I have nothing. Not: I don't have nothing.",
+    "ms": "Satu kata nafi sahaja: I don't have anything, atau I have nothing. Bukan: I don't have nothing."
+   }
+  },
+  {
+   "id": "negation-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "no_not",
+   "context": "Looking for sugar",
+   "prompt": "\"How much sugar is left?\" \"___. I'll buy some.\"",
+   "options": [
+    {
+     "text": "None",
+     "meaning": {
+      "en": "None = not one, standing alone",
+      "ja": "None ＝ 一つもない（一語で）",
+      "ja_en": "None = not one (alone)",
+      "ms": "None = tiada satu pun, berdiri sendiri"
+     },
+     "why": {
+      "en": "None fits the kind of word that follows.",
+      "ja": "後に続く言葉の種類に None が合っています。",
+      "ja_en": "None matches the kind of word that follows.",
+      "ms": "None sesuai dengan jenis perkataan selepasnya."
+     }
+    },
+    {
+     "text": "No",
+     "meaning": {
+      "en": "No = zero, before a noun",
+      "ja": "No ＝ 〜がない（名詞の前）",
+      "ja_en": "No = there is no ~ (before a noun)",
+      "ms": "No = tiada, sebelum kata nama"
+     },
+     "why": {
+      "en": "No can't stand alone here. None means \"zero of it\".",
+      "ja": "No は一語では使えません。None が「ゼロ」の意味です。",
+      "ja_en": "No can't be used alone. None is \"zero\".",
+      "ms": "No tidak boleh berdiri sendiri di sini. None bermaksud \"sifar\"."
+     }
+    },
+    {
+     "text": "Not",
+     "meaning": {
+      "en": "Not = the word that denies a verb or adjective",
+      "ja": "Not ＝ 動詞・形容詞の否定",
+      "ja_en": "Not = negation of a verb/adjective",
+      "ms": "Not = tidak, untuk kata kerja atau adjektif"
+     },
+     "why": {
+      "en": "Not can't stand alone here. None means \"zero of it\".",
+      "ja": "Not は一語では使えません。None が「ゼロ」の意味です。",
+      "ja_en": "Not can't be used alone. None is \"zero\".",
+      "ms": "Not tidak boleh berdiri sendiri di sini. None bermaksud \"sifar\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "no + noun (no time). not + verb, adjective or a, the, any (not ready, not any time). none stands alone.",
+    "ja": "no＋名詞（no time）。not＋動詞・形容詞・a, the, any（not ready）。none は一語で使います。",
+    "ja_en": "no + noun (no time). not + verb, adjective, a, the, any (not ready). none is used by itself.",
+    "ms": "no + kata nama (no time). not + kata kerja, kata adjektif atau a, the, any (not ready). none berdiri sendiri."
+   }
+  },
+  {
+   "id": "negation-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "no_not",
+   "context": "Two rooms are shown to a client",
+   "prompt": "We saw two rooms, but ___ was big enough.",
+   "options": [
+    {
+     "text": "neither",
+     "meaning": {
+      "en": "neither = not one of the two",
+      "ja": "neither ＝ 二つともちがう",
+      "ja_en": "neither = neither of two",
+      "ms": "neither = kedua-duanya tidak"
+     },
+     "why": {
+      "en": "neither fits the number of things talked about.",
+      "ja": "話しているものの数に neither が合っています。",
+      "ja_en": "neither matches the number of things talked about.",
+      "ms": "neither sesuai dengan bilangan benda yang dibincangkan."
+     }
+    },
+    {
+     "text": "none",
+     "meaning": {
+      "en": "none = not one, standing alone",
+      "ja": "none ＝ 一つもない（一語で）",
+      "ja_en": "none = not one (alone)",
+      "ms": "none = tiada satu pun, berdiri sendiri"
+     },
+     "why": {
+      "en": "There are two of them, so none (three or more) doesn't fit.",
+      "ja": "二つの話なので、三つ以上に使う none は合いません。",
+      "ja_en": "It's about two, so none (for three or more) doesn't fit.",
+      "ms": "Ada dua, jadi none (untuk tiga atau lebih) tidak sesuai."
+     }
+    },
+    {
+     "text": "both",
+     "meaning": {
+      "en": "both = the two of them",
+      "ja": "both ＝ 二つとも",
+      "ja_en": "both = both",
+      "ms": "both = kedua-duanya"
+     },
+     "why": {
+      "en": "both makes the sentence positive, but the meaning is negative.",
+      "ja": "both だと肯定になりますが、言いたいことは否定です。",
+      "ja_en": "With both it becomes positive, but the meaning is negative.",
+      "ms": "both menjadikan ayat positif, tetapi maksudnya negatif."
+     }
+    }
+   ],
+   "rule": {
+    "en": "neither = not one of two. none = not one of three or more. neither ... nor joins two negatives.",
+    "ja": "neither ＝ 二つのうちどちらも〜ない。none ＝ 三つ以上でどれも〜ない。neither ... nor で二つの否定をつなぎます。",
+    "ja_en": "neither = not either of two. none = not any of three or more. neither ... nor joins two negatives.",
+    "ms": "neither = tiada satu pun daripada dua. none = tiada satu pun daripada tiga atau lebih. neither ... nor menyambung dua penafian."
+   }
+  },
+  {
+   "id": "negation-19",
+   "type": "choose",
+   "band": 4,
+   "topic": "no_not",
+   "context": "Four suppliers sent samples",
+   "prompt": "We tested four samples, and ___ passed.",
+   "options": [
+    {
+     "text": "none",
+     "meaning": {
+      "en": "none = not one, standing alone",
+      "ja": "none ＝ 一つもない（一語で）",
+      "ja_en": "none = not one (alone)",
+      "ms": "none = tiada satu pun, berdiri sendiri"
+     },
+     "why": {
+      "en": "none fits the number of things talked about.",
+      "ja": "話しているものの数に none が合っています。",
+      "ja_en": "none matches the number of things talked about.",
+      "ms": "none sesuai dengan bilangan benda yang dibincangkan."
+     }
+    },
+    {
+     "text": "neither",
+     "meaning": {
+      "en": "neither = not one of the two",
+      "ja": "neither ＝ 二つともちがう",
+      "ja_en": "neither = neither of two",
+      "ms": "neither = kedua-duanya tidak"
+     },
+     "why": {
+      "en": "There are more than two, so neither doesn't fit.",
+      "ja": "三つ以上なので neither は合いません。",
+      "ja_en": "There are three or more, so neither doesn't fit.",
+      "ms": "Ada lebih daripada dua, jadi neither tidak sesuai."
+     }
+    },
+    {
+     "text": "both",
+     "meaning": {
+      "en": "both = the two of them",
+      "ja": "both ＝ 二つとも",
+      "ja_en": "both = both",
+      "ms": "both = kedua-duanya"
+     },
+     "why": {
+      "en": "There are more than two, so both doesn't fit.",
+      "ja": "三つ以上なので both は合いません。",
+      "ja_en": "There are three or more, so both doesn't fit.",
+      "ms": "Ada lebih daripada dua, jadi both tidak sesuai."
+     }
+    }
+   ],
+   "rule": {
+    "en": "neither = not one of two. none = not one of three or more. neither ... nor joins two negatives.",
+    "ja": "neither ＝ 二つのうちどちらも〜ない。none ＝ 三つ以上でどれも〜ない。neither ... nor で二つの否定をつなぎます。",
+    "ja_en": "neither = not either of two. none = not any of three or more. neither ... nor joins two negatives.",
+    "ms": "neither = tiada satu pun daripada dua. none = tiada satu pun daripada tiga atau lebih. neither ... nor menyambung dua penafian."
+   }
+  },
+  {
+   "id": "negation-20",
+   "type": "fix",
+   "band": 4,
+   "topic": "no_not",
+   "context": "A product review",
+   "sentence": "It is neither cheap [or] reliable.",
+   "options": [
+    {
+     "text": "nor",
+     "meaning": {
+      "en": "nor = and not, after neither",
+      "ja": "nor ＝ 〜も〜ない（neither の後）",
+      "ja_en": "nor = nor (after neither)",
+      "ms": "nor = dan juga tidak, selepas neither"
+     },
+     "why": {
+      "en": "nor fits the number of things talked about.",
+      "ja": "話しているものの数に nor が合っています。",
+      "ja_en": "nor matches the number of things talked about.",
+      "ms": "nor sesuai dengan bilangan benda yang dibincangkan."
+     }
+    },
+    {
+     "text": "and",
+     "meaning": {
+      "en": "and = in addition",
+      "ja": "and ＝ そして",
+      "ja_en": "and = and",
+      "ms": "and = dan"
+     },
+     "why": {
+      "en": "After neither, the second part starts with nor.",
+      "ja": "neither の後、二つ目は nor で始めます。",
+      "ja_en": "After neither, the second starts with nor.",
+      "ms": "Selepas neither, bahagian kedua bermula dengan nor."
+     }
+    },
+    {
+     "text": "either of",
+     "meaning": {
+      "en": "either of = one of the two",
+      "ja": "either of ＝ 二つのうちどちらか",
+      "ja_en": "either of = one of the two",
+      "ms": "either of = salah satu daripada dua"
+     },
+     "why": {
+      "en": "After neither, the second part starts with nor.",
+      "ja": "neither の後、二つ目は nor で始めます。",
+      "ja_en": "After neither, the second starts with nor.",
+      "ms": "Selepas neither, bahagian kedua bermula dengan nor."
+     }
+    }
+   ],
+   "corrected": "It is neither cheap nor reliable.",
+   "rule": {
+    "en": "neither = not one of two. none = not one of three or more. neither ... nor joins two negatives.",
+    "ja": "neither ＝ 二つのうちどちらも〜ない。none ＝ 三つ以上でどれも〜ない。neither ... nor で二つの否定をつなぎます。",
+    "ja_en": "neither = not either of two. none = not any of three or more. neither ... nor joins two negatives.",
+    "ms": "neither = tiada satu pun daripada dua. none = tiada satu pun daripada tiga atau lebih. neither ... nor menyambung dua penafian."
+   }
+  },
+  {
+   "id": "negation-21",
+   "type": "fix",
+   "band": 3,
+   "topic": "no_not",
+   "context": "Reporting on a survey",
+   "sentence": "[Anybody] replied to our second email.",
+   "options": [
+    {
+     "text": "Nobody",
+     "meaning": {
+      "en": "Nobody = not one person",
+      "ja": "Nobody ＝ だれも〜ない",
+      "ja_en": "Nobody = no one",
+      "ms": "Nobody = tiada sesiapa"
+     },
+     "why": {
+      "en": "The sentence has exactly one negative word.",
+      "ja": "否定の言葉が一つだけです。",
+      "ja_en": "There's only one negative word.",
+      "ms": "Ayat ini mempunyai satu kata nafi sahaja."
+     }
+    },
+    {
+     "text": "Somebody",
+     "meaning": {
+      "en": "Somebody = one person",
+      "ja": "Somebody ＝ だれか",
+      "ja_en": "Somebody = someone",
+      "ms": "Somebody = seseorang"
+     },
+     "why": {
+      "en": "Somebody makes the sentence positive, but the meaning is negative.",
+      "ja": "Somebody だと肯定になりますが、言いたいことは否定です。",
+      "ja_en": "With Somebody it becomes positive, but the meaning is negative.",
+      "ms": "Somebody menjadikan ayat positif, tetapi maksudnya negatif."
+     }
+    },
+    {
+     "text": "None",
+     "meaning": {
+      "en": "None = not one, standing alone",
+      "ja": "None ＝ 一つもない（一語で）",
+      "ja_en": "None = not one (alone)",
+      "ms": "None = tiada satu pun, berdiri sendiri"
+     },
+     "why": {
+      "en": "none stands alone or before of. It can't go before a noun or a verb.",
+      "ja": "none は一語か none of の形で使い、名詞や動詞の前には置きません。",
+      "ja_en": "none is used alone or as none of; not before a noun or verb.",
+      "ms": "none berdiri sendiri atau sebelum of. Ia tidak boleh sebelum kata nama atau kata kerja."
+     }
+    }
+   ],
+   "corrected": "Nobody replied to our second email.",
+   "rule": {
+    "en": "One no-word is enough: I don't have anything, or I have nothing. Not: I don't have nothing.",
+    "ja": "否定の言葉は一つだけ：I don't have anything か I have nothing。I don't have nothing とは言いません。",
+    "ja_en": "Only one negative word: I don't have anything or I have nothing. Not: I don't have nothing.",
+    "ms": "Satu kata nafi sahaja: I don't have anything, atau I have nothing. Bukan: I don't have nothing."
+   }
+  },
+  {
+   "id": "negation-22",
+   "type": "build",
+   "band": 2,
+   "topic": "no_not",
+   "context": "Talking about a full morning",
+   "target": "I have no time to eat breakfast today.",
+   "distractors": [
+    "not",
+    "any"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "no + noun (no time). not + verb, adjective or a, the, any (not ready, not any time). none stands alone.",
+    "ja": "no＋名詞（no time）。not＋動詞・形容詞・a, the, any（not ready）。none は一語で使います。",
+    "ja_en": "no + noun (no time). not + verb, adjective, a, the, any (not ready). none is used by itself.",
+    "ms": "no + kata nama (no time). not + kata kerja, kata adjektif atau a, the, any (not ready). none berdiri sendiri."
+   }
+  },
+  {
+   "id": "negation-23",
+   "type": "build",
+   "band": 4,
+   "topic": "no_not",
+   "context": "A report on two bids",
+   "target": "Neither of the two bids met our requirements.",
+   "distractors": [
+    "None",
+    "not"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "neither = not one of two. none = not one of three or more. neither ... nor joins two negatives.",
+    "ja": "neither ＝ 二つのうちどちらも〜ない。none ＝ 三つ以上でどれも〜ない。neither ... nor で二つの否定をつなぎます。",
+    "ja_en": "neither = not either of two. none = not any of three or more. neither ... nor joins two negatives.",
+    "ms": "neither = tiada satu pun daripada dua. none = tiada satu pun daripada tiga atau lebih. neither ... nor menyambung dua penafian."
+   }
+  },
+  {
+   "id": "negation-24",
+   "type": "build",
+   "band": 3,
+   "topic": "no_not",
+   "context": "Talking about a quiet day",
+   "target": "Nothing has arrived from the warehouse this morning.",
+   "distractors": [
+    "hasn't",
+    "Anything"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "One no-word is enough: I don't have anything, or I have nothing. Not: I don't have nothing.",
+    "ja": "否定の言葉は一つだけ：I don't have anything か I have nothing。I don't have nothing とは言いません。",
+    "ja_en": "Only one negative word: I don't have anything or I have nothing. Not: I don't have nothing.",
+    "ms": "Satu kata nafi sahaja: I don't have anything, atau I have nothing. Bukan: I don't have nothing."
+   }
+  },
+  {
+   "id": "negation-25",
+   "type": "choose",
+   "band": 2,
+   "topic": "without",
+   "context": "Reminding a new colleague",
+   "prompt": "Please don't leave ___ me.",
+   "options": [
+    {
+     "text": "without telling",
+     "meaning": {
+      "en": "without telling = and not do it first",
+      "ja": "without telling ＝ それをしないで",
+      "ja_en": "without telling = without doing that",
+      "ms": "without telling = tanpa berbuat begitu"
+     },
+     "why": {
+      "en": "without telling has the right form and meaning here.",
+      "ja": "形も意味も without telling が合っています。",
+      "ja_en": "without telling fits in both form and meaning.",
+      "ms": "without telling betul dari segi bentuk dan makna."
+     }
+    },
+    {
+     "text": "without tell",
+     "meaning": {
+      "en": "without tell = a plain verb after without, not English",
+      "ja": "without tell ＝ without の後に原形（まちがい）",
+      "ja_en": "without tell = base form after without (wrong)",
+      "ms": "without tell = kata dasar selepas without, salah"
+     },
+     "why": {
+      "en": "After without and instead of, use the -ing form.",
+      "ja": "without と instead of の後は -ing です。",
+      "ja_en": "After without and instead of, -ing.",
+      "ms": "Selepas without dan instead of, guna bentuk -ing."
+     }
+    },
+    {
+     "text": "without not telling",
+     "meaning": {
+      "en": "without not telling = two negatives",
+      "ja": "without not telling ＝ 二重の否定",
+      "ja_en": "without not telling = double negative",
+      "ms": "without not telling = dua penafian"
+     },
+     "why": {
+      "en": "without already means \"not\", so don't add another one.",
+      "ja": "without にすでに「〜ない」の意味があります。",
+      "ja_en": "without already has the meaning \"not\".",
+      "ms": "without sudah bermaksud \"tidak\", jadi jangan tambah lagi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "without + noun or -ing: without asking. instead of + -ing: do one thing, not the other.",
+    "ja": "without＋名詞・-ing：without asking。instead of＋-ing：〜しないで別のことをする。",
+    "ja_en": "without + noun/-ing: without asking. instead of + -ing: not do ~ but do something else.",
+    "ms": "without + kata nama atau -ing: without asking. instead of + -ing: buat satu perkara, bukan yang satu lagi."
+   }
+  },
+  {
+   "id": "negation-26",
+   "type": "fix",
+   "band": 2,
+   "topic": "without",
+   "context": "Talking about a guest",
+   "sentence": "He went home without [say] goodbye.",
+   "options": [
+    {
+     "text": "saying",
+     "meaning": {
+      "en": "saying = the -ing form",
+      "ja": "saying ＝ -ing の形",
+      "ja_en": "saying = the -ing form",
+      "ms": "saying = bentuk -ing"
+     },
+     "why": {
+      "en": "saying has the right form and meaning here.",
+      "ja": "形も意味も saying が合っています。",
+      "ja_en": "saying fits in both form and meaning.",
+      "ms": "saying betul dari segi bentuk dan makna."
+     }
+    },
+    {
+     "text": "said",
+     "meaning": {
+      "en": "said = the past",
+      "ja": "said ＝ 過去形",
+      "ja_en": "said = past tense",
+      "ms": "said = bentuk lampau"
+     },
+     "why": {
+      "en": "After without and instead of, use the -ing form.",
+      "ja": "without と instead of の後は -ing です。",
+      "ja_en": "After without and instead of, -ing.",
+      "ms": "Selepas without dan instead of, guna bentuk -ing."
+     }
+    },
+    {
+     "text": "not saying",
+     "meaning": {
+      "en": "not saying = not + -ing",
+      "ja": "not saying ＝ not＋-ing",
+      "ja_en": "not saying = not + -ing",
+      "ms": "not saying = not + -ing"
+     },
+     "why": {
+      "en": "without already means \"not\", so don't add another one.",
+      "ja": "without にすでに「〜ない」の意味があります。",
+      "ja_en": "without already has the meaning \"not\".",
+      "ms": "without sudah bermaksud \"tidak\", jadi jangan tambah lagi."
+     }
+    }
+   ],
+   "corrected": "He went home without saying goodbye.",
+   "rule": {
+    "en": "without + noun or -ing: without asking. instead of + -ing: do one thing, not the other.",
+    "ja": "without＋名詞・-ing：without asking。instead of＋-ing：〜しないで別のことをする。",
+    "ja_en": "without + noun/-ing: without asking. instead of + -ing: not do ~ but do something else.",
+    "ms": "without + kata nama atau -ing: without asking. instead of + -ing: buat satu perkara, bukan yang satu lagi."
+   }
+  },
+  {
+   "id": "negation-27",
+   "type": "choose",
+   "band": 4,
+   "topic": "without",
+   "context": "Suggesting a change",
+   "prompt": "Let's meet online ___ driving to Shah Alam.",
+   "options": [
+    {
+     "text": "instead of",
+     "meaning": {
+      "en": "instead of = and not the other thing",
+      "ja": "instead of ＝ 〜の代わりに、〜しないで",
+      "ja_en": "instead of = instead of ~",
+      "ms": "instead of = sebaliknya, bukan"
+     },
+     "why": {
+      "en": "instead of has the right form and meaning here.",
+      "ja": "形も意味も instead of が合っています。",
+      "ja_en": "instead of fits in both form and meaning.",
+      "ms": "instead of betul dari segi bentuk dan makna."
+     }
+    },
+    {
+     "text": "because of",
+     "meaning": {
+      "en": "because of = for this reason",
+      "ja": "because of ＝ 〜のために",
+      "ja_en": "because of = because of ~",
+      "ms": "because of = disebabkan"
+     },
+     "why": {
+      "en": "because of makes the sentence positive, but the meaning is negative.",
+      "ja": "because of だと肯定になりますが、言いたいことは否定です。",
+      "ja_en": "With because of it becomes positive, but the meaning is negative.",
+      "ms": "because of menjadikan ayat positif, tetapi maksudnya negatif."
+     }
+    },
+    {
+     "text": "in spite of",
+     "meaning": {
+      "en": "in spite of = even with this",
+      "ja": "in spite of ＝ 〜にもかかわらず",
+      "ja_en": "in spite of = despite ~",
+      "ms": "in spite of = walaupun"
+     },
+     "why": {
+      "en": "in spite of makes the sentence positive, but the meaning is negative.",
+      "ja": "in spite of だと肯定になりますが、言いたいことは否定です。",
+      "ja_en": "With in spite of it becomes positive, but the meaning is negative.",
+      "ms": "in spite of menjadikan ayat positif, tetapi maksudnya negatif."
+     }
+    }
+   ],
+   "rule": {
+    "en": "without + noun or -ing: without asking. instead of + -ing: do one thing, not the other.",
+    "ja": "without＋名詞・-ing：without asking。instead of＋-ing：〜しないで別のことをする。",
+    "ja_en": "without + noun/-ing: without asking. instead of + -ing: not do ~ but do something else.",
+    "ms": "without + kata nama atau -ing: without asking. instead of + -ing: buat satu perkara, bukan yang satu lagi."
+   }
+  },
+  {
+   "id": "negation-28",
+   "type": "choose",
+   "band": 3,
+   "topic": "without",
+   "context": "Before an early flight",
+   "prompt": "Please try ___ late tomorrow.",
+   "options": [
+    {
+     "text": "not to be",
+     "meaning": {
+      "en": "not to be = the aim is that it doesn't happen",
+      "ja": "not to be ＝ 〜しないように",
+      "ja_en": "not to be = so as not to ~",
+      "ms": "not to be = supaya tidak"
+     },
+     "why": {
+      "en": "not stands right before the part it denies.",
+      "ja": "not が、否定する部分のすぐ前にあります。",
+      "ja_en": "not is right before the part it negates.",
+      "ms": "not terletak betul-betul sebelum bahagian yang dinafikan."
+     }
+    },
+    {
+     "text": "don't be",
+     "meaning": {
+      "en": "don't be = an order said directly",
+      "ja": "don't be ＝ 直接の命令",
+      "ja_en": "don't be = a direct order",
+      "ms": "don't be = arahan terus"
+     },
+     "why": {
+      "en": "In careful English, not comes before to, and don't can't follow another verb.",
+      "ja": "正しい語順では not は to の前です。ほかの動詞の後に don't は置けません。",
+      "ja_en": "In correct order not is before to. don't can't follow another verb.",
+      "ms": "Dalam bahasa Inggeris yang kemas, not sebelum to, dan don't tidak boleh mengikuti kata kerja lain."
+     }
+    },
+    {
+     "text": "no be",
+     "meaning": {
+      "en": "no be = no + a verb, not English",
+      "ja": "no be ＝ no＋動詞（まちがい）",
+      "ja_en": "no be = no + verb (wrong)",
+      "ms": "no be = no + kata kerja, salah"
+     },
+     "why": {
+      "en": "no goes before a noun. Here a verb or an adjective follows, so use not.",
+      "ja": "no は名詞の前です。ここは動詞か形容詞なので not です。",
+      "ja_en": "no goes before a noun. Here it's a verb or adjective, so not.",
+      "ms": "no diletakkan sebelum kata nama. Di sini kata kerja atau adjektif menyusul, jadi guna not."
+     }
+    }
+   ],
+   "rule": {
+    "en": "not goes before to or -ing: try not to be late, I'm sorry for not calling.",
+    "ja": "not は to や -ing の前に置きます：try not to be late, sorry for not calling。",
+    "ja_en": "not goes before to or -ing: try not to be late, sorry for not calling.",
+    "ms": "not diletakkan sebelum to atau -ing: try not to be late, I'm sorry for not calling."
+   }
+  },
+  {
+   "id": "negation-29",
+   "type": "choose",
+   "band": 4,
+   "topic": "without",
+   "context": "An apology to a client",
+   "prompt": "I'm sorry for ___ you back sooner.",
+   "options": [
+    {
+     "text": "not calling",
+     "meaning": {
+      "en": "not calling = the fact that I didn't call",
+      "ja": "not calling ＝ 電話しなかったこと",
+      "ja_en": "not calling = not having phoned",
+      "ms": "not calling = kerana tidak menelefon"
+     },
+     "why": {
+      "en": "not stands right before the part it denies.",
+      "ja": "not が、否定する部分のすぐ前にあります。",
+      "ja_en": "not is right before the part it negates.",
+      "ms": "not terletak betul-betul sebelum bahagian yang dinafikan."
+     }
+    },
+    {
+     "text": "don't call",
+     "meaning": {
+      "en": "don't call = an order said directly",
+      "ja": "don't call ＝ 直接の命令",
+      "ja_en": "don't call = a direct order",
+      "ms": "don't call = arahan terus"
+     },
+     "why": {
+      "en": "In careful English, not comes before to, and don't can't follow another verb.",
+      "ja": "正しい語順では not は to の前です。ほかの動詞の後に don't は置けません。",
+      "ja_en": "In correct order not is before to. don't can't follow another verb.",
+      "ms": "Dalam bahasa Inggeris yang kemas, not sebelum to, dan don't tidak boleh mengikuti kata kerja lain."
+     }
+    },
+    {
+     "text": "no calling",
+     "meaning": {
+      "en": "no calling = no + -ing, as on a sign",
+      "ja": "no calling ＝ no＋-ing（掲示の形）",
+      "ja_en": "no calling = no + -ing (sign form)",
+      "ms": "no calling = no + -ing, seperti papan tanda"
+     },
+     "why": {
+      "en": "no goes before a noun. Here a verb or an adjective follows, so use not.",
+      "ja": "no は名詞の前です。ここは動詞か形容詞なので not です。",
+      "ja_en": "no goes before a noun. Here it's a verb or adjective, so not.",
+      "ms": "no diletakkan sebelum kata nama. Di sini kata kerja atau adjektif menyusul, jadi guna not."
+     }
+    }
+   ],
+   "rule": {
+    "en": "not goes before to or -ing: try not to be late, I'm sorry for not calling.",
+    "ja": "not は to や -ing の前に置きます：try not to be late, sorry for not calling。",
+    "ja_en": "not goes before to or -ing: try not to be late, sorry for not calling.",
+    "ms": "not diletakkan sebelum to atau -ing: try not to be late, I'm sorry for not calling."
+   }
+  },
+  {
+   "id": "negation-30",
+   "type": "fix",
+   "band": 3,
+   "topic": "without",
+   "context": "Passing on advice",
+   "sentence": "The doctor told me [don't be] in the sun too long.",
+   "options": [
+    {
+     "text": "not to be",
+     "meaning": {
+      "en": "not to be = the aim is that it doesn't happen",
+      "ja": "not to be ＝ 〜しないように",
+      "ja_en": "not to be = so as not to ~",
+      "ms": "not to be = supaya tidak"
+     },
+     "why": {
+      "en": "not stands right before the part it denies.",
+      "ja": "not が、否定する部分のすぐ前にあります。",
+      "ja_en": "not is right before the part it negates.",
+      "ms": "not terletak betul-betul sebelum bahagian yang dinafikan."
+     }
+    },
+    {
+     "text": "no be",
+     "meaning": {
+      "en": "no be = no + a verb, not English",
+      "ja": "no be ＝ no＋動詞（まちがい）",
+      "ja_en": "no be = no + verb (wrong)",
+      "ms": "no be = no + kata kerja, salah"
+     },
+     "why": {
+      "en": "no goes before a noun. Here a verb or an adjective follows, so use not.",
+      "ja": "no は名詞の前です。ここは動詞か形容詞なので not です。",
+      "ja_en": "no goes before a noun. Here it's a verb or adjective, so not.",
+      "ms": "no diletakkan sebelum kata nama. Di sini kata kerja atau adjektif menyusul, jadi guna not."
+     }
+    },
+    {
+     "text": "not being",
+     "meaning": {
+      "en": "not being = not + -ing",
+      "ja": "not being ＝ not＋-ing",
+      "ja_en": "not being = not + -ing",
+      "ms": "not being = not + -ing"
+     },
+     "why": {
+      "en": "In careful English, not comes before to, and don't can't follow another verb.",
+      "ja": "正しい語順では not は to の前です。ほかの動詞の後に don't は置けません。",
+      "ja_en": "In correct order not is before to. don't can't follow another verb.",
+      "ms": "Dalam bahasa Inggeris yang kemas, not sebelum to, dan don't tidak boleh mengikuti kata kerja lain."
+     }
+    }
+   ],
+   "corrected": "The doctor told me not to be in the sun too long.",
+   "rule": {
+    "en": "not goes before to or -ing: try not to be late, I'm sorry for not calling.",
+    "ja": "not は to や -ing の前に置きます：try not to be late, sorry for not calling。",
+    "ja_en": "not goes before to or -ing: try not to be late, sorry for not calling.",
+    "ms": "not diletakkan sebelum to atau -ing: try not to be late, I'm sorry for not calling."
+   }
+  },
+  {
+   "id": "negation-31",
+   "type": "choose",
+   "band": 4,
+   "topic": "without",
+   "context": "A report on a warehouse",
+   "prompt": "The team cleared the backlog ___ any overtime.",
+   "options": [
+    {
+     "text": "without",
+     "meaning": {
+      "en": "without = not having or not doing",
+      "ja": "without ＝ 〜なしで、〜しないで",
+      "ja_en": "without = without ~",
+      "ms": "without = tanpa"
+     },
+     "why": {
+      "en": "without has the right form and meaning here.",
+      "ja": "形も意味も without が合っています。",
+      "ja_en": "without fits in both form and meaning.",
+      "ms": "without betul dari segi bentuk dan makna."
+     }
+    },
+    {
+     "text": "instead",
+     "meaning": {
+      "en": "instead = and not the other thing",
+      "ja": "instead ＝ 〜の代わりに、〜しないで",
+      "ja_en": "instead = instead of ~",
+      "ms": "instead = sebaliknya, bukan"
+     },
+     "why": {
+      "en": "instead needs of and an action: instead of working late.",
+      "ja": "instead には of と動作が必要です：instead of working late。",
+      "ja_en": "instead needs of and an action: instead of working late.",
+      "ms": "instead memerlukan of dan perbuatan: instead of working late."
+     }
+    },
+    {
+     "text": "not",
+     "meaning": {
+      "en": "not = the word that denies a verb or adjective",
+      "ja": "not ＝ 動詞・形容詞の否定",
+      "ja_en": "not = negation of a verb/adjective",
+      "ms": "not = tidak, untuk kata kerja atau adjektif"
+     },
+     "why": {
+      "en": "not can't stand straight before this noun. Use no, or not any.",
+      "ja": "not はこの名詞の前に直接置けません。no か not any です。",
+      "ja_en": "not can't be put directly before this noun. no or not any.",
+      "ms": "not tidak boleh terus sebelum kata nama ini. Guna no, atau not any."
+     }
+    }
+   ],
+   "rule": {
+    "en": "without + noun or -ing: without asking. instead of + -ing: do one thing, not the other.",
+    "ja": "without＋名詞・-ing：without asking。instead of＋-ing：〜しないで別のことをする。",
+    "ja_en": "without + noun/-ing: without asking. instead of + -ing: not do ~ but do something else.",
+    "ms": "without + kata nama atau -ing: without asking. instead of + -ing: buat satu perkara, bukan yang satu lagi."
+   }
+  },
+  {
+   "id": "negation-32",
+   "type": "fix",
+   "band": 4,
+   "topic": "without",
+   "context": "Feedback on a presentation",
+   "sentence": "You could explain the chart instead of [read] every number.",
+   "options": [
+    {
+     "text": "reading",
+     "meaning": {
+      "en": "reading = the -ing form",
+      "ja": "reading ＝ -ing の形",
+      "ja_en": "reading = the -ing form",
+      "ms": "reading = bentuk -ing"
+     },
+     "why": {
+      "en": "reading has the right form and meaning here.",
+      "ja": "形も意味も reading が合っています。",
+      "ja_en": "reading fits in both form and meaning.",
+      "ms": "reading betul dari segi bentuk dan makna."
+     }
+    },
+    {
+     "text": "to read",
+     "meaning": {
+      "en": "to read = to + the plain verb",
+      "ja": "to read ＝ to＋原形",
+      "ja_en": "to read = to + base form",
+      "ms": "to read = to + kata dasar"
+     },
+     "why": {
+      "en": "After without and instead of, use the -ing form.",
+      "ja": "without と instead of の後は -ing です。",
+      "ja_en": "After without and instead of, -ing.",
+      "ms": "Selepas without dan instead of, guna bentuk -ing."
+     }
+    },
+    {
+     "text": "be reading",
+     "meaning": {
+      "en": "be reading = be + -ing",
+      "ja": "be reading ＝ be＋-ing",
+      "ja_en": "be reading = be + -ing",
+      "ms": "be reading = be + -ing"
+     },
+     "why": {
+      "en": "After without and instead of, use the -ing form.",
+      "ja": "without と instead of の後は -ing です。",
+      "ja_en": "After without and instead of, -ing.",
+      "ms": "Selepas without dan instead of, guna bentuk -ing."
+     }
+    }
+   ],
+   "corrected": "You could explain the chart instead of reading every number.",
+   "rule": {
+    "en": "without + noun or -ing: without asking. instead of + -ing: do one thing, not the other.",
+    "ja": "without＋名詞・-ing：without asking。instead of＋-ing：〜しないで別のことをする。",
+    "ja_en": "without + noun/-ing: without asking. instead of + -ing: not do ~ but do something else.",
+    "ms": "without + kata nama atau -ing: without asking. instead of + -ing: buat satu perkara, bukan yang satu lagi."
+   }
+  },
+  {
+   "id": "negation-33",
+   "type": "choose",
+   "band": 4,
+   "topic": "without",
+   "context": "A note to the whole team",
+   "prompt": "We decided ___ the launch before the holiday.",
+   "options": [
+    {
+     "text": "not to announce",
+     "meaning": {
+      "en": "not to announce = the aim is that it doesn't happen",
+      "ja": "not to announce ＝ 〜しないように",
+      "ja_en": "not to announce = so as not to ~",
+      "ms": "not to announce = supaya tidak"
+     },
+     "why": {
+      "en": "not stands right before the part it denies.",
+      "ja": "not が、否定する部分のすぐ前にあります。",
+      "ja_en": "not is right before the part it negates.",
+      "ms": "not terletak betul-betul sebelum bahagian yang dinafikan."
+     }
+    },
+    {
+     "text": "don't announce",
+     "meaning": {
+      "en": "don't announce = an order said directly",
+      "ja": "don't announce ＝ 直接の命令",
+      "ja_en": "don't announce = a direct order",
+      "ms": "don't announce = arahan terus"
+     },
+     "why": {
+      "en": "In careful English, not comes before to, and don't can't follow another verb.",
+      "ja": "正しい語順では not は to の前です。ほかの動詞の後に don't は置けません。",
+      "ja_en": "In correct order not is before to. don't can't follow another verb.",
+      "ms": "Dalam bahasa Inggeris yang kemas, not sebelum to, dan don't tidak boleh mengikuti kata kerja lain."
+     }
+    },
+    {
+     "text": "no announce",
+     "meaning": {
+      "en": "no announce = no + a verb, not English",
+      "ja": "no announce ＝ no＋動詞（まちがい）",
+      "ja_en": "no announce = no + verb (wrong)",
+      "ms": "no announce = no + kata kerja, salah"
+     },
+     "why": {
+      "en": "no goes before a noun. Here a verb or an adjective follows, so use not.",
+      "ja": "no は名詞の前です。ここは動詞か形容詞なので not です。",
+      "ja_en": "no goes before a noun. Here it's a verb or adjective, so not.",
+      "ms": "no diletakkan sebelum kata nama. Di sini kata kerja atau adjektif menyusul, jadi guna not."
+     }
+    }
+   ],
+   "rule": {
+    "en": "not goes before to or -ing: try not to be late, I'm sorry for not calling.",
+    "ja": "not は to や -ing の前に置きます：try not to be late, sorry for not calling。",
+    "ja_en": "not goes before to or -ing: try not to be late, sorry for not calling.",
+    "ms": "not diletakkan sebelum to atau -ing: try not to be late, I'm sorry for not calling."
+   }
+  },
+  {
+   "id": "negation-34",
+   "type": "build",
+   "band": 2,
+   "topic": "without",
+   "context": "Talking about breakfast",
+   "target": "She left without eating her breakfast.",
+   "distractors": [
+    "eat",
+    "not"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "without + noun or -ing: without asking. instead of + -ing: do one thing, not the other.",
+    "ja": "without＋名詞・-ing：without asking。instead of＋-ing：〜しないで別のことをする。",
+    "ja_en": "without + noun/-ing: without asking. instead of + -ing: not do ~ but do something else.",
+    "ms": "without + kata nama atau -ing: without asking. instead of + -ing: buat satu perkara, bukan yang satu lagi."
+   }
+  },
+  {
+   "id": "negation-35",
+   "type": "build",
+   "band": 3,
+   "topic": "without",
+   "context": "Before a meeting with the client",
+   "target": "Remember not to mention the old price.",
+   "distractors": [
+    "don't",
+    "mentioning"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "not goes before to or -ing: try not to be late, I'm sorry for not calling.",
+    "ja": "not は to や -ing の前に置きます：try not to be late, sorry for not calling。",
+    "ja_en": "not goes before to or -ing: try not to be late, sorry for not calling.",
+    "ms": "not diletakkan sebelum to atau -ing: try not to be late, I'm sorry for not calling."
+   }
+  },
+  {
+   "id": "negation-36",
+   "type": "build",
+   "band": 4,
+   "topic": "without",
+   "context": "A suggestion on costs",
+   "target": "We can save money without changing the design.",
+   "distractors": [
+    "change",
+    "not"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "without + noun or -ing: without asking. instead of + -ing: do one thing, not the other.",
+    "ja": "without＋名詞・-ing：without asking。instead of＋-ing：〜しないで別のことをする。",
+    "ja_en": "without + noun/-ing: without asking. instead of + -ing: not do ~ but do something else.",
+    "ms": "without + kata nama atau -ing: without asking. instead of + -ing: buat satu perkara, bukan yang satu lagi."
+   }
+  },
+  {
+   "id": "negation-37",
+   "type": "choose",
+   "band": 2,
+   "topic": "partial",
+   "context": "Planning a team lunch",
+   "prompt": "___ of us eat meat, so let's order some vegetarian dishes.",
+   "options": [
+    {
+     "text": "Not all",
+     "meaning": {
+      "en": "Not all = some, but not 100%",
+      "ja": "Not all ＝ 全部が〜ではない",
+      "ja_en": "Not all = not all are ~",
+      "ms": "Not all = tidak semua"
+     },
+     "why": {
+      "en": "Not all leaves the right number: some, but not 100%, or zero.",
+      "ja": "「一部」か「ゼロ」か、量が合っています。",
+      "ja_en": "The amount fits: \"a part\" or \"zero\".",
+      "ms": "Not all memberi jumlah yang betul: sebahagian, atau sifar."
+     }
+    },
+    {
+     "text": "None",
+     "meaning": {
+      "en": "None = zero of them",
+      "ja": "None ＝ 一つも〜ない",
+      "ja_en": "None = not one of them",
+      "ms": "None = tiada satu pun daripada"
+     },
+     "why": {
+      "en": "None means zero, but the sentence says that some are different.",
+      "ja": "None はゼロの意味ですが、この文では一部が違います。",
+      "ja_en": "None means zero, but in this sentence some are different.",
+      "ms": "None bermaksud sifar, tetapi ayat ini mengatakan ada yang berbeza."
+     }
+    },
+    {
+     "text": "All",
+     "meaning": {
+      "en": "All = 100% of them",
+      "ja": "All ＝ 全部",
+      "ja_en": "All = all",
+      "ms": "All = semua"
+     },
+     "why": {
+      "en": "All means 100%, but the sentence says that some are different.",
+      "ja": "All は100%の意味ですが、この文では一部が違います。",
+      "ja_en": "All means 100%, but in this sentence some are different.",
+      "ms": "All bermaksud 100%, tetapi ayat ini mengatakan ada yang berbeza."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Not all, not every and not always mean \"some, but not 100%\". None, nobody and never mean zero.",
+    "ja": "not all, not every, not always は「全部・いつもではない」。none, nobody, never はゼロです。",
+    "ja_en": "not all, not every, not always mean \"not all / not always\". none, nobody, never are zero.",
+    "ms": "not all, not every dan not always bermaksud \"ada, tetapi bukan 100%\". none, nobody dan never bermaksud sifar."
+   }
+  },
+  {
+   "id": "negation-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "partial",
+   "context": "Talking about a restaurant",
+   "prompt": "It's ___ this busy. On Mondays it's quiet.",
+   "options": [
+    {
+     "text": "not always",
+     "meaning": {
+      "en": "not always = sometimes, but not 100% of the time",
+      "ja": "not always ＝ いつもではない",
+      "ja_en": "not always = not always",
+      "ms": "not always = tidak selalu"
+     },
+     "why": {
+      "en": "not always leaves the right number: some, but not 100%, or zero.",
+      "ja": "「一部」か「ゼロ」か、量が合っています。",
+      "ja_en": "The amount fits: \"a part\" or \"zero\".",
+      "ms": "not always memberi jumlah yang betul: sebahagian, atau sifar."
+     }
+    },
+    {
+     "text": "never",
+     "meaning": {
+      "en": "never = zero times",
+      "ja": "never ＝ 一度も〜ない",
+      "ja_en": "never = never",
+      "ms": "never = tidak pernah"
+     },
+     "why": {
+      "en": "never means zero, but the sentence says that some are different.",
+      "ja": "never はゼロの意味ですが、この文では一部が違います。",
+      "ja_en": "never means zero, but in this sentence some are different.",
+      "ms": "never bermaksud sifar, tetapi ayat ini mengatakan ada yang berbeza."
+     }
+    },
+    {
+     "text": "always",
+     "meaning": {
+      "en": "always = 100% of the time",
+      "ja": "always ＝ いつも",
+      "ja_en": "always = always",
+      "ms": "always = selalu"
+     },
+     "why": {
+      "en": "always means 100%, but the sentence says that some are different.",
+      "ja": "always は100%の意味ですが、この文では一部が違います。",
+      "ja_en": "always means 100%, but in this sentence some are different.",
+      "ms": "always bermaksud 100%, tetapi ayat ini mengatakan ada yang berbeza."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Not all, not every and not always mean \"some, but not 100%\". None, nobody and never mean zero.",
+    "ja": "not all, not every, not always は「全部・いつもではない」。none, nobody, never はゼロです。",
+    "ja_en": "not all, not every, not always mean \"not all / not always\". none, nobody, never are zero.",
+    "ms": "not all, not every dan not always bermaksud \"ada, tetapi bukan 100%\". none, nobody dan never bermaksud sifar."
+   }
+  },
+  {
+   "id": "negation-39",
+   "type": "choose",
+   "band": 3,
+   "topic": "partial",
+   "context": "Announcing a new system",
+   "prompt": "___ likes the new system, but most people do.",
+   "options": [
+    {
+     "text": "Not everyone",
+     "meaning": {
+      "en": "Not everyone = some people, but not all",
+      "ja": "Not everyone ＝ 全員が〜ではない",
+      "ja_en": "Not everyone = not everyone",
+      "ms": "Not everyone = bukan semua orang"
+     },
+     "why": {
+      "en": "Not everyone leaves the right number: some, but not 100%, or zero.",
+      "ja": "「一部」か「ゼロ」か、量が合っています。",
+      "ja_en": "The amount fits: \"a part\" or \"zero\".",
+      "ms": "Not everyone memberi jumlah yang betul: sebahagian, atau sifar."
+     }
+    },
+    {
+     "text": "Everyone doesn't",
+     "meaning": {
+      "en": "Everyone doesn't = sounds like nobody does",
+      "ja": "Everyone doesn't ＝ 「だれも〜ない」に聞こえる",
+      "ja_en": "Everyone doesn't = sounds like \"no one does\"",
+      "ms": "Everyone doesn't = kedengaran seperti tiada sesiapa"
+     },
+     "why": {
+      "en": "Not everyone is one unit at the start. Everyone doesn't sounds like nobody does.",
+      "ja": "「全員が〜とは限らない」は Not everyone で始めます。Everyone doesn't は「だれも」に聞こえます。",
+      "ja_en": "\"Not everyone ~\" starts with Not everyone. Everyone doesn't sounds like \"no one\".",
+      "ms": "Not everyone ialah satu unit di awal ayat. Everyone doesn't kedengaran seperti \"tiada sesiapa\"."
+     }
+    },
+    {
+     "text": "No everyone",
+     "meaning": {
+      "en": "No everyone = no + everyone, not English",
+      "ja": "No everyone ＝ no＋everyone（まちがい）",
+      "ja_en": "No everyone = no + everyone (wrong)",
+      "ms": "No everyone = no + everyone, salah"
+     },
+     "why": {
+      "en": "no goes before a noun. Here a verb or an adjective follows, so use not.",
+      "ja": "no は名詞の前です。ここは動詞か形容詞なので not です。",
+      "ja_en": "no goes before a noun. Here it's a verb or adjective, so not.",
+      "ms": "no diletakkan sebelum kata nama. Di sini kata kerja atau adjektif menyusul, jadi guna not."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Not all, not every and not always mean \"some, but not 100%\". None, nobody and never mean zero.",
+    "ja": "not all, not every, not always は「全部・いつもではない」。none, nobody, never はゼロです。",
+    "ja_en": "not all, not every, not always mean \"not all / not always\". none, nobody, never are zero.",
+    "ms": "not all, not every dan not always bermaksud \"ada, tetapi bukan 100%\". none, nobody dan never bermaksud sifar."
+   }
+  },
+  {
+   "id": "negation-40",
+   "type": "choose",
+   "band": 3,
+   "topic": "partial",
+   "context": "Discussing prices",
+   "prompt": "An expensive machine is ___ better.",
+   "options": [
+    {
+     "text": "not necessarily",
+     "meaning": {
+      "en": "not necessarily = maybe not",
+      "ja": "not necessarily ＝ 必ずしも〜ではない",
+      "ja_en": "not necessarily = not necessarily",
+      "ms": "not necessarily = tidak semestinya"
+     },
+     "why": {
+      "en": "not necessarily leaves the right number: some, but not 100%, or zero.",
+      "ja": "「一部」か「ゼロ」か、量が合っています。",
+      "ja_en": "The amount fits: \"a part\" or \"zero\".",
+      "ms": "not necessarily memberi jumlah yang betul: sebahagian, atau sifar."
+     }
+    },
+    {
+     "text": "necessarily not",
+     "meaning": {
+      "en": "necessarily not = a wrong order",
+      "ja": "necessarily not ＝ まちがった語順",
+      "ja_en": "necessarily not = wrong order",
+      "ms": "necessarily not = susunan salah"
+     },
+     "why": {
+      "en": "The order is wrong. Say not necessarily: maybe, but you can't be sure.",
+      "ja": "語順がちがいます。not necessarily（必ずしも〜ではない）と言います。",
+      "ja_en": "The order is wrong. Say not necessarily.",
+      "ms": "Susunannya salah. Sebut not necessarily: mungkin, tetapi tidak pasti."
+     }
+    },
+    {
+     "text": "certainly not",
+     "meaning": {
+      "en": "certainly not = 100% no",
+      "ja": "certainly not ＝ 絶対に〜ない",
+      "ja_en": "certainly not = absolutely not",
+      "ms": "certainly not = pasti tidak"
+     },
+     "why": {
+      "en": "certainly not means zero, but the sentence says that some are different.",
+      "ja": "certainly not はゼロの意味ですが、この文では一部が違います。",
+      "ja_en": "certainly not means zero, but in this sentence some are different.",
+      "ms": "certainly not bermaksud sifar, tetapi ayat ini mengatakan ada yang berbeza."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Not all, not every and not always mean \"some, but not 100%\". None, nobody and never mean zero.",
+    "ja": "not all, not every, not always は「全部・いつもではない」。none, nobody, never はゼロです。",
+    "ja_en": "not all, not every, not always mean \"not all / not always\". none, nobody, never are zero.",
+    "ms": "not all, not every dan not always bermaksud \"ada, tetapi bukan 100%\". none, nobody dan never bermaksud sifar."
+   }
+  },
+  {
+   "id": "negation-41",
+   "type": "choose",
+   "band": 2,
+   "topic": "partial",
+   "context": "On a bad phone line",
+   "prompt": "I can ___ hear you. Can you call again?",
+   "options": [
+    {
+     "text": "hardly",
+     "meaning": {
+      "en": "hardly = almost not",
+      "ja": "hardly ＝ ほとんど〜ない",
+      "ja_en": "hardly = almost not",
+      "ms": "hardly = hampir tidak"
+     },
+     "why": {
+      "en": "hardly already carries the \"almost not\" meaning.",
+      "ja": "hardly だけで「ほとんど〜ない」の意味になります。",
+      "ja_en": "hardly alone means \"almost not\".",
+      "ms": "hardly sahaja sudah bermaksud \"hampir tidak\"."
+     }
+    },
+    {
+     "text": "hard",
+     "meaning": {
+      "en": "hard = with a lot of effort",
+      "ja": "hard ＝ 一生けんめい",
+      "ja_en": "hard = with effort",
+      "ms": "hard = dengan bersungguh-sungguh"
+     },
+     "why": {
+      "en": "hard means \"with effort\" and comes after the verb: work hard.",
+      "ja": "hard は「一生けんめい」で、動詞の後に来ます：work hard。",
+      "ja_en": "hard is \"with effort\" and comes after the verb: work hard.",
+      "ms": "hard bermaksud \"dengan usaha\" dan terletak selepas kata kerja: work hard."
+     }
+    },
+    {
+     "text": "hardly not",
+     "meaning": {
+      "en": "hardly not = two negatives",
+      "ja": "hardly not ＝ 二重の否定",
+      "ja_en": "hardly not = double negative",
+      "ms": "hardly not = dua penafian"
+     },
+     "why": {
+      "en": "hardly not adds a second negative. hardly, rarely and never already say \"not\".",
+      "ja": "hardly not だと否定が二重です。hardly, rarely, never だけで否定になります。",
+      "ja_en": "hardly not makes a double negative. hardly, rarely, never alone are negative.",
+      "ms": "hardly not menambah penafian kedua. hardly, rarely dan never sudah bermaksud \"tidak\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard means \"with effort\".",
+    "ja": "hardly と rarely はすでに否定なので not を足しません：I can hardly hear you。hard は「一生けんめい」です。",
+    "ja_en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard is \"with effort\".",
+    "ms": "hardly dan rarely sudah negatif, jadi jangan tambah not: I can hardly hear you. hard bermaksud \"dengan usaha\"."
+   }
+  },
+  {
+   "id": "negation-42",
+   "type": "choose",
+   "band": 3,
+   "topic": "partial",
+   "context": "After a long holiday",
+   "prompt": "There was ___ traffic on the road this morning.",
+   "options": [
+    {
+     "text": "hardly any",
+     "meaning": {
+      "en": "hardly any = almost no",
+      "ja": "hardly any ＝ ほとんどない",
+      "ja_en": "hardly any = almost none",
+      "ms": "hardly any = hampir tiada"
+     },
+     "why": {
+      "en": "hardly any already carries the \"almost not\" meaning.",
+      "ja": "hardly any だけで「ほとんど〜ない」の意味になります。",
+      "ja_en": "hardly any alone means \"almost not\".",
+      "ms": "hardly any sahaja sudah bermaksud \"hampir tidak\"."
+     }
+    },
+    {
+     "text": "hardly no",
+     "meaning": {
+      "en": "hardly no = two negatives",
+      "ja": "hardly no ＝ 二重の否定",
+      "ja_en": "hardly no = double negative",
+      "ms": "hardly no = dua penafian"
+     },
+     "why": {
+      "en": "hardly no adds a second negative. hardly, rarely and never already say \"not\".",
+      "ja": "hardly no だと否定が二重です。hardly, rarely, never だけで否定になります。",
+      "ja_en": "hardly no makes a double negative. hardly, rarely, never alone are negative.",
+      "ms": "hardly no menambah penafian kedua. hardly, rarely dan never sudah bermaksud \"tidak\"."
+     }
+    },
+    {
+     "text": "hard any",
+     "meaning": {
+      "en": "hard any = the wrong word: hard means with effort",
+      "ja": "hard any ＝ 言葉がちがう（hard は「一生けんめい」）",
+      "ja_en": "hard any = wrong word (hard is \"with effort\")",
+      "ms": "hard any = perkataan salah: hard bermaksud dengan usaha"
+     },
+     "why": {
+      "en": "hard means \"with effort\" and comes after the verb: work hard.",
+      "ja": "hard は「一生けんめい」で、動詞の後に来ます：work hard。",
+      "ja_en": "hard is \"with effort\" and comes after the verb: work hard.",
+      "ms": "hard bermaksud \"dengan usaha\" dan terletak selepas kata kerja: work hard."
+     }
+    }
+   ],
+   "rule": {
+    "en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard means \"with effort\".",
+    "ja": "hardly と rarely はすでに否定なので not を足しません：I can hardly hear you。hard は「一生けんめい」です。",
+    "ja_en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard is \"with effort\".",
+    "ms": "hardly dan rarely sudah negatif, jadi jangan tambah not: I can hardly hear you. hard bermaksud \"dengan usaha\"."
+   }
+  },
+  {
+   "id": "negation-43",
+   "type": "fix",
+   "band": 2,
+   "topic": "partial",
+   "context": "Talking about habits",
+   "sentence": "I [rarely don't] eat out during the week.",
+   "options": [
+    {
+     "text": "rarely",
+     "meaning": {
+      "en": "rarely = not often",
+      "ja": "rarely ＝ めったに〜ない",
+      "ja_en": "rarely = seldom",
+      "ms": "rarely = jarang"
+     },
+     "why": {
+      "en": "rarely already carries the \"almost not\" meaning.",
+      "ja": "rarely だけで「ほとんど〜ない」の意味になります。",
+      "ja_en": "rarely alone means \"almost not\".",
+      "ms": "rarely sahaja sudah bermaksud \"hampir tidak\"."
+     }
+    },
+    {
+     "text": "rare",
+     "meaning": {
+      "en": "rare = not found often, for things",
+      "ja": "rare ＝ （物が）珍しい",
+      "ja_en": "rare = (a thing is) rare",
+      "ms": "rare = jarang ditemui, untuk benda"
+     },
+     "why": {
+      "en": "A verb follows, so use rarely. rare describes a thing.",
+      "ja": "動詞の前なので rarely です。rare は物の説明です。",
+      "ja_en": "Before a verb, rarely. rare describes a thing.",
+      "ms": "Kata kerja menyusul, jadi guna rarely. rare menerangkan benda."
+     }
+    },
+    {
+     "text": "hardly not",
+     "meaning": {
+      "en": "hardly not = two negatives",
+      "ja": "hardly not ＝ 二重の否定",
+      "ja_en": "hardly not = double negative",
+      "ms": "hardly not = dua penafian"
+     },
+     "why": {
+      "en": "hardly not adds a second negative. hardly, rarely and never already say \"not\".",
+      "ja": "hardly not だと否定が二重です。hardly, rarely, never だけで否定になります。",
+      "ja_en": "hardly not makes a double negative. hardly, rarely, never alone are negative.",
+      "ms": "hardly not menambah penafian kedua. hardly, rarely dan never sudah bermaksud \"tidak\"."
+     }
+    }
+   ],
+   "corrected": "I rarely eat out during the week.",
+   "rule": {
+    "en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard means \"with effort\".",
+    "ja": "hardly と rarely はすでに否定なので not を足しません：I can hardly hear you。hard は「一生けんめい」です。",
+    "ja_en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard is \"with effort\".",
+    "ms": "hardly dan rarely sudah negatif, jadi jangan tambah not: I can hardly hear you. hard bermaksud \"dengan usaha\"."
+   }
+  },
+  {
+   "id": "negation-44",
+   "type": "fix",
+   "band": 4,
+   "topic": "partial",
+   "context": "A survey report",
+   "sentence": "[Every] customer was happy with the change: three complained.",
+   "options": [
+    {
+     "text": "Not every",
+     "meaning": {
+      "en": "Not every = some, but not each one",
+      "ja": "Not every ＝ どの〜も、というわけではない",
+      "ja_en": "Not every = not every ~",
+      "ms": "Not every = bukan setiap"
+     },
+     "why": {
+      "en": "Not every leaves the right number: some, but not 100%, or zero.",
+      "ja": "「一部」か「ゼロ」か、量が合っています。",
+      "ja_en": "The amount fits: \"a part\" or \"zero\".",
+      "ms": "Not every memberi jumlah yang betul: sebahagian, atau sifar."
+     }
+    },
+    {
+     "text": "No",
+     "meaning": {
+      "en": "No = zero, before a noun",
+      "ja": "No ＝ 〜がない（名詞の前）",
+      "ja_en": "No = there is no ~ (before a noun)",
+      "ms": "No = tiada, sebelum kata nama"
+     },
+     "why": {
+      "en": "No means zero, but the sentence says that some are different.",
+      "ja": "No はゼロの意味ですが、この文では一部が違います。",
+      "ja_en": "No means zero, but in this sentence some are different.",
+      "ms": "No bermaksud sifar, tetapi ayat ini mengatakan ada yang berbeza."
+     }
+    },
+    {
+     "text": "All",
+     "meaning": {
+      "en": "All = 100% of them",
+      "ja": "All ＝ 全部",
+      "ja_en": "All = all",
+      "ms": "All = semua"
+     },
+     "why": {
+      "en": "All means 100%, but the sentence says that some are different.",
+      "ja": "All は100%の意味ですが、この文では一部が違います。",
+      "ja_en": "All means 100%, but in this sentence some are different.",
+      "ms": "All bermaksud 100%, tetapi ayat ini mengatakan ada yang berbeza."
+     }
+    }
+   ],
+   "corrected": "Not every customer was happy with the change: three complained.",
+   "rule": {
+    "en": "Not all, not every and not always mean \"some, but not 100%\". None, nobody and never mean zero.",
+    "ja": "not all, not every, not always は「全部・いつもではない」。none, nobody, never はゼロです。",
+    "ja_en": "not all, not every, not always mean \"not all / not always\". none, nobody, never are zero.",
+    "ms": "not all, not every dan not always bermaksud \"ada, tetapi bukan 100%\". none, nobody dan never bermaksud sifar."
+   }
+  },
+  {
+   "id": "negation-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "partial",
+   "context": "A project review",
+   "prompt": "We had ___ started when the plans changed.",
+   "options": [
+    {
+     "text": "hardly",
+     "meaning": {
+      "en": "hardly = almost not",
+      "ja": "hardly ＝ ほとんど〜ない",
+      "ja_en": "hardly = almost not",
+      "ms": "hardly = hampir tidak"
+     },
+     "why": {
+      "en": "hardly already carries the \"almost not\" meaning.",
+      "ja": "hardly だけで「ほとんど〜ない」の意味になります。",
+      "ja_en": "hardly alone means \"almost not\".",
+      "ms": "hardly sahaja sudah bermaksud \"hampir tidak\"."
+     }
+    },
+    {
+     "text": "hard",
+     "meaning": {
+      "en": "hard = with a lot of effort",
+      "ja": "hard ＝ 一生けんめい",
+      "ja_en": "hard = with effort",
+      "ms": "hard = dengan bersungguh-sungguh"
+     },
+     "why": {
+      "en": "hard means \"with effort\" and comes after the verb: work hard.",
+      "ja": "hard は「一生けんめい」で、動詞の後に来ます：work hard。",
+      "ja_en": "hard is \"with effort\" and comes after the verb: work hard.",
+      "ms": "hard bermaksud \"dengan usaha\" dan terletak selepas kata kerja: work hard."
+     }
+    },
+    {
+     "text": "hardly not",
+     "meaning": {
+      "en": "hardly not = two negatives",
+      "ja": "hardly not ＝ 二重の否定",
+      "ja_en": "hardly not = double negative",
+      "ms": "hardly not = dua penafian"
+     },
+     "why": {
+      "en": "hardly not adds a second negative. hardly, rarely and never already say \"not\".",
+      "ja": "hardly not だと否定が二重です。hardly, rarely, never だけで否定になります。",
+      "ja_en": "hardly not makes a double negative. hardly, rarely, never alone are negative.",
+      "ms": "hardly not menambah penafian kedua. hardly, rarely dan never sudah bermaksud \"tidak\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard means \"with effort\".",
+    "ja": "hardly と rarely はすでに否定なので not を足しません：I can hardly hear you。hard は「一生けんめい」です。",
+    "ja_en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard is \"with effort\".",
+    "ms": "hardly dan rarely sudah negatif, jadi jangan tambah not: I can hardly hear you. hard bermaksud \"dengan usaha\"."
+   }
+  },
+  {
+   "id": "negation-46",
+   "type": "build",
+   "band": 3,
+   "topic": "partial",
+   "context": "A note on parking",
+   "target": "Not every shop here accepts credit cards.",
+   "distractors": [
+    "No",
+    "none"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Not all, not every and not always mean \"some, but not 100%\". None, nobody and never mean zero.",
+    "ja": "not all, not every, not always は「全部・いつもではない」。none, nobody, never はゼロです。",
+    "ja_en": "not all, not every, not always mean \"not all / not always\". none, nobody, never are zero.",
+    "ms": "not all, not every dan not always bermaksud \"ada, tetapi bukan 100%\". none, nobody dan never bermaksud sifar."
+   }
+  },
+  {
+   "id": "negation-47",
+   "type": "build",
+   "band": 4,
+   "topic": "partial",
+   "context": "Commenting on a report",
+   "target": "The cheapest offer is not always the best one.",
+   "distractors": [
+    "never",
+    "every"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Not all, not every and not always mean \"some, but not 100%\". None, nobody and never mean zero.",
+    "ja": "not all, not every, not always は「全部・いつもではない」。none, nobody, never はゼロです。",
+    "ja_en": "not all, not every, not always mean \"not all / not always\". none, nobody, never are zero.",
+    "ms": "not all, not every dan not always bermaksud \"ada, tetapi bukan 100%\". none, nobody dan never bermaksud sifar."
+   }
+  },
+  {
+   "id": "negation-48",
+   "type": "build",
+   "band": 4,
+   "topic": "partial",
+   "context": "Talking about a new product",
+   "target": "Hardly anyone noticed the change in the packaging.",
+   "distractors": [
+    "not",
+    "nobody"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard means \"with effort\".",
+    "ja": "hardly と rarely はすでに否定なので not を足しません：I can hardly hear you。hard は「一生けんめい」です。",
+    "ja_en": "hardly and rarely are already negative, so don't add not: I can hardly hear you. hard is \"with effort\".",
+    "ms": "hardly dan rarely sudah negatif, jadi jangan tambah not: I can hardly hear you. hard bermaksud \"dengan usaha\"."
+   }
+  }
+ ]
+}

@@ -11,7 +11,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Kind | Questions | Concepts | Fewest per concept | Below 6 (allowlisted) |
 |---|---:|---:|---:|---:|
-| Focus grammar packs and trouble spots | 1073 | 95 | 6 | 0 (0) |
+| Focus grammar packs and trouble spots | 1558 | 139 | 6 | 0 (0) |
 | Lesson items | 1340 | 27 | 20 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
 | Exam practice (reading and listening) | 1365 | 67 | 6 | 0 (0) |
@@ -19,7 +19,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **4884** | **503** | | |
+| **All** | **5369** | **547** | | |
 
 ## Allowlist
 
@@ -29,6 +29,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Concept | Learnt language | Questions |
 |---|---|---:|
+| `amounts:big` | English | 10 |
+| `amounts:lengths` | English | 9 |
+| `amounts:limits` | English | 10 |
+| `amounts:rates` | English | 10 |
+| `amounts:shares` | English | 10 |
 | `articles:a_an` | English | 11 |
 | `articles:first_known` | English | 9 |
 | `articles:fixed` | English | 14 |
@@ -38,6 +43,20 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `countables:plural` | English | 8 |
 | `countables:quant` | English | 12 |
 | `countables:unc` | English | 14 |
+| `describing:adverbs` | English | 10 |
+| `describing:degree` | English | 9 |
+| `describing:ed_ing` | English | 10 |
+| `describing:order` | English | 10 |
+| `describing:senses` | English | 10 |
+| `giving:favours` | English | 10 |
+| `giving:letting` | English | 10 |
+| `giving:passed_on` | English | 12 |
+| `giving:saying` | English | 9 |
+| `giving:things` | English | 10 |
+| `idioms:eye` | English | 11 |
+| `idioms:hand` | English | 12 |
+| `idioms:head` | English | 12 |
+| `idioms:heart` | English | 12 |
 | `in-on-at:fixed` | English | 16 |
 | `in-on-at:place` | English | 12 |
 | `in-on-at:time` | English | 12 |
@@ -75,6 +94,10 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ja-sounds:n_yo` | Japanese | 10 |
 | `ja-sounds:small_tsu` | Japanese | 14 |
 | `ja-sounds:tsu` | Japanese | 9 |
+| `joining:contrast` | English | 11 |
+| `joining:reason` | English | 12 |
+| `joining:relative` | English | 13 |
+| `joining:time_if` | English | 12 |
 | `ms-affixes:ber_ter` | Malay | 13 |
 | `ms-affixes:kan_i` | Malay | 12 |
 | `ms-affixes:men` | Malay | 12 |
@@ -103,6 +126,22 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ms-sounds:ending` | Malay | 18 |
 | `ms-sounds:katakana` | Malay | 7 |
 | `ms-sounds:lr` | Malay | 12 |
+| `must-might:advice` | English | 13 |
+| `must-might:must` | English | 12 |
+| `must-might:permission` | English | 12 |
+| `must-might:sure` | English | 12 |
+| `negation:answers` | English | 12 |
+| `negation:no_not` | English | 12 |
+| `negation:partial` | English | 12 |
+| `negation:without` | English | 12 |
+| `passive:affected` | English | 10 |
+| `passive:doer` | English | 8 |
+| `passive:form` | English | 10 |
+| `passive:itself` | English | 11 |
+| `passive:notices` | English | 9 |
+| `people:formal` | English | 16 |
+| `people:pronouns` | English | 16 |
+| `people:titles` | English | 15 |
 | `prepositions:dependent` | English | 17 |
 | `prepositions:jp_errors` | English | 10 |
 | `prepositions:place` | English | 6 |
@@ -124,6 +163,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `tenses:plans` | English | 10 |
 | `tenses:pp_ps` | English | 15 |
 | `tenses:report` | English | 8 |
+| `word-building:adjectives` | English | 9 |
+| `word-building:compounds` | English | 10 |
+| `word-building:nouns` | English | 10 |
+| `word-building:opposites` | English | 10 |
+| `word-building:people` | English | 9 |
 
 ## Lesson items
 
