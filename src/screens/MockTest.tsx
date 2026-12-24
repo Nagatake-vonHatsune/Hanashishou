@@ -135,6 +135,7 @@ function MockRun({ state, sets, onChange, onPause, onFinish }: { state: MockStat
     stopAll();
     const s = at({ section: 'read', idx: 0, rest: true });
     now.current = { state: s, left: s.left.read };
+    setLeft(s.left.read); // so the reading part never opens on the listening clock
     onChange(s);
     window.scrollTo(0, 0);
   };

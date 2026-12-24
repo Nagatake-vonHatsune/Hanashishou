@@ -209,7 +209,9 @@ try {
     check(await vis(page.getByTestId('mock-not-score')), `[${lang}] with the line that it is not an official score`);
     check((await page.getByTestId('mock-misses').count()) === 7, `[${lang}] the review is folded by part`);
     await page.getByTestId('mock-misses').first().locator('summary').click();
-    check(await vis(page.locator('[data-testid=mock-misses] [data-testid=exam-photo]').first()), `[${lang}] and opens`);
+    // The page draws a part's questions once the fold has opened, a moment after the tap.
+    const reviewed = await page.locator('[data-testid=mock-misses] [data-testid=exam-photo]').first().waitFor({ timeout: 5000 }).then(() => true, () => false);
+    check(reviewed, `[${lang}] and opens`);
     await shot(`mock-${lang}-results`);
   }
 
