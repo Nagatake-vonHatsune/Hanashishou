@@ -1,0 +1,2530 @@
+{
+ "id": "passive",
+ "kind": "grammar",
+ "icon": "🔄",
+ "order": 12,
+ "group": "trouble",
+ "title": {
+  "en": "It was done, or it happened: the passive",
+  "ja": "〜される・〜になる：受け身",
+  "ja_en": "Is done, becomes: the passive",
+  "ms": "Dibuat atau berlaku sendiri: ayat pasif"
+ },
+ "summary": {
+  "en": "was sent, by whom, my wallet was stolen, notices, and rise or raise. Japanese makes the person the subject (財布を盗まれた). English usually makes it the thing.",
+  "ja": "was sent、だれが、財布を盗まれた、掲示、rise と raise。日本語は人を主語にしますが（財布を盗まれた）、英語ではふつう物が主語です。",
+  "ja_en": "was sent, by whom, wallet stolen, notices, rise and raise. Japanese makes the person the subject, but in English the thing is usually the subject.",
+  "ms": "was sent, oleh siapa, dompet dicuri, notis, serta rise atau raise. Bahasa Jepun menjadikan orang subjek, bahasa Inggeris biasanya benda."
+ },
+ "topics": {
+  "form": {
+   "en": "be + done",
+   "ja": "be＋過去分詞",
+   "ja_en": "be + past participle",
+   "ms": "be + past participle"
+  },
+  "doer": {
+   "en": "by whom, with what",
+   "ja": "だれが・何で",
+   "ja_en": "By whom, with what",
+   "ms": "Oleh siapa, dengan apa"
+  },
+  "affected": {
+   "en": "It happened to me",
+   "ja": "自分に起きたこと",
+   "ja_en": "What happened to oneself",
+   "ms": "Berlaku kepada saya"
+  },
+  "notices": {
+   "en": "Rules, notices and reports",
+   "ja": "規則・掲示・報告",
+   "ja_en": "Rules, notices, reports",
+   "ms": "Peraturan, notis dan laporan"
+  },
+  "itself": {
+   "en": "It broke, or someone broke it",
+   "ja": "壊れた・壊した",
+   "ja_en": "It broke / broke it",
+   "ms": "Rosak sendiri atau dirosakkan"
+  }
+ },
+ "items": [
+  {
+   "id": "passive-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "form",
+   "context": "Showing a visitor round a factory",
+   "prompt": "This soy sauce ___ in Melaka.",
+   "options": [
+    {
+     "text": "is made",
+     "meaning": {
+      "en": "is made = people make it, in general",
+      "ja": "is made ＝ 作られる（いつも）",
+      "ja_en": "is made = is made (always)",
+      "ms": "is made = dibuat, secara umum"
+     },
+     "why": {
+      "en": "be shows the time and the past participle shows it is done to the subject.",
+      "ja": "be が時を、過去分詞が「される」ことを表します。",
+      "ja_en": "be shows time, and the past participle shows \"is done\".",
+      "ms": "be menunjukkan masa, dan past participle menunjukkan subjek dikenakan perbuatan."
+     }
+    },
+    {
+     "text": "makes",
+     "meaning": {
+      "en": "makes = the subject makes something",
+      "ja": "makes ＝ 主語が作る",
+      "ja_en": "makes = the subject makes",
+      "ms": "makes = subjek yang membuat"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "is making",
+     "meaning": {
+      "en": "is making = the subject is making something now",
+      "ja": "is making ＝ 主語が今作っている",
+      "ja_en": "is making = the subject is making now",
+      "ms": "is making = subjek sedang membuat"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "form",
+   "context": "Asking about a parcel",
+   "prompt": "Your parcel ___ yesterday afternoon.",
+   "options": [
+    {
+     "text": "was sent",
+     "meaning": {
+      "en": "was sent = someone sent it, in the past",
+      "ja": "was sent ＝ 送られた",
+      "ja_en": "was sent = was sent",
+      "ms": "was sent = telah dihantar"
+     },
+     "why": {
+      "en": "be shows the time and the past participle shows it is done to the subject.",
+      "ja": "be が時を、過去分詞が「される」ことを表します。",
+      "ja_en": "be shows time, and the past participle shows \"is done\".",
+      "ms": "be menunjukkan masa, dan past participle menunjukkan subjek dikenakan perbuatan."
+     }
+    },
+    {
+     "text": "sent",
+     "meaning": {
+      "en": "sent = the subject sent something",
+      "ja": "sent ＝ 主語が送った",
+      "ja_en": "sent = the subject sent",
+      "ms": "sent = subjek menghantar"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "was send",
+     "meaning": {
+      "en": "was send = a wrong form: send is not the past participle",
+      "ja": "was send ＝ まちがった形（send は過去分詞でない）",
+      "ja_en": "was send = wrong form (send isn't the past participle)",
+      "ms": "was send = bentuk salah: send bukan past participle"
+     },
+     "why": {
+      "en": "After be, use the past participle: made, sent, written.",
+      "ja": "be の後は過去分詞です：made, sent, written。",
+      "ja_en": "After be, the past participle: made, sent, written.",
+      "ms": "Selepas be, guna past participle: made, sent, written."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "form",
+   "context": "Talking about a new branch",
+   "sentence": "The new branch [will open it] next month.",
+   "options": [
+    {
+     "text": "will be opened",
+     "meaning": {
+      "en": "will be opened = someone will open it",
+      "ja": "will be opened ＝ 開かれる予定",
+      "ja_en": "will be opened = is going to be opened",
+      "ms": "will be opened = akan dibuka"
+     },
+     "why": {
+      "en": "be shows the time and the past participle shows it is done to the subject.",
+      "ja": "be が時を、過去分詞が「される」ことを表します。",
+      "ja_en": "be shows time, and the past participle shows \"is done\".",
+      "ms": "be menunjukkan masa, dan past participle menunjukkan subjek dikenakan perbuatan."
+     }
+    },
+    {
+     "text": "opening",
+     "meaning": {
+      "en": "opening = in the middle of opening",
+      "ja": "opening ＝ 開いている途中",
+      "ja_en": "opening = in the middle of opening",
+      "ms": "opening = sedang dibuka"
+     },
+     "why": {
+      "en": "The passive needs a form of be before the past participle.",
+      "ja": "受け身には過去分詞の前に be が必要です。",
+      "ja_en": "The passive needs be before the past participle.",
+      "ms": "Pasif memerlukan be sebelum past participle."
+     }
+    },
+    {
+     "text": "will be open it",
+     "meaning": {
+      "en": "will be open it = a mix of two forms",
+      "ja": "will be open it ＝ 二つの形を混ぜたもの",
+      "ja_en": "will be open it = a mix of two forms",
+      "ms": "will be open it = campuran dua bentuk"
+     },
+     "why": {
+      "en": "This mixes two forms. English doesn't have it.",
+      "ja": "二つの形が混ざっていて、英語にはない形です。",
+      "ja_en": "Two forms are mixed; English doesn't have this form.",
+      "ms": "Ini mencampurkan dua bentuk. Bentuk ini tiada dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "corrected": "The new branch will be opened next month.",
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "form",
+   "context": "A payment reminder",
+   "prompt": "Thank you, the invoice ___ in full.",
+   "options": [
+    {
+     "text": "has been paid",
+     "meaning": {
+      "en": "has been paid = someone paid it, and it is settled now",
+      "ja": "has been paid ＝ 支払い済み",
+      "ja_en": "has been paid = already paid",
+      "ms": "has been paid = sudah dibayar"
+     },
+     "why": {
+      "en": "be shows the time and the past participle shows it is done to the subject.",
+      "ja": "be が時を、過去分詞が「される」ことを表します。",
+      "ja_en": "be shows time, and the past participle shows \"is done\".",
+      "ms": "be menunjukkan masa, dan past participle menunjukkan subjek dikenakan perbuatan."
+     }
+    },
+    {
+     "text": "has paid",
+     "meaning": {
+      "en": "has paid = the subject paid",
+      "ja": "has paid ＝ 主語が払った",
+      "ja_en": "has paid = the subject paid",
+      "ms": "has paid = subjek sudah membayar"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "has been paying",
+     "meaning": {
+      "en": "has been paying = the subject keeps paying",
+      "ja": "has been paying ＝ 主語が払い続けている",
+      "ja_en": "has been paying = the subject keeps paying",
+      "ms": "has been paying = subjek terus membayar"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "form",
+   "context": "Lift out of order",
+   "prompt": "Please use the stairs. The lift ___ at the moment.",
+   "options": [
+    {
+     "text": "is being repaired",
+     "meaning": {
+      "en": "is being repaired = someone is repairing it now",
+      "ja": "is being repaired ＝ 今、修理されている",
+      "ja_en": "is being repaired = is being repaired now",
+      "ms": "is being repaired = sedang dibaiki"
+     },
+     "why": {
+      "en": "be shows the time and the past participle shows it is done to the subject.",
+      "ja": "be が時を、過去分詞が「される」ことを表します。",
+      "ja_en": "be shows time, and the past participle shows \"is done\".",
+      "ms": "be menunjukkan masa, dan past participle menunjukkan subjek dikenakan perbuatan."
+     }
+    },
+    {
+     "text": "is repairing",
+     "meaning": {
+      "en": "is repairing = the subject is repairing something",
+      "ja": "is repairing ＝ 主語が修理している",
+      "ja_en": "is repairing = the subject is repairing",
+      "ms": "is repairing = subjek sedang membaiki"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "is been repaired",
+     "meaning": {
+      "en": "is been repaired = a wrong form: be must be being here",
+      "ja": "is been repaired ＝ まちがった形（being が必要）",
+      "ja_en": "is been repaired = wrong form (being is needed)",
+      "ms": "is been repaired = bentuk salah: perlu being"
+     },
+     "why": {
+      "en": "This mixes two forms. English doesn't have it.",
+      "ja": "二つの形が混ざっていて、英語にはない形です。",
+      "ja_en": "Two forms are mixed; English doesn't have this form.",
+      "ms": "Ini mencampurkan dua bentuk. Bentuk ini tiada dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-06",
+   "type": "fix",
+   "band": 3,
+   "topic": "form",
+   "context": "Sending a contract",
+   "sentence": "Both copies [must sign] by Friday.",
+   "options": [
+    {
+     "text": "must be signed",
+     "meaning": {
+      "en": "must be signed = someone has to sign it",
+      "ja": "must be signed ＝ 署名が必要だ",
+      "ja_en": "must be signed = a signature is necessary",
+      "ms": "must be signed = mesti ditandatangani"
+     },
+     "why": {
+      "en": "be shows the time and the past participle shows it is done to the subject.",
+      "ja": "be が時を、過去分詞が「される」ことを表します。",
+      "ja_en": "be shows time, and the past participle shows \"is done\".",
+      "ms": "be menunjukkan masa, dan past participle menunjukkan subjek dikenakan perbuatan."
+     }
+    },
+    {
+     "text": "must be sign",
+     "meaning": {
+      "en": "must be sign = a wrong form: sign is not the past participle",
+      "ja": "must be sign ＝ まちがった形（sign は過去分詞でない）",
+      "ja_en": "must be sign = wrong form (sign isn't the past participle)",
+      "ms": "must be sign = bentuk salah: sign bukan past participle"
+     },
+     "why": {
+      "en": "After be, use the past participle: made, sent, written.",
+      "ja": "be の後は過去分詞です：made, sent, written。",
+      "ja_en": "After be, the past participle: made, sent, written.",
+      "ms": "Selepas be, guna past participle: made, sent, written."
+     }
+    },
+    {
+     "text": "must be signing",
+     "meaning": {
+      "en": "must be signing = the subject is probably signing now",
+      "ja": "must be signing ＝ 主語が今署名しているはずだ",
+      "ja_en": "must be signing = the subject must be signing now",
+      "ms": "must be signing = subjek mungkin sedang menandatangani"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    }
+   ],
+   "corrected": "Both copies must be signed by Friday.",
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-07",
+   "type": "choose",
+   "band": 4,
+   "topic": "form",
+   "context": "Explaining an empty room",
+   "prompt": "When we arrived, the talk ___ and nobody was there.",
+   "options": [
+    {
+     "text": "had been cancelled",
+     "meaning": {
+      "en": "had been cancelled = someone cancelled it before that time",
+      "ja": "had been cancelled ＝ その前に中止されていた",
+      "ja_en": "had been cancelled = had been cancelled before that",
+      "ms": "had been cancelled = telah dibatalkan sebelum itu"
+     },
+     "why": {
+      "en": "be shows the time and the past participle shows it is done to the subject.",
+      "ja": "be が時を、過去分詞が「される」ことを表します。",
+      "ja_en": "be shows time, and the past participle shows \"is done\".",
+      "ms": "be menunjukkan masa, dan past participle menunjukkan subjek dikenakan perbuatan."
+     }
+    },
+    {
+     "text": "had cancelled",
+     "meaning": {
+      "en": "had cancelled = the subject cancelled something before",
+      "ja": "had cancelled ＝ 主語がその前に中止した",
+      "ja_en": "had cancelled = the subject cancelled before that",
+      "ms": "had cancelled = subjek telah membatalkan"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "has cancelled",
+     "meaning": {
+      "en": "has cancelled = the subject has cancelled something",
+      "ja": "has cancelled ＝ 主語が中止した",
+      "ja_en": "has cancelled = the subject cancelled",
+      "ms": "has cancelled = subjek membatalkan"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-08",
+   "type": "build",
+   "band": 2,
+   "topic": "form",
+   "context": "Talking about lunch",
+   "target": "Lunch is served from twelve to two.",
+   "distractors": [
+    "serve",
+    "serving"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-09",
+   "type": "build",
+   "band": 3,
+   "topic": "form",
+   "context": "An update on an application",
+   "target": "Your application has been sent to the manager.",
+   "distractors": [
+    "send",
+    "is"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-10",
+   "type": "build",
+   "band": 4,
+   "topic": "form",
+   "context": "A project report",
+   "target": "The results will have been checked by the end of June.",
+   "distractors": [
+    "check",
+    "checking"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   }
+  },
+  {
+   "id": "passive-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "doer",
+   "context": "Talking about a painting in the lobby",
+   "prompt": "This picture was painted ___ a local artist.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or group that did it",
+      "ja": "by ＝ した人・団体",
+      "ja_en": "by = the person/group that did it",
+      "ms": "by = orang atau kumpulan yang melakukannya"
+     },
+     "why": {
+      "en": "by fits here: a person, a tool or no one named.",
+      "ja": "by が合います。人か道具か、または言わないかです。",
+      "ja_en": "by fits. It is a person or a tool, or not said.",
+      "ms": "by sesuai di sini: orang, alat atau tidak disebut."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = the place or person something starts at",
+      "ja": "from ＝ 出発点",
+      "ja_en": "from = the starting point",
+      "ms": "from = tempat atau orang asal"
+     },
+     "why": {
+      "en": "Japanese に and から can be \"from\", but the doer in English takes by.",
+      "ja": "日本語の「に・から」と違い、英語ではした人に by を使います。",
+      "ja_en": "Unlike Japanese ni/kara, English uses by for the doer.",
+      "ms": "Dalam bahasa Inggeris, pelaku menggunakan by, bukan from."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = the tool or material used",
+      "ja": "with ＝ 使った道具・材料",
+      "ja_en": "with = the tool/material used",
+      "ms": "with = alat atau bahan yang digunakan"
+     },
+     "why": {
+      "en": "This is who did it, so use by.",
+      "ja": "した人なので by です。",
+      "ja_en": "It is the person who did it, so by.",
+      "ms": "Ini pelakunya, jadi guna by."
+     }
+    }
+   ],
+   "rule": {
+    "en": "by + who did it. with + the tool or material. Leave the doer out when it is unknown or not important.",
+    "ja": "by＋した人、with＋道具や材料。だれがしたか分からない、または大事でないときは言いません。",
+    "ja_en": "by + the person who did it, with + tool or material. When the doer is unknown or unimportant, it is not said.",
+    "ms": "by + pelaku. with + alat atau bahan. Tinggalkan pelaku jika tidak diketahui atau tidak penting."
+   }
+  },
+  {
+   "id": "passive-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "doer",
+   "context": "A recipe at a cooking class",
+   "prompt": "The rice is cooked ___ coconut milk.",
+   "options": [
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = the tool or material used",
+      "ja": "with ＝ 使った道具・材料",
+      "ja_en": "with = the tool/material used",
+      "ms": "with = alat atau bahan yang digunakan"
+     },
+     "why": {
+      "en": "with fits here: a person, a tool or no one named.",
+      "ja": "with が合います。人か道具か、または言わないかです。",
+      "ja_en": "with fits. It is a person or a tool, or not said.",
+      "ms": "with sesuai di sini: orang, alat atau tidak disebut."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or group that did it",
+      "ja": "by ＝ した人・団体",
+      "ja_en": "by = the person/group that did it",
+      "ms": "by = orang atau kumpulan yang melakukannya"
+     },
+     "why": {
+      "en": "This is a tool or material, not the doer, so use with.",
+      "ja": "した人ではなく道具や材料なので with です。",
+      "ja_en": "It is a tool or material, not the doer, so with.",
+      "ms": "Ini alat atau bahan, bukan pelaku, jadi guna with."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = the place or person something starts at",
+      "ja": "from ＝ 出発点",
+      "ja_en": "from = the starting point",
+      "ms": "from = tempat atau orang asal"
+     },
+     "why": {
+      "en": "This is a tool or material, not the doer, so use with.",
+      "ja": "した人ではなく道具や材料なので with です。",
+      "ja_en": "It is a tool or material, not the doer, so with.",
+      "ms": "Ini alat atau bahan, bukan pelaku, jadi guna with."
+     }
+    }
+   ],
+   "rule": {
+    "en": "by + who did it. with + the tool or material. Leave the doer out when it is unknown or not important.",
+    "ja": "by＋した人、with＋道具や材料。だれがしたか分からない、または大事でないときは言いません。",
+    "ja_en": "by + the person who did it, with + tool or material. When the doer is unknown or unimportant, it is not said.",
+    "ms": "by + pelaku. with + alat atau bahan. Tinggalkan pelaku jika tidak diketahui atau tidak penting."
+   }
+  },
+  {
+   "id": "passive-13",
+   "type": "fix",
+   "band": 2,
+   "topic": "doer",
+   "context": "Talking about a song",
+   "sentence": "That song was written [from] a student in Ipoh.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or group that did it",
+      "ja": "by ＝ した人・団体",
+      "ja_en": "by = the person/group that did it",
+      "ms": "by = orang atau kumpulan yang melakukannya"
+     },
+     "why": {
+      "en": "by fits here: a person, a tool or no one named.",
+      "ja": "by が合います。人か道具か、または言わないかです。",
+      "ja_en": "by fits. It is a person or a tool, or not said.",
+      "ms": "by sesuai di sini: orang, alat atau tidak disebut."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = the tool or material used",
+      "ja": "with ＝ 使った道具・材料",
+      "ja_en": "with = the tool/material used",
+      "ms": "with = alat atau bahan yang digunakan"
+     },
+     "why": {
+      "en": "This is who did it, so use by.",
+      "ja": "した人なので by です。",
+      "ja_en": "It is the person who did it, so by.",
+      "ms": "Ini pelakunya, jadi guna by."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the person or place it goes to",
+      "ja": "to ＝ 行き先",
+      "ja_en": "to = the destination",
+      "ms": "to = orang atau tempat tujuan"
+     },
+     "why": {
+      "en": "Japanese に and から can be \"from\", but the doer in English takes by.",
+      "ja": "日本語の「に・から」と違い、英語ではした人に by を使います。",
+      "ja_en": "Unlike Japanese ni/kara, English uses by for the doer.",
+      "ms": "Dalam bahasa Inggeris, pelaku menggunakan by, bukan from."
+     }
+    }
+   ],
+   "corrected": "That song was written by a student in Ipoh.",
+   "rule": {
+    "en": "by + who did it. with + the tool or material. Leave the doer out when it is unknown or not important.",
+    "ja": "by＋した人、with＋道具や材料。だれがしたか分からない、または大事でないときは言いません。",
+    "ja_en": "by + the person who did it, with + tool or material. When the doer is unknown or unimportant, it is not said.",
+    "ms": "by + pelaku. with + alat atau bahan. Tinggalkan pelaku jika tidak diketahui atau tidak penting."
+   }
+  },
+  {
+   "id": "passive-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "doer",
+   "context": "Opening a delivery",
+   "prompt": "The box was sealed ___ two kinds of tape.",
+   "options": [
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = the tool or material used",
+      "ja": "with ＝ 使った道具・材料",
+      "ja_en": "with = the tool/material used",
+      "ms": "with = alat atau bahan yang digunakan"
+     },
+     "why": {
+      "en": "with fits here: a person, a tool or no one named.",
+      "ja": "with が合います。人か道具か、または言わないかです。",
+      "ja_en": "with fits. It is a person or a tool, or not said.",
+      "ms": "with sesuai di sini: orang, alat atau tidak disebut."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or group that did it",
+      "ja": "by ＝ した人・団体",
+      "ja_en": "by = the person/group that did it",
+      "ms": "by = orang atau kumpulan yang melakukannya"
+     },
+     "why": {
+      "en": "This is a tool or material, not the doer, so use with.",
+      "ja": "した人ではなく道具や材料なので with です。",
+      "ja_en": "It is a tool or material, not the doer, so with.",
+      "ms": "Ini alat atau bahan, bukan pelaku, jadi guna with."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the person or place it goes to",
+      "ja": "to ＝ 行き先",
+      "ja_en": "to = the destination",
+      "ms": "to = orang atau tempat tujuan"
+     },
+     "why": {
+      "en": "This is a tool or material, not the doer, so use with.",
+      "ja": "した人ではなく道具や材料なので with です。",
+      "ja_en": "It is a tool or material, not the doer, so with.",
+      "ms": "Ini alat atau bahan, bukan pelaku, jadi guna with."
+     }
+    }
+   ],
+   "rule": {
+    "en": "by + who did it. with + the tool or material. Leave the doer out when it is unknown or not important.",
+    "ja": "by＋した人、with＋道具や材料。だれがしたか分からない、または大事でないときは言いません。",
+    "ja_en": "by + the person who did it, with + tool or material. When the doer is unknown or unimportant, it is not said.",
+    "ms": "by + pelaku. with + alat atau bahan. Tinggalkan pelaku jika tidak diketahui atau tidak penting."
+   }
+  },
+  {
+   "id": "passive-15",
+   "type": "choose",
+   "band": 4,
+   "topic": "doer",
+   "context": "A company history",
+   "prompt": "Our first factory ___ in 1985.",
+   "options": [
+    {
+     "text": "was built",
+     "meaning": {
+      "en": "was built = someone built it",
+      "ja": "was built ＝ 建てられた",
+      "ja_en": "was built = was built",
+      "ms": "was built = dibina"
+     },
+     "why": {
+      "en": "was built fits here: a person, a tool or no one named.",
+      "ja": "was built が合います。人か道具か、または言わないかです。",
+      "ja_en": "was built fits. It is a person or a tool, or not said.",
+      "ms": "was built sesuai di sini: orang, alat atau tidak disebut."
+     }
+    },
+    {
+     "text": "was built by people",
+     "meaning": {
+      "en": "was built by people = says people built it, which is obvious",
+      "ja": "was built by people ＝ 「人が建てた」（言わなくても分かる）",
+      "ja_en": "was built by people = \"people built it\" (obvious without saying)",
+      "ms": "was built by people = dibina oleh orang, sesuatu yang jelas"
+     },
+     "why": {
+      "en": "Everyone knows who does it, or it doesn't matter, so naming the doer sounds odd.",
+      "ja": "だれがするかは明らか、または大事でないので、言うと不自然です。",
+      "ja_en": "Who does it is obvious or unimportant, so saying it is unnatural.",
+      "ms": "Semua orang tahu pelakunya, atau tidak penting, jadi menyebutnya janggal."
+     }
+    },
+    {
+     "text": "built by",
+     "meaning": {
+      "en": "built by = built + who, with be missing",
+      "ja": "built by ＝ be がない形",
+      "ja_en": "built by = form without be",
+      "ms": "built by = tanpa be"
+     },
+     "why": {
+      "en": "The passive needs a form of be before the past participle.",
+      "ja": "受け身には過去分詞の前に be が必要です。",
+      "ja_en": "The passive needs be before the past participle.",
+      "ms": "Pasif memerlukan be sebelum past participle."
+     }
+    }
+   ],
+   "rule": {
+    "en": "by + who did it. with + the tool or material. Leave the doer out when it is unknown or not important.",
+    "ja": "by＋した人、with＋道具や材料。だれがしたか分からない、または大事でないときは言いません。",
+    "ja_en": "by + the person who did it, with + tool or material. When the doer is unknown or unimportant, it is not said.",
+    "ms": "by + pelaku. with + alat atau bahan. Tinggalkan pelaku jika tidak diketahui atau tidak penting."
+   }
+  },
+  {
+   "id": "passive-16",
+   "type": "fix",
+   "band": 4,
+   "topic": "doer",
+   "context": "An email about a survey",
+   "sentence": "The survey was completed [with] 240 customers.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or group that did it",
+      "ja": "by ＝ した人・団体",
+      "ja_en": "by = the person/group that did it",
+      "ms": "by = orang atau kumpulan yang melakukannya"
+     },
+     "why": {
+      "en": "by fits here: a person, a tool or no one named.",
+      "ja": "by が合います。人か道具か、または言わないかです。",
+      "ja_en": "by fits. It is a person or a tool, or not said.",
+      "ms": "by sesuai di sini: orang, alat atau tidak disebut."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = the place or person something starts at",
+      "ja": "from ＝ 出発点",
+      "ja_en": "from = the starting point",
+      "ms": "from = tempat atau orang asal"
+     },
+     "why": {
+      "en": "Japanese に and から can be \"from\", but the doer in English takes by.",
+      "ja": "日本語の「に・から」と違い、英語ではした人に by を使います。",
+      "ja_en": "Unlike Japanese ni/kara, English uses by for the doer.",
+      "ms": "Dalam bahasa Inggeris, pelaku menggunakan by, bukan from."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the person or place it goes to",
+      "ja": "to ＝ 行き先",
+      "ja_en": "to = the destination",
+      "ms": "to = orang atau tempat tujuan"
+     },
+     "why": {
+      "en": "Japanese に and から can be \"from\", but the doer in English takes by.",
+      "ja": "日本語の「に・から」と違い、英語ではした人に by を使います。",
+      "ja_en": "Unlike Japanese ni/kara, English uses by for the doer.",
+      "ms": "Dalam bahasa Inggeris, pelaku menggunakan by, bukan from."
+     }
+    }
+   ],
+   "corrected": "The survey was completed by 240 customers.",
+   "rule": {
+    "en": "by + who did it. with + the tool or material. Leave the doer out when it is unknown or not important.",
+    "ja": "by＋した人、with＋道具や材料。だれがしたか分からない、または大事でないときは言いません。",
+    "ja_en": "by + the person who did it, with + tool or material. When the doer is unknown or unimportant, it is not said.",
+    "ms": "by + pelaku. with + alat atau bahan. Tinggalkan pelaku jika tidak diketahui atau tidak penting."
+   }
+  },
+  {
+   "id": "passive-17",
+   "type": "build",
+   "band": 3,
+   "topic": "doer",
+   "context": "Welcoming guests",
+   "target": "You will be met at the airport by our driver.",
+   "distractors": [
+    "from",
+    "meet"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "by + who did it. with + the tool or material. Leave the doer out when it is unknown or not important.",
+    "ja": "by＋した人、with＋道具や材料。だれがしたか分からない、または大事でないときは言いません。",
+    "ja_en": "by + the person who did it, with + tool or material. When the doer is unknown or unimportant, it is not said.",
+    "ms": "by + pelaku. with + alat atau bahan. Tinggalkan pelaku jika tidak diketahui atau tidak penting."
+   }
+  },
+  {
+   "id": "passive-18",
+   "type": "build",
+   "band": 4,
+   "topic": "doer",
+   "context": "A safety report",
+   "target": "The damage was caused by a faulty switch.",
+   "distractors": [
+    "from",
+    "with"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "by + who did it. with + the tool or material. Leave the doer out when it is unknown or not important.",
+    "ja": "by＋した人、with＋道具や材料。だれがしたか分からない、または大事でないときは言いません。",
+    "ja_en": "by + the person who did it, with + tool or material. When the doer is unknown or unimportant, it is not said.",
+    "ms": "by + pelaku. with + alat atau bahan. Tinggalkan pelaku jika tidak diketahui atau tidak penting."
+   }
+  },
+  {
+   "id": "passive-19",
+   "type": "choose",
+   "band": 2,
+   "topic": "affected",
+   "context": "Telling a colleague why you are upset",
+   "prompt": "___ on the train this morning.",
+   "options": [
+    {
+     "text": "My wallet was stolen",
+     "meaning": {
+      "en": "My wallet was stolen = someone stole my wallet",
+      "ja": "My wallet was stolen ＝ 財布を盗まれた",
+      "ja_en": "My wallet was stolen = had my wallet stolen",
+      "ms": "My wallet was stolen = dompet saya dicuri"
+     },
+     "why": {
+      "en": "The thing is the subject, or had + thing + past participle.",
+      "ja": "物が主語、または had＋物＋過去分詞の形です。",
+      "ja_en": "The thing is the subject, or the had + thing + past participle form.",
+      "ms": "Benda menjadi subjek, atau had + benda + past participle."
+     }
+    },
+    {
+     "text": "I was stolen my wallet",
+     "meaning": {
+      "en": "I was stolen my wallet = the Japanese order put into English",
+      "ja": "I was stolen my wallet ＝ 日本語の形をそのまま英語にしたもの",
+      "ja_en": "I was stolen my wallet = the Japanese form put directly into English",
+      "ms": "I was stolen my wallet = susunan bahasa Jepun dalam bahasa Inggeris"
+     },
+     "why": {
+      "en": "This says that you were stolen. In 財布を盗まれた the person is the subject, but not in English.",
+      "ja": "これだと「私」が盗まれたことになります。日本語の「財布を盗まれた」と違い、英語では人を主語にしません。",
+      "ja_en": "This would mean \"I\" was stolen. Unlike the Japanese, English doesn't make the person the subject.",
+      "ms": "Ini bermaksud orang itu yang dicuri. Bahasa Inggeris tidak menjadikan orang subjek di sini."
+     }
+    },
+    {
+     "text": "I stole my wallet",
+     "meaning": {
+      "en": "I stole my wallet = I took it from myself",
+      "ja": "I stole my wallet ＝ 自分で盗んだ",
+      "ja_en": "I stole my wallet = I stole it myself",
+      "ms": "I stole my wallet = saya mencuri dompet sendiri"
+     },
+     "why": {
+      "en": "This says that you did it yourself.",
+      "ja": "これだと自分でしたことになります。",
+      "ja_en": "This would mean you did it yourself.",
+      "ms": "Ini bermaksud anda sendiri yang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Make the thing the subject (My bag was stolen), or say had + thing + done (I had my bag stolen). Not: I was stolen my bag.",
+    "ja": "物を主語にします（My bag was stolen）。または had＋物＋過去分詞（I had my bag stolen）。I was stolen my bag とは言いません。",
+    "ja_en": "Make the thing the subject (My bag was stolen), or had + thing + past participle (I had my bag stolen). \"I was stolen my bag\" isn't said.",
+    "ms": "Jadikan benda sebagai subjek (My bag was stolen), atau had + benda + past participle (I had my bag stolen). Bukan: I was stolen my bag."
+   }
+  },
+  {
+   "id": "passive-20",
+   "type": "choose",
+   "band": 3,
+   "topic": "affected",
+   "context": "Talking about a bad week",
+   "prompt": "I ___ outside the condo last night.",
+   "options": [
+    {
+     "text": "had my bike stolen",
+     "meaning": {
+      "en": "had my bike stolen = someone stole my bike",
+      "ja": "had my bike stolen ＝ 自転車を盗まれた",
+      "ja_en": "had my bike stolen = had my bicycle stolen",
+      "ms": "had my bike stolen = basikal saya dicuri"
+     },
+     "why": {
+      "en": "The thing is the subject, or had + thing + past participle.",
+      "ja": "物が主語、または had＋物＋過去分詞の形です。",
+      "ja_en": "The thing is the subject, or the had + thing + past participle form.",
+      "ms": "Benda menjadi subjek, atau had + benda + past participle."
+     }
+    },
+    {
+     "text": "was stolen my bike",
+     "meaning": {
+      "en": "was stolen my bike = the Japanese order put into English",
+      "ja": "was stolen my bike ＝ 日本語の形をそのまま英語にしたもの",
+      "ja_en": "was stolen my bike = the Japanese form put directly into English",
+      "ms": "was stolen my bike = susunan bahasa Jepun dalam bahasa Inggeris"
+     },
+     "why": {
+      "en": "This says that you were stolen. In 財布を盗まれた the person is the subject, but not in English.",
+      "ja": "これだと「私」が盗まれたことになります。日本語の「財布を盗まれた」と違い、英語では人を主語にしません。",
+      "ja_en": "This would mean \"I\" was stolen. Unlike the Japanese, English doesn't make the person the subject.",
+      "ms": "Ini bermaksud orang itu yang dicuri. Bahasa Inggeris tidak menjadikan orang subjek di sini."
+     }
+    },
+    {
+     "text": "was had my bike stolen",
+     "meaning": {
+      "en": "was had my bike stolen = a mix of two forms",
+      "ja": "was had my bike stolen ＝ 二つの形を混ぜたもの",
+      "ja_en": "was had my bike stolen = a mix of two forms",
+      "ms": "was had my bike stolen = campuran dua bentuk"
+     },
+     "why": {
+      "en": "This mixes two forms. English doesn't have it.",
+      "ja": "二つの形が混ざっていて、英語にはない形です。",
+      "ja_en": "Two forms are mixed; English doesn't have this form.",
+      "ms": "Ini mencampurkan dua bentuk. Bentuk ini tiada dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Make the thing the subject (My bag was stolen), or say had + thing + done (I had my bag stolen). Not: I was stolen my bag.",
+    "ja": "物を主語にします（My bag was stolen）。または had＋物＋過去分詞（I had my bag stolen）。I was stolen my bag とは言いません。",
+    "ja_en": "Make the thing the subject (My bag was stolen), or had + thing + past participle (I had my bag stolen). \"I was stolen my bag\" isn't said.",
+    "ms": "Jadikan benda sebagai subjek (My bag was stolen), atau had + benda + past participle (I had my bag stolen). Bukan: I was stolen my bag."
+   }
+  },
+  {
+   "id": "passive-21",
+   "type": "fix",
+   "band": 3,
+   "topic": "affected",
+   "context": "At a clinic",
+   "sentence": "[I was called my name], so I went in.",
+   "options": [
+    {
+     "text": "My name was called",
+     "meaning": {
+      "en": "My name was called = someone called my name",
+      "ja": "My name was called ＝ 名前を呼ばれた",
+      "ja_en": "My name was called = had my name called",
+      "ms": "My name was called = nama saya dipanggil"
+     },
+     "why": {
+      "en": "The thing is the subject, or had + thing + past participle.",
+      "ja": "物が主語、または had＋物＋過去分詞の形です。",
+      "ja_en": "The thing is the subject, or the had + thing + past participle form.",
+      "ms": "Benda menjadi subjek, atau had + benda + past participle."
+     }
+    },
+    {
+     "text": "I called my name",
+     "meaning": {
+      "en": "I called my name = I said my own name",
+      "ja": "I called my name ＝ 自分の名前を呼んだ",
+      "ja_en": "I called my name = I called my own name",
+      "ms": "I called my name = saya memanggil nama sendiri"
+     },
+     "why": {
+      "en": "This says that you did it yourself.",
+      "ja": "これだと自分でしたことになります。",
+      "ja_en": "This would mean you did it yourself.",
+      "ms": "Ini bermaksud anda sendiri yang melakukannya."
+     }
+    },
+    {
+     "text": "I was had my name called",
+     "meaning": {
+      "en": "I was had my name called = a mix of two forms",
+      "ja": "I was had my name called ＝ 二つの形を混ぜたもの",
+      "ja_en": "I was had my name called = a mix of two forms",
+      "ms": "I was had my name called = campuran dua bentuk"
+     },
+     "why": {
+      "en": "This mixes two forms. English doesn't have it.",
+      "ja": "二つの形が混ざっていて、英語にはない形です。",
+      "ja_en": "Two forms are mixed; English doesn't have this form.",
+      "ms": "Ini mencampurkan dua bentuk. Bentuk ini tiada dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "corrected": "My name was called, so I went in.",
+   "rule": {
+    "en": "Make the thing the subject (My bag was stolen), or say had + thing + done (I had my bag stolen). Not: I was stolen my bag.",
+    "ja": "物を主語にします（My bag was stolen）。または had＋物＋過去分詞（I had my bag stolen）。I was stolen my bag とは言いません。",
+    "ja_en": "Make the thing the subject (My bag was stolen), or had + thing + past participle (I had my bag stolen). \"I was stolen my bag\" isn't said.",
+    "ms": "Jadikan benda sebagai subjek (My bag was stolen), atau had + benda + past participle (I had my bag stolen). Bukan: I was stolen my bag."
+   }
+  },
+  {
+   "id": "passive-22",
+   "type": "choose",
+   "band": 2,
+   "topic": "affected",
+   "context": "Explaining why you came early",
+   "prompt": "I ___ to come at nine.",
+   "options": [
+    {
+     "text": "was told",
+     "meaning": {
+      "en": "was told = someone told him or her",
+      "ja": "was told ＝ 言われた",
+      "ja_en": "was told = was told",
+      "ms": "was told = diberitahu"
+     },
+     "why": {
+      "en": "The person received the words, the offer or the thing, so was + past participle works.",
+      "ja": "人が言葉や物を受けたので、was＋過去分詞で言えます。",
+      "ja_en": "The person received words or a thing, so was + past participle works.",
+      "ms": "Orang itu menerima kata-kata atau benda, jadi was + past participle boleh."
+     }
+    },
+    {
+     "text": "told",
+     "meaning": {
+      "en": "told = the subject said it to someone",
+      "ja": "told ＝ 主語が言った",
+      "ja_en": "told = the subject said",
+      "ms": "told = subjek memberitahu"
+     },
+     "why": {
+      "en": "told turns it round: the person would be the one who tells, gives or asks.",
+      "ja": "told だと、その人が言う・あげる側になります。",
+      "ja_en": "With told, that person becomes the one who tells or gives.",
+      "ms": "told menterbalikkannya: orang itu yang memberitahu atau memberi."
+     }
+    },
+    {
+     "text": "was said",
+     "meaning": {
+      "en": "was said = used for words, not for the person who hears them",
+      "ja": "was said ＝ 言葉について使い、聞く人には使わない",
+      "ja_en": "was said = used about words, not the hearer",
+      "ms": "was said = untuk kata-kata, bukan pendengar"
+     },
+     "why": {
+      "en": "say has no person as its subject here: I was told, or It was said that ….",
+      "ja": "say はここで人を主語にしません：I was told, It was said that …。",
+      "ja_en": "say doesn't take a person as subject here: I was told, It was said that ….",
+      "ms": "say tidak mengambil orang sebagai subjek di sini: I was told, atau It was said that …."
+     }
+    }
+   ],
+   "rule": {
+    "en": "With give, tell, ask, offer and pay, the person can be the subject: I was told, she was given.",
+    "ja": "give, tell, ask, offer, pay では人が主語になれます：I was told, she was given。",
+    "ja_en": "With give, tell, ask, offer, pay, a person can be the subject: I was told, she was given.",
+    "ms": "Dengan give, tell, ask, offer dan pay, orang boleh menjadi subjek: I was told, she was given."
+   }
+  },
+  {
+   "id": "passive-23",
+   "type": "choose",
+   "band": 2,
+   "topic": "affected",
+   "context": "Talking about a prize",
+   "prompt": "She ___ a voucher for her good work.",
+   "options": [
+    {
+     "text": "was given",
+     "meaning": {
+      "en": "was given = someone gave it to him or her",
+      "ja": "was given ＝ もらった、与えられた",
+      "ja_en": "was given = received, was given",
+      "ms": "was given = diberi"
+     },
+     "why": {
+      "en": "The person received the words, the offer or the thing, so was + past participle works.",
+      "ja": "人が言葉や物を受けたので、was＋過去分詞で言えます。",
+      "ja_en": "The person received words or a thing, so was + past participle works.",
+      "ms": "Orang itu menerima kata-kata atau benda, jadi was + past participle boleh."
+     }
+    },
+    {
+     "text": "gave",
+     "meaning": {
+      "en": "gave = the subject gave it",
+      "ja": "gave ＝ 主語があげた",
+      "ja_en": "gave = the subject gave",
+      "ms": "gave = subjek memberi"
+     },
+     "why": {
+      "en": "gave turns it round: the person would be the one who tells, gives or asks.",
+      "ja": "gave だと、その人が言う・あげる側になります。",
+      "ja_en": "With gave, that person becomes the one who tells or gives.",
+      "ms": "gave menterbalikkannya: orang itu yang memberitahu atau memberi."
+     }
+    },
+    {
+     "text": "was gave",
+     "meaning": {
+      "en": "was gave = a wrong form: gave is not the past participle",
+      "ja": "was gave ＝ まちがった形（gave は過去分詞でない）",
+      "ja_en": "was gave = wrong form (gave isn't the past participle)",
+      "ms": "was gave = bentuk salah: gave bukan past participle"
+     },
+     "why": {
+      "en": "After be, use the past participle: made, sent, written.",
+      "ja": "be の後は過去分詞です：made, sent, written。",
+      "ja_en": "After be, the past participle: made, sent, written.",
+      "ms": "Selepas be, guna past participle: made, sent, written."
+     }
+    }
+   ],
+   "rule": {
+    "en": "With give, tell, ask, offer and pay, the person can be the subject: I was told, she was given.",
+    "ja": "give, tell, ask, offer, pay では人が主語になれます：I was told, she was given。",
+    "ja_en": "With give, tell, ask, offer, pay, a person can be the subject: I was told, she was given.",
+    "ms": "Dengan give, tell, ask, offer dan pay, orang boleh menjadi subjek: I was told, she was given."
+   }
+  },
+  {
+   "id": "passive-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "affected",
+   "context": "Reporting on a fire drill",
+   "prompt": "We ___ to leave our bags and go downstairs.",
+   "options": [
+    {
+     "text": "were asked",
+     "meaning": {
+      "en": "were asked = someone asked them",
+      "ja": "were asked ＝ 頼まれた",
+      "ja_en": "were asked = were asked",
+      "ms": "were asked = diminta"
+     },
+     "why": {
+      "en": "The person received the words, the offer or the thing, so was + past participle works.",
+      "ja": "人が言葉や物を受けたので、was＋過去分詞で言えます。",
+      "ja_en": "The person received words or a thing, so was + past participle works.",
+      "ms": "Orang itu menerima kata-kata atau benda, jadi was + past participle boleh."
+     }
+    },
+    {
+     "text": "asked",
+     "meaning": {
+      "en": "asked = the subject asked someone",
+      "ja": "asked ＝ 主語が頼んだ",
+      "ja_en": "asked = the subject asked",
+      "ms": "asked = subjek meminta"
+     },
+     "why": {
+      "en": "asked turns it round: the person would be the one who tells, gives or asks.",
+      "ja": "asked だと、その人が言う・あげる側になります。",
+      "ja_en": "With asked, that person becomes the one who tells or gives.",
+      "ms": "asked menterbalikkannya: orang itu yang memberitahu atau memberi."
+     }
+    },
+    {
+     "text": "were asking",
+     "meaning": {
+      "en": "were asking = the subject was asking",
+      "ja": "were asking ＝ 主語が頼んでいた",
+      "ja_en": "were asking = the subject was asking",
+      "ms": "were asking = subjek sedang meminta"
+     },
+     "why": {
+      "en": "were asking turns it round: the person would be the one who tells, gives or asks.",
+      "ja": "were asking だと、その人が言う・あげる側になります。",
+      "ja_en": "With were asking, that person becomes the one who tells or gives.",
+      "ms": "were asking menterbalikkannya: orang itu yang memberitahu atau memberi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "With give, tell, ask, offer and pay, the person can be the subject: I was told, she was given.",
+    "ja": "give, tell, ask, offer, pay では人が主語になれます：I was told, she was given。",
+    "ja_en": "With give, tell, ask, offer, pay, a person can be the subject: I was told, she was given.",
+    "ms": "Dengan give, tell, ask, offer dan pay, orang boleh menjadi subjek: I was told, she was given."
+   }
+  },
+  {
+   "id": "passive-25",
+   "type": "fix",
+   "band": 4,
+   "topic": "affected",
+   "context": "Small talk on Monday",
+   "sentence": "I [cut my hair] at a new salon, and the stylist was excellent.",
+   "options": [
+    {
+     "text": "had my hair cut",
+     "meaning": {
+      "en": "had my hair cut = someone cut it for me",
+      "ja": "had my hair cut ＝ 髪を切ってもらった",
+      "ja_en": "had my hair cut = got my hair cut",
+      "ms": "had my hair cut = rambut saya digunting orang"
+     },
+     "why": {
+      "en": "The thing is the subject, or had + thing + past participle.",
+      "ja": "物が主語、または had＋物＋過去分詞の形です。",
+      "ja_en": "The thing is the subject, or the had + thing + past participle form.",
+      "ms": "Benda menjadi subjek, atau had + benda + past participle."
+     }
+    },
+    {
+     "text": "was cut my hair",
+     "meaning": {
+      "en": "was cut my hair = the Japanese order put into English",
+      "ja": "was cut my hair ＝ 日本語の形をそのまま英語にしたもの",
+      "ja_en": "was cut my hair = the Japanese form put directly into English",
+      "ms": "was cut my hair = susunan bahasa Jepun dalam bahasa Inggeris"
+     },
+     "why": {
+      "en": "This says that you were stolen. In 財布を盗まれた the person is the subject, but not in English.",
+      "ja": "これだと「私」が盗まれたことになります。日本語の「財布を盗まれた」と違い、英語では人を主語にしません。",
+      "ja_en": "This would mean \"I\" was stolen. Unlike the Japanese, English doesn't make the person the subject.",
+      "ms": "Ini bermaksud orang itu yang dicuri. Bahasa Inggeris tidak menjadikan orang subjek di sini."
+     }
+    },
+    {
+     "text": "have been cut my hair",
+     "meaning": {
+      "en": "have been cut my hair = the Japanese order put into English",
+      "ja": "have been cut my hair ＝ 日本語の形をそのまま英語にしたもの",
+      "ja_en": "have been cut my hair = the Japanese form put directly into English",
+      "ms": "have been cut my hair = susunan bahasa Jepun dalam bahasa Inggeris"
+     },
+     "why": {
+      "en": "This says that you were stolen. In 財布を盗まれた the person is the subject, but not in English.",
+      "ja": "これだと「私」が盗まれたことになります。日本語の「財布を盗まれた」と違い、英語では人を主語にしません。",
+      "ja_en": "This would mean \"I\" was stolen. Unlike the Japanese, English doesn't make the person the subject.",
+      "ms": "Ini bermaksud orang itu yang dicuri. Bahasa Inggeris tidak menjadikan orang subjek di sini."
+     }
+    }
+   ],
+   "corrected": "I had my hair cut at a new salon, and the stylist was excellent.",
+   "rule": {
+    "en": "Make the thing the subject (My bag was stolen), or say had + thing + done (I had my bag stolen). Not: I was stolen my bag.",
+    "ja": "物を主語にします（My bag was stolen）。または had＋物＋過去分詞（I had my bag stolen）。I was stolen my bag とは言いません。",
+    "ja_en": "Make the thing the subject (My bag was stolen), or had + thing + past participle (I had my bag stolen). \"I was stolen my bag\" isn't said.",
+    "ms": "Jadikan benda sebagai subjek (My bag was stolen), atau had + benda + past participle (I had my bag stolen). Bukan: I was stolen my bag."
+   }
+  },
+  {
+   "id": "passive-26",
+   "type": "choose",
+   "band": 4,
+   "topic": "affected",
+   "context": "Talking about an interview",
+   "prompt": "He ___ the job on the spot, but he asked for a day to think.",
+   "options": [
+    {
+     "text": "was offered",
+     "meaning": {
+      "en": "was offered = someone offered it to him",
+      "ja": "was offered ＝ 申し出を受けた",
+      "ja_en": "was offered = received an offer",
+      "ms": "was offered = ditawarkan"
+     },
+     "why": {
+      "en": "The person received the words, the offer or the thing, so was + past participle works.",
+      "ja": "人が言葉や物を受けたので、was＋過去分詞で言えます。",
+      "ja_en": "The person received words or a thing, so was + past participle works.",
+      "ms": "Orang itu menerima kata-kata atau benda, jadi was + past participle boleh."
+     }
+    },
+    {
+     "text": "offered",
+     "meaning": {
+      "en": "offered = the subject offered it",
+      "ja": "offered ＝ 主語が申し出た",
+      "ja_en": "offered = the subject offered",
+      "ms": "offered = subjek menawarkan"
+     },
+     "why": {
+      "en": "offered turns it round: the person would be the one who tells, gives or asks.",
+      "ja": "offered だと、その人が言う・あげる側になります。",
+      "ja_en": "With offered, that person becomes the one who tells or gives.",
+      "ms": "offered menterbalikkannya: orang itu yang memberitahu atau memberi."
+     }
+    },
+    {
+     "text": "was offering",
+     "meaning": {
+      "en": "was offering = the subject was offering it",
+      "ja": "was offering ＝ 主語が申し出ていた",
+      "ja_en": "was offering = the subject was offering",
+      "ms": "was offering = subjek sedang menawarkan"
+     },
+     "why": {
+      "en": "was offering turns it round: the person would be the one who tells, gives or asks.",
+      "ja": "was offering だと、その人が言う・あげる側になります。",
+      "ja_en": "With was offering, that person becomes the one who tells or gives.",
+      "ms": "was offering menterbalikkannya: orang itu yang memberitahu atau memberi."
+     }
+    }
+   ],
+   "rule": {
+    "en": "With give, tell, ask, offer and pay, the person can be the subject: I was told, she was given.",
+    "ja": "give, tell, ask, offer, pay では人が主語になれます：I was told, she was given。",
+    "ja_en": "With give, tell, ask, offer, pay, a person can be the subject: I was told, she was given.",
+    "ms": "Dengan give, tell, ask, offer dan pay, orang boleh menjadi subjek: I was told, she was given."
+   }
+  },
+  {
+   "id": "passive-27",
+   "type": "build",
+   "band": 3,
+   "topic": "affected",
+   "context": "Talking about a new role",
+   "target": "I was asked to lead the new team.",
+   "distractors": [
+    "asking",
+    "told"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "With give, tell, ask, offer and pay, the person can be the subject: I was told, she was given.",
+    "ja": "give, tell, ask, offer, pay では人が主語になれます：I was told, she was given。",
+    "ja_en": "With give, tell, ask, offer, pay, a person can be the subject: I was told, she was given.",
+    "ms": "Dengan give, tell, ask, offer dan pay, orang boleh menjadi subjek: I was told, she was given."
+   }
+  },
+  {
+   "id": "passive-28",
+   "type": "build",
+   "band": 4,
+   "topic": "affected",
+   "context": "At the immigration counter",
+   "target": "I had my passport checked twice.",
+   "distractors": [
+    "was",
+    "checking"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Make the thing the subject (My bag was stolen), or say had + thing + done (I had my bag stolen). Not: I was stolen my bag.",
+    "ja": "物を主語にします（My bag was stolen）。または had＋物＋過去分詞（I had my bag stolen）。I was stolen my bag とは言いません。",
+    "ja_en": "Make the thing the subject (My bag was stolen), or had + thing + past participle (I had my bag stolen). \"I was stolen my bag\" isn't said.",
+    "ms": "Jadikan benda sebagai subjek (My bag was stolen), atau had + benda + past participle (I had my bag stolen). Bukan: I was stolen my bag."
+   }
+  },
+  {
+   "id": "passive-29",
+   "type": "choose",
+   "band": 2,
+   "topic": "notices",
+   "context": "A sign in a library",
+   "prompt": "Food ___ in this room.",
+   "options": [
+    {
+     "text": "is not allowed",
+     "meaning": {
+      "en": "is not allowed = people may not do it",
+      "ja": "is not allowed ＝ してはいけない",
+      "ja_en": "is not allowed = must not be done",
+      "ms": "is not allowed = tidak dibenarkan"
+     },
+     "why": {
+      "en": "This is how English signs and rules say it, with no person named.",
+      "ja": "英語の掲示や規則では、人を言わずにこう書きます。",
+      "ja_en": "In English notices and rules, it's written like this without saying the person.",
+      "ms": "Begini papan tanda dan peraturan bahasa Inggeris ditulis, tanpa menyebut orang."
+     }
+    },
+    {
+     "text": "doesn't allow",
+     "meaning": {
+      "en": "doesn't allow = the subject doesn't permit something",
+      "ja": "doesn't allow ＝ 主語が許可しない",
+      "ja_en": "doesn't allow = the subject doesn't permit",
+      "ms": "doesn't allow = subjek tidak membenarkan"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "is not allow",
+     "meaning": {
+      "en": "is not allow = a wrong form: allow is not the past participle",
+      "ja": "is not allow ＝ まちがった形（allow は過去分詞でない）",
+      "ja_en": "is not allow = wrong form (allow isn't the past participle)",
+      "ms": "is not allow = bentuk salah: allow bukan past participle"
+     },
+     "why": {
+      "en": "After be, use the past participle: made, sent, written.",
+      "ja": "be の後は過去分詞です：made, sent, written。",
+      "ja_en": "After be, the past participle: made, sent, written.",
+      "ms": "Selepas be, guna past participle: made, sent, written."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   }
+  },
+  {
+   "id": "passive-30",
+   "type": "choose",
+   "band": 2,
+   "topic": "notices",
+   "context": "A sign at a factory gate",
+   "prompt": "Helmets ___ at all times.",
+   "options": [
+    {
+     "text": "must be worn",
+     "meaning": {
+      "en": "must be worn = everyone has to wear them",
+      "ja": "must be worn ＝ 着用しなければならない",
+      "ja_en": "must be worn = must be worn",
+      "ms": "must be worn = mesti dipakai"
+     },
+     "why": {
+      "en": "This is how English signs and rules say it, with no person named.",
+      "ja": "英語の掲示や規則では、人を言わずにこう書きます。",
+      "ja_en": "In English notices and rules, it's written like this without saying the person.",
+      "ms": "Begini papan tanda dan peraturan bahasa Inggeris ditulis, tanpa menyebut orang."
+     }
+    },
+    {
+     "text": "must wear",
+     "meaning": {
+      "en": "must wear = the subject has to wear something",
+      "ja": "must wear ＝ 主語が着なければならない",
+      "ja_en": "must wear = the subject must wear",
+      "ms": "must wear = subjek mesti memakai"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "must be wore",
+     "meaning": {
+      "en": "must be wore = a wrong form: wore is not the past participle",
+      "ja": "must be wore ＝ まちがった形（wore は過去分詞でない）",
+      "ja_en": "must be wore = wrong form (wore isn't the past participle)",
+      "ms": "must be wore = bentuk salah: wore bukan past participle"
+     },
+     "why": {
+      "en": "After be, use the past participle: made, sent, written.",
+      "ja": "be の後は過去分詞です：made, sent, written。",
+      "ja_en": "After be, the past participle: made, sent, written.",
+      "ms": "Selepas be, guna past participle: made, sent, written."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   }
+  },
+  {
+   "id": "passive-31",
+   "type": "choose",
+   "band": 3,
+   "topic": "notices",
+   "context": "A notice in a condo lift",
+   "prompt": "Residents ___ keep the lobby clear.",
+   "options": [
+    {
+     "text": "are requested to",
+     "meaning": {
+      "en": "are requested to = please do this, in a formal notice",
+      "ja": "are requested to ＝ 〜してください（かたい掲示）",
+      "ja_en": "are requested to = please ~ (stiff notice)",
+      "ms": "are requested to = diminta supaya, notis formal"
+     },
+     "why": {
+      "en": "This is how English signs and rules say it, with no person named.",
+      "ja": "英語の掲示や規則では、人を言わずにこう書きます。",
+      "ja_en": "In English notices and rules, it's written like this without saying the person.",
+      "ms": "Begini papan tanda dan peraturan bahasa Inggeris ditulis, tanpa menyebut orang."
+     }
+    },
+    {
+     "text": "are requesting to",
+     "meaning": {
+      "en": "are requesting to = the subject is asking",
+      "ja": "are requesting to ＝ 主語が頼んでいる",
+      "ja_en": "are requesting to = the subject is asking",
+      "ms": "are requesting to = subjek sedang meminta"
+     },
+     "why": {
+      "en": "are requesting to turns it round: the person would be the one who tells, gives or asks.",
+      "ja": "are requesting to だと、その人が言う・あげる側になります。",
+      "ja_en": "With are requesting to, that person becomes the one who tells or gives.",
+      "ms": "are requesting to menterbalikkannya: orang itu yang memberitahu atau memberi."
+     }
+    },
+    {
+     "text": "must you",
+     "meaning": {
+      "en": "must you = a question or a complaint",
+      "ja": "must you ＝ 疑問や不満の言い方",
+      "ja_en": "must you = a question or complaint form",
+      "ms": "must you = soalan atau rungutan"
+     },
+     "why": {
+      "en": "This doesn't work as a rule: the form is wrong or the meaning changes.",
+      "ja": "規則の文としては、形か意味が合いません。",
+      "ja_en": "As a rule sentence, the form or meaning doesn't fit.",
+      "ms": "Ini tidak sesuai sebagai peraturan: bentuk atau maknanya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   }
+  },
+  {
+   "id": "passive-32",
+   "type": "choose",
+   "band": 3,
+   "topic": "notices",
+   "context": "A sign at a petrol station",
+   "prompt": "Smoking ___ within ten metres of the pumps.",
+   "options": [
+    {
+     "text": "is prohibited",
+     "meaning": {
+      "en": "is prohibited = the rule says no",
+      "ja": "is prohibited ＝ 禁止されている",
+      "ja_en": "is prohibited = is prohibited",
+      "ms": "is prohibited = dilarang"
+     },
+     "why": {
+      "en": "This is how English signs and rules say it, with no person named.",
+      "ja": "英語の掲示や規則では、人を言わずにこう書きます。",
+      "ja_en": "In English notices and rules, it's written like this without saying the person.",
+      "ms": "Begini papan tanda dan peraturan bahasa Inggeris ditulis, tanpa menyebut orang."
+     }
+    },
+    {
+     "text": "prohibits",
+     "meaning": {
+      "en": "prohibits = the subject forbids something",
+      "ja": "prohibits ＝ 主語が禁止する",
+      "ja_en": "prohibits = the subject prohibits",
+      "ms": "prohibits = subjek melarang"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "is prohibit",
+     "meaning": {
+      "en": "is prohibit = a wrong form: prohibit is not the past participle",
+      "ja": "is prohibit ＝ まちがった形（prohibit は過去分詞でない）",
+      "ja_en": "is prohibit = wrong form (prohibit isn't the past participle)",
+      "ms": "is prohibit = bentuk salah: prohibit bukan past participle"
+     },
+     "why": {
+      "en": "After be, use the past participle: made, sent, written.",
+      "ja": "be の後は過去分詞です：made, sent, written。",
+      "ja_en": "After be, the past participle: made, sent, written.",
+      "ms": "Selepas be, guna past participle: made, sent, written."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   }
+  },
+  {
+   "id": "passive-33",
+   "type": "fix",
+   "band": 3,
+   "topic": "notices",
+   "context": "A counter at a clinic",
+   "sentence": "Credit cards [will not accept] at this counter.",
+   "options": [
+    {
+     "text": "will not be accepted",
+     "meaning": {
+      "en": "will not be accepted = nobody will take it",
+      "ja": "will not be accepted ＝ 受け付けない",
+      "ja_en": "will not be accepted = not accepted",
+      "ms": "will not be accepted = tidak akan diterima"
+     },
+     "why": {
+      "en": "This is how English signs and rules say it, with no person named.",
+      "ja": "英語の掲示や規則では、人を言わずにこう書きます。",
+      "ja_en": "In English notices and rules, it's written like this without saying the person.",
+      "ms": "Begini papan tanda dan peraturan bahasa Inggeris ditulis, tanpa menyebut orang."
+     }
+    },
+    {
+     "text": "not accepted",
+     "meaning": {
+      "en": "not accepted = the verb be is missing",
+      "ja": "not accepted ＝ be がない形",
+      "ja_en": "not accepted = form without be",
+      "ms": "not accepted = tanpa be"
+     },
+     "why": {
+      "en": "The passive needs a form of be before the past participle.",
+      "ja": "受け身には過去分詞の前に be が必要です。",
+      "ja_en": "The passive needs be before the past participle.",
+      "ms": "Pasif memerlukan be sebelum past participle."
+     }
+    },
+    {
+     "text": "will not accepted",
+     "meaning": {
+      "en": "will not accepted = a mix of two forms",
+      "ja": "will not accepted ＝ 二つの形を混ぜたもの",
+      "ja_en": "will not accepted = a mix of two forms",
+      "ms": "will not accepted = campuran dua bentuk"
+     },
+     "why": {
+      "en": "This mixes two forms. English doesn't have it.",
+      "ja": "二つの形が混ざっていて、英語にはない形です。",
+      "ja_en": "Two forms are mixed; English doesn't have this form.",
+      "ms": "Ini mencampurkan dua bentuk. Bentuk ini tiada dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "corrected": "Credit cards will not be accepted at this counter.",
+   "rule": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   }
+  },
+  {
+   "id": "passive-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "notices",
+   "context": "A weather report for a site meeting",
+   "prompt": "Heavy rain ___ continue until Thursday.",
+   "options": [
+    {
+     "text": "is expected to",
+     "meaning": {
+      "en": "is expected to = people think it will",
+      "ja": "is expected to ＝ 〜する見込みだ",
+      "ja_en": "is expected to = is expected to",
+      "ms": "is expected to = dijangka"
+     },
+     "why": {
+      "en": "This is how English signs and rules say it, with no person named.",
+      "ja": "英語の掲示や規則では、人を言わずにこう書きます。",
+      "ja_en": "In English notices and rules, it's written like this without saying the person.",
+      "ms": "Begini papan tanda dan peraturan bahasa Inggeris ditulis, tanpa menyebut orang."
+     }
+    },
+    {
+     "text": "expects to",
+     "meaning": {
+      "en": "expects to = the subject thinks it will",
+      "ja": "expects to ＝ 主語が期待している",
+      "ja_en": "expects to = the subject expects",
+      "ms": "expects to = subjek menjangka"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "is expecting",
+     "meaning": {
+      "en": "is expecting = the subject is waiting for something",
+      "ja": "is expecting ＝ 主語が待っている",
+      "ja_en": "is expecting = the subject is waiting",
+      "ms": "is expecting = subjek sedang menanti"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   }
+  },
+  {
+   "id": "passive-35",
+   "type": "fix",
+   "band": 4,
+   "topic": "notices",
+   "context": "A letter from the management office",
+   "sentence": "Late payments [will charge] at a rate of 1.5 per cent.",
+   "options": [
+    {
+     "text": "will be charged",
+     "meaning": {
+      "en": "will be charged = the person will have to pay it",
+      "ja": "will be charged ＝ 請求される",
+      "ja_en": "will be charged = will be charged",
+      "ms": "will be charged = akan dikenakan bayaran"
+     },
+     "why": {
+      "en": "This is how English signs and rules say it, with no person named.",
+      "ja": "英語の掲示や規則では、人を言わずにこう書きます。",
+      "ja_en": "In English notices and rules, it's written like this without saying the person.",
+      "ms": "Begini papan tanda dan peraturan bahasa Inggeris ditulis, tanpa menyebut orang."
+     }
+    },
+    {
+     "text": "are charging",
+     "meaning": {
+      "en": "are charging = the subject asks for money",
+      "ja": "are charging ＝ 主語が請求している",
+      "ja_en": "are charging = the subject is charging",
+      "ms": "are charging = subjek sedang mengenakan bayaran"
+     },
+     "why": {
+      "en": "This is the active form: the subject would do it.",
+      "ja": "これは能動の形で、主語がすることになります。",
+      "ja_en": "This is the active form; the subject would do it.",
+      "ms": "Ini bentuk aktif: subjek yang akan melakukannya."
+     }
+    },
+    {
+     "text": "will be charge",
+     "meaning": {
+      "en": "will be charge = a wrong form: charge is not the past participle",
+      "ja": "will be charge ＝ まちがった形（charge は過去分詞でない）",
+      "ja_en": "will be charge = wrong form (charge isn't the past participle)",
+      "ms": "will be charge = bentuk salah: charge bukan past participle"
+     },
+     "why": {
+      "en": "After be, use the past participle: made, sent, written.",
+      "ja": "be の後は過去分詞です：made, sent, written。",
+      "ja_en": "After be, the past participle: made, sent, written.",
+      "ms": "Selepas be, guna past participle: made, sent, written."
+     }
+    }
+   ],
+   "corrected": "Late payments will be charged at a rate of 1.5 per cent.",
+   "rule": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   }
+  },
+  {
+   "id": "passive-36",
+   "type": "build",
+   "band": 4,
+   "topic": "notices",
+   "context": "Terms of a workshop",
+   "target": "Places are limited and cannot be transferred.",
+   "distractors": [
+    "transfer",
+    "limit"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   }
+  },
+  {
+   "id": "passive-37",
+   "type": "build",
+   "band": 2,
+   "topic": "notices",
+   "context": "A sign in a museum",
+   "target": "Photos can be taken in this hall.",
+   "distractors": [
+    "take",
+    "taking"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   }
+  },
+  {
+   "id": "passive-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "itself",
+   "context": "Talking about sales",
+   "prompt": "Our sales ___ last month.",
+   "options": [
+    {
+     "text": "rose",
+     "meaning": {
+      "en": "rose = went up by itself",
+      "ja": "rose ＝ 上がった（自然に）",
+      "ja_en": "rose = went up (by itself)",
+      "ms": "rose = naik sendiri"
+     },
+     "why": {
+      "en": "rose matches: it happens by itself, or someone does it to something.",
+      "ja": "自然に起きるのか、だれかがするのかに rose が合っています。",
+      "ja_en": "rose matches whether it happens by itself or someone does it.",
+      "ms": "rose sepadan: berlaku sendiri, atau seseorang melakukannya."
+     }
+    },
+    {
+     "text": "raised",
+     "meaning": {
+      "en": "raised = someone made it go up",
+      "ja": "raised ＝ 上げた",
+      "ja_en": "raised = put it up",
+      "ms": "raised = menaikkan"
+     },
+     "why": {
+      "en": "raised needs an object: someone does it to something.",
+      "ja": "raised には目的語が必要です。だれかが何かにする動詞です。",
+      "ja_en": "raised needs an object. It's a verb someone does to something.",
+      "ms": "raised memerlukan objek: seseorang melakukannya pada sesuatu."
+     }
+    },
+    {
+     "text": "was risen",
+     "meaning": {
+      "en": "was risen = a passive that doesn't exist",
+      "ja": "was risen ＝ ない受け身",
+      "ja_en": "was risen = a nonexistent passive",
+      "ms": "was risen = pasif yang tidak wujud"
+     },
+     "why": {
+      "en": "This happens by itself, so it has no passive: prices rise, accidents happen.",
+      "ja": "自然に起こることなので受け身にしません：prices rise, accidents happen。",
+      "ja_en": "It occurs by itself, so no passive: prices rise, accidents happen.",
+      "ms": "Ini berlaku sendiri, jadi tiada pasif: prices rise, accidents happen."
+     }
+    }
+   ],
+   "rule": {
+    "en": "rise, fall, happen, arrive: it happens by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ja": "rise, fall, happen, arrive：自然に起こり、目的語も受け身もありません。raise, drop, hold：だれかが何かにします。",
+    "ja_en": "rise, fall, happen, arrive: occurs by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ms": "rise, fall, happen, arrive: berlaku sendiri, tiada objek, tiada pasif. raise, drop, hold: seseorang melakukannya pada sesuatu."
+   }
+  },
+  {
+   "id": "passive-39",
+   "type": "choose",
+   "band": 2,
+   "topic": "itself",
+   "context": "Asking about an accident",
+   "prompt": "The accident ___ at the main gate.",
+   "options": [
+    {
+     "text": "happened",
+     "meaning": {
+      "en": "happened = took place",
+      "ja": "happened ＝ 起きた",
+      "ja_en": "happened = occurred",
+      "ms": "happened = berlaku"
+     },
+     "why": {
+      "en": "happened matches: it happens by itself, or someone does it to something.",
+      "ja": "自然に起きるのか、だれかがするのかに happened が合っています。",
+      "ja_en": "happened matches whether it happens by itself or someone does it.",
+      "ms": "happened sepadan: berlaku sendiri, atau seseorang melakukannya."
+     }
+    },
+    {
+     "text": "was happened",
+     "meaning": {
+      "en": "was happened = a passive that doesn't exist",
+      "ja": "was happened ＝ ない受け身",
+      "ja_en": "was happened = a nonexistent passive",
+      "ms": "was happened = pasif yang tidak wujud"
+     },
+     "why": {
+      "en": "This happens by itself, so it has no passive: prices rise, accidents happen.",
+      "ja": "自然に起こることなので受け身にしません：prices rise, accidents happen。",
+      "ja_en": "It occurs by itself, so no passive: prices rise, accidents happen.",
+      "ms": "Ini berlaku sendiri, jadi tiada pasif: prices rise, accidents happen."
+     }
+    },
+    {
+     "text": "happened by",
+     "meaning": {
+      "en": "happened by = \"happen\" with a doer, which isn't possible",
+      "ja": "happened by ＝ した人は付けられない",
+      "ja_en": "happened by = a doer can't be attached",
+      "ms": "happened by = tidak boleh ada pelaku"
+     },
+     "why": {
+      "en": "This happens by itself, so it has no passive: prices rise, accidents happen.",
+      "ja": "自然に起こることなので受け身にしません：prices rise, accidents happen。",
+      "ja_en": "It occurs by itself, so no passive: prices rise, accidents happen.",
+      "ms": "Ini berlaku sendiri, jadi tiada pasif: prices rise, accidents happen."
+     }
+    }
+   ],
+   "rule": {
+    "en": "rise, fall, happen, arrive: it happens by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ja": "rise, fall, happen, arrive：自然に起こり、目的語も受け身もありません。raise, drop, hold：だれかが何かにします。",
+    "ja_en": "rise, fall, happen, arrive: occurs by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ms": "rise, fall, happen, arrive: berlaku sendiri, tiada objek, tiada pasif. raise, drop, hold: seseorang melakukannya pada sesuatu."
+   }
+  },
+  {
+   "id": "passive-40",
+   "type": "fix",
+   "band": 3,
+   "topic": "itself",
+   "context": "Talking about prices",
+   "sentence": "The café will [rise] its prices in January.",
+   "options": [
+    {
+     "text": "raise",
+     "meaning": {
+      "en": "raise = make something go up",
+      "ja": "raise ＝ 上げる",
+      "ja_en": "raise = put up",
+      "ms": "raise = menaikkan"
+     },
+     "why": {
+      "en": "raise matches: it happens by itself, or someone does it to something.",
+      "ja": "自然に起きるのか、だれかがするのかに raise が合っています。",
+      "ja_en": "raise matches whether it happens by itself or someone does it.",
+      "ms": "raise sepadan: berlaku sendiri, atau seseorang melakukannya."
+     }
+    },
+    {
+     "text": "arise",
+     "meaning": {
+      "en": "arise = begin to exist, used for problems",
+      "ja": "arise ＝ （問題が）生じる",
+      "ja_en": "arise = (problems) arise",
+      "ms": "arise = timbul, untuk masalah"
+     },
+     "why": {
+      "en": "arise never takes an object. It happens by itself.",
+      "ja": "arise は目的語をとりません。自然に起こる動詞です。",
+      "ja_en": "arise takes no object. It's a verb that occurs by itself.",
+      "ms": "arise tidak mengambil objek. Ia berlaku sendiri."
+     }
+    },
+    {
+     "text": "be risen",
+     "meaning": {
+      "en": "be risen = a passive that doesn't exist",
+      "ja": "be risen ＝ ない受け身",
+      "ja_en": "be risen = a nonexistent passive",
+      "ms": "be risen = pasif yang tidak wujud"
+     },
+     "why": {
+      "en": "This happens by itself, so it has no passive: prices rise, accidents happen.",
+      "ja": "自然に起こることなので受け身にしません：prices rise, accidents happen。",
+      "ja_en": "It occurs by itself, so no passive: prices rise, accidents happen.",
+      "ms": "Ini berlaku sendiri, jadi tiada pasif: prices rise, accidents happen."
+     }
+    }
+   ],
+   "corrected": "The café will raise its prices in January.",
+   "rule": {
+    "en": "rise, fall, happen, arrive: it happens by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ja": "rise, fall, happen, arrive：自然に起こり、目的語も受け身もありません。raise, drop, hold：だれかが何かにします。",
+    "ja_en": "rise, fall, happen, arrive: occurs by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ms": "rise, fall, happen, arrive: berlaku sendiri, tiada objek, tiada pasif. raise, drop, hold: seseorang melakukannya pada sesuatu."
+   }
+  },
+  {
+   "id": "passive-41",
+   "type": "choose",
+   "band": 3,
+   "topic": "itself",
+   "context": "Owning a mistake to your manager",
+   "prompt": "I'm sorry. ___ the wrong file this morning.",
+   "options": [
+    {
+     "text": "I deleted",
+     "meaning": {
+      "en": "I deleted = I did it",
+      "ja": "I deleted ＝ 私が消した",
+      "ja_en": "I deleted = I erased it",
+      "ms": "I deleted = saya memadam"
+     },
+     "why": {
+      "en": "The sentence says clearly who did it.",
+      "ja": "だれがしたかをはっきり言っています。",
+      "ja_en": "It says clearly who did it.",
+      "ms": "Ayat ini menyatakan dengan jelas siapa pelakunya."
+     }
+    },
+    {
+     "text": "It was deleted by",
+     "meaning": {
+      "en": "It was deleted by = names a doer, but none follows",
+      "ja": "It was deleted by ＝ した人が必要な形",
+      "ja_en": "It was deleted by = a form needing a doer",
+      "ms": "It was deleted by = perlu nama pelaku"
+     },
+     "why": {
+      "en": "This hides who did it. When it was you, English listeners expect to hear I.",
+      "ja": "だれがしたかを隠しています。自分のしたことなら I と言うのが自然です。",
+      "ja_en": "It hides who did it. If you did it, saying I is natural.",
+      "ms": "Ini menyembunyikan pelakunya. Jika anda yang buat, pendengar menjangka I."
+     }
+    },
+    {
+     "text": "I was deleted",
+     "meaning": {
+      "en": "I was deleted = someone removed me",
+      "ja": "I was deleted ＝ 私が消された",
+      "ja_en": "I was deleted = I was erased",
+      "ms": "I was deleted = saya dipadam"
+     },
+     "why": {
+      "en": "This says that someone removed you, not the file.",
+      "ja": "これだとファイルではなく「私」が消されたことになります。",
+      "ja_en": "This would mean \"I\" was erased, not the file.",
+      "ms": "Ini bermaksud anda yang dipadam, bukan fail itu."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The file was deleted hides who did it. I deleted the file owns the mistake.",
+    "ja": "The file was deleted はだれがしたかを隠します。I deleted the file は自分の責任を認めます。",
+    "ja_en": "\"The file was deleted\" hides who did it. \"I deleted the file\" admits one's own responsibility.",
+    "ms": "The file was deleted menyembunyikan pelakunya. I deleted the file mengaku kesilapan sendiri."
+   }
+  },
+  {
+   "id": "passive-42",
+   "type": "choose",
+   "band": 4,
+   "topic": "itself",
+   "context": "A careful email to a client about a wrong order",
+   "prompt": "___ with your order, and we are correcting it today.",
+   "options": [
+    {
+     "text": "There was a mix-up",
+     "meaning": {
+      "en": "There was a mix-up = something got confused, with no one blamed",
+      "ja": "There was a mix-up ＝ 手違いがあった（だれも責めない）",
+      "ja_en": "There was a mix-up = there was a mix-up (blaming no one)",
+      "ms": "There was a mix-up = berlaku kekeliruan, tanpa menyalahkan sesiapa"
+     },
+     "why": {
+      "en": "It reports the problem without pointing at anyone, and the next words fix it.",
+      "ja": "だれも責めずに問題を伝え、すぐに対応も示しています。",
+      "ja_en": "It reports the problem blaming no one, and shows the response right away.",
+      "ms": "Ia melaporkan masalah tanpa menuding sesiapa, dan terus menyatakan tindakan."
+     }
+    },
+    {
+     "text": "You mixed up",
+     "meaning": {
+      "en": "You mixed up = the reader did it wrong",
+      "ja": "You mixed up ＝ あなたがまちがえた",
+      "ja_en": "You mixed up = you made a mistake",
+      "ms": "You mixed up = anda tersilap"
+     },
+     "why": {
+      "en": "This points at a person. A neutral report leaves the person out.",
+      "ja": "人を責める言い方です。中立の報告では人を言いません。",
+      "ja_en": "It's a way of blaming a person. A neutral report doesn't mention the person.",
+      "ms": "Ini menuding seseorang. Laporan neutral tidak menyebut orangnya."
+     }
+    },
+    {
+     "text": "There mixed up",
+     "meaning": {
+      "en": "There mixed up = a sentence with no verb be",
+      "ja": "There mixed up ＝ be がない文",
+      "ja_en": "There mixed up = sentence without be",
+      "ms": "There mixed up = ayat tanpa be"
+     },
+     "why": {
+      "en": "The passive needs a form of be before the past participle.",
+      "ja": "受け身には過去分詞の前に be が必要です。",
+      "ja_en": "The passive needs be before the past participle.",
+      "ms": "Pasif memerlukan be sebelum past participle."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The file was deleted hides who did it. I deleted the file owns the mistake.",
+    "ja": "The file was deleted はだれがしたかを隠します。I deleted the file は自分の責任を認めます。",
+    "ja_en": "\"The file was deleted\" hides who did it. \"I deleted the file\" admits one's own responsibility.",
+    "ms": "The file was deleted menyembunyikan pelakunya. I deleted the file mengaku kesilapan sendiri."
+   }
+  },
+  {
+   "id": "passive-43",
+   "type": "choose",
+   "band": 2,
+   "topic": "itself",
+   "context": "Reporting a fault",
+   "prompt": "The projector is ___. Can we use another room?",
+   "options": [
+    {
+     "text": "broken",
+     "meaning": {
+      "en": "broken = not working, or in pieces, now",
+      "ja": "broken ＝ 壊れている",
+      "ja_en": "broken = is broken",
+      "ms": "broken = rosak"
+     },
+     "why": {
+      "en": "broken fits: how it is now, or what happened.",
+      "ja": "今の状態か起きたことかに broken が合っています。",
+      "ja_en": "broken matches the state now or what happened.",
+      "ms": "broken sesuai: keadaan sekarang, atau perkara yang berlaku."
+     }
+    },
+    {
+     "text": "broke",
+     "meaning": {
+      "en": "broke = stopped working at one moment",
+      "ja": "broke ＝ 壊れた",
+      "ja_en": "broke = broke",
+      "ms": "broke = menjadi rosak pada satu ketika"
+     },
+     "why": {
+      "en": "broke says what happened at one moment. The sentence is about how it is now.",
+      "ja": "broke は起きたことです。この文は今の状態の話です。",
+      "ja_en": "broke is what happened. This sentence is about the state now.",
+      "ms": "broke menyatakan perkara yang berlaku. Ayat ini tentang keadaan sekarang."
+     }
+    },
+    {
+     "text": "breaking",
+     "meaning": {
+      "en": "breaking = in the middle of breaking",
+      "ja": "breaking ＝ 壊れている途中",
+      "ja_en": "breaking = in the middle of breaking",
+      "ms": "breaking = sedang rosak"
+     },
+     "why": {
+      "en": "breaking says what happened at one moment. The sentence is about how it is now.",
+      "ja": "breaking は起きたことです。この文は今の状態の話です。",
+      "ja_en": "breaking is what happened. This sentence is about the state now.",
+      "ms": "breaking menyatakan perkara yang berlaku. Ayat ini tentang keadaan sekarang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "open, broken and closed (am/is/are + word) describe how it is now. opened, broke and closed say what happened.",
+    "ja": "open, broken, closed（be＋語）は今の状態、opened, broke, closed は起きたことです。",
+    "ja_en": "open, broken, closed (be + word) are the state now; opened, broke, closed are what happened.",
+    "ms": "open, broken, closed (be + perkataan) ialah keadaan sekarang. opened, broke, closed ialah perkara yang berlaku."
+   }
+  },
+  {
+   "id": "passive-44",
+   "type": "choose",
+   "band": 3,
+   "topic": "itself",
+   "context": "Asking about a counter",
+   "prompt": "Is the counter still ___ at this hour?",
+   "options": [
+    {
+     "text": "open",
+     "meaning": {
+      "en": "open = not closed now",
+      "ja": "open ＝ 開いている",
+      "ja_en": "open = is open",
+      "ms": "open = terbuka, sedang dibuka"
+     },
+     "why": {
+      "en": "open fits: how it is now, or what happened.",
+      "ja": "今の状態か起きたことかに open が合っています。",
+      "ja_en": "open matches the state now or what happened.",
+      "ms": "open sesuai: keadaan sekarang, atau perkara yang berlaku."
+     }
+    },
+    {
+     "text": "opened",
+     "meaning": {
+      "en": "opened = someone opened it, or it became open",
+      "ja": "opened ＝ 開いた、開けた",
+      "ja_en": "opened = opened",
+      "ms": "opened = dibuka atau menjadi terbuka"
+     },
+     "why": {
+      "en": "opened says what happened at one moment. The sentence is about how it is now.",
+      "ja": "opened は起きたことです。この文は今の状態の話です。",
+      "ja_en": "opened is what happened. This sentence is about the state now.",
+      "ms": "opened menyatakan perkara yang berlaku. Ayat ini tentang keadaan sekarang."
+     }
+    },
+    {
+     "text": "opening",
+     "meaning": {
+      "en": "opening = in the middle of opening",
+      "ja": "opening ＝ 開いている途中",
+      "ja_en": "opening = in the middle of opening",
+      "ms": "opening = sedang dibuka"
+     },
+     "why": {
+      "en": "opening says what happened at one moment. The sentence is about how it is now.",
+      "ja": "opening は起きたことです。この文は今の状態の話です。",
+      "ja_en": "opening is what happened. This sentence is about the state now.",
+      "ms": "opening menyatakan perkara yang berlaku. Ayat ini tentang keadaan sekarang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "open, broken and closed (am/is/are + word) describe how it is now. opened, broke and closed say what happened.",
+    "ja": "open, broken, closed（be＋語）は今の状態、opened, broke, closed は起きたことです。",
+    "ja_en": "open, broken, closed (be + word) are the state now; opened, broke, closed are what happened.",
+    "ms": "open, broken, closed (be + perkataan) ialah keadaan sekarang. opened, broke, closed ialah perkara yang berlaku."
+   }
+  },
+  {
+   "id": "passive-45",
+   "type": "fix",
+   "band": 2,
+   "topic": "itself",
+   "context": "Explaining what happened to a cup",
+   "sentence": "I'm sorry, I [fell] your cup and it broke.",
+   "options": [
+    {
+     "text": "dropped",
+     "meaning": {
+      "en": "dropped = let something fall",
+      "ja": "dropped ＝ 落とした",
+      "ja_en": "dropped = dropped (did it)",
+      "ms": "dropped = menjatuhkan"
+     },
+     "why": {
+      "en": "dropped fits: how it is now, or what happened.",
+      "ja": "今の状態か起きたことかに dropped が合っています。",
+      "ja_en": "dropped matches the state now or what happened.",
+      "ms": "dropped sesuai: keadaan sekarang, atau perkara yang berlaku."
+     }
+    },
+    {
+     "text": "fallen",
+     "meaning": {
+      "en": "fallen = the past participle of fall",
+      "ja": "fallen ＝ fall の過去分詞",
+      "ja_en": "fallen = past participle of fall",
+      "ms": "fallen = past participle bagi fall"
+     },
+     "why": {
+      "en": "This mixes two forms. English doesn't have it.",
+      "ja": "二つの形が混ざっていて、英語にはない形です。",
+      "ja_en": "Two forms are mixed; English doesn't have this form.",
+      "ms": "Ini mencampurkan dua bentuk. Bentuk ini tiada dalam bahasa Inggeris."
+     }
+    },
+    {
+     "text": "was fallen",
+     "meaning": {
+      "en": "was fallen = a passive that doesn't exist",
+      "ja": "was fallen ＝ ない受け身",
+      "ja_en": "was fallen = a nonexistent passive",
+      "ms": "was fallen = pasif yang tidak wujud"
+     },
+     "why": {
+      "en": "This happens by itself, so it has no passive: prices rise, accidents happen.",
+      "ja": "自然に起こることなので受け身にしません：prices rise, accidents happen。",
+      "ja_en": "It occurs by itself, so no passive: prices rise, accidents happen.",
+      "ms": "Ini berlaku sendiri, jadi tiada pasif: prices rise, accidents happen."
+     }
+    }
+   ],
+   "corrected": "I'm sorry, I dropped your cup and it broke.",
+   "rule": {
+    "en": "open, broken and closed (am/is/are + word) describe how it is now. opened, broke and closed say what happened.",
+    "ja": "open, broken, closed（be＋語）は今の状態、opened, broke, closed は起きたことです。",
+    "ja_en": "open, broken, closed (be + word) are the state now; opened, broke, closed are what happened.",
+    "ms": "open, broken, closed (be + perkataan) ialah keadaan sekarang. opened, broke, closed ialah perkara yang berlaku."
+   }
+  },
+  {
+   "id": "passive-46",
+   "type": "fix",
+   "band": 4,
+   "topic": "itself",
+   "context": "A sales report",
+   "sentence": "Costs [were risen] by 4 per cent in the second quarter.",
+   "options": [
+    {
+     "text": "rose",
+     "meaning": {
+      "en": "rose = went up by itself",
+      "ja": "rose ＝ 上がった（自然に）",
+      "ja_en": "rose = went up (by itself)",
+      "ms": "rose = naik sendiri"
+     },
+     "why": {
+      "en": "rose matches: it happens by itself, or someone does it to something.",
+      "ja": "自然に起きるのか、だれかがするのかに rose が合っています。",
+      "ja_en": "rose matches whether it happens by itself or someone does it.",
+      "ms": "rose sepadan: berlaku sendiri, atau seseorang melakukannya."
+     }
+    },
+    {
+     "text": "raised",
+     "meaning": {
+      "en": "raised = someone made it go up",
+      "ja": "raised ＝ 上げた",
+      "ja_en": "raised = put it up",
+      "ms": "raised = menaikkan"
+     },
+     "why": {
+      "en": "raised needs an object: someone does it to something.",
+      "ja": "raised には目的語が必要です。だれかが何かにする動詞です。",
+      "ja_en": "raised needs an object. It's a verb someone does to something.",
+      "ms": "raised memerlukan objek: seseorang melakukannya pada sesuatu."
+     }
+    },
+    {
+     "text": "have raised",
+     "meaning": {
+      "en": "have raised = someone made it go up",
+      "ja": "have raised ＝ 上げた",
+      "ja_en": "have raised = put it up",
+      "ms": "have raised = menaikkan"
+     },
+     "why": {
+      "en": "have raised needs an object: someone does it to something.",
+      "ja": "have raised には目的語が必要です。だれかが何かにする動詞です。",
+      "ja_en": "have raised needs an object. It's a verb someone does to something.",
+      "ms": "have raised memerlukan objek: seseorang melakukannya pada sesuatu."
+     }
+    }
+   ],
+   "corrected": "Costs rose by 4 per cent in the second quarter.",
+   "rule": {
+    "en": "rise, fall, happen, arrive: it happens by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ja": "rise, fall, happen, arrive：自然に起こり、目的語も受け身もありません。raise, drop, hold：だれかが何かにします。",
+    "ja_en": "rise, fall, happen, arrive: occurs by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ms": "rise, fall, happen, arrive: berlaku sendiri, tiada objek, tiada pasif. raise, drop, hold: seseorang melakukannya pada sesuatu."
+   }
+  },
+  {
+   "id": "passive-47",
+   "type": "build",
+   "band": 4,
+   "topic": "itself",
+   "context": "Explaining a mistake in a meeting",
+   "target": "We sent the report before we checked the figures.",
+   "distractors": [
+    "was",
+    "checking"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The file was deleted hides who did it. I deleted the file owns the mistake.",
+    "ja": "The file was deleted はだれがしたかを隠します。I deleted the file は自分の責任を認めます。",
+    "ja_en": "\"The file was deleted\" hides who did it. \"I deleted the file\" admits one's own responsibility.",
+    "ms": "The file was deleted menyembunyikan pelakunya. I deleted the file mengaku kesilapan sendiri."
+   }
+  },
+  {
+   "id": "passive-48",
+   "type": "build",
+   "band": 4,
+   "topic": "itself",
+   "context": "Talking about a trend",
+   "target": "Demand for small flats has risen since last year.",
+   "distractors": [
+    "raised",
+    "was"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "rise, fall, happen, arrive: it happens by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ja": "rise, fall, happen, arrive：自然に起こり、目的語も受け身もありません。raise, drop, hold：だれかが何かにします。",
+    "ja_en": "rise, fall, happen, arrive: occurs by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ms": "rise, fall, happen, arrive: berlaku sendiri, tiada objek, tiada pasif. raise, drop, hold: seseorang melakukannya pada sesuatu."
+   }
+  }
+ ]
+}

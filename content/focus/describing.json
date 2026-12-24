@@ -1,0 +1,2634 @@
+{
+ "id": "describing",
+ "kind": "grammar",
+ "icon": "🖌️",
+ "order": 16,
+ "group": "trouble",
+ "title": {
+  "en": "Describing: bored, quickly, too, looks like",
+  "ja": "様子を言う：bored・quickly・too・looks like",
+  "ja_en": "Describing: bored, quickly, too, looks like",
+  "ms": "Menerangkan: bored, quickly, too, looks like"
+ },
+ "summary": {
+  "en": "bored or boring, good or well, the order of describing words, too and enough, and looks, sounds, feels.",
+  "ja": "bored と boring、good と well、形容詞の順番、too と enough、looks・sounds・feels。",
+  "ja_en": "bored/boring, good/well, order of adjectives, too/enough, looks/sounds/feels.",
+  "ms": "bored atau boring, good atau well, susunan kata adjektif, too dan enough, serta looks, sounds, feels."
+ },
+ "topics": {
+  "ed_ing": {
+   "en": "bored or boring?",
+   "ja": "bored か boring か",
+   "ja_en": "bored or boring",
+   "ms": "bored atau boring?"
+  },
+  "adverbs": {
+   "en": "How you do it: quickly, well, hard",
+   "ja": "どのように：quickly・well・hard",
+   "ja_en": "How: quickly, well, hard",
+   "ms": "Cara melakukannya: quickly, well, hard"
+  },
+  "order": {
+   "en": "Which describing word comes first?",
+   "ja": "形容詞の順番",
+   "ja_en": "Order of adjectives",
+   "ms": "Kata adjektif yang mana dahulu?"
+  },
+  "degree": {
+   "en": "very, too, enough, quite",
+   "ja": "very・too・enough・quite",
+   "ja_en": "very, too, enough, quite",
+   "ms": "very, too, enough, quite"
+  },
+  "senses": {
+   "en": "looks, sounds, tastes, feels",
+   "ja": "looks・sounds・tastes・feels",
+   "ja_en": "looks, sounds, tastes, feels",
+   "ms": "looks, sounds, tastes, feels"
+  }
+ },
+ "items": [
+  {
+   "id": "describing-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "ed_ing",
+   "context": "After a long training session",
+   "prompt": "The talk was so long that I was ___.",
+   "options": [
+    {
+     "text": "bored",
+     "meaning": {
+      "en": "bored = having nothing interesting to do",
+      "ja": "bored ＝ 退屈している",
+      "ja_en": "bored = feeling bored",
+      "ms": "bored = berasa bosan"
+     },
+     "why": {
+      "en": "bored fits: a person's feeling, or the thing that causes it.",
+      "ja": "人の気持ちか、そうさせる物事かに bored が合っています。",
+      "ja_en": "bored matches a person's feeling or the thing that causes it.",
+      "ms": "bored sesuai: perasaan orang, atau punca perasaan itu."
+     }
+    },
+    {
+     "text": "boring",
+     "meaning": {
+      "en": "boring = making people bored",
+      "ja": "boring ＝ 退屈な",
+      "ja_en": "boring = dull",
+      "ms": "boring = membosankan"
+     },
+     "why": {
+      "en": "boring says that this causes the feeling in others.",
+      "ja": "boring だと、ほかの人をそういう気持ちにさせる側になります。",
+      "ja_en": "With boring it becomes the one causing the feeling in others.",
+      "ms": "boring bermaksud ia menyebabkan perasaan itu pada orang lain."
+     }
+    },
+    {
+     "text": "bore",
+     "meaning": {
+      "en": "bore = to make someone bored",
+      "ja": "bore ＝ 退屈させる（動詞）",
+      "ja_en": "bore = to bore (verb)",
+      "ms": "bore = membosankan (kata kerja)"
+     },
+     "why": {
+      "en": "bore is a verb or a noun here, not a describing word.",
+      "ja": "bore は動詞か名詞で、説明の言葉ではありません。",
+      "ja_en": "bore is a verb or noun, not a describing word.",
+      "ms": "bore ialah kata kerja atau kata nama, bukan kata penerang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ed = how a person feels (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ja": "-ed ＝ 人の気持ち（I'm bored）。-ing ＝ その気持ちにさせる物事（The talk is boring）。",
+    "ja_en": "-ed = a person's feeling (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ms": "-ed = perasaan orang (I'm bored). -ing = punca perasaan itu (The talk is boring)."
+   }
+  },
+  {
+   "id": "describing-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "ed_ing",
+   "context": "Talking about a trip",
+   "prompt": "The bus ride to Kuantan was really ___.",
+   "options": [
+    {
+     "text": "tiring",
+     "meaning": {
+      "en": "tiring = making people tired",
+      "ja": "tiring ＝ 疲れさせる",
+      "ja_en": "tiring = making tired",
+      "ms": "tiring = memenatkan"
+     },
+     "why": {
+      "en": "tiring fits: a person's feeling, or the thing that causes it.",
+      "ja": "人の気持ちか、そうさせる物事かに tiring が合っています。",
+      "ja_en": "tiring matches a person's feeling or the thing that causes it.",
+      "ms": "tiring sesuai: perasaan orang, atau punca perasaan itu."
+     }
+    },
+    {
+     "text": "tired",
+     "meaning": {
+      "en": "tired = needing rest",
+      "ja": "tired ＝ 疲れている",
+      "ja_en": "tired = feeling tired",
+      "ms": "tired = berasa letih"
+     },
+     "why": {
+      "en": "tired says that this has the feeling, but a thing can't feel.",
+      "ja": "tired だと、その物が気持ちを持つことになります。",
+      "ja_en": "With tired it means the thing has the feeling.",
+      "ms": "tired bermaksud ia mempunyai perasaan, tetapi benda tidak berperasaan."
+     }
+    },
+    {
+     "text": "tire",
+     "meaning": {
+      "en": "tire = to become tired; or part of a car",
+      "ja": "tire ＝ 疲れる、（車の）タイヤ",
+      "ja_en": "tire = to tire; a car tyre",
+      "ms": "tire = menjadi letih; atau tayar"
+     },
+     "why": {
+      "en": "tire is a verb or a noun here, not a describing word.",
+      "ja": "tire は動詞か名詞で、説明の言葉ではありません。",
+      "ja_en": "tire is a verb or noun, not a describing word.",
+      "ms": "tire ialah kata kerja atau kata nama, bukan kata penerang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ed = how a person feels (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ja": "-ed ＝ 人の気持ち（I'm bored）。-ing ＝ その気持ちにさせる物事（The talk is boring）。",
+    "ja_en": "-ed = a person's feeling (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ms": "-ed = perasaan orang (I'm bored). -ing = punca perasaan itu (The talk is boring)."
+   }
+  },
+  {
+   "id": "describing-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "ed_ing",
+   "context": "Talking about a hobby",
+   "sentence": "I'm very [interesting] in photography.",
+   "options": [
+    {
+     "text": "interested",
+     "meaning": {
+      "en": "interested = wanting to know more",
+      "ja": "interested ＝ 興味がある",
+      "ja_en": "interested = having interest",
+      "ms": "interested = berminat"
+     },
+     "why": {
+      "en": "interested fits: a person's feeling, or the thing that causes it.",
+      "ja": "人の気持ちか、そうさせる物事かに interested が合っています。",
+      "ja_en": "interested matches a person's feeling or the thing that causes it.",
+      "ms": "interested sesuai: perasaan orang, atau punca perasaan itu."
+     }
+    },
+    {
+     "text": "interest",
+     "meaning": {
+      "en": "interest = the feeling itself; a noun",
+      "ja": "interest ＝ 興味（名詞）",
+      "ja_en": "interest = interest (noun)",
+      "ms": "interest = minat (kata nama)"
+     },
+     "why": {
+      "en": "interest is a verb or a noun here, not a describing word.",
+      "ja": "interest は動詞か名詞で、説明の言葉ではありません。",
+      "ja_en": "interest is a verb or noun, not a describing word.",
+      "ms": "interest ialah kata kerja atau kata nama, bukan kata penerang."
+     }
+    },
+    {
+     "text": "interests",
+     "meaning": {
+      "en": "interests = the feeling itself; a noun",
+      "ja": "interests ＝ 興味（名詞）",
+      "ja_en": "interests = interest (noun)",
+      "ms": "interests = minat (kata nama)"
+     },
+     "why": {
+      "en": "interests is a verb or a noun here, not a describing word.",
+      "ja": "interests は動詞か名詞で、説明の言葉ではありません。",
+      "ja_en": "interests is a verb or noun, not a describing word.",
+      "ms": "interests ialah kata kerja atau kata nama, bukan kata penerang."
+     }
+    }
+   ],
+   "corrected": "I'm very interested in photography.",
+   "rule": {
+    "en": "-ed = how a person feels (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ja": "-ed ＝ 人の気持ち（I'm bored）。-ing ＝ その気持ちにさせる物事（The talk is boring）。",
+    "ja_en": "-ed = a person's feeling (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ms": "-ed = perasaan orang (I'm bored). -ing = punca perasaan itu (The talk is boring)."
+   }
+  },
+  {
+   "id": "describing-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "ed_ing",
+   "context": "Feedback on a form",
+   "prompt": "The new claim form is ___. Nobody knows which box to tick.",
+   "options": [
+    {
+     "text": "confusing",
+     "meaning": {
+      "en": "confusing = hard to understand",
+      "ja": "confusing ＝ 分かりにくい",
+      "ja_en": "confusing = hard to understand",
+      "ms": "confusing = mengelirukan"
+     },
+     "why": {
+      "en": "confusing fits: a person's feeling, or the thing that causes it.",
+      "ja": "人の気持ちか、そうさせる物事かに confusing が合っています。",
+      "ja_en": "confusing matches a person's feeling or the thing that causes it.",
+      "ms": "confusing sesuai: perasaan orang, atau punca perasaan itu."
+     }
+    },
+    {
+     "text": "confused",
+     "meaning": {
+      "en": "confused = not understanding",
+      "ja": "confused ＝ 混乱している",
+      "ja_en": "confused = feeling confused",
+      "ms": "confused = keliru"
+     },
+     "why": {
+      "en": "confused says that this has the feeling, but a thing can't feel.",
+      "ja": "confused だと、その物が気持ちを持つことになります。",
+      "ja_en": "With confused it means the thing has the feeling.",
+      "ms": "confused bermaksud ia mempunyai perasaan, tetapi benda tidak berperasaan."
+     }
+    },
+    {
+     "text": "confuse",
+     "meaning": {
+      "en": "confuse = to make someone not understand",
+      "ja": "confuse ＝ 混乱させる（動詞）",
+      "ja_en": "confuse = to confuse (verb)",
+      "ms": "confuse = mengelirukan (kata kerja)"
+     },
+     "why": {
+      "en": "confuse is a verb or a noun here, not a describing word.",
+      "ja": "confuse は動詞か名詞で、説明の言葉ではありません。",
+      "ja_en": "confuse is a verb or noun, not a describing word.",
+      "ms": "confuse ialah kata kerja atau kata nama, bukan kata penerang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ed = how a person feels (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ja": "-ed ＝ 人の気持ち（I'm bored）。-ing ＝ その気持ちにさせる物事（The talk is boring）。",
+    "ja_en": "-ed = a person's feeling (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ms": "-ed = perasaan orang (I'm bored). -ing = punca perasaan itu (The talk is boring)."
+   }
+  },
+  {
+   "id": "describing-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "ed_ing",
+   "context": "Reacting to a price",
+   "prompt": "We were ___ at how cheap the hotel was.",
+   "options": [
+    {
+     "text": "surprised",
+     "meaning": {
+      "en": "surprised = feeling surprise",
+      "ja": "surprised ＝ 驚いている",
+      "ja_en": "surprised = feeling surprised",
+      "ms": "surprised = terkejut"
+     },
+     "why": {
+      "en": "surprised fits: a person's feeling, or the thing that causes it.",
+      "ja": "人の気持ちか、そうさせる物事かに surprised が合っています。",
+      "ja_en": "surprised matches a person's feeling or the thing that causes it.",
+      "ms": "surprised sesuai: perasaan orang, atau punca perasaan itu."
+     }
+    },
+    {
+     "text": "surprising",
+     "meaning": {
+      "en": "surprising = making people surprised",
+      "ja": "surprising ＝ 驚くような",
+      "ja_en": "surprising = causing surprise",
+      "ms": "surprising = mengejutkan"
+     },
+     "why": {
+      "en": "surprising says that this causes the feeling in others.",
+      "ja": "surprising だと、ほかの人をそういう気持ちにさせる側になります。",
+      "ja_en": "With surprising it becomes the one causing the feeling in others.",
+      "ms": "surprising bermaksud ia menyebabkan perasaan itu pada orang lain."
+     }
+    },
+    {
+     "text": "surprise",
+     "meaning": {
+      "en": "surprise = the feeling itself; a noun",
+      "ja": "surprise ＝ 驚き（名詞）",
+      "ja_en": "surprise = surprise (noun)",
+      "ms": "surprise = kejutan (kata nama)"
+     },
+     "why": {
+      "en": "surprise is a verb or a noun here, not a describing word.",
+      "ja": "surprise は動詞か名詞で、説明の言葉ではありません。",
+      "ja_en": "surprise is a verb or noun, not a describing word.",
+      "ms": "surprise ialah kata kerja atau kata nama, bukan kata penerang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ed = how a person feels (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ja": "-ed ＝ 人の気持ち（I'm bored）。-ing ＝ その気持ちにさせる物事（The talk is boring）。",
+    "ja_en": "-ed = a person's feeling (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ms": "-ed = perasaan orang (I'm bored). -ing = punca perasaan itu (The talk is boring)."
+   }
+  },
+  {
+   "id": "describing-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "ed_ing",
+   "context": "Talking about a new project",
+   "prompt": "Everyone is excited ___ moving to the new office.",
+   "options": [
+    {
+     "text": "about",
+     "meaning": {
+      "en": "about = the topic of the feeling",
+      "ja": "about ＝ 〜について",
+      "ja_en": "about = about ~",
+      "ms": "about = tentang"
+     },
+     "why": {
+      "en": "about is the fixed small word for this feeling.",
+      "ja": "この気持ちの言葉には about がつきます。",
+      "ja_en": "about goes with this feeling word.",
+      "ms": "about ialah kata sendi tetap untuk perasaan ini."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = the thing you have had enough of",
+      "ja": "of ＝ 〜に（うんざりの対象）",
+      "ja_en": "of = of (object of being fed up)",
+      "ms": "of = terhadap, daripada"
+     },
+     "why": {
+      "en": "of doesn't go with this feeling word.",
+      "ja": "この言葉に of はつきません。",
+      "ja_en": "of doesn't go with this word.",
+      "ms": "of tidak digunakan dengan kata perasaan ini."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = the person or aim",
+      "ja": "for ＝ 〜のために",
+      "ja_en": "for = for ~",
+      "ms": "for = untuk"
+     },
+     "why": {
+      "en": "for doesn't go with this feeling word.",
+      "ja": "この言葉に for はつきません。",
+      "ja_en": "for doesn't go with this word.",
+      "ms": "for tidak digunakan dengan kata perasaan ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Feeling words take fixed small words: interested in, excited about, worried about, disappointed with, tired of.",
+    "ja": "気持ちの言葉には決まった前置詞がつきます：interested in, excited about, worried about, disappointed with, tired of。",
+    "ja_en": "Feeling words take set prepositions: interested in, excited about, worried about, disappointed with, tired of.",
+    "ms": "Kata perasaan mengambil kata sendi tetap: interested in, excited about, worried about, disappointed with, tired of."
+   }
+  },
+  {
+   "id": "describing-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "ed_ing",
+   "context": "A customer review",
+   "sentence": "We were disappointed [of] the service.",
+   "options": [
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = together, or the thing you are unhappy with",
+      "ja": "with ＝ 〜と、〜に（不満の対象）",
+      "ja_en": "with = with; object of dissatisfaction",
+      "ms": "with = dengan"
+     },
+     "why": {
+      "en": "with is the fixed small word for this feeling.",
+      "ja": "この気持ちの言葉には with がつきます。",
+      "ja_en": "with goes with this feeling word.",
+      "ms": "with ialah kata sendi tetap untuk perasaan ini."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = the area of interest",
+      "ja": "in ＝ 〜に（興味の対象）",
+      "ja_en": "in = in ~ (object of interest)",
+      "ms": "in = dalam"
+     },
+     "why": {
+      "en": "in doesn't go with this feeling word.",
+      "ja": "この言葉に in はつきません。",
+      "ja_en": "in doesn't go with this word.",
+      "ms": "in tidak digunakan dengan kata perasaan ini."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the person or aim",
+      "ja": "to ＝ 〜のために",
+      "ja_en": "to = for ~",
+      "ms": "to = untuk"
+     },
+     "why": {
+      "en": "to doesn't go with this feeling word.",
+      "ja": "この言葉に to はつきません。",
+      "ja_en": "to doesn't go with this word.",
+      "ms": "to tidak digunakan dengan kata perasaan ini."
+     }
+    }
+   ],
+   "corrected": "We were disappointed with the service.",
+   "rule": {
+    "en": "Feeling words take fixed small words: interested in, excited about, worried about, disappointed with, tired of.",
+    "ja": "気持ちの言葉には決まった前置詞がつきます：interested in, excited about, worried about, disappointed with, tired of。",
+    "ja_en": "Feeling words take set prepositions: interested in, excited about, worried about, disappointed with, tired of.",
+    "ms": "Kata perasaan mengambil kata sendi tetap: interested in, excited about, worried about, disappointed with, tired of."
+   }
+  },
+  {
+   "id": "describing-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "ed_ing",
+   "context": "Commenting on a sales report",
+   "prompt": "The results were ___, so we are changing the plan.",
+   "options": [
+    {
+     "text": "disappointing",
+     "meaning": {
+      "en": "disappointing = not as good as hoped",
+      "ja": "disappointing ＝ 期待外れの",
+      "ja_en": "disappointing = below expectation",
+      "ms": "disappointing = mengecewakan"
+     },
+     "why": {
+      "en": "disappointing fits: a person's feeling, or the thing that causes it.",
+      "ja": "人の気持ちか、そうさせる物事かに disappointing が合っています。",
+      "ja_en": "disappointing matches a person's feeling or the thing that causes it.",
+      "ms": "disappointing sesuai: perasaan orang, atau punca perasaan itu."
+     }
+    },
+    {
+     "text": "disappointed",
+     "meaning": {
+      "en": "disappointed = sad because it wasn't as good as hoped",
+      "ja": "disappointed ＝ がっかりしている",
+      "ja_en": "disappointed = feeling let down",
+      "ms": "disappointed = kecewa"
+     },
+     "why": {
+      "en": "disappointed says that this has the feeling, but a thing can't feel.",
+      "ja": "disappointed だと、その物が気持ちを持つことになります。",
+      "ja_en": "With disappointed it means the thing has the feeling.",
+      "ms": "disappointed bermaksud ia mempunyai perasaan, tetapi benda tidak berperasaan."
+     }
+    },
+    {
+     "text": "disappoint",
+     "meaning": {
+      "en": "disappoint = to make someone sad this way",
+      "ja": "disappoint ＝ がっかりさせる（動詞）",
+      "ja_en": "disappoint = to disappoint (verb)",
+      "ms": "disappoint = mengecewakan (kata kerja)"
+     },
+     "why": {
+      "en": "disappoint is a verb or a noun here, not a describing word.",
+      "ja": "disappoint は動詞か名詞で、説明の言葉ではありません。",
+      "ja_en": "disappoint is a verb or noun, not a describing word.",
+      "ms": "disappoint ialah kata kerja atau kata nama, bukan kata penerang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ed = how a person feels (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ja": "-ed ＝ 人の気持ち（I'm bored）。-ing ＝ その気持ちにさせる物事（The talk is boring）。",
+    "ja_en": "-ed = a person's feeling (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ms": "-ed = perasaan orang (I'm bored). -ing = punca perasaan itu (The talk is boring)."
+   }
+  },
+  {
+   "id": "describing-09",
+   "type": "build",
+   "band": 2,
+   "topic": "ed_ing",
+   "context": "Talking about a film",
+   "target": "The ending was so surprising that nobody spoke.",
+   "distractors": [
+    "surprised",
+    "very"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "-ed = how a person feels (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ja": "-ed ＝ 人の気持ち（I'm bored）。-ing ＝ その気持ちにさせる物事（The talk is boring）。",
+    "ja_en": "-ed = a person's feeling (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ms": "-ed = perasaan orang (I'm bored). -ing = punca perasaan itu (The talk is boring)."
+   }
+  },
+  {
+   "id": "describing-10",
+   "type": "build",
+   "band": 4,
+   "topic": "ed_ing",
+   "context": "Talking about a delay",
+   "target": "Waiting without any news was the most frustrating part.",
+   "distractors": [
+    "frustrated",
+    "frustrate"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "-ed = how a person feels (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ja": "-ed ＝ 人の気持ち（I'm bored）。-ing ＝ その気持ちにさせる物事（The talk is boring）。",
+    "ja_en": "-ed = a person's feeling (I'm bored). -ing = what causes the feeling (The talk is boring).",
+    "ms": "-ed = perasaan orang (I'm bored). -ing = punca perasaan itu (The talk is boring)."
+   }
+  },
+  {
+   "id": "describing-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "adverbs",
+   "context": "Practising a presentation",
+   "prompt": "Please speak more ___ at the back of the room.",
+   "options": [
+    {
+     "text": "clearly",
+     "meaning": {
+      "en": "clearly = in a clear way",
+      "ja": "clearly ＝ はっきりと",
+      "ja_en": "clearly = in a clear way",
+      "ms": "clearly = dengan jelas"
+     },
+     "why": {
+      "en": "clearly fits: it describes the action or the thing.",
+      "ja": "動作の説明か物の説明かに clearly が合っています。",
+      "ja_en": "clearly matches whether an action or a thing is described.",
+      "ms": "clearly sesuai: menerangkan perbuatan atau benda."
+     }
+    },
+    {
+     "text": "clear",
+     "meaning": {
+      "en": "clear = easy to see or understand",
+      "ja": "clear ＝ はっきりした",
+      "ja_en": "clear = clear",
+      "ms": "clear = jelas"
+     },
+     "why": {
+      "en": "This describes how the action is done, so an adjective doesn't fit.",
+      "ja": "どのようにするかの説明なので、形容詞は合いません。",
+      "ja_en": "It explains how it's done, so an adjective doesn't fit.",
+      "ms": "Ini menerangkan cara melakukannya, jadi kata adjektif tidak sesuai."
+     }
+    },
+    {
+     "text": "clearness",
+     "meaning": {
+      "en": "clearness = a noun, rarely used",
+      "ja": "clearness ＝ 名詞（あまり使わない）",
+      "ja_en": "clearness = noun (rarely used)",
+      "ms": "clearness = kata nama, jarang digunakan"
+     },
+     "why": {
+      "en": "This describes how the action is done, so an adjective doesn't fit.",
+      "ja": "どのようにするかの説明なので、形容詞は合いません。",
+      "ja_en": "It explains how it's done, so an adjective doesn't fit.",
+      "ms": "Ini menerangkan cara melakukannya, jadi kata adjektif tidak sesuai."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Describe a thing with an adjective (a quick answer). Describe an action with an adverb, often -ly (answer quickly).",
+    "ja": "物の説明は形容詞（a quick answer）、動作の説明は副詞、多くは -ly（answer quickly）。",
+    "ja_en": "Things are described by adjectives (a quick answer), actions by adverbs, often -ly (answer quickly).",
+    "ms": "Terangkan benda dengan kata adjektif (a quick answer). Terangkan perbuatan dengan adverba, selalunya -ly (answer quickly)."
+   }
+  },
+  {
+   "id": "describing-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "adverbs",
+   "context": "Talking about a colleague",
+   "prompt": "Mei Ling speaks Japanese very ___.",
+   "options": [
+    {
+     "text": "well",
+     "meaning": {
+      "en": "well = in a good way",
+      "ja": "well ＝ 上手に、よく",
+      "ja_en": "well = skilfully, well",
+      "ms": "well = dengan baik"
+     },
+     "why": {
+      "en": "well is the right form for the action, with no regular -ly.",
+      "ja": "動作の説明ですが、規則的な -ly にはなりません。",
+      "ja_en": "It describes the action, but not with a regular -ly.",
+      "ms": "well ialah bentuk yang betul untuk perbuatan ini, tanpa -ly biasa."
+     }
+    },
+    {
+     "text": "good",
+     "meaning": {
+      "en": "good = of high quality",
+      "ja": "good ＝ 良い、上手な",
+      "ja_en": "good = good",
+      "ms": "good = baik"
+     },
+     "why": {
+      "en": "This describes how the action is done, so an adjective doesn't fit.",
+      "ja": "どのようにするかの説明なので、形容詞は合いません。",
+      "ja_en": "It explains how it's done, so an adjective doesn't fit.",
+      "ms": "Ini menerangkan cara melakukannya, jadi kata adjektif tidak sesuai."
+     }
+    },
+    {
+     "text": "goodly",
+     "meaning": {
+      "en": "goodly = not used for this",
+      "ja": "goodly ＝ この意味では使わない",
+      "ja_en": "goodly = not used in this meaning",
+      "ms": "goodly = tidak digunakan untuk makna ini"
+     },
+     "why": {
+      "en": "This word doesn't exist in English.",
+      "ja": "英語にこの言葉はありません。",
+      "ja_en": "English doesn't have this word.",
+      "ms": "Perkataan ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "rule": {
+    "en": "good → well. hard, fast, late and early keep the same form: work hard, arrive late. hardly and lately mean something else.",
+    "ja": "good → well。hard, fast, late, early は形が同じ：work hard, arrive late。hardly と lately は別の意味です。",
+    "ja_en": "good → well. hard, fast, late, early keep the same form: work hard, arrive late. hardly and lately have other meanings.",
+    "ms": "good → well. hard, fast, late dan early kekal sama: work hard, arrive late. hardly dan lately membawa makna lain."
+   }
+  },
+  {
+   "id": "describing-13",
+   "type": "fix",
+   "band": 2,
+   "topic": "adverbs",
+   "context": "A safety notice",
+   "sentence": "Please read the label [careful].",
+   "options": [
+    {
+     "text": "carefully",
+     "meaning": {
+      "en": "carefully = in a careful way",
+      "ja": "carefully ＝ 注意深く",
+      "ja_en": "carefully = in a careful way",
+      "ms": "carefully = dengan berhati-hati"
+     },
+     "why": {
+      "en": "carefully fits: it describes the action or the thing.",
+      "ja": "動作の説明か物の説明かに carefully が合っています。",
+      "ja_en": "carefully matches whether an action or a thing is described.",
+      "ms": "carefully sesuai: menerangkan perbuatan atau benda."
+     }
+    },
+    {
+     "text": "care",
+     "meaning": {
+      "en": "care = attention; a noun",
+      "ja": "care ＝ 注意（名詞）",
+      "ja_en": "care = care (noun)",
+      "ms": "care = perhatian (kata nama)"
+     },
+     "why": {
+      "en": "This describes how the action is done, so an adjective doesn't fit.",
+      "ja": "どのようにするかの説明なので、形容詞は合いません。",
+      "ja_en": "It explains how it's done, so an adjective doesn't fit.",
+      "ms": "Ini menerangkan cara melakukannya, jadi kata adjektif tidak sesuai."
+     }
+    },
+    {
+     "text": "more careful",
+     "meaning": {
+      "en": "more careful = taking care",
+      "ja": "more careful ＝ 注意深い",
+      "ja_en": "more careful = careful",
+      "ms": "more careful = berhati-hati"
+     },
+     "why": {
+      "en": "This describes how the action is done, so an adjective doesn't fit.",
+      "ja": "どのようにするかの説明なので、形容詞は合いません。",
+      "ja_en": "It explains how it's done, so an adjective doesn't fit.",
+      "ms": "Ini menerangkan cara melakukannya, jadi kata adjektif tidak sesuai."
+     }
+    }
+   ],
+   "corrected": "Please read the label carefully.",
+   "rule": {
+    "en": "Describe a thing with an adjective (a quick answer). Describe an action with an adverb, often -ly (answer quickly).",
+    "ja": "物の説明は形容詞（a quick answer）、動作の説明は副詞、多くは -ly（answer quickly）。",
+    "ja_en": "Things are described by adjectives (a quick answer), actions by adverbs, often -ly (answer quickly).",
+    "ms": "Terangkan benda dengan kata adjektif (a quick answer). Terangkan perbuatan dengan adverba, selalunya -ly (answer quickly)."
+   }
+  },
+  {
+   "id": "describing-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "adverbs",
+   "context": "Praising a team",
+   "prompt": "They worked ___ to finish on time.",
+   "options": [
+    {
+     "text": "hard",
+     "meaning": {
+      "en": "hard = with a lot of effort",
+      "ja": "hard ＝ 一生けんめい",
+      "ja_en": "hard = with effort",
+      "ms": "hard = bersungguh-sungguh"
+     },
+     "why": {
+      "en": "hard is the right form for the action, with no regular -ly.",
+      "ja": "動作の説明ですが、規則的な -ly にはなりません。",
+      "ja_en": "It describes the action, but not with a regular -ly.",
+      "ms": "hard ialah bentuk yang betul untuk perbuatan ini, tanpa -ly biasa."
+     }
+    },
+    {
+     "text": "hardly",
+     "meaning": {
+      "en": "hardly = almost not",
+      "ja": "hardly ＝ ほとんど〜ない",
+      "ja_en": "hardly = almost not",
+      "ms": "hardly = hampir tidak"
+     },
+     "why": {
+      "en": "hardly has another meaning: hardly is \"almost not\", lately is \"recently\".",
+      "ja": "hardly は別の意味です：hardly ＝ ほとんど〜ない、lately ＝ 最近。",
+      "ja_en": "hardly has another meaning: hardly = almost not, lately = recently.",
+      "ms": "hardly membawa makna lain: hardly ialah \"hampir tidak\", lately ialah \"kebelakangan ini\"."
+     }
+    },
+    {
+     "text": "hardy",
+     "meaning": {
+      "en": "hardy = strong, for plants and people",
+      "ja": "hardy ＝ （植物や人が）丈夫な",
+      "ja_en": "hardy = (plants/people) sturdy",
+      "ms": "hardy = lasak, tahan"
+     },
+     "why": {
+      "en": "hardy is a different form, and its meaning doesn't fit here.",
+      "ja": "hardy は別の形で、ここの意味に合いません。",
+      "ja_en": "hardy is a different form and doesn't fit the meaning here.",
+      "ms": "hardy bentuk yang lain, dan maknanya tidak sesuai di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "good → well. hard, fast, late and early keep the same form: work hard, arrive late. hardly and lately mean something else.",
+    "ja": "good → well。hard, fast, late, early は形が同じ：work hard, arrive late。hardly と lately は別の意味です。",
+    "ja_en": "good → well. hard, fast, late, early keep the same form: work hard, arrive late. hardly and lately have other meanings.",
+    "ms": "good → well. hard, fast, late dan early kekal sama: work hard, arrive late. hardly dan lately membawa makna lain."
+   }
+  },
+  {
+   "id": "describing-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "adverbs",
+   "context": "Talking about trains",
+   "prompt": "The train arrived twenty minutes ___.",
+   "options": [
+    {
+     "text": "late",
+     "meaning": {
+      "en": "late = after the right time",
+      "ja": "late ＝ 遅れて",
+      "ja_en": "late = late",
+      "ms": "late = lewat"
+     },
+     "why": {
+      "en": "late is the right form for the action, with no regular -ly.",
+      "ja": "動作の説明ですが、規則的な -ly にはなりません。",
+      "ja_en": "It describes the action, but not with a regular -ly.",
+      "ms": "late ialah bentuk yang betul untuk perbuatan ini, tanpa -ly biasa."
+     }
+    },
+    {
+     "text": "lately",
+     "meaning": {
+      "en": "lately = recently",
+      "ja": "lately ＝ 最近",
+      "ja_en": "lately = recently",
+      "ms": "lately = kebelakangan ini"
+     },
+     "why": {
+      "en": "lately has another meaning: hardly is \"almost not\", lately is \"recently\".",
+      "ja": "lately は別の意味です：hardly ＝ ほとんど〜ない、lately ＝ 最近。",
+      "ja_en": "lately has another meaning: hardly = almost not, lately = recently.",
+      "ms": "lately membawa makna lain: hardly ialah \"hampir tidak\", lately ialah \"kebelakangan ini\"."
+     }
+    },
+    {
+     "text": "latest",
+     "meaning": {
+      "en": "latest = the newest",
+      "ja": "latest ＝ 最新の",
+      "ja_en": "latest = the newest",
+      "ms": "latest = terbaharu"
+     },
+     "why": {
+      "en": "latest is a different form, and its meaning doesn't fit here.",
+      "ja": "latest は別の形で、ここの意味に合いません。",
+      "ja_en": "latest is a different form and doesn't fit the meaning here.",
+      "ms": "latest bentuk yang lain, dan maknanya tidak sesuai di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "good → well. hard, fast, late and early keep the same form: work hard, arrive late. hardly and lately mean something else.",
+    "ja": "good → well。hard, fast, late, early は形が同じ：work hard, arrive late。hardly と lately は別の意味です。",
+    "ja_en": "good → well. hard, fast, late, early keep the same form: work hard, arrive late. hardly and lately have other meanings.",
+    "ms": "good → well. hard, fast, late dan early kekal sama: work hard, arrive late. hardly dan lately membawa makna lain."
+   }
+  },
+  {
+   "id": "describing-16",
+   "type": "fix",
+   "band": 3,
+   "topic": "adverbs",
+   "context": "Talking about traffic",
+   "sentence": "Please don't drive so [fastly] in the rain.",
+   "options": [
+    {
+     "text": "fast",
+     "meaning": {
+      "en": "fast = at high speed",
+      "ja": "fast ＝ 速く",
+      "ja_en": "fast = quickly",
+      "ms": "fast = laju"
+     },
+     "why": {
+      "en": "fast is the right form for the action, with no regular -ly.",
+      "ja": "動作の説明ですが、規則的な -ly にはなりません。",
+      "ja_en": "It describes the action, but not with a regular -ly.",
+      "ms": "fast ialah bentuk yang betul untuk perbuatan ini, tanpa -ly biasa."
+     }
+    },
+    {
+     "text": "fastest",
+     "meaning": {
+      "en": "fastest = at the highest speed of all",
+      "ja": "fastest ＝ いちばん速く",
+      "ja_en": "fastest = the fastest",
+      "ms": "fastest = paling laju"
+     },
+     "why": {
+      "en": "fastest is a different form, and its meaning doesn't fit here.",
+      "ja": "fastest は別の形で、ここの意味に合いません。",
+      "ja_en": "fastest is a different form and doesn't fit the meaning here.",
+      "ms": "fastest bentuk yang lain, dan maknanya tidak sesuai di sini."
+     }
+    },
+    {
+     "text": "faster",
+     "meaning": {
+      "en": "faster = at the highest speed of all",
+      "ja": "faster ＝ いちばん速く",
+      "ja_en": "faster = the fastest",
+      "ms": "faster = paling laju"
+     },
+     "why": {
+      "en": "faster is a different form, and its meaning doesn't fit here.",
+      "ja": "faster は別の形で、ここの意味に合いません。",
+      "ja_en": "faster is a different form and doesn't fit the meaning here.",
+      "ms": "faster bentuk yang lain, dan maknanya tidak sesuai di sini."
+     }
+    }
+   ],
+   "corrected": "Please don't drive so fast in the rain.",
+   "rule": {
+    "en": "good → well. hard, fast, late and early keep the same form: work hard, arrive late. hardly and lately mean something else.",
+    "ja": "good → well。hard, fast, late, early は形が同じ：work hard, arrive late。hardly と lately は別の意味です。",
+    "ja_en": "good → well. hard, fast, late, early keep the same form: work hard, arrive late. hardly and lately have other meanings.",
+    "ms": "good → well. hard, fast, late dan early kekal sama: work hard, arrive late. hardly dan lately membawa makna lain."
+   }
+  },
+  {
+   "id": "describing-17",
+   "type": "choose",
+   "band": 4,
+   "topic": "adverbs",
+   "context": "A market report",
+   "prompt": "Prices rose ___ in March, by about 1 per cent.",
+   "options": [
+    {
+     "text": "slightly",
+     "meaning": {
+      "en": "slightly = a little",
+      "ja": "slightly ＝ わずかに",
+      "ja_en": "slightly = a little",
+      "ms": "slightly = sedikit"
+     },
+     "why": {
+      "en": "slightly fits: it describes the action or the thing.",
+      "ja": "動作の説明か物の説明かに slightly が合っています。",
+      "ja_en": "slightly matches whether an action or a thing is described.",
+      "ms": "slightly sesuai: menerangkan perbuatan atau benda."
+     }
+    },
+    {
+     "text": "slight",
+     "meaning": {
+      "en": "slight = small; an adjective",
+      "ja": "slight ＝ わずかな（形容詞）",
+      "ja_en": "slight = slight (adjective)",
+      "ms": "slight = sedikit (kata adjektif)"
+     },
+     "why": {
+      "en": "This describes how the action is done, so an adjective doesn't fit.",
+      "ja": "どのようにするかの説明なので、形容詞は合いません。",
+      "ja_en": "It explains how it's done, so an adjective doesn't fit.",
+      "ms": "Ini menerangkan cara melakukannya, jadi kata adjektif tidak sesuai."
+     }
+    },
+    {
+     "text": "slighting",
+     "meaning": {
+      "en": "slighting = not polite; another word",
+      "ja": "slighting ＝ 失礼な（別の言葉）",
+      "ja_en": "slighting = rude (another word)",
+      "ms": "slighting = menghina (perkataan lain)"
+     },
+     "why": {
+      "en": "slighting is a different word and doesn't mean \"a little\".",
+      "ja": "slighting は別の言葉で、「わずかに」の意味はありません。",
+      "ja_en": "slighting is a different word without the meaning \"slightly\".",
+      "ms": "slighting perkataan lain dan tidak bermaksud \"sedikit\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Describe a thing with an adjective (a quick answer). Describe an action with an adverb, often -ly (answer quickly).",
+    "ja": "物の説明は形容詞（a quick answer）、動作の説明は副詞、多くは -ly（answer quickly）。",
+    "ja_en": "Things are described by adjectives (a quick answer), actions by adverbs, often -ly (answer quickly).",
+    "ms": "Terangkan benda dengan kata adjektif (a quick answer). Terangkan perbuatan dengan adverba, selalunya -ly (answer quickly)."
+   }
+  },
+  {
+   "id": "describing-18",
+   "type": "fix",
+   "band": 4,
+   "topic": "adverbs",
+   "context": "A progress report",
+   "sentence": "The new machine is [extreme] quiet.",
+   "options": [
+    {
+     "text": "extremely",
+     "meaning": {
+      "en": "extremely = very, very",
+      "ja": "extremely ＝ 非常に",
+      "ja_en": "extremely = extremely",
+      "ms": "extremely = teramat"
+     },
+     "why": {
+      "en": "extremely fits: it describes the action or the thing.",
+      "ja": "動作の説明か物の説明かに extremely が合っています。",
+      "ja_en": "extremely matches whether an action or a thing is described.",
+      "ms": "extremely sesuai: menerangkan perbuatan atau benda."
+     }
+    },
+    {
+     "text": "extremity",
+     "meaning": {
+      "en": "extremity = the far end; a noun",
+      "ja": "extremity ＝ 端（名詞）",
+      "ja_en": "extremity = end (noun)",
+      "ms": "extremity = hujung (kata nama)"
+     },
+     "why": {
+      "en": "This describes how the action is done, so an adjective doesn't fit.",
+      "ja": "どのようにするかの説明なので、形容詞は合いません。",
+      "ja_en": "It explains how it's done, so an adjective doesn't fit.",
+      "ms": "Ini menerangkan cara melakukannya, jadi kata adjektif tidak sesuai."
+     }
+    },
+    {
+     "text": "more extreme",
+     "meaning": {
+      "en": "more extreme = very great; an adjective",
+      "ja": "more extreme ＝ 極端な（形容詞）",
+      "ja_en": "more extreme = extreme (adjective)",
+      "ms": "more extreme = melampau (kata adjektif)"
+     },
+     "why": {
+      "en": "This describes how the action is done, so an adjective doesn't fit.",
+      "ja": "どのようにするかの説明なので、形容詞は合いません。",
+      "ja_en": "It explains how it's done, so an adjective doesn't fit.",
+      "ms": "Ini menerangkan cara melakukannya, jadi kata adjektif tidak sesuai."
+     }
+    }
+   ],
+   "corrected": "The new machine is extremely quiet.",
+   "rule": {
+    "en": "Describe a thing with an adjective (a quick answer). Describe an action with an adverb, often -ly (answer quickly).",
+    "ja": "物の説明は形容詞（a quick answer）、動作の説明は副詞、多くは -ly（answer quickly）。",
+    "ja_en": "Things are described by adjectives (a quick answer), actions by adverbs, often -ly (answer quickly).",
+    "ms": "Terangkan benda dengan kata adjektif (a quick answer). Terangkan perbuatan dengan adverba, selalunya -ly (answer quickly)."
+   }
+  },
+  {
+   "id": "describing-19",
+   "type": "build",
+   "band": 3,
+   "topic": "adverbs",
+   "context": "Praising a colleague",
+   "target": "She answered every question politely and quickly.",
+   "distractors": [
+    "polite",
+    "quick"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Describe a thing with an adjective (a quick answer). Describe an action with an adverb, often -ly (answer quickly).",
+    "ja": "物の説明は形容詞（a quick answer）、動作の説明は副詞、多くは -ly（answer quickly）。",
+    "ja_en": "Things are described by adjectives (a quick answer), actions by adverbs, often -ly (answer quickly).",
+    "ms": "Terangkan benda dengan kata adjektif (a quick answer). Terangkan perbuatan dengan adverba, selalunya -ly (answer quickly)."
+   }
+  },
+  {
+   "id": "describing-20",
+   "type": "build",
+   "band": 4,
+   "topic": "adverbs",
+   "context": "Reporting to a manager",
+   "target": "The new team is working well together.",
+   "distractors": [
+    "good",
+    "goodly"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "good → well. hard, fast, late and early keep the same form: work hard, arrive late. hardly and lately mean something else.",
+    "ja": "good → well。hard, fast, late, early は形が同じ：work hard, arrive late。hardly と lately は別の意味です。",
+    "ja_en": "good → well. hard, fast, late, early keep the same form: work hard, arrive late. hardly and lately have other meanings.",
+    "ms": "good → well. hard, fast, late dan early kekal sama: work hard, arrive late. hardly dan lately membawa makna lain."
+   }
+  },
+  {
+   "id": "describing-21",
+   "type": "choose",
+   "band": 2,
+   "topic": "order",
+   "context": "Describing a table",
+   "prompt": "They sell ___ tables at that shop.",
+   "options": [
+    {
+     "text": "nice big wooden",
+     "meaning": {
+      "en": "nice big wooden = opinion, size, material",
+      "ja": "nice big wooden ＝ 意見・大きさ・材料の順",
+      "ja_en": "nice big wooden = opinion, size, material order",
+      "ms": "nice big wooden = pendapat, saiz, bahan"
+     },
+     "why": {
+      "en": "The describing words are in the usual order.",
+      "ja": "形容詞がふつうの順番に並んでいます。",
+      "ja_en": "The adjectives are in the usual order.",
+      "ms": "Kata adjektif berada dalam susunan biasa."
+     }
+    },
+    {
+     "text": "wooden big nice",
+     "meaning": {
+      "en": "wooden big nice = the reverse order",
+      "ja": "wooden big nice ＝ 逆の順番",
+      "ja_en": "wooden big nice = reverse order",
+      "ms": "wooden big nice = susunan terbalik"
+     },
+     "why": {
+      "en": "English listeners expect opinion and size before colour, and material last.",
+      "ja": "英語では意見と大きさが色より先、材料は最後です。",
+      "ja_en": "In English, opinion and size come before colour, and material last.",
+      "ms": "Pendapat dan saiz sebelum warna, dan bahan paling akhir."
+     }
+    },
+    {
+     "text": "big wooden nice",
+     "meaning": {
+      "en": "big wooden nice = opinion comes too late",
+      "ja": "big wooden nice ＝ 意見が後ろすぎる",
+      "ja_en": "big wooden nice = opinion is too late",
+      "ms": "big wooden nice = pendapat terlalu lewat"
+     },
+     "why": {
+      "en": "English listeners expect opinion and size before colour, and material last.",
+      "ja": "英語では意見と大きさが色より先、材料は最後です。",
+      "ja_en": "In English, opinion and size come before colour, and material last.",
+      "ms": "Pendapat dan saiz sebelum warna, dan bahan paling akhir."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Opinion, size, age, shape, colour, where from, material, then the thing: a nice small black leather bag.",
+    "ja": "意見・大きさ・新旧・形・色・産地・材料・物の順：a nice small black leather bag。",
+    "ja_en": "In the order opinion, size, age, shape, colour, origin, material, thing: a nice small black leather bag.",
+    "ms": "Pendapat, saiz, umur, bentuk, warna, asal, bahan, kemudian benda: a nice small black leather bag."
+   }
+  },
+  {
+   "id": "describing-22",
+   "type": "choose",
+   "band": 3,
+   "topic": "order",
+   "context": "Reporting a lost bag",
+   "prompt": "I lost a ___ bag on the train.",
+   "options": [
+    {
+     "text": "small black leather",
+     "meaning": {
+      "en": "small black leather = size, colour, material",
+      "ja": "small black leather ＝ 大きさ・色・材料の順",
+      "ja_en": "small black leather = size, colour, material order",
+      "ms": "small black leather = saiz, warna, bahan"
+     },
+     "why": {
+      "en": "The describing words are in the usual order.",
+      "ja": "形容詞がふつうの順番に並んでいます。",
+      "ja_en": "The adjectives are in the usual order.",
+      "ms": "Kata adjektif berada dalam susunan biasa."
+     }
+    },
+    {
+     "text": "black small leather",
+     "meaning": {
+      "en": "black small leather = colour before size",
+      "ja": "black small leather ＝ 色が大きさより先",
+      "ja_en": "black small leather = colour before size",
+      "ms": "black small leather = warna sebelum saiz"
+     },
+     "why": {
+      "en": "English listeners expect opinion and size before colour, and material last.",
+      "ja": "英語では意見と大きさが色より先、材料は最後です。",
+      "ja_en": "In English, opinion and size come before colour, and material last.",
+      "ms": "Pendapat dan saiz sebelum warna, dan bahan paling akhir."
+     }
+    },
+    {
+     "text": "leather small black",
+     "meaning": {
+      "en": "leather small black = material first",
+      "ja": "leather small black ＝ 材料が最初",
+      "ja_en": "leather small black = material first",
+      "ms": "leather small black = bahan dahulu"
+     },
+     "why": {
+      "en": "English listeners expect opinion and size before colour, and material last.",
+      "ja": "英語では意見と大きさが色より先、材料は最後です。",
+      "ja_en": "In English, opinion and size come before colour, and material last.",
+      "ms": "Pendapat dan saiz sebelum warna, dan bahan paling akhir."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Opinion, size, age, shape, colour, where from, material, then the thing: a nice small black leather bag.",
+    "ja": "意見・大きさ・新旧・形・色・産地・材料・物の順：a nice small black leather bag。",
+    "ja_en": "In the order opinion, size, age, shape, colour, origin, material, thing: a nice small black leather bag.",
+    "ms": "Pendapat, saiz, umur, bentuk, warna, asal, bahan, kemudian benda: a nice small black leather bag."
+   }
+  },
+  {
+   "id": "describing-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "order",
+   "context": "Describing a hotel",
+   "prompt": "We stayed in a ___ house in George Town.",
+   "options": [
+    {
+     "text": "lovely old",
+     "meaning": {
+      "en": "lovely old = opinion, then age",
+      "ja": "lovely old ＝ 意見・新旧の順",
+      "ja_en": "lovely old = opinion then age",
+      "ms": "lovely old = pendapat, kemudian umur"
+     },
+     "why": {
+      "en": "The describing words are in the usual order.",
+      "ja": "形容詞がふつうの順番に並んでいます。",
+      "ja_en": "The adjectives are in the usual order.",
+      "ms": "Kata adjektif berada dalam susunan biasa."
+     }
+    },
+    {
+     "text": "old lovely",
+     "meaning": {
+      "en": "old lovely = age before opinion",
+      "ja": "old lovely ＝ 新旧が意見より先",
+      "ja_en": "old lovely = age before opinion",
+      "ms": "old lovely = umur sebelum pendapat"
+     },
+     "why": {
+      "en": "English listeners expect opinion and size before colour, and material last.",
+      "ja": "英語では意見と大きさが色より先、材料は最後です。",
+      "ja_en": "In English, opinion and size come before colour, and material last.",
+      "ms": "Pendapat dan saiz sebelum warna, dan bahan paling akhir."
+     }
+    },
+    {
+     "text": "old and lovely",
+     "meaning": {
+      "en": "old and lovely = not wrong in itself, but odd right before a noun",
+      "ja": "old and lovely ＝ 名詞のすぐ前では不自然",
+      "ja_en": "old and lovely = unnatural right before a noun",
+      "ms": "old and lovely = janggal betul-betul sebelum kata nama"
+     },
+     "why": {
+      "en": "English listeners expect opinion and size before colour, and material last.",
+      "ja": "英語では意見と大きさが色より先、材料は最後です。",
+      "ja_en": "In English, opinion and size come before colour, and material last.",
+      "ms": "Pendapat dan saiz sebelum warna, dan bahan paling akhir."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Opinion, size, age, shape, colour, where from, material, then the thing: a nice small black leather bag.",
+    "ja": "意見・大きさ・新旧・形・色・産地・材料・物の順：a nice small black leather bag。",
+    "ja_en": "In the order opinion, size, age, shape, colour, origin, material, thing: a nice small black leather bag.",
+    "ms": "Pendapat, saiz, umur, bentuk, warna, asal, bahan, kemudian benda: a nice small black leather bag."
+   }
+  },
+  {
+   "id": "describing-24",
+   "type": "choose",
+   "band": 4,
+   "topic": "order",
+   "context": "Planning a workshop",
+   "prompt": "It will be a ___ workshop, with a short break.",
+   "options": [
+    {
+     "text": "two-hour",
+     "meaning": {
+      "en": "two-hour = lasting two hours, before a noun",
+      "ja": "two-hour ＝ 2時間の（名詞の前）",
+      "ja_en": "two-hour = two-hour (before a noun)",
+      "ms": "two-hour = dua jam, sebelum kata nama"
+     },
+     "why": {
+      "en": "Before a noun, the counted word stays singular.",
+      "ja": "名詞の前では、数える言葉は単数のままです。",
+      "ja_en": "Before a noun, the counted word stays singular.",
+      "ms": "Sebelum kata nama, perkataan yang dikira kekal tunggal."
+     }
+    },
+    {
+     "text": "two-hours",
+     "meaning": {
+      "en": "two-hours = an extra -s",
+      "ja": "two-hours ＝ 余分な -s",
+      "ja_en": "two-hours = an extra -s",
+      "ms": "two-hours = -s yang berlebihan"
+     },
+     "why": {
+      "en": "The counted word takes no -s when it stands before a noun.",
+      "ja": "名詞の前に置くとき、数える言葉に -s はつきません。",
+      "ja_en": "Before a noun, the counted word takes no -s.",
+      "ms": "Perkataan yang dikira tidak mengambil -s sebelum kata nama."
+     }
+    },
+    {
+     "text": "two-hour's",
+     "meaning": {
+      "en": "two-hour's = an apostrophe that isn't needed",
+      "ja": "two-hour's ＝ いらないアポストロフィ",
+      "ja_en": "two-hour's = unneeded apostrophe",
+      "ms": "two-hour's = apostrofi yang tidak perlu"
+     },
+     "why": {
+      "en": "There is no apostrophe here: it isn't about owning something.",
+      "ja": "所有の意味ではないので、アポストロフィはつきません。",
+      "ja_en": "It's not possession, so no apostrophe.",
+      "ms": "Tiada apostrofi di sini kerana ia bukan pemilikan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "With a number + noun before the thing, there is no -s: a ten-page report, a five-star hotel.",
+    "ja": "数＋名詞を物の前に置くときは -s をつけません：a ten-page report, a five-star hotel。",
+    "ja_en": "When number + noun precedes the thing, no -s: a ten-page report, a five-star hotel.",
+    "ms": "Apabila nombor + kata nama berada sebelum benda, tiada -s: a ten-page report, a five-star hotel."
+   }
+  },
+  {
+   "id": "describing-25",
+   "type": "fix",
+   "band": 3,
+   "topic": "order",
+   "context": "Talking about a contract",
+   "sentence": "We signed a [three-years] contract.",
+   "options": [
+    {
+     "text": "three-year",
+     "meaning": {
+      "en": "three-year = lasting three years, before a noun",
+      "ja": "three-year ＝ 3年間の（名詞の前）",
+      "ja_en": "three-year = three-year (before a noun)",
+      "ms": "three-year = tiga tahun, sebelum kata nama"
+     },
+     "why": {
+      "en": "Before a noun, the counted word stays singular.",
+      "ja": "名詞の前では、数える言葉は単数のままです。",
+      "ja_en": "Before a noun, the counted word stays singular.",
+      "ms": "Sebelum kata nama, perkataan yang dikira kekal tunggal."
+     }
+    },
+    {
+     "text": "three-year's",
+     "meaning": {
+      "en": "three-year's = an apostrophe that isn't needed",
+      "ja": "three-year's ＝ いらないアポストロフィ",
+      "ja_en": "three-year's = unneeded apostrophe",
+      "ms": "three-year's = apostrofi yang tidak perlu"
+     },
+     "why": {
+      "en": "There is no apostrophe here: it isn't about owning something.",
+      "ja": "所有の意味ではないので、アポストロフィはつきません。",
+      "ja_en": "It's not possession, so no apostrophe.",
+      "ms": "Tiada apostrofi di sini kerana ia bukan pemilikan."
+     }
+    },
+    {
+     "text": "three-yearly",
+     "meaning": {
+      "en": "three-yearly = happening once every three years",
+      "ja": "three-yearly ＝ 3年に1回の",
+      "ja_en": "three-yearly = once every three years",
+      "ms": "three-yearly = berlaku sekali setiap tiga tahun"
+     },
+     "why": {
+      "en": "three-yearly is a different form, and its meaning doesn't fit here.",
+      "ja": "three-yearly は別の形で、ここの意味に合いません。",
+      "ja_en": "three-yearly is a different form and doesn't fit the meaning here.",
+      "ms": "three-yearly bentuk yang lain, dan maknanya tidak sesuai di sini."
+     }
+    }
+   ],
+   "corrected": "We signed a three-year contract.",
+   "rule": {
+    "en": "With a number + noun before the thing, there is no -s: a ten-page report, a five-star hotel.",
+    "ja": "数＋名詞を物の前に置くときは -s をつけません：a ten-page report, a five-star hotel。",
+    "ja_en": "When number + noun precedes the thing, no -s: a ten-page report, a five-star hotel.",
+    "ms": "Apabila nombor + kata nama berada sebelum benda, tiada -s: a ten-page report, a five-star hotel."
+   }
+  },
+  {
+   "id": "describing-26",
+   "type": "fix",
+   "band": 4,
+   "topic": "order",
+   "context": "Introducing a report",
+   "sentence": "Please read this [fifty-pages] report by Monday.",
+   "options": [
+    {
+     "text": "fifty-page",
+     "meaning": {
+      "en": "fifty-page = having fifty pages, before a noun",
+      "ja": "fifty-page ＝ 50ページの（名詞の前）",
+      "ja_en": "fifty-page = fifty-page (before a noun)",
+      "ms": "fifty-page = lima puluh halaman, sebelum kata nama"
+     },
+     "why": {
+      "en": "Before a noun, the counted word stays singular.",
+      "ja": "名詞の前では、数える言葉は単数のままです。",
+      "ja_en": "Before a noun, the counted word stays singular.",
+      "ms": "Sebelum kata nama, perkataan yang dikira kekal tunggal."
+     }
+    },
+    {
+     "text": "fifty-page's",
+     "meaning": {
+      "en": "fifty-page's = an apostrophe that isn't needed",
+      "ja": "fifty-page's ＝ いらないアポストロフィ",
+      "ja_en": "fifty-page's = unneeded apostrophe",
+      "ms": "fifty-page's = apostrofi yang tidak perlu"
+     },
+     "why": {
+      "en": "There is no apostrophe here: it isn't about owning something.",
+      "ja": "所有の意味ではないので、アポストロフィはつきません。",
+      "ja_en": "It's not possession, so no apostrophe.",
+      "ms": "Tiada apostrofi di sini kerana ia bukan pemilikan."
+     }
+    },
+    {
+     "text": "fifty-paged",
+     "meaning": {
+      "en": "fifty-paged = a form not used here",
+      "ja": "fifty-paged ＝ 使わない形",
+      "ja_en": "fifty-paged = a form not used",
+      "ms": "fifty-paged = bentuk yang tidak digunakan"
+     },
+     "why": {
+      "en": "This word doesn't exist in English.",
+      "ja": "英語にこの言葉はありません。",
+      "ja_en": "English doesn't have this word.",
+      "ms": "Perkataan ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "corrected": "Please read this fifty-page report by Monday.",
+   "rule": {
+    "en": "With a number + noun before the thing, there is no -s: a ten-page report, a five-star hotel.",
+    "ja": "数＋名詞を物の前に置くときは -s をつけません：a ten-page report, a five-star hotel。",
+    "ja_en": "When number + noun precedes the thing, no -s: a ten-page report, a five-star hotel.",
+    "ms": "Apabila nombor + kata nama berada sebelum benda, tiada -s: a ten-page report, a five-star hotel."
+   }
+  },
+  {
+   "id": "describing-27",
+   "type": "fix",
+   "band": 2,
+   "topic": "order",
+   "context": "Describing a car",
+   "sentence": "He drives a [red small] car.",
+   "options": [
+    {
+     "text": "small red",
+     "meaning": {
+      "en": "small red = size, then colour",
+      "ja": "small red ＝ 大きさ・色の順",
+      "ja_en": "small red = size then colour",
+      "ms": "small red = saiz, kemudian warna"
+     },
+     "why": {
+      "en": "The describing words are in the usual order.",
+      "ja": "形容詞がふつうの順番に並んでいます。",
+      "ja_en": "The adjectives are in the usual order.",
+      "ms": "Kata adjektif berada dalam susunan biasa."
+     }
+    },
+    {
+     "text": "red and small",
+     "meaning": {
+      "en": "red and small = colour first, joined with and",
+      "ja": "red and small ＝ 色が先で、and でつないだ形",
+      "ja_en": "red and small = colour first, joined by and",
+      "ms": "red and small = warna dahulu, disambung dengan and"
+     },
+     "why": {
+      "en": "English listeners expect opinion and size before colour, and material last.",
+      "ja": "英語では意見と大きさが色より先、材料は最後です。",
+      "ja_en": "In English, opinion and size come before colour, and material last.",
+      "ms": "Pendapat dan saiz sebelum warna, dan bahan paling akhir."
+     }
+    },
+    {
+     "text": "small reds",
+     "meaning": {
+      "en": "small reds = a describing word with -s",
+      "ja": "small reds ＝ 形容詞に -s をつけた形",
+      "ja_en": "small reds = an adjective with -s",
+      "ms": "small reds = kata adjektif dengan -s"
+     },
+     "why": {
+      "en": "English describing words never take -s: red cars, small shoes.",
+      "ja": "英語の形容詞に -s はつきません：red cars, small shoes。",
+      "ja_en": "English adjectives never take -s: red cars, small shoes.",
+      "ms": "Kata adjektif bahasa Inggeris tidak mengambil -s: red cars, small shoes."
+     }
+    }
+   ],
+   "corrected": "He drives a small red car.",
+   "rule": {
+    "en": "Opinion, size, age, shape, colour, where from, material, then the thing: a nice small black leather bag.",
+    "ja": "意見・大きさ・新旧・形・色・産地・材料・物の順：a nice small black leather bag。",
+    "ja_en": "In the order opinion, size, age, shape, colour, origin, material, thing: a nice small black leather bag.",
+    "ms": "Pendapat, saiz, umur, bentuk, warna, asal, bahan, kemudian benda: a nice small black leather bag."
+   }
+  },
+  {
+   "id": "describing-28",
+   "type": "build",
+   "band": 2,
+   "topic": "order",
+   "context": "Describing someone in the lobby",
+   "target": "She has long black hair and a blue bag.",
+   "distractors": [
+    "hairs",
+    "longs"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Opinion, size, age, shape, colour, where from, material, then the thing: a nice small black leather bag.",
+    "ja": "意見・大きさ・新旧・形・色・産地・材料・物の順：a nice small black leather bag。",
+    "ja_en": "In the order opinion, size, age, shape, colour, origin, material, thing: a nice small black leather bag.",
+    "ms": "Pendapat, saiz, umur, bentuk, warna, asal, bahan, kemudian benda: a nice small black leather bag."
+   }
+  },
+  {
+   "id": "describing-29",
+   "type": "build",
+   "band": 3,
+   "topic": "order",
+   "context": "Buying a present",
+   "target": "I bought a beautiful round glass bowl.",
+   "distractors": [
+    "roundly",
+    "glassy"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Opinion, size, age, shape, colour, where from, material, then the thing: a nice small black leather bag.",
+    "ja": "意見・大きさ・新旧・形・色・産地・材料・物の順：a nice small black leather bag。",
+    "ja_en": "In the order opinion, size, age, shape, colour, origin, material, thing: a nice small black leather bag.",
+    "ms": "Pendapat, saiz, umur, bentuk, warna, asal, bahan, kemudian benda: a nice small black leather bag."
+   }
+  },
+  {
+   "id": "describing-30",
+   "type": "build",
+   "band": 4,
+   "topic": "order",
+   "context": "Describing a building",
+   "target": "They live in a twenty-storey block near the river.",
+   "distractors": [
+    "twenty-storeys",
+    "twentieth"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "With a number + noun before the thing, there is no -s: a ten-page report, a five-star hotel.",
+    "ja": "数＋名詞を物の前に置くときは -s をつけません：a ten-page report, a five-star hotel。",
+    "ja_en": "When number + noun precedes the thing, no -s: a ten-page report, a five-star hotel.",
+    "ms": "Apabila nombor + kata nama berada sebelum benda, tiada -s: a ten-page report, a five-star hotel."
+   }
+  },
+  {
+   "id": "describing-31",
+   "type": "choose",
+   "band": 2,
+   "topic": "degree",
+   "context": "Complaining about a drink",
+   "prompt": "This tea is ___ hot to drink.",
+   "options": [
+    {
+     "text": "too",
+     "meaning": {
+      "en": "too = more than is good",
+      "ja": "too ＝ 〜すぎる",
+      "ja_en": "too = excessively",
+      "ms": "too = terlalu"
+     },
+     "why": {
+      "en": "too gives the right degree, in the right place.",
+      "ja": "程度も置く場所も too が合っています。",
+      "ja_en": "too fits both degree and position.",
+      "ms": "too memberi darjah yang betul, di tempat yang betul."
+     }
+    },
+    {
+     "text": "very",
+     "meaning": {
+      "en": "very = a lot",
+      "ja": "very ＝ とても",
+      "ja_en": "very = very",
+      "ms": "very = sangat"
+     },
+     "why": {
+      "en": "very doesn't show that it is a problem, but the sentence says it is.",
+      "ja": "very だけでは困っていることが伝わりません。",
+      "ja_en": "very alone doesn't convey that it's a problem.",
+      "ms": "very tidak menunjukkan masalah, sedangkan ayat ini menyatakan ada masalah."
+     }
+    },
+    {
+     "text": "enough",
+     "meaning": {
+      "en": "enough = as much as is needed",
+      "ja": "enough ＝ 十分に",
+      "ja_en": "enough = sufficiently",
+      "ms": "enough = cukup"
+     },
+     "why": {
+      "en": "enough comes after an adjective (big enough) and before a noun (enough chairs).",
+      "ja": "enough は形容詞の後（big enough）、名詞の前（enough chairs）です。",
+      "ja_en": "enough goes after an adjective (big enough), before a noun (enough chairs).",
+      "ms": "enough selepas kata adjektif (big enough) dan sebelum kata nama (enough chairs)."
+     }
+    }
+   ],
+   "rule": {
+    "en": "too = more than is good (too hot to drink). very = a lot, with no problem. enough goes after the adjective: big enough.",
+    "ja": "too ＝ 〜すぎる（too hot to drink）。very ＝ とても（問題なし）。enough は形容詞の後：big enough。",
+    "ja_en": "too = excessively (too hot to drink). very = very (no problem). enough goes after the adjective: big enough.",
+    "ms": "too = terlalu (too hot to drink). very = sangat, tanpa masalah. enough selepas kata adjektif: big enough."
+   }
+  },
+  {
+   "id": "describing-32",
+   "type": "choose",
+   "band": 2,
+   "topic": "degree",
+   "context": "Praising a new colleague",
+   "prompt": "He is ___ friendly. Everyone likes him.",
+   "options": [
+    {
+     "text": "very",
+     "meaning": {
+      "en": "very = a lot",
+      "ja": "very ＝ とても",
+      "ja_en": "very = very",
+      "ms": "very = sangat"
+     },
+     "why": {
+      "en": "very gives the right degree, in the right place.",
+      "ja": "程度も置く場所も very が合っています。",
+      "ja_en": "very fits both degree and position.",
+      "ms": "very memberi darjah yang betul, di tempat yang betul."
+     }
+    },
+    {
+     "text": "too",
+     "meaning": {
+      "en": "too = more than is good",
+      "ja": "too ＝ 〜すぎる",
+      "ja_en": "too = excessively",
+      "ms": "too = terlalu"
+     },
+     "why": {
+      "en": "too says it is a problem. Here it is a good thing.",
+      "ja": "too は「〜すぎて困る」です。ここは良い意味です。",
+      "ja_en": "too is \"too ~, a problem\". Here it's positive.",
+      "ms": "too bermaksud ada masalah. Di sini maksudnya baik."
+     }
+    },
+    {
+     "text": "enough",
+     "meaning": {
+      "en": "enough = as much as is needed",
+      "ja": "enough ＝ 十分に",
+      "ja_en": "enough = sufficiently",
+      "ms": "enough = cukup"
+     },
+     "why": {
+      "en": "enough comes after an adjective (big enough) and before a noun (enough chairs).",
+      "ja": "enough は形容詞の後（big enough）、名詞の前（enough chairs）です。",
+      "ja_en": "enough goes after an adjective (big enough), before a noun (enough chairs).",
+      "ms": "enough selepas kata adjektif (big enough) dan sebelum kata nama (enough chairs)."
+     }
+    }
+   ],
+   "rule": {
+    "en": "too = more than is good (too hot to drink). very = a lot, with no problem. enough goes after the adjective: big enough.",
+    "ja": "too ＝ 〜すぎる（too hot to drink）。very ＝ とても（問題なし）。enough は形容詞の後：big enough。",
+    "ja_en": "too = excessively (too hot to drink). very = very (no problem). enough goes after the adjective: big enough.",
+    "ms": "too = terlalu (too hot to drink). very = sangat, tanpa masalah. enough selepas kata adjektif: big enough."
+   }
+  },
+  {
+   "id": "describing-33",
+   "type": "choose",
+   "band": 2,
+   "topic": "degree",
+   "context": "Checking a meeting room",
+   "prompt": "Do we have ___ for everyone?",
+   "options": [
+    {
+     "text": "enough chairs",
+     "meaning": {
+      "en": "enough chairs = as many chairs as needed",
+      "ja": "enough chairs ＝ 十分な数のいす",
+      "ja_en": "enough chairs = a sufficient number of chairs",
+      "ms": "enough chairs = kerusi yang cukup"
+     },
+     "why": {
+      "en": "enough chairs gives the right degree, in the right place.",
+      "ja": "程度も置く場所も enough chairs が合っています。",
+      "ja_en": "enough chairs fits both degree and position.",
+      "ms": "enough chairs memberi darjah yang betul, di tempat yang betul."
+     }
+    },
+    {
+     "text": "chairs enough",
+     "meaning": {
+      "en": "chairs enough = an old-fashioned order",
+      "ja": "chairs enough ＝ 古い言い方の語順",
+      "ja_en": "chairs enough = old-fashioned order",
+      "ms": "chairs enough = susunan lama"
+     },
+     "why": {
+      "en": "enough comes after an adjective (big enough) and before a noun (enough chairs).",
+      "ja": "enough は形容詞の後（big enough）、名詞の前（enough chairs）です。",
+      "ja_en": "enough goes after an adjective (big enough), before a noun (enough chairs).",
+      "ms": "enough selepas kata adjektif (big enough) dan sebelum kata nama (enough chairs)."
+     }
+    },
+    {
+     "text": "too chairs",
+     "meaning": {
+      "en": "too chairs = too + a noun, not English",
+      "ja": "too chairs ＝ too＋名詞（まちがい）",
+      "ja_en": "too chairs = too + noun (wrong)",
+      "ms": "too chairs = too + kata nama, salah"
+     },
+     "why": {
+      "en": "enough comes after an adjective (big enough) and before a noun (enough chairs).",
+      "ja": "enough は形容詞の後（big enough）、名詞の前（enough chairs）です。",
+      "ja_en": "enough goes after an adjective (big enough), before a noun (enough chairs).",
+      "ms": "enough selepas kata adjektif (big enough) dan sebelum kata nama (enough chairs)."
+     }
+    }
+   ],
+   "rule": {
+    "en": "too = more than is good (too hot to drink). very = a lot, with no problem. enough goes after the adjective: big enough.",
+    "ja": "too ＝ 〜すぎる（too hot to drink）。very ＝ とても（問題なし）。enough は形容詞の後：big enough。",
+    "ja_en": "too = excessively (too hot to drink). very = very (no problem). enough goes after the adjective: big enough.",
+    "ms": "too = terlalu (too hot to drink). very = sangat, tanpa masalah. enough selepas kata adjektif: big enough."
+   }
+  },
+  {
+   "id": "describing-34",
+   "type": "choose",
+   "band": 3,
+   "topic": "degree",
+   "context": "Talking about a licence",
+   "prompt": "My son is not ___ to drive yet.",
+   "options": [
+    {
+     "text": "old enough",
+     "meaning": {
+      "en": "old enough = having the age that is needed",
+      "ja": "old enough ＝ 十分な年齢の",
+      "ja_en": "old enough = of sufficient age",
+      "ms": "old enough = cukup umur"
+     },
+     "why": {
+      "en": "old enough gives the right degree, in the right place.",
+      "ja": "程度も置く場所も old enough が合っています。",
+      "ja_en": "old enough fits both degree and position.",
+      "ms": "old enough memberi darjah yang betul, di tempat yang betul."
+     }
+    },
+    {
+     "text": "enough old",
+     "meaning": {
+      "en": "enough old = a wrong order",
+      "ja": "enough old ＝ まちがった語順",
+      "ja_en": "enough old = wrong order",
+      "ms": "enough old = susunan salah"
+     },
+     "why": {
+      "en": "enough comes after an adjective (big enough) and before a noun (enough chairs).",
+      "ja": "enough は形容詞の後（big enough）、名詞の前（enough chairs）です。",
+      "ja_en": "enough goes after an adjective (big enough), before a noun (enough chairs).",
+      "ms": "enough selepas kata adjektif (big enough) dan sebelum kata nama (enough chairs)."
+     }
+    },
+    {
+     "text": "too old",
+     "meaning": {
+      "en": "too old = older than is good",
+      "ja": "too old ＝ 年をとりすぎた",
+      "ja_en": "too old = too old",
+      "ms": "too old = terlalu tua"
+     },
+     "why": {
+      "en": "With not, this says the opposite: he could drive already.",
+      "ja": "not と組むと反対の意味になり、もう運転できることになります。",
+      "ja_en": "With not it means the opposite: he can already drive.",
+      "ms": "Dengan not, maksudnya terbalik: dia sudah boleh memandu."
+     }
+    }
+   ],
+   "rule": {
+    "en": "too = more than is good (too hot to drink). very = a lot, with no problem. enough goes after the adjective: big enough.",
+    "ja": "too ＝ 〜すぎる（too hot to drink）。very ＝ とても（問題なし）。enough は形容詞の後：big enough。",
+    "ja_en": "too = excessively (too hot to drink). very = very (no problem). enough goes after the adjective: big enough.",
+    "ms": "too = terlalu (too hot to drink). very = sangat, tanpa masalah. enough selepas kata adjektif: big enough."
+   }
+  },
+  {
+   "id": "describing-35",
+   "type": "choose",
+   "band": 3,
+   "topic": "degree",
+   "context": "Talking about work",
+   "prompt": "It was ___ busy day that I forgot to eat.",
+   "options": [
+    {
+     "text": "such a",
+     "meaning": {
+      "en": "such a = such + one thing",
+      "ja": "such a ＝ とても〜な（一つの物）",
+      "ja_en": "such a = such a (one thing)",
+      "ms": "such a = begitu (+ satu benda)"
+     },
+     "why": {
+      "en": "such a fits the words that follow it.",
+      "ja": "後に続く言葉に such a が合っています。",
+      "ja_en": "such a matches the words that follow.",
+      "ms": "such a sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "so a",
+     "meaning": {
+      "en": "so a = a wrong form",
+      "ja": "so a ＝ まちがった形",
+      "ja_en": "so a = wrong form",
+      "ms": "so a = bentuk salah"
+     },
+     "why": {
+      "en": "so can't go before a (+ adjective) + noun. Use such a.",
+      "ja": "so は「a＋形容詞＋名詞」の前には置けません。such a です。",
+      "ja_en": "so can't be put before \"a + adjective + noun\". such a.",
+      "ms": "so tidak boleh sebelum a + kata adjektif + kata nama. Guna such a."
+     }
+    },
+    {
+     "text": "very",
+     "meaning": {
+      "en": "very = a lot",
+      "ja": "very ＝ とても",
+      "ja_en": "very = very",
+      "ms": "very = sangat"
+     },
+     "why": {
+      "en": "very can't start a \"so … that\" result.",
+      "ja": "very では「とても…なので〜」の形になりません。",
+      "ja_en": "very doesn't make the \"so ... that\" form.",
+      "ms": "very tidak boleh membentuk \"so … that\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "so + adjective (so busy). such a + adjective + noun (such a busy day). so … that = with this result.",
+    "ja": "so＋形容詞（so busy）。such a＋形容詞＋名詞（such a busy day）。so … that ＝ とても…なので〜。",
+    "ja_en": "so + adjective (so busy). such a + adjective + noun (such a busy day). so ... that = so ... that ~.",
+    "ms": "so + kata adjektif (so busy). such a + kata adjektif + kata nama (such a busy day). so … that = sehingga."
+   }
+  },
+  {
+   "id": "describing-36",
+   "type": "fix",
+   "band": 3,
+   "topic": "degree",
+   "context": "Talking about a queue",
+   "sentence": "The queue was [such] long that we went home.",
+   "options": [
+    {
+     "text": "so",
+     "meaning": {
+      "en": "so = to this great degree (+ adjective)",
+      "ja": "so ＝ とても、それほど（＋形容詞）",
+      "ja_en": "so = so (+ adjective)",
+      "ms": "so = begitu (+ kata adjektif)"
+     },
+     "why": {
+      "en": "so fits the words that follow it.",
+      "ja": "後に続く言葉に so が合っています。",
+      "ja_en": "so matches the words that follow.",
+      "ms": "so sesuai dengan perkataan selepasnya."
+     }
+    },
+    {
+     "text": "very",
+     "meaning": {
+      "en": "very = a lot",
+      "ja": "very ＝ とても",
+      "ja_en": "very = very",
+      "ms": "very = sangat"
+     },
+     "why": {
+      "en": "very can't start a \"so … that\" result.",
+      "ja": "very では「とても…なので〜」の形になりません。",
+      "ja_en": "very doesn't make the \"so ... that\" form.",
+      "ms": "very tidak boleh membentuk \"so … that\"."
+     }
+    },
+    {
+     "text": "such a",
+     "meaning": {
+      "en": "such a = such + one thing",
+      "ja": "such a ＝ とても〜な（一つの物）",
+      "ja_en": "such a = such a (one thing)",
+      "ms": "such a = begitu (+ satu benda)"
+     },
+     "why": {
+      "en": "such needs a noun after it: such a busy day.",
+      "ja": "such の後には名詞が必要です：such a busy day。",
+      "ja_en": "such needs a noun after it: such a busy day.",
+      "ms": "such memerlukan kata nama selepasnya: such a busy day."
+     }
+    }
+   ],
+   "corrected": "The queue was so long that we went home.",
+   "rule": {
+    "en": "so + adjective (so busy). such a + adjective + noun (such a busy day). so … that = with this result.",
+    "ja": "so＋形容詞（so busy）。such a＋形容詞＋名詞（such a busy day）。so … that ＝ とても…なので〜。",
+    "ja_en": "so + adjective (so busy). such a + adjective + noun (such a busy day). so ... that = so ... that ~.",
+    "ms": "so + kata adjektif (so busy). such a + kata adjektif + kata nama (such a busy day). so … that = sehingga."
+   }
+  },
+  {
+   "id": "describing-37",
+   "type": "choose",
+   "band": 4,
+   "topic": "degree",
+   "context": "Giving careful feedback",
+   "prompt": "The report is good, but the summary is ___ long.",
+   "options": [
+    {
+     "text": "a bit",
+     "meaning": {
+      "en": "a bit = a little, softly said",
+      "ja": "a bit ＝ ちょっと",
+      "ja_en": "a bit = a little",
+      "ms": "a bit = sedikit"
+     },
+     "why": {
+      "en": "a bit gives the right degree, in the right place.",
+      "ja": "程度も置く場所も a bit が合っています。",
+      "ja_en": "a bit fits both degree and position.",
+      "ms": "a bit memberi darjah yang betul, di tempat yang betul."
+     }
+    },
+    {
+     "text": "a bit of",
+     "meaning": {
+      "en": "a bit of = a small amount of (+ noun)",
+      "ja": "a bit of ＝ 少しの（＋名詞）",
+      "ja_en": "a bit of = a little (+ noun)",
+      "ms": "a bit of = sedikit (+ kata nama)"
+     },
+     "why": {
+      "en": "Before an adjective, say a bit: a bit long. a bit of goes before a noun.",
+      "ja": "形容詞の前は a bit です：a bit long。a bit of は名詞の前です。",
+      "ja_en": "Before an adjective, a bit: a bit long. a bit of is before nouns.",
+      "ms": "Sebelum kata adjektif, sebut a bit: a bit long. a bit of sebelum kata nama."
+     }
+    },
+    {
+     "text": "bit",
+     "meaning": {
+      "en": "bit = a small piece",
+      "ja": "bit ＝ 小さい一つ",
+      "ja_en": "bit = a small piece",
+      "ms": "bit = cebisan"
+     },
+     "why": {
+      "en": "Before an adjective, say a bit: a bit long. a bit of goes before a noun.",
+      "ja": "形容詞の前は a bit です：a bit long。a bit of は名詞の前です。",
+      "ja_en": "Before an adjective, a bit: a bit long. a bit of is before nouns.",
+      "ms": "Sebelum kata adjektif, sebut a bit: a bit long. a bit of sebelum kata nama."
+     }
+    }
+   ],
+   "rule": {
+    "en": "too = more than is good (too hot to drink). very = a lot, with no problem. enough goes after the adjective: big enough.",
+    "ja": "too ＝ 〜すぎる（too hot to drink）。very ＝ とても（問題なし）。enough は形容詞の後：big enough。",
+    "ja_en": "too = excessively (too hot to drink). very = very (no problem). enough goes after the adjective: big enough.",
+    "ms": "too = terlalu (too hot to drink). very = sangat, tanpa masalah. enough selepas kata adjektif: big enough."
+   }
+  },
+  {
+   "id": "describing-38",
+   "type": "fix",
+   "band": 4,
+   "topic": "degree",
+   "context": "A hotel review",
+   "sentence": "The room was [quiet] small, but the bed was comfortable.",
+   "options": [
+    {
+     "text": "quite",
+     "meaning": {
+      "en": "quite = fairly, or more than expected",
+      "ja": "quite ＝ かなり、まあまあ",
+      "ja_en": "quite = fairly",
+      "ms": "quite = agak"
+     },
+     "why": {
+      "en": "quite gives the right degree, in the right place.",
+      "ja": "程度も置く場所も quite が合っています。",
+      "ja_en": "quite fits both degree and position.",
+      "ms": "quite memberi darjah yang betul, di tempat yang betul."
+     }
+    },
+    {
+     "text": "quit",
+     "meaning": {
+      "en": "quit = to stop doing something",
+      "ja": "quit ＝ やめる",
+      "ja_en": "quit = to quit",
+      "ms": "quit = berhenti"
+     },
+     "why": {
+      "en": "The spelling is close, but quit is another word.",
+      "ja": "つづりは似ていますが、quit は別の言葉です。",
+      "ja_en": "The spelling is similar, but quit is another word.",
+      "ms": "Ejaannya hampir sama, tetapi quit perkataan lain."
+     }
+    },
+    {
+     "text": "enough",
+     "meaning": {
+      "en": "enough = as much as is needed",
+      "ja": "enough ＝ 十分に",
+      "ja_en": "enough = sufficiently",
+      "ms": "enough = cukup"
+     },
+     "why": {
+      "en": "enough comes after an adjective (big enough) and before a noun (enough chairs).",
+      "ja": "enough は形容詞の後（big enough）、名詞の前（enough chairs）です。",
+      "ja_en": "enough goes after an adjective (big enough), before a noun (enough chairs).",
+      "ms": "enough selepas kata adjektif (big enough) dan sebelum kata nama (enough chairs)."
+     }
+    }
+   ],
+   "corrected": "The room was quite small, but the bed was comfortable.",
+   "rule": {
+    "en": "too = more than is good (too hot to drink). very = a lot, with no problem. enough goes after the adjective: big enough.",
+    "ja": "too ＝ 〜すぎる（too hot to drink）。very ＝ とても（問題なし）。enough は形容詞の後：big enough。",
+    "ja_en": "too = excessively (too hot to drink). very = very (no problem). enough goes after the adjective: big enough.",
+    "ms": "too = terlalu (too hot to drink). very = sangat, tanpa masalah. enough selepas kata adjektif: big enough."
+   }
+  },
+  {
+   "id": "describing-39",
+   "type": "build",
+   "band": 4,
+   "topic": "degree",
+   "context": "Explaining a decision",
+   "target": "The offer was so good that we accepted it at once.",
+   "distractors": [
+    "such",
+    "very"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "so + adjective (so busy). such a + adjective + noun (such a busy day). so … that = with this result.",
+    "ja": "so＋形容詞（so busy）。such a＋形容詞＋名詞（such a busy day）。so … that ＝ とても…なので〜。",
+    "ja_en": "so + adjective (so busy). such a + adjective + noun (such a busy day). so ... that = so ... that ~.",
+    "ms": "so + kata adjektif (so busy). such a + kata adjektif + kata nama (such a busy day). so … that = sehingga."
+   }
+  },
+  {
+   "id": "describing-40",
+   "type": "choose",
+   "band": 2,
+   "topic": "senses",
+   "context": "Looking at a colleague's lunch",
+   "prompt": "That ___ delicious!",
+   "options": [
+    {
+     "text": "looks",
+     "meaning": {
+      "en": "looks = seems when you see it",
+      "ja": "looks ＝ （見て）〜そうだ",
+      "ja_en": "looks = appears (by sight)",
+      "ms": "looks = kelihatan"
+     },
+     "why": {
+      "en": "looks fits: an adjective comes straight after, a noun needs like.",
+      "ja": "すぐ後は形容詞、名詞なら like が必要、という形に合っています。",
+      "ja_en": "It fits the pattern: adjective right after; a noun needs like.",
+      "ms": "looks sesuai: kata adjektif terus selepasnya, kata nama perlu like."
+     }
+    },
+    {
+     "text": "looks like",
+     "meaning": {
+      "en": "looks like = is similar to, or shows signs of",
+      "ja": "looks like ＝ 〜のように見える",
+      "ja_en": "looks like = appears like ~",
+      "ms": "looks like = kelihatan seperti"
+     },
+     "why": {
+      "en": "like is only for nouns: looks like rain, but looks good.",
+      "ja": "like は名詞の前だけです：looks like rain、でも looks good。",
+      "ja_en": "like is only before nouns: looks like rain, but looks good.",
+      "ms": "like hanya untuk kata nama: looks like rain, tetapi looks good."
+     }
+    },
+    {
+     "text": "is looking",
+     "meaning": {
+      "en": "is looking = is using his or her eyes now",
+      "ja": "is looking ＝ 今見ている",
+      "ja_en": "is looking = is looking now",
+      "ms": "is looking = sedang melihat"
+     },
+     "why": {
+      "en": "is looking says the food is using its eyes. For how it seems, use looks.",
+      "ja": "is looking だと食べ物が何かを見ていることになります。様子は looks です。",
+      "ja_en": "is looking means the food is looking at something. For appearance, looks.",
+      "ms": "is looking bermaksud makanan itu sedang melihat. Untuk rupa, guna looks."
+     }
+    }
+   ],
+   "rule": {
+    "en": "look, sound, taste, smell, feel and seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ja": "look, sound, taste, smell, feel, seem＋形容詞（looks good）、または＋like＋名詞（looks like rain）。",
+    "ja_en": "look, sound, taste, smell, feel, seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ms": "look, sound, taste, smell, feel dan seem + kata adjektif (looks good), atau + like + kata nama (looks like rain)."
+   }
+  },
+  {
+   "id": "describing-41",
+   "type": "choose",
+   "band": 2,
+   "topic": "senses",
+   "context": "Looking at the sky",
+   "prompt": "It ___ rain. Take an umbrella.",
+   "options": [
+    {
+     "text": "looks like",
+     "meaning": {
+      "en": "looks like = is similar to, or shows signs of",
+      "ja": "looks like ＝ 〜のように見える",
+      "ja_en": "looks like = appears like ~",
+      "ms": "looks like = kelihatan seperti"
+     },
+     "why": {
+      "en": "looks like fits: an adjective comes straight after, a noun needs like.",
+      "ja": "すぐ後は形容詞、名詞なら like が必要、という形に合っています。",
+      "ja_en": "It fits the pattern: adjective right after; a noun needs like.",
+      "ms": "looks like sesuai: kata adjektif terus selepasnya, kata nama perlu like."
+     }
+    },
+    {
+     "text": "looks",
+     "meaning": {
+      "en": "looks = seems when you see it",
+      "ja": "looks ＝ （見て）〜そうだ",
+      "ja_en": "looks = appears (by sight)",
+      "ms": "looks = kelihatan"
+     },
+     "why": {
+      "en": "A noun follows, so this needs like.",
+      "ja": "後が名詞なので like が必要です。",
+      "ja_en": "A noun follows, so like is needed.",
+      "ms": "Kata nama menyusul, jadi perlu like."
+     }
+    },
+    {
+     "text": "is looking",
+     "meaning": {
+      "en": "is looking = is using his or her eyes now",
+      "ja": "is looking ＝ 今見ている",
+      "ja_en": "is looking = is looking now",
+      "ms": "is looking = sedang melihat"
+     },
+     "why": {
+      "en": "A noun follows, so this needs like.",
+      "ja": "後が名詞なので like が必要です。",
+      "ja_en": "A noun follows, so like is needed.",
+      "ms": "Kata nama menyusul, jadi perlu like."
+     }
+    }
+   ],
+   "rule": {
+    "en": "look, sound, taste, smell, feel and seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ja": "look, sound, taste, smell, feel, seem＋形容詞（looks good）、または＋like＋名詞（looks like rain）。",
+    "ja_en": "look, sound, taste, smell, feel, seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ms": "look, sound, taste, smell, feel dan seem + kata adjektif (looks good), atau + like + kata nama (looks like rain)."
+   }
+  },
+  {
+   "id": "describing-42",
+   "type": "choose",
+   "band": 3,
+   "topic": "senses",
+   "context": "Hearing about a plan",
+   "prompt": "A picnic on Sunday? That ___ a great idea.",
+   "options": [
+    {
+     "text": "sounds like",
+     "meaning": {
+      "en": "sounds like = seems to be, from what you hear",
+      "ja": "sounds like ＝ （聞いて）〜のようだ",
+      "ja_en": "sounds like = seems like (by hearing)",
+      "ms": "sounds like = kedengaran seperti"
+     },
+     "why": {
+      "en": "sounds like fits: an adjective comes straight after, a noun needs like.",
+      "ja": "すぐ後は形容詞、名詞なら like が必要、という形に合っています。",
+      "ja_en": "It fits the pattern: adjective right after; a noun needs like.",
+      "ms": "sounds like sesuai: kata adjektif terus selepasnya, kata nama perlu like."
+     }
+    },
+    {
+     "text": "sounds",
+     "meaning": {
+      "en": "sounds = seems when you hear it",
+      "ja": "sounds ＝ （聞いて）〜そうだ",
+      "ja_en": "sounds = appears (by hearing)",
+      "ms": "sounds = kedengaran"
+     },
+     "why": {
+      "en": "A noun follows, so this needs like.",
+      "ja": "後が名詞なので like が必要です。",
+      "ja_en": "A noun follows, so like is needed.",
+      "ms": "Kata nama menyusul, jadi perlu like."
+     }
+    },
+    {
+     "text": "sounds as",
+     "meaning": {
+      "en": "sounds as = not used before a noun like this",
+      "ja": "sounds as ＝ この形では使わない",
+      "ja_en": "sounds as = not used in this form",
+      "ms": "sounds as = tidak digunakan begini"
+     },
+     "why": {
+      "en": "A noun follows, so this needs like.",
+      "ja": "後が名詞なので like が必要です。",
+      "ja_en": "A noun follows, so like is needed.",
+      "ms": "Kata nama menyusul, jadi perlu like."
+     }
+    }
+   ],
+   "rule": {
+    "en": "look, sound, taste, smell, feel and seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ja": "look, sound, taste, smell, feel, seem＋形容詞（looks good）、または＋like＋名詞（looks like rain）。",
+    "ja_en": "look, sound, taste, smell, feel, seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ms": "look, sound, taste, smell, feel dan seem + kata adjektif (looks good), atau + like + kata nama (looks like rain)."
+   }
+  },
+  {
+   "id": "describing-43",
+   "type": "fix",
+   "band": 2,
+   "topic": "senses",
+   "context": "In a kitchen",
+   "sentence": "This soup smells [well].",
+   "options": [
+    {
+     "text": "good",
+     "meaning": {
+      "en": "good = of high quality",
+      "ja": "good ＝ 良い、上手な",
+      "ja_en": "good = good",
+      "ms": "good = baik"
+     },
+     "why": {
+      "en": "good fits: an adjective comes straight after, a noun needs like.",
+      "ja": "すぐ後は形容詞、名詞なら like が必要、という形に合っています。",
+      "ja_en": "It fits the pattern: adjective right after; a noun needs like.",
+      "ms": "good sesuai: kata adjektif terus selepasnya, kata nama perlu like."
+     }
+    },
+    {
+     "text": "like good",
+     "meaning": {
+      "en": "like good = is similar to, or shows signs of",
+      "ja": "like good ＝ 〜のように見える",
+      "ja_en": "like good = appears like ~",
+      "ms": "like good = kelihatan seperti"
+     },
+     "why": {
+      "en": "like is only for nouns: looks like rain, but looks good.",
+      "ja": "like は名詞の前だけです：looks like rain、でも looks good。",
+      "ja_en": "like is only before nouns: looks like rain, but looks good.",
+      "ms": "like hanya untuk kata nama: looks like rain, tetapi looks good."
+     }
+    },
+    {
+     "text": "goodly",
+     "meaning": {
+      "en": "goodly = not used for this",
+      "ja": "goodly ＝ この意味では使わない",
+      "ja_en": "goodly = not used in this meaning",
+      "ms": "goodly = tidak digunakan untuk makna ini"
+     },
+     "why": {
+      "en": "This word doesn't exist in English.",
+      "ja": "英語にこの言葉はありません。",
+      "ja_en": "English doesn't have this word.",
+      "ms": "Perkataan ini tidak wujud dalam bahasa Inggeris."
+     }
+    }
+   ],
+   "corrected": "This soup smells good.",
+   "rule": {
+    "en": "look, sound, taste, smell, feel and seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ja": "look, sound, taste, smell, feel, seem＋形容詞（looks good）、または＋like＋名詞（looks like rain）。",
+    "ja_en": "look, sound, taste, smell, feel, seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ms": "look, sound, taste, smell, feel dan seem + kata adjektif (looks good), atau + like + kata nama (looks like rain)."
+   }
+  },
+  {
+   "id": "describing-44",
+   "type": "choose",
+   "band": 3,
+   "topic": "senses",
+   "context": "Arriving at a shop",
+   "prompt": "It looks ___ they are closed today.",
+   "options": [
+    {
+     "text": "as if",
+     "meaning": {
+      "en": "as if = in a way that suggests (+ sentence)",
+      "ja": "as if ＝ まるで〜のように（＋文）",
+      "ja_en": "as if = as if (+ sentence)",
+      "ms": "as if = seolah-olah (+ ayat)"
+     },
+     "why": {
+      "en": "as if fits the words that follow it.",
+      "ja": "後に続く形に as if が合っています。",
+      "ja_en": "as if matches the form that follows.",
+      "ms": "as if sesuai dengan bentuk selepasnya."
+     }
+    },
+    {
+     "text": "like to",
+     "meaning": {
+      "en": "like to = enjoy doing",
+      "ja": "like to ＝ 〜するのが好き",
+      "ja_en": "like to = like doing",
+      "ms": "like to = suka membuat"
+     },
+     "why": {
+      "en": "A whole sentence follows, so use as if.",
+      "ja": "後に文が続くので as if です。",
+      "ja_en": "A sentence follows, so as if.",
+      "ms": "Ayat penuh menyusul, jadi guna as if."
+     }
+    },
+    {
+     "text": "if",
+     "meaning": {
+      "en": "if = on condition that",
+      "ja": "if ＝ もし〜なら",
+      "ja_en": "if = if",
+      "ms": "if = jika"
+     },
+     "why": {
+      "en": "A whole sentence follows, so use as if.",
+      "ja": "後に文が続くので as if です。",
+      "ja_en": "A sentence follows, so as if.",
+      "ms": "Ayat penuh menyusul, jadi guna as if."
+     }
+    }
+   ],
+   "rule": {
+    "en": "as if + a sentence: It looks as if they are closed. seem to + verb: They seem to be closed.",
+    "ja": "as if＋文：It looks as if they are closed。seem to＋動詞：They seem to be closed。",
+    "ja_en": "as if + sentence: It looks as if they are closed. seem to + verb: They seem to be closed.",
+    "ms": "as if + ayat: It looks as if they are closed. seem to + kata kerja: They seem to be closed."
+   }
+  },
+  {
+   "id": "describing-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "senses",
+   "context": "Commenting on a survey",
+   "prompt": "Customers ___ prefer the smaller size.",
+   "options": [
+    {
+     "text": "seem to",
+     "meaning": {
+      "en": "seem to = give this idea",
+      "ja": "seem to ＝ 〜のようだ",
+      "ja_en": "seem to = seem to",
+      "ms": "seem to = nampaknya"
+     },
+     "why": {
+      "en": "seem to fits the words that follow it.",
+      "ja": "後に続く形に seem to が合っています。",
+      "ja_en": "seem to matches the form that follows.",
+      "ms": "seem to sesuai dengan bentuk selepasnya."
+     }
+    },
+    {
+     "text": "seem",
+     "meaning": {
+      "en": "seem = give this idea (+ adjective)",
+      "ja": "seem ＝ 〜のようだ（＋形容詞）",
+      "ja_en": "seem = seem (+ adjective)",
+      "ms": "seem = nampaknya (+ kata adjektif)"
+     },
+     "why": {
+      "en": "seem needs to before a verb: seem to be.",
+      "ja": "seem は動詞の前に to が必要です：seem to be。",
+      "ja_en": "seem needs to before a verb: seem to be.",
+      "ms": "seem memerlukan to sebelum kata kerja: seem to be."
+     }
+    },
+    {
+     "text": "seeming",
+     "meaning": {
+      "en": "seeming = the -ing form",
+      "ja": "seeming ＝ -ing の形",
+      "ja_en": "seeming = the -ing form",
+      "ms": "seeming = bentuk -ing"
+     },
+     "why": {
+      "en": "seem needs to before a verb: seem to be.",
+      "ja": "seem は動詞の前に to が必要です：seem to be。",
+      "ja_en": "seem needs to before a verb: seem to be.",
+      "ms": "seem memerlukan to sebelum kata kerja: seem to be."
+     }
+    }
+   ],
+   "rule": {
+    "en": "as if + a sentence: It looks as if they are closed. seem to + verb: They seem to be closed.",
+    "ja": "as if＋文：It looks as if they are closed。seem to＋動詞：They seem to be closed。",
+    "ja_en": "as if + sentence: It looks as if they are closed. seem to + verb: They seem to be closed.",
+    "ms": "as if + ayat: It looks as if they are closed. seem to + kata kerja: They seem to be closed."
+   }
+  },
+  {
+   "id": "describing-46",
+   "type": "fix",
+   "band": 4,
+   "topic": "senses",
+   "context": "Talking about a colleague",
+   "sentence": "He talks [as] he were the owner of the company.",
+   "options": [
+    {
+     "text": "as if",
+     "meaning": {
+      "en": "as if = in a way that suggests (+ sentence)",
+      "ja": "as if ＝ まるで〜のように（＋文）",
+      "ja_en": "as if = as if (+ sentence)",
+      "ms": "as if = seolah-olah (+ ayat)"
+     },
+     "why": {
+      "en": "as if fits the words that follow it.",
+      "ja": "後に続く形に as if が合っています。",
+      "ja_en": "as if matches the form that follows.",
+      "ms": "as if sesuai dengan bentuk selepasnya."
+     }
+    },
+    {
+     "text": "like to",
+     "meaning": {
+      "en": "like to = enjoy doing",
+      "ja": "like to ＝ 〜するのが好き",
+      "ja_en": "like to = like doing",
+      "ms": "like to = suka membuat"
+     },
+     "why": {
+      "en": "A whole sentence follows, so use as if.",
+      "ja": "後に文が続くので as if です。",
+      "ja_en": "A sentence follows, so as if.",
+      "ms": "Ayat penuh menyusul, jadi guna as if."
+     }
+    },
+    {
+     "text": "such as",
+     "meaning": {
+      "en": "such as = for example",
+      "ja": "such as ＝ 例えば〜のような",
+      "ja_en": "such as = such as, for example",
+      "ms": "such as = contohnya"
+     },
+     "why": {
+      "en": "A whole sentence follows, so use as if.",
+      "ja": "後に文が続くので as if です。",
+      "ja_en": "A sentence follows, so as if.",
+      "ms": "Ayat penuh menyusul, jadi guna as if."
+     }
+    }
+   ],
+   "corrected": "He talks as if he were the owner of the company.",
+   "rule": {
+    "en": "as if + a sentence: It looks as if they are closed. seem to + verb: They seem to be closed.",
+    "ja": "as if＋文：It looks as if they are closed。seem to＋動詞：They seem to be closed。",
+    "ja_en": "as if + sentence: It looks as if they are closed. seem to + verb: They seem to be closed.",
+    "ms": "as if + ayat: It looks as if they are closed. seem to + kata kerja: They seem to be closed."
+   }
+  },
+  {
+   "id": "describing-47",
+   "type": "build",
+   "band": 2,
+   "topic": "senses",
+   "context": "Trying on shoes",
+   "target": "These shoes feel a little tight.",
+   "distractors": [
+    "like",
+    "tightly"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "look, sound, taste, smell, feel and seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ja": "look, sound, taste, smell, feel, seem＋形容詞（looks good）、または＋like＋名詞（looks like rain）。",
+    "ja_en": "look, sound, taste, smell, feel, seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ms": "look, sound, taste, smell, feel dan seem + kata adjektif (looks good), atau + like + kata nama (looks like rain)."
+   }
+  },
+  {
+   "id": "describing-48",
+   "type": "build",
+   "band": 4,
+   "topic": "senses",
+   "context": "Reporting on a machine",
+   "target": "The machine seems to be working normally again.",
+   "distractors": [
+    "seem",
+    "normal"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "as if + a sentence: It looks as if they are closed. seem to + verb: They seem to be closed.",
+    "ja": "as if＋文：It looks as if they are closed。seem to＋動詞：They seem to be closed。",
+    "ja_en": "as if + sentence: It looks as if they are closed. seem to + verb: They seem to be closed.",
+    "ms": "as if + ayat: It looks as if they are closed. seem to + kata kerja: They seem to be closed."
+   }
+  },
+  {
+   "id": "describing-49",
+   "type": "choose",
+   "band": 4,
+   "topic": "senses",
+   "context": "Reacting to a proposal in a meeting",
+   "prompt": "Your idea sounds ___, but who will pay for it?",
+   "options": [
+    {
+     "text": "interesting",
+     "meaning": {
+      "en": "interesting = making people want to know more",
+      "ja": "interesting ＝ おもしろい",
+      "ja_en": "interesting = interesting",
+      "ms": "interesting = menarik"
+     },
+     "why": {
+      "en": "interesting fits: an adjective comes straight after, a noun needs like.",
+      "ja": "すぐ後は形容詞、名詞なら like が必要、という形に合っています。",
+      "ja_en": "It fits the pattern: adjective right after; a noun needs like.",
+      "ms": "interesting sesuai: kata adjektif terus selepasnya, kata nama perlu like."
+     }
+    },
+    {
+     "text": "interested",
+     "meaning": {
+      "en": "interested = wanting to know more",
+      "ja": "interested ＝ 興味がある",
+      "ja_en": "interested = having interest",
+      "ms": "interested = berminat"
+     },
+     "why": {
+      "en": "interested says that this has the feeling, but a thing can't feel.",
+      "ja": "interested だと、その物が気持ちを持つことになります。",
+      "ja_en": "With interested it means the thing has the feeling.",
+      "ms": "interested bermaksud ia mempunyai perasaan, tetapi benda tidak berperasaan."
+     }
+    },
+    {
+     "text": "like interesting",
+     "meaning": {
+      "en": "like interesting = similar to (+ noun)",
+      "ja": "like interesting ＝ 〜のような（＋名詞）",
+      "ja_en": "like interesting = like (+ noun)",
+      "ms": "like interesting = seperti (+ kata nama)"
+     },
+     "why": {
+      "en": "like is only for nouns: looks like rain, but looks good.",
+      "ja": "like は名詞の前だけです：looks like rain、でも looks good。",
+      "ja_en": "like is only before nouns: looks like rain, but looks good.",
+      "ms": "like hanya untuk kata nama: looks like rain, tetapi looks good."
+     }
+    }
+   ],
+   "rule": {
+    "en": "look, sound, taste, smell, feel and seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ja": "look, sound, taste, smell, feel, seem＋形容詞（looks good）、または＋like＋名詞（looks like rain）。",
+    "ja_en": "look, sound, taste, smell, feel, seem + adjective (looks good), or + like + noun (looks like rain).",
+    "ms": "look, sound, taste, smell, feel dan seem + kata adjektif (looks good), atau + like + kata nama (looks like rain)."
+   }
+  }
+ ]
+}

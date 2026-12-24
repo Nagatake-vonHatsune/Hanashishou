@@ -404,6 +404,12 @@ since/for/ago, yet/already, ever and been/gone, with have been doing and had don
 a Japanese speaker (no articles, no plural marking, no countable/uncountable split, one particle に for in/on/at,
 and 〜しています covering both is doing and has done).
 
+**Ideas carried across the languages** (Sam, 24 Dec 2026): when a pack in one language checks a new idea, ask whether the
+other two languages need it as well, and write it there too in that language's own way, not as a translation. Leave out only
+what the language doesn't have (articles in Malay, particles in English). English has ten such packs on the trouble-spot
+shelf: `joining`, `passive`, `giving`, `negation`, `must-might`, `describing`, `amounts`, `word-building`, `idioms`, `people`.
+The `context` line carries the facts that make one answer right (who doesn't know what, what day it is, what the figures are).
+
 **Trouble spots in Malay and Japanese** (Sam, 22 Dec 2026): `content/focus/targets/<lang>/` packs with `group: "trouble"`, at the
 same size (45 items or more, 15 or more per band, six or more per topic; `tests/unit/focus-targets.test.ts`). The notes fit
 who is learning: Japanese packs explain in English and Malay why a Malay speaker slips (verbs that change, を or が, に or

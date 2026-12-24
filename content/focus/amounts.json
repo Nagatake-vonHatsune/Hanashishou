@@ -1,0 +1,2633 @@
+{
+ "id": "amounts",
+ "kind": "grammar",
+ "icon": "📏",
+ "order": 17,
+ "group": "trouble",
+ "title": {
+  "en": "Amounts: million, per person, at least, a third",
+  "ja": "数と量：million・per person・at least・a third",
+  "ja_en": "Numbers and amounts: million, per person, at least, a third",
+  "ms": "Jumlah: million, per person, at least, a third"
+ },
+ "summary": {
+  "en": "Big numbers, rates, limits, lengths and fractions. Japanese counts in 万 (ten thousand). English counts in thousands and millions.",
+  "ja": "大きな数、割合、限度、長さ、分数。日本語は「万」で数えますが、英語は thousand と million で数えます。",
+  "ja_en": "Big numbers, rates, limits, lengths, fractions. Japanese counts in \"man\" (ten thousand), but English in thousand and million.",
+  "ms": "Nombor besar, kadar, had, tempoh dan pecahan. \"1.5 juta\" ialah 1.5 million, tanpa -s."
+ },
+ "topics": {
+  "big": {
+   "en": "Big numbers",
+   "ja": "大きな数",
+   "ja_en": "Big numbers",
+   "ms": "Nombor besar"
+  },
+  "rates": {
+   "en": "Per, each, every other",
+   "ja": "per・each・every other",
+   "ja_en": "per, each, every other",
+   "ms": "per, each, every other"
+  },
+  "limits": {
+   "en": "At least, up to, within",
+   "ja": "at least・up to・within",
+   "ja_en": "at least, up to, within",
+   "ms": "at least, up to, within"
+  },
+  "lengths": {
+   "en": "How long, how old, how far",
+   "ja": "長さ・年齢・距離",
+   "ja_en": "Length, age, distance",
+   "ms": "Tempoh, umur, jarak"
+  },
+  "shares": {
+   "en": "Halves, thirds and per cent",
+   "ja": "半分・分数・パーセント",
+   "ja_en": "Halves, fractions, per cent",
+   "ms": "Separuh, pecahan dan peratus"
+  }
+ },
+ "items": [
+  {
+   "id": "amounts-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "big",
+   "context": "Telling a colleague the price of a used motorbike",
+   "prompt": "It costs 10,000 ringgit. That's ___ ringgit.",
+   "options": [
+    {
+     "text": "ten thousand",
+     "meaning": {
+      "en": "ten thousand = 10,000",
+      "ja": "ten thousand ＝ 1万",
+      "ja_en": "ten thousand = ten thousand (man)",
+      "ms": "ten thousand = 10,000"
+     },
+     "why": {
+      "en": "The number of zeros matches.",
+      "ja": "ゼロの数が合っています。",
+      "ja_en": "The number of zeros matches.",
+      "ms": "Bilangan sifarnya betul."
+     }
+    },
+    {
+     "text": "one man",
+     "meaning": {
+      "en": "one man = not English: 万 has no English word",
+      "ja": "one man ＝ 英語にない言い方",
+      "ja_en": "one man = not in English",
+      "ms": "one man = bukan bahasa Inggeris"
+     },
+     "why": {
+      "en": "English has no word for 万, so nobody says this. Count in thousands.",
+      "ja": "英語に「万」にあたる言葉はありません。thousand で数えます。",
+      "ja_en": "English has no word for \"man\". Count in thousands.",
+      "ms": "Bahasa Inggeris mengira dalam ribu, bukan puluh ribu."
+     }
+    },
+    {
+     "text": "one thousand",
+     "meaning": {
+      "en": "one thousand = 1,000",
+      "ja": "one thousand ＝ 千",
+      "ja_en": "one thousand = a thousand",
+      "ms": "one thousand = 1,000"
+     },
+     "why": {
+      "en": "The number of zeros is wrong.",
+      "ja": "ゼロの数がちがいます。",
+      "ja_en": "The number of zeros is wrong.",
+      "ms": "Bilangan sifarnya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Count the zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ja": "ゼロを三つずつ数えます：1万 ＝ ten thousand、10万 ＝ a hundred thousand、100万 ＝ a million、1億 ＝ a hundred million。",
+    "ja_en": "Count zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ms": "Kira sifar tiga-tiga: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million."
+   }
+  },
+  {
+   "id": "amounts-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "big",
+   "context": "Talking about a school",
+   "prompt": "The school has eight ___ students.",
+   "options": [
+    {
+     "text": "hundred",
+     "meaning": {
+      "en": "hundred = 100, after a number with no -s",
+      "ja": "hundred ＝ 100（数の後は -s なし）",
+      "ja_en": "hundred = 100 (no -s after a number)",
+      "ms": "hundred = 100, tanpa -s selepas nombor"
+     },
+     "why": {
+      "en": "hundred has the right form: no -s after a number, -s and of without one.",
+      "ja": "数の後は -s なし、数がなければ -s＋of、という形に合っています。",
+      "ja_en": "It fits: no -s after a number; -s + of without one.",
+      "ms": "hundred betul: tiada -s selepas nombor, tetapi -s dan of tanpa nombor."
+     }
+    },
+    {
+     "text": "hundreds",
+     "meaning": {
+      "en": "hundreds = some hundreds, with of",
+      "ja": "hundreds ＝ 何百（of と使う）",
+      "ja_en": "hundreds = hundreds (with of)",
+      "ms": "hundreds = beratus-ratus, dengan of"
+     },
+     "why": {
+      "en": "After a number there is no -s: two hundred, five million.",
+      "ja": "数の後に -s はつきません：two hundred, five million。",
+      "ja_en": "After a number no -s: two hundred, five million.",
+      "ms": "Selepas nombor tiada -s: two hundred, five million."
+     }
+    },
+    {
+     "text": "hundred of",
+     "meaning": {
+      "en": "hundred of = a mix of two forms",
+      "ja": "hundred of ＝ 二つの形を混ぜたもの",
+      "ja_en": "hundred of = a mix of two forms",
+      "ms": "hundred of = campuran dua bentuk"
+     },
+     "why": {
+      "en": "After a number there is no -s: two hundred, five million.",
+      "ja": "数の後に -s はつきません：two hundred, five million。",
+      "ja_en": "After a number no -s: two hundred, five million.",
+      "ms": "Selepas nombor tiada -s: two hundred, five million."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After a number, hundred, thousand and million take no -s: three million. Without a number: millions of people.",
+    "ja": "数の後の hundred, thousand, million に -s はつきません：three million。数がないとき：millions of people。",
+    "ja_en": "After a number, hundred, thousand, million take no -s: three million. Without a number: millions of people.",
+    "ms": "Selepas nombor, hundred, thousand dan million tiada -s: three million. Tanpa nombor: millions of people."
+   }
+  },
+  {
+   "id": "amounts-03",
+   "type": "choose",
+   "band": 3,
+   "topic": "big",
+   "context": "Talking about a city",
+   "prompt": "About 100,000 people live there. That's ___ people.",
+   "options": [
+    {
+     "text": "a hundred thousand",
+     "meaning": {
+      "en": "a hundred thousand = 100,000",
+      "ja": "a hundred thousand ＝ 10万",
+      "ja_en": "a hundred thousand = a hundred thousand",
+      "ms": "a hundred thousand = 100,000"
+     },
+     "why": {
+      "en": "The number of zeros matches.",
+      "ja": "ゼロの数が合っています。",
+      "ja_en": "The number of zeros matches.",
+      "ms": "Bilangan sifarnya betul."
+     }
+    },
+    {
+     "text": "ten ten thousand",
+     "meaning": {
+      "en": "ten ten thousand = not English",
+      "ja": "ten ten thousand ＝ 英語にない言い方",
+      "ja_en": "ten ten thousand = not in English",
+      "ms": "ten ten thousand = bukan bahasa Inggeris"
+     },
+     "why": {
+      "en": "English has no word for 万, so nobody says this. Count in thousands.",
+      "ja": "英語に「万」にあたる言葉はありません。thousand で数えます。",
+      "ja_en": "English has no word for \"man\". Count in thousands.",
+      "ms": "Bahasa Inggeris mengira dalam ribu, bukan puluh ribu."
+     }
+    },
+    {
+     "text": "one million",
+     "meaning": {
+      "en": "one million = 1,000,000",
+      "ja": "one million ＝ 100万",
+      "ja_en": "one million = one million",
+      "ms": "one million = 1,000,000"
+     },
+     "why": {
+      "en": "The number of zeros is wrong.",
+      "ja": "ゼロの数がちがいます。",
+      "ja_en": "The number of zeros is wrong.",
+      "ms": "Bilangan sifarnya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Count the zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ja": "ゼロを三つずつ数えます：1万 ＝ ten thousand、10万 ＝ a hundred thousand、100万 ＝ a million、1億 ＝ a hundred million。",
+    "ja_en": "Count zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ms": "Kira sifar tiga-tiga: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million."
+   }
+  },
+  {
+   "id": "amounts-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "big",
+   "context": "Talking about a festival",
+   "prompt": "___ people came to the light festival.",
+   "options": [
+    {
+     "text": "Thousands of",
+     "meaning": {
+      "en": "Thousands of = some thousands",
+      "ja": "Thousands of ＝ 何千もの",
+      "ja_en": "Thousands of = thousands of",
+      "ms": "Thousands of = beribu-ribu"
+     },
+     "why": {
+      "en": "Thousands of has the right form: no -s after a number, -s and of without one.",
+      "ja": "数の後は -s なし、数がなければ -s＋of、という形に合っています。",
+      "ja_en": "It fits: no -s after a number; -s + of without one.",
+      "ms": "Thousands of betul: tiada -s selepas nombor, tetapi -s dan of tanpa nombor."
+     }
+    },
+    {
+     "text": "Thousand of",
+     "meaning": {
+      "en": "Thousand of = a mix of two forms",
+      "ja": "Thousand of ＝ 二つの形を混ぜたもの",
+      "ja_en": "Thousand of = a mix of two forms",
+      "ms": "Thousand of = campuran dua bentuk"
+     },
+     "why": {
+      "en": "With no exact number, it needs -s and of: thousands of people.",
+      "ja": "はっきりした数がないときは -s と of が必要です：thousands of people。",
+      "ja_en": "Without an exact number, -s and of are needed: thousands of people.",
+      "ms": "Tanpa nombor tepat, perlu -s dan of: thousands of people."
+     }
+    },
+    {
+     "text": "Thousands",
+     "meaning": {
+      "en": "Thousands = some thousands, with of before a noun",
+      "ja": "Thousands ＝ 何千（名詞の前は of）",
+      "ja_en": "Thousands = thousands (of before a noun)",
+      "ms": "Thousands = beribu-ribu, dengan of sebelum kata nama"
+     },
+     "why": {
+      "en": "With no exact number, it needs -s and of: thousands of people.",
+      "ja": "はっきりした数がないときは -s と of が必要です：thousands of people。",
+      "ja_en": "Without an exact number, -s and of are needed: thousands of people.",
+      "ms": "Tanpa nombor tepat, perlu -s dan of: thousands of people."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After a number, hundred, thousand and million take no -s: three million. Without a number: millions of people.",
+    "ja": "数の後の hundred, thousand, million に -s はつきません：three million。数がないとき：millions of people。",
+    "ja_en": "After a number, hundred, thousand, million take no -s: three million. Without a number: millions of people.",
+    "ms": "Selepas nombor, hundred, thousand dan million tiada -s: three million. Tanpa nombor: millions of people."
+   }
+  },
+  {
+   "id": "amounts-05",
+   "type": "fix",
+   "band": 3,
+   "topic": "big",
+   "context": "Reporting a budget",
+   "sentence": "The new road will cost five [millions] ringgit.",
+   "options": [
+    {
+     "text": "million",
+     "meaning": {
+      "en": "million = 1,000,000, after a number with no -s",
+      "ja": "million ＝ 100万（数の後は -s なし）",
+      "ja_en": "million = million (no -s after a number)",
+      "ms": "million = juta, tanpa -s selepas nombor"
+     },
+     "why": {
+      "en": "million has the right form: no -s after a number, -s and of without one.",
+      "ja": "数の後は -s なし、数がなければ -s＋of、という形に合っています。",
+      "ja_en": "It fits: no -s after a number; -s + of without one.",
+      "ms": "million betul: tiada -s selepas nombor, tetapi -s dan of tanpa nombor."
+     }
+    },
+    {
+     "text": "million of",
+     "meaning": {
+      "en": "million of = a mix of two forms",
+      "ja": "million of ＝ 二つの形を混ぜたもの",
+      "ja_en": "million of = a mix of two forms",
+      "ms": "million of = campuran dua bentuk"
+     },
+     "why": {
+      "en": "After a number there is no -s: two hundred, five million.",
+      "ja": "数の後に -s はつきません：two hundred, five million。",
+      "ja_en": "After a number no -s: two hundred, five million.",
+      "ms": "Selepas nombor tiada -s: two hundred, five million."
+     }
+    },
+    {
+     "text": "a million",
+     "meaning": {
+      "en": "a million = 1,000,000",
+      "ja": "a million ＝ 100万",
+      "ja_en": "a million = one million",
+      "ms": "a million = 1,000,000"
+     },
+     "why": {
+      "en": "This word is extra or in the wrong place.",
+      "ja": "余分な言葉か、置く場所がちがいます。",
+      "ja_en": "It is an extra word or in the wrong place.",
+      "ms": "Perkataan ini berlebihan atau di tempat yang salah."
+     }
+    }
+   ],
+   "corrected": "The new road will cost five million ringgit.",
+   "rule": {
+    "en": "After a number, hundred, thousand and million take no -s: three million. Without a number: millions of people.",
+    "ja": "数の後の hundred, thousand, million に -s はつきません：three million。数がないとき：millions of people。",
+    "ja_en": "After a number, hundred, thousand, million take no -s: three million. Without a number: millions of people.",
+    "ms": "Selepas nombor, hundred, thousand dan million tiada -s: three million. Tanpa nombor: millions of people."
+   }
+  },
+  {
+   "id": "amounts-06",
+   "type": "choose",
+   "band": 4,
+   "topic": "big",
+   "context": "Presenting a Japanese company's sales",
+   "prompt": "Sales were 1億円, or ___ yen.",
+   "options": [
+    {
+     "text": "a hundred million",
+     "meaning": {
+      "en": "a hundred million = 100,000,000",
+      "ja": "a hundred million ＝ 1億",
+      "ja_en": "a hundred million = a hundred million",
+      "ms": "a hundred million = 100,000,000"
+     },
+     "why": {
+      "en": "The number of zeros matches.",
+      "ja": "ゼロの数が合っています。",
+      "ja_en": "The number of zeros matches.",
+      "ms": "Bilangan sifarnya betul."
+     }
+    },
+    {
+     "text": "ten million",
+     "meaning": {
+      "en": "ten million = 10,000,000",
+      "ja": "ten million ＝ 1000万",
+      "ja_en": "ten million = ten million",
+      "ms": "ten million = 10,000,000"
+     },
+     "why": {
+      "en": "The number of zeros is wrong.",
+      "ja": "ゼロの数がちがいます。",
+      "ja_en": "The number of zeros is wrong.",
+      "ms": "Bilangan sifarnya salah."
+     }
+    },
+    {
+     "text": "one billion",
+     "meaning": {
+      "en": "one billion = 1,000,000,000",
+      "ja": "one billion ＝ 10億",
+      "ja_en": "one billion = one billion",
+      "ms": "one billion = 1,000,000,000"
+     },
+     "why": {
+      "en": "The number of zeros is wrong.",
+      "ja": "ゼロの数がちがいます。",
+      "ja_en": "The number of zeros is wrong.",
+      "ms": "Bilangan sifarnya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Count the zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ja": "ゼロを三つずつ数えます：1万 ＝ ten thousand、10万 ＝ a hundred thousand、100万 ＝ a million、1億 ＝ a hundred million。",
+    "ja_en": "Count zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ms": "Kira sifar tiga-tiga: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million."
+   }
+  },
+  {
+   "id": "amounts-07",
+   "type": "choose",
+   "band": 4,
+   "topic": "big",
+   "context": "Converting a figure in a report",
+   "prompt": "1000万円 is ___ yen.",
+   "options": [
+    {
+     "text": "ten million",
+     "meaning": {
+      "en": "ten million = 10,000,000",
+      "ja": "ten million ＝ 1000万",
+      "ja_en": "ten million = ten million",
+      "ms": "ten million = 10,000,000"
+     },
+     "why": {
+      "en": "The number of zeros matches.",
+      "ja": "ゼロの数が合っています。",
+      "ja_en": "The number of zeros matches.",
+      "ms": "Bilangan sifarnya betul."
+     }
+    },
+    {
+     "text": "a hundred thousand",
+     "meaning": {
+      "en": "a hundred thousand = 100,000",
+      "ja": "a hundred thousand ＝ 10万",
+      "ja_en": "a hundred thousand = a hundred thousand",
+      "ms": "a hundred thousand = 100,000"
+     },
+     "why": {
+      "en": "The number of zeros is wrong.",
+      "ja": "ゼロの数がちがいます。",
+      "ja_en": "The number of zeros is wrong.",
+      "ms": "Bilangan sifarnya salah."
+     }
+    },
+    {
+     "text": "one million",
+     "meaning": {
+      "en": "one million = 1,000,000",
+      "ja": "one million ＝ 100万",
+      "ja_en": "one million = one million",
+      "ms": "one million = 1,000,000"
+     },
+     "why": {
+      "en": "The number of zeros is wrong.",
+      "ja": "ゼロの数がちがいます。",
+      "ja_en": "The number of zeros is wrong.",
+      "ms": "Bilangan sifarnya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Count the zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ja": "ゼロを三つずつ数えます：1万 ＝ ten thousand、10万 ＝ a hundred thousand、100万 ＝ a million、1億 ＝ a hundred million。",
+    "ja_en": "Count zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ms": "Kira sifar tiga-tiga: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million."
+   }
+  },
+  {
+   "id": "amounts-08",
+   "type": "fix",
+   "band": 4,
+   "topic": "big",
+   "context": "Writing about an app",
+   "sentence": "[Million] people use this app every day.",
+   "options": [
+    {
+     "text": "Millions of",
+     "meaning": {
+      "en": "Millions of = some millions",
+      "ja": "Millions of ＝ 何百万もの",
+      "ja_en": "Millions of = millions of",
+      "ms": "Millions of = berjuta-juta"
+     },
+     "why": {
+      "en": "Millions of has the right form: no -s after a number, -s and of without one.",
+      "ja": "数の後は -s なし、数がなければ -s＋of、という形に合っています。",
+      "ja_en": "It fits: no -s after a number; -s + of without one.",
+      "ms": "Millions of betul: tiada -s selepas nombor, tetapi -s dan of tanpa nombor."
+     }
+    },
+    {
+     "text": "Thousand of",
+     "meaning": {
+      "en": "Thousand of = a mix of two forms",
+      "ja": "Thousand of ＝ 二つの形を混ぜたもの",
+      "ja_en": "Thousand of = a mix of two forms",
+      "ms": "Thousand of = campuran dua bentuk"
+     },
+     "why": {
+      "en": "With no exact number, it needs -s and of: thousands of people.",
+      "ja": "はっきりした数がないときは -s と of が必要です：thousands of people。",
+      "ja_en": "Without an exact number, -s and of are needed: thousands of people.",
+      "ms": "Tanpa nombor tepat, perlu -s dan of: thousands of people."
+     }
+    },
+    {
+     "text": "Millions",
+     "meaning": {
+      "en": "Millions = some millions, with of",
+      "ja": "Millions ＝ 何百万（of と使う）",
+      "ja_en": "Millions = millions (with of)",
+      "ms": "Millions = berjuta-juta, dengan of"
+     },
+     "why": {
+      "en": "With no exact number, it needs -s and of: thousands of people.",
+      "ja": "はっきりした数がないときは -s と of が必要です：thousands of people。",
+      "ja_en": "Without an exact number, -s and of are needed: thousands of people.",
+      "ms": "Tanpa nombor tepat, perlu -s dan of: thousands of people."
+     }
+    }
+   ],
+   "corrected": "Millions of people use this app every day.",
+   "rule": {
+    "en": "After a number, hundred, thousand and million take no -s: three million. Without a number: millions of people.",
+    "ja": "数の後の hundred, thousand, million に -s はつきません：three million。数がないとき：millions of people。",
+    "ja_en": "After a number, hundred, thousand, million take no -s: three million. Without a number: millions of people.",
+    "ms": "Selepas nombor, hundred, thousand dan million tiada -s: three million. Tanpa nombor: millions of people."
+   }
+  },
+  {
+   "id": "amounts-09",
+   "type": "build",
+   "band": 2,
+   "topic": "big",
+   "context": "Talking about a book",
+   "target": "This book has three hundred pages.",
+   "distractors": [
+    "hundreds",
+    "of"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "After a number, hundred, thousand and million take no -s: three million. Without a number: millions of people.",
+    "ja": "数の後の hundred, thousand, million に -s はつきません：three million。数がないとき：millions of people。",
+    "ja_en": "After a number, hundred, thousand, million take no -s: three million. Without a number: millions of people.",
+    "ms": "Selepas nombor, hundred, thousand dan million tiada -s: three million. Tanpa nombor: millions of people."
+   }
+  },
+  {
+   "id": "amounts-10",
+   "type": "build",
+   "band": 4,
+   "topic": "big",
+   "context": "A company profile",
+   "target": "We sell about two hundred thousand boxes a year.",
+   "distractors": [
+    "man",
+    "thousands"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Count the zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ja": "ゼロを三つずつ数えます：1万 ＝ ten thousand、10万 ＝ a hundred thousand、100万 ＝ a million、1億 ＝ a hundred million。",
+    "ja_en": "Count zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ms": "Kira sifar tiga-tiga: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million."
+   }
+  },
+  {
+   "id": "amounts-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "rates",
+   "context": "Booking a buffet",
+   "prompt": "The buffet is RM60 ___.",
+   "options": [
+    {
+     "text": "per person",
+     "meaning": {
+      "en": "per person = for each person",
+      "ja": "per person ＝ 一人につき",
+      "ja_en": "per person = per person",
+      "ms": "per person = seorang"
+     },
+     "why": {
+      "en": "per person says \"for each one\".",
+      "ja": "per person は「〜一つにつき」の意味です。",
+      "ja_en": "per person means \"for each one\".",
+      "ms": "per person bermaksud \"bagi setiap satu\"."
+     }
+    },
+    {
+     "text": "by person",
+     "meaning": {
+      "en": "by person = not used for a price",
+      "ja": "by person ＝ 値段には使わない",
+      "ja_en": "by person = not used for prices",
+      "ms": "by person = tidak digunakan untuk harga"
+     },
+     "why": {
+      "en": "by person doesn't mean \"for each one\".",
+      "ja": "by person に「一つにつき」の意味はありません。",
+      "ja_en": "by person doesn't mean \"for each one\".",
+      "ms": "by person tidak bermaksud \"bagi setiap satu\"."
+     }
+    },
+    {
+     "text": "for one person each",
+     "meaning": {
+      "en": "for one person each = says the same thing twice",
+      "ja": "for one person each ＝ 同じことを二度言っている",
+      "ja_en": "for one person each = says the same thing twice",
+      "ms": "for one person each = menyebut perkara yang sama dua kali"
+     },
+     "why": {
+      "en": "for one person each doesn't mean \"for each one\".",
+      "ja": "for one person each に「一つにつき」の意味はありません。",
+      "ja_en": "for one person each doesn't mean \"for each one\".",
+      "ms": "for one person each tidak bermaksud \"bagi setiap satu\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "per person, per night = for each one. RM5 a kilo and twice a week use a or an.",
+    "ja": "per person, per night ＝ 〜一つにつき。RM5 a kilo や twice a week では a か an を使います。",
+    "ja_en": "per person, per night = for each. RM5 a kilo and twice a week use a or an.",
+    "ms": "per person, per night = bagi setiap satu. RM5 a kilo dan twice a week guna a atau an."
+   }
+  },
+  {
+   "id": "amounts-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "rates",
+   "context": "At a market",
+   "prompt": "These mangoes are twelve ringgit ___ kilo.",
+   "options": [
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = for each, in prices and rates",
+      "ja": "a ＝ 〜につき（値段・割合）",
+      "ja_en": "a = per (prices, rates)",
+      "ms": "a = setiap, untuk harga dan kadar"
+     },
+     "why": {
+      "en": "a says \"for each one\".",
+      "ja": "a は「〜一つにつき」の意味です。",
+      "ja_en": "a means \"for each one\".",
+      "ms": "a bermaksud \"bagi setiap satu\"."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one special one",
+      "ja": "the ＝ 特定の一つ",
+      "ja_en": "the = a specific one",
+      "ms": "the = yang tertentu"
+     },
+     "why": {
+      "en": "per and a do the same job, so don't use both, or the.",
+      "ja": "per と a は同じ働きなので、両方や the は使いません。",
+      "ja_en": "per and a do the same job, so not both, nor the.",
+      "ms": "per dan a mempunyai tugas yang sama, jadi jangan guna kedua-duanya, atau the."
+     }
+    },
+    {
+     "text": "per a",
+     "meaning": {
+      "en": "per a = two words for one job",
+      "ja": "per a ＝ 同じ働きの言葉が二つ",
+      "ja_en": "per a = two words with the same job",
+      "ms": "per a = dua perkataan untuk satu tugas"
+     },
+     "why": {
+      "en": "per and a do the same job, so don't use both, or the.",
+      "ja": "per と a は同じ働きなので、両方や the は使いません。",
+      "ja_en": "per and a do the same job, so not both, nor the.",
+      "ms": "per dan a mempunyai tugas yang sama, jadi jangan guna kedua-duanya, atau the."
+     }
+    }
+   ],
+   "rule": {
+    "en": "per person, per night = for each one. RM5 a kilo and twice a week use a or an.",
+    "ja": "per person, per night ＝ 〜一つにつき。RM5 a kilo や twice a week では a か an を使います。",
+    "ja_en": "per person, per night = for each. RM5 a kilo and twice a week use a or an.",
+    "ms": "per person, per night = bagi setiap satu. RM5 a kilo dan twice a week guna a atau an."
+   }
+  },
+  {
+   "id": "amounts-13",
+   "type": "fix",
+   "band": 2,
+   "topic": "rates",
+   "context": "Talking about a class",
+   "sentence": "I have a Malay class twice [the] week.",
+   "options": [
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = for each, in prices and rates",
+      "ja": "a ＝ 〜につき（値段・割合）",
+      "ja_en": "a = per (prices, rates)",
+      "ms": "a = setiap, untuk harga dan kadar"
+     },
+     "why": {
+      "en": "a says \"for each one\".",
+      "ja": "a は「〜一つにつき」の意味です。",
+      "ja_en": "a means \"for each one\".",
+      "ms": "a bermaksud \"bagi setiap satu\"."
+     }
+    },
+    {
+     "text": "per a",
+     "meaning": {
+      "en": "per a = two words for one job",
+      "ja": "per a ＝ 同じ働きの言葉が二つ",
+      "ja_en": "per a = two words with the same job",
+      "ms": "per a = dua perkataan untuk satu tugas"
+     },
+     "why": {
+      "en": "per and a do the same job, so don't use both, or the.",
+      "ja": "per と a は同じ働きなので、両方や the は使いません。",
+      "ja_en": "per and a do the same job, so not both, nor the.",
+      "ms": "per dan a mempunyai tugas yang sama, jadi jangan guna kedua-duanya, atau the."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = on top of, or a day",
+      "ja": "on ＝ 〜の上に、（曜日）に",
+      "ja_en": "on = on top of; on (day)",
+      "ms": "on = di atas; pada hari"
+     },
+     "why": {
+      "en": "on doesn't mean \"for each one\".",
+      "ja": "on に「一つにつき」の意味はありません。",
+      "ja_en": "on doesn't mean \"for each one\".",
+      "ms": "on tidak bermaksud \"bagi setiap satu\"."
+     }
+    }
+   ],
+   "corrected": "I have a Malay class twice a week.",
+   "rule": {
+    "en": "per person, per night = for each one. RM5 a kilo and twice a week use a or an.",
+    "ja": "per person, per night ＝ 〜一つにつき。RM5 a kilo や twice a week では a か an を使います。",
+    "ja_en": "per person, per night = for each. RM5 a kilo and twice a week use a or an.",
+    "ms": "per person, per night = bagi setiap satu. RM5 a kilo dan twice a week guna a atau an."
+   }
+  },
+  {
+   "id": "amounts-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "rates",
+   "context": "A medicine label for Monday, Wednesday and Friday",
+   "prompt": "Take one ___ day, not two days in a row.",
+   "options": [
+    {
+     "text": "every other",
+     "meaning": {
+      "en": "every other = one yes, the next no",
+      "ja": "every other ＝ 一つおきの",
+      "ja_en": "every other = every second",
+      "ms": "every other = selang satu"
+     },
+     "why": {
+      "en": "every other gives the right rhythm.",
+      "ja": "くり返しの間隔が every other で正しく伝わります。",
+      "ja_en": "every other correctly conveys the interval of repetition.",
+      "ms": "every other menyatakan kekerapan yang betul."
+     }
+    },
+    {
+     "text": "every",
+     "meaning": {
+      "en": "every = all of them, one after another",
+      "ja": "every ＝ 毎〜、すべての",
+      "ja_en": "every = every",
+      "ms": "every = setiap"
+     },
+     "why": {
+      "en": "every gives a different rhythm from the one in the sentence.",
+      "ja": "every だと間隔が文の内容とちがいます。",
+      "ja_en": "With every the interval differs from the sentence.",
+      "ms": "every memberi kekerapan yang berbeza daripada ayat."
+     }
+    },
+    {
+     "text": "the other",
+     "meaning": {
+      "en": "the other = the second of two",
+      "ja": "the other ＝ もう一方の",
+      "ja_en": "the other = the other of two",
+      "ms": "the other = yang satu lagi"
+     },
+     "why": {
+      "en": "the other gives a different rhythm from the one in the sentence.",
+      "ja": "the other だと間隔が文の内容とちがいます。",
+      "ja_en": "With the other the interval differs from the sentence.",
+      "ms": "the other memberi kekerapan yang berbeza daripada ayat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "every other day = one day yes, one day no. every three days = once in three days. each = one by one.",
+    "ja": "every other day ＝ 一日おき。every three days ＝ 三日に一回。each ＝ それぞれ。",
+    "ja_en": "every other day = every second day. every three days = once in three days. each = respectively.",
+    "ms": "every other day = selang sehari. every three days = sekali dalam tiga hari. each = setiap satu."
+   }
+  },
+  {
+   "id": "amounts-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "rates",
+   "context": "Planning a rota",
+   "prompt": "We have two teams, and ___ team works three days.",
+   "options": [
+    {
+     "text": "each",
+     "meaning": {
+      "en": "each = one by one",
+      "ja": "each ＝ それぞれ",
+      "ja_en": "each = respectively",
+      "ms": "each = setiap satu"
+     },
+     "why": {
+      "en": "each gives the right rhythm.",
+      "ja": "くり返しの間隔が each で正しく伝わります。",
+      "ja_en": "each correctly conveys the interval of repetition.",
+      "ms": "each menyatakan kekerapan yang betul."
+     }
+    },
+    {
+     "text": "all",
+     "meaning": {
+      "en": "all = the whole group",
+      "ja": "all ＝ 全部",
+      "ja_en": "all = all",
+      "ms": "all = semua"
+     },
+     "why": {
+      "en": "all doesn't mean \"for each one\".",
+      "ja": "all に「一つにつき」の意味はありません。",
+      "ja_en": "all doesn't mean \"for each one\".",
+      "ms": "all tidak bermaksud \"bagi setiap satu\"."
+     }
+    },
+    {
+     "text": "both",
+     "meaning": {
+      "en": "both = the two of them",
+      "ja": "both ＝ 両方",
+      "ja_en": "both = both",
+      "ms": "both = kedua-dua"
+     },
+     "why": {
+      "en": "both doesn't mean \"for each one\".",
+      "ja": "both に「一つにつき」の意味はありません。",
+      "ja_en": "both doesn't mean \"for each one\".",
+      "ms": "both tidak bermaksud \"bagi setiap satu\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "every other day = one day yes, one day no. every three days = once in three days. each = one by one.",
+    "ja": "every other day ＝ 一日おき。every three days ＝ 三日に一回。each ＝ それぞれ。",
+    "ja_en": "every other day = every second day. every three days = once in three days. each = respectively.",
+    "ms": "every other day = selang sehari. every three days = sekali dalam tiga hari. each = setiap satu."
+   }
+  },
+  {
+   "id": "amounts-16",
+   "type": "fix",
+   "band": 3,
+   "topic": "rates",
+   "context": "Talking about a bus",
+   "sentence": "The bus comes [each] twenty minutes, so don't worry.",
+   "options": [
+    {
+     "text": "every",
+     "meaning": {
+      "en": "every = all of them, one after another",
+      "ja": "every ＝ 毎〜、すべての",
+      "ja_en": "every = every",
+      "ms": "every = setiap"
+     },
+     "why": {
+      "en": "every gives the right rhythm.",
+      "ja": "くり返しの間隔が every で正しく伝わります。",
+      "ja_en": "every correctly conveys the interval of repetition.",
+      "ms": "every menyatakan kekerapan yang betul."
+     }
+    },
+    {
+     "text": "all",
+     "meaning": {
+      "en": "all = the whole group",
+      "ja": "all ＝ 全部",
+      "ja_en": "all = all",
+      "ms": "all = semua"
+     },
+     "why": {
+      "en": "all doesn't mean \"for each one\".",
+      "ja": "all に「一つにつき」の意味はありません。",
+      "ja_en": "all doesn't mean \"for each one\".",
+      "ms": "all tidak bermaksud \"bagi setiap satu\"."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = one special one",
+      "ja": "the ＝ 特定の一つ",
+      "ja_en": "the = a specific one",
+      "ms": "the = yang tertentu"
+     },
+     "why": {
+      "en": "the doesn't mean \"for each one\".",
+      "ja": "the に「一つにつき」の意味はありません。",
+      "ja_en": "the doesn't mean \"for each one\".",
+      "ms": "the tidak bermaksud \"bagi setiap satu\"."
+     }
+    }
+   ],
+   "corrected": "The bus comes every twenty minutes, so don't worry.",
+   "rule": {
+    "en": "every other day = one day yes, one day no. every three days = once in three days. each = one by one.",
+    "ja": "every other day ＝ 一日おき。every three days ＝ 三日に一回。each ＝ それぞれ。",
+    "ja_en": "every other day = every second day. every three days = once in three days. each = respectively.",
+    "ms": "every other day = selang sehari. every three days = sekali dalam tiga hari. each = setiap satu."
+   }
+  },
+  {
+   "id": "amounts-17",
+   "type": "choose",
+   "band": 4,
+   "topic": "rates",
+   "context": "Reading a rental contract",
+   "prompt": "Parking is charged at RM5 ___ hour or part of an hour.",
+   "options": [
+    {
+     "text": "per",
+     "meaning": {
+      "en": "per = for each",
+      "ja": "per ＝ 〜につき",
+      "ja_en": "per = per",
+      "ms": "per = setiap, bagi"
+     },
+     "why": {
+      "en": "per says \"for each one\".",
+      "ja": "per は「〜一つにつき」の意味です。",
+      "ja_en": "per means \"for each one\".",
+      "ms": "per bermaksud \"bagi setiap satu\"."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = no later than; or the size of a change",
+      "ja": "by ＝ 〜までに、〜だけ（差）",
+      "ja_en": "by = by; by (difference)",
+      "ms": "by = selewat-lewatnya; atau sebanyak"
+     },
+     "why": {
+      "en": "by doesn't mean \"for each one\".",
+      "ja": "by に「一つにつき」の意味はありません。",
+      "ja_en": "by doesn't mean \"for each one\".",
+      "ms": "by tidak bermaksud \"bagi setiap satu\"."
+     }
+    },
+    {
+     "text": "each",
+     "meaning": {
+      "en": "each = one by one",
+      "ja": "each ＝ それぞれ",
+      "ja_en": "each = respectively",
+      "ms": "each = setiap satu"
+     },
+     "why": {
+      "en": "each doesn't mean \"for each one\".",
+      "ja": "each に「一つにつき」の意味はありません。",
+      "ja_en": "each doesn't mean \"for each one\".",
+      "ms": "each tidak bermaksud \"bagi setiap satu\"."
+     }
+    }
+   ],
+   "rule": {
+    "en": "per person, per night = for each one. RM5 a kilo and twice a week use a or an.",
+    "ja": "per person, per night ＝ 〜一つにつき。RM5 a kilo や twice a week では a か an を使います。",
+    "ja_en": "per person, per night = for each. RM5 a kilo and twice a week use a or an.",
+    "ms": "per person, per night = bagi setiap satu. RM5 a kilo dan twice a week guna a atau an."
+   }
+  },
+  {
+   "id": "amounts-18",
+   "type": "fix",
+   "band": 4,
+   "topic": "rates",
+   "context": "A maintenance plan",
+   "sentence": "The filters are changed [each other] month.",
+   "options": [
+    {
+     "text": "every other",
+     "meaning": {
+      "en": "every other = one yes, the next no",
+      "ja": "every other ＝ 一つおきの",
+      "ja_en": "every other = every second",
+      "ms": "every other = selang satu"
+     },
+     "why": {
+      "en": "every other gives the right rhythm.",
+      "ja": "くり返しの間隔が every other で正しく伝わります。",
+      "ja_en": "every other correctly conveys the interval of repetition.",
+      "ms": "every other menyatakan kekerapan yang betul."
+     }
+    },
+    {
+     "text": "the other",
+     "meaning": {
+      "en": "the other = the second of two",
+      "ja": "the other ＝ もう一方の",
+      "ja_en": "the other = the other of two",
+      "ms": "the other = yang satu lagi"
+     },
+     "why": {
+      "en": "the other gives a different rhythm from the one in the sentence.",
+      "ja": "the other だと間隔が文の内容とちがいます。",
+      "ja_en": "With the other the interval differs from the sentence.",
+      "ms": "the other memberi kekerapan yang berbeza daripada ayat."
+     }
+    },
+    {
+     "text": "all other",
+     "meaning": {
+      "en": "all other = the rest of the group",
+      "ja": "all other ＝ ほかのすべての",
+      "ja_en": "all other = all the others",
+      "ms": "all other = semua yang lain"
+     },
+     "why": {
+      "en": "all other gives a different rhythm from the one in the sentence.",
+      "ja": "all other だと間隔が文の内容とちがいます。",
+      "ja_en": "With all other the interval differs from the sentence.",
+      "ms": "all other memberi kekerapan yang berbeza daripada ayat."
+     }
+    }
+   ],
+   "corrected": "The filters are changed every other month.",
+   "rule": {
+    "en": "every other day = one day yes, one day no. every three days = once in three days. each = one by one.",
+    "ja": "every other day ＝ 一日おき。every three days ＝ 三日に一回。each ＝ それぞれ。",
+    "ja_en": "every other day = every second day. every three days = once in three days. each = respectively.",
+    "ms": "every other day = selang sehari. every three days = sekali dalam tiga hari. each = setiap satu."
+   }
+  },
+  {
+   "id": "amounts-19",
+   "type": "build",
+   "band": 3,
+   "topic": "rates",
+   "context": "Talking about a phone",
+   "target": "I have to charge my phone every two days.",
+   "distractors": [
+    "each",
+    "day"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "every other day = one day yes, one day no. every three days = once in three days. each = one by one.",
+    "ja": "every other day ＝ 一日おき。every three days ＝ 三日に一回。each ＝ それぞれ。",
+    "ja_en": "every other day = every second day. every three days = once in three days. each = respectively.",
+    "ms": "every other day = selang sehari. every three days = sekali dalam tiga hari. each = setiap satu."
+   }
+  },
+  {
+   "id": "amounts-20",
+   "type": "build",
+   "band": 4,
+   "topic": "rates",
+   "context": "Comparing two offers",
+   "target": "The second hotel costs less per room per night.",
+   "distractors": [
+    "by",
+    "each"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "per person, per night = for each one. RM5 a kilo and twice a week use a or an.",
+    "ja": "per person, per night ＝ 〜一つにつき。RM5 a kilo や twice a week では a か an を使います。",
+    "ja_en": "per person, per night = for each. RM5 a kilo and twice a week use a or an.",
+    "ms": "per person, per night = bagi setiap satu. RM5 a kilo dan twice a week guna a atau an."
+   }
+  },
+  {
+   "id": "amounts-21",
+   "type": "choose",
+   "band": 2,
+   "topic": "limits",
+   "context": "Planning a table for eight or more",
+   "prompt": "We need ___ eight chairs. Nine is fine too.",
+   "options": [
+    {
+     "text": "at least",
+     "meaning": {
+      "en": "at least = this number or more",
+      "ja": "at least ＝ 少なくとも",
+      "ja_en": "at least = at least",
+      "ms": "at least = sekurang-kurangnya"
+     },
+     "why": {
+      "en": "at least puts the limit on the right side, more or less.",
+      "ja": "「以上」か「以下」か、at least が合っています。",
+      "ja_en": "at least matches \"or more\" or \"or less\".",
+      "ms": "at least meletakkan had di arah yang betul: lebih atau kurang."
+     }
+    },
+    {
+     "text": "at most",
+     "meaning": {
+      "en": "at most = this number or less",
+      "ja": "at most ＝ 多くても",
+      "ja_en": "at most = at most",
+      "ms": "at most = paling banyak"
+     },
+     "why": {
+      "en": "at most puts the limit on the wrong side.",
+      "ja": "at most だと「以上・以下」が逆になります。",
+      "ja_en": "With at most, \"or more/or less\" is reversed.",
+      "ms": "at most meletakkan had di arah yang salah."
+     }
+    },
+    {
+     "text": "at last",
+     "meaning": {
+      "en": "at last = finally",
+      "ja": "at last ＝ ついに、やっと",
+      "ja_en": "at last = finally",
+      "ms": "at last = akhirnya"
+     },
+     "why": {
+      "en": "at last doesn't set a limit here.",
+      "ja": "at last はここで限度を表しません。",
+      "ja_en": "at last doesn't express a limit here.",
+      "ms": "at last tidak menyatakan had di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "at least = this or more. at most, up to = this or less. more than ten doesn't include ten.",
+    "ja": "at least ＝ 〜以上。at most, up to ＝ 〜以下、最大。more than ten は10を含みません（「10以上」ではありません）。",
+    "ja_en": "at least = ~ or more. at most, up to = ~ or less, maximum. more than ten doesn't include 10.",
+    "ms": "at least = sekurang-kurangnya. at most, up to = paling banyak, sehingga. more than ten tidak termasuk sepuluh."
+   }
+  },
+  {
+   "id": "amounts-22",
+   "type": "choose",
+   "band": 2,
+   "topic": "limits",
+   "context": "A sign in a lift",
+   "prompt": "This lift can carry ___ ten people, but not eleven.",
+   "options": [
+    {
+     "text": "up to",
+     "meaning": {
+      "en": "up to = this number or less",
+      "ja": "up to ＝ 最大で〜まで",
+      "ja_en": "up to = up to ~",
+      "ms": "up to = sehingga, maksimum"
+     },
+     "why": {
+      "en": "up to puts the limit on the right side, more or less.",
+      "ja": "「以上」か「以下」か、up to が合っています。",
+      "ja_en": "up to matches \"or more\" or \"or less\".",
+      "ms": "up to meletakkan had di arah yang betul: lebih atau kurang."
+     }
+    },
+    {
+     "text": "over",
+     "meaning": {
+      "en": "over = more than",
+      "ja": "over ＝ 〜を超える",
+      "ja_en": "over = more than",
+      "ms": "over = lebih daripada"
+     },
+     "why": {
+      "en": "over puts the limit on the wrong side.",
+      "ja": "over だと「以上・以下」が逆になります。",
+      "ja_en": "With over, \"or more/or less\" is reversed.",
+      "ms": "over meletakkan had di arah yang salah."
+     }
+    },
+    {
+     "text": "as far as",
+     "meaning": {
+      "en": "as far as = to that place",
+      "ja": "as far as ＝ 〜（場所）まで",
+      "ja_en": "as far as = as far as (a place)",
+      "ms": "as far as = sejauh, sehingga tempat itu"
+     },
+     "why": {
+      "en": "as far as doesn't set a limit here.",
+      "ja": "as far as はここで限度を表しません。",
+      "ja_en": "as far as doesn't express a limit here.",
+      "ms": "as far as tidak menyatakan had di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "at least = this or more. at most, up to = this or less. more than ten doesn't include ten.",
+    "ja": "at least ＝ 〜以上。at most, up to ＝ 〜以下、最大。more than ten は10を含みません（「10以上」ではありません）。",
+    "ja_en": "at least = ~ or more. at most, up to = ~ or less, maximum. more than ten doesn't include 10.",
+    "ms": "at least = sekurang-kurangnya. at most, up to = paling banyak, sehingga. more than ten tidak termasuk sepuluh."
+   }
+  },
+  {
+   "id": "amounts-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "limits",
+   "context": "A discount for groups of 10, 11, 12 ...",
+   "prompt": "Groups of ten ___ get a discount.",
+   "options": [
+    {
+     "text": "or more",
+     "meaning": {
+      "en": "or more = this number or above",
+      "ja": "or more ＝ 〜以上",
+      "ja_en": "or more = or more",
+      "ms": "or more = atau lebih"
+     },
+     "why": {
+      "en": "or more puts the limit on the right side, more or less.",
+      "ja": "「以上」か「以下」か、or more が合っています。",
+      "ja_en": "or more matches \"or more\" or \"or less\".",
+      "ms": "or more meletakkan had di arah yang betul: lebih atau kurang."
+     }
+    },
+    {
+     "text": "more than",
+     "meaning": {
+      "en": "more than = above this number, not including it",
+      "ja": "more than ＝ 〜より多い（その数は含まない）",
+      "ja_en": "more than = more than (number not included)",
+      "ms": "more than = lebih daripada, tidak termasuk nombor itu"
+     },
+     "why": {
+      "en": "more than goes before the number, and it leaves out ten itself.",
+      "ja": "more than は数の前に置き、10そのものは含みません。",
+      "ja_en": "more than goes before the number and doesn't include ten itself.",
+      "ms": "more than diletakkan sebelum nombor, dan tidak termasuk sepuluh."
+     }
+    },
+    {
+     "text": "or less",
+     "meaning": {
+      "en": "or less = this number or under",
+      "ja": "or less ＝ 〜以下",
+      "ja_en": "or less = or less",
+      "ms": "or less = atau kurang"
+     },
+     "why": {
+      "en": "or less puts the limit on the wrong side.",
+      "ja": "or less だと「以上・以下」が逆になります。",
+      "ja_en": "With or less, \"or more/or less\" is reversed.",
+      "ms": "or less meletakkan had di arah yang salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "at least = this or more. at most, up to = this or less. more than ten doesn't include ten.",
+    "ja": "at least ＝ 〜以上。at most, up to ＝ 〜以下、最大。more than ten は10を含みません（「10以上」ではありません）。",
+    "ja_en": "at least = ~ or more. at most, up to = ~ or less, maximum. more than ten doesn't include 10.",
+    "ms": "at least = sekurang-kurangnya. at most, up to = paling banyak, sehingga. more than ten tidak termasuk sepuluh."
+   }
+  },
+  {
+   "id": "amounts-24",
+   "type": "choose",
+   "band": 2,
+   "topic": "limits",
+   "context": "A delivery promise",
+   "prompt": "Your parcel will arrive ___ three days, maybe sooner.",
+   "options": [
+    {
+     "text": "within",
+     "meaning": {
+      "en": "within = before the time is over",
+      "ja": "within ＝ 〜以内に",
+      "ja_en": "within = within",
+      "ms": "within = dalam masa"
+     },
+     "why": {
+      "en": "within fits the time limit in the sentence.",
+      "ja": "文の中の期限に within が合っています。",
+      "ja_en": "within matches the time limit in the sentence.",
+      "ms": "within sesuai dengan had masa dalam ayat."
+     }
+    },
+    {
+     "text": "after",
+     "meaning": {
+      "en": "after = later than",
+      "ja": "after ＝ 〜の後に",
+      "ja_en": "after = after",
+      "ms": "after = selepas"
+     },
+     "why": {
+      "en": "after means after that time, not before it ends.",
+      "ja": "after は「〜後に」で、「以内」ではありません。",
+      "ja_en": "after is \"after ~\", not \"within\".",
+      "ms": "after bermaksud selepas tempoh itu, bukan sebelum ia tamat."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = from that point until now",
+      "ja": "since ＝ 〜から（今まで）",
+      "ja_en": "since = since",
+      "ms": "since = sejak"
+     },
+     "why": {
+      "en": "since gives the start, not the limit.",
+      "ja": "since は始まりを表し、期限ではありません。",
+      "ja_en": "since expresses the start, not the deadline.",
+      "ms": "since menyatakan permulaan, bukan had."
+     }
+    }
+   ],
+   "rule": {
+    "en": "within three days = before three days are over. in three days = after about three days. by Friday = no later than Friday.",
+    "ja": "within three days ＝ 三日以内。in three days ＝ 三日後。by Friday ＝ 金曜日までに。",
+    "ja_en": "within three days = within 3 days. in three days = three days later. by Friday = by Friday.",
+    "ms": "within three days = dalam masa tiga hari. in three days = tiga hari lagi. by Friday = selewat-lewatnya Jumaat."
+   }
+  },
+  {
+   "id": "amounts-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "limits",
+   "context": "Today is Monday. The visit is on Thursday.",
+   "prompt": "The visitors are coming ___ three days.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = after about this time",
+      "ja": "in ＝ 〜後に",
+      "ja_en": "in = after ~",
+      "ms": "in = selepas kira-kira tempoh ini"
+     },
+     "why": {
+      "en": "in fits the time limit in the sentence.",
+      "ja": "文の中の期限に in が合っています。",
+      "ja_en": "in matches the time limit in the sentence.",
+      "ms": "in sesuai dengan had masa dalam ayat."
+     }
+    },
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = up to that time",
+      "ja": "until ＝ 〜までずっと",
+      "ja_en": "until = until",
+      "ms": "until = sehingga"
+     },
+     "why": {
+      "en": "until doesn't set a limit here.",
+      "ja": "until はここで限度を表しません。",
+      "ja_en": "until doesn't express a limit here.",
+      "ms": "until tidak menyatakan had di sini."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = from that point until now",
+      "ja": "since ＝ 〜から（今まで）",
+      "ja_en": "since = since",
+      "ms": "since = sejak"
+     },
+     "why": {
+      "en": "since gives the start, not the limit.",
+      "ja": "since は始まりを表し、期限ではありません。",
+      "ja_en": "since expresses the start, not the deadline.",
+      "ms": "since menyatakan permulaan, bukan had."
+     }
+    }
+   ],
+   "rule": {
+    "en": "within three days = before three days are over. in three days = after about three days. by Friday = no later than Friday.",
+    "ja": "within three days ＝ 三日以内。in three days ＝ 三日後。by Friday ＝ 金曜日までに。",
+    "ja_en": "within three days = within 3 days. in three days = three days later. by Friday = by Friday.",
+    "ms": "within three days = dalam masa tiga hari. in three days = tiga hari lagi. by Friday = selewat-lewatnya Jumaat."
+   }
+  },
+  {
+   "id": "amounts-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "limits",
+   "context": "Asking for a report",
+   "sentence": "Please send me the figures [until] Friday at the latest.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = no later than; or the size of a change",
+      "ja": "by ＝ 〜までに、〜だけ（差）",
+      "ja_en": "by = by; by (difference)",
+      "ms": "by = selewat-lewatnya; atau sebanyak"
+     },
+     "why": {
+      "en": "by fits the time limit in the sentence.",
+      "ja": "文の中の期限に by が合っています。",
+      "ja_en": "by matches the time limit in the sentence.",
+      "ms": "by sesuai dengan had masa dalam ayat."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = from that point until now",
+      "ja": "since ＝ 〜から（今まで）",
+      "ja_en": "since = since",
+      "ms": "since = sejak"
+     },
+     "why": {
+      "en": "since gives the start, not the limit.",
+      "ja": "since は始まりを表し、期限ではありません。",
+      "ja_en": "since expresses the start, not the deadline.",
+      "ms": "since menyatakan permulaan, bukan had."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = after about this time",
+      "ja": "in ＝ 〜後に",
+      "ja_en": "in = after ~",
+      "ms": "in = selepas kira-kira tempoh ini"
+     },
+     "why": {
+      "en": "in means after that time, not before it ends.",
+      "ja": "in は「〜後に」で、「以内」ではありません。",
+      "ja_en": "in is \"after ~\", not \"within\".",
+      "ms": "in bermaksud selepas tempoh itu, bukan sebelum ia tamat."
+     }
+    }
+   ],
+   "corrected": "Please send me the figures by Friday at the latest.",
+   "rule": {
+    "en": "within three days = before three days are over. in three days = after about three days. by Friday = no later than Friday.",
+    "ja": "within three days ＝ 三日以内。in three days ＝ 三日後。by Friday ＝ 金曜日までに。",
+    "ja_en": "within three days = within 3 days. in three days = three days later. by Friday = by Friday.",
+    "ms": "within three days = dalam masa tiga hari. in three days = tiga hari lagi. by Friday = selewat-lewatnya Jumaat."
+   }
+  },
+  {
+   "id": "amounts-27",
+   "type": "choose",
+   "band": 4,
+   "topic": "limits",
+   "context": "A rule on bags of 7 kg or lighter",
+   "prompt": "Cabin bags must weigh ___ 7 kg.",
+   "options": [
+    {
+     "text": "no more than",
+     "meaning": {
+      "en": "no more than = this number or less",
+      "ja": "no more than ＝ 〜以下",
+      "ja_en": "no more than = not more than ~",
+      "ms": "no more than = tidak lebih daripada"
+     },
+     "why": {
+      "en": "no more than puts the limit on the right side, more or less.",
+      "ja": "「以上」か「以下」か、no more than が合っています。",
+      "ja_en": "no more than matches \"or more\" or \"or less\".",
+      "ms": "no more than meletakkan had di arah yang betul: lebih atau kurang."
+     }
+    },
+    {
+     "text": "more than",
+     "meaning": {
+      "en": "more than = above this number, not including it",
+      "ja": "more than ＝ 〜より多い（その数は含まない）",
+      "ja_en": "more than = more than (number not included)",
+      "ms": "more than = lebih daripada, tidak termasuk nombor itu"
+     },
+     "why": {
+      "en": "more than puts the limit on the wrong side.",
+      "ja": "more than だと「以上・以下」が逆になります。",
+      "ja_en": "With more than, \"or more/or less\" is reversed.",
+      "ms": "more than meletakkan had di arah yang salah."
+     }
+    },
+    {
+     "text": "at least",
+     "meaning": {
+      "en": "at least = this number or more",
+      "ja": "at least ＝ 少なくとも",
+      "ja_en": "at least = at least",
+      "ms": "at least = sekurang-kurangnya"
+     },
+     "why": {
+      "en": "at least puts the limit on the wrong side.",
+      "ja": "at least だと「以上・以下」が逆になります。",
+      "ja_en": "With at least, \"or more/or less\" is reversed.",
+      "ms": "at least meletakkan had di arah yang salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "at least = this or more. at most, up to = this or less. more than ten doesn't include ten.",
+    "ja": "at least ＝ 〜以上。at most, up to ＝ 〜以下、最大。more than ten は10を含みません（「10以上」ではありません）。",
+    "ja_en": "at least = ~ or more. at most, up to = ~ or less, maximum. more than ten doesn't include 10.",
+    "ms": "at least = sekurang-kurangnya. at most, up to = paling banyak, sehingga. more than ten tidak termasuk sepuluh."
+   }
+  },
+  {
+   "id": "amounts-28",
+   "type": "fix",
+   "band": 4,
+   "topic": "limits",
+   "context": "A contract",
+   "sentence": "Payment is due [in] thirty days of the invoice date.",
+   "options": [
+    {
+     "text": "within",
+     "meaning": {
+      "en": "within = before the time is over",
+      "ja": "within ＝ 〜以内に",
+      "ja_en": "within = within",
+      "ms": "within = dalam masa"
+     },
+     "why": {
+      "en": "within fits the time limit in the sentence.",
+      "ja": "文の中の期限に within が合っています。",
+      "ja_en": "within matches the time limit in the sentence.",
+      "ms": "within sesuai dengan had masa dalam ayat."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = from that point until now",
+      "ja": "since ＝ 〜から（今まで）",
+      "ja_en": "since = since",
+      "ms": "since = sejak"
+     },
+     "why": {
+      "en": "since gives the start, not the limit.",
+      "ja": "since は始まりを表し、期限ではありません。",
+      "ja_en": "since expresses the start, not the deadline.",
+      "ms": "since menyatakan permulaan, bukan had."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = no later than; or the size of a change",
+      "ja": "by ＝ 〜までに、〜だけ（差）",
+      "ja_en": "by = by; by (difference)",
+      "ms": "by = selewat-lewatnya; atau sebanyak"
+     },
+     "why": {
+      "en": "by doesn't set a limit here.",
+      "ja": "by はここで限度を表しません。",
+      "ja_en": "by doesn't express a limit here.",
+      "ms": "by tidak menyatakan had di sini."
+     }
+    }
+   ],
+   "corrected": "Payment is due within thirty days of the invoice date.",
+   "rule": {
+    "en": "within three days = before three days are over. in three days = after about three days. by Friday = no later than Friday.",
+    "ja": "within three days ＝ 三日以内。in three days ＝ 三日後。by Friday ＝ 金曜日までに。",
+    "ja_en": "within three days = within 3 days. in three days = three days later. by Friday = by Friday.",
+    "ms": "within three days = dalam masa tiga hari. in three days = tiga hari lagi. by Friday = selewat-lewatnya Jumaat."
+   }
+  },
+  {
+   "id": "amounts-29",
+   "type": "build",
+   "band": 2,
+   "topic": "limits",
+   "context": "A training course with only 20 places",
+   "target": "The course has at most twenty students.",
+   "distractors": [
+    "least",
+    "last"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "at least = this or more. at most, up to = this or less. more than ten doesn't include ten.",
+    "ja": "at least ＝ 〜以上。at most, up to ＝ 〜以下、最大。more than ten は10を含みません（「10以上」ではありません）。",
+    "ja_en": "at least = ~ or more. at most, up to = ~ or less, maximum. more than ten doesn't include 10.",
+    "ms": "at least = sekurang-kurangnya. at most, up to = paling banyak, sehingga. more than ten tidak termasuk sepuluh."
+   }
+  },
+  {
+   "id": "amounts-30",
+   "type": "build",
+   "band": 4,
+   "topic": "limits",
+   "context": "A job advertisement",
+   "target": "Candidates need at least five years of experience.",
+   "distractors": [
+    "most",
+    "last"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "at least = this or more. at most, up to = this or less. more than ten doesn't include ten.",
+    "ja": "at least ＝ 〜以上。at most, up to ＝ 〜以下、最大。more than ten は10を含みません（「10以上」ではありません）。",
+    "ja_en": "at least = ~ or more. at most, up to = ~ or less, maximum. more than ten doesn't include 10.",
+    "ms": "at least = sekurang-kurangnya. at most, up to = paling banyak, sehingga. more than ten tidak termasuk sepuluh."
+   }
+  },
+  {
+   "id": "amounts-31",
+   "type": "choose",
+   "band": 2,
+   "topic": "lengths",
+   "context": "Asking about a trip",
+   "prompt": "___ does it take to get to the airport?",
+   "options": [
+    {
+     "text": "How long",
+     "meaning": {
+      "en": "How long = asks about time",
+      "ja": "How long ＝ どのくらいの時間",
+      "ja_en": "How long = how much time",
+      "ms": "How long = berapa lama"
+     },
+     "why": {
+      "en": "How long is the usual way to say the time or distance.",
+      "ja": "時間や距離の言い方として How long がふつうです。",
+      "ja_en": "How long is usual for expressing time/distance.",
+      "ms": "How long cara biasa menyatakan masa atau jarak."
+     }
+    },
+    {
+     "text": "How far",
+     "meaning": {
+      "en": "How far = asks about distance",
+      "ja": "How far ＝ どのくらいの距離",
+      "ja_en": "How far = how much distance",
+      "ms": "How far = berapa jauh"
+     },
+     "why": {
+      "en": "English says how long it takes, not how long it is needed.",
+      "ja": "英語では「かかる」を take で言います。",
+      "ja_en": "In English \"to take (time)\" is take.",
+      "ms": "Bahasa Inggeris menggunakan take untuk masa yang diperlukan."
+     }
+    },
+    {
+     "text": "How much time long",
+     "meaning": {
+      "en": "How much time long = too many words",
+      "ja": "How much time long ＝ 言葉が多すぎる",
+      "ja_en": "How much time long = too many words",
+      "ms": "How much time long = terlalu banyak perkataan"
+     },
+     "why": {
+      "en": "This word is extra or in the wrong place.",
+      "ja": "余分な言葉か、置く場所がちがいます。",
+      "ja_en": "It is an extra word or in the wrong place.",
+      "ms": "Perkataan ini berlebihan atau di tempat yang salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "How long does it take? It takes an hour. How far is it? It's ten minutes away, or 5 km away.",
+    "ja": "How long does it take? — It takes an hour。How far is it? — It's ten minutes away / 5 km away。",
+    "ja_en": "How long does it take? It takes an hour. How far is it? It's ten minutes away / 5 km away.",
+    "ms": "How long does it take? It takes an hour. How far is it? It's ten minutes away, atau 5 km away."
+   }
+  },
+  {
+   "id": "amounts-32",
+   "type": "choose",
+   "band": 2,
+   "topic": "lengths",
+   "context": "Talking about the way to work",
+   "prompt": "It ___ forty minutes by train.",
+   "options": [
+    {
+     "text": "takes",
+     "meaning": {
+      "en": "takes = needs this much time",
+      "ja": "takes ＝ （時間が）かかる",
+      "ja_en": "takes = takes (time)",
+      "ms": "takes = mengambil masa"
+     },
+     "why": {
+      "en": "takes is the usual way to say the time or distance.",
+      "ja": "時間や距離の言い方として takes がふつうです。",
+      "ja_en": "takes is usual for expressing time/distance.",
+      "ms": "takes cara biasa menyatakan masa atau jarak."
+     }
+    },
+    {
+     "text": "is taking",
+     "meaning": {
+      "en": "is taking = is needing time just now",
+      "ja": "is taking ＝ 今、時間がかかっている",
+      "ja_en": "is taking = is taking time now",
+      "ms": "is taking = sedang mengambil masa"
+     },
+     "why": {
+      "en": "For something that is always true, use the simple present.",
+      "ja": "いつも同じことなので、現在形を使います。",
+      "ja_en": "Since it's always so, the simple present.",
+      "ms": "Untuk perkara yang sentiasa benar, guna simple present."
+     }
+    },
+    {
+     "text": "costs",
+     "meaning": {
+      "en": "costs = needs this much money",
+      "ja": "costs ＝ （お金が）かかる",
+      "ja_en": "costs = costs (money)",
+      "ms": "costs = berharga"
+     },
+     "why": {
+      "en": "English says how long it takes, not how long it is needed.",
+      "ja": "英語では「かかる」を take で言います。",
+      "ja_en": "In English \"to take (time)\" is take.",
+      "ms": "Bahasa Inggeris menggunakan take untuk masa yang diperlukan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "How long does it take? It takes an hour. How far is it? It's ten minutes away, or 5 km away.",
+    "ja": "How long does it take? — It takes an hour。How far is it? — It's ten minutes away / 5 km away。",
+    "ja_en": "How long does it take? It takes an hour. How far is it? It's ten minutes away / 5 km away.",
+    "ms": "How long does it take? It takes an hour. How far is it? It's ten minutes away, atau 5 km away."
+   }
+  },
+  {
+   "id": "amounts-33",
+   "type": "choose",
+   "band": 2,
+   "topic": "lengths",
+   "context": "Talking about a daughter",
+   "prompt": "My daughter ___ six years old.",
+   "options": [
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = be, used for ages",
+      "ja": "is ＝ 年齢に使う be",
+      "ja_en": "is = be, used for age",
+      "ms": "is = be, untuk umur"
+     },
+     "why": {
+      "en": "is is the usual way to give an age.",
+      "ja": "年齢の言い方として is がふつうです。",
+      "ja_en": "is is usual for expressing age.",
+      "ms": "is cara biasa menyatakan umur."
+     }
+    },
+    {
+     "text": "has",
+     "meaning": {
+      "en": "has = own, or have",
+      "ja": "has ＝ 持っている",
+      "ja_en": "has = has",
+      "ms": "has = mempunyai"
+     },
+     "why": {
+      "en": "English uses be for ages, not have.",
+      "ja": "英語で年齢は have ではなく be です。",
+      "ja_en": "In English age is be, not have.",
+      "ms": "Bahasa Inggeris guna be untuk umur, bukan have."
+     }
+    },
+    {
+     "text": "gets",
+     "meaning": {
+      "en": "gets = becomes",
+      "ja": "gets ＝ 〜になる",
+      "ja_en": "gets = becomes",
+      "ms": "gets = menjadi"
+     },
+     "why": {
+      "en": "English uses be for ages, not have.",
+      "ja": "英語で年齢は have ではなく be です。",
+      "ja_en": "In English age is be, not have.",
+      "ms": "Bahasa Inggeris guna be untuk umur, bukan have."
+     }
+    }
+   ],
+   "rule": {
+    "en": "He is forty (years old). in her thirties = 30 to 39. a ten-year-old boy has no -s.",
+    "ja": "He is forty (years old)。in her thirties ＝ 30代。a ten-year-old boy に -s はつきません。",
+    "ja_en": "He is forty (years old). in her thirties = in one's 30s. a ten-year-old boy takes no -s.",
+    "ms": "He is forty (years old). in her thirties = umur 30-an. a ten-year-old boy tiada -s."
+   }
+  },
+  {
+   "id": "amounts-34",
+   "type": "fix",
+   "band": 3,
+   "topic": "lengths",
+   "context": "Telling a visitor about the hotel",
+   "sentence": "The hotel is about two kilometres [far] from here.",
+   "options": [
+    {
+     "text": "away",
+     "meaning": {
+      "en": "away = at this distance",
+      "ja": "away ＝ （距離が）離れて",
+      "ja_en": "away = away (distance)",
+      "ms": "away = jauhnya"
+     },
+     "why": {
+      "en": "away is the usual way to say the time or distance.",
+      "ja": "時間や距離の言い方として away がふつうです。",
+      "ja_en": "away is usual for expressing time/distance.",
+      "ms": "away cara biasa menyatakan masa atau jarak."
+     }
+    },
+    {
+     "text": "long",
+     "meaning": {
+      "en": "long = a great length",
+      "ja": "long ＝ 長い",
+      "ja_en": "long = long",
+      "ms": "long = panjang, lama"
+     },
+     "why": {
+      "en": "This word is extra or in the wrong place.",
+      "ja": "余分な言葉か、置く場所がちがいます。",
+      "ja_en": "It is an extra word or in the wrong place.",
+      "ms": "Perkataan ini berlebihan atau di tempat yang salah."
+     }
+    },
+    {
+     "text": "farther",
+     "meaning": {
+      "en": "farther = a long distance, with no number",
+      "ja": "farther ＝ 遠い（数とは使わない）",
+      "ja_en": "farther = far (not used with numbers)",
+      "ms": "farther = jauh, tanpa nombor"
+     },
+     "why": {
+      "en": "This word is extra or in the wrong place.",
+      "ja": "余分な言葉か、置く場所がちがいます。",
+      "ja_en": "It is an extra word or in the wrong place.",
+      "ms": "Perkataan ini berlebihan atau di tempat yang salah."
+     }
+    }
+   ],
+   "corrected": "The hotel is about two kilometres away from here.",
+   "rule": {
+    "en": "How long does it take? It takes an hour. How far is it? It's ten minutes away, or 5 km away.",
+    "ja": "How long does it take? — It takes an hour。How far is it? — It's ten minutes away / 5 km away。",
+    "ja_en": "How long does it take? It takes an hour. How far is it? It's ten minutes away / 5 km away.",
+    "ms": "How long does it take? It takes an hour. How far is it? It's ten minutes away, atau 5 km away."
+   }
+  },
+  {
+   "id": "amounts-35",
+   "type": "choose",
+   "band": 3,
+   "topic": "lengths",
+   "context": "Describing a man in the lobby",
+   "prompt": "He is probably ___.",
+   "options": [
+    {
+     "text": "in his forties",
+     "meaning": {
+      "en": "in his forties = between 40 and 49",
+      "ja": "in his forties ＝ 40代",
+      "ja_en": "in his forties = in his forties",
+      "ms": "in his forties = umur 40-an"
+     },
+     "why": {
+      "en": "in his forties is the usual way to give an age.",
+      "ja": "年齢の言い方として in his forties がふつうです。",
+      "ja_en": "in his forties is usual for expressing age.",
+      "ms": "in his forties cara biasa menyatakan umur."
+     }
+    },
+    {
+     "text": "in his forty",
+     "meaning": {
+      "en": "in his forty = a form that isn't used",
+      "ja": "in his forty ＝ 使わない形",
+      "ja_en": "in his forty = a form not used",
+      "ms": "in his forty = bentuk yang tidak digunakan"
+     },
+     "why": {
+      "en": "This word is extra or in the wrong place.",
+      "ja": "余分な言葉か、置く場所がちがいます。",
+      "ja_en": "It is an extra word or in the wrong place.",
+      "ms": "Perkataan ini berlebihan atau di tempat yang salah."
+     }
+    },
+    {
+     "text": "on his forties",
+     "meaning": {
+      "en": "on his forties = the wrong small word",
+      "ja": "on his forties ＝ 前置詞がちがう",
+      "ja_en": "on his forties = the preposition is wrong",
+      "ms": "on his forties = kata sendi yang salah"
+     },
+     "why": {
+      "en": "This word is extra or in the wrong place.",
+      "ja": "余分な言葉か、置く場所がちがいます。",
+      "ja_en": "It is an extra word or in the wrong place.",
+      "ms": "Perkataan ini berlebihan atau di tempat yang salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "He is forty (years old). in her thirties = 30 to 39. a ten-year-old boy has no -s.",
+    "ja": "He is forty (years old)。in her thirties ＝ 30代。a ten-year-old boy に -s はつきません。",
+    "ja_en": "He is forty (years old). in her thirties = in one's 30s. a ten-year-old boy takes no -s.",
+    "ms": "He is forty (years old). in her thirties = umur 30-an. a ten-year-old boy tiada -s."
+   }
+  },
+  {
+   "id": "amounts-36",
+   "type": "choose",
+   "band": 3,
+   "topic": "lengths",
+   "context": "Talking about a painting",
+   "prompt": "It was painted by a ___ girl.",
+   "options": [
+    {
+     "text": "six-year-old",
+     "meaning": {
+      "en": "six-year-old = six years of age, before a noun",
+      "ja": "six-year-old ＝ 6歳の（名詞の前）",
+      "ja_en": "six-year-old = six-year-old (before a noun)",
+      "ms": "six-year-old = berumur enam tahun, sebelum kata nama"
+     },
+     "why": {
+      "en": "six-year-old is the usual way to give an age.",
+      "ja": "年齢の言い方として six-year-old がふつうです。",
+      "ja_en": "six-year-old is usual for expressing age.",
+      "ms": "six-year-old cara biasa menyatakan umur."
+     }
+    },
+    {
+     "text": "six-years-old",
+     "meaning": {
+      "en": "six-years-old = an extra -s",
+      "ja": "six-years-old ＝ 余分な -s",
+      "ja_en": "six-years-old = an extra -s",
+      "ms": "six-years-old = -s yang berlebihan"
+     },
+     "why": {
+      "en": "Before a noun, year has no -s, and the parts are joined: a ten-year-old boy.",
+      "ja": "名詞の前では year に -s をつけず、つなげます：a ten-year-old boy。",
+      "ja_en": "Before a noun, year takes no -s and is joined: a ten-year-old boy.",
+      "ms": "Sebelum kata nama, year tiada -s dan disambung: a ten-year-old boy."
+     }
+    },
+    {
+     "text": "six years",
+     "meaning": {
+      "en": "six years = a length of time",
+      "ja": "six years ＝ 6年間",
+      "ja_en": "six years = six years",
+      "ms": "six years = enam tahun"
+     },
+     "why": {
+      "en": "Before a noun, year has no -s, and the parts are joined: a ten-year-old boy.",
+      "ja": "名詞の前では year に -s をつけず、つなげます：a ten-year-old boy。",
+      "ja_en": "Before a noun, year takes no -s and is joined: a ten-year-old boy.",
+      "ms": "Sebelum kata nama, year tiada -s dan disambung: a ten-year-old boy."
+     }
+    }
+   ],
+   "rule": {
+    "en": "He is forty (years old). in her thirties = 30 to 39. a ten-year-old boy has no -s.",
+    "ja": "He is forty (years old)。in her thirties ＝ 30代。a ten-year-old boy に -s はつきません。",
+    "ja_en": "He is forty (years old). in her thirties = in one's 30s. a ten-year-old boy takes no -s.",
+    "ms": "He is forty (years old). in her thirties = umur 30-an. a ten-year-old boy tiada -s."
+   }
+  },
+  {
+   "id": "amounts-37",
+   "type": "fix",
+   "band": 4,
+   "topic": "lengths",
+   "context": "A news story",
+   "sentence": "The owner, a [fifty-years-old] man, was not hurt.",
+   "options": [
+    {
+     "text": "fifty-year-old",
+     "meaning": {
+      "en": "fifty-year-old = fifty years of age, before a noun",
+      "ja": "fifty-year-old ＝ 50歳の（名詞の前）",
+      "ja_en": "fifty-year-old = fifty-year-old (before a noun)",
+      "ms": "fifty-year-old = berumur lima puluh tahun, sebelum kata nama"
+     },
+     "why": {
+      "en": "fifty-year-old is the usual way to give an age.",
+      "ja": "年齢の言い方として fifty-year-old がふつうです。",
+      "ja_en": "fifty-year-old is usual for expressing age.",
+      "ms": "fifty-year-old cara biasa menyatakan umur."
+     }
+    },
+    {
+     "text": "fifty years",
+     "meaning": {
+      "en": "fifty years = a length of time",
+      "ja": "fifty years ＝ 6年間",
+      "ja_en": "fifty years = six years",
+      "ms": "fifty years = enam tahun"
+     },
+     "why": {
+      "en": "Before a noun, year has no -s, and the parts are joined: a ten-year-old boy.",
+      "ja": "名詞の前では year に -s をつけず、つなげます：a ten-year-old boy。",
+      "ja_en": "Before a noun, year takes no -s and is joined: a ten-year-old boy.",
+      "ms": "Sebelum kata nama, year tiada -s dan disambung: a ten-year-old boy."
+     }
+    },
+    {
+     "text": "fifty-year-olds",
+     "meaning": {
+      "en": "fifty-year-olds = an extra -s",
+      "ja": "fifty-year-olds ＝ 余分な -s",
+      "ja_en": "fifty-year-olds = an extra -s",
+      "ms": "fifty-year-olds = -s yang berlebihan"
+     },
+     "why": {
+      "en": "Before a noun, year has no -s, and the parts are joined: a ten-year-old boy.",
+      "ja": "名詞の前では year に -s をつけず、つなげます：a ten-year-old boy。",
+      "ja_en": "Before a noun, year takes no -s and is joined: a ten-year-old boy.",
+      "ms": "Sebelum kata nama, year tiada -s dan disambung: a ten-year-old boy."
+     }
+    }
+   ],
+   "corrected": "The owner, a fifty-year-old man, was not hurt.",
+   "rule": {
+    "en": "He is forty (years old). in her thirties = 30 to 39. a ten-year-old boy has no -s.",
+    "ja": "He is forty (years old)。in her thirties ＝ 30代。a ten-year-old boy に -s はつきません。",
+    "ja_en": "He is forty (years old). in her thirties = in one's 30s. a ten-year-old boy takes no -s.",
+    "ms": "He is forty (years old). in her thirties = umur 30-an. a ten-year-old boy tiada -s."
+   }
+  },
+  {
+   "id": "amounts-38",
+   "type": "build",
+   "band": 3,
+   "topic": "lengths",
+   "context": "Describing a delay",
+   "target": "It took us two hours to find the right office.",
+   "distractors": [
+    "long",
+    "takes"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "How long does it take? It takes an hour. How far is it? It's ten minutes away, or 5 km away.",
+    "ja": "How long does it take? — It takes an hour。How far is it? — It's ten minutes away / 5 km away。",
+    "ja_en": "How long does it take? It takes an hour. How far is it? It's ten minutes away / 5 km away.",
+    "ms": "How long does it take? It takes an hour. How far is it? It's ten minutes away, atau 5 km away."
+   }
+  },
+  {
+   "id": "amounts-39",
+   "type": "build",
+   "band": 4,
+   "topic": "lengths",
+   "context": "Planning a client visit",
+   "target": "The factory is a thirty-minute drive from the airport.",
+   "distractors": [
+    "thirty-minutes",
+    "far"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "How long does it take? It takes an hour. How far is it? It's ten minutes away, or 5 km away.",
+    "ja": "How long does it take? — It takes an hour。How far is it? — It's ten minutes away / 5 km away。",
+    "ja_en": "How long does it take? It takes an hour. How far is it? It's ten minutes away / 5 km away.",
+    "ms": "How long does it take? It takes an hour. How far is it? It's ten minutes away, atau 5 km away."
+   }
+  },
+  {
+   "id": "amounts-40",
+   "type": "choose",
+   "band": 2,
+   "topic": "shares",
+   "context": "Sharing a cake for three",
+   "prompt": "Cut it into three, and take ___ each.",
+   "options": [
+    {
+     "text": "a third",
+     "meaning": {
+      "en": "a third = one of three equal parts",
+      "ja": "a third ＝ 3分の1",
+      "ja_en": "a third = one third",
+      "ms": "a third = satu pertiga"
+     },
+     "why": {
+      "en": "a third is the right form of the fraction.",
+      "ja": "分数の形として a third が正しいです。",
+      "ja_en": "a third is right as the form of a fraction.",
+      "ms": "a third bentuk pecahan yang betul."
+     }
+    },
+    {
+     "text": "one three",
+     "meaning": {
+      "en": "one three = not a fraction",
+      "ja": "one three ＝ 分数ではない",
+      "ja_en": "one three = not a fraction",
+      "ms": "one three = bukan pecahan"
+     },
+     "why": {
+      "en": "The bottom number must be third, fourth or fifth, not three, four or five.",
+      "ja": "分母は three, four, five ではなく third, fourth, fifth です。",
+      "ja_en": "The denominator is third, fourth, fifth, not three, four, five.",
+      "ms": "Penyebut mesti third, fourth atau fifth, bukan three, four atau five."
+     }
+    },
+    {
+     "text": "three one",
+     "meaning": {
+      "en": "three one = the Japanese order, not a fraction",
+      "ja": "three one ＝ 「3分の1」の順をそのまま言ったもの",
+      "ja_en": "three one = the order of the Japanese as is",
+      "ms": "three one = bukan pecahan dalam bahasa Inggeris"
+     },
+     "why": {
+      "en": "The bottom number must be third, fourth or fifth, not three, four or five.",
+      "ja": "分母は three, four, five ではなく third, fourth, fifth です。",
+      "ja_en": "The denominator is third, fourth, fifth, not three, four, five.",
+      "ms": "Penyebut mesti third, fourth atau fifth, bukan three, four atau five."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a half, a third, a quarter, two thirds. The top number is normal, the bottom one is third, fourth, fifth, with -s above one.",
+    "ja": "a half, a third, a quarter, two thirds。分子はふつうの数、分母は third, fourth, fifth。分子が2以上なら -s。",
+    "ja_en": "a half, a third, a quarter, two thirds. Numerator is a normal number, denominator third, fourth, fifth; -s if numerator is 2 or more.",
+    "ms": "a half, a third, a quarter, two thirds. Pengangka nombor biasa, penyebut third, fourth, fifth, dengan -s jika lebih daripada satu."
+   }
+  },
+  {
+   "id": "amounts-41",
+   "type": "choose",
+   "band": 2,
+   "topic": "shares",
+   "context": "Talking about a late train",
+   "prompt": "I waited for ___ hour.",
+   "options": [
+    {
+     "text": "half an",
+     "meaning": {
+      "en": "half an = one of two equal parts",
+      "ja": "half an ＝ 半分",
+      "ja_en": "half an = half",
+      "ms": "half an = separuh"
+     },
+     "why": {
+      "en": "half an is the right form of the fraction.",
+      "ja": "分数の形として half an が正しいです。",
+      "ja_en": "half an is right as the form of a fraction.",
+      "ms": "half an bentuk pecahan yang betul."
+     }
+    },
+    {
+     "text": "half of an",
+     "meaning": {
+      "en": "half of an = too many words here",
+      "ja": "half of an ＝ ここでは言葉が多すぎる",
+      "ja_en": "half of an = too many words here",
+      "ms": "half of an = terlalu banyak perkataan di sini"
+     },
+     "why": {
+      "en": "This word is extra or in the wrong place.",
+      "ja": "余分な言葉か、置く場所がちがいます。",
+      "ja_en": "It is an extra word or in the wrong place.",
+      "ms": "Perkataan ini berlebihan atau di tempat yang salah."
+     }
+    },
+    {
+     "text": "a half of",
+     "meaning": {
+      "en": "a half of = too many words here",
+      "ja": "a half of ＝ ここでは言葉が多すぎる",
+      "ja_en": "a half of = too many words here",
+      "ms": "a half of = terlalu banyak perkataan di sini"
+     },
+     "why": {
+      "en": "This word is extra or in the wrong place.",
+      "ja": "余分な言葉か、置く場所がちがいます。",
+      "ja_en": "It is an extra word or in the wrong place.",
+      "ms": "Perkataan ini berlebihan atau di tempat yang salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a half, a third, a quarter, two thirds. The top number is normal, the bottom one is third, fourth, fifth, with -s above one.",
+    "ja": "a half, a third, a quarter, two thirds。分子はふつうの数、分母は third, fourth, fifth。分子が2以上なら -s。",
+    "ja_en": "a half, a third, a quarter, two thirds. Numerator is a normal number, denominator third, fourth, fifth; -s if numerator is 2 or more.",
+    "ms": "a half, a third, a quarter, two thirds. Pengangka nombor biasa, penyebut third, fourth, fifth, dengan -s jika lebih daripada satu."
+   }
+  },
+  {
+   "id": "amounts-42",
+   "type": "choose",
+   "band": 3,
+   "topic": "shares",
+   "context": "A survey: 200 of 300 people said yes",
+   "prompt": "___ of the people said yes.",
+   "options": [
+    {
+     "text": "Two thirds",
+     "meaning": {
+      "en": "Two thirds = two of three equal parts",
+      "ja": "Two thirds ＝ 3分の2",
+      "ja_en": "Two thirds = two thirds",
+      "ms": "Two thirds = dua pertiga"
+     },
+     "why": {
+      "en": "Two thirds is the right form of the fraction.",
+      "ja": "分数の形として Two thirds が正しいです。",
+      "ja_en": "Two thirds is right as the form of a fraction.",
+      "ms": "Two thirds bentuk pecahan yang betul."
+     }
+    },
+    {
+     "text": "Two third",
+     "meaning": {
+      "en": "Two third = the -s is missing",
+      "ja": "Two third ＝ -s が足りない",
+      "ja_en": "Two third = the -s is missing",
+      "ms": "Two third = -s tertinggal"
+     },
+     "why": {
+      "en": "With two or more parts, the bottom number takes -s: two thirds.",
+      "ja": "分子が2以上のとき、分母に -s がつきます：two thirds。",
+      "ja_en": "When the numerator is 2 or more, the denominator takes -s: two thirds.",
+      "ms": "Dengan dua bahagian atau lebih, penyebut mengambil -s: two thirds."
+     }
+    },
+    {
+     "text": "Three twos",
+     "meaning": {
+      "en": "Three twos = not a fraction",
+      "ja": "Three twos ＝ 分数ではない",
+      "ja_en": "Three twos = not a fraction",
+      "ms": "Three twos = bukan pecahan"
+     },
+     "why": {
+      "en": "The bottom number must be third, fourth or fifth, not three, four or five.",
+      "ja": "分母は three, four, five ではなく third, fourth, fifth です。",
+      "ja_en": "The denominator is third, fourth, fifth, not three, four, five.",
+      "ms": "Penyebut mesti third, fourth atau fifth, bukan three, four atau five."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a half, a third, a quarter, two thirds. The top number is normal, the bottom one is third, fourth, fifth, with -s above one.",
+    "ja": "a half, a third, a quarter, two thirds。分子はふつうの数、分母は third, fourth, fifth。分子が2以上なら -s。",
+    "ja_en": "a half, a third, a quarter, two thirds. Numerator is a normal number, denominator third, fourth, fifth; -s if numerator is 2 or more.",
+    "ms": "a half, a third, a quarter, two thirds. Pengangka nombor biasa, penyebut third, fourth, fifth, dengan -s jika lebih daripada satu."
+   }
+  },
+  {
+   "id": "amounts-43",
+   "type": "choose",
+   "band": 3,
+   "topic": "shares",
+   "context": "Reading a size aloud: 0.25 mm",
+   "prompt": "It's zero ___ millimetres thick.",
+   "options": [
+    {
+     "text": "point two five",
+     "meaning": {
+      "en": "point two five = 0.25, figure by figure",
+      "ja": "point two five ＝ 0.25（一つずつ読む）",
+      "ja_en": "point two five = 0.25 (read one by one)",
+      "ms": "point two five = 0.25, angka demi angka"
+     },
+     "why": {
+      "en": "point two five is how the number is read or written.",
+      "ja": "数の読み方・書き方として point two five が正しいです。",
+      "ja_en": "point two five is right as the reading/writing of the number.",
+      "ms": "point two five cara nombor itu disebut atau ditulis."
+     }
+    },
+    {
+     "text": "point twenty-five",
+     "meaning": {
+      "en": "point twenty-five = reads the figures as one number",
+      "ja": "point twenty-five ＝ 数字をまとめて読んだもの",
+      "ja_en": "point twenty-five = the figures read together",
+      "ms": "point twenty-five = menyebut angka sebagai satu nombor"
+     },
+     "why": {
+      "en": "After the point, say the figures one by one.",
+      "ja": "小数点の後は一つずつ読みます。",
+      "ja_en": "After the point, read figures one by one.",
+      "ms": "Selepas titik, sebut angka satu demi satu."
+     }
+    },
+    {
+     "text": "dot twenty-five",
+     "meaning": {
+      "en": "dot twenty-five = dot is for web addresses",
+      "ja": "dot twenty-five ＝ dot はウェブのアドレスに使う",
+      "ja_en": "dot twenty-five = dot is for web addresses",
+      "ms": "dot twenty-five = dot untuk alamat web"
+     },
+     "why": {
+      "en": "After the point, say the figures one by one.",
+      "ja": "小数点の後は一つずつ読みます。",
+      "ja_en": "After the point, read figures one by one.",
+      "ms": "Selepas titik, sebut angka satu demi satu."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After the point, say each figure: 3.14 = three point one four. per cent never takes -s.",
+    "ja": "小数点の後は一つずつ読みます：3.14 ＝ three point one four。per cent に -s はつきません。",
+    "ja_en": "After the point, read one by one: 3.14 = three point one four. per cent never takes -s.",
+    "ms": "Selepas titik, sebut satu demi satu: 3.14 = three point one four. per cent tidak mengambil -s."
+   }
+  },
+  {
+   "id": "amounts-44",
+   "type": "fix",
+   "band": 3,
+   "topic": "shares",
+   "context": "Talking about a discount",
+   "sentence": "Members get a discount of twenty [per cents].",
+   "options": [
+    {
+     "text": "per cent",
+     "meaning": {
+      "en": "per cent = out of a hundred",
+      "ja": "per cent ＝ パーセント",
+      "ja_en": "per cent = per cent",
+      "ms": "per cent = peratus"
+     },
+     "why": {
+      "en": "per cent is how the number is read or written.",
+      "ja": "数の読み方・書き方として per cent が正しいです。",
+      "ja_en": "per cent is right as the reading/writing of the number.",
+      "ms": "per cent cara nombor itu disebut atau ditulis."
+     }
+    },
+    {
+     "text": "percentage",
+     "meaning": {
+      "en": "percentage = the share, with no number before it",
+      "ja": "percentage ＝ 割合（前に数を置かない）",
+      "ja_en": "percentage = percentage (no number before it)",
+      "ms": "percentage = peratusan, tanpa nombor di hadapan"
+     },
+     "why": {
+      "en": "per cent takes no -s, and percentage needs no number before it.",
+      "ja": "per cent に -s はつかず、percentage の前に数は置きません。",
+      "ja_en": "per cent takes no -s; no number goes before percentage.",
+      "ms": "per cent tiada -s, dan percentage tidak didahului nombor."
+     }
+    },
+    {
+     "text": "percentages",
+     "meaning": {
+      "en": "percentages = the share, with no number before it",
+      "ja": "percentages ＝ 割合（前に数を置かない）",
+      "ja_en": "percentages = percentage (no number before it)",
+      "ms": "percentages = peratusan, tanpa nombor di hadapan"
+     },
+     "why": {
+      "en": "per cent takes no -s, and percentage needs no number before it.",
+      "ja": "per cent に -s はつかず、percentage の前に数は置きません。",
+      "ja_en": "per cent takes no -s; no number goes before percentage.",
+      "ms": "per cent tiada -s, dan percentage tidak didahului nombor."
+     }
+    }
+   ],
+   "corrected": "Members get a discount of twenty per cent.",
+   "rule": {
+    "en": "After the point, say each figure: 3.14 = three point one four. per cent never takes -s.",
+    "ja": "小数点の後は一つずつ読みます：3.14 ＝ three point one four。per cent に -s はつきません。",
+    "ja_en": "After the point, read one by one: 3.14 = three point one four. per cent never takes -s.",
+    "ms": "Selepas titik, sebut satu demi satu: 3.14 = three point one four. per cent tidak mengambil -s."
+   }
+  },
+  {
+   "id": "amounts-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "shares",
+   "context": "Sales went from 100 to 120",
+   "prompt": "Sales rose ___ 20, from 100 to 120.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = no later than; or the size of a change",
+      "ja": "by ＝ 〜までに、〜だけ（差）",
+      "ja_en": "by = by; by (difference)",
+      "ms": "by = selewat-lewatnya; atau sebanyak"
+     },
+     "why": {
+      "en": "by fits: the change, or the end point.",
+      "ja": "「増えた分」か「行き着いた数」かに by が合っています。",
+      "ja_en": "by matches \"the amount of change\" or \"the number reached\".",
+      "ms": "by sesuai: jumlah perubahan, atau titik akhir."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the end point",
+      "ja": "to ＝ 〜に（行き着く数）",
+      "ja_en": "to = to (the number reached)",
+      "ms": "to = kepada, titik akhir"
+     },
+     "why": {
+      "en": "to mixes up the change and the end point.",
+      "ja": "to だと「増えた分」と「行き着いた数」が逆です。",
+      "ja_en": "With to, the change and the end point are swapped.",
+      "ms": "to mencampuradukkan perubahan dengan titik akhir."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = together",
+      "ja": "with ＝ 〜といっしょに",
+      "ja_en": "with = together with",
+      "ms": "with = bersama"
+     },
+     "why": {
+      "en": "with isn't used for a change in a number. Use by, from and to.",
+      "ja": "数の変化に with は使いません。by, from, to を使います。",
+      "ja_en": "with isn't used for change in number. Use by, from, to.",
+      "ms": "with tidak digunakan untuk perubahan nombor. Guna by, from dan to."
+     }
+    }
+   ],
+   "rule": {
+    "en": "rise by 10 = the change. rise to 10 = where it ends. from 8 to 10 = start and end.",
+    "ja": "rise by 10 ＝ 10だけ増える。rise to 10 ＝ 10になる。from 8 to 10 ＝ 8から10へ。",
+    "ja_en": "rise by 10 = increase by 10. rise to 10 = become 10. from 8 to 10 = from 8 to 10.",
+    "ms": "rise by 10 = naik sebanyak 10. rise to 10 = naik kepada 10. from 8 to 10 = daripada 8 kepada 10."
+   }
+  },
+  {
+   "id": "amounts-46",
+   "type": "choose",
+   "band": 4,
+   "topic": "shares",
+   "context": "The price was RM80 and is now RM60",
+   "prompt": "The price fell ___ RM60.",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the end point",
+      "ja": "to ＝ 〜に（行き着く数）",
+      "ja_en": "to = to (the number reached)",
+      "ms": "to = kepada, titik akhir"
+     },
+     "why": {
+      "en": "to fits: the change, or the end point.",
+      "ja": "「増えた分」か「行き着いた数」かに to が合っています。",
+      "ja_en": "to matches \"the amount of change\" or \"the number reached\".",
+      "ms": "to sesuai: jumlah perubahan, atau titik akhir."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = no later than; or the size of a change",
+      "ja": "by ＝ 〜までに、〜だけ（差）",
+      "ja_en": "by = by; by (difference)",
+      "ms": "by = selewat-lewatnya; atau sebanyak"
+     },
+     "why": {
+      "en": "by mixes up the change and the end point.",
+      "ja": "by だと「増えた分」と「行き着いた数」が逆です。",
+      "ja_en": "With by, the change and the end point are swapped.",
+      "ms": "by mencampuradukkan perubahan dengan titik akhir."
+     }
+    },
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = up to that time",
+      "ja": "until ＝ 〜までずっと",
+      "ja_en": "until = until",
+      "ms": "until = sehingga"
+     },
+     "why": {
+      "en": "until isn't used for a change in a number. Use by, from and to.",
+      "ja": "数の変化に until は使いません。by, from, to を使います。",
+      "ja_en": "until isn't used for change in number. Use by, from, to.",
+      "ms": "until tidak digunakan untuk perubahan nombor. Guna by, from dan to."
+     }
+    }
+   ],
+   "rule": {
+    "en": "rise by 10 = the change. rise to 10 = where it ends. from 8 to 10 = start and end.",
+    "ja": "rise by 10 ＝ 10だけ増える。rise to 10 ＝ 10になる。from 8 to 10 ＝ 8から10へ。",
+    "ja_en": "rise by 10 = increase by 10. rise to 10 = become 10. from 8 to 10 = from 8 to 10.",
+    "ms": "rise by 10 = naik sebanyak 10. rise to 10 = naik kepada 10. from 8 to 10 = daripada 8 kepada 10."
+   }
+  },
+  {
+   "id": "amounts-47",
+   "type": "fix",
+   "band": 4,
+   "topic": "shares",
+   "context": "A project update: 75% is done",
+   "sentence": "About [three fours] of the work is finished.",
+   "options": [
+    {
+     "text": "three quarters",
+     "meaning": {
+      "en": "three quarters = three of four equal parts",
+      "ja": "three quarters ＝ 4分の3",
+      "ja_en": "three quarters = three quarters",
+      "ms": "three quarters = tiga suku"
+     },
+     "why": {
+      "en": "three quarters is the right form of the fraction.",
+      "ja": "分数の形として three quarters が正しいです。",
+      "ja_en": "three quarters is right as the form of a fraction.",
+      "ms": "three quarters bentuk pecahan yang betul."
+     }
+    },
+    {
+     "text": "four thirds",
+     "meaning": {
+      "en": "four thirds = more than one whole",
+      "ja": "four thirds ＝ 3分の4",
+      "ja_en": "four thirds = four thirds",
+      "ms": "four thirds = empat pertiga"
+     },
+     "why": {
+      "en": "four thirds turns the fraction upside down or gives another number.",
+      "ja": "four thirds だと分子と分母が逆か、別の数になります。",
+      "ja_en": "With four thirds, numerator and denominator are reversed, or it's another number.",
+      "ms": "four thirds menterbalikkan pecahan atau memberi nombor lain."
+     }
+    },
+    {
+     "text": "three four",
+     "meaning": {
+      "en": "three four = not a fraction",
+      "ja": "three four ＝ 分数ではない",
+      "ja_en": "three four = not a fraction",
+      "ms": "three four = bukan pecahan"
+     },
+     "why": {
+      "en": "The bottom number must be third, fourth or fifth, not three, four or five.",
+      "ja": "分母は three, four, five ではなく third, fourth, fifth です。",
+      "ja_en": "The denominator is third, fourth, fifth, not three, four, five.",
+      "ms": "Penyebut mesti third, fourth atau fifth, bukan three, four atau five."
+     }
+    }
+   ],
+   "corrected": "About three quarters of the work is finished.",
+   "rule": {
+    "en": "a half, a third, a quarter, two thirds. The top number is normal, the bottom one is third, fourth, fifth, with -s above one.",
+    "ja": "a half, a third, a quarter, two thirds。分子はふつうの数、分母は third, fourth, fifth。分子が2以上なら -s。",
+    "ja_en": "a half, a third, a quarter, two thirds. Numerator is a normal number, denominator third, fourth, fifth; -s if numerator is 2 or more.",
+    "ms": "a half, a third, a quarter, two thirds. Pengangka nombor biasa, penyebut third, fourth, fifth, dengan -s jika lebih daripada satu."
+   }
+  },
+  {
+   "id": "amounts-48",
+   "type": "build",
+   "band": 2,
+   "topic": "shares",
+   "context": "Ordering for a small group",
+   "target": "Half of us want tea and half want coffee.",
+   "distractors": [
+    "second",
+    "halfs"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "a half, a third, a quarter, two thirds. The top number is normal, the bottom one is third, fourth, fifth, with -s above one.",
+    "ja": "a half, a third, a quarter, two thirds。分子はふつうの数、分母は third, fourth, fifth。分子が2以上なら -s。",
+    "ja_en": "a half, a third, a quarter, two thirds. Numerator is a normal number, denominator third, fourth, fifth; -s if numerator is 2 or more.",
+    "ms": "a half, a third, a quarter, two thirds. Pengangka nombor biasa, penyebut third, fourth, fifth, dengan -s jika lebih daripada satu."
+   }
+  },
+  {
+   "id": "amounts-49",
+   "type": "build",
+   "band": 4,
+   "topic": "shares",
+   "context": "A market report",
+   "target": "Prices rose by three per cent to a new high.",
+   "distractors": [
+    "with",
+    "cents"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "rise by 10 = the change. rise to 10 = where it ends. from 8 to 10 = start and end.",
+    "ja": "rise by 10 ＝ 10だけ増える。rise to 10 ＝ 10になる。from 8 to 10 ＝ 8から10へ。",
+    "ja_en": "rise by 10 = increase by 10. rise to 10 = become 10. from 8 to 10 = from 8 to 10.",
+    "ms": "rise by 10 = naik sebanyak 10. rise to 10 = naik kepada 10. from 8 to 10 = daripada 8 kepada 10."
+   }
+  }
+ ]
+}

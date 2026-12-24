@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { applyFix, bandDistance, feedsLevel, fixDisplay, isStretch, itemScore, parseFix, pickRound, tx } from '../../src/focus/logic';
 import { recordScored, recordTalk, unitRecord } from '../../src/focus/record';
+import { TROUBLE_PACKS } from '../../src/classlesson/plan';
 import { getProfile, update } from '../../src/store';
 import { initialLevel } from '../../src/level';
 import { FOCUS_BANDS, SAY_RATINGS, type EmailPack, type FocusBand, type GrammarPack, type TalkPack, type Text3 } from '../../src/focus/types';
@@ -146,7 +147,7 @@ describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
   // Trouble spots for Japanese speakers (Sam, 12 Dec 2026): their own shelf on Focus home.
   // 45 items each, 15 per band; the variety pass (Sam, 22 Dec 2026) added items where a topic had fewer than 6.
   it('trouble-spot grammar packs: 45 items or more, 15 to 18 per band, all three item types, on the trouble shelf', () => {
-    for (const id of ['articles', 'countables', 'in-on-at', 'present-perfect']) {
+    for (const id of TROUBLE_PACKS.filter((x) => x !== 'sounds')) {
       const g = read<GrammarPack>(`${id}.json`);
       expect(g.group, id).toBe('trouble');
       expect(g.items.length, id).toBeGreaterThanOrEqual(45);
@@ -155,6 +156,7 @@ describe('Focus content (Sam, 15 Nov 2026 brief)', () => {
         expect(n, `${id} band ${b}`).toBeGreaterThanOrEqual(15);
         expect(n, `${id} band ${b}`).toBeLessThanOrEqual(18);
       }
+      for (const k of Object.keys(g.topics)) expect(g.items.filter((i) => i.topic === k).length, `${id} ${k}`).toBeGreaterThanOrEqual(6);
       expect(new Set(g.items.map((i) => i.type))).toEqual(new Set(['choose', 'fix', 'build']));
       for (const i of g.items) if (i.type === 'fix') expect(applyFix(i.sentence, i.options[0].text), i.id).toBe(i.corrected);
     }
