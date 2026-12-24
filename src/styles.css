@@ -1061,6 +1061,8 @@ mark.focus-sound { font-weight: 700; }
 .exam-letters { flex-direction: row; }
 .exam-letters .quiz-option { flex: 1; text-align: center; font-weight: 600; }
 .exam-listen .row { flex-wrap: wrap; }
+.exam-photo { display: block; width: 100%; height: auto; max-width: 560px; margin: 0 auto 10px; border-radius: 12px; border: 1px solid var(--line); }
+.exam-miss .exam-photo { max-width: 280px; margin: 6px 0; }
 .exam-script { margin-top: 10px; }
 .exam-script p { margin: 0.4em 0; line-height: 1.55; }
 .exam-miss .exam-script { border-left: 3px solid var(--line); padding-left: 10px; }

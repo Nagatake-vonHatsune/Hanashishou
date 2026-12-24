@@ -14,12 +14,12 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Focus grammar packs and trouble spots | 1073 | 95 | 6 | 0 (0) |
 | Lesson items | 1340 | 27 | 20 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
-| Exam practice (reading and listening) | 1039 | 61 | 6 | 0 (0) |
+| Exam practice (reading and listening) | 1111 | 67 | 6 | 0 (0) |
 | Level Check | 360 | 45 | 8 | 0 (0) |
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **4558** | **497** | | |
+| **All** | **4630** | **503** | | |
 
 ## Allowlist
 
@@ -202,6 +202,8 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `exam:ja:not-true` | Japanese | 8 |
 | `exam:ja:particle` | Japanese | 16 |
 | `exam:ja:pattern` | Japanese | 28 |
+| `exam:ja:photo-people` | Japanese | 14 |
+| `exam:ja:photo-things` | Japanese | 10 |
 | `exam:ja:purpose` | Japanese | 7 |
 | `exam:ja:respond` | Japanese | 44 |
 | `exam:ja:synonym` | Japanese | 9 |
@@ -227,6 +229,8 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `exam:ms:main-idea` | Malay | 7 |
 | `exam:ms:not-true` | Malay | 8 |
 | `exam:ms:passive` | Malay | 14 |
+| `exam:ms:photo-people` | Malay | 14 |
+| `exam:ms:photo-things` | Malay | 10 |
 | `exam:ms:preposition` | Malay | 16 |
 | `exam:ms:pronoun` | Malay | 6 |
 | `exam:ms:purpose` | Malay | 7 |
@@ -234,6 +238,8 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `exam:ms:synonym` | Malay | 9 |
 | `exam:ms:vocabulary` | Malay | 25 |
 | `exam:not-true` | English | 7 |
+| `exam:photo-people` | English | 14 |
+| `exam:photo-things` | English | 10 |
 | `exam:preposition` | English | 15 |
 | `exam:pronoun` | English | 10 |
 | `exam:purpose` | English | 6 |

@@ -1,5 +1,5 @@
 // Exam practice (試験対策): reading and listening for every learnt language. Original items only (content/exam/<lang>).
-// For English the parts follow the TOEIC Listening & Reading test (2 to 7); Malay and Japanese are general practice in the
+// For English the parts follow the TOEIC Listening & Reading test (1 to 7); Malay and Japanese are general practice in the
 // same formats, without part numbers. Practice mode gives feedback after each answer; timed mode keeps the test's pace,
 // plays each recording once and gives feedback at the end. Listening is read by the device's voice (none: the words show).
 // Results stay on the device. Nothing here is an official score, and the screen says so.
@@ -18,13 +18,13 @@ import { clock, guideFor, LETTERS, percent, pickSession, questionsOf, shuffleSes
 import { examRuns, examSeen, recordExamAnswers, saveRun } from '../exam/record';
 import { MIXED_SIZE_LIST, MIXED_SIZES, mixedKind, parseMixedKind } from '../exam/mixed';
 import { MixedTest } from './MixedTest';
-import { EXAM_PARTS, isListening, LISTENING_KINDS, optionCount, READING_KINDS, type ExamBank, type ExamDoc, type ExamKind, type ExamMode, type ExamQuestion, type ExamSet } from '../exam/types';
+import { EXAM_PARTS, isListening, LISTENING_KINDS, optionCount, pictureSrc, PICTURE_SIZE, READING_KINDS, spokenOptions, type ExamBank, type ExamDoc, type ExamKind, type ExamMode, type ExamPicture, type ExamQuestion, type ExamSet } from '../exam/types';
 
 const parseKind = (k?: string): ExamKind | undefined => (k === 'mini' || k === 'listen' ? k : EXAM_PARTS.find((p) => String(p) === k));
 /** A string that names the English test, or its general version for a language whose practice follows no test. */
 export const examText = (key: string, vars?: Record<string, string | number>, target: string = currentTarget()) => t(target === 'en' ? key : `${key}.general`, vars);
 /** "Part 5: Sentences" for English, "Sentences" for the others. */
-export const kindName = (kind: ExamKind | 'mixed', target: string = currentTarget()) => (typeof kind === 'number' ? examText(`exam.kind.${kind}`, undefined, target) : t(`exam.kind.${kind}`));
+export const kindName = (kind: ExamKind | 'mixed' | 'mock', target: string = currentTarget()) => (typeof kind === 'number' ? examText(`exam.kind.${kind}`, undefined, target) : t(`exam.kind.${kind}`));
 const parseMode = (m?: string): ExamMode => (m === 'timed' ? 'timed' : 'practice');
 
 function Head({ title, back }: { title: string; back: string }) {
@@ -218,18 +218,26 @@ function DocView({ doc, set, first, answers, reveal }: { doc: ExamDoc; set: Exam
   );
 }
 
-/** The spoken lines of a set, each with its speaker's number (0 for the first), and Part 2's answers after the question. */
+/** A Part 1 picture. Its alt text names the place and roughly what is there, without giving the answer away. */
+export function ExamPhoto({ picture }: { picture: ExamPicture }) {
+  const { settings } = useProfile();
+  return <img class="exam-photo" src={pictureSrc(picture)} {...PICTURE_SIZE} alt={picture.alt[settings.uiLang] || picture.alt.en} decoding="async" data-testid="exam-photo" />;
+}
+
+/** The spoken lines of a set, each with its speaker's number (0 for the first): Part 2's answers come after the question, and
+ *  Part 1 is its four sentences in one voice. */
 const spokenLines = (set: ExamSet) => {
   const names = [...new Set((set.script ?? []).map((l) => l.who ?? ''))];
   const lines = (set.script ?? []).map((l) => ({ text: l.text, who: names.indexOf(l.who ?? '') }));
   // Part 2: the answers come from the other person, each after its letter. The full stop makes the voice pause.
-  return set.part === 2 ? [...lines, ...set.questions[0].options.map((o, i) => ({ text: `${LETTERS[i]}. ${o}`, who: 1 }))] : lines;
+  return spokenOptions(set.part) ? [...lines, ...set.questions[0].options.map((o, i) => ({ text: `${LETTERS[i]}. ${o}`, who: set.part === 1 ? 0 : 1 }))] : lines;
 };
 
 /** The written version of what was heard. */
 export function Transcript({ set }: { set: ExamSet }) {
   return (
     <div class="exam-script" lang={currentTarget()} data-testid="exam-script">
+      {set.part === 1 && set.questions[0].options.map((o, i) => <p key={`o${i}`}><strong>({LETTERS[i]})</strong> <span>{o}</span></p>)}
       {(set.script ?? []).map((l, i) => (
         <p key={i}>
           {l.who && <strong>{l.who}: </strong>}
@@ -256,7 +264,8 @@ function ListenCard({ set, mode, done, played }: { set: ExamSet; mode: ExamMode;
       setPlays((n) => n + 1);
     }
   };
-  const written = !voice || words || (done && !once);
+  // Part 1's words are its four answers, which the buttons show once it is answered or when there is no voice.
+  const written = set.part === 1 ? !!voice && words && !done : !voice || words || (done && !once);
   return (
     <section class="card exam-listen" data-testid="exam-listen">
       {set.scene && <p class="muted">{txIn(set.scene, settings.uiLang)}</p>}
@@ -282,11 +291,12 @@ export function SetView({ set, first, answers, mode, onPick, played }: { set: Ex
   useVoices();
   const target = currentTarget();
   const listening = isListening(set.part);
-  // Part 2's answers are only heard: the buttons carry letters until the question is answered (or there is no voice to hear).
-  const heardOnly = (shown: boolean) => set.part === 2 && !shown && !!currentVoice();
+  // The answers of Parts 1 and 2 are only heard: the buttons carry letters until the question is answered (or there is no voice to hear).
+  const heardOnly = (shown: boolean) => spokenOptions(set.part) && !shown && !!currentVoice();
   return (
     <div class="exam-set" data-testid="exam-set" data-part={set.part}>
-      <ActionLine kind={listening ? 'listen' : 'exam'} text={listening ? t(set.part === 2 ? 'exam.listen.do2' : 'exam.listen.do') : set.docs?.length ? undefined : t('exam.mixed.choose')} />
+      <ActionLine kind={listening ? 'listen' : 'exam'} text={listening ? t(set.part === 1 ? 'exam.listen.do1' : set.part === 2 ? 'exam.listen.do2' : 'exam.listen.do') : set.docs?.length ? undefined : t('exam.mixed.choose')} />
+      {set.picture && <ExamPhoto picture={set.picture} />}
       {listening && <ListenCard set={set} mode={mode} done={set.questions.every((q) => answers[q.id] !== undefined)} played={played} />}
       {(set.docs ?? []).map((d, i) => <DocView key={i} doc={d} set={set} first={first} answers={answers} reveal={mode === 'practice'} />)}
       {set.questions.map((q, qi) => {
@@ -296,7 +306,7 @@ export function SetView({ set, first, answers, mode, onPick, played }: { set: Ex
         const shown = mode === 'practice' && answered;
         return (
           <section key={q.id} class="exam-q" aria-labelledby={`q-${q.id}`} data-testid="exam-question">
-            <p class="exam-q-prompt" id={`q-${q.id}`} lang={set.part === 6 || set.part === 2 ? undefined : target}>
+            <p class="exam-q-prompt" id={`q-${q.id}`} lang={q.prompt ? target : undefined}>
               <strong>{n}.</strong> <span>{questionText(set, q, n)}</span>
             </p>
             <div class={`quiz-options${heardOnly(shown) ? ' exam-letters' : ''}`} lang={target}>
@@ -328,9 +338,9 @@ export function SetView({ set, first, answers, mode, onPick, played }: { set: Ex
   );
 }
 
-/** What a question asks, in words: Part 6 and Part 2 questions have no text of their own. */
+/** What a question asks, in words: the questions of Parts 1, 2 and 6 have no text of their own. */
 export const questionText = (set: ExamSet, q: ExamQuestion, n: number) =>
-  set.part === 6 ? t('exam.blank', { n }) : set.part === 2 ? t('exam.listen.ask2', { last: LETTERS[optionCount(2) - 1] }) : (q.prompt ?? '').replace('___', '_______');
+  set.part === 6 ? t('exam.blank', { n }) : set.part === 1 ? t('exam.listen.ask1', { last: LETTERS[optionCount(1) - 1] }) : set.part === 2 ? t('exam.listen.ask2', { last: LETTERS[optionCount(2) - 1] }) : (q.prompt ?? '').replace('___', '_______');
 
 function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { sets: ExamSet[]; answers: Record<string, number>; score: ExamScore; seconds: number; kind: ExamKind; mode: ExamMode; onAgain: () => void }) {
   const { settings } = useProfile();
@@ -363,8 +373,8 @@ function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { s
           <h2 id="exam-review" class="card-kicker">{t('exam.review')}</h2>
           {misses.map(({ n: num, set, q }) => (
             <div key={q.id} class="exam-miss" data-testid="exam-miss">
-              {isListening(set.part) && <Transcript set={set} />}
-              <p lang={set.part === 6 || set.part === 2 ? undefined : currentTarget()}><strong>{num}.</strong> <span>{questionText(set, q, num)}</span></p>
+              {set.picture ? <ExamPhoto picture={set.picture} /> : isListening(set.part) && <Transcript set={set} />}
+              <p lang={q.prompt ? currentTarget() : undefined}><strong>{num}.</strong> <span>{questionText(set, q, num)}</span></p>
               <p class="small">
                 {answers[q.id] === undefined ? t('exam.noAnswer') : t('exam.yours', { letter: LETTERS[answers[q.id]], text: q.options[answers[q.id]] })}
                 {' · '}

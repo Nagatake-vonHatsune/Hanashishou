@@ -71,7 +71,7 @@ function examQuestions(target: string): Question[] {
     const bank = readJson<ExamBank>(f);
     for (const set of bank.sets)
       for (const q of set.questions) {
-        const asks = q.prompt ?? (set.part === 2 ? set.script?.map((l) => l.text).join(' ') : undefined) ?? set.id;
+        const asks = q.prompt ?? (set.part === 2 ? set.script?.map((l) => l.text).join(' ') : undefined) ?? (set.part === 1 ? `picture ${String(set.picture)}` : undefined) ?? set.id;
         out.push({ kind: 'exam', target, id: q.id, concept: examConcept(q, target), text: norm(`${asks} ${q.options.join('|')}`), source: rel(f) });
       }
   }

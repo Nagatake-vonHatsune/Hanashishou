@@ -1,0 +1,556 @@
+{
+  "sets": [
+    {
+      "id": "ja-p1-001",
+      "part": 1,
+      "band": 2,
+      "picture": "watering",
+      "questions": [
+        {
+          "id": "ja-p1-001-q1",
+          "options": [
+            "女の人が水を飲んでいます。",
+            "女の人が花を買っています。",
+            "女の人が窓をふいています。",
+            "女の人が植物に水をやっています。"
+          ],
+          "answer": 3,
+          "skill": "photo-people",
+          "why": {
+            "en": "She is giving the plant water: 水をやる. 水を飲む (drink water) shares the word 水, but she is not drinking.",
+            "ms": "Dia memberi air kepada pokok: 水をやる. 水を飲む (minum air) juga ada perkataan 水, tetapi dia tidak minum."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-002",
+      "part": 1,
+      "band": 2,
+      "picture": "boxstairs",
+      "questions": [
+        {
+          "id": "ja-p1-002-q1",
+          "options": [
+            "男の人が階段に座って休んでいます。",
+            "男の人が箱を持って階段を上がっています。",
+            "男の人が階段を下りながら電話をしています。",
+            "男の人が箱の中に本を入れています。"
+          ],
+          "answer": 1,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is going up the stairs with a box. 上がる is go up; 下りる is go down.",
+            "ms": "Dia menaiki tangga sambil membawa kotak. 上がる ialah naik; 下りる ialah turun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-003",
+      "part": 1,
+      "band": 2,
+      "picture": "pouring",
+      "questions": [
+        {
+          "id": "ja-p1-003-q1",
+          "options": [
+            "女の人がパンを切っています。",
+            "女の人がお茶をいれています。",
+            "女の人が棚にカップを並べています。",
+            "女の人がコップを洗っています。"
+          ],
+          "answer": 1,
+          "skill": "photo-people",
+          "why": {
+            "en": "She is pouring tea: お茶をいれる. The cups are already on the shelf; she is not lining them up now.",
+            "ms": "Dia sedang menuang teh: お茶をいれる. Cawan memang sudah tersusun di rak; dia tidak sedang menyusunnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-004",
+      "part": 1,
+      "band": 3,
+      "picture": "bikerepair",
+      "questions": [
+        {
+          "id": "ja-p1-004-q1",
+          "options": [
+            "男の人が自転車を押して歩いています。",
+            "自転車が木に立てかけてあります。",
+            "男の人が自転車に乗っています。",
+            "男の人が自転車を直しています。"
+          ],
+          "answer": 3,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is fixing the bicycle: 直す. It is upside down, so he is neither riding it nor pushing it.",
+            "ms": "Dia sedang membaiki basikal: 直す. Basikal itu terbalik, jadi dia tidak menunggang atau menolaknya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-005",
+      "part": 1,
+      "band": 2,
+      "picture": "handshake",
+      "questions": [
+        {
+          "id": "ja-p1-005-q1",
+          "options": [
+            "二人がドアを開けています。",
+            "二人が手を振っています。",
+            "二人が握手をしています。",
+            "二人が名刺を交換しています。"
+          ],
+          "answer": 2,
+          "skill": "photo-people",
+          "why": {
+            "en": "They are shaking hands: 握手をする. 手を振る is to wave, and no cards can be seen.",
+            "ms": "Mereka berjabat tangan: 握手をする. 手を振る ialah melambai, dan tiada kad nama kelihatan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-006",
+      "part": 1,
+      "band": 3,
+      "picture": "lightbulb",
+      "questions": [
+        {
+          "id": "ja-p1-006-q1",
+          "options": [
+            "女の人が電球を取り替えています。",
+            "女の人が壁に絵を掛けています。",
+            "女の人がはしごを片付けています。",
+            "女の人が電気屋で働いています。"
+          ],
+          "answer": 0,
+          "skill": "photo-people",
+          "why": {
+            "en": "She is replacing the bulb. The picture is already on the wall (掛けてあります), so she is not hanging it now (掛けています).",
+            "ms": "Dia sedang menukar mentol. Gambar memang sudah tergantung (掛けてあります), jadi dia tidak sedang menggantungnya (掛けています)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-007",
+      "part": 1,
+      "band": 3,
+      "picture": "busqueue",
+      "questions": [
+        {
+          "id": "ja-p1-007-q1",
+          "options": [
+            "停留所で人が並んで待っています。",
+            "運転手が切符を集めています。",
+            "乗客がバスから降りています。",
+            "全員がベンチに座っています。"
+          ],
+          "answer": 0,
+          "skill": "photo-people",
+          "why": {
+            "en": "People are waiting in line: 並んで待つ. The bench is empty and there is no bus yet.",
+            "ms": "Orang ramai beratur menunggu: 並んで待つ. Bangku kosong dan bas belum ada."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-008",
+      "part": 1,
+      "band": 2,
+      "picture": "sweeping",
+      "questions": [
+        {
+          "id": "ja-p1-008-q1",
+          "options": [
+            "男の人が木を切っています。",
+            "男の人が落ち葉を掃いています。",
+            "男の人が木の葉を食べています。",
+            "男の人がドアに鍵をかけています。"
+          ],
+          "answer": 1,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is sweeping fallen leaves: 掃く (はく). The tree is there, but he is not cutting it.",
+            "ms": "Dia menyapu daun yang gugur: 掃く (はく). Memang ada pokok, tetapi dia tidak menebangnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-009",
+      "part": 1,
+      "band": 2,
+      "picture": "cooking",
+      "questions": [
+        {
+          "id": "ja-p1-009-q1",
+          "options": [
+            "男の人が皿を洗っています。",
+            "男の人が注文を取っています。",
+            "男の人が冷蔵庫を開けています。",
+            "男の人が料理をしています。"
+          ],
+          "answer": 3,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is cooking: 料理をする. No plates, customers or fridge can be seen.",
+            "ms": "Dia sedang memasak: 料理をする. Tiada pinggan, pelanggan atau peti sejuk kelihatan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-010",
+      "part": 1,
+      "band": 3,
+      "picture": "topshelf",
+      "questions": [
+        {
+          "id": "ja-p1-010-q1",
+          "options": [
+            "本が床にたくさん積んであります。",
+            "女の人が本を箱に詰めているところです。",
+            "女の人が棚の上の本を取ろうとしています。",
+            "女の人がいすに座って本を読んでいます。"
+          ],
+          "answer": 2,
+          "skill": "photo-people",
+          "why": {
+            "en": "She is about to take a book: 取ろうとしている. She is standing, not sitting and reading, and no books are on the floor.",
+            "ms": "Dia hampir mengambil buku: 取ろうとしている. Dia berdiri, bukan duduk membaca, dan tiada buku di lantai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-011",
+      "part": 1,
+      "band": 3,
+      "picture": "presenting",
+      "questions": [
+        {
+          "id": "ja-p1-011-q1",
+          "options": [
+            "全員がテーブルの周りに立っています。",
+            "聞いている人たちが部屋を出ていくところです。",
+            "女の人がグラフを指して説明しています。",
+            "女の人が資料を配っています。"
+          ],
+          "answer": 2,
+          "skill": "photo-people",
+          "why": {
+            "en": "She is pointing at the graph: 指す (さす). The three listeners are sitting.",
+            "ms": "Dia menunjuk ke arah graf: 指す (さす). Tiga pendengar itu sedang duduk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-012",
+      "part": 1,
+      "band": 3,
+      "picture": "mechanic",
+      "questions": [
+        {
+          "id": "ja-p1-012-q1",
+          "options": [
+            "男の人が車を運転しています。",
+            "工具が床に散らかっています。",
+            "男の人が車を洗っています。",
+            "男の人が車のエンジンを調べています。"
+          ],
+          "answer": 3,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is checking the engine: 調べる. The tools are on the wall, not scattered on the floor.",
+            "ms": "Dia memeriksa enjin: 調べる. Alat ada di dinding, bukan berselerak di lantai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-013",
+      "part": 1,
+      "band": 2,
+      "picture": "readingmap",
+      "questions": [
+        {
+          "id": "ja-p1-013-q1",
+          "options": [
+            "二人が道を渡っています。",
+            "二人が地図を持っています。",
+            "二人が建物に入るところです。",
+            "二人が写真を撮っています。"
+          ],
+          "answer": 1,
+          "skill": "photo-people",
+          "why": {
+            "en": "They are holding a map: 地図 (ちず). They are standing still and have no camera.",
+            "ms": "Mereka memegang peta: 地図 (ちず). Mereka tidak bergerak dan tiada kamera."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-014",
+      "part": 1,
+      "band": 2,
+      "picture": "laptop",
+      "questions": [
+        {
+          "id": "ja-p1-014-q1",
+          "options": [
+            "男の人がパソコンを使っています。",
+            "男の人がコーヒーを飲んでいます。",
+            "男の人が窓を閉めています。",
+            "男の人が本を並べています。"
+          ],
+          "answer": 0,
+          "skill": "photo-people",
+          "why": {
+            "en": "He is using a computer. The mug is on the desk, so he is not drinking now.",
+            "ms": "Dia menggunakan komputer. Cawan ada di atas meja, jadi dia tidak sedang minum."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-015",
+      "part": 1,
+      "band": 3,
+      "picture": "stackedchairs",
+      "questions": [
+        {
+          "id": "ja-p1-015-q1",
+          "options": [
+            "いすが重ねて置いてあります。",
+            "いすに人が座っています。",
+            "いすがテーブルの周りに並んでいます。",
+            "テーブルに料理が並んでいます。"
+          ],
+          "answer": 0,
+          "skill": "photo-things",
+          "why": {
+            "en": "The chairs have been left stacked: 重ねて置いてある. They are not around the table, and nobody is there.",
+            "ms": "Kerusi diletakkan bertindih: 重ねて置いてある. Kerusi tidak mengelilingi meja, dan tiada sesiapa di situ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-016",
+      "part": 1,
+      "band": 2,
+      "picture": "bikerow",
+      "questions": [
+        {
+          "id": "ja-p1-016-q1",
+          "options": [
+            "フェンスがペンキで塗られているところです。",
+            "自転車が道に倒れています。",
+            "自転車が一列に並んでいます。",
+            "子どもが自転車に乗っています。"
+          ],
+          "answer": 2,
+          "skill": "photo-things",
+          "why": {
+            "en": "The bicycles are lined up in a row. None has fallen over, and no people can be seen.",
+            "ms": "Basikal tersusun sebaris. Tiada yang tumbang, dan tiada orang kelihatan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-017",
+      "part": 1,
+      "band": 3,
+      "picture": "boats",
+      "questions": [
+        {
+          "id": "ja-p1-017-q1",
+          "options": [
+            "漁師が魚を降ろしています。",
+            "船がロープでつながれています。",
+            "船が沖を走っています。",
+            "乗客が船に乗るところです。"
+          ],
+          "answer": 1,
+          "skill": "photo-things",
+          "why": {
+            "en": "The boats are tied up: つながれている. They are not sailing, and nobody is there.",
+            "ms": "Bot diikat: つながれている. Bot tidak belayar, dan tiada sesiapa di situ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-018",
+      "part": 1,
+      "band": 3,
+      "picture": "meetingroom",
+      "questions": [
+        {
+          "id": "ja-p1-018-q1",
+          "options": [
+            "いすが部屋の隅に重ねてあります。",
+            "部屋で会議が行われています。",
+            "スクリーンが取り外されるところです。",
+            "テーブルの上にパソコンが置いてあります。"
+          ],
+          "answer": 3,
+          "skill": "photo-things",
+          "why": {
+            "en": "A computer has been put on the table: 置いてある. Nobody is in the room, so there is no meeting.",
+            "ms": "Sebuah komputer diletakkan di atas meja: 置いてある. Tiada orang di dalam bilik, jadi tiada mesyuarat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-019",
+      "part": 1,
+      "band": 2,
+      "picture": "fruitstall",
+      "questions": [
+        {
+          "id": "ja-p1-019-q1",
+          "options": [
+            "かごの中には何も入っていません。",
+            "店の人が果物の重さを量っています。",
+            "客が果物を選んでいるところです。",
+            "果物がかごに入れて並べてあります。"
+          ],
+          "answer": 3,
+          "skill": "photo-things",
+          "why": {
+            "en": "Fruit is set out in baskets: 並べてある. The scale is empty and there are no people.",
+            "ms": "Buah disusun di dalam bakul: 並べてある. Penimbang kosong dan tiada orang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-020",
+      "part": 1,
+      "band": 3,
+      "picture": "shoerack",
+      "questions": [
+        {
+          "id": "ja-p1-020-q1",
+          "options": [
+            "傘が開いて干してあります。",
+            "傘が靴の棚に立てかけてあります。",
+            "靴が床に散らかっています。",
+            "ドアが開いたままになっています。"
+          ],
+          "answer": 1,
+          "skill": "photo-things",
+          "why": {
+            "en": "The umbrella has been leaned on the rack: 立てかけてある. It is closed, and so is the door.",
+            "ms": "Payung disandarkan pada rak: 立てかけてある. Payung itu tertutup, begitu juga pintu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-021",
+      "part": 1,
+      "band": 3,
+      "picture": "van",
+      "questions": [
+        {
+          "id": "ja-p1-021-q1",
+          "options": [
+            "車に箱がたくさん積んであります。",
+            "作業員が箱を運んでいます。",
+            "箱が道に落ちています。",
+            "車の後ろのドアが閉まっています。"
+          ],
+          "answer": 0,
+          "skill": "photo-things",
+          "why": {
+            "en": "Many boxes are loaded in the van: 積んである. The doors are open, and nobody is carrying anything.",
+            "ms": "Banyak kotak dimuatkan di dalam van: 積んである. Pintunya terbuka, dan tiada orang mengangkat apa-apa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-022",
+      "part": 1,
+      "band": 2,
+      "picture": "desk",
+      "questions": [
+        {
+          "id": "ja-p1-022-q1",
+          "options": [
+            "机の上に絵が置いてあります。",
+            "引き出しが開いています。",
+            "机の上の電気がついています。",
+            "カップが床に落ちています。"
+          ],
+          "answer": 2,
+          "skill": "photo-things",
+          "why": {
+            "en": "The lamp is on: 電気がついている. The picture is on the wall, not on the desk, and the drawer is shut.",
+            "ms": "Lampu terpasang: 電気がついている. Gambar ada di dinding, bukan di atas meja, dan laci tertutup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-023",
+      "part": 1,
+      "band": 2,
+      "picture": "laundry",
+      "questions": [
+        {
+          "id": "ja-p1-023-q1",
+          "options": [
+            "女の人がアイロンをかけています。",
+            "洗濯物がたたんであります。",
+            "洗濯物が干してあります。",
+            "服がたんすに入れてあります。"
+          ],
+          "answer": 2,
+          "skill": "photo-things",
+          "why": {
+            "en": "The washing has been hung out: 干してある. たたんである would mean it is folded.",
+            "ms": "Pakaian sudah dijemur: 干してある. たたんである bermaksud sudah dilipat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p1-024",
+      "part": 1,
+      "band": 3,
+      "picture": "bridge",
+      "questions": [
+        {
+          "id": "ja-p1-024-q1",
+          "options": [
+            "川に橋がかかっています。",
+            "橋の上で人が釣りをしています。",
+            "橋の下を船が通っています。",
+            "橋の工事が行われています。"
+          ],
+          "answer": 0,
+          "skill": "photo-things",
+          "why": {
+            "en": "A bridge spans the river: 橋がかかっている. No boat, people or building work can be seen.",
+            "ms": "Jambatan merentasi sungai: 橋がかかっている. Tiada kapal, orang atau kerja pembinaan kelihatan."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@ import { buildExam, WHY_LANGS } from '../../scripts/exam-content';
 import { clock, guideFor, percent, pickSession, questionsOf, scoreSession, SECONDS_PER_QUESTION, secondsFor, singleQuestionSet, splitBlanks, timeLimit } from '../../src/exam/logic';
 import { examRuns, examSeen, saveRun } from '../../src/exam/record';
 import { getProfile, MAX_EXAM_RUNS, update } from '../../src/store';
-import { EXAM_PARTS, isListening, LISTENING_KINDS, optionCount, READING_KINDS, type ExamBank, type ExamPart, type ExamSet } from '../../src/exam/types';
+import { EXAM_PARTS, isListening, LISTENING_KINDS, optionCount, pictureSrc, READING_KINDS, type ExamBank, type ExamPart, type ExamSet } from '../../src/exam/types';
 
 const CONTENT = path.resolve(import.meta.dirname, '../../content');
 
@@ -44,11 +44,11 @@ describe('exam logic', () => {
     expect(clock(-3)).toBe('0:00');
   });
 
-  it('takes the three listening parts for a listening test, and gives a short question less time', () => {
-    const listen: ExamBank = { sets: [...Array.from({ length: 8 }, (_, i) => set(`p2-${i}`, 2)), ...[1, 2, 3].map((i) => set(`p3-${i}`, 3, 3)), ...[1, 2, 3].map((i) => set(`p4-${i}`, 4, 3)), set('p5-a', 5)] };
+  it('takes the four listening parts for a listening test, and gives a short question less time', () => {
+    const listen: ExamBank = { sets: [...[1, 2, 3, 4].map((i) => set(`p1-${i}`, 1)), ...Array.from({ length: 8 }, (_, i) => set(`p2-${i}`, 2)), ...[1, 2, 3].map((i) => set(`p3-${i}`, 3, 3)), ...[1, 2, 3].map((i) => set(`p4-${i}`, 4, 3)), set('p5-a', 5)] };
     const s = pickSession(listen, 'listen');
-    expect(s.map((x) => x.part)).toEqual([2, 2, 2, 2, 2, 2, 3, 3, 4, 4]);
-    expect(timeLimit(s)).toBe(6 * secondsFor(2) + 12 * SECONDS_PER_QUESTION);
+    expect(s.map((x) => x.part)).toEqual([1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 4, 4]);
+    expect(timeLimit(s)).toBe(3 * secondsFor(1) + 6 * secondsFor(2) + 12 * SECONDS_PER_QUESTION);
     expect(secondsFor(2)).toBeLessThan(SECONDS_PER_QUESTION);
   });
 
@@ -104,9 +104,21 @@ describe.each(['en', 'ms', 'ja'])('the exam bank: %s', (lang) => {
       for (const l of WHY_LANGS[lang]) expect((x.why as unknown as Record<string, string>)[l]?.length ?? 0, `${x.id} ${l}`).toBeGreaterThan(l === 'ja' ? 5 : 10);
   });
 
+  it('gives every Part 1 question its own small picture, described in the three interface languages without the answer', () => {
+    const photos = bank.sets.filter((s) => s.part === 1);
+    expect(photos.length).toBeGreaterThanOrEqual(24);
+    expect(new Set(photos.map((s) => s.picture?.file)).size).toBe(photos.length);
+    for (const s of photos) {
+      const x = s.questions[0];
+      expect(fs.existsSync(path.resolve(CONTENT, '../public', pictureSrc(s.picture!))), s.id).toBe(true);
+      for (const l of ['en', 'ms', 'ja']) expect(s.picture!.alt[l]?.length ?? 0, `${s.id} ${l}`).toBeGreaterThan(5);
+      expect(s.picture!.alt[lang], s.id).not.toContain(x.options[x.answer].replace(/[.。]$/, ''));
+    }
+  });
+
   it('gives every listening set its words, and every question the right number of answers', () => {
     for (const s of bank.sets) {
-      expect(!!s.script?.length, s.id).toBe(isListening(s.part));
+      expect(!!s.script?.length, s.id).toBe(isListening(s.part) && s.part !== 1); // Part 1: a picture, and the answers are what is said
       for (const x of s.questions) expect(x.options.length, x.id).toBe(optionCount(s.part));
     }
     for (const p of EXAM_PARTS) expect(bank.sets.some((s) => s.part === p), `part ${p}`).toBe(true);
@@ -156,6 +168,15 @@ describe('the content checks', () => {
     expect(errors.some((e) => e.includes('exactly one ___'))).toBe(true);
     expect(errors.some((e) => /blank|\{\{/.test(e) && e.includes('p6-x'))).toBe(true);
     expect(errors.some((e) => e.includes('cross-reference'))).toBe(true);
+  });
+
+  it('rejects a picture question with no picture, a written prompt or a script', () => {
+    const src = tmp();
+    write(src, 1, [{ id: 'p1-x', part: 1, band: 2, picture: 'nowhere', script: [{ text: 'Look.' }], questions: [{ ...q('p1-x-q1'), prompt: 'What?', skill: 'photo-people' }] }]);
+    const { errors } = build(src);
+    expect(errors.some((e) => e.includes('p1-x') && e.includes('no picture'))).toBe(true);
+    expect(errors.some((e) => e.includes('p1-x') && e.includes('no prompt'))).toBe(true);
+    expect(errors.some((e) => e.includes('p1-x') && e.includes('no script'))).toBe(true);
   });
 
   it('rejects a part where one answer letter is right far too often', () => {
