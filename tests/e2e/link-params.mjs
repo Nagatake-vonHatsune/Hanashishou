@@ -213,6 +213,9 @@ async function run(browser, ui) {
   await page.getByTestId('target-switch').click();
   await page.locator('progress.focus-progress').waitFor({ timeout: 10000 });
   check((await settingsOf(page)).targetLang === 'en', `[${ui}] an English set brings English back`);
+  // Leaving Focus drops the way back, so the checks below start without one.
+  await goHash(page, '#/');
+  await page.getByTestId('return-chip').waitFor({ state: 'hidden', timeout: 5000 });
 
   // ---- topic ----
   const roundLen = async () => Number(await page.locator('progress.focus-progress').getAttribute('max'));
