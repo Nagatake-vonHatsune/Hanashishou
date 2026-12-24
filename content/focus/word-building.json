@@ -1,0 +1,2571 @@
+{
+ "id": "word-building",
+ "kind": "grammar",
+ "icon": "🧱",
+ "order": 18,
+ "group": "trouble",
+ "title": {
+  "en": "Building words: teacher, unhappy, bus stop",
+  "ja": "単語の作り方：teacher・unhappy・bus stop",
+  "ja_en": "How words are made: teacher, unhappy, bus stop",
+  "ms": "Membina perkataan: teacher, unhappy, bus stop"
+ },
+ "summary": {
+  "en": "Small parts that make a person, a thing or an opposite, and two words that make one. Learn one word and you can read five more.",
+  "ja": "人・物・反対の意味を作る小さな部分と、二語で一つになる言葉。一つ覚えれば、さらに五つ読めます。",
+  "ja_en": "Small parts that make person, thing, opposite, and words of two parts. Learn one and you can read five more.",
+  "ms": "Bahagian kecil yang membentuk orang, benda atau lawan kata, serta dua perkataan yang menjadi satu. Macam imbuhan dan kata majmuk dalam bahasa Melayu."
+ },
+ "topics": {
+  "people": {
+   "en": "Who does it: -er, -or, -ist, -ee",
+   "ja": "する人：-er・-or・-ist・-ee",
+   "ja_en": "The doer: -er, -or, -ist, -ee",
+   "ms": "Pelaku: -er, -or, -ist, -ee"
+  },
+  "nouns": {
+   "en": "Things and ideas: -tion, -ment, -ness, -ity",
+   "ja": "物事の名前：-tion・-ment・-ness・-ity",
+   "ja_en": "Names of things: -tion, -ment, -ness, -ity",
+   "ms": "Benda dan idea: -tion, -ment, -ness, -ity"
+  },
+  "opposites": {
+   "en": "Opposites and changes: un-, in-, dis-, mis-, re-",
+   "ja": "反対・変化：un-・in-・dis-・mis-・re-",
+   "ja_en": "Opposite, change: un-, in-, dis-, mis-, re-",
+   "ms": "Lawan dan perubahan: un-, in-, dis-, mis-, re-"
+  },
+  "adjectives": {
+   "en": "Describing words: -ful, -less, -able",
+   "ja": "様子の言葉：-ful・-less・-able",
+   "ja_en": "Adjectives: -ful, -less, -able",
+   "ms": "Kata adjektif: -ful, -less, -able"
+  },
+  "compounds": {
+   "en": "Two words, one meaning",
+   "ja": "二語で一つの意味",
+   "ja_en": "Two words, one meaning",
+   "ms": "Dua perkataan, satu makna"
+  }
+ },
+ "items": [
+  {
+   "id": "word-building-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "people",
+   "context": "Your first week in a new job",
+   "prompt": "I'm still a ___, so a senior colleague helps me.",
+   "options": [
+    {
+     "text": "trainee",
+     "meaning": {
+      "en": "trainee = the person being trained",
+      "ja": "trainee ＝ 研修を受ける人",
+      "ja_en": "trainee = the one being trained",
+      "ms": "trainee = pelatih"
+     },
+     "why": {
+      "en": "trainee is the person that the sentence needs.",
+      "ja": "文に必要な「人」を表すのは trainee です。",
+      "ja_en": "trainee is the \"person\" needed in the sentence.",
+      "ms": "trainee ialah orang yang diperlukan dalam ayat."
+     }
+    },
+    {
+     "text": "trainer",
+     "meaning": {
+      "en": "trainer = the person who trains others",
+      "ja": "trainer ＝ 教える人",
+      "ja_en": "trainer = the one who trains",
+      "ms": "trainer = jurulatih"
+     },
+     "why": {
+      "en": "trainer is a different person: the other side of the action.",
+      "ja": "trainer だと、動作の反対側の人になります。",
+      "ja_en": "trainer is the person on the other side of the action.",
+      "ms": "trainer orang yang lain: di pihak sebelah lagi."
+     }
+    },
+    {
+     "text": "training",
+     "meaning": {
+      "en": "training = the teaching itself",
+      "ja": "training ＝ 研修",
+      "ja_en": "training = training",
+      "ms": "training = latihan"
+     },
+     "why": {
+      "en": "training is an action or a thing, not a person.",
+      "ja": "training は動作か物で、人ではありません。",
+      "ja_en": "training is an action or thing, not a person.",
+      "ms": "training ialah perbuatan atau benda, bukan orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-er, -or and -ist make the person who does it (teacher, visitor, dentist). -ee is the person it is done to (trainee, employee).",
+    "ja": "-er, -or, -ist ＝ する人（teacher, visitor, dentist）。-ee ＝ される人（trainee, employee）。",
+    "ja_en": "-er, -or, -ist = one who does (teacher, visitor, dentist). -ee = one to whom it's done (trainee, employee).",
+    "ms": "-er, -or dan -ist membentuk orang yang melakukannya (teacher, visitor, dentist). -ee ialah orang yang dikenakan perbuatan (trainee, employee)."
+   }
+  },
+  {
+   "id": "word-building-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "people",
+   "context": "Finding the front desk",
+   "prompt": "Please ask the ___ for a visitor's pass.",
+   "options": [
+    {
+     "text": "receptionist",
+     "meaning": {
+      "en": "receptionist = a person at the front desk",
+      "ja": "receptionist ＝ 受付の人",
+      "ja_en": "receptionist = receptionist",
+      "ms": "receptionist = penyambut tetamu"
+     },
+     "why": {
+      "en": "receptionist is the person that the sentence needs.",
+      "ja": "文に必要な「人」を表すのは receptionist です。",
+      "ja_en": "receptionist is the \"person\" needed in the sentence.",
+      "ms": "receptionist ialah orang yang diperlukan dalam ayat."
+     }
+    },
+    {
+     "text": "receptioner",
+     "meaning": {
+      "en": "receptioner = a word that doesn't exist",
+      "ja": "receptioner ＝ ない言葉",
+      "ja_en": "receptioner = a nonexistent word",
+      "ms": "receptioner = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "reception",
+     "meaning": {
+      "en": "reception = the front desk itself",
+      "ja": "reception ＝ 受付（場所）",
+      "ja_en": "reception = reception (place)",
+      "ms": "reception = kaunter penyambut tetamu"
+     },
+     "why": {
+      "en": "reception is an action or a thing, not a person.",
+      "ja": "reception は動作か物で、人ではありません。",
+      "ja_en": "reception is an action or thing, not a person.",
+      "ms": "reception ialah perbuatan atau benda, bukan orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-er, -or and -ist make the person who does it (teacher, visitor, dentist). -ee is the person it is done to (trainee, employee).",
+    "ja": "-er, -or, -ist ＝ する人（teacher, visitor, dentist）。-ee ＝ される人（trainee, employee）。",
+    "ja_en": "-er, -or, -ist = one who does (teacher, visitor, dentist). -ee = one to whom it's done (trainee, employee).",
+    "ms": "-er, -or dan -ist membentuk orang yang melakukannya (teacher, visitor, dentist). -ee ialah orang yang dikenakan perbuatan (trainee, employee)."
+   }
+  },
+  {
+   "id": "word-building-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "people",
+   "context": "Talking about the office",
+   "sentence": "The [cleaning] comes at six every evening.",
+   "options": [
+    {
+     "text": "cleaner",
+     "meaning": {
+      "en": "cleaner = a person who cleans",
+      "ja": "cleaner ＝ 清掃員",
+      "ja_en": "cleaner = cleaning staff",
+      "ms": "cleaner = tukang cuci"
+     },
+     "why": {
+      "en": "cleaner is the person that the sentence needs.",
+      "ja": "文に必要な「人」を表すのは cleaner です。",
+      "ja_en": "cleaner is the \"person\" needed in the sentence.",
+      "ms": "cleaner ialah orang yang diperlukan dalam ayat."
+     }
+    },
+    {
+     "text": "cleanist",
+     "meaning": {
+      "en": "cleanist = a word that doesn't exist",
+      "ja": "cleanist ＝ ない言葉",
+      "ja_en": "cleanist = a nonexistent word",
+      "ms": "cleanist = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "cleanness",
+     "meaning": {
+      "en": "cleanness = the state of being clean",
+      "ja": "cleanness ＝ 清潔さ",
+      "ja_en": "cleanness = cleanliness",
+      "ms": "cleanness = keadaan bersih"
+     },
+     "why": {
+      "en": "cleanness is an action or a thing, not a person.",
+      "ja": "cleanness は動作か物で、人ではありません。",
+      "ja_en": "cleanness is an action or thing, not a person.",
+      "ms": "cleanness ialah perbuatan atau benda, bukan orang."
+     }
+    }
+   ],
+   "corrected": "The cleaner comes at six every evening.",
+   "rule": {
+    "en": "-er, -or and -ist make the person who does it (teacher, visitor, dentist). -ee is the person it is done to (trainee, employee).",
+    "ja": "-er, -or, -ist ＝ する人（teacher, visitor, dentist）。-ee ＝ される人（trainee, employee）。",
+    "ja_en": "-er, -or, -ist = one who does (teacher, visitor, dentist). -ee = one to whom it's done (trainee, employee).",
+    "ms": "-er, -or dan -ist membentuk orang yang melakukannya (teacher, visitor, dentist). -ee ialah orang yang dikenakan perbuatan (trainee, employee)."
+   }
+  },
+  {
+   "id": "word-building-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "people",
+   "context": "Hiring someone for a Japanese manual",
+   "prompt": "We're hiring a ___ who knows about machines.",
+   "options": [
+    {
+     "text": "translator",
+     "meaning": {
+      "en": "translator = a person who changes texts into another language",
+      "ja": "translator ＝ 翻訳者",
+      "ja_en": "translator = translator",
+      "ms": "translator = penterjemah"
+     },
+     "why": {
+      "en": "translator is the person that the sentence needs.",
+      "ja": "文に必要な「人」を表すのは translator です。",
+      "ja_en": "translator is the \"person\" needed in the sentence.",
+      "ms": "translator ialah orang yang diperlukan dalam ayat."
+     }
+    },
+    {
+     "text": "translater",
+     "meaning": {
+      "en": "translater = a wrong spelling",
+      "ja": "translater ＝ まちがったつづり",
+      "ja_en": "translater = misspelling",
+      "ms": "translater = ejaan yang salah"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "translation",
+     "meaning": {
+      "en": "translation = the text in the new language",
+      "ja": "translation ＝ 翻訳",
+      "ja_en": "translation = translation",
+      "ms": "translation = terjemahan"
+     },
+     "why": {
+      "en": "translation is an action or a thing, not a person.",
+      "ja": "translation は動作か物で、人ではありません。",
+      "ja_en": "translation is an action or thing, not a person.",
+      "ms": "translation ialah perbuatan atau benda, bukan orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-er, -or and -ist make the person who does it (teacher, visitor, dentist). -ee is the person it is done to (trainee, employee).",
+    "ja": "-er, -or, -ist ＝ する人（teacher, visitor, dentist）。-ee ＝ される人（trainee, employee）。",
+    "ja_en": "-er, -or, -ist = one who does (teacher, visitor, dentist). -ee = one to whom it's done (trainee, employee).",
+    "ms": "-er, -or dan -ist membentuk orang yang melakukannya (teacher, visitor, dentist). -ee ialah orang yang dikenakan perbuatan (trainee, employee)."
+   }
+  },
+  {
+   "id": "word-building-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "people",
+   "context": "Preparing for a job interview, on the company's side",
+   "prompt": "You are the ___, so prepare five questions.",
+   "options": [
+    {
+     "text": "interviewer",
+     "meaning": {
+      "en": "interviewer = the person who asks the questions",
+      "ja": "interviewer ＝ 面接する人",
+      "ja_en": "interviewer = interviewer",
+      "ms": "interviewer = penemu duga"
+     },
+     "why": {
+      "en": "interviewer is the person that the sentence needs.",
+      "ja": "文に必要な「人」を表すのは interviewer です。",
+      "ja_en": "interviewer is the \"person\" needed in the sentence.",
+      "ms": "interviewer ialah orang yang diperlukan dalam ayat."
+     }
+    },
+    {
+     "text": "interviewee",
+     "meaning": {
+      "en": "interviewee = the person who answers them",
+      "ja": "interviewee ＝ 面接を受ける人",
+      "ja_en": "interviewee = interviewee",
+      "ms": "interviewee = orang yang ditemu duga"
+     },
+     "why": {
+      "en": "interviewee is a different person: the other side of the action.",
+      "ja": "interviewee だと、動作の反対側の人になります。",
+      "ja_en": "interviewee is the person on the other side of the action.",
+      "ms": "interviewee orang yang lain: di pihak sebelah lagi."
+     }
+    },
+    {
+     "text": "interview",
+     "meaning": {
+      "en": "interview = the meeting itself",
+      "ja": "interview ＝ 面接",
+      "ja_en": "interview = interview",
+      "ms": "interview = temu duga"
+     },
+     "why": {
+      "en": "interview is an action or a thing, not a person.",
+      "ja": "interview は動作か物で、人ではありません。",
+      "ja_en": "interview is an action or thing, not a person.",
+      "ms": "interview ialah perbuatan atau benda, bukan orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-er, -or and -ist make the person who does it (teacher, visitor, dentist). -ee is the person it is done to (trainee, employee).",
+    "ja": "-er, -or, -ist ＝ する人（teacher, visitor, dentist）。-ee ＝ される人（trainee, employee）。",
+    "ja_en": "-er, -or, -ist = one who does (teacher, visitor, dentist). -ee = one to whom it's done (trainee, employee).",
+    "ms": "-er, -or dan -ist membentuk orang yang melakukannya (teacher, visitor, dentist). -ee ialah orang yang dikenakan perbuatan (trainee, employee)."
+   }
+  },
+  {
+   "id": "word-building-06",
+   "type": "choose",
+   "band": 4,
+   "topic": "people",
+   "context": "A labour law seminar",
+   "prompt": "An ___ must give every worker a written contract.",
+   "options": [
+    {
+     "text": "employer",
+     "meaning": {
+      "en": "employer = the person or company that gives the job",
+      "ja": "employer ＝ 雇う側",
+      "ja_en": "employer = the one who employs",
+      "ms": "employer = majikan"
+     },
+     "why": {
+      "en": "employer is the person that the sentence needs.",
+      "ja": "文に必要な「人」を表すのは employer です。",
+      "ja_en": "employer is the \"person\" needed in the sentence.",
+      "ms": "employer ialah orang yang diperlukan dalam ayat."
+     }
+    },
+    {
+     "text": "employee",
+     "meaning": {
+      "en": "employee = the person who has the job",
+      "ja": "employee ＝ 従業員",
+      "ja_en": "employee = employee",
+      "ms": "employee = pekerja"
+     },
+     "why": {
+      "en": "employee is a different person: the other side of the action.",
+      "ja": "employee だと、動作の反対側の人になります。",
+      "ja_en": "employee is the person on the other side of the action.",
+      "ms": "employee orang yang lain: di pihak sebelah lagi."
+     }
+    },
+    {
+     "text": "employment",
+     "meaning": {
+      "en": "employment = having a job",
+      "ja": "employment ＝ 雇用",
+      "ja_en": "employment = employment",
+      "ms": "employment = pekerjaan"
+     },
+     "why": {
+      "en": "employment is an action or a thing, not a person.",
+      "ja": "employment は動作か物で、人ではありません。",
+      "ja_en": "employment is an action or thing, not a person.",
+      "ms": "employment ialah perbuatan atau benda, bukan orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-er, -or and -ist make the person who does it (teacher, visitor, dentist). -ee is the person it is done to (trainee, employee).",
+    "ja": "-er, -or, -ist ＝ する人（teacher, visitor, dentist）。-ee ＝ される人（trainee, employee）。",
+    "ja_en": "-er, -or, -ist = one who does (teacher, visitor, dentist). -ee = one to whom it's done (trainee, employee).",
+    "ms": "-er, -or dan -ist membentuk orang yang melakukannya (teacher, visitor, dentist). -ee ialah orang yang dikenakan perbuatan (trainee, employee)."
+   }
+  },
+  {
+   "id": "word-building-07",
+   "type": "fix",
+   "band": 4,
+   "topic": "people",
+   "context": "A hiring report",
+   "sentence": "We had forty [applications], and we met five of them.",
+   "options": [
+    {
+     "text": "applicants",
+     "meaning": {
+      "en": "applicants = a person who applies",
+      "ja": "applicants ＝ 応募者",
+      "ja_en": "applicants = applicant",
+      "ms": "applicants = pemohon"
+     },
+     "why": {
+      "en": "applicants is the person that the sentence needs.",
+      "ja": "文に必要な「人」を表すのは applicants です。",
+      "ja_en": "applicants is the \"person\" needed in the sentence.",
+      "ms": "applicants ialah orang yang diperlukan dalam ayat."
+     }
+    },
+    {
+     "text": "appliers",
+     "meaning": {
+      "en": "appliers = not used for this",
+      "ja": "appliers ＝ この意味では使わない",
+      "ja_en": "appliers = not used in this sense",
+      "ms": "appliers = tidak digunakan untuk makna ini"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "applying",
+     "meaning": {
+      "en": "applying = the action of asking for a job",
+      "ja": "applying ＝ 応募すること",
+      "ja_en": "applying = the act of applying",
+      "ms": "applying = perbuatan memohon"
+     },
+     "why": {
+      "en": "applying is an action or a thing, not a person.",
+      "ja": "applying は動作か物で、人ではありません。",
+      "ja_en": "applying is an action or thing, not a person.",
+      "ms": "applying ialah perbuatan atau benda, bukan orang."
+     }
+    }
+   ],
+   "corrected": "We had forty applicants, and we met five of them.",
+   "rule": {
+    "en": "-er, -or and -ist make the person who does it (teacher, visitor, dentist). -ee is the person it is done to (trainee, employee).",
+    "ja": "-er, -or, -ist ＝ する人（teacher, visitor, dentist）。-ee ＝ される人（trainee, employee）。",
+    "ja_en": "-er, -or, -ist = one who does (teacher, visitor, dentist). -ee = one to whom it's done (trainee, employee).",
+    "ms": "-er, -or dan -ist membentuk orang yang melakukannya (teacher, visitor, dentist). -ee ialah orang yang dikenakan perbuatan (trainee, employee)."
+   }
+  },
+  {
+   "id": "word-building-08",
+   "type": "build",
+   "band": 2,
+   "topic": "people",
+   "context": "Talking about a new hire",
+   "target": "Our new trainer comes from Osaka.",
+   "distractors": [
+    "trainee",
+    "train"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "-er, -or and -ist make the person who does it (teacher, visitor, dentist). -ee is the person it is done to (trainee, employee).",
+    "ja": "-er, -or, -ist ＝ する人（teacher, visitor, dentist）。-ee ＝ される人（trainee, employee）。",
+    "ja_en": "-er, -or, -ist = one who does (teacher, visitor, dentist). -ee = one to whom it's done (trainee, employee).",
+    "ms": "-er, -or dan -ist membentuk orang yang melakukannya (teacher, visitor, dentist). -ee ialah orang yang dikenakan perbuatan (trainee, employee)."
+   }
+  },
+  {
+   "id": "word-building-09",
+   "type": "build",
+   "band": 4,
+   "topic": "people",
+   "context": "A notice about staff cards",
+   "target": "All employees must carry their cards at work.",
+   "distractors": [
+    "employers",
+    "employ"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "-er, -or and -ist make the person who does it (teacher, visitor, dentist). -ee is the person it is done to (trainee, employee).",
+    "ja": "-er, -or, -ist ＝ する人（teacher, visitor, dentist）。-ee ＝ される人（trainee, employee）。",
+    "ja_en": "-er, -or, -ist = one who does (teacher, visitor, dentist). -ee = one to whom it's done (trainee, employee).",
+    "ms": "-er, -or dan -ist membentuk orang yang melakukannya (teacher, visitor, dentist). -ee ialah orang yang dikenakan perbuatan (trainee, employee)."
+   }
+  },
+  {
+   "id": "word-building-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "nouns",
+   "context": "Waiting for an answer",
+   "prompt": "Have you made a ___ yet?",
+   "options": [
+    {
+     "text": "decision",
+     "meaning": {
+      "en": "decision = what someone decides",
+      "ja": "decision ＝ 決定",
+      "ja_en": "decision = decision",
+      "ms": "decision = keputusan"
+     },
+     "why": {
+      "en": "The sentence needs a noun here, and decision is the right one.",
+      "ja": "ここは名詞が必要で、decision が正しい形です。",
+      "ja_en": "A noun is needed here, and decision is the right form.",
+      "ms": "Ayat ini memerlukan kata nama, dan decision yang betul."
+     }
+    },
+    {
+     "text": "decide",
+     "meaning": {
+      "en": "decide = to choose",
+      "ja": "decide ＝ 決める",
+      "ja_en": "decide = to decide",
+      "ms": "decide = memutuskan"
+     },
+     "why": {
+      "en": "decide is a verb, but a noun is needed here.",
+      "ja": "decide は動詞ですが、ここは名詞が必要です。",
+      "ja_en": "decide is a verb, but a noun is needed here.",
+      "ms": "decide kata kerja, tetapi di sini perlu kata nama."
+     }
+    },
+    {
+     "text": "decidement",
+     "meaning": {
+      "en": "decidement = a word that doesn't exist",
+      "ja": "decidement ＝ ない言葉",
+      "ja_en": "decidement = a nonexistent word",
+      "ms": "decidement = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "nouns",
+   "context": "Thanking a host family",
+   "prompt": "Thank you for your ___.",
+   "options": [
+    {
+     "text": "kindness",
+     "meaning": {
+      "en": "kindness = being kind",
+      "ja": "kindness ＝ 親切",
+      "ja_en": "kindness = kindness",
+      "ms": "kindness = kebaikan hati"
+     },
+     "why": {
+      "en": "The sentence needs a noun here, and kindness is the right one.",
+      "ja": "ここは名詞が必要で、kindness が正しい形です。",
+      "ja_en": "A noun is needed here, and kindness is the right form.",
+      "ms": "Ayat ini memerlukan kata nama, dan kindness yang betul."
+     }
+    },
+    {
+     "text": "kind",
+     "meaning": {
+      "en": "kind = friendly and helpful",
+      "ja": "kind ＝ 親切な",
+      "ja_en": "kind = kind (adj.)",
+      "ms": "kind = baik hati"
+     },
+     "why": {
+      "en": "kind is a describing word, but a noun is needed here.",
+      "ja": "kind は形容詞ですが、ここは名詞が必要です。",
+      "ja_en": "kind is an adjective, but a noun is needed here.",
+      "ms": "kind kata adjektif, tetapi di sini perlu kata nama."
+     }
+    },
+    {
+     "text": "kindity",
+     "meaning": {
+      "en": "kindity = a word that doesn't exist",
+      "ja": "kindity ＝ ない言葉",
+      "ja_en": "kindity = a nonexistent word",
+      "ms": "kindity = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "nouns",
+   "context": "A sign in a factory",
+   "prompt": "___ comes first. Wear your helmet.",
+   "options": [
+    {
+     "text": "Safety",
+     "meaning": {
+      "en": "Safety = being safe",
+      "ja": "Safety ＝ 安全（名詞）",
+      "ja_en": "Safety = safety",
+      "ms": "Safety = keselamatan"
+     },
+     "why": {
+      "en": "The sentence needs a noun here, and Safety is the right one.",
+      "ja": "ここは名詞が必要で、Safety が正しい形です。",
+      "ja_en": "A noun is needed here, and Safety is the right form.",
+      "ms": "Ayat ini memerlukan kata nama, dan Safety yang betul."
+     }
+    },
+    {
+     "text": "Safe",
+     "meaning": {
+      "en": "Safe = not dangerous",
+      "ja": "Safe ＝ 安全な（形容詞）",
+      "ja_en": "Safe = safe (adj.)",
+      "ms": "Safe = selamat"
+     },
+     "why": {
+      "en": "Safe is a describing word, but a noun is needed here.",
+      "ja": "Safe は形容詞ですが、ここは名詞が必要です。",
+      "ja_en": "Safe is an adjective, but a noun is needed here.",
+      "ms": "Safe kata adjektif, tetapi di sini perlu kata nama."
+     }
+    },
+    {
+     "text": "Safeness",
+     "meaning": {
+      "en": "Safeness = rare; safety is the usual word",
+      "ja": "Safeness ＝ あまり使わない（ふつうは safety）",
+      "ja_en": "Safeness = rarely used (usually safety)",
+      "ms": "Safeness = jarang digunakan; biasanya safety"
+     },
+     "why": {
+      "en": "People will guess it, but English speakers don't say Safeness.",
+      "ja": "意味は通じても、英語話者は Safeness と言いません。",
+      "ja_en": "The meaning gets across, but English speakers don't say Safeness.",
+      "ms": "Orang mungkin faham, tetapi penutur bahasa Inggeris tidak menyebut Safeness."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "nouns",
+   "context": "Looking at two samples",
+   "prompt": "What's the ___ between these two?",
+   "options": [
+    {
+     "text": "difference",
+     "meaning": {
+      "en": "difference = how things are not the same",
+      "ja": "difference ＝ ちがい",
+      "ja_en": "difference = difference",
+      "ms": "difference = perbezaan"
+     },
+     "why": {
+      "en": "The sentence needs a noun here, and difference is the right one.",
+      "ja": "ここは名詞が必要で、difference が正しい形です。",
+      "ja_en": "A noun is needed here, and difference is the right form.",
+      "ms": "Ayat ini memerlukan kata nama, dan difference yang betul."
+     }
+    },
+    {
+     "text": "different",
+     "meaning": {
+      "en": "different = not the same",
+      "ja": "different ＝ ちがう（形容詞）",
+      "ja_en": "different = different (adj.)",
+      "ms": "different = berbeza"
+     },
+     "why": {
+      "en": "different is a describing word, but a noun is needed here.",
+      "ja": "different は形容詞ですが、ここは名詞が必要です。",
+      "ja_en": "different is an adjective, but a noun is needed here.",
+      "ms": "different kata adjektif, tetapi di sini perlu kata nama."
+     }
+    },
+    {
+     "text": "differ",
+     "meaning": {
+      "en": "differ = to be not the same",
+      "ja": "differ ＝ 異なる（動詞）",
+      "ja_en": "differ = to differ (verb)",
+      "ms": "differ = berbeza (kata kerja)"
+     },
+     "why": {
+      "en": "differ is a verb, but a noun is needed here.",
+      "ja": "differ は動詞ですが、ここは名詞が必要です。",
+      "ja_en": "differ is a verb, but a noun is needed here.",
+      "ms": "differ kata kerja, tetapi di sini perlu kata nama."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-14",
+   "type": "fix",
+   "band": 3,
+   "topic": "nouns",
+   "context": "Paying an invoice",
+   "sentence": "We made the [pay] yesterday.",
+   "options": [
+    {
+     "text": "payment",
+     "meaning": {
+      "en": "payment = money that is paid",
+      "ja": "payment ＝ 支払い",
+      "ja_en": "payment = payment",
+      "ms": "payment = bayaran"
+     },
+     "why": {
+      "en": "The sentence needs a noun here, and payment is the right one.",
+      "ja": "ここは名詞が必要で、payment が正しい形です。",
+      "ja_en": "A noun is needed here, and payment is the right form.",
+      "ms": "Ayat ini memerlukan kata nama, dan payment yang betul."
+     }
+    },
+    {
+     "text": "payance",
+     "meaning": {
+      "en": "payance = a word that doesn't exist",
+      "ja": "payance ＝ ない言葉",
+      "ja_en": "payance = a nonexistent word",
+      "ms": "payance = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "paying",
+     "meaning": {
+      "en": "paying = the -ing form",
+      "ja": "paying ＝ -ing の形",
+      "ja_en": "paying = the -ing form",
+      "ms": "paying = bentuk -ing"
+     },
+     "why": {
+      "en": "paying is the action. After the, use the noun payment.",
+      "ja": "paying は動作です。the の後は名詞 payment です。",
+      "ja_en": "paying is the action. After the, the noun payment.",
+      "ms": "paying ialah perbuatan. Selepas the, guna kata nama payment."
+     }
+    }
+   ],
+   "corrected": "We made the payment yesterday.",
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-15",
+   "type": "choose",
+   "band": 4,
+   "topic": "nouns",
+   "context": "A sales review",
+   "prompt": "We saw a big ___ in the second half of the year.",
+   "options": [
+    {
+     "text": "improvement",
+     "meaning": {
+      "en": "improvement = getting better",
+      "ja": "improvement ＝ 改善",
+      "ja_en": "improvement = improvement",
+      "ms": "improvement = peningkatan"
+     },
+     "why": {
+      "en": "The sentence needs a noun here, and improvement is the right one.",
+      "ja": "ここは名詞が必要で、improvement が正しい形です。",
+      "ja_en": "A noun is needed here, and improvement is the right form.",
+      "ms": "Ayat ini memerlukan kata nama, dan improvement yang betul."
+     }
+    },
+    {
+     "text": "improve",
+     "meaning": {
+      "en": "improve = to get better",
+      "ja": "improve ＝ 改善する",
+      "ja_en": "improve = to improve",
+      "ms": "improve = menambah baik"
+     },
+     "why": {
+      "en": "improve is a verb, but a noun is needed here.",
+      "ja": "improve は動詞ですが、ここは名詞が必要です。",
+      "ja_en": "improve is a verb, but a noun is needed here.",
+      "ms": "improve kata kerja, tetapi di sini perlu kata nama."
+     }
+    },
+    {
+     "text": "improvation",
+     "meaning": {
+      "en": "improvation = a word that doesn't exist",
+      "ja": "improvation ＝ ない言葉",
+      "ja_en": "improvation = a nonexistent word",
+      "ms": "improvation = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-16",
+   "type": "fix",
+   "band": 4,
+   "topic": "nouns",
+   "context": "Planning for a storm",
+   "sentence": "There is a [possible] of flooding next week.",
+   "options": [
+    {
+     "text": "possibility",
+     "meaning": {
+      "en": "possibility = something that may happen",
+      "ja": "possibility ＝ 可能性",
+      "ja_en": "possibility = possibility",
+      "ms": "possibility = kemungkinan"
+     },
+     "why": {
+      "en": "The sentence needs a noun here, and possibility is the right one.",
+      "ja": "ここは名詞が必要で、possibility が正しい形です。",
+      "ja_en": "A noun is needed here, and possibility is the right form.",
+      "ms": "Ayat ini memerlukan kata nama, dan possibility yang betul."
+     }
+    },
+    {
+     "text": "possibly",
+     "meaning": {
+      "en": "possibly = perhaps",
+      "ja": "possibly ＝ ひょっとすると",
+      "ja_en": "possibly = perhaps",
+      "ms": "possibly = barangkali"
+     },
+     "why": {
+      "en": "possibly says how likely something is. After a, a noun is needed.",
+      "ja": "possibly は「たぶん」という副詞です。a の後は名詞が必要です。",
+      "ja_en": "possibly is the adverb \"perhaps\". After a, a noun is needed.",
+      "ms": "possibly ialah adverba \"mungkin\". Selepas a, perlu kata nama."
+     }
+    },
+    {
+     "text": "possibleness",
+     "meaning": {
+      "en": "possibleness = a word that isn't used",
+      "ja": "possibleness ＝ 使わない言葉",
+      "ja_en": "possibleness = an unused word",
+      "ms": "possibleness = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "People will guess it, but English speakers don't say possibleness.",
+      "ja": "意味は通じても、英語話者は possibleness と言いません。",
+      "ja_en": "The meaning gets across, but English speakers don't say possibleness.",
+      "ms": "Orang mungkin faham, tetapi penutur bahasa Inggeris tidak menyebut possibleness."
+     }
+    }
+   ],
+   "corrected": "There is a possibility of flooding next week.",
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-17",
+   "type": "choose",
+   "band": 4,
+   "topic": "nouns",
+   "context": "A report on a seminar",
+   "prompt": "___ was lower than last year, but the feedback was better.",
+   "options": [
+    {
+     "text": "Attendance",
+     "meaning": {
+      "en": "Attendance = how many people come",
+      "ja": "Attendance ＝ 出席、出席者数",
+      "ja_en": "Attendance = attendance",
+      "ms": "Attendance = kehadiran"
+     },
+     "why": {
+      "en": "The sentence needs a noun here, and Attendance is the right one.",
+      "ja": "ここは名詞が必要で、Attendance が正しい形です。",
+      "ja_en": "A noun is needed here, and Attendance is the right form.",
+      "ms": "Ayat ini memerlukan kata nama, dan Attendance yang betul."
+     }
+    },
+    {
+     "text": "Attend",
+     "meaning": {
+      "en": "Attend = to go to an event",
+      "ja": "Attend ＝ 出席する",
+      "ja_en": "Attend = to attend",
+      "ms": "Attend = menghadiri"
+     },
+     "why": {
+      "en": "Attend is a verb, but a noun is needed here.",
+      "ja": "Attend は動詞ですが、ここは名詞が必要です。",
+      "ja_en": "Attend is a verb, but a noun is needed here.",
+      "ms": "Attend kata kerja, tetapi di sini perlu kata nama."
+     }
+    },
+    {
+     "text": "Attention",
+     "meaning": {
+      "en": "Attention = careful listening or looking",
+      "ja": "Attention ＝ 注意",
+      "ja_en": "Attention = attention",
+      "ms": "Attention = perhatian"
+     },
+     "why": {
+      "en": "Attention is a noun too, but it means something else.",
+      "ja": "Attention も名詞ですが、意味がちがいます。",
+      "ja_en": "Attention is also a noun, but the meaning differs.",
+      "ms": "Attention juga kata nama, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-18",
+   "type": "build",
+   "band": 3,
+   "topic": "nouns",
+   "context": "Asking for a favour",
+   "target": "Your honesty and kindness helped us a lot.",
+   "distractors": [
+    "kind",
+    "honest"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-19",
+   "type": "build",
+   "band": 4,
+   "topic": "nouns",
+   "context": "Announcing a result",
+   "target": "The decision was made after a long discussion.",
+   "distractors": [
+    "decide",
+    "discuss"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "-tion, -ment and -ance come from verbs (decide → decision, pay → payment). -ness and -ity come from adjectives (kind → kindness).",
+    "ja": "-tion, -ment, -ance は動詞から（decide → decision, pay → payment）。-ness, -ity は形容詞から（kind → kindness）。",
+    "ja_en": "-tion, -ment, -ance from verbs (decide → decision, pay → payment). -ness, -ity from adjectives (kind → kindness).",
+    "ms": "-tion, -ment dan -ance daripada kata kerja (decide → decision, pay → payment). -ness dan -ity daripada kata adjektif (kind → kindness)."
+   }
+  },
+  {
+   "id": "word-building-20",
+   "type": "choose",
+   "band": 2,
+   "topic": "opposites",
+   "context": "A customer complains",
+   "prompt": "The customer was ___ with the food.",
+   "options": [
+    {
+     "text": "unhappy",
+     "meaning": {
+      "en": "unhappy = not happy",
+      "ja": "unhappy ＝ 不満な、うれしくない",
+      "ja_en": "unhappy = dissatisfied, not happy",
+      "ms": "unhappy = tidak gembira"
+     },
+     "why": {
+      "en": "unhappy is the opposite that English really uses.",
+      "ja": "英語で実際に使う反対語は unhappy です。",
+      "ja_en": "unhappy is the antonym actually used in English.",
+      "ms": "unhappy ialah lawan kata yang memang digunakan."
+     }
+    },
+    {
+     "text": "dishappy",
+     "meaning": {
+      "en": "dishappy = a word that doesn't exist",
+      "ja": "dishappy ＝ ない言葉",
+      "ja_en": "dishappy = a nonexistent word",
+      "ms": "dishappy = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "inhappy",
+     "meaning": {
+      "en": "inhappy = a word that doesn't exist",
+      "ja": "inhappy ＝ ない言葉",
+      "ja_en": "inhappy = a nonexistent word",
+      "ms": "inhappy = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "un- and dis- are common. in- becomes im- before p and m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ja": "un- と dis- はよく使います。in- は p, m の前で im-（impossible）、l の前で il-（illegal）、r の前で ir-（irregular）。",
+    "ja_en": "un- and dis- are common. in- becomes im- before p/m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ms": "un- dan dis- biasa digunakan. in- menjadi im- sebelum p dan m (impossible), il- sebelum l (illegal), ir- sebelum r (irregular)."
+   }
+  },
+  {
+   "id": "word-building-21",
+   "type": "choose",
+   "band": 2,
+   "topic": "opposites",
+   "context": "Talking about a deadline",
+   "prompt": "It's ___ to finish this by tonight.",
+   "options": [
+    {
+     "text": "impossible",
+     "meaning": {
+      "en": "impossible = not possible",
+      "ja": "impossible ＝ 不可能な",
+      "ja_en": "impossible = impossible",
+      "ms": "impossible = mustahil"
+     },
+     "why": {
+      "en": "impossible is the opposite that English really uses.",
+      "ja": "英語で実際に使う反対語は impossible です。",
+      "ja_en": "impossible is the antonym actually used in English.",
+      "ms": "impossible ialah lawan kata yang memang digunakan."
+     }
+    },
+    {
+     "text": "inpossible",
+     "meaning": {
+      "en": "inpossible = a wrong spelling: im- before p",
+      "ja": "inpossible ＝ まちがったつづり（p の前は im-）",
+      "ja_en": "inpossible = misspelling (im- before p)",
+      "ms": "inpossible = ejaan salah: im- sebelum p"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "unpossible",
+     "meaning": {
+      "en": "unpossible = a word that doesn't exist",
+      "ja": "unpossible ＝ ない言葉",
+      "ja_en": "unpossible = a nonexistent word",
+      "ms": "unpossible = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "un- and dis- are common. in- becomes im- before p and m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ja": "un- と dis- はよく使います。in- は p, m の前で im-（impossible）、l の前で il-（illegal）、r の前で ir-（irregular）。",
+    "ja_en": "un- and dis- are common. in- becomes im- before p/m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ms": "un- dan dis- biasa digunakan. in- menjadi im- sebelum p dan m (impossible), il- sebelum l (illegal), ir- sebelum r (irregular)."
+   }
+  },
+  {
+   "id": "word-building-22",
+   "type": "choose",
+   "band": 2,
+   "topic": "opposites",
+   "context": "Correcting an essay",
+   "prompt": "The teacher asked me to ___ the first paragraph.",
+   "options": [
+    {
+     "text": "rewrite",
+     "meaning": {
+      "en": "rewrite = write again",
+      "ja": "rewrite ＝ 書き直す",
+      "ja_en": "rewrite = rewrite",
+      "ms": "rewrite = menulis semula"
+     },
+     "why": {
+      "en": "The first part of rewrite gives the meaning in the sentence.",
+      "ja": "rewrite の初めの部分が文の意味に合っています。",
+      "ja_en": "The first part of rewrite matches the sentence's meaning.",
+      "ms": "Bahagian pertama rewrite memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "miswrite",
+     "meaning": {
+      "en": "miswrite = write wrongly",
+      "ja": "miswrite ＝ 書きまちがえる",
+      "ja_en": "miswrite = to write wrongly",
+      "ms": "miswrite = tersalah tulis"
+     },
+     "why": {
+      "en": "The first part of miswrite gives a different meaning.",
+      "ja": "miswrite の初めの部分は別の意味です。",
+      "ja_en": "The first part of miswrite has another meaning.",
+      "ms": "Bahagian pertama miswrite memberi makna lain."
+     }
+    },
+    {
+     "text": "unwrite",
+     "meaning": {
+      "en": "unwrite = a word that isn't used",
+      "ja": "unwrite ＝ 使わない言葉",
+      "ja_en": "unwrite = an unused word",
+      "ms": "unwrite = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "re- = again (rewrite). mis- = wrongly (misunderstand). over- = too much (overwork). pre- = before (prepaid).",
+    "ja": "re- ＝ もう一度（rewrite）。mis- ＝ まちがって（misunderstand）。over- ＝ 〜すぎる（overwork）。pre- ＝ 前もって（prepaid）。",
+    "ja_en": "re- = again (rewrite). mis- = wrongly (misunderstand). over- = too much (overwork). pre- = beforehand (prepaid).",
+    "ms": "re- = semula (rewrite). mis- = secara salah (misunderstand). over- = berlebihan (overwork). pre- = sebelum (prepaid)."
+   }
+  },
+  {
+   "id": "word-building-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "opposites",
+   "context": "Giving an opinion in a meeting",
+   "prompt": "I'm afraid I ___ with that plan.",
+   "options": [
+    {
+     "text": "disagree",
+     "meaning": {
+      "en": "disagree = not agree",
+      "ja": "disagree ＝ 反対する",
+      "ja_en": "disagree = to disagree",
+      "ms": "disagree = tidak bersetuju"
+     },
+     "why": {
+      "en": "disagree is the opposite that English really uses.",
+      "ja": "英語で実際に使う反対語は disagree です。",
+      "ja_en": "disagree is the antonym actually used in English.",
+      "ms": "disagree ialah lawan kata yang memang digunakan."
+     }
+    },
+    {
+     "text": "unagree",
+     "meaning": {
+      "en": "unagree = a word that doesn't exist",
+      "ja": "unagree ＝ ない言葉",
+      "ja_en": "unagree = a nonexistent word",
+      "ms": "unagree = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "misagree",
+     "meaning": {
+      "en": "misagree = a word that doesn't exist",
+      "ja": "misagree ＝ ない言葉",
+      "ja_en": "misagree = a nonexistent word",
+      "ms": "misagree = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "un- and dis- are common. in- becomes im- before p and m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ja": "un- と dis- はよく使います。in- は p, m の前で im-（impossible）、l の前で il-（illegal）、r の前で ir-（irregular）。",
+    "ja_en": "un- and dis- are common. in- becomes im- before p/m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ms": "un- dan dis- biasa digunakan. in- menjadi im- sebelum p dan m (impossible), il- sebelum l (illegal), ir- sebelum r (irregular)."
+   }
+  },
+  {
+   "id": "word-building-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "opposites",
+   "context": "Explaining a mistake",
+   "prompt": "Sorry, I ___ you. I thought you said Tuesday.",
+   "options": [
+    {
+     "text": "misunderstood",
+     "meaning": {
+      "en": "misunderstood = understood it wrongly",
+      "ja": "misunderstood ＝ 誤解した",
+      "ja_en": "misunderstood = misunderstood",
+      "ms": "misunderstood = tersalah faham"
+     },
+     "why": {
+      "en": "The first part of misunderstood gives the meaning in the sentence.",
+      "ja": "misunderstood の初めの部分が文の意味に合っています。",
+      "ja_en": "The first part of misunderstood matches the sentence's meaning.",
+      "ms": "Bahagian pertama misunderstood memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "ununderstood",
+     "meaning": {
+      "en": "ununderstood = a word that doesn't exist",
+      "ja": "ununderstood ＝ ない言葉",
+      "ja_en": "ununderstood = a nonexistent word",
+      "ms": "ununderstood = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "disunderstood",
+     "meaning": {
+      "en": "disunderstood = a word that doesn't exist",
+      "ja": "disunderstood ＝ ない言葉",
+      "ja_en": "disunderstood = a nonexistent word",
+      "ms": "disunderstood = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "re- = again (rewrite). mis- = wrongly (misunderstand). over- = too much (overwork). pre- = before (prepaid).",
+    "ja": "re- ＝ もう一度（rewrite）。mis- ＝ まちがって（misunderstand）。over- ＝ 〜すぎる（overwork）。pre- ＝ 前もって（prepaid）。",
+    "ja_en": "re- = again (rewrite). mis- = wrongly (misunderstand). over- = too much (overwork). pre- = beforehand (prepaid).",
+    "ms": "re- = semula (rewrite). mis- = secara salah (misunderstand). over- = berlebihan (overwork). pre- = sebelum (prepaid)."
+   }
+  },
+  {
+   "id": "word-building-25",
+   "type": "fix",
+   "band": 3,
+   "topic": "opposites",
+   "context": "Talking about parking",
+   "sentence": "It is [unlegal] to park in front of a fire hydrant.",
+   "options": [
+    {
+     "text": "illegal",
+     "meaning": {
+      "en": "illegal = against the law",
+      "ja": "illegal ＝ 違法な",
+      "ja_en": "illegal = illegal",
+      "ms": "illegal = haram dari segi undang-undang"
+     },
+     "why": {
+      "en": "illegal is the opposite that English really uses.",
+      "ja": "英語で実際に使う反対語は illegal です。",
+      "ja_en": "illegal is the antonym actually used in English.",
+      "ms": "illegal ialah lawan kata yang memang digunakan."
+     }
+    },
+    {
+     "text": "inlegal",
+     "meaning": {
+      "en": "inlegal = a wrong spelling: il- before l",
+      "ja": "inlegal ＝ まちがったつづり（l の前は il-）",
+      "ja_en": "inlegal = misspelling (il- before l)",
+      "ms": "inlegal = ejaan salah: il- sebelum l"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "legal",
+     "meaning": {
+      "en": "legal = allowed by law",
+      "ja": "legal ＝ 合法の",
+      "ja_en": "legal = legal",
+      "ms": "legal = sah dari segi undang-undang"
+     },
+     "why": {
+      "en": "legal says the opposite of what is meant.",
+      "ja": "legal だと反対の意味になります。",
+      "ja_en": "With legal the meaning is the opposite.",
+      "ms": "legal membawa maksud yang bertentangan."
+     }
+    }
+   ],
+   "corrected": "It is illegal to park in front of a fire hydrant.",
+   "rule": {
+    "en": "un- and dis- are common. in- becomes im- before p and m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ja": "un- と dis- はよく使います。in- は p, m の前で im-（impossible）、l の前で il-（illegal）、r の前で ir-（irregular）。",
+    "ja_en": "un- and dis- are common. in- becomes im- before p/m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ms": "un- dan dis- biasa digunakan. in- menjadi im- sebelum p dan m (impossible), il- sebelum l (illegal), ir- sebelum r (irregular)."
+   }
+  },
+  {
+   "id": "word-building-26",
+   "type": "choose",
+   "band": 4,
+   "topic": "opposites",
+   "context": "Checking a hotel bill",
+   "prompt": "They ___ us by RM80, so we asked for it back.",
+   "options": [
+    {
+     "text": "overcharged",
+     "meaning": {
+      "en": "overcharged = asked for too much money",
+      "ja": "overcharged ＝ 請求しすぎた",
+      "ja_en": "overcharged = charged too much",
+      "ms": "overcharged = mengenakan bayaran berlebihan"
+     },
+     "why": {
+      "en": "The first part of overcharged gives the meaning in the sentence.",
+      "ja": "overcharged の初めの部分が文の意味に合っています。",
+      "ja_en": "The first part of overcharged matches the sentence's meaning.",
+      "ms": "Bahagian pertama overcharged memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "undercharged",
+     "meaning": {
+      "en": "undercharged = asked for too little money",
+      "ja": "undercharged ＝ 請求が少なすぎた",
+      "ja_en": "undercharged = charged too little",
+      "ms": "undercharged = mengenakan bayaran terlalu rendah"
+     },
+     "why": {
+      "en": "The first part of undercharged gives a different meaning.",
+      "ja": "undercharged の初めの部分は別の意味です。",
+      "ja_en": "The first part of undercharged has another meaning.",
+      "ms": "Bahagian pertama undercharged memberi makna lain."
+     }
+    },
+    {
+     "text": "recharged",
+     "meaning": {
+      "en": "recharged = filled with power again",
+      "ja": "recharged ＝ 充電し直した",
+      "ja_en": "recharged = recharged",
+      "ms": "recharged = mengecas semula"
+     },
+     "why": {
+      "en": "The first part of recharged gives a different meaning.",
+      "ja": "recharged の初めの部分は別の意味です。",
+      "ja_en": "The first part of recharged has another meaning.",
+      "ms": "Bahagian pertama recharged memberi makna lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "re- = again (rewrite). mis- = wrongly (misunderstand). over- = too much (overwork). pre- = before (prepaid).",
+    "ja": "re- ＝ もう一度（rewrite）。mis- ＝ まちがって（misunderstand）。over- ＝ 〜すぎる（overwork）。pre- ＝ 前もって（prepaid）。",
+    "ja_en": "re- = again (rewrite). mis- = wrongly (misunderstand). over- = too much (overwork). pre- = beforehand (prepaid).",
+    "ms": "re- = semula (rewrite). mis- = secara salah (misunderstand). over- = berlebihan (overwork). pre- = sebelum (prepaid)."
+   }
+  },
+  {
+   "id": "word-building-27",
+   "type": "fix",
+   "band": 4,
+   "topic": "opposites",
+   "context": "A report on deliveries",
+   "sentence": "Deliveries have been [unregular] since May.",
+   "options": [
+    {
+     "text": "irregular",
+     "meaning": {
+      "en": "irregular = not regular",
+      "ja": "irregular ＝ 不規則な",
+      "ja_en": "irregular = irregular",
+      "ms": "irregular = tidak tetap"
+     },
+     "why": {
+      "en": "irregular is the opposite that English really uses.",
+      "ja": "英語で実際に使う反対語は irregular です。",
+      "ja_en": "irregular is the antonym actually used in English.",
+      "ms": "irregular ialah lawan kata yang memang digunakan."
+     }
+    },
+    {
+     "text": "inregular",
+     "meaning": {
+      "en": "inregular = a wrong spelling: ir- before r",
+      "ja": "inregular ＝ まちがったつづり（r の前は ir-）",
+      "ja_en": "inregular = misspelling (ir- before r)",
+      "ms": "inregular = ejaan salah: ir- sebelum r"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "regular",
+     "meaning": {
+      "en": "regular = at the same times each week",
+      "ja": "regular ＝ 規則的な",
+      "ja_en": "regular = regular",
+      "ms": "regular = tetap, berkala"
+     },
+     "why": {
+      "en": "regular says the opposite of what is meant.",
+      "ja": "regular だと反対の意味になります。",
+      "ja_en": "With regular the meaning is the opposite.",
+      "ms": "regular membawa maksud yang bertentangan."
+     }
+    }
+   ],
+   "corrected": "Deliveries have been irregular since May.",
+   "rule": {
+    "en": "un- and dis- are common. in- becomes im- before p and m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ja": "un- と dis- はよく使います。in- は p, m の前で im-（impossible）、l の前で il-（illegal）、r の前で ir-（irregular）。",
+    "ja_en": "un- and dis- are common. in- becomes im- before p/m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ms": "un- dan dis- biasa digunakan. in- menjadi im- sebelum p dan m (impossible), il- sebelum l (illegal), ir- sebelum r (irregular)."
+   }
+  },
+  {
+   "id": "word-building-28",
+   "type": "build",
+   "band": 3,
+   "topic": "opposites",
+   "context": "Talking about a machine",
+   "target": "Please restart the machine and try again.",
+   "distractors": [
+    "misstart",
+    "unstart"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "re- = again (rewrite). mis- = wrongly (misunderstand). over- = too much (overwork). pre- = before (prepaid).",
+    "ja": "re- ＝ もう一度（rewrite）。mis- ＝ まちがって（misunderstand）。over- ＝ 〜すぎる（overwork）。pre- ＝ 前もって（prepaid）。",
+    "ja_en": "re- = again (rewrite). mis- = wrongly (misunderstand). over- = too much (overwork). pre- = beforehand (prepaid).",
+    "ms": "re- = semula (rewrite). mis- = secara salah (misunderstand). over- = berlebihan (overwork). pre- = sebelum (prepaid)."
+   }
+  },
+  {
+   "id": "word-building-29",
+   "type": "build",
+   "band": 4,
+   "topic": "opposites",
+   "context": "Commenting on a delay",
+   "target": "The delay was unexpected but not unusual.",
+   "distractors": [
+    "disexpected",
+    "usual"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "un- and dis- are common. in- becomes im- before p and m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ja": "un- と dis- はよく使います。in- は p, m の前で im-（impossible）、l の前で il-（illegal）、r の前で ir-（irregular）。",
+    "ja_en": "un- and dis- are common. in- becomes im- before p/m (impossible), il- before l (illegal), ir- before r (irregular).",
+    "ms": "un- dan dis- biasa digunakan. in- menjadi im- sebelum p dan m (impossible), il- sebelum l (illegal), ir- sebelum r (irregular)."
+   }
+  },
+  {
+   "id": "word-building-30",
+   "type": "choose",
+   "band": 2,
+   "topic": "adjectives",
+   "context": "Recommending a phone app",
+   "prompt": "This map app is really ___. I check it every day.",
+   "options": [
+    {
+     "text": "useful",
+     "meaning": {
+      "en": "useful = good to have",
+      "ja": "useful ＝ 役に立つ",
+      "ja_en": "useful = useful",
+      "ms": "useful = berguna"
+     },
+     "why": {
+      "en": "The ending of useful gives the meaning in the sentence.",
+      "ja": "useful の終わりの部分が文の意味に合っています。",
+      "ja_en": "The ending of useful matches the sentence's meaning.",
+      "ms": "Akhiran useful memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "useless",
+     "meaning": {
+      "en": "useless = of no use",
+      "ja": "useless ＝ 役に立たない",
+      "ja_en": "useless = useless",
+      "ms": "useless = tidak berguna"
+     },
+     "why": {
+      "en": "useless says the opposite of what is meant.",
+      "ja": "useless だと反対の意味になります。",
+      "ja_en": "With useless the meaning is the opposite.",
+      "ms": "useless membawa maksud yang bertentangan."
+     }
+    },
+    {
+     "text": "use",
+     "meaning": {
+      "en": "use = the verb or the noun, not a quality",
+      "ja": "use ＝ 動詞か名詞の形",
+      "ja_en": "use = verb or noun form",
+      "ms": "use = bentuk kata kerja atau kata nama"
+     },
+     "why": {
+      "en": "use is a verb or a noun. After really, an adjective is needed.",
+      "ja": "use は動詞か名詞です。really の後には形容詞が必要です。",
+      "ja_en": "use is a verb or noun. After really an adjective is needed.",
+      "ms": "use ialah kata kerja atau kata nama. Selepas really mesti ada kata adjektif."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ful = having it (careful), -less = without it (careless), -able = can be done (washable), -y = like it (rainy).",
+    "ja": "-ful ＝ ある（careful）、-less ＝ ない（careless）、-able ＝ 〜できる（washable）、-y ＝ 〜が多い（rainy）。",
+    "ja_en": "-ful = having (careful), -less = lacking (careless), -able = can be done (washable), -y = full of (rainy).",
+    "ms": "-ful = ada (careful), -less = tiada (careless), -able = boleh di- (washable), -y = seperti atau banyak (rainy)."
+   }
+  },
+  {
+   "id": "word-building-31",
+   "type": "choose",
+   "band": 2,
+   "topic": "adjectives",
+   "context": "Talking about the weather",
+   "prompt": "November is a ___ month here.",
+   "options": [
+    {
+     "text": "rainy",
+     "meaning": {
+      "en": "rainy = with a lot of rain",
+      "ja": "rainy ＝ 雨の多い",
+      "ja_en": "rainy = rainy",
+      "ms": "rainy = banyak hujan"
+     },
+     "why": {
+      "en": "The ending of rainy gives the meaning in the sentence.",
+      "ja": "rainy の終わりの部分が文の意味に合っています。",
+      "ja_en": "The ending of rainy matches the sentence's meaning.",
+      "ms": "Akhiran rainy memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "rainful",
+     "meaning": {
+      "en": "rainful = a word that doesn't exist",
+      "ja": "rainful ＝ ない言葉",
+      "ja_en": "rainful = a nonexistent word",
+      "ms": "rainful = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "rain",
+     "meaning": {
+      "en": "rain = the water itself",
+      "ja": "rain ＝ 雨（名詞）",
+      "ja_en": "rain = rain (noun)",
+      "ms": "rain = hujan (kata nama)"
+     },
+     "why": {
+      "en": "rain is a noun, but a describing word is needed here.",
+      "ja": "rain は名詞ですが、ここは形容詞が必要です。",
+      "ja_en": "rain is a noun, but an adjective is needed here.",
+      "ms": "rain kata nama, tetapi di sini perlu kata adjektif."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ful = having it (careful), -less = without it (careless), -able = can be done (washable), -y = like it (rainy).",
+    "ja": "-ful ＝ ある（careful）、-less ＝ ない（careless）、-able ＝ 〜できる（washable）、-y ＝ 〜が多い（rainy）。",
+    "ja_en": "-ful = having (careful), -less = lacking (careless), -able = can be done (washable), -y = full of (rainy).",
+    "ms": "-ful = ada (careful), -less = tiada (careless), -able = boleh di- (washable), -y = seperti atau banyak (rainy)."
+   }
+  },
+  {
+   "id": "word-building-32",
+   "type": "fix",
+   "band": 2,
+   "topic": "adjectives",
+   "context": "Talking about a broken glass",
+   "sentence": "I dropped it because I was [careful].",
+   "options": [
+    {
+     "text": "careless",
+     "meaning": {
+      "en": "careless = not careful",
+      "ja": "careless ＝ 不注意な",
+      "ja_en": "careless = careless",
+      "ms": "careless = cuai"
+     },
+     "why": {
+      "en": "The ending of careless gives the meaning in the sentence.",
+      "ja": "careless の終わりの部分が文の意味に合っています。",
+      "ja_en": "The ending of careless matches the sentence's meaning.",
+      "ms": "Akhiran careless memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "caring",
+     "meaning": {
+      "en": "caring = kind to others",
+      "ja": "caring ＝ 思いやりのある",
+      "ja_en": "caring = caring",
+      "ms": "caring = penyayang"
+     },
+     "why": {
+      "en": "The ending of caring gives a different meaning.",
+      "ja": "caring の終わりの部分は別の意味です。",
+      "ja_en": "The ending of caring has another meaning.",
+      "ms": "Akhiran caring memberi makna lain."
+     }
+    },
+    {
+     "text": "care",
+     "meaning": {
+      "en": "care = attention; a noun",
+      "ja": "care ＝ 注意（名詞）",
+      "ja_en": "care = care (noun)",
+      "ms": "care = perhatian (kata nama)"
+     },
+     "why": {
+      "en": "care is a noun, but a describing word is needed here.",
+      "ja": "care は名詞ですが、ここは形容詞が必要です。",
+      "ja_en": "care is a noun, but an adjective is needed here.",
+      "ms": "care kata nama, tetapi di sini perlu kata adjektif."
+     }
+    }
+   ],
+   "corrected": "I dropped it because I was careless.",
+   "rule": {
+    "en": "-ful = having it (careful), -less = without it (careless), -able = can be done (washable), -y = like it (rainy).",
+    "ja": "-ful ＝ ある（careful）、-less ＝ ない（careless）、-able ＝ 〜できる（washable）、-y ＝ 〜が多い（rainy）。",
+    "ja_en": "-ful = having (careful), -less = lacking (careless), -able = can be done (washable), -y = full of (rainy).",
+    "ms": "-ful = ada (careful), -less = tiada (careless), -able = boleh di- (washable), -y = seperti atau banyak (rainy)."
+   }
+  },
+  {
+   "id": "word-building-33",
+   "type": "choose",
+   "band": 3,
+   "topic": "adjectives",
+   "context": "Buying a curtain",
+   "prompt": "Is this curtain ___, or do I need to take it to a shop?",
+   "options": [
+    {
+     "text": "washable",
+     "meaning": {
+      "en": "washable = can be washed",
+      "ja": "washable ＝ 洗える",
+      "ja_en": "washable = washable",
+      "ms": "washable = boleh dicuci"
+     },
+     "why": {
+      "en": "The ending of washable gives the meaning in the sentence.",
+      "ja": "washable の終わりの部分が文の意味に合っています。",
+      "ja_en": "The ending of washable matches the sentence's meaning.",
+      "ms": "Akhiran washable memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "washful",
+     "meaning": {
+      "en": "washful = a word that doesn't exist",
+      "ja": "washful ＝ ない言葉",
+      "ja_en": "washful = a nonexistent word",
+      "ms": "washful = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "washed",
+     "meaning": {
+      "en": "washed = already cleaned",
+      "ja": "washed ＝ もう洗った",
+      "ja_en": "washed = already washed",
+      "ms": "washed = sudah dicuci"
+     },
+     "why": {
+      "en": "The ending of washed gives a different meaning.",
+      "ja": "washed の終わりの部分は別の意味です。",
+      "ja_en": "The ending of washed has another meaning.",
+      "ms": "Akhiran washed memberi makna lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ful = having it (careful), -less = without it (careless), -able = can be done (washable), -y = like it (rainy).",
+    "ja": "-ful ＝ ある（careful）、-less ＝ ない（careless）、-able ＝ 〜できる（washable）、-y ＝ 〜が多い（rainy）。",
+    "ja_en": "-ful = having (careful), -less = lacking (careless), -able = can be done (washable), -y = full of (rainy).",
+    "ms": "-ful = ada (careful), -less = tiada (careless), -able = boleh di- (washable), -y = seperti atau banyak (rainy)."
+   }
+  },
+  {
+   "id": "word-building-34",
+   "type": "choose",
+   "band": 3,
+   "topic": "adjectives",
+   "context": "Buying a mouse",
+   "prompt": "I prefer a ___ mouse. There's nothing to plug in.",
+   "options": [
+    {
+     "text": "wireless",
+     "meaning": {
+      "en": "wireless = with no wire",
+      "ja": "wireless ＝ 無線の",
+      "ja_en": "wireless = wireless",
+      "ms": "wireless = tanpa wayar"
+     },
+     "why": {
+      "en": "The ending of wireless gives the meaning in the sentence.",
+      "ja": "wireless の終わりの部分が文の意味に合っています。",
+      "ja_en": "The ending of wireless matches the sentence's meaning.",
+      "ms": "Akhiran wireless memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "wireful",
+     "meaning": {
+      "en": "wireful = a word that doesn't exist",
+      "ja": "wireful ＝ ない言葉",
+      "ja_en": "wireful = a nonexistent word",
+      "ms": "wireful = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "unwire",
+     "meaning": {
+      "en": "unwire = a word that isn't used",
+      "ja": "unwire ＝ 使わない言葉",
+      "ja_en": "unwire = an unused word",
+      "ms": "unwire = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ful = having it (careful), -less = without it (careless), -able = can be done (washable), -y = like it (rainy).",
+    "ja": "-ful ＝ ある（careful）、-less ＝ ない（careless）、-able ＝ 〜できる（washable）、-y ＝ 〜が多い（rainy）。",
+    "ja_en": "-ful = having (careful), -less = lacking (careless), -able = can be done (washable), -y = full of (rainy).",
+    "ms": "-ful = ada (careful), -less = tiada (careless), -able = boleh di- (washable), -y = seperti atau banyak (rainy)."
+   }
+  },
+  {
+   "id": "word-building-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "adjectives",
+   "context": "Choosing a supplier",
+   "prompt": "They are not the cheapest, but they are very ___.",
+   "options": [
+    {
+     "text": "reliable",
+     "meaning": {
+      "en": "reliable = you can trust it",
+      "ja": "reliable ＝ 信頼できる",
+      "ja_en": "reliable = reliable",
+      "ms": "reliable = boleh dipercayai"
+     },
+     "why": {
+      "en": "The ending of reliable gives the meaning in the sentence.",
+      "ja": "reliable の終わりの部分が文の意味に合っています。",
+      "ja_en": "The ending of reliable matches the sentence's meaning.",
+      "ms": "Akhiran reliable memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "relying",
+     "meaning": {
+      "en": "relying = depending on something",
+      "ja": "relying ＝ 頼っている",
+      "ja_en": "relying = depending",
+      "ms": "relying = bergantung"
+     },
+     "why": {
+      "en": "The ending of relying gives a different meaning.",
+      "ja": "relying の終わりの部分は別の意味です。",
+      "ja_en": "The ending of relying has another meaning.",
+      "ms": "Akhiran relying memberi makna lain."
+     }
+    },
+    {
+     "text": "relyful",
+     "meaning": {
+      "en": "relyful = a word that doesn't exist",
+      "ja": "relyful ＝ ない言葉",
+      "ja_en": "relyful = a nonexistent word",
+      "ms": "relyful = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "-ful = having it (careful), -less = without it (careless), -able = can be done (washable), -y = like it (rainy).",
+    "ja": "-ful ＝ ある（careful）、-less ＝ ない（careless）、-able ＝ 〜できる（washable）、-y ＝ 〜が多い（rainy）。",
+    "ja_en": "-ful = having (careful), -less = lacking (careless), -able = can be done (washable), -y = full of (rainy).",
+    "ms": "-ful = ada (careful), -less = tiada (careless), -able = boleh di- (washable), -y = seperti atau banyak (rainy)."
+   }
+  },
+  {
+   "id": "word-building-36",
+   "type": "fix",
+   "band": 4,
+   "topic": "adjectives",
+   "context": "Complaining about meetings",
+   "sentence": "We are tired of these [ended] meetings.",
+   "options": [
+    {
+     "text": "endless",
+     "meaning": {
+      "en": "endless = with no end",
+      "ja": "endless ＝ 終わりのない",
+      "ja_en": "endless = endless",
+      "ms": "endless = tidak berkesudahan"
+     },
+     "why": {
+      "en": "The ending of endless gives the meaning in the sentence.",
+      "ja": "endless の終わりの部分が文の意味に合っています。",
+      "ja_en": "The ending of endless matches the sentence's meaning.",
+      "ms": "Akhiran endless memberi makna yang sesuai."
+     }
+    },
+    {
+     "text": "ending",
+     "meaning": {
+      "en": "ending = the last part",
+      "ja": "ending ＝ 終わりの部分",
+      "ja_en": "ending = the ending",
+      "ms": "ending = bahagian akhir"
+     },
+     "why": {
+      "en": "The ending of ending gives a different meaning.",
+      "ja": "ending の終わりの部分は別の意味です。",
+      "ja_en": "The ending of ending has another meaning.",
+      "ms": "Akhiran ending memberi makna lain."
+     }
+    },
+    {
+     "text": "endful",
+     "meaning": {
+      "en": "endful = a word that doesn't exist",
+      "ja": "endful ＝ ない言葉",
+      "ja_en": "endful = a nonexistent word",
+      "ms": "endful = perkataan yang tidak wujud"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "corrected": "We are tired of these endless meetings.",
+   "rule": {
+    "en": "-ful = having it (careful), -less = without it (careless), -able = can be done (washable), -y = like it (rainy).",
+    "ja": "-ful ＝ ある（careful）、-less ＝ ない（careless）、-able ＝ 〜できる（washable）、-y ＝ 〜が多い（rainy）。",
+    "ja_en": "-ful = having (careful), -less = lacking (careless), -able = can be done (washable), -y = full of (rainy).",
+    "ms": "-ful = ada (careful), -less = tiada (careless), -able = boleh di- (washable), -y = seperti atau banyak (rainy)."
+   }
+  },
+  {
+   "id": "word-building-37",
+   "type": "build",
+   "band": 2,
+   "topic": "adjectives",
+   "context": "Thanking a colleague",
+   "target": "Your advice was very helpful to me.",
+   "distractors": [
+    "help",
+    "helpless"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "-ful = having it (careful), -less = without it (careless), -able = can be done (washable), -y = like it (rainy).",
+    "ja": "-ful ＝ ある（careful）、-less ＝ ない（careless）、-able ＝ 〜できる（washable）、-y ＝ 〜が多い（rainy）。",
+    "ja_en": "-ful = having (careful), -less = lacking (careless), -able = can be done (washable), -y = full of (rainy).",
+    "ms": "-ful = ada (careful), -less = tiada (careless), -able = boleh di- (washable), -y = seperti atau banyak (rainy)."
+   }
+  },
+  {
+   "id": "word-building-38",
+   "type": "build",
+   "band": 4,
+   "topic": "adjectives",
+   "context": "Describing a new product",
+   "target": "The new bottle is light, strong and reusable.",
+   "distractors": [
+    "useless",
+    "reuse"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "-ful = having it (careful), -less = without it (careless), -able = can be done (washable), -y = like it (rainy).",
+    "ja": "-ful ＝ ある（careful）、-less ＝ ない（careless）、-able ＝ 〜できる（washable）、-y ＝ 〜が多い（rainy）。",
+    "ja_en": "-ful = having (careful), -less = lacking (careless), -able = can be done (washable), -y = full of (rainy).",
+    "ms": "-ful = ada (careful), -less = tiada (careless), -able = boleh di- (washable), -y = seperti atau banyak (rainy)."
+   }
+  },
+  {
+   "id": "word-building-39",
+   "type": "choose",
+   "band": 2,
+   "topic": "compounds",
+   "context": "Asking for directions",
+   "prompt": "Is there a ___ near here?",
+   "options": [
+    {
+     "text": "bus stop",
+     "meaning": {
+      "en": "bus stop = a place to wait for a bus",
+      "ja": "bus stop ＝ バス停",
+      "ja_en": "bus stop = bus stop",
+      "ms": "bus stop = perhentian bas"
+     },
+     "why": {
+      "en": "The main word comes last, and the first one says what kind.",
+      "ja": "中心の言葉が後ろで、前の言葉が種類を表します。",
+      "ja_en": "The main word is last; the first word shows the kind.",
+      "ms": "Perkataan utama di belakang, dan yang pertama menyatakan jenisnya."
+     }
+    },
+    {
+     "text": "stop bus",
+     "meaning": {
+      "en": "stop bus = the Malay order: perhentian bas",
+      "ja": "stop bus ＝ マレー語の順（英語では逆）",
+      "ja_en": "stop bus = the Malay order (reversed in English)",
+      "ms": "stop bus = susunan bahasa Melayu"
+     },
+     "why": {
+      "en": "The words are the wrong way round: this names a different thing, or nothing.",
+      "ja": "順番が逆です。別の物になるか、意味がなくなります。",
+      "ja_en": "The order is reversed. It becomes a different thing or meaningless.",
+      "ms": "Susunannya terbalik: ini menjadi benda lain, atau tiada makna."
+     }
+    },
+    {
+     "text": "bus's stop",
+     "meaning": {
+      "en": "bus's stop = an extra 's",
+      "ja": "bus's stop ＝ 余分な 's",
+      "ja_en": "bus's stop = an extra 's",
+      "ms": "bus's stop = 's yang berlebihan"
+     },
+     "why": {
+      "en": "English puts these two words side by side, with no of or 's.",
+      "ja": "英語ではこの二語を並べるだけで、of や 's は使いません。",
+      "ja_en": "In English these two words are just placed side by side, no of or 's.",
+      "ms": "Bahasa Inggeris meletakkan dua perkataan ini bersebelahan, tanpa of atau 's."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ja": "中心の言葉が後ろ：bus stop は stop、coffee table は table。前の言葉は単数のまま：car keys, a shoe shop。",
+    "ja_en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ms": "Perkataan utama di belakang: bus stop ialah stop. Terbalik daripada bahasa Melayu (perhentian bas). Perkataan pertama kekal tunggal: car keys, a shoe shop."
+   }
+  },
+  {
+   "id": "word-building-40",
+   "type": "choose",
+   "band": 2,
+   "topic": "compounds",
+   "context": "Before leaving home",
+   "prompt": "I can't find my ___.",
+   "options": [
+    {
+     "text": "car keys",
+     "meaning": {
+      "en": "car keys = keys for a car",
+      "ja": "car keys ＝ 車の鍵",
+      "ja_en": "car keys = car keys",
+      "ms": "car keys = kunci kereta"
+     },
+     "why": {
+      "en": "The main word comes last, and the first one says what kind.",
+      "ja": "中心の言葉が後ろで、前の言葉が種類を表します。",
+      "ja_en": "The main word is last; the first word shows the kind.",
+      "ms": "Perkataan utama di belakang, dan yang pertama menyatakan jenisnya."
+     }
+    },
+    {
+     "text": "cars key",
+     "meaning": {
+      "en": "cars key = the -s is on the wrong word",
+      "ja": "cars key ＝ -s の場所がちがう",
+      "ja_en": "cars key = -s is in the wrong place",
+      "ms": "cars key = -s pada perkataan yang salah"
+     },
+     "why": {
+      "en": "The first word stays singular, even for many: a shoe shop.",
+      "ja": "前の言葉は、数が多くても単数のままです：a shoe shop。",
+      "ja_en": "The first word stays singular even for many: a shoe shop.",
+      "ms": "Perkataan pertama kekal tunggal walaupun banyak: a shoe shop."
+     }
+    },
+    {
+     "text": "keys car",
+     "meaning": {
+      "en": "keys car = the Malay order: kunci kereta",
+      "ja": "keys car ＝ マレー語の順（英語では逆）",
+      "ja_en": "keys car = the Malay order (reversed in English)",
+      "ms": "keys car = susunan bahasa Melayu"
+     },
+     "why": {
+      "en": "The words are the wrong way round: this names a different thing, or nothing.",
+      "ja": "順番が逆です。別の物になるか、意味がなくなります。",
+      "ja_en": "The order is reversed. It becomes a different thing or meaningless.",
+      "ms": "Susunannya terbalik: ini menjadi benda lain, atau tiada makna."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ja": "中心の言葉が後ろ：bus stop は stop、coffee table は table。前の言葉は単数のまま：car keys, a shoe shop。",
+    "ja_en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ms": "Perkataan utama di belakang: bus stop ialah stop. Terbalik daripada bahasa Melayu (perhentian bas). Perkataan pertama kekal tunggal: car keys, a shoe shop."
+   }
+  },
+  {
+   "id": "word-building-41",
+   "type": "choose",
+   "band": 3,
+   "topic": "compounds",
+   "context": "In a shopping centre",
+   "prompt": "There's a good ___ on the second floor.",
+   "options": [
+    {
+     "text": "shoe shop",
+     "meaning": {
+      "en": "shoe shop = a shop that sells shoes",
+      "ja": "shoe shop ＝ くつ屋",
+      "ja_en": "shoe shop = shoe shop",
+      "ms": "shoe shop = kedai kasut"
+     },
+     "why": {
+      "en": "The main word comes last, and the first one says what kind.",
+      "ja": "中心の言葉が後ろで、前の言葉が種類を表します。",
+      "ja_en": "The main word is last; the first word shows the kind.",
+      "ms": "Perkataan utama di belakang, dan yang pertama menyatakan jenisnya."
+     }
+    },
+    {
+     "text": "shoes shop",
+     "meaning": {
+      "en": "shoes shop = an extra -s",
+      "ja": "shoes shop ＝ 余分な -s",
+      "ja_en": "shoes shop = an extra -s",
+      "ms": "shoes shop = -s yang berlebihan"
+     },
+     "why": {
+      "en": "The first word stays singular, even for many: a shoe shop.",
+      "ja": "前の言葉は、数が多くても単数のままです：a shoe shop。",
+      "ja_en": "The first word stays singular even for many: a shoe shop.",
+      "ms": "Perkataan pertama kekal tunggal walaupun banyak: a shoe shop."
+     }
+    },
+    {
+     "text": "shop shoe",
+     "meaning": {
+      "en": "shop shoe = the Malay order: kedai kasut",
+      "ja": "shop shoe ＝ マレー語の順（英語では逆）",
+      "ja_en": "shop shoe = the Malay order (reversed in English)",
+      "ms": "shop shoe = susunan bahasa Melayu"
+     },
+     "why": {
+      "en": "The words are the wrong way round: this names a different thing, or nothing.",
+      "ja": "順番が逆です。別の物になるか、意味がなくなります。",
+      "ja_en": "The order is reversed. It becomes a different thing or meaningless.",
+      "ms": "Susunannya terbalik: ini menjadi benda lain, atau tiada makna."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ja": "中心の言葉が後ろ：bus stop は stop、coffee table は table。前の言葉は単数のまま：car keys, a shoe shop。",
+    "ja_en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ms": "Perkataan utama di belakang: bus stop ialah stop. Terbalik daripada bahasa Melayu (perhentian bas). Perkataan pertama kekal tunggal: car keys, a shoe shop."
+   }
+  },
+  {
+   "id": "word-building-42",
+   "type": "fix",
+   "band": 3,
+   "topic": "compounds",
+   "context": "Paying at a counter",
+   "sentence": "Can I pay by [card credit]?",
+   "options": [
+    {
+     "text": "credit card",
+     "meaning": {
+      "en": "credit card = a card for paying later",
+      "ja": "credit card ＝ クレジットカード",
+      "ja_en": "credit card = credit card",
+      "ms": "credit card = kad kredit"
+     },
+     "why": {
+      "en": "The main word comes last, and the first one says what kind.",
+      "ja": "中心の言葉が後ろで、前の言葉が種類を表します。",
+      "ja_en": "The main word is last; the first word shows the kind.",
+      "ms": "Perkataan utama di belakang, dan yang pertama menyatakan jenisnya."
+     }
+    },
+    {
+     "text": "credit's card",
+     "meaning": {
+      "en": "credit's card = an extra 's",
+      "ja": "credit's card ＝ 余分な 's",
+      "ja_en": "credit's card = an extra 's",
+      "ms": "credit's card = 's yang berlebihan"
+     },
+     "why": {
+      "en": "English puts these two words side by side, with no of or 's.",
+      "ja": "英語ではこの二語を並べるだけで、of や 's は使いません。",
+      "ja_en": "In English these two words are just placed side by side, no of or 's.",
+      "ms": "Bahasa Inggeris meletakkan dua perkataan ini bersebelahan, tanpa of atau 's."
+     }
+    },
+    {
+     "text": "credits card",
+     "meaning": {
+      "en": "credits card = an extra -s",
+      "ja": "credits card ＝ 余分な -s",
+      "ja_en": "credits card = an extra -s",
+      "ms": "credits card = -s yang berlebihan"
+     },
+     "why": {
+      "en": "The first word stays singular, even for many: a shoe shop.",
+      "ja": "前の言葉は、数が多くても単数のままです：a shoe shop。",
+      "ja_en": "The first word stays singular even for many: a shoe shop.",
+      "ms": "Perkataan pertama kekal tunggal walaupun banyak: a shoe shop."
+     }
+    }
+   ],
+   "corrected": "Can I pay by credit card?",
+   "rule": {
+    "en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ja": "中心の言葉が後ろ：bus stop は stop、coffee table は table。前の言葉は単数のまま：car keys, a shoe shop。",
+    "ja_en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ms": "Perkataan utama di belakang: bus stop ialah stop. Terbalik daripada bahasa Melayu (perhentian bas). Perkataan pertama kekal tunggal: car keys, a shoe shop."
+   }
+  },
+  {
+   "id": "word-building-43",
+   "type": "choose",
+   "band": 3,
+   "topic": "compounds",
+   "context": "Using a new system",
+   "prompt": "I can't ___ to the system this morning.",
+   "options": [
+    {
+     "text": "log in",
+     "meaning": {
+      "en": "log in = to enter with a password (verb)",
+      "ja": "log in ＝ ログインする（動詞）",
+      "ja_en": "log in = to log in (verb)",
+      "ms": "log in = log masuk (kata kerja)"
+     },
+     "why": {
+      "en": "log in fits: two words for the action, one word for the thing.",
+      "ja": "動作なら二語、物事なら一語という形に log in が合っています。",
+      "ja_en": "log in fits: two words for the action, one for the thing.",
+      "ms": "log in sesuai: dua perkataan untuk perbuatan, satu untuk benda."
+     }
+    },
+    {
+     "text": "login",
+     "meaning": {
+      "en": "login = the name and password (noun)",
+      "ja": "login ＝ ログイン情報（名詞）",
+      "ja_en": "login = login details (noun)",
+      "ms": "login = maklumat log masuk (kata nama)"
+     },
+     "why": {
+      "en": "login is the noun, but the sentence needs the action.",
+      "ja": "login は名詞ですが、ここは動作が必要です。",
+      "ja_en": "login is the noun, but the action is needed here.",
+      "ms": "login ialah kata nama, tetapi ayat ini perlu perbuatan."
+     }
+    },
+    {
+     "text": "logging",
+     "meaning": {
+      "en": "logging = the -ing form",
+      "ja": "logging ＝ -ing の形",
+      "ja_en": "logging = the -ing form",
+      "ms": "logging = bentuk -ing"
+     },
+     "why": {
+      "en": "The plain form of the verb is needed here.",
+      "ja": "ここは動詞の原形が必要です。",
+      "ja_en": "The base form of the verb is needed here.",
+      "ms": "Kata dasar kata kerja diperlukan di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some pairs are two words as a verb and one word as a noun: log in / a login, break down / a breakdown, set up / the setup.",
+    "ja": "動詞なら二語、名詞なら一語になる組があります：log in / a login, break down / a breakdown, set up / the setup。",
+    "ja_en": "Some pairs are two words as verbs, one word as nouns: log in / a login, break down / a breakdown, set up / the setup.",
+    "ms": "Sesetengah pasangan ditulis dua perkataan sebagai kata kerja dan satu perkataan sebagai kata nama: log in / a login, break down / a breakdown, set up / the setup."
+   }
+  },
+  {
+   "id": "word-building-44",
+   "type": "choose",
+   "band": 4,
+   "topic": "compounds",
+   "context": "Describing a company's address",
+   "prompt": "Our head office is in a tall ___ near KLCC.",
+   "options": [
+    {
+     "text": "office building",
+     "meaning": {
+      "en": "office building = a building with offices",
+      "ja": "office building ＝ オフィスビル",
+      "ja_en": "office building = office building",
+      "ms": "office building = bangunan pejabat"
+     },
+     "why": {
+      "en": "The main word comes last, and the first one says what kind.",
+      "ja": "中心の言葉が後ろで、前の言葉が種類を表します。",
+      "ja_en": "The main word is last; the first word shows the kind.",
+      "ms": "Perkataan utama di belakang, dan yang pertama menyatakan jenisnya."
+     }
+    },
+    {
+     "text": "building office",
+     "meaning": {
+      "en": "building office = the site office of a building",
+      "ja": "building office ＝ 建物の管理事務所",
+      "ja_en": "building office = the office of a building",
+      "ms": "building office = pejabat bangunan"
+     },
+     "why": {
+      "en": "The words are the wrong way round: this names a different thing, or nothing.",
+      "ja": "順番が逆です。別の物になるか、意味がなくなります。",
+      "ja_en": "The order is reversed. It becomes a different thing or meaningless.",
+      "ms": "Susunannya terbalik: ini menjadi benda lain, atau tiada makna."
+     }
+    },
+    {
+     "text": "offices' building",
+     "meaning": {
+      "en": "offices' building = an extra ending",
+      "ja": "offices' building ＝ 余分な語尾",
+      "ja_en": "offices' building = an extra ending",
+      "ms": "offices' building = akhiran yang berlebihan"
+     },
+     "why": {
+      "en": "English puts these two words side by side, with no of or 's.",
+      "ja": "英語ではこの二語を並べるだけで、of や 's は使いません。",
+      "ja_en": "In English these two words are just placed side by side, no of or 's.",
+      "ms": "Bahasa Inggeris meletakkan dua perkataan ini bersebelahan, tanpa of atau 's."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ja": "中心の言葉が後ろ：bus stop は stop、coffee table は table。前の言葉は単数のまま：car keys, a shoe shop。",
+    "ja_en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ms": "Perkataan utama di belakang: bus stop ialah stop. Terbalik daripada bahasa Melayu (perhentian bas). Perkataan pertama kekal tunggal: car keys, a shoe shop."
+   }
+  },
+  {
+   "id": "word-building-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "compounds",
+   "context": "Reporting a problem on the production line",
+   "prompt": "There was a ___ on line two last night.",
+   "options": [
+    {
+     "text": "breakdown",
+     "meaning": {
+      "en": "breakdown = the time a machine stops (noun)",
+      "ja": "breakdown ＝ 故障（名詞）",
+      "ja_en": "breakdown = breakdown (noun)",
+      "ms": "breakdown = kerosakan (kata nama)"
+     },
+     "why": {
+      "en": "breakdown fits: two words for the action, one word for the thing.",
+      "ja": "動作なら二語、物事なら一語という形に breakdown が合っています。",
+      "ja_en": "breakdown fits: two words for the action, one for the thing.",
+      "ms": "breakdown sesuai: dua perkataan untuk perbuatan, satu untuk benda."
+     }
+    },
+    {
+     "text": "break down",
+     "meaning": {
+      "en": "break down = to stop working (verb)",
+      "ja": "break down ＝ 故障する（動詞）",
+      "ja_en": "break down = to break down (verb)",
+      "ms": "break down = rosak (kata kerja)"
+     },
+     "why": {
+      "en": "break down is the action, but the sentence needs the noun.",
+      "ja": "break down は動作ですが、ここは名詞が必要です。",
+      "ja_en": "break down is the action, but the noun is needed here.",
+      "ms": "break down ialah perbuatan, tetapi ayat ini perlu kata nama."
+     }
+    },
+    {
+     "text": "broken down",
+     "meaning": {
+      "en": "broken down = not working now",
+      "ja": "broken down ＝ 故障している",
+      "ja_en": "broken down = broken down",
+      "ms": "broken down = sedang rosak"
+     },
+     "why": {
+      "en": "broken down is the action, but the sentence needs the noun.",
+      "ja": "broken down は動作ですが、ここは名詞が必要です。",
+      "ja_en": "broken down is the action, but the noun is needed here.",
+      "ms": "broken down ialah perbuatan, tetapi ayat ini perlu kata nama."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Some pairs are two words as a verb and one word as a noun: log in / a login, break down / a breakdown, set up / the setup.",
+    "ja": "動詞なら二語、名詞なら一語になる組があります：log in / a login, break down / a breakdown, set up / the setup。",
+    "ja_en": "Some pairs are two words as verbs, one word as nouns: log in / a login, break down / a breakdown, set up / the setup.",
+    "ms": "Sesetengah pasangan ditulis dua perkataan sebagai kata kerja dan satu perkataan sebagai kata nama: log in / a login, break down / a breakdown, set up / the setup."
+   }
+  },
+  {
+   "id": "word-building-46",
+   "type": "fix",
+   "band": 4,
+   "topic": "compounds",
+   "context": "Instructions from the IT team",
+   "sentence": "Please [backup] your files every Friday.",
+   "options": [
+    {
+     "text": "back up",
+     "meaning": {
+      "en": "back up = to save a copy (verb)",
+      "ja": "back up ＝ 予備を保存する（動詞）",
+      "ja_en": "back up = to back up (verb)",
+      "ms": "back up = membuat salinan (kata kerja)"
+     },
+     "why": {
+      "en": "back up fits: two words for the action, one word for the thing.",
+      "ja": "動作なら二語、物事なら一語という形に back up が合っています。",
+      "ja_en": "back up fits: two words for the action, one for the thing.",
+      "ms": "back up sesuai: dua perkataan untuk perbuatan, satu untuk benda."
+     }
+    },
+    {
+     "text": "upback",
+     "meaning": {
+      "en": "upback = a wrong order",
+      "ja": "upback ＝ まちがった語順",
+      "ja_en": "upback = wrong order",
+      "ms": "upback = susunan salah"
+     },
+     "why": {
+      "en": "English doesn't use this word. The ending or beginning is wrong.",
+      "ja": "英語にこの言葉はありません。始めか終わりの部分がちがいます。",
+      "ja_en": "English has no such word. The beginning or ending is wrong.",
+      "ms": "Bahasa Inggeris tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "backing up",
+     "meaning": {
+      "en": "backing up = to save a copy (verb)",
+      "ja": "backing up ＝ 予備を保存する（動詞）",
+      "ja_en": "backing up = to back up (verb)",
+      "ms": "backing up = membuat salinan (kata kerja)"
+     },
+     "why": {
+      "en": "The plain form of the verb is needed here.",
+      "ja": "ここは動詞の原形が必要です。",
+      "ja_en": "The base form of the verb is needed here.",
+      "ms": "Kata dasar kata kerja diperlukan di sini."
+     }
+    }
+   ],
+   "corrected": "Please back up your files every Friday.",
+   "rule": {
+    "en": "Some pairs are two words as a verb and one word as a noun: log in / a login, break down / a breakdown, set up / the setup.",
+    "ja": "動詞なら二語、名詞なら一語になる組があります：log in / a login, break down / a breakdown, set up / the setup。",
+    "ja_en": "Some pairs are two words as verbs, one word as nouns: log in / a login, break down / a breakdown, set up / the setup.",
+    "ms": "Sesetengah pasangan ditulis dua perkataan sebagai kata kerja dan satu perkataan sebagai kata nama: log in / a login, break down / a breakdown, set up / the setup."
+   }
+  },
+  {
+   "id": "word-building-47",
+   "type": "build",
+   "band": 2,
+   "topic": "compounds",
+   "context": "Talking about a hobby",
+   "target": "I bought a new tennis racket at the sports shop.",
+   "distractors": [
+    "rackets",
+    "tennis's"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ja": "中心の言葉が後ろ：bus stop は stop、coffee table は table。前の言葉は単数のまま：car keys, a shoe shop。",
+    "ja_en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ms": "Perkataan utama di belakang: bus stop ialah stop. Terbalik daripada bahasa Melayu (perhentian bas). Perkataan pertama kekal tunggal: car keys, a shoe shop."
+   }
+  },
+  {
+   "id": "word-building-48",
+   "type": "build",
+   "band": 3,
+   "topic": "compounds",
+   "context": "Asking a hotel",
+   "target": "Is there a car park behind the hotel?",
+   "distractors": [
+    "cars",
+    "parking"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ja": "中心の言葉が後ろ：bus stop は stop、coffee table は table。前の言葉は単数のまま：car keys, a shoe shop。",
+    "ja_en": "The main word comes last: a bus stop is a stop, a coffee table is a table. The first word stays singular: car keys, a shoe shop.",
+    "ms": "Perkataan utama di belakang: bus stop ialah stop. Terbalik daripada bahasa Melayu (perhentian bas). Perkataan pertama kekal tunggal: car keys, a shoe shop."
+   }
+  }
+ ]
+}

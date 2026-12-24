@@ -1,0 +1,2628 @@
+{
+ "id": "must-might",
+ "kind": "grammar",
+ "icon": "⚖️",
+ "order": 15,
+ "group": "trouble",
+ "title": {
+  "en": "Must, can, should and might",
+  "ja": "must・can・should・might",
+  "ja_en": "must, can, should, might",
+  "ms": "Must, can, should dan might"
+ },
+ "summary": {
+  "en": "Rules and duties, asking permission, giving advice, and saying how sure you are. don't have to and mustn't look alike in Japanese and Malay, but they mean different things.",
+  "ja": "決まりと義務、許可、助言、どのくらい確かか。don't have to（しなくていい）と mustn't（してはいけない）は意味がまったくちがいます。",
+  "ja_en": "Rules and duties, permission, advice, how certain. don't have to (needn't) and mustn't (must not) are completely different in meaning.",
+  "ms": "Peraturan dan kewajipan, meminta izin, memberi nasihat, serta sejauh mana anda pasti. don't have to (tidak perlu) dan mustn't (tidak boleh) berbeza maknanya."
+ },
+ "topics": {
+  "must": {
+   "en": "Must, have to, don't have to, mustn't",
+   "ja": "must・have to・don't have to・mustn't",
+   "ja_en": "must, have to, don't have to, mustn't",
+   "ms": "Must, have to, don't have to, mustn't"
+  },
+  "permission": {
+   "en": "May I? Is it allowed?",
+   "ja": "許可：〜してもいいですか",
+   "ja_en": "Permission: may I ~?",
+   "ms": "Izin: bolehkah saya?"
+  },
+  "advice": {
+   "en": "should, had better, ought to",
+   "ja": "助言：should・had better",
+   "ja_en": "Advice: should, had better",
+   "ms": "Nasihat: should, had better"
+  },
+  "sure": {
+   "en": "How sure are you? might, must be, can't be",
+   "ja": "どのくらい確か？ might・must be・can't be",
+   "ja_en": "How certain? might, must be, can't be",
+   "ms": "Sejauh mana pasti? might, must be, can't be"
+  }
+ },
+ "items": [
+  {
+   "id": "must-might-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "must",
+   "context": "The office dress code changed",
+   "prompt": "You ___ wear a tie any more. It's your choice.",
+   "options": [
+    {
+     "text": "don't have to",
+     "meaning": {
+      "en": "don't have to = not necessary, but possible",
+      "ja": "don't have to ＝ 〜しなくてもいい",
+      "ja_en": "don't have to = need not",
+      "ms": "don't have to = tidak perlu"
+     },
+     "why": {
+      "en": "don't have to says the right thing: necessary, not necessary, or not allowed.",
+      "ja": "「必要」「しなくていい」「いけない」のうち、don't have to が合っています。",
+      "ja_en": "Among necessary / not necessary / not allowed, don't have to fits.",
+      "ms": "don't have to menyatakan makna yang betul: perlu, tidak perlu atau tidak boleh."
+     }
+    },
+    {
+     "text": "mustn't",
+     "meaning": {
+      "en": "mustn't = it is not allowed",
+      "ja": "mustn't ＝ 〜してはいけない",
+      "ja_en": "mustn't = must not do",
+      "ms": "mustn't = tidak boleh"
+     },
+     "why": {
+      "en": "mustn't means it is not allowed. Here people may do it if they like.",
+      "ja": "mustn't は「してはいけない」です。ここは「しなくてもいい」です。",
+      "ja_en": "mustn't is \"must not\". Here it's \"need not\".",
+      "ms": "mustn't bermaksud tidak boleh. Di sini orang boleh memilih."
+     }
+    },
+    {
+     "text": "must",
+     "meaning": {
+      "en": "must = it is necessary; or I'm almost sure",
+      "ja": "must ＝ 〜しなければならない、きっと〜だ",
+      "ja_en": "must = must do; surely is",
+      "ms": "must = mesti; atau hampir pasti"
+     },
+     "why": {
+      "en": "must says it is necessary, which is the opposite here.",
+      "ja": "must は「必要だ」で、ここでは逆の意味になります。",
+      "ja_en": "must is \"necessary\", the opposite meaning here.",
+      "ms": "must bermaksud perlu, iaitu bertentangan di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must and have to = it is necessary. don't have to = not necessary, but you can. mustn't = not allowed.",
+    "ja": "must と have to ＝ 必要。don't have to ＝ しなくてもいい。mustn't ＝ してはいけない。",
+    "ja_en": "must and have to = necessary. don't have to = need not. mustn't = must not.",
+    "ms": "must dan have to = perlu atau mesti. don't have to = tidak perlu. mustn't = tidak boleh."
+   }
+  },
+  {
+   "id": "must-might-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "must",
+   "context": "A lab with sensitive machines",
+   "prompt": "You ___ bring drinks in here. It's a strict rule.",
+   "options": [
+    {
+     "text": "mustn't",
+     "meaning": {
+      "en": "mustn't = it is not allowed",
+      "ja": "mustn't ＝ 〜してはいけない",
+      "ja_en": "mustn't = must not do",
+      "ms": "mustn't = tidak boleh"
+     },
+     "why": {
+      "en": "mustn't says the right thing: necessary, not necessary, or not allowed.",
+      "ja": "「必要」「しなくていい」「いけない」のうち、mustn't が合っています。",
+      "ja_en": "Among necessary / not necessary / not allowed, mustn't fits.",
+      "ms": "mustn't menyatakan makna yang betul: perlu, tidak perlu atau tidak boleh."
+     }
+    },
+    {
+     "text": "don't have to",
+     "meaning": {
+      "en": "don't have to = not necessary, but possible",
+      "ja": "don't have to ＝ 〜しなくてもいい",
+      "ja_en": "don't have to = need not",
+      "ms": "don't have to = tidak perlu"
+     },
+     "why": {
+      "en": "don't have to means it is up to you. Here it is a real rule.",
+      "ja": "don't have to は「しなくてもいい」です。ここは守るべき決まりです。",
+      "ja_en": "don't have to is \"need not\". Here it's a rule to be kept.",
+      "ms": "don't have to bermaksud tidak perlu. Di sini ia peraturan yang mesti dipatuhi."
+     }
+    },
+    {
+     "text": "have to",
+     "meaning": {
+      "en": "have to = it is necessary",
+      "ja": "have to ＝ 〜しなければならない",
+      "ja_en": "have to = must do",
+      "ms": "have to = perlu, mesti"
+     },
+     "why": {
+      "en": "have to says it is necessary, which is the opposite here.",
+      "ja": "have to は「必要だ」で、ここでは逆の意味になります。",
+      "ja_en": "have to is \"necessary\", the opposite meaning here.",
+      "ms": "have to bermaksud perlu, iaitu bertentangan di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must and have to = it is necessary. don't have to = not necessary, but you can. mustn't = not allowed.",
+    "ja": "must と have to ＝ 必要。don't have to ＝ しなくてもいい。mustn't ＝ してはいけない。",
+    "ja_en": "must and have to = necessary. don't have to = need not. mustn't = must not.",
+    "ms": "must dan have to = perlu atau mesti. don't have to = tidak perlu. mustn't = tidak boleh."
+   }
+  },
+  {
+   "id": "must-might-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "must",
+   "context": "Talking about visitors",
+   "sentence": "Every visitor [must to] sign in at the counter.",
+   "options": [
+    {
+     "text": "must",
+     "meaning": {
+      "en": "must = it is necessary; or I'm almost sure",
+      "ja": "must ＝ 〜しなければならない、きっと〜だ",
+      "ja_en": "must = must do; surely is",
+      "ms": "must = mesti; atau hampir pasti"
+     },
+     "why": {
+      "en": "must fits the person and the time.",
+      "ja": "人と時の両方に must が合っています。",
+      "ja_en": "must matches both person and time.",
+      "ms": "must sesuai dengan orang dan masa."
+     }
+    },
+    {
+     "text": "have to",
+     "meaning": {
+      "en": "have to = it is necessary",
+      "ja": "have to ＝ 〜しなければならない",
+      "ja_en": "have to = must do",
+      "ms": "have to = perlu, mesti"
+     },
+     "why": {
+      "en": "With he, she or a name, it is has to.",
+      "ja": "he, she, 人の名前のときは has to です。",
+      "ja_en": "With he, she, or a name, has to.",
+      "ms": "Dengan he, she atau nama orang, guna has to."
+     }
+    },
+    {
+     "text": "has",
+     "meaning": {
+      "en": "has = have without to",
+      "ja": "has ＝ to のない have",
+      "ja_en": "has = have without to",
+      "ms": "has = have tanpa to"
+     },
+     "why": {
+      "en": "has is missing to: have to, ought to, allowed to.",
+      "ja": "to が足りません：have to, ought to, allowed to。",
+      "ja_en": "to is missing: have to, ought to, allowed to.",
+      "ms": "has kekurangan to: have to, ought to, allowed to."
+     }
+    }
+   ],
+   "corrected": "Every visitor must sign in at the counter.",
+   "rule": {
+    "en": "must + plain verb (no to, no -s). has to for he and she. had to for the past. will have to for the future.",
+    "ja": "must＋原形（to も -s もなし）。he, she は has to、過去は had to、未来は will have to。",
+    "ja_en": "must + base form (no to, no -s). has to for he/she, had to for past, will have to for future.",
+    "ms": "must + kata dasar (tiada to, tiada -s). has to untuk he dan she. had to untuk masa lampau. will have to untuk masa depan."
+   }
+  },
+  {
+   "id": "must-might-04",
+   "type": "choose",
+   "band": 2,
+   "topic": "must",
+   "context": "Talking about a colleague",
+   "prompt": "Farah ___ leave early today. Her son is ill.",
+   "options": [
+    {
+     "text": "has to",
+     "meaning": {
+      "en": "has to = it is necessary, for he, she or it",
+      "ja": "has to ＝ 〜しなければならない（he, she, it）",
+      "ja_en": "has to = must do (he, she, it)",
+      "ms": "has to = perlu, untuk he, she atau it"
+     },
+     "why": {
+      "en": "has to fits the person and the time.",
+      "ja": "人と時の両方に has to が合っています。",
+      "ja_en": "has to matches both person and time.",
+      "ms": "has to sesuai dengan orang dan masa."
+     }
+    },
+    {
+     "text": "have to",
+     "meaning": {
+      "en": "have to = it is necessary",
+      "ja": "have to ＝ 〜しなければならない",
+      "ja_en": "have to = must do",
+      "ms": "have to = perlu, mesti"
+     },
+     "why": {
+      "en": "With he, she or a name, it is has to.",
+      "ja": "he, she, 人の名前のときは has to です。",
+      "ja_en": "With he, she, or a name, has to.",
+      "ms": "Dengan he, she atau nama orang, guna has to."
+     }
+    },
+    {
+     "text": "must to",
+     "meaning": {
+      "en": "must to = must + to, not English",
+      "ja": "must to ＝ must＋to（まちがい）",
+      "ja_en": "must to = must + to (wrong)",
+      "ms": "must to = must + to, salah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must + plain verb (no to, no -s). has to for he and she. had to for the past. will have to for the future.",
+    "ja": "must＋原形（to も -s もなし）。he, she は has to、過去は had to、未来は will have to。",
+    "ja_en": "must + base form (no to, no -s). has to for he/she, had to for past, will have to for future.",
+    "ms": "must + kata dasar (tiada to, tiada -s). has to untuk he dan she. had to untuk masa lampau. will have to untuk masa depan."
+   }
+  },
+  {
+   "id": "must-might-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "must",
+   "context": "Talking about last night",
+   "prompt": "The lift was broken, so we ___ walk up ten floors.",
+   "options": [
+    {
+     "text": "had to",
+     "meaning": {
+      "en": "had to = it was necessary",
+      "ja": "had to ＝ 〜しなければならなかった",
+      "ja_en": "had to = had to do",
+      "ms": "had to = terpaksa, pada masa lampau"
+     },
+     "why": {
+      "en": "had to fits the person and the time.",
+      "ja": "人と時の両方に had to が合っています。",
+      "ja_en": "had to matches both person and time.",
+      "ms": "had to sesuai dengan orang dan masa."
+     }
+    },
+    {
+     "text": "must",
+     "meaning": {
+      "en": "must = it is necessary; or I'm almost sure",
+      "ja": "must ＝ 〜しなければならない、きっと〜だ",
+      "ja_en": "must = must do; surely is",
+      "ms": "must = mesti; atau hampir pasti"
+     },
+     "why": {
+      "en": "must has no past form for duty. Use had to.",
+      "ja": "義務の must に過去形はありません。had to を使います。",
+      "ja_en": "must for duty has no past form. Use had to.",
+      "ms": "must untuk kewajipan tiada bentuk lampau. Guna had to."
+     }
+    },
+    {
+     "text": "have to",
+     "meaning": {
+      "en": "have to = it is necessary",
+      "ja": "have to ＝ 〜しなければならない",
+      "ja_en": "have to = must do",
+      "ms": "have to = perlu, mesti"
+     },
+     "why": {
+      "en": "The time doesn't match the sentence.",
+      "ja": "時が文に合いません。",
+      "ja_en": "The time doesn't match the sentence.",
+      "ms": "Masanya tidak sepadan dengan ayat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must + plain verb (no to, no -s). has to for he and she. had to for the past. will have to for the future.",
+    "ja": "must＋原形（to も -s もなし）。he, she は has to、過去は had to、未来は will have to。",
+    "ja_en": "must + base form (no to, no -s). has to for he/she, had to for past, will have to for future.",
+    "ms": "must + kata dasar (tiada to, tiada -s). has to untuk he dan she. had to untuk masa lampau. will have to untuk masa depan."
+   }
+  },
+  {
+   "id": "must-might-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "must",
+   "context": "Planning for next year",
+   "prompt": "If the rent goes up, we ___ move to a smaller office.",
+   "options": [
+    {
+     "text": "will have to",
+     "meaning": {
+      "en": "will have to = it is going to be necessary",
+      "ja": "will have to ＝ 〜しなければならなくなる",
+      "ja_en": "will have to = will have to do",
+      "ms": "will have to = akan perlu"
+     },
+     "why": {
+      "en": "will have to fits the person and the time.",
+      "ja": "人と時の両方に will have to が合っています。",
+      "ja_en": "will have to matches both person and time.",
+      "ms": "will have to sesuai dengan orang dan masa."
+     }
+    },
+    {
+     "text": "will must",
+     "meaning": {
+      "en": "will must = two modals together",
+      "ja": "will must ＝ 助動詞が二つ",
+      "ja_en": "will must = two modals",
+      "ms": "will must = dua modal bersama"
+     },
+     "why": {
+      "en": "Two of these small verbs can't stand together: will must, may can.",
+      "ja": "will must や may can のように、助動詞を二つ並べることはできません。",
+      "ja_en": "Two modals can't be lined up like will must or may can.",
+      "ms": "Dua kata kerja modal tidak boleh digandingkan: will must, may can."
+     }
+    },
+    {
+     "text": "had to",
+     "meaning": {
+      "en": "had to = it was necessary",
+      "ja": "had to ＝ 〜しなければならなかった",
+      "ja_en": "had to = had to do",
+      "ms": "had to = terpaksa, pada masa lampau"
+     },
+     "why": {
+      "en": "The time doesn't match the sentence.",
+      "ja": "時が文に合いません。",
+      "ja_en": "The time doesn't match the sentence.",
+      "ms": "Masanya tidak sepadan dengan ayat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must + plain verb (no to, no -s). has to for he and she. had to for the past. will have to for the future.",
+    "ja": "must＋原形（to も -s もなし）。he, she は has to、過去は had to、未来は will have to。",
+    "ja_en": "must + base form (no to, no -s). has to for he/she, had to for past, will have to for future.",
+    "ms": "must + kata dasar (tiada to, tiada -s). has to untuk he dan she. had to untuk masa lampau. will have to untuk masa depan."
+   }
+  },
+  {
+   "id": "must-might-07",
+   "type": "choose",
+   "band": 3,
+   "topic": "must",
+   "context": "A free seminar",
+   "prompt": "Participants ___ pay anything. Lunch is included.",
+   "options": [
+    {
+     "text": "don't have to",
+     "meaning": {
+      "en": "don't have to = not necessary, but possible",
+      "ja": "don't have to ＝ 〜しなくてもいい",
+      "ja_en": "don't have to = need not",
+      "ms": "don't have to = tidak perlu"
+     },
+     "why": {
+      "en": "don't have to says the right thing: necessary, not necessary, or not allowed.",
+      "ja": "「必要」「しなくていい」「いけない」のうち、don't have to が合っています。",
+      "ja_en": "Among necessary / not necessary / not allowed, don't have to fits.",
+      "ms": "don't have to menyatakan makna yang betul: perlu, tidak perlu atau tidak boleh."
+     }
+    },
+    {
+     "text": "mustn't",
+     "meaning": {
+      "en": "mustn't = it is not allowed",
+      "ja": "mustn't ＝ 〜してはいけない",
+      "ja_en": "mustn't = must not do",
+      "ms": "mustn't = tidak boleh"
+     },
+     "why": {
+      "en": "mustn't means it is not allowed. Here people may do it if they like.",
+      "ja": "mustn't は「してはいけない」です。ここは「しなくてもいい」です。",
+      "ja_en": "mustn't is \"must not\". Here it's \"need not\".",
+      "ms": "mustn't bermaksud tidak boleh. Di sini orang boleh memilih."
+     }
+    },
+    {
+     "text": "doesn't have to",
+     "meaning": {
+      "en": "doesn't have to = not necessary, for he, she or it",
+      "ja": "doesn't have to ＝ 〜しなくてもいい（he, she, it）",
+      "ja_en": "doesn't have to = need not (he, she, it)",
+      "ms": "doesn't have to = tidak perlu, untuk he, she atau it"
+     },
+     "why": {
+      "en": "With they or a plural noun, it is don't have to.",
+      "ja": "複数や they のときは don't have to です。",
+      "ja_en": "With a plural or they, don't have to.",
+      "ms": "Dengan they atau kata nama jamak, guna don't have to."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must and have to = it is necessary. don't have to = not necessary, but you can. mustn't = not allowed.",
+    "ja": "must と have to ＝ 必要。don't have to ＝ しなくてもいい。mustn't ＝ してはいけない。",
+    "ja_en": "must and have to = necessary. don't have to = need not. mustn't = must not.",
+    "ms": "must dan have to = perlu atau mesti. don't have to = tidak perlu. mustn't = tidak boleh."
+   }
+  },
+  {
+   "id": "must-might-08",
+   "type": "fix",
+   "band": 3,
+   "topic": "must",
+   "context": "Instructions for a fire drill",
+   "sentence": "In a fire, you [don't have to] use the lift. It is dangerous.",
+   "options": [
+    {
+     "text": "mustn't",
+     "meaning": {
+      "en": "mustn't = it is not allowed",
+      "ja": "mustn't ＝ 〜してはいけない",
+      "ja_en": "mustn't = must not do",
+      "ms": "mustn't = tidak boleh"
+     },
+     "why": {
+      "en": "mustn't says the right thing: necessary, not necessary, or not allowed.",
+      "ja": "「必要」「しなくていい」「いけない」のうち、mustn't が合っています。",
+      "ja_en": "Among necessary / not necessary / not allowed, mustn't fits.",
+      "ms": "mustn't menyatakan makna yang betul: perlu, tidak perlu atau tidak boleh."
+     }
+    },
+    {
+     "text": "must",
+     "meaning": {
+      "en": "must = it is necessary; or I'm almost sure",
+      "ja": "must ＝ 〜しなければならない、きっと〜だ",
+      "ja_en": "must = must do; surely is",
+      "ms": "must = mesti; atau hampir pasti"
+     },
+     "why": {
+      "en": "must says it is necessary, which is the opposite here.",
+      "ja": "must は「必要だ」で、ここでは逆の意味になります。",
+      "ja_en": "must is \"necessary\", the opposite meaning here.",
+      "ms": "must bermaksud perlu, iaitu bertentangan di sini."
+     }
+    },
+    {
+     "text": "have to",
+     "meaning": {
+      "en": "have to = it is necessary",
+      "ja": "have to ＝ 〜しなければならない",
+      "ja_en": "have to = must do",
+      "ms": "have to = perlu, mesti"
+     },
+     "why": {
+      "en": "have to says it is necessary, which is the opposite here.",
+      "ja": "have to は「必要だ」で、ここでは逆の意味になります。",
+      "ja_en": "have to is \"necessary\", the opposite meaning here.",
+      "ms": "have to bermaksud perlu, iaitu bertentangan di sini."
+     }
+    }
+   ],
+   "corrected": "In a fire, you mustn't use the lift. It is dangerous.",
+   "rule": {
+    "en": "must and have to = it is necessary. don't have to = not necessary, but you can. mustn't = not allowed.",
+    "ja": "must と have to ＝ 必要。don't have to ＝ しなくてもいい。mustn't ＝ してはいけない。",
+    "ja_en": "must and have to = necessary. don't have to = need not. mustn't = must not.",
+    "ms": "must dan have to = perlu atau mesti. don't have to = tidak perlu. mustn't = tidak boleh."
+   }
+  },
+  {
+   "id": "must-might-09",
+   "type": "choose",
+   "band": 4,
+   "topic": "must",
+   "context": "A tender document",
+   "prompt": "All bids ___ received by noon on 30 April.",
+   "options": [
+    {
+     "text": "have to be",
+     "meaning": {
+      "en": "have to be = it is necessary that it is",
+      "ja": "have to be ＝ 〜でなければならない",
+      "ja_en": "have to be = must be",
+      "ms": "have to be = perlu, mesti"
+     },
+     "why": {
+      "en": "have to be fits the person and the time.",
+      "ja": "人と時の両方に have to be が合っています。",
+      "ja_en": "have to be matches both person and time.",
+      "ms": "have to be sesuai dengan orang dan masa."
+     }
+    },
+    {
+     "text": "have be",
+     "meaning": {
+      "en": "have be = have without to",
+      "ja": "have be ＝ to のない have",
+      "ja_en": "have be = have without to",
+      "ms": "have be = have tanpa to"
+     },
+     "why": {
+      "en": "have be is missing to: have to, ought to, allowed to.",
+      "ja": "to が足りません：have to, ought to, allowed to。",
+      "ja_en": "to is missing: have to, ought to, allowed to.",
+      "ms": "have be kekurangan to: have to, ought to, allowed to."
+     }
+    },
+    {
+     "text": "must to be",
+     "meaning": {
+      "en": "must to be = must + to, not English",
+      "ja": "must to be ＝ must＋to（まちがい）",
+      "ja_en": "must to be = must + to (wrong)",
+      "ms": "must to be = must + to, salah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must + plain verb (no to, no -s). has to for he and she. had to for the past. will have to for the future.",
+    "ja": "must＋原形（to も -s もなし）。he, she は has to、過去は had to、未来は will have to。",
+    "ja_en": "must + base form (no to, no -s). has to for he/she, had to for past, will have to for future.",
+    "ms": "must + kata dasar (tiada to, tiada -s). has to untuk he dan she. had to untuk masa lampau. will have to untuk masa depan."
+   }
+  },
+  {
+   "id": "must-might-10",
+   "type": "fix",
+   "band": 4,
+   "topic": "must",
+   "context": "Explaining a delay to a client",
+   "sentence": "The engineer [must had] order the part from Japan.",
+   "options": [
+    {
+     "text": "had to",
+     "meaning": {
+      "en": "had to = it was necessary",
+      "ja": "had to ＝ 〜しなければならなかった",
+      "ja_en": "had to = had to do",
+      "ms": "had to = terpaksa, pada masa lampau"
+     },
+     "why": {
+      "en": "had to fits the person and the time.",
+      "ja": "人と時の両方に had to が合っています。",
+      "ja_en": "had to matches both person and time.",
+      "ms": "had to sesuai dengan orang dan masa."
+     }
+    },
+    {
+     "text": "musted",
+     "meaning": {
+      "en": "musted = a past form that doesn't exist",
+      "ja": "musted ＝ ない過去形",
+      "ja_en": "musted = a nonexistent past form",
+      "ms": "musted = bentuk lampau yang tidak wujud"
+     },
+     "why": {
+      "en": "must has no past form for duty. Use had to.",
+      "ja": "義務の must に過去形はありません。had to を使います。",
+      "ja_en": "must for duty has no past form. Use had to.",
+      "ms": "must untuk kewajipan tiada bentuk lampau. Guna had to."
+     }
+    },
+    {
+     "text": "must",
+     "meaning": {
+      "en": "must = it is necessary; or I'm almost sure",
+      "ja": "must ＝ 〜しなければならない、きっと〜だ",
+      "ja_en": "must = must do; surely is",
+      "ms": "must = mesti; atau hampir pasti"
+     },
+     "why": {
+      "en": "must has no past form for duty. Use had to.",
+      "ja": "義務の must に過去形はありません。had to を使います。",
+      "ja_en": "must for duty has no past form. Use had to.",
+      "ms": "must untuk kewajipan tiada bentuk lampau. Guna had to."
+     }
+    }
+   ],
+   "corrected": "The engineer had to order the part from Japan.",
+   "rule": {
+    "en": "must + plain verb (no to, no -s). has to for he and she. had to for the past. will have to for the future.",
+    "ja": "must＋原形（to も -s もなし）。he, she は has to、過去は had to、未来は will have to。",
+    "ja_en": "must + base form (no to, no -s). has to for he/she, had to for past, will have to for future.",
+    "ms": "must + kata dasar (tiada to, tiada -s). has to untuk he dan she. had to untuk masa lampau. will have to untuk masa depan."
+   }
+  },
+  {
+   "id": "must-might-11",
+   "type": "build",
+   "band": 2,
+   "topic": "must",
+   "context": "Telling a guest about shoes",
+   "target": "You don't have to take off your shoes here.",
+   "distractors": [
+    "mustn't",
+    "can"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "must and have to = it is necessary. don't have to = not necessary, but you can. mustn't = not allowed.",
+    "ja": "must と have to ＝ 必要。don't have to ＝ しなくてもいい。mustn't ＝ してはいけない。",
+    "ja_en": "must and have to = necessary. don't have to = need not. mustn't = must not.",
+    "ms": "must dan have to = perlu atau mesti. don't have to = tidak perlu. mustn't = tidak boleh."
+   }
+  },
+  {
+   "id": "must-might-12",
+   "type": "build",
+   "band": 4,
+   "topic": "must",
+   "context": "A note on new rules",
+   "target": "Contractors will have to renew their passes every year.",
+   "distractors": [
+    "must",
+    "had"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "must + plain verb (no to, no -s). has to for he and she. had to for the past. will have to for the future.",
+    "ja": "must＋原形（to も -s もなし）。he, she は has to、過去は had to、未来は will have to。",
+    "ja_en": "must + base form (no to, no -s). has to for he/she, had to for past, will have to for future.",
+    "ms": "must + kata dasar (tiada to, tiada -s). has to untuk he dan she. had to untuk masa lampau. will have to untuk masa depan."
+   }
+  },
+  {
+   "id": "must-might-13",
+   "type": "choose",
+   "band": 2,
+   "topic": "permission",
+   "context": "At a colleague's desk",
+   "prompt": "___ borrow your stapler?",
+   "options": [
+    {
+     "text": "Can I",
+     "meaning": {
+      "en": "Can I = is it OK if I do it?",
+      "ja": "Can I ＝ 〜してもいいですか",
+      "ja_en": "Can I = may I ~?",
+      "ms": "Can I = bolehkah saya?"
+     },
+     "why": {
+      "en": "Can I asks for or gives permission in the right form.",
+      "ja": "許可の言い方として、形も Can I が合っています。",
+      "ja_en": "As a permission expression, Can I fits in form too.",
+      "ms": "Can I meminta atau memberi izin dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "Can you",
+     "meaning": {
+      "en": "Can you = asks the other person to do it",
+      "ja": "Can you ＝ 〜してくれますか",
+      "ja_en": "Can you = will you do it for me?",
+      "ms": "Can you = bolehkah anda?"
+     },
+     "why": {
+      "en": "Can you asks the other person to do it. You want to do it yourself.",
+      "ja": "Can you だと相手にしてもらう意味です。するのは自分です。",
+      "ja_en": "With Can you it means having the other person do it. You are the one doing it.",
+      "ms": "Can you meminta orang lain melakukannya. Anda yang mahu melakukannya."
+     }
+    },
+    {
+     "text": "Would you",
+     "meaning": {
+      "en": "Would you = asks the other person to do it",
+      "ja": "Would you ＝ 〜していただけますか",
+      "ja_en": "Would you = would you ~ for me?",
+      "ms": "Would you = bolehkah anda?"
+     },
+     "why": {
+      "en": "Would you asks the other person to do it. You want to do it yourself.",
+      "ja": "Would you だと相手にしてもらう意味です。するのは自分です。",
+      "ja_en": "With Would you it means having the other person do it. You are the one doing it.",
+      "ms": "Would you meminta orang lain melakukannya. Anda yang mahu melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   }
+  },
+  {
+   "id": "must-might-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "permission",
+   "context": "At the start of a meeting with a client",
+   "prompt": "___ ask a quick question before we begin?",
+   "options": [
+    {
+     "text": "May I",
+     "meaning": {
+      "en": "May I = is it OK if I do it? formal",
+      "ja": "May I ＝ 〜してもよろしいでしょうか",
+      "ja_en": "May I = may I ~? (polite)",
+      "ms": "May I = bolehkah saya? formal"
+     },
+     "why": {
+      "en": "May I asks for or gives permission in the right form.",
+      "ja": "許可の言い方として、形も May I が合っています。",
+      "ja_en": "As a permission expression, May I fits in form too.",
+      "ms": "May I meminta atau memberi izin dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "Would you",
+     "meaning": {
+      "en": "Would you = asks the other person to do it",
+      "ja": "Would you ＝ 〜していただけますか",
+      "ja_en": "Would you = would you ~ for me?",
+      "ms": "Would you = bolehkah anda?"
+     },
+     "why": {
+      "en": "Would you asks the other person to do it. You want to do it yourself.",
+      "ja": "Would you だと相手にしてもらう意味です。するのは自分です。",
+      "ja_en": "With Would you it means having the other person do it. You are the one doing it.",
+      "ms": "Would you meminta orang lain melakukannya. Anda yang mahu melakukannya."
+     }
+    },
+    {
+     "text": "Must I",
+     "meaning": {
+      "en": "Must I = is it necessary for me?",
+      "ja": "Must I ＝ 〜しなければいけませんか",
+      "ja_en": "Must I = do I have to?",
+      "ms": "Must I = mestikah saya?"
+     },
+     "why": {
+      "en": "Must I asks whether you are forced to. You want permission.",
+      "ja": "Must I は「〜しなければいけませんか」です。ここは許可を求めています。",
+      "ja_en": "Must I is \"do I have to ~?\" Here permission is being asked.",
+      "ms": "Must I bertanya sama ada anda terpaksa. Anda mahu meminta izin."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   }
+  },
+  {
+   "id": "must-might-15",
+   "type": "choose",
+   "band": 2,
+   "topic": "permission",
+   "context": "\"Can I sit here?\" The seat is free.",
+   "prompt": "Yes, ___.",
+   "options": [
+    {
+     "text": "go ahead",
+     "meaning": {
+      "en": "go ahead = yes, please do",
+      "ja": "go ahead ＝ どうぞ",
+      "ja_en": "go ahead = please, go on",
+      "ms": "go ahead = silakan"
+     },
+     "why": {
+      "en": "This is the natural answer here.",
+      "ja": "ここでの自然な答え方です。",
+      "ja_en": "It's a natural answer here.",
+      "ms": "Ini jawapan yang biasa di sini."
+     }
+    },
+    {
+     "text": "go away",
+     "meaning": {
+      "en": "go away = leave this place",
+      "ja": "go away ＝ あっちへ行って",
+      "ja_en": "go away = leave",
+      "ms": "go away = pergi dari sini"
+     },
+     "why": {
+      "en": "This sounds like an order or a flat refusal.",
+      "ja": "命令やきつい断りに聞こえます。",
+      "ja_en": "It sounds like an order or a harsh refusal.",
+      "ms": "Ini kedengaran seperti arahan atau penolakan yang kasar."
+     }
+    },
+    {
+     "text": "go on ahead",
+     "meaning": {
+      "en": "go on ahead = walk in front, I'll follow",
+      "ja": "go on ahead ＝ 先に行ってください",
+      "ja_en": "go on ahead = please go first",
+      "ms": "go on ahead = jalan dahulu, saya ikut"
+     },
+     "why": {
+      "en": "This doesn't answer the question that was asked.",
+      "ja": "質問の答えになっていません。",
+      "ja_en": "It doesn't answer the question.",
+      "ms": "Ini tidak menjawab soalan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To say yes: Yes, of course or Go ahead. To say no politely: I'm afraid not, or I'm afraid you can't.",
+    "ja": "「いいですよ」は Yes, of course や Go ahead。ていねいに断るときは I'm afraid not。",
+    "ja_en": "\"Sure\" is Yes, of course or Go ahead. To refuse politely, I'm afraid not.",
+    "ms": "Untuk membenarkan: Yes, of course atau Go ahead. Untuk menolak dengan sopan: I'm afraid not."
+   }
+  },
+  {
+   "id": "must-might-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "permission",
+   "context": "\"Could I pay by card?\" The machine is broken.",
+   "prompt": "___. Our machine isn't working.",
+   "options": [
+    {
+     "text": "I'm afraid not",
+     "meaning": {
+      "en": "I'm afraid not = a polite no",
+      "ja": "I'm afraid not ＝ 申し訳ありませんが、だめです",
+      "ja_en": "I'm afraid not = I'm sorry but no",
+      "ms": "I'm afraid not = maaf, tidak boleh"
+     },
+     "why": {
+      "en": "This is the natural answer here.",
+      "ja": "ここでの自然な答え方です。",
+      "ja_en": "It's a natural answer here.",
+      "ms": "Ini jawapan yang biasa di sini."
+     }
+    },
+    {
+     "text": "No, you mustn't",
+     "meaning": {
+      "en": "No, you mustn't = a hard no",
+      "ja": "No, you mustn't ＝ だめです（きつい）",
+      "ja_en": "No, you mustn't = no (harsh)",
+      "ms": "No, you mustn't = tidak boleh, keras"
+     },
+     "why": {
+      "en": "This sounds like an order or a flat refusal.",
+      "ja": "命令やきつい断りに聞こえます。",
+      "ja_en": "It sounds like an order or a harsh refusal.",
+      "ms": "Ini kedengaran seperti arahan atau penolakan yang kasar."
+     }
+    },
+    {
+     "text": "I'm afraid of",
+     "meaning": {
+      "en": "I'm afraid of = I feel fear of something",
+      "ja": "I'm afraid of ＝ 〜がこわい",
+      "ja_en": "I'm afraid of = be scared of ~",
+      "ms": "I'm afraid of = saya takut akan"
+     },
+     "why": {
+      "en": "This doesn't answer the question that was asked.",
+      "ja": "質問の答えになっていません。",
+      "ja_en": "It doesn't answer the question.",
+      "ms": "Ini tidak menjawab soalan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To say yes: Yes, of course or Go ahead. To say no politely: I'm afraid not, or I'm afraid you can't.",
+    "ja": "「いいですよ」は Yes, of course や Go ahead。ていねいに断るときは I'm afraid not。",
+    "ja_en": "\"Sure\" is Yes, of course or Go ahead. To refuse politely, I'm afraid not.",
+    "ms": "Untuk membenarkan: Yes, of course atau Go ahead. Untuk menolak dengan sopan: I'm afraid not."
+   }
+  },
+  {
+   "id": "must-might-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "permission",
+   "context": "Talking about office rules",
+   "prompt": "We ___ work from home two days a week.",
+   "options": [
+    {
+     "text": "are allowed to",
+     "meaning": {
+      "en": "are allowed to = have permission to",
+      "ja": "are allowed to ＝ 〜してもいい",
+      "ja_en": "are allowed to = be permitted to",
+      "ms": "are allowed to = dibenarkan untuk"
+     },
+     "why": {
+      "en": "are allowed to asks for or gives permission in the right form.",
+      "ja": "許可の言い方として、形も are allowed to が合っています。",
+      "ja_en": "As a permission expression, are allowed to fits in form too.",
+      "ms": "are allowed to meminta atau memberi izin dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "are allowed",
+     "meaning": {
+      "en": "are allowed = have permission; needs to before a verb",
+      "ja": "are allowed ＝ 許されている（動詞の前に to が必要）",
+      "ja_en": "are allowed = be permitted (to needed before a verb)",
+      "ms": "are allowed = dibenarkan, perlu to sebelum kata kerja"
+     },
+     "why": {
+      "en": "are allowed is missing to: have to, ought to, allowed to.",
+      "ja": "to が足りません：have to, ought to, allowed to。",
+      "ja_en": "to is missing: have to, ought to, allowed to.",
+      "ms": "are allowed kekurangan to: have to, ought to, allowed to."
+     }
+    },
+    {
+     "text": "are allowing",
+     "meaning": {
+      "en": "are allowing = give permission to someone",
+      "ja": "are allowing ＝ （だれかに）許可している",
+      "ja_en": "are allowing = are permitting (someone)",
+      "ms": "are allowing = sedang membenarkan orang lain"
+     },
+     "why": {
+      "en": "This says that you give the permission. Here you receive it.",
+      "ja": "これだと許可を出す側になります。ここは受ける側です。",
+      "ja_en": "This makes you the one giving permission. Here you receive it.",
+      "ms": "Ini bermaksud anda memberi izin. Di sini anda menerimanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   }
+  },
+  {
+   "id": "must-might-18",
+   "type": "fix",
+   "band": 2,
+   "topic": "permission",
+   "context": "Asking your teacher",
+   "sentence": "May [I can] leave five minutes early?",
+   "options": [
+    {
+     "text": "I",
+     "meaning": {
+      "en": "I = the person speaking",
+      "ja": "I ＝ 私",
+      "ja_en": "I = I",
+      "ms": "I = saya"
+     },
+     "why": {
+      "en": "I asks for or gives permission in the right form.",
+      "ja": "許可の言い方として、形も I が合っています。",
+      "ja_en": "As a permission expression, I fits in form too.",
+      "ms": "I meminta atau memberi izin dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "I to",
+     "meaning": {
+      "en": "I to = I + to, not English",
+      "ja": "I to ＝ I＋to（まちがい）",
+      "ja_en": "I to = I + to (wrong)",
+      "ms": "I to = I + to, salah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    },
+    {
+     "text": "I could",
+     "meaning": {
+      "en": "I could = two modals together",
+      "ja": "I could ＝ 助動詞が二つ",
+      "ja_en": "I could = two modals",
+      "ms": "I could = dua modal bersama"
+     },
+     "why": {
+      "en": "Two of these small verbs can't stand together: will must, may can.",
+      "ja": "will must や may can のように、助動詞を二つ並べることはできません。",
+      "ja_en": "Two modals can't be lined up like will must or may can.",
+      "ms": "Dua kata kerja modal tidak boleh digandingkan: will must, may can."
+     }
+    }
+   ],
+   "corrected": "May I leave five minutes early?",
+   "rule": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   }
+  },
+  {
+   "id": "must-might-19",
+   "type": "fix",
+   "band": 3,
+   "topic": "permission",
+   "context": "Talking about a car park",
+   "sentence": "Visitors are [allowed park] here until six.",
+   "options": [
+    {
+     "text": "allowed to park",
+     "meaning": {
+      "en": "allowed to park = have permission to",
+      "ja": "allowed to park ＝ 〜してもいい",
+      "ja_en": "allowed to park = be permitted to",
+      "ms": "allowed to park = dibenarkan untuk"
+     },
+     "why": {
+      "en": "allowed to park asks for or gives permission in the right form.",
+      "ja": "許可の言い方として、形も allowed to park が合っています。",
+      "ja_en": "As a permission expression, allowed to park fits in form too.",
+      "ms": "allowed to park meminta atau memberi izin dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "allowed parking",
+     "meaning": {
+      "en": "allowed parking = have permission; needs to before a verb",
+      "ja": "allowed parking ＝ 許されている（動詞の前に to が必要）",
+      "ja_en": "allowed parking = be permitted (to needed before a verb)",
+      "ms": "allowed parking = dibenarkan, perlu to sebelum kata kerja"
+     },
+     "why": {
+      "en": "Use allowed to + verb here.",
+      "ja": "ここは allowed to＋動詞です。",
+      "ja_en": "Here, allowed to + verb.",
+      "ms": "Di sini guna allowed to + kata kerja."
+     }
+    },
+    {
+     "text": "allowing to park",
+     "meaning": {
+      "en": "allowing to park = give permission to someone",
+      "ja": "allowing to park ＝ （だれかに）許可している",
+      "ja_en": "allowing to park = are permitting (someone)",
+      "ms": "allowing to park = sedang membenarkan orang lain"
+     },
+     "why": {
+      "en": "This says that you give the permission. Here you receive it.",
+      "ja": "これだと許可を出す側になります。ここは受ける側です。",
+      "ja_en": "This makes you the one giving permission. Here you receive it.",
+      "ms": "Ini bermaksud anda memberi izin. Di sini anda menerimanya."
+     }
+    }
+   ],
+   "corrected": "Visitors are allowed to park here until six.",
+   "rule": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   }
+  },
+  {
+   "id": "must-might-20",
+   "type": "choose",
+   "band": 4,
+   "topic": "permission",
+   "context": "A client asks to see another client's contract",
+   "prompt": "___ I can't share that with you.",
+   "options": [
+    {
+     "text": "I'm afraid",
+     "meaning": {
+      "en": "I'm afraid = I'm sorry to say this",
+      "ja": "I'm afraid ＝ 申し訳ありませんが",
+      "ja_en": "I'm afraid = I'm sorry but",
+      "ms": "I'm afraid = maaf untuk mengatakan"
+     },
+     "why": {
+      "en": "This is the natural answer here.",
+      "ja": "ここでの自然な答え方です。",
+      "ja_en": "It's a natural answer here.",
+      "ms": "Ini jawapan yang biasa di sini."
+     }
+    },
+    {
+     "text": "I'm afraid of",
+     "meaning": {
+      "en": "I'm afraid of = I feel fear of something",
+      "ja": "I'm afraid of ＝ 〜がこわい",
+      "ja_en": "I'm afraid of = be scared of ~",
+      "ms": "I'm afraid of = saya takut akan"
+     },
+     "why": {
+      "en": "This doesn't answer the question that was asked.",
+      "ja": "質問の答えになっていません。",
+      "ja_en": "It doesn't answer the question.",
+      "ms": "Ini tidak menjawab soalan."
+     }
+    },
+    {
+     "text": "Go ahead,",
+     "meaning": {
+      "en": "Go ahead, = yes, please do",
+      "ja": "Go ahead, ＝ どうぞ",
+      "ja_en": "Go ahead, = please, go on",
+      "ms": "Go ahead, = silakan"
+     },
+     "why": {
+      "en": "This doesn't answer the question that was asked.",
+      "ja": "質問の答えになっていません。",
+      "ja_en": "It doesn't answer the question.",
+      "ms": "Ini tidak menjawab soalan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To say yes: Yes, of course or Go ahead. To say no politely: I'm afraid not, or I'm afraid you can't.",
+    "ja": "「いいですよ」は Yes, of course や Go ahead。ていねいに断るときは I'm afraid not。",
+    "ja_en": "\"Sure\" is Yes, of course or Go ahead. To refuse politely, I'm afraid not.",
+    "ms": "Untuk membenarkan: Yes, of course atau Go ahead. Untuk menolak dengan sopan: I'm afraid not."
+   }
+  },
+  {
+   "id": "must-might-21",
+   "type": "fix",
+   "band": 4,
+   "topic": "permission",
+   "context": "Talking about a school rule in the past",
+   "sentence": "When I was at school, we [can't] use our phones in class.",
+   "options": [
+    {
+     "text": "weren't allowed to",
+     "meaning": {
+      "en": "weren't allowed to = had no permission to",
+      "ja": "weren't allowed to ＝ 〜してはいけなかった",
+      "ja_en": "weren't allowed to = were not permitted to",
+      "ms": "weren't allowed to = tidak dibenarkan"
+     },
+     "why": {
+      "en": "weren't allowed to asks for or gives permission in the right form.",
+      "ja": "許可の言い方として、形も weren't allowed to が合っています。",
+      "ja_en": "As a permission expression, weren't allowed to fits in form too.",
+      "ms": "weren't allowed to meminta atau memberi izin dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "weren't allowed",
+     "meaning": {
+      "en": "weren't allowed = have permission; needs to before a verb",
+      "ja": "weren't allowed ＝ 許されている（動詞の前に to が必要）",
+      "ja_en": "weren't allowed = be permitted (to needed before a verb)",
+      "ms": "weren't allowed = dibenarkan, perlu to sebelum kata kerja"
+     },
+     "why": {
+      "en": "weren't allowed is missing to: have to, ought to, allowed to.",
+      "ja": "to が足りません：have to, ought to, allowed to。",
+      "ja_en": "to is missing: have to, ought to, allowed to.",
+      "ms": "weren't allowed kekurangan to: have to, ought to, allowed to."
+     }
+    },
+    {
+     "text": "mustn't to",
+     "meaning": {
+      "en": "mustn't to = must + to, not English",
+      "ja": "mustn't to ＝ must＋to（まちがい）",
+      "ja_en": "mustn't to = must + to (wrong)",
+      "ms": "mustn't to = must + to, salah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    }
+   ],
+   "corrected": "When I was at school, we weren't allowed to use our phones in class.",
+   "rule": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   }
+  },
+  {
+   "id": "must-might-22",
+   "type": "build",
+   "band": 2,
+   "topic": "permission",
+   "context": "At a clinic counter",
+   "target": "Can I come back tomorrow morning instead?",
+   "distractors": [
+    "may",
+    "to"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   }
+  },
+  {
+   "id": "must-might-23",
+   "type": "build",
+   "band": 3,
+   "topic": "permission",
+   "context": "Asking a client",
+   "target": "May I take a photo of the display?",
+   "distractors": [
+    "can",
+    "to"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   }
+  },
+  {
+   "id": "must-might-24",
+   "type": "build",
+   "band": 4,
+   "topic": "permission",
+   "context": "Explaining a visa rule",
+   "target": "Students are not allowed to work more than twenty hours.",
+   "distractors": [
+    "can",
+    "working"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   }
+  },
+  {
+   "id": "must-might-25",
+   "type": "choose",
+   "band": 2,
+   "topic": "advice",
+   "context": "A friend has a cough",
+   "prompt": "You ___ see a doctor.",
+   "options": [
+    {
+     "text": "should",
+     "meaning": {
+      "en": "should = it is a good idea",
+      "ja": "should ＝ 〜したほうがいい",
+      "ja_en": "should = it's better to ~",
+      "ms": "should = elok, patut"
+     },
+     "why": {
+      "en": "should gives advice in the right form and strength.",
+      "ja": "助言として、形も強さも should が合っています。",
+      "ja_en": "As advice, should fits in form and strength.",
+      "ms": "should memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "should to",
+     "meaning": {
+      "en": "should to = should + to, not English",
+      "ja": "should to ＝ should＋to（まちがい）",
+      "ja_en": "should to = should + to (wrong)",
+      "ms": "should to = should + to, salah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    },
+    {
+     "text": "ought",
+     "meaning": {
+      "en": "ought = needs to: ought to",
+      "ja": "ought ＝ to が必要（ought to）",
+      "ja_en": "ought = needs to (ought to)",
+      "ms": "ought = perlu to: ought to"
+     },
+     "why": {
+      "en": "ought is missing to: have to, ought to, allowed to.",
+      "ja": "to が足りません：have to, ought to, allowed to。",
+      "ja_en": "to is missing: have to, ought to, allowed to.",
+      "ms": "ought kekurangan to: have to, ought to, allowed to."
+     }
+    }
+   ],
+   "rule": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   }
+  },
+  {
+   "id": "must-might-26",
+   "type": "choose",
+   "band": 2,
+   "topic": "advice",
+   "context": "A friend is always tired",
+   "prompt": "You ___ drink so much coffee at night.",
+   "options": [
+    {
+     "text": "shouldn't",
+     "meaning": {
+      "en": "shouldn't = it is not a good idea",
+      "ja": "shouldn't ＝ 〜しないほうがいい",
+      "ja_en": "shouldn't = it's better not to",
+      "ms": "shouldn't = tidak elok, tidak patut"
+     },
+     "why": {
+      "en": "shouldn't gives advice in the right form and strength.",
+      "ja": "助言として、形も強さも shouldn't が合っています。",
+      "ja_en": "As advice, shouldn't fits in form and strength.",
+      "ms": "shouldn't memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "should",
+     "meaning": {
+      "en": "should = it is a good idea",
+      "ja": "should ＝ 〜したほうがいい",
+      "ja_en": "should = it's better to ~",
+      "ms": "should = elok, patut"
+     },
+     "why": {
+      "en": "This gives the opposite advice.",
+      "ja": "反対の助言になります。",
+      "ja_en": "It becomes the opposite advice.",
+      "ms": "Ini memberi nasihat yang bertentangan."
+     }
+    },
+    {
+     "text": "ought to",
+     "meaning": {
+      "en": "ought to = it is the right thing to do",
+      "ja": "ought to ＝ 〜するべきだ",
+      "ja_en": "ought to = ought to do",
+      "ms": "ought to = sepatutnya"
+     },
+     "why": {
+      "en": "This gives the opposite advice.",
+      "ja": "反対の助言になります。",
+      "ja_en": "It becomes the opposite advice.",
+      "ms": "Ini memberi nasihat yang bertentangan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   }
+  },
+  {
+   "id": "must-might-27",
+   "type": "choose",
+   "band": 3,
+   "topic": "advice",
+   "context": "Advice to an important client",
+   "prompt": "You ___ book early, because hotels fill up in December.",
+   "options": [
+    {
+     "text": "might want to",
+     "meaning": {
+      "en": "might want to = a soft suggestion",
+      "ja": "might want to ＝ 〜するとよいかもしれません",
+      "ja_en": "might want to = it might be good to ~",
+      "ms": "might want to = cadangan yang lembut"
+     },
+     "why": {
+      "en": "might want to gives advice in the right form and strength.",
+      "ja": "助言として、形も強さも might want to が合っています。",
+      "ja_en": "As advice, might want to fits in form and strength.",
+      "ms": "might want to memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "had better",
+     "meaning": {
+      "en": "had better = do it, or there will be trouble",
+      "ja": "had better ＝ 〜しないと大変だ",
+      "ja_en": "had better = you'd better or trouble",
+      "ms": "had better = baik buat, jika tidak ada masalah"
+     },
+     "why": {
+      "en": "had better sounds like a warning. It is too strong for advice to a client or a manager.",
+      "ja": "had better は警告のように聞こえ、お客様や上司への助言には強すぎます。",
+      "ja_en": "had better sounds like a warning, too strong as advice to a client or boss.",
+      "ms": "had better kedengaran seperti amaran. Terlalu keras untuk pelanggan atau pengurus."
+     }
+    },
+    {
+     "text": "must to",
+     "meaning": {
+      "en": "must to = must + to, not English",
+      "ja": "must to ＝ must＋to（まちがい）",
+      "ja_en": "must to = must + to (wrong)",
+      "ms": "must to = must + to, salah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    }
+   ],
+   "rule": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   }
+  },
+  {
+   "id": "must-might-28",
+   "type": "choose",
+   "band": 3,
+   "topic": "advice",
+   "context": "The train leaves in ten minutes",
+   "prompt": "We ___ hurry, or we'll miss it.",
+   "options": [
+    {
+     "text": "had better",
+     "meaning": {
+      "en": "had better = do it, or there will be trouble",
+      "ja": "had better ＝ 〜しないと大変だ",
+      "ja_en": "had better = you'd better or trouble",
+      "ms": "had better = baik buat, jika tidak ada masalah"
+     },
+     "why": {
+      "en": "had better gives advice in the right form and strength.",
+      "ja": "助言として、形も強さも had better が合っています。",
+      "ja_en": "As advice, had better fits in form and strength.",
+      "ms": "had better memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "have better",
+     "meaning": {
+      "en": "have better = a wrong form of had better",
+      "ja": "have better ＝ had better のまちがった形",
+      "ja_en": "have better = wrong form of had better",
+      "ms": "have better = bentuk salah bagi had better"
+     },
+     "why": {
+      "en": "This form doesn't exist. Say had better + plain verb.",
+      "ja": "この形はありません。had better＋原形です。",
+      "ja_en": "This form doesn't exist. had better + base form.",
+      "ms": "Bentuk ini tidak wujud. Sebut had better + kata dasar."
+     }
+    },
+    {
+     "text": "better to",
+     "meaning": {
+      "en": "better to = had is missing",
+      "ja": "better to ＝ had がない形",
+      "ja_en": "better to = form without had",
+      "ms": "better to = tiada had"
+     },
+     "why": {
+      "en": "This form doesn't exist. Say had better + plain verb.",
+      "ja": "この形はありません。had better＋原形です。",
+      "ja_en": "This form doesn't exist. had better + base form.",
+      "ms": "Bentuk ini tidak wujud. Sebut had better + kata dasar."
+     }
+    }
+   ],
+   "rule": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   }
+  },
+  {
+   "id": "must-might-29",
+   "type": "fix",
+   "band": 2,
+   "topic": "advice",
+   "context": "Talking about the weather",
+   "sentence": "You should [taking] an umbrella today.",
+   "options": [
+    {
+     "text": "take",
+     "meaning": {
+      "en": "take = the plain verb",
+      "ja": "take ＝ 原形",
+      "ja_en": "take = base form",
+      "ms": "take = kata dasar"
+     },
+     "why": {
+      "en": "take gives advice in the right form and strength.",
+      "ja": "助言として、形も強さも take が合っています。",
+      "ja_en": "As advice, take fits in form and strength.",
+      "ms": "take memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "to take",
+     "meaning": {
+      "en": "to take = should + to, not English",
+      "ja": "to take ＝ should＋to（まちがい）",
+      "ja_en": "to take = should + to (wrong)",
+      "ms": "to take = should + to, salah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    },
+    {
+     "text": "took",
+     "meaning": {
+      "en": "took = the past",
+      "ja": "took ＝ 過去形",
+      "ja_en": "took = past tense",
+      "ms": "took = bentuk lampau"
+     },
+     "why": {
+      "en": "After this word, the plain verb is needed.",
+      "ja": "この言葉の後は動詞の原形です。",
+      "ja_en": "After this word comes the base verb.",
+      "ms": "Selepas perkataan ini, kata dasar diperlukan."
+     }
+    }
+   ],
+   "corrected": "You should take an umbrella today.",
+   "rule": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   }
+  },
+  {
+   "id": "must-might-30",
+   "type": "fix",
+   "band": 3,
+   "topic": "advice",
+   "context": "A warning about the road",
+   "sentence": "We had better [to leave] before the rain starts.",
+   "options": [
+    {
+     "text": "leave",
+     "meaning": {
+      "en": "leave = the plain verb",
+      "ja": "leave ＝ 原形",
+      "ja_en": "leave = base form",
+      "ms": "leave = kata dasar"
+     },
+     "why": {
+      "en": "leave gives advice in the right form and strength.",
+      "ja": "助言として、形も強さも leave が合っています。",
+      "ja_en": "As advice, leave fits in form and strength.",
+      "ms": "leave memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "leaving",
+     "meaning": {
+      "en": "leaving = the -ing form",
+      "ja": "leaving ＝ -ing の形",
+      "ja_en": "leaving = the -ing form",
+      "ms": "leaving = bentuk -ing"
+     },
+     "why": {
+      "en": "After this word, the plain verb is needed.",
+      "ja": "この言葉の後は動詞の原形です。",
+      "ja_en": "After this word comes the base verb.",
+      "ms": "Selepas perkataan ini, kata dasar diperlukan."
+     }
+    },
+    {
+     "text": "left",
+     "meaning": {
+      "en": "left = the past",
+      "ja": "left ＝ 過去形",
+      "ja_en": "left = past tense",
+      "ms": "left = bentuk lampau"
+     },
+     "why": {
+      "en": "After this word, the plain verb is needed.",
+      "ja": "この言葉の後は動詞の原形です。",
+      "ja_en": "After this word comes the base verb.",
+      "ms": "Selepas perkataan ini, kata dasar diperlukan."
+     }
+    }
+   ],
+   "corrected": "We had better leave before the rain starts.",
+   "rule": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   }
+  },
+  {
+   "id": "must-might-31",
+   "type": "choose",
+   "band": 4,
+   "topic": "advice",
+   "context": "It is raining, and your umbrella is at home",
+   "prompt": "I ___ an umbrella.",
+   "options": [
+    {
+     "text": "should have brought",
+     "meaning": {
+      "en": "should have brought = it was a good idea, but I didn't",
+      "ja": "should have brought ＝ 持ってくるべきだった（がしなかった）",
+      "ja_en": "should have brought = should have brought (but didn't)",
+      "ms": "should have brought = sepatutnya bawa, tetapi tidak"
+     },
+     "why": {
+      "en": "It looks back at something that didn't happen as it should.",
+      "ja": "するべきだったことを振り返っています。",
+      "ja_en": "It looks back at what should have been done.",
+      "ms": "Ia menoleh kepada perkara yang sepatutnya berlaku."
+     }
+    },
+    {
+     "text": "should bring",
+     "meaning": {
+      "en": "should bring = a good idea for next time",
+      "ja": "should bring ＝ 持ってくるべきだ（これから）",
+      "ja_en": "should bring = should bring (from now)",
+      "ms": "should bring = elok bawa, untuk masa depan"
+     },
+     "why": {
+      "en": "The time doesn't match the sentence.",
+      "ja": "時が文に合いません。",
+      "ja_en": "The time doesn't match the sentence.",
+      "ms": "Masanya tidak sepadan dengan ayat."
+     }
+    },
+    {
+     "text": "should had brought",
+     "meaning": {
+      "en": "should had brought = a mix of two forms",
+      "ja": "should had brought ＝ 二つの形を混ぜたもの",
+      "ja_en": "should had brought = a mix of two forms",
+      "ms": "should had brought = campuran dua bentuk"
+     },
+     "why": {
+      "en": "After have, use the past participle: should have gone.",
+      "ja": "have の後は過去分詞です：should have gone。",
+      "ja_en": "After have comes the past participle: should have gone.",
+      "ms": "Selepas have, guna past participle: should have gone."
+     }
+    }
+   ],
+   "rule": {
+    "en": "should have + past participle: it was a good idea, but it didn't happen.",
+    "ja": "should have＋過去分詞：するべきだったのに、しなかった。",
+    "ja_en": "should have + past participle: ought to have done, but didn't.",
+    "ms": "should have + past participle: sepatutnya dibuat, tetapi tidak dibuat."
+   }
+  },
+  {
+   "id": "must-might-32",
+   "type": "fix",
+   "band": 4,
+   "topic": "advice",
+   "context": "After an angry reply from a client",
+   "sentence": "We [shouldn't sent] that email so quickly.",
+   "options": [
+    {
+     "text": "shouldn't have sent",
+     "meaning": {
+      "en": "shouldn't have sent = I sent it, and it was a bad idea",
+      "ja": "shouldn't have sent ＝ 送らなければよかった（が送った）",
+      "ja_en": "shouldn't have sent = shouldn't have sent (but did)",
+      "ms": "shouldn't have sent = sepatutnya tidak hantar, tetapi sudah"
+     },
+     "why": {
+      "en": "It looks back at something that didn't happen as it should.",
+      "ja": "するべきだったことを振り返っています。",
+      "ja_en": "It looks back at what should have been done.",
+      "ms": "Ia menoleh kepada perkara yang sepatutnya berlaku."
+     }
+    },
+    {
+     "text": "shouldn't have send",
+     "meaning": {
+      "en": "shouldn't have send = a mix of two forms",
+      "ja": "shouldn't have send ＝ 二つの形を混ぜたもの",
+      "ja_en": "shouldn't have send = a mix of two forms",
+      "ms": "shouldn't have send = campuran dua bentuk"
+     },
+     "why": {
+      "en": "After have, use the past participle: should have gone.",
+      "ja": "have の後は過去分詞です：should have gone。",
+      "ja_en": "After have comes the past participle: should have gone.",
+      "ms": "Selepas have, guna past participle: should have gone."
+     }
+    },
+    {
+     "text": "shouldn't sending",
+     "meaning": {
+      "en": "shouldn't sending = the -ing form",
+      "ja": "shouldn't sending ＝ -ing の形",
+      "ja_en": "shouldn't sending = the -ing form",
+      "ms": "shouldn't sending = bentuk -ing"
+     },
+     "why": {
+      "en": "After this word, the plain verb is needed.",
+      "ja": "この言葉の後は動詞の原形です。",
+      "ja_en": "After this word comes the base verb.",
+      "ms": "Selepas perkataan ini, kata dasar diperlukan."
+     }
+    }
+   ],
+   "corrected": "We shouldn't have sent that email so quickly.",
+   "rule": {
+    "en": "should have + past participle: it was a good idea, but it didn't happen.",
+    "ja": "should have＋過去分詞：するべきだったのに、しなかった。",
+    "ja_en": "should have + past participle: ought to have done, but didn't.",
+    "ms": "should have + past participle: sepatutnya dibuat, tetapi tidak dibuat."
+   }
+  },
+  {
+   "id": "must-might-33",
+   "type": "choose",
+   "band": 4,
+   "topic": "advice",
+   "context": "A careful suggestion in a report",
+   "prompt": "The company ___ to review its safety rules.",
+   "options": [
+    {
+     "text": "ought",
+     "meaning": {
+      "en": "ought = needs to: ought to",
+      "ja": "ought ＝ to が必要（ought to）",
+      "ja_en": "ought = needs to (ought to)",
+      "ms": "ought = perlu to: ought to"
+     },
+     "why": {
+      "en": "ought gives advice in the right form and strength.",
+      "ja": "助言として、形も強さも ought が合っています。",
+      "ja_en": "As advice, ought fits in form and strength.",
+      "ms": "ought memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "should",
+     "meaning": {
+      "en": "should = it is a good idea",
+      "ja": "should ＝ 〜したほうがいい",
+      "ja_en": "should = it's better to ~",
+      "ms": "should = elok, patut"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    },
+    {
+     "text": "had better",
+     "meaning": {
+      "en": "had better = do it, or there will be trouble",
+      "ja": "had better ＝ 〜しないと大変だ",
+      "ja_en": "had better = you'd better or trouble",
+      "ms": "had better = baik buat, jika tidak ada masalah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    }
+   ],
+   "rule": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   }
+  },
+  {
+   "id": "must-might-34",
+   "type": "build",
+   "band": 2,
+   "topic": "advice",
+   "context": "Advice for a visitor",
+   "target": "You should try the noodles at this stall.",
+   "distractors": [
+    "to",
+    "trying"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   }
+  },
+  {
+   "id": "must-might-35",
+   "type": "build",
+   "band": 3,
+   "topic": "advice",
+   "context": "Talking about a loose cable",
+   "target": "Somebody should tell the technician about this cable.",
+   "distractors": [
+    "to",
+    "tells"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   }
+  },
+  {
+   "id": "must-might-36",
+   "type": "build",
+   "band": 4,
+   "topic": "advice",
+   "context": "Looking back at a project",
+   "target": "We should have asked for more time.",
+   "distractors": [
+    "ask",
+    "had"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "should have + past participle: it was a good idea, but it didn't happen.",
+    "ja": "should have＋過去分詞：するべきだったのに、しなかった。",
+    "ja_en": "should have + past participle: ought to have done, but didn't.",
+    "ms": "should have + past participle: sepatutnya dibuat, tetapi tidak dibuat."
+   }
+  },
+  {
+   "id": "must-might-37",
+   "type": "choose",
+   "band": 2,
+   "topic": "sure",
+   "context": "You don't know where Aiman is",
+   "prompt": "He ___ in the meeting room. I'm not sure.",
+   "options": [
+    {
+     "text": "might be",
+     "meaning": {
+      "en": "might be = maybe it is",
+      "ja": "might be ＝ 〜かもしれない",
+      "ja_en": "might be = may be",
+      "ms": "might be = mungkin"
+     },
+     "why": {
+      "en": "might be fits how sure the speaker is.",
+      "ja": "話している人の確かさに might be が合っています。",
+      "ja_en": "might be matches how certain the speaker is.",
+      "ms": "might be sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "must be",
+     "meaning": {
+      "en": "must be = I'm almost sure it is",
+      "ja": "must be ＝ きっと〜だ",
+      "ja_en": "must be = surely is",
+      "ms": "must be = tentu"
+     },
+     "why": {
+      "en": "must be is too sure. The speaker says that they don't know.",
+      "ja": "must be だと確かすぎます。話している人は分からないと言っています。",
+      "ja_en": "must be is too certain. The speaker says they don't know.",
+      "ms": "must be terlalu pasti. Penutur berkata mereka tidak tahu."
+     }
+    },
+    {
+     "text": "might to be",
+     "meaning": {
+      "en": "might to be = might + to, not English",
+      "ja": "might to be ＝ might＋to（まちがい）",
+      "ja_en": "might to be = might + to (wrong)",
+      "ms": "might to be = might + to, salah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must be = I'm almost sure it is. might, may and could = maybe. can't be = I'm almost sure it isn't.",
+    "ja": "must be ＝ きっとそうだ。might, may, could ＝ かもしれない。can't be ＝ そんなはずはない。",
+    "ja_en": "must be = surely so. might, may, could = may be so. can't be = that can't be so.",
+    "ms": "must be = hampir pasti ya. might, may dan could = mungkin. can't be = hampir pasti tidak."
+   }
+  },
+  {
+   "id": "must-might-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "sure",
+   "context": "The lights are on and you hear music next door",
+   "prompt": "Our neighbours ___ at home. I can hear their music.",
+   "options": [
+    {
+     "text": "must be",
+     "meaning": {
+      "en": "must be = I'm almost sure it is",
+      "ja": "must be ＝ きっと〜だ",
+      "ja_en": "must be = surely is",
+      "ms": "must be = tentu"
+     },
+     "why": {
+      "en": "must be fits how sure the speaker is.",
+      "ja": "話している人の確かさに must be が合っています。",
+      "ja_en": "must be matches how certain the speaker is.",
+      "ms": "must be sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "can't be",
+     "meaning": {
+      "en": "can't be = I'm almost sure it isn't",
+      "ja": "can't be ＝ 〜のはずがない",
+      "ja_en": "can't be = can't be so",
+      "ms": "can't be = tidak mungkin"
+     },
+     "why": {
+      "en": "can't be goes against the facts in the sentence.",
+      "ja": "can't be は文の中の事実と合いません。",
+      "ja_en": "can't be doesn't agree with the facts in the sentence.",
+      "ms": "can't be bercanggah dengan fakta dalam ayat."
+     }
+    },
+    {
+     "text": "mustn't be",
+     "meaning": {
+      "en": "mustn't be = is not allowed to be",
+      "ja": "mustn't be ＝ 〜であってはいけない",
+      "ja_en": "mustn't be = must not be",
+      "ms": "mustn't be = tidak boleh jadi"
+     },
+     "why": {
+      "en": "mustn't is only for rules. For \"I'm sure it isn't\", say can't be.",
+      "ja": "mustn't は決まりだけに使います。「そんなはずはない」は can't be です。",
+      "ja_en": "mustn't is only for rules. \"It can't be so\" is can't be.",
+      "ms": "mustn't hanya untuk peraturan. Untuk \"pasti bukan\", guna can't be."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must be = I'm almost sure it is. might, may and could = maybe. can't be = I'm almost sure it isn't.",
+    "ja": "must be ＝ きっとそうだ。might, may, could ＝ かもしれない。can't be ＝ そんなはずはない。",
+    "ja_en": "must be = surely so. might, may, could = may be so. can't be = that can't be so.",
+    "ms": "must be = hampir pasti ya. might, may dan could = mungkin. can't be = hampir pasti tidak."
+   }
+  },
+  {
+   "id": "must-might-39",
+   "type": "choose",
+   "band": 3,
+   "topic": "sure",
+   "context": "A bill for two coffees says RM200",
+   "prompt": "This ___ right. We only had two coffees.",
+   "options": [
+    {
+     "text": "can't be",
+     "meaning": {
+      "en": "can't be = I'm almost sure it isn't",
+      "ja": "can't be ＝ 〜のはずがない",
+      "ja_en": "can't be = can't be so",
+      "ms": "can't be = tidak mungkin"
+     },
+     "why": {
+      "en": "can't be fits how sure the speaker is.",
+      "ja": "話している人の確かさに can't be が合っています。",
+      "ja_en": "can't be matches how certain the speaker is.",
+      "ms": "can't be sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "mustn't be",
+     "meaning": {
+      "en": "mustn't be = is not allowed to be",
+      "ja": "mustn't be ＝ 〜であってはいけない",
+      "ja_en": "mustn't be = must not be",
+      "ms": "mustn't be = tidak boleh jadi"
+     },
+     "why": {
+      "en": "mustn't is only for rules. For \"I'm sure it isn't\", say can't be.",
+      "ja": "mustn't は決まりだけに使います。「そんなはずはない」は can't be です。",
+      "ja_en": "mustn't is only for rules. \"It can't be so\" is can't be.",
+      "ms": "mustn't hanya untuk peraturan. Untuk \"pasti bukan\", guna can't be."
+     }
+    },
+    {
+     "text": "must be",
+     "meaning": {
+      "en": "must be = I'm almost sure it is",
+      "ja": "must be ＝ きっと〜だ",
+      "ja_en": "must be = surely is",
+      "ms": "must be = tentu"
+     },
+     "why": {
+      "en": "must be goes against the facts in the sentence.",
+      "ja": "must be は文の中の事実と合いません。",
+      "ja_en": "must be doesn't agree with the facts in the sentence.",
+      "ms": "must be bercanggah dengan fakta dalam ayat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must be = I'm almost sure it is. might, may and could = maybe. can't be = I'm almost sure it isn't.",
+    "ja": "must be ＝ きっとそうだ。might, may, could ＝ かもしれない。can't be ＝ そんなはずはない。",
+    "ja_en": "must be = surely so. might, may, could = may be so. can't be = that can't be so.",
+    "ms": "must be = hampir pasti ya. might, may dan could = mungkin. can't be = hampir pasti tidak."
+   }
+  },
+  {
+   "id": "must-might-40",
+   "type": "fix",
+   "band": 2,
+   "topic": "sure",
+   "context": "Looking at the sky",
+   "sentence": "It [might to] rain this afternoon.",
+   "options": [
+    {
+     "text": "might",
+     "meaning": {
+      "en": "might = maybe",
+      "ja": "might ＝ 〜かもしれない",
+      "ja_en": "might = might",
+      "ms": "might = mungkin"
+     },
+     "why": {
+      "en": "might fits how sure the speaker is.",
+      "ja": "話している人の確かさに might が合っています。",
+      "ja_en": "might matches how certain the speaker is.",
+      "ms": "might sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "mights",
+     "meaning": {
+      "en": "mights = might never takes -s",
+      "ja": "mights ＝ might に -s はつかない",
+      "ja_en": "mights = might never takes -s",
+      "ms": "mights = might tidak mengambil -s"
+     },
+     "why": {
+      "en": "After this word, the plain verb is needed.",
+      "ja": "この言葉の後は動詞の原形です。",
+      "ja_en": "After this word comes the base verb.",
+      "ms": "Selepas perkataan ini, kata dasar diperlukan."
+     }
+    },
+    {
+     "text": "might be",
+     "meaning": {
+      "en": "might be = maybe it is",
+      "ja": "might be ＝ 〜かもしれない",
+      "ja_en": "might be = may be",
+      "ms": "might be = mungkin"
+     },
+     "why": {
+      "en": "After this word, the plain verb is needed.",
+      "ja": "この言葉の後は動詞の原形です。",
+      "ja_en": "After this word comes the base verb.",
+      "ms": "Selepas perkataan ini, kata dasar diperlukan."
+     }
+    }
+   ],
+   "corrected": "It might rain this afternoon.",
+   "rule": {
+    "en": "must be = I'm almost sure it is. might, may and could = maybe. can't be = I'm almost sure it isn't.",
+    "ja": "must be ＝ きっとそうだ。might, may, could ＝ かもしれない。can't be ＝ そんなはずはない。",
+    "ja_en": "must be = surely so. might, may, could = may be so. can't be = that can't be so.",
+    "ms": "must be = hampir pasti ya. might, may dan could = mungkin. can't be = hampir pasti tidak."
+   }
+  },
+  {
+   "id": "must-might-41",
+   "type": "choose",
+   "band": 3,
+   "topic": "sure",
+   "context": "Your phone is not in your bag",
+   "prompt": "I ___ it at the café. I had it there an hour ago.",
+   "options": [
+    {
+     "text": "must have left",
+     "meaning": {
+      "en": "must have left = I'm almost sure I left it",
+      "ja": "must have left ＝ きっと置いてきた",
+      "ja_en": "must have left = surely left it",
+      "ms": "must have left = tentu tertinggal"
+     },
+     "why": {
+      "en": "must have left is a guess about something already finished.",
+      "ja": "must have left は、もう終わったことの推量です。",
+      "ja_en": "must have left is a guess about something already finished.",
+      "ms": "must have left ialah tekaan tentang perkara yang sudah berlaku."
+     }
+    },
+    {
+     "text": "must leave",
+     "meaning": {
+      "en": "must leave = it is necessary to leave it",
+      "ja": "must leave ＝ 置いていかなければならない",
+      "ja_en": "must leave = must leave it",
+      "ms": "must leave = mesti tinggalkan"
+     },
+     "why": {
+      "en": "The time doesn't match the sentence.",
+      "ja": "時が文に合いません。",
+      "ja_en": "The time doesn't match the sentence.",
+      "ms": "Masanya tidak sepadan dengan ayat."
+     }
+    },
+    {
+     "text": "must had left",
+     "meaning": {
+      "en": "must had left = a mix of two forms",
+      "ja": "must had left ＝ 二つの形を混ぜたもの",
+      "ja_en": "must had left = a mix of two forms",
+      "ms": "must had left = campuran dua bentuk"
+     },
+     "why": {
+      "en": "After have, use the past participle: should have gone.",
+      "ja": "have の後は過去分詞です：should have gone。",
+      "ja_en": "After have comes the past participle: should have gone.",
+      "ms": "Selepas have, guna past participle: should have gone."
+     }
+    }
+   ],
+   "rule": {
+    "en": "About the past: must have, might have or can't have + past participle.",
+    "ja": "過去の推量：must have・might have・can't have＋過去分詞。",
+    "ja_en": "Guess about the past: must have, might have, can't have + past participle.",
+    "ms": "Tentang masa lampau: must have, might have atau can't have + past participle."
+   }
+  },
+  {
+   "id": "must-might-42",
+   "type": "choose",
+   "band": 3,
+   "topic": "sure",
+   "context": "A guest has not arrived",
+   "prompt": "She ___ her train. Let's wait ten minutes.",
+   "options": [
+    {
+     "text": "might have missed",
+     "meaning": {
+      "en": "might have missed = maybe she missed it",
+      "ja": "might have missed ＝ 乗り遅れたのかもしれない",
+      "ja_en": "might have missed = may have missed",
+      "ms": "might have missed = mungkin terlepas"
+     },
+     "why": {
+      "en": "might have missed is a guess about something already finished.",
+      "ja": "might have missed は、もう終わったことの推量です。",
+      "ja_en": "might have missed is a guess about something already finished.",
+      "ms": "might have missed ialah tekaan tentang perkara yang sudah berlaku."
+     }
+    },
+    {
+     "text": "might missed",
+     "meaning": {
+      "en": "might missed = have is missing",
+      "ja": "might missed ＝ have がない形",
+      "ja_en": "might missed = form without have",
+      "ms": "might missed = tiada have"
+     },
+     "why": {
+      "en": "have is missing: might have missed, can't have seen.",
+      "ja": "have が足りません：might have missed, can't have seen。",
+      "ja_en": "have is missing: might have missed, can't have seen.",
+      "ms": "have tertinggal: might have missed, can't have seen."
+     }
+    },
+    {
+     "text": "must miss",
+     "meaning": {
+      "en": "must miss = it is necessary to miss it",
+      "ja": "must miss ＝ 乗り遅れなければならない",
+      "ja_en": "must miss = must miss it",
+      "ms": "must miss = mesti terlepas"
+     },
+     "why": {
+      "en": "The time doesn't match the sentence.",
+      "ja": "時が文に合いません。",
+      "ja_en": "The time doesn't match the sentence.",
+      "ms": "Masanya tidak sepadan dengan ayat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "About the past: must have, might have or can't have + past participle.",
+    "ja": "過去の推量：must have・might have・can't have＋過去分詞。",
+    "ja_en": "Guess about the past: must have, might have, can't have + past participle.",
+    "ms": "Tentang masa lampau: must have, might have atau can't have + past participle."
+   }
+  },
+  {
+   "id": "must-might-43",
+   "type": "fix",
+   "band": 3,
+   "topic": "sure",
+   "context": "Talking about a new restaurant",
+   "sentence": "It's always empty, so the food [mustn't be] very good.",
+   "options": [
+    {
+     "text": "can't be",
+     "meaning": {
+      "en": "can't be = I'm almost sure it isn't",
+      "ja": "can't be ＝ 〜のはずがない",
+      "ja_en": "can't be = can't be so",
+      "ms": "can't be = tidak mungkin"
+     },
+     "why": {
+      "en": "can't be fits how sure the speaker is.",
+      "ja": "話している人の確かさに can't be が合っています。",
+      "ja_en": "can't be matches how certain the speaker is.",
+      "ms": "can't be sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "must be",
+     "meaning": {
+      "en": "must be = I'm almost sure it is",
+      "ja": "must be ＝ きっと〜だ",
+      "ja_en": "must be = surely is",
+      "ms": "must be = tentu"
+     },
+     "why": {
+      "en": "must be goes against the facts in the sentence.",
+      "ja": "must be は文の中の事実と合いません。",
+      "ja_en": "must be doesn't agree with the facts in the sentence.",
+      "ms": "must be bercanggah dengan fakta dalam ayat."
+     }
+    },
+    {
+     "text": "might to be",
+     "meaning": {
+      "en": "might to be = might + to, not English",
+      "ja": "might to be ＝ might＋to（まちがい）",
+      "ja_en": "might to be = might + to (wrong)",
+      "ms": "might to be = might + to, salah"
+     },
+     "why": {
+      "en": "No to after must, can, should, might or had better.",
+      "ja": "must, can, should, might, had better の後に to は入りません。",
+      "ja_en": "to doesn't come after must, can, should, might, had better.",
+      "ms": "Tiada to selepas must, can, should, might atau had better."
+     }
+    }
+   ],
+   "corrected": "It's always empty, so the food can't be very good.",
+   "rule": {
+    "en": "must be = I'm almost sure it is. might, may and could = maybe. can't be = I'm almost sure it isn't.",
+    "ja": "must be ＝ きっとそうだ。might, may, could ＝ かもしれない。can't be ＝ そんなはずはない。",
+    "ja_en": "must be = surely so. might, may, could = may be so. can't be = that can't be so.",
+    "ms": "must be = hampir pasti ya. might, may dan could = mungkin. can't be = hampir pasti tidak."
+   }
+  },
+  {
+   "id": "must-might-44",
+   "type": "choose",
+   "band": 4,
+   "topic": "sure",
+   "context": "He was on leave when the memo was sent",
+   "prompt": "He ___ the memo. He was on leave all week.",
+   "options": [
+    {
+     "text": "can't have seen",
+     "meaning": {
+      "en": "can't have seen = I'm almost sure he didn't see it",
+      "ja": "can't have seen ＝ 見たはずがない",
+      "ja_en": "can't have seen = can't have seen",
+      "ms": "can't have seen = tidak mungkin nampak"
+     },
+     "why": {
+      "en": "can't have seen is a guess about something already finished.",
+      "ja": "can't have seen は、もう終わったことの推量です。",
+      "ja_en": "can't have seen is a guess about something already finished.",
+      "ms": "can't have seen ialah tekaan tentang perkara yang sudah berlaku."
+     }
+    },
+    {
+     "text": "mustn't have seen",
+     "meaning": {
+      "en": "mustn't have seen = not usual: say can't have seen",
+      "ja": "mustn't have seen ＝ ふつう言わない形（can't have seen と言う）",
+      "ja_en": "mustn't have seen = not usually said (say can't have seen)",
+      "ms": "mustn't have seen = tidak biasa: guna can't have seen"
+     },
+     "why": {
+      "en": "mustn't is only for rules. For \"I'm sure it isn't\", say can't be.",
+      "ja": "mustn't は決まりだけに使います。「そんなはずはない」は can't be です。",
+      "ja_en": "mustn't is only for rules. \"It can't be so\" is can't be.",
+      "ms": "mustn't hanya untuk peraturan. Untuk \"pasti bukan\", guna can't be."
+     }
+    },
+    {
+     "text": "can't saw",
+     "meaning": {
+      "en": "can't saw = a wrong form",
+      "ja": "can't saw ＝ まちがった形",
+      "ja_en": "can't saw = wrong form",
+      "ms": "can't saw = bentuk salah"
+     },
+     "why": {
+      "en": "have is missing: might have missed, can't have seen.",
+      "ja": "have が足りません：might have missed, can't have seen。",
+      "ja_en": "have is missing: might have missed, can't have seen.",
+      "ms": "have tertinggal: might have missed, can't have seen."
+     }
+    }
+   ],
+   "rule": {
+    "en": "About the past: must have, might have or can't have + past participle.",
+    "ja": "過去の推量：must have・might have・can't have＋過去分詞。",
+    "ja_en": "Guess about the past: must have, might have, can't have + past participle.",
+    "ms": "Tentang masa lampau: must have, might have atau can't have + past participle."
+   }
+  },
+  {
+   "id": "must-might-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "sure",
+   "context": "Discussing a busy season",
+   "prompt": "There are ___ be delays in December. There always are.",
+   "options": [
+    {
+     "text": "bound to",
+     "meaning": {
+      "en": "bound to = it will almost certainly happen",
+      "ja": "bound to ＝ きっと〜することになる",
+      "ja_en": "bound to = is sure to",
+      "ms": "bound to = pasti akan"
+     },
+     "why": {
+      "en": "bound to fits how sure the speaker is.",
+      "ja": "話している人の確かさに bound to が合っています。",
+      "ja_en": "bound to matches how certain the speaker is.",
+      "ms": "bound to sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "bound",
+     "meaning": {
+      "en": "bound = needs to: bound to",
+      "ja": "bound ＝ to が必要（bound to）",
+      "ja_en": "bound = needs to (bound to)",
+      "ms": "bound = perlu to: bound to"
+     },
+     "why": {
+      "en": "bound is missing to: have to, ought to, allowed to.",
+      "ja": "to が足りません：have to, ought to, allowed to。",
+      "ja_en": "to is missing: have to, ought to, allowed to.",
+      "ms": "bound kekurangan to: have to, ought to, allowed to."
+     }
+    },
+    {
+     "text": "possible to",
+     "meaning": {
+      "en": "possible to = it can be done",
+      "ja": "possible to ＝ 〜できる",
+      "ja_en": "possible to = can be done",
+      "ms": "possible to = boleh dilakukan"
+     },
+     "why": {
+      "en": "possible to is too weak. The facts point clearly one way.",
+      "ja": "possible to では弱すぎます。事実がはっきり示しています。",
+      "ja_en": "possible to is too weak. The facts show it clearly.",
+      "ms": "possible to terlalu lemah. Faktanya jelas."
+     }
+    }
+   ],
+   "rule": {
+    "en": "must be = I'm almost sure it is. might, may and could = maybe. can't be = I'm almost sure it isn't.",
+    "ja": "must be ＝ きっとそうだ。might, may, could ＝ かもしれない。can't be ＝ そんなはずはない。",
+    "ja_en": "must be = surely so. might, may, could = may be so. can't be = that can't be so.",
+    "ms": "must be = hampir pasti ya. might, may dan could = mungkin. can't be = hampir pasti tidak."
+   }
+  },
+  {
+   "id": "must-might-46",
+   "type": "fix",
+   "band": 4,
+   "topic": "sure",
+   "context": "Looking at a wrong invoice",
+   "sentence": "Someone must [enter] the wrong amount last week.",
+   "options": [
+    {
+     "text": "have entered",
+     "meaning": {
+      "en": "have entered = with must: I'm almost sure someone did",
+      "ja": "have entered ＝ （must と）きっと入力した",
+      "ja_en": "have entered = (with must) surely entered",
+      "ms": "have entered = dengan must: hampir pasti telah memasukkan"
+     },
+     "why": {
+      "en": "have entered is a guess about something already finished.",
+      "ja": "have entered は、もう終わったことの推量です。",
+      "ja_en": "have entered is a guess about something already finished.",
+      "ms": "have entered ialah tekaan tentang perkara yang sudah berlaku."
+     }
+    },
+    {
+     "text": "had entered",
+     "meaning": {
+      "en": "had entered = a mix of two forms",
+      "ja": "had entered ＝ 二つの形を混ぜたもの",
+      "ja_en": "had entered = a mix of two forms",
+      "ms": "had entered = campuran dua bentuk"
+     },
+     "why": {
+      "en": "After have, use the past participle: should have gone.",
+      "ja": "have の後は過去分詞です：should have gone。",
+      "ja_en": "After have comes the past participle: should have gone.",
+      "ms": "Selepas have, guna past participle: should have gone."
+     }
+    },
+    {
+     "text": "entered",
+     "meaning": {
+      "en": "entered = have is missing",
+      "ja": "entered ＝ have がない形",
+      "ja_en": "entered = form without have",
+      "ms": "entered = tiada have"
+     },
+     "why": {
+      "en": "have is missing: might have missed, can't have seen.",
+      "ja": "have が足りません：might have missed, can't have seen。",
+      "ja_en": "have is missing: might have missed, can't have seen.",
+      "ms": "have tertinggal: might have missed, can't have seen."
+     }
+    }
+   ],
+   "corrected": "Someone must have entered the wrong amount last week.",
+   "rule": {
+    "en": "About the past: must have, might have or can't have + past participle.",
+    "ja": "過去の推量：must have・might have・can't have＋過去分詞。",
+    "ja_en": "Guess about the past: must have, might have, can't have + past participle.",
+    "ms": "Tentang masa lampau: must have, might have atau can't have + past participle."
+   }
+  },
+  {
+   "id": "must-might-47",
+   "type": "build",
+   "band": 3,
+   "topic": "sure",
+   "context": "Guessing about a noise",
+   "target": "That must be the delivery man at the door.",
+   "distractors": [
+    "can't",
+    "is"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "must be = I'm almost sure it is. might, may and could = maybe. can't be = I'm almost sure it isn't.",
+    "ja": "must be ＝ きっとそうだ。might, may, could ＝ かもしれない。can't be ＝ そんなはずはない。",
+    "ja_en": "must be = surely so. might, may, could = may be so. can't be = that can't be so.",
+    "ms": "must be = hampir pasti ya. might, may dan could = mungkin. can't be = hampir pasti tidak."
+   }
+  },
+  {
+   "id": "must-might-48",
+   "type": "build",
+   "band": 4,
+   "topic": "sure",
+   "context": "Explaining a missing file",
+   "target": "The file might have been saved in another folder.",
+   "distractors": [
+    "must",
+    "was"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "About the past: must have, might have or can't have + past participle.",
+    "ja": "過去の推量：must have・might have・can't have＋過去分詞。",
+    "ja_en": "Guess about the past: must have, might have, can't have + past participle.",
+    "ms": "Tentang masa lampau: must have, might have atau can't have + past participle."
+   }
+  },
+  {
+   "id": "must-might-49",
+   "type": "choose",
+   "band": 4,
+   "topic": "advice",
+   "context": "Looking back at a delayed launch",
+   "prompt": "We ___ the software before the launch, not after it.",
+   "options": [
+    {
+     "text": "should have tested",
+     "meaning": {
+      "en": "should have tested = it was a good idea, but we didn't",
+      "ja": "should have tested ＝ するべきだった（がしなかった）",
+      "ja_en": "should have tested = ought to have done (but didn't)",
+      "ms": "should have tested = sepatutnya dibuat, tetapi tidak"
+     },
+     "why": {
+      "en": "It looks back at something that didn't happen as it should.",
+      "ja": "するべきだったことを振り返っています。",
+      "ja_en": "It looks back at what should have been done.",
+      "ms": "Ia menoleh kepada perkara yang sepatutnya berlaku."
+     }
+    },
+    {
+     "text": "should test",
+     "meaning": {
+      "en": "should test = a good idea for next time",
+      "ja": "should test ＝ するべきだ（これから）",
+      "ja_en": "should test = should do (from now)",
+      "ms": "should test = elok dibuat, untuk masa depan"
+     },
+     "why": {
+      "en": "The time doesn't match the sentence.",
+      "ja": "時が文に合いません。",
+      "ja_en": "The time doesn't match the sentence.",
+      "ms": "Masanya tidak sepadan dengan ayat."
+     }
+    },
+    {
+     "text": "should had tested",
+     "meaning": {
+      "en": "should had tested = a mix of two forms",
+      "ja": "should had tested ＝ 二つの形を混ぜたもの",
+      "ja_en": "should had tested = a mix of two forms",
+      "ms": "should had tested = campuran dua bentuk"
+     },
+     "why": {
+      "en": "After have, use the past participle: should have gone.",
+      "ja": "have の後は過去分詞です：should have gone。",
+      "ja_en": "After have comes the past participle: should have gone.",
+      "ms": "Selepas have, guna past participle: should have gone."
+     }
+    }
+   ],
+   "rule": {
+    "en": "should have + past participle: it was a good idea, but it didn't happen.",
+    "ja": "should have＋過去分詞：するべきだったのに、しなかった。",
+    "ja_en": "should have + past participle: ought to have done, but didn't.",
+    "ms": "should have + past participle: sepatutnya dibuat, tetapi tidak dibuat."
+   }
+  }
+ ]
+}
