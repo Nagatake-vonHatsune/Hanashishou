@@ -155,6 +155,8 @@ export interface ExamProgress {
   seen: Record<string, number>;
   /** Question ids of the last mixed test, so the next one avoids them where it can. */
   lastMixed?: string[];
+  /** Each learnt language's full mock (src/exam/mock.ts): the one under way, or the last one finished, for its results. */
+  mocks?: Partial<Record<TargetLang, import('../exam/mock').MockState>>;
 }
 export const MAX_EXAM_RUNS = 30;
 

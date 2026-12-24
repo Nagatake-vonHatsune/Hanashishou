@@ -58,6 +58,16 @@ The pictures of Part 1 are drawn in code (`scripts/exam-pictures/`: `kit.py` has
 
 Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets; Part 1: 6 pictures; Part 2: 10 questions; Parts 3 and 4: 3 sets), a mini test of the three reading parts or a short listening test. Sets the learner has not seen come first, then the ones seen longest ago. Each session shuffles every question's options, so a set met again is not answered from where the right option sat last time; the spread rules below still keep the bank itself balanced. Practice mode shows the answer and the why after each question; timed mode allows 45 seconds a question (the reading section's pace; 30 for Part 1, 25 for Part 2), plays each recording once, lets the learner move back and forward, and finishes by itself when time runs out.
 
+## Full mock
+
+200 questions in one sitting (`#/exam/mock`; `src/exam/mock.ts`, `src/screens/MockTest.tsx`, SPEC 8.3; Sam, 24 Dec 2026), for every learnt language. The shape is the one on IIBC's format page (read 24 Dec 2026): listening 6, 25, 39 and 30 questions in Parts 1 to 4 in 45 minutes, then reading 30, 16, 29 (single texts) and 25 (two or three texts) in 75.
+
+- **State:** `exam.mocks[<language>]` in the profile: the set ids, a seed that orders the options, the answers, the recordings heard and the time left in each section. Every answer is saved as it is given, so the test can be paused, or left and finished another day. The clock runs only while a question is on screen. A recording cut off by a pause can be played again.
+- **Which questions:** `pickMock` finds sets that add up to each number exactly, unseen sets first, then the ones seen longest ago, and looks one test ahead. A unit test checks that a second mock shares no question with the first, in all three languages. A third one repeats: Parts 2, 3, 4 and 7 hold two mocks each, Part 5 two and a half, Part 6 three, Part 1 four.
+- **To make room for one more whole mock** add, per language: 25 Part 2 questions, 13 conversations, 10 talks, 10 Part 5 sentences, 29 single-text questions, and 5 sets of two or three texts. Every set with more than one text has five questions; keep it so, because 25 must come out even.
+- **What differs from the real test:** the listening clock is the learner's to use (the device's voice reads each recording when they tap Listen), and no Part 3 or 4 question has a printed chart yet.
+- Results: by section, by part and by idea, weakest first, every miss with its reason, and the line that it is not an official score.
+
 ## Mixed test
 
 A timed set across concepts for pre-test revision: 20 questions in 12 minutes or 40 in 25 (`src/exam/mixed.ts`, `src/screens/MixedTest.tsx`, SPEC 8.3). It takes the choose and fix items of the learnt language's grammar packs (not the sounds pack) and every reading question of its exam bank; Part 6 and 7 questions come one at a time with their text (Part 6: the other blanks filled in) and take at most a fifth of the test. Concepts take turns, pending Redo concepts first; no question twice; the last test's questions only when a concept has nothing else; options shuffled. Results list each concept (`exam:<skill>` names are `exam.skill.<skill>` in the interface strings; grammar concepts use their pack's topic names) weakest first, then every miss with its reason.
@@ -66,13 +76,13 @@ So that every concept stays usable here, keep each exam skill at 6 or more quest
 
 ## Size of the bank (24 Dec 2026)
 
-1,183 questions in all, the same number in each part for the three languages (Japanese has one more in Part 7).
+1,437 questions in all.
 
 | Questions | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 | Part 7 | All |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| English | 24 | 44 | 48 | 48 | 104 | 52 | 74 | 394 |
-| Malay | 24 | 44 | 48 | 48 | 104 | 52 | 74 | 394 |
-| Japanese | 24 | 44 | 48 | 48 | 104 | 52 | 75 | 395 |
+| English | 24 | 50 | 78 | 60 | 104 | 52 | 108 | 476 |
+| Malay | 24 | 50 | 78 | 60 | 104 | 52 | 114 | 482 |
+| Japanese | 24 | 50 | 78 | 60 | 104 | 52 | 111 | 479 |
 
 Part 5 sets 81 to 104 (24 Dec 2026) carry ideas that only another language's Part 5 tested: English the passive, quantity and negation; Malay aspect, negation and quantity; Japanese comparison, the passive, counting words and this/that. When a new skill is added in one language, ask whether the other two need it.
 
@@ -80,4 +90,4 @@ Set ids never change or move: new sets go at the end of each file with the next 
 
 ## Next steps
 
-More items per part, and Malay (SKBMW) and Japanese (JLPT, BJT) layouts after their formats are checked against official pages.
+Questions with a small printed chart in Parts 3 and 4, more items per part, and Malay (SKBMW) and Japanese (JLPT, BJT) layouts after their formats are checked against official pages.

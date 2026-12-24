@@ -1399,6 +1399,892 @@
           }
         }
       ]
+    },
+    {
+      "id": "ja-p3-017",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a station ticket office",
+        "ms": "Di kaunter tiket stesen"
+      },
+      "script": [
+        {
+          "who": "客",
+          "text": "京都まで、大人二枚と子ども一枚お願いします。"
+        },
+        {
+          "who": "駅員",
+          "text": "お子さんは、おいくつですか。"
+        },
+        {
+          "who": "客",
+          "text": "五歳です。"
+        },
+        {
+          "who": "駅員",
+          "text": "でしたら、お子さんの切符はいりませんよ。"
+        },
+        {
+          "who": "客",
+          "text": "そうなんですか。じゃあ、大人二枚で。"
+        },
+        {
+          "who": "駅員",
+          "text": "次の電車は十時十分、三番線です。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-017-q1",
+          "prompt": "客は、切符を何枚買いますか。",
+          "options": [
+            "一枚",
+            "三枚",
+            "四枚",
+            "二枚"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The child is five and needs no ticket, so only two for the adults.",
+            "ms": "Kanak-kanak itu berumur lima tahun dan tidak perlu tiket, jadi hanya dua keping untuk orang dewasa."
+          }
+        },
+        {
+          "id": "ja-p3-017-q2",
+          "prompt": "子どもの切符は、なぜいらないのですか。",
+          "options": [
+            "もう持っているから",
+            "京都に住んでいるから",
+            "まだ小さいから",
+            "電車が空いているから"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The clerk decides after hearing the child's age.",
+            "ms": "Petugas memutuskannya selepas mendengar umur kanak-kanak itu."
+          }
+        },
+        {
+          "id": "ja-p3-017-q3",
+          "prompt": "客は、このあとどこへ行きますか。",
+          "options": [
+            "三番線",
+            "別の窓口",
+            "十番線",
+            "京都駅の出口"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "The next train leaves from platform three.",
+            "ms": "Kereta api seterusnya bertolak dari platform tiga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-018",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "Two neighbours meet in the morning",
+        "ms": "Dua orang jiran bertemu pada waktu pagi"
+      },
+      "script": [
+        {
+          "who": "山本",
+          "text": "おはようございます。大きい荷物ですね。ご旅行ですか。"
+        },
+        {
+          "who": "佐藤",
+          "text": "ええ、北海道の娘のところへ。一週間ほど留守にします。"
+        },
+        {
+          "who": "山本",
+          "text": "じゃあ、花の水、やっておきましょうか。"
+        },
+        {
+          "who": "佐藤",
+          "text": "いいんですか。助かります。"
+        },
+        {
+          "who": "山本",
+          "text": "旅行のときは、いつもうちの猫を見てもらっていますから。"
+        },
+        {
+          "who": "佐藤",
+          "text": "お土産、買ってきますね。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-018-q1",
+          "prompt": "佐藤さんは、何をしに北海道へ行きますか。",
+          "options": [
+            "猫をもらいに行く",
+            "娘に会いに行く",
+            "花を買いに行く",
+            "仕事をしに行く"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "娘のところへ: she is going to her daughter's.",
+            "ms": "娘のところへ: ke rumah anak perempuannya."
+          }
+        },
+        {
+          "id": "ja-p3-018-q2",
+          "prompt": "山本さんは、佐藤さんの留守の間、何をしますか。",
+          "options": [
+            "猫の世話をする",
+            "お土産を買う",
+            "花に水をやる",
+            "荷物を送る"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "山本さん offers to water the flowers. The cat is 山本さん's own.",
+            "ms": "山本さん menawarkan diri untuk menyiram bunga. Kucing itu milik 山本さん sendiri."
+          }
+        },
+        {
+          "id": "ja-p3-018-q3",
+          "prompt": "二人について、何が分かりますか。",
+          "options": [
+            "仲があまりよくない。",
+            "いつも助け合っている。",
+            "一緒に旅行をする。",
+            "初めて話した。"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "One minds the cat and the other waters the plants.",
+            "ms": "Seorang menjaga kucing, seorang lagi menyiram bunga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-019",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a shoe shop",
+        "ms": "Di kedai kasut"
+      },
+      "script": [
+        {
+          "who": "店員",
+          "text": "いかがですか。"
+        },
+        {
+          "who": "客",
+          "text": "デザインは好きなんですが、つま先が少し痛くて。"
+        },
+        {
+          "who": "店員",
+          "text": "二十四センチですね。二十四・五もお持ちしましょうか。"
+        },
+        {
+          "who": "客",
+          "text": "お願いします。あ、茶色もありますか。"
+        },
+        {
+          "who": "店員",
+          "text": "茶色は、あいにく二十五からしかないんです。"
+        },
+        {
+          "who": "客",
+          "text": "じゃあ、黒の二十四・五だけ、履いてみます。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-019-q1",
+          "prompt": "今、履いている靴の問題は何ですか。",
+          "options": [
+            "小さい",
+            "高い",
+            "色が悪い",
+            "重い"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "つま先が痛い: her toes hurt, so it is too small.",
+            "ms": "つま先が痛い: hujung kakinya sakit, jadi kasut itu kecil."
+          }
+        },
+        {
+          "id": "ja-p3-019-q2",
+          "prompt": "茶色の靴について、正しいものはどれですか。",
+          "options": [
+            "黒より安い。",
+            "明日届く。",
+            "全部売れてしまった。",
+            "客に合う大きさがない。"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Brown starts at size 25, which is too big for her.",
+            "ms": "Warna coklat hanya ada dari saiz 25, terlalu besar untuknya."
+          }
+        },
+        {
+          "id": "ja-p3-019-q3",
+          "prompt": "店員は、このあと何をしますか。",
+          "options": [
+            "黒い靴を取りに行く",
+            "お金を受け取る",
+            "足の大きさを測る",
+            "茶色い靴を注文する"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "The customer will try the black pair in 24.5.",
+            "ms": "Pelanggan akan mencuba kasut hitam saiz 24.5."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-020",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A student and a teacher",
+        "ms": "Seorang pelajar dan guru"
+      },
+      "script": [
+        {
+          "who": "学生",
+          "text": "先生、レポートの締め切りなんですが、延ばしていただけないでしょうか。"
+        },
+        {
+          "who": "先生",
+          "text": "理由は？"
+        },
+        {
+          "who": "学生",
+          "text": "アンケートの返事が、まだ半分しか集まっていないんです。"
+        },
+        {
+          "who": "先生",
+          "text": "何人分？"
+        },
+        {
+          "who": "学生",
+          "text": "四十人です。"
+        },
+        {
+          "who": "先生",
+          "text": "四十人あれば、書けますよ。足りないことも、結果の一つですから。"
+        },
+        {
+          "who": "学生",
+          "text": "あ、そう書いてもいいんですか。"
+        },
+        {
+          "who": "先生",
+          "text": "むしろ、書かないほうが困ります。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-020-q1",
+          "prompt": "学生は、何を頼みましたか。",
+          "options": [
+            "レポートを直すこと",
+            "学生を集めること",
+            "締め切りを遅くすること",
+            "アンケートに答えること"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "延ばす: she asks for a later deadline.",
+            "ms": "延ばす: dia meminta tarikh akhir dilewatkan."
+          }
+        },
+        {
+          "id": "ja-p3-020-q2",
+          "prompt": "先生は、どう考えていますか。",
+          "options": [
+            "レポートは書かなくてもいい。",
+            "八十人集まるまで待つべきだ。",
+            "アンケートをやり直すべきだ。",
+            "今ある答えだけで書ける。"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "四十人あれば、書けますよ: forty answers are enough.",
+            "ms": "四十人あれば、書けますよ: empat puluh jawapan sudah memadai."
+          }
+        },
+        {
+          "id": "ja-p3-020-q3",
+          "prompt": "学生は、レポートに何を書くと考えられますか。",
+          "options": [
+            "先生の意見への反対",
+            "返事が半分だけだったこと",
+            "来年の計画",
+            "締め切りに遅れた理由"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "The teacher wants her to say that only half of them answered.",
+            "ms": "Guru mahu dia menyatakan bahawa hanya separuh yang menjawab."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-021",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "Two colleagues on the phone",
+        "ms": "Dua orang rakan sekerja di telefon"
+      },
+      "script": [
+        {
+          "who": "木村",
+          "text": "もしもし、今どこ？"
+        },
+        {
+          "who": "井上",
+          "text": "まだ新幹線。大雪で、名古屋の手前で止まってる。"
+        },
+        {
+          "who": "木村",
+          "text": "お客さんとの約束、二時だよね。"
+        },
+        {
+          "who": "井上",
+          "text": "うん。間に合いそうにないから、オンラインに変えてもらえないか、聞いてくれる？"
+        },
+        {
+          "who": "木村",
+          "text": "分かった。資料は？"
+        },
+        {
+          "who": "井上",
+          "text": "共有フォルダーに入れてある。最悪、君が説明して。"
+        },
+        {
+          "who": "木村",
+          "text": "ええっ。じゃあ、今のうちに読んでおくよ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-021-q1",
+          "prompt": "井上さんは、なぜ困っていますか。",
+          "options": [
+            "約束の時間に着けないから",
+            "お客さんが怒っているから",
+            "資料をなくしたから",
+            "電話がつながらないから"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "The train has stopped in heavy snow, and the meeting is at two.",
+            "ms": "Kereta api berhenti kerana salji lebat, sedangkan temu janji pukul dua."
+          }
+        },
+        {
+          "id": "ja-p3-021-q2",
+          "prompt": "木村さんは、まずだれに連絡すると考えられますか。",
+          "options": [
+            "部長",
+            "お客さん",
+            "駅の人",
+            "名古屋の支店"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "井上さん asks him to find out if the client can meet online.",
+            "ms": "井上さん memintanya bertanya kepada pelanggan sama ada boleh bertemu dalam talian."
+          }
+        },
+        {
+          "id": "ja-p3-021-q3",
+          "prompt": "「最悪、君が説明して」は、どういう意味ですか。",
+          "options": [
+            "君の説明は、とても悪い。",
+            "資料は、だれにも見せないでほしい。",
+            "自分が参加できなければ、代わってほしい。",
+            "お客さんに謝ってほしい。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "最悪 here means «if the worst happens»: if he can't join at all.",
+            "ms": "最悪 di sini bermaksud «jika keadaan terburuk berlaku», iaitu jika dia tidak dapat menyertai langsung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-022",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "At a hospital, a visitor and a nurse",
+        "ms": "Di hospital, seorang pelawat dan jururawat"
+      },
+      "script": [
+        {
+          "who": "見舞い客",
+          "text": "すみません、五〇二号室の中村さんは。"
+        },
+        {
+          "who": "看護師",
+          "text": "中村さんでしたら、今、検査に行かれています。"
+        },
+        {
+          "who": "見舞い客",
+          "text": "長くかかりますか。"
+        },
+        {
+          "who": "看護師",
+          "text": "三十分ほどで戻られると思います。あちらでお待ちになりますか。"
+        },
+        {
+          "who": "見舞い客",
+          "text": "実は、一時間後に仕事に戻らないといけなくて。この果物、渡していただけますか。"
+        },
+        {
+          "who": "看護師",
+          "text": "申し訳ありません、手術の前なので、食べ物はちょっと...。"
+        },
+        {
+          "who": "見舞い客",
+          "text": "そうですか。じゃあ、手紙だけ書きます。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-022-q1",
+          "prompt": "中村さんは、今、何をしていますか。",
+          "options": [
+            "手術を受けている。",
+            "食事をしている。",
+            "家に帰っている。",
+            "検査を受けている。"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "検査に行かれています: having a test. The operation is still to come.",
+            "ms": "検査に行かれています: sedang menjalani pemeriksaan. Pembedahan belum dilakukan."
+          }
+        },
+        {
+          "id": "ja-p3-022-q2",
+          "prompt": "看護師は、果物について何と言いたいのですか。",
+          "options": [
+            "今は渡せない。",
+            "もう少し買ってほしい。",
+            "自分が食べたい。",
+            "冷蔵庫に入れてほしい。"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "食べ物はちょっと... is a soft way to say no.",
+            "ms": "食べ物はちょっと... ialah cara lembut untuk menolak."
+          }
+        },
+        {
+          "id": "ja-p3-022-q3",
+          "prompt": "見舞い客は、このあと何をしますか。",
+          "options": [
+            "検査室へ行く",
+            "果物を切る",
+            "手紙を書く",
+            "仕事を休む"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "手紙だけ書きます: just a letter.",
+            "ms": "手紙だけ書きます: dia akan menulis surat sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-023",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A couple talk about a sofa",
+        "ms": "Sepasang suami isteri bercakap tentang sofa"
+      },
+      "script": [
+        {
+          "who": "妻",
+          "text": "このソファ、もう十年だね。"
+        },
+        {
+          "who": "夫",
+          "text": "真ん中がへこんでるもんな。買い替える？"
+        },
+        {
+          "who": "妻",
+          "text": "でも、あの子が初めて立ったの、このソファにつかまってだったよ。"
+        },
+        {
+          "who": "夫",
+          "text": "そうだったな。じゃあ、中だけ直せないかな。"
+        },
+        {
+          "who": "妻",
+          "text": "直すほうが高いって、この前テレビで言ってたよ。"
+        },
+        {
+          "who": "夫",
+          "text": "新しいのを買って、後悔するよりはいいさ。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-023-q1",
+          "prompt": "ソファの問題は何ですか。",
+          "options": [
+            "部屋に入らない。",
+            "色が古くなった。",
+            "足が一本折れている。",
+            "真ん中が低くなっている。"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "真ん中がへこんでる: it sags in the middle.",
+            "ms": "真ん中がへこんでる: bahagian tengahnya sudah mendap."
+          }
+        },
+        {
+          "id": "ja-p3-023-q2",
+          "prompt": "妻は、なぜ買い替えたくないのですか。",
+          "options": [
+            "テレビで見た物だから",
+            "思い出があるから",
+            "お金がないから",
+            "子どもが反対したから"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Their child first stood up holding on to it.",
+            "ms": "Anak mereka mula-mula berdiri sambil berpaut pada sofa itu."
+          }
+        },
+        {
+          "id": "ja-p3-023-q3",
+          "prompt": "二人は、どうすると考えられますか。",
+          "options": [
+            "修理を頼む",
+            "ソファを子どもにあげる",
+            "新しいソファを買う",
+            "このまま使い続ける"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "He would rather pay more to repair it than regret buying a new one.",
+            "ms": "Dia sanggup membayar lebih untuk membaikinya daripada menyesal membeli yang baharu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-024",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "Two colleagues after a meeting",
+        "ms": "Dua orang rakan sekerja selepas mesyuarat"
+      },
+      "script": [
+        {
+          "who": "大西",
+          "text": "さっきの部長の「検討します」、どう思った？"
+        },
+        {
+          "who": "ファラ",
+          "text": "考えてくださるんですよね。よかったです。"
+        },
+        {
+          "who": "大西",
+          "text": "うーん。資料、最後まで開かなかったよね。"
+        },
+        {
+          "who": "ファラ",
+          "text": "あ...。じゃあ、無理ということですか。"
+        },
+        {
+          "who": "大西",
+          "text": "今のままではね。でも、「数字があれば」とも言ってたよ。"
+        },
+        {
+          "who": "ファラ",
+          "text": "それも、断る言い方ですか。"
+        },
+        {
+          "who": "大西",
+          "text": "いや、あれは本気。部長は、要らないことは言わない人だから。"
+        },
+        {
+          "who": "ファラ",
+          "text": "分かりました。来週までに、数字を集めます。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-024-q1",
+          "prompt": "大西さんは、「検討します」をどう受け取りましたか。",
+          "options": [
+            "すぐに始めてよい。",
+            "資料をもう一度送ってほしい。",
+            "今の案には賛成していない。",
+            "もう決まった。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The manager never opened the papers, so 検討します was a polite no for now.",
+            "ms": "Pengurus tidak pun membuka kertas itu, jadi 検討します ialah penolakan yang sopan buat masa ini."
+          }
+        },
+        {
+          "id": "ja-p3-024-q2",
+          "prompt": "部長の「数字があれば」は、どういう意味だと大西さんは考えていますか。",
+          "options": [
+            "数字に弱い。",
+            "数字は見たくない。",
+            "数字が間違っている。",
+            "数字を見せれば、考え直す。"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "大西さん says he meant it (あれは本気).",
+            "ms": "大西さん berkata pengurus memang bersungguh-sungguh (あれは本気)."
+          }
+        },
+        {
+          "id": "ja-p3-024-q3",
+          "prompt": "ファラさんは、来週までに何をしますか。",
+          "options": [
+            "別の案を考える",
+            "データを準備する",
+            "新しい部長を探す",
+            "会議を取り消す"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "数字を集めます: she will gather figures.",
+            "ms": "数字を集めます: dia akan mengumpulkan angka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-025",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "A radio host and a carpenter",
+        "ms": "Pengacara radio dan seorang tukang kayu"
+      },
+      "script": [
+        {
+          "who": "司会",
+          "text": "棚橋さんは、釘を使わない家具を作っていらっしゃいますね。"
+        },
+        {
+          "who": "棚橋",
+          "text": "ええ。木は、切られたあとも動くんです。夏は太り、冬はやせる。"
+        },
+        {
+          "who": "司会",
+          "text": "釘で止めては、いけないんですか。"
+        },
+        {
+          "who": "棚橋",
+          "text": "止めると、逃げ場がなくなって割れる。だから、少し遊びを残します。"
+        },
+        {
+          "who": "司会",
+          "text": "遊び、ですか。"
+        },
+        {
+          "who": "棚橋",
+          "text": "隙間のことです。若いころは、隙間があるのは下手だと思っていました。"
+        },
+        {
+          "who": "司会",
+          "text": "人間関係みたいですね。"
+        },
+        {
+          "who": "棚橋",
+          "text": "うちの妻も、そう言います。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-025-q1",
+          "prompt": "棚橋さんは、何について話していますか。",
+          "options": [
+            "夏と冬の家具の選び方",
+            "若い大工の育て方",
+            "釘の正しい使い方",
+            "木が動けるようにする作り方"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "He leaves a small gap so that the wood can swell and shrink.",
+            "ms": "Dia meninggalkan sedikit ruang supaya kayu boleh mengembang dan mengecut."
+          }
+        },
+        {
+          "id": "ja-p3-025-q2",
+          "prompt": "「遊び」は、ここではどういう意味ですか。",
+          "options": [
+            "小さな隙間",
+            "休みの時間",
+            "冗談",
+            "子どものおもちゃ"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "隙間のことです: a small gap.",
+            "ms": "隙間のことです: ruang kecil."
+          }
+        },
+        {
+          "id": "ja-p3-025-q3",
+          "prompt": "司会者の「人間関係みたいですね」は、どういう意味ですか。",
+          "options": [
+            "人は、釘のように強いほうがいい。",
+            "家族で家具を作るといい。",
+            "人の間にも、少し余裕が必要だ。",
+            "人も、冬になるとやせる。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "People, like wood, need a little room between them.",
+            "ms": "Manusia, seperti kayu, memerlukan sedikit ruang antara satu sama lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p3-026",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "Three people at a town office",
+        "ms": "Tiga orang di pejabat bandar"
+      },
+      "script": [
+        {
+          "who": "課長",
+          "text": "図書館の利用者が、三年で三割減りました。原因は？"
+        },
+        {
+          "who": "林",
+          "text": "本を読む人が減った、とよく言われますが...。"
+        },
+        {
+          "who": "ナディア",
+          "text": "貸し出しの数は、あまり減っていないんです。減ったのは、座って過ごす人です。"
+        },
+        {
+          "who": "課長",
+          "text": "どうして分かるんですか。"
+        },
+        {
+          "who": "ナディア",
+          "text": "コンセントのある席を、三年前になくしましたよね。電気代を減らすために。"
+        },
+        {
+          "who": "林",
+          "text": "ああ、ちょうどそのころだ。"
+        },
+        {
+          "who": "課長",
+          "text": "じゃあ、まず十席だけ戻して、様子を見ましょう。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p3-026-q1",
+          "prompt": "何が問題になっていますか。",
+          "options": [
+            "電気が止まったこと",
+            "図書館に来る人が減ったこと",
+            "席が足りないこと",
+            "本の値段が上がったこと"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "Visitors are down by thirty percent in three years.",
+            "ms": "Pengunjung berkurang tiga puluh peratus dalam tiga tahun."
+          }
+        },
+        {
+          "id": "ja-p3-026-q2",
+          "prompt": "ナディアさんは、原因は何だと考えていますか。",
+          "options": [
+            "本を読む人が減ったこと",
+            "貸し出しの決まりが変わったこと",
+            "近くに新しい図書館ができたこと",
+            "電気を使える席がなくなったこと"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "People stopped staying when the seats with power sockets went.",
+            "ms": "Orang tidak lagi duduk lama apabila tempat duduk yang ada soket elektrik ditiadakan."
+          }
+        },
+        {
+          "id": "ja-p3-026-q3",
+          "prompt": "課長は、どうすることにしましたか。",
+          "options": [
+            "席を少しだけ元に戻す",
+            "図書館を閉める",
+            "本をもっと買う",
+            "電気代を利用者からもらう"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "まず十席だけ戻して: ten seats first, then see.",
+            "ms": "まず十席だけ戻して: sepuluh tempat duduk dahulu, kemudian lihat hasilnya."
+          }
+        }
+      ]
     }
   ]
 }
