@@ -16700,6 +16700,275 @@ content/focus/targets/ms/. Drafts for native review.
 
 content/focus/targets/ja/. Drafts for native review.
 
+## focus (ja): ja-amounts
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-amounts.title` | How many, how much, how long | どのくらい？ 数・割合・時間 | How many, share, time | Berapa banyak, berapa bahagian, berapa lama |
+| `ja-amounts.summary` | 一万 is sepuluh ribu, 三割 is 30 per cent, 三分の一 is a third. Also ほとんど, それぞれ, 以上, おき and 〜に増える or 〜増える. | 一万は sepuluh ribu、三割は30パーセント、三分の一は sepertiga。「ほとんど」「それぞれ」「以上」「〜に増える・〜増える」も練習します。 | ichiman = 10,000; san-wari = 30%; sanbun no ichi = 1/3. Also hotondo, sorezore, ijou, "increase to/by". | 一万 ialah sepuluh ribu, 三割 ialah 30 peratus, 三分の一 ialah sepertiga. Juga ほとんど, それぞれ, 以上 dan 〜に増える atau 〜増える. |
+| `ja-amounts.topics.many` | Many, most, some, each | 多い・ほとんど・一部・それぞれ | Many, most, some, each | Banyak, kebanyakan, sebahagian, setiap |
+| `ja-amounts.topics.big` | Big numbers: 万 and 億 | 大きな数：万と億 | Big numbers | Nombor besar: 万 dan 億 |
+| `ja-amounts.topics.shares` | Half, a third, 30%, by and to | 半分・三分の一・割・「〜だけ」「〜まで」 | Half, third, 30%, by/to | Separuh, sepertiga, 30%, sebanyak dan kepada |
+| `ja-amounts.topics.limits` | At least, up to, over, under | 少なくとも・〜まで・以上・未満 | At least, up to, over, under | Sekurang-kurangnya, sehingga, atas, bawah |
+| `ja-amounts.topics.lengths` | How long, how far, how old | 時間・距離・年齢 | How long, far, old | Berapa lama, jauh dan umur |
+| `ja-amounts-01.options[1].meaning` | 多くの = many (before a noun) |  |  | 多くの = banyak (sebelum kata nama) |
+| `ja-amounts-01.options[1].why` | 多くの fits the amount in the sentence. |  |  | 多くの sesuai dengan jumlah dalam ayat. |
+| `ja-amounts-01.options[2].meaning` | 多い = many, at the end of a sentence |  |  | 多い = banyak, di hujung ayat |
+| `ja-amounts-01.options[2].why` | 多い can't go straight before a noun like this. Use 多くの. |  |  | 多い tidak boleh terus mendahului kata nama begini. Guna 多くの. |
+| `ja-amounts-01.options[3].meaning` | 多く = many; much (before a verb) |  |  | 多く = banyak (sebelum kata kerja) |
+| `ja-amounts-01.options[3].why` | 多い can't go straight before a noun like this. Use 多くの. |  |  | 多い tidak boleh terus mendahului kata nama begini. Guna 多くの. |
+| `ja-amounts-01.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+| `ja-amounts-02.options[1].meaning` | ほとんどの = most |  |  | ほとんどの = kebanyakan |
+| `ja-amounts-02.options[1].why` | ほとんどの fits the amount in the sentence. |  |  | ほとんどの sesuai dengan jumlah dalam ayat. |
+| `ja-amounts-02.options[2].meaning` | 少しの = a little |  |  | 少しの = sedikit |
+| `ja-amounts-02.options[2].why` | 少しの doesn't fit the figures or facts here. |  |  | 少しの tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-02.options[3].meaning` | すべての = every, all |  |  | すべての = semua |
+| `ja-amounts-02.options[3].why` | すべての doesn't fit the figures or facts here. |  |  | すべての tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-02.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+| `ja-amounts-03.options[1].meaning` | 一部の = some, a part of |  |  | 一部の = sebahagian |
+| `ja-amounts-03.options[1].why` | 一部の fits the amount in the sentence. |  |  | 一部の sesuai dengan jumlah dalam ayat. |
+| `ja-amounts-03.options[2].meaning` | すべての = every, all |  |  | すべての = semua |
+| `ja-amounts-03.options[2].why` | すべての doesn't fit the figures or facts here. |  |  | すべての tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-03.options[3].meaning` | 二番目 = the second |  |  | 二番目 = yang kedua |
+| `ja-amounts-03.options[3].why` | 二番目 has a different meaning here. |  |  | 二番目 maknanya lain di sini. |
+| `ja-amounts-03.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+| `ja-amounts-04.options[1].meaning` | 両方 = both |  |  | 両方 = kedua-dua |
+| `ja-amounts-04.options[1].why` | 両方 fits the amount in the sentence. |  |  | 両方 sesuai dengan jumlah dalam ayat. |
+| `ja-amounts-04.options[2].meaning` | 二番目 = the second |  |  | 二番目 = yang kedua |
+| `ja-amounts-04.options[2].why` | 二番目 doesn't fit the figures or facts here. |  |  | 二番目 tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-04.options[3].meaning` | いくつ = how many; how old |  |  | いくつ = berapa |
+| `ja-amounts-04.options[3].why` | いくつ has a different meaning here. |  |  | いくつ maknanya lain di sini. |
+| `ja-amounts-04.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+| `ja-amounts-05.options[1].meaning` | それぞれ = each |  |  | それぞれ = masing-masing |
+| `ja-amounts-05.options[1].why` | それぞれ fits the amount in the sentence. |  |  | それぞれ sesuai dengan jumlah dalam ayat. |
+| `ja-amounts-05.options[2].meaning` | いつも = always |  |  | いつも = selalu |
+| `ja-amounts-05.options[2].why` | いつも has a different meaning here. |  |  | いつも maknanya lain di sini. |
+| `ja-amounts-05.options[3].meaning` | いくら = how much (price) |  |  | いくら = berapa (harga) |
+| `ja-amounts-05.options[3].why` | いくら has a different meaning here. |  |  | いくら maknanya lain di sini. |
+| `ja-amounts-05.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+| `ja-amounts-06.options[1].meaning` | たくさん = a lot |  |  | たくさん = banyak |
+| `ja-amounts-06.options[1].why` | たくさん fits the amount in the sentence. |  |  | たくさん sesuai dengan jumlah dalam ayat. |
+| `ja-amounts-06.options[2].meaning` | いくつ = how many; how old |  |  | いくつ = berapa |
+| `ja-amounts-06.options[2].why` | いくつ has a different meaning here. |  |  | いくつ maknanya lain di sini. |
+| `ja-amounts-06.options[3].meaning` | 半分 = half |  |  | 半分 = separuh |
+| `ja-amounts-06.options[3].why` | 半分 has a different meaning here. |  |  | 半分 maknanya lain di sini. |
+| `ja-amounts-06.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+| `ja-amounts-07.options[1].meaning` | 何冊か = a few (books) |  |  | 何冊か = beberapa buah (buku) |
+| `ja-amounts-07.options[1].why` | 何冊か fits the amount in the sentence. |  |  | 何冊か sesuai dengan jumlah dalam ayat. |
+| `ja-amounts-07.options[2].meaning` | いくら = how much (price) |  |  | いくら = berapa (harga) |
+| `ja-amounts-07.options[2].why` | いくら has a different meaning here. |  |  | いくら maknanya lain di sini. |
+| `ja-amounts-07.options[3].meaning` | どれも = every one of them |  |  | どれも = semuanya |
+| `ja-amounts-07.options[3].why` | どれも has a different meaning here. |  |  | どれも maknanya lain di sini. |
+| `ja-amounts-07.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+| `ja-amounts-08.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+| `ja-amounts-09.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+| `ja-amounts-10.options[1].meaning` | 一万 = 10,000 |  |  | 一万 = sepuluh ribu |
+| `ja-amounts-10.options[1].why` | 一万 is the right size. |  |  | 一万 ialah saiz yang betul. |
+| `ja-amounts-10.options[2].meaning` | 十千 = a wrong form of 10,000 |  |  | 十千 = bentuk salah bagi sepuluh ribu |
+| `ja-amounts-10.options[2].why` | This counts in thousands, as Malay does. Japanese uses 万. |  |  | Ini mengira dalam ribu seperti bahasa Melayu. Bahasa Jepun guna 万. |
+| `ja-amounts-10.options[3].meaning` | 千 = 1,000 |  |  | 千 = seribu |
+| `ja-amounts-10.options[3].why` | 千 is the wrong size. Count the zeros in groups of four. |  |  | 千 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-10.rule` | Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |  |  | Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |
+| `ja-amounts-11.options[1].meaning` | 十万 = 100,000 |  |  | 十万 = seratus ribu |
+| `ja-amounts-11.options[1].why` | 十万 is the right size. |  |  | 十万 ialah saiz yang betul. |
+| `ja-amounts-11.options[2].meaning` | 百千 = a wrong form of 100,000 |  |  | 百千 = bentuk salah bagi seratus ribu |
+| `ja-amounts-11.options[2].why` | This counts in thousands, as Malay does. Japanese uses 万. |  |  | Ini mengira dalam ribu seperti bahasa Melayu. Bahasa Jepun guna 万. |
+| `ja-amounts-11.options[3].meaning` | 百万 = 1,000,000 |  |  | 百万 = sejuta |
+| `ja-amounts-11.options[3].why` | 百万 is the wrong size. Count the zeros in groups of four. |  |  | 百万 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-11.rule` | Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |  |  | Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |
+| `ja-amounts-12.options[1].meaning` | 五十万 = 500,000 |  |  | 五十万 = lima ratus ribu |
+| `ja-amounts-12.options[1].why` | 五十万 is the right size. |  |  | 五十万 ialah saiz yang betul. |
+| `ja-amounts-12.options[2].meaning` | 五百千 = a wrong form of 500,000 |  |  | 五百千 = bentuk salah bagi lima ratus ribu |
+| `ja-amounts-12.options[2].why` | This counts in thousands, as Malay does. Japanese uses 万. |  |  | Ini mengira dalam ribu seperti bahasa Melayu. Bahasa Jepun guna 万. |
+| `ja-amounts-12.options[3].meaning` | 五百万 = 5,000,000 |  |  | 五百万 = lima juta |
+| `ja-amounts-12.options[3].why` | 五百万 is the wrong size. Count the zeros in groups of four. |  |  | 五百万 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-12.rule` | Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |  |  | Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |
+| `ja-amounts-13.options[1].meaning` | 二千万 = 20,000,000 |  |  | 二千万 = dua puluh juta |
+| `ja-amounts-13.options[1].why` | 二千万 is the right size. |  |  | 二千万 ialah saiz yang betul. |
+| `ja-amounts-13.options[2].meaning` | 二百万 = 2,000,000 |  |  | 二百万 = dua juta |
+| `ja-amounts-13.options[2].why` | 二百万 is the wrong size. Count the zeros in groups of four. |  |  | 二百万 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-13.options[3].meaning` | 二億 = 200,000,000 |  |  | 二億 = dua ratus juta |
+| `ja-amounts-13.options[3].why` | 二億 is the wrong size. Count the zeros in groups of four. |  |  | 二億 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-13.rule` | Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |  |  | Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |
+| `ja-amounts-14.options[1].meaning` | 一億 = 100,000,000 |  |  | 一億 = seratus juta |
+| `ja-amounts-14.options[1].why` | 一億 is the right size. |  |  | 一億 ialah saiz yang betul. |
+| `ja-amounts-14.options[2].meaning` | 千万 = 10,000,000 |  |  | 千万 = sepuluh juta |
+| `ja-amounts-14.options[2].why` | 千万 is the wrong size. Count the zeros in groups of four. |  |  | 千万 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-14.options[3].meaning` | 十億 = 1,000,000,000 |  |  | 十億 = satu bilion |
+| `ja-amounts-14.options[3].why` | 十億 is the wrong size. Count the zeros in groups of four. |  |  | 十億 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-14.rule` | Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |  |  | Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |
+| `ja-amounts-15.options[1].meaning` | 五万 = 50,000 |  |  | 五万 = lima puluh ribu |
+| `ja-amounts-15.options[1].why` | 五万 is the right size. |  |  | 五万 ialah saiz yang betul. |
+| `ja-amounts-15.options[2].meaning` | 五千 = 5,000 |  |  | 五千 = lima ribu |
+| `ja-amounts-15.options[2].why` | 五千 is the wrong size. Count the zeros in groups of four. |  |  | 五千 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-15.options[3].meaning` | 五十万 = 500,000 |  |  | 五十万 = lima ratus ribu |
+| `ja-amounts-15.options[3].why` | 五十万 is the wrong size. Count the zeros in groups of four. |  |  | 五十万 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-15.rule` | Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |  |  | Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |
+| `ja-amounts-16.options[1].meaning` | 百万 = 1,000,000 |  |  | 百万 = sejuta |
+| `ja-amounts-16.options[1].why` | 百万 is the right size. |  |  | 百万 ialah saiz yang betul. |
+| `ja-amounts-16.options[2].meaning` | 十万 = 100,000 |  |  | 十万 = seratus ribu |
+| `ja-amounts-16.options[2].why` | 十万 is the wrong size. Count the zeros in groups of four. |  |  | 十万 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-16.options[3].meaning` | 千万 = 10,000,000 |  |  | 千万 = sepuluh juta |
+| `ja-amounts-16.options[3].why` | 千万 is the wrong size. Count the zeros in groups of four. |  |  | 千万 saiz yang salah. Kira sifar dalam kumpulan empat. |
+| `ja-amounts-16.rule` | Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |  |  | Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |
+| `ja-amounts-17.rule` | Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |  |  | Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |
+| `ja-amounts-18.rule` | Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |  |  | Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta. |
+| `ja-amounts-19.options[1].meaning` | 三つ = three |  |  | 三つ = tiga |
+| `ja-amounts-19.options[1].why` | 三つ fits the figures. |  |  | 三つ sesuai dengan angkanya. |
+| `ja-amounts-19.options[2].meaning` | 二つ = two |  |  | 二つ = dua |
+| `ja-amounts-19.options[2].why` | 二つ doesn't fit the figures or facts here. |  |  | 二つ tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-19.options[3].meaning` | 六つ = six |  |  | 六つ = enam |
+| `ja-amounts-19.options[3].why` | 六つ doesn't fit the figures or facts here. |  |  | 六つ tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-19.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-20.options[1].meaning` | 三分の二 = two thirds |  |  | 三分の二 = dua pertiga |
+| `ja-amounts-20.options[1].why` | 三分の二 fits the figures. |  |  | 三分の二 sesuai dengan angkanya. |
+| `ja-amounts-20.options[2].meaning` | 二分の三 = three halves |  |  | 二分の三 = tiga perdua |
+| `ja-amounts-20.options[2].why` | The top and bottom numbers have changed places. |  |  | Nombor atas dan bawah tertukar. |
+| `ja-amounts-20.options[3].meaning` | 二三分 = two or three minutes |  |  | 二三分 = dua tiga minit |
+| `ja-amounts-20.options[3].why` | 二三分 has a different meaning here. |  |  | 二三分 maknanya lain di sini. |
+| `ja-amounts-20.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-21.options[1].meaning` | 三割 = 30 per cent |  |  | 三割 = 30 peratus |
+| `ja-amounts-21.options[1].why` | 三割 fits the figures. |  |  | 三割 sesuai dengan angkanya. |
+| `ja-amounts-21.options[2].meaning` | 三倍 = three times as much |  |  | 三倍 = tiga kali ganda |
+| `ja-amounts-21.options[2].why` | 三倍 has a different meaning here. |  |  | 三倍 maknanya lain di sini. |
+| `ja-amounts-21.options[3].meaning` | 三分 = three minutes |  |  | 三分 = tiga minit |
+| `ja-amounts-21.options[3].why` | 三分 has a different meaning here. |  |  | 三分 maknanya lain di sini. |
+| `ja-amounts-21.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-22.options[1].meaning` | 二割 = 20 per cent |  |  | 二割 = 20 peratus |
+| `ja-amounts-22.options[1].why` | 二割 fits the figures. |  |  | 二割 sesuai dengan angkanya. |
+| `ja-amounts-22.options[2].meaning` | 二倍 = twice as much |  |  | 二倍 = dua kali ganda |
+| `ja-amounts-22.options[2].why` | 二倍 doesn't fit the figures or facts here. |  |  | 二倍 tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-22.options[3].meaning` | 二割に = to 20 per cent |  |  | 二割に = kepada 20 peratus |
+| `ja-amounts-22.options[3].why` | 二割に gives the new level. Here it is how much it changed. |  |  | 二割に memberi paras baharu. Di sini jumlah perubahannya. |
+| `ja-amounts-22.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-23.options[1].meaning` | 六十リンギットに = to 60 ringgit |  |  | 六十リンギットに = kepada 60 ringgit |
+| `ja-amounts-23.options[1].why` | 六十リンギットに fits the figures. |  |  | 六十リンギットに sesuai dengan angkanya. |
+| `ja-amounts-23.options[2].meaning` | 六十リンギット = by 60 ringgit |  |  | 六十リンギット = sebanyak 60 ringgit |
+| `ja-amounts-23.options[2].why` | 六十リンギット gives how much it changed. Here it is the new level. |  |  | 六十リンギット memberi jumlah perubahan. Di sini paras baharunya. |
+| `ja-amounts-23.options[3].meaning` | 六十リンギットで = for 60 ringgit |  |  | 六十リンギットで = dengan harga 60 ringgit |
+| `ja-amounts-23.options[3].why` | 六十リンギットで has a different meaning here. |  |  | 六十リンギットで maknanya lain di sini. |
+| `ja-amounts-23.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-24.options[1].meaning` | 半分 = half |  |  | 半分 = separuh |
+| `ja-amounts-24.options[1].why` | 半分 fits the figures. |  |  | 半分 sesuai dengan angkanya. |
+| `ja-amounts-24.options[2].meaning` | 半分ずつの = a wrong form here |  |  | 半分ずつの = bentuk salah di sini |
+| `ja-amounts-24.options[2].why` | This form is wrong. |  |  | Bentuk ini salah. |
+| `ja-amounts-24.options[3].meaning` | 半分だけの = a wrong form here |  |  | 半分だけの = bentuk salah di sini |
+| `ja-amounts-24.options[3].why` | This form is wrong. |  |  | Bentuk ini salah. |
+| `ja-amounts-24.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-25.options[1].meaning` | 四分の三 = three quarters |  |  | 四分の三 = tiga suku |
+| `ja-amounts-25.options[1].why` | 四分の三 fits the figures. |  |  | 四分の三 sesuai dengan angkanya. |
+| `ja-amounts-25.options[2].meaning` | 三四分 = three or four minutes |  |  | 三四分 = tiga empat minit |
+| `ja-amounts-25.options[2].why` | 三四分 has a different meaning here. |  |  | 三四分 maknanya lain di sini. |
+| `ja-amounts-25.options[3].meaning` | 四倍の三 = a wrong form |  |  | 四倍の三 = bentuk salah |
+| `ja-amounts-25.options[3].why` | This form is wrong. |  |  | Bentuk ini salah. |
+| `ja-amounts-25.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-26.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-27.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-28.rule` | The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120. |  |  | Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120. |
+| `ja-amounts-29.options[1].meaning` | 少なくとも = at least |  |  | 少なくとも = sekurang-kurangnya |
+| `ja-amounts-29.options[1].why` | 少なくとも sets the right limit. |  |  | 少なくとも menunjukkan had yang betul. |
+| `ja-amounts-29.options[2].meaning` | 多くても = at most |  |  | 多くても = paling banyak |
+| `ja-amounts-29.options[2].why` | 多くても doesn't fit the figures or facts here. |  |  | 多くても tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-29.options[3].meaning` | せっかく = with special effort |  |  | せっかく = dengan susah payah |
+| `ja-amounts-29.options[3].why` | せっかく has a different meaning here. |  |  | せっかく maknanya lain di sini. |
+| `ja-amounts-29.rule` | 以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within. |  |  | 以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa. |
+| `ja-amounts-30.options[1].meaning` | 以上 = or more |  |  | 以上 = dan ke atas |
+| `ja-amounts-30.options[1].why` | 以上 sets the right limit. |  |  | 以上 menunjukkan had yang betul. |
+| `ja-amounts-30.options[2].meaning` | 以下 = or less |  |  | 以下 = dan ke bawah |
+| `ja-amounts-30.options[2].why` | 以下 doesn't fit the figures or facts here. |  |  | 以下 tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-30.options[3].meaning` | 未満 = under, not including the number |  |  | 未満 = di bawah, tidak termasuk nombor itu |
+| `ja-amounts-30.options[3].why` | 未満 doesn't fit the figures or facts here. |  |  | 未満 tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-30.rule` | 以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within. |  |  | 以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa. |
+| `ja-amounts-31.options[1].meaning` | 以内に = within |  |  | 以内に = dalam masa |
+| `ja-amounts-31.options[1].why` | 以内に sets the right limit. |  |  | 以内に menunjukkan had yang betul. |
+| `ja-amounts-31.options[2].meaning` | 以来 = ever since |  |  | 以来 = sejak |
+| `ja-amounts-31.options[2].why` | 以来 has a different meaning here. |  |  | 以来 maknanya lain di sini. |
+| `ja-amounts-31.options[3].meaning` | 以外に = other than |  |  | 以外に = selain |
+| `ja-amounts-31.options[3].why` | 以外に has a different meaning here. |  |  | 以外に maknanya lain di sini. |
+| `ja-amounts-31.rule` | 以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within. |  |  | 以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa. |
+| `ja-amounts-32.options[1].meaning` | 未満 = under, not including the number |  |  | 未満 = di bawah, tidak termasuk nombor itu |
+| `ja-amounts-32.options[1].why` | 未満 sets the right limit. |  |  | 未満 menunjukkan had yang betul. |
+| `ja-amounts-32.options[2].meaning` | 以下 = or less |  |  | 以下 = dan ke bawah |
+| `ja-amounts-32.options[2].why` | 以下 doesn't fit: check whether the number itself is included. |  |  | 以下 tidak sesuai: semak sama ada nombor itu termasuk. |
+| `ja-amounts-32.options[3].meaning` | 以上 = or more |  |  | 以上 = dan ke atas |
+| `ja-amounts-32.options[3].why` | 以上 doesn't fit the figures or facts here. |  |  | 以上 tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-32.rule` | 以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within. |  |  | 以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa. |
+| `ja-amounts-33.options[1].meaning` | まで = up to |  |  | まで = sehingga |
+| `ja-amounts-33.options[1].why` | まで sets the right limit. |  |  | まで menunjukkan had yang betul. |
+| `ja-amounts-33.options[2].meaning` | から = from |  |  | から = dari |
+| `ja-amounts-33.options[2].why` | から has a different meaning here. |  |  | から maknanya lain di sini. |
+| `ja-amounts-33.options[3].meaning` | しか = only, with a negative verb |  |  | しか = hanya, dengan kata kerja negatif |
+| `ja-amounts-33.options[3].why` | しか has a different meaning here. |  |  | しか maknanya lain di sini. |
+| `ja-amounts-33.rule` | 以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within. |  |  | 以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa. |
+| `ja-amounts-34.options[1].meaning` | 以下 = or less |  |  | 以下 = dan ke bawah |
+| `ja-amounts-34.options[1].why` | 以下 sets the right limit. |  |  | 以下 menunjukkan had yang betul. |
+| `ja-amounts-34.options[2].meaning` | 以来 = ever since |  |  | 以来 = sejak |
+| `ja-amounts-34.options[2].why` | 以来 has a different meaning here. |  |  | 以来 maknanya lain di sini. |
+| `ja-amounts-34.options[3].meaning` | 以外 = other than |  |  | 以外 = selain |
+| `ja-amounts-34.options[3].why` | 以外 has a different meaning here. |  |  | 以外 maknanya lain di sini. |
+| `ja-amounts-34.rule` | 以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within. |  |  | 以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa. |
+| `ja-amounts-35.rule` | 以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within. |  |  | 以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa. |
+| `ja-amounts-36.rule` | 以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within. |  |  | 以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa. |
+| `ja-amounts-37.rule` | 以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within. |  |  | 以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa. |
+| `ja-amounts-38.options[1].meaning` | かかります = takes (time, money) |  |  | かかります = mengambil (masa, wang) |
+| `ja-amounts-38.options[1].why` | かかります fits the time, the distance or the age. |  |  | かかります sesuai dengan masa, jarak atau umur. |
+| `ja-amounts-38.options[2].meaning` | 取ります = takes (with the hand) |  |  | 取ります = mengambil (dengan tangan) |
+| `ja-amounts-38.options[2].why` | 取ります has a different meaning here. |  |  | 取ります maknanya lain di sini. |
+| `ja-amounts-38.options[3].meaning` | 行きます = goes |  |  | 行きます = pergi |
+| `ja-amounts-38.options[3].why` | 行きます has a different meaning here. |  |  | 行きます maknanya lain di sini. |
+| `ja-amounts-38.rule` | かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties. |  |  | かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an. |
+| `ja-amounts-39.options[1].meaning` | どのくらい = how long, how far, how much |  |  | どのくらい = berapa lama, jauh, banyak |
+| `ja-amounts-39.options[1].why` | どのくらい fits the time, the distance or the age. |  |  | どのくらい sesuai dengan masa, jarak atau umur. |
+| `ja-amounts-39.options[2].meaning` | 何時 = what time |  |  | 何時 = pukul berapa |
+| `ja-amounts-39.options[2].why` | 何時 has a different meaning here. |  |  | 何時 maknanya lain di sini. |
+| `ja-amounts-39.options[3].meaning` | だれが = who |  |  | だれが = siapa |
+| `ja-amounts-39.options[3].why` | だれが has a different meaning here. |  |  | だれが maknanya lain di sini. |
+| `ja-amounts-39.rule` | かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties. |  |  | かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an. |
+| `ja-amounts-40.options[1].meaning` | 一日おきに = every other day |  |  | 一日おきに = selang sehari |
+| `ja-amounts-40.options[1].why` | 一日おきに fits the time, the distance or the age. |  |  | 一日おきに sesuai dengan masa, jarak atau umur. |
+| `ja-amounts-40.options[2].meaning` | 毎日 = every day |  |  | 毎日 = setiap hari |
+| `ja-amounts-40.options[2].why` | 毎日 doesn't fit the figures or facts here. |  |  | 毎日 tidak sesuai dengan angka atau fakta di sini. |
+| `ja-amounts-40.options[3].meaning` | 一日中 = all day long |  |  | 一日中 = sepanjang hari |
+| `ja-amounts-40.options[3].why` | 一日中 has a different meaning here. |  |  | 一日中 maknanya lain di sini. |
+| `ja-amounts-40.rule` | かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties. |  |  | かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an. |
+| `ja-amounts-41.options[1].meaning` | 三十代 = in their thirties |  |  | 三十代 = umur 30-an |
+| `ja-amounts-41.options[1].why` | 三十代 fits the time, the distance or the age. |  |  | 三十代 sesuai dengan masa, jarak atau umur. |
+| `ja-amounts-41.options[2].meaning` | 三十年 = thirty years |  |  | 三十年 = tiga puluh tahun |
+| `ja-amounts-41.options[2].why` | 三十年 has a different meaning here. |  |  | 三十年 maknanya lain di sini. |
+| `ja-amounts-41.options[3].meaning` | 三十番 = number thirty |  |  | 三十番 = nombor tiga puluh |
+| `ja-amounts-41.options[3].why` | 三十番 has a different meaning here. |  |  | 三十番 maknanya lain di sini. |
+| `ja-amounts-41.rule` | かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties. |  |  | かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an. |
+| `ja-amounts-42.options[1].meaning` | 歳 = years old |  |  | 歳 = tahun (umur) |
+| `ja-amounts-42.options[1].why` | 歳 fits the time, the distance or the age. |  |  | 歳 sesuai dengan masa, jarak atau umur. |
+| `ja-amounts-42.options[2].meaning` | 回 = times |  |  | 回 = kali |
+| `ja-amounts-42.options[2].why` | 回 has a different meaning here. |  |  | 回 maknanya lain di sini. |
+| `ja-amounts-42.options[3].meaning` | 番 = number (in order) |  |  | 番 = nombor |
+| `ja-amounts-42.options[3].why` | 番 has a different meaning here. |  |  | 番 maknanya lain di sini. |
+| `ja-amounts-42.rule` | かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties. |  |  | かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an. |
+| `ja-amounts-43.options[1].meaning` | ぐらい = about |  |  | ぐらい = lebih kurang |
+| `ja-amounts-43.options[1].why` | ぐらい fits the time, the distance or the age. |  |  | ぐらい sesuai dengan masa, jarak atau umur. |
+| `ja-amounts-43.options[2].meaning` | 遠い = far |  |  | 遠い = jauh |
+| `ja-amounts-43.options[2].why` | This form is wrong. |  |  | Bentuk ini salah. |
+| `ja-amounts-43.options[3].meaning` | 高い = high; expensive |  |  | 高い = tinggi; mahal |
+| `ja-amounts-43.options[3].why` | 高い has a different meaning here. |  |  | 高い maknanya lain di sini. |
+| `ja-amounts-43.rule` | かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties. |  |  | かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an. |
+| `ja-amounts-44.rule` | かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties. |  |  | かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an. |
+| `ja-amounts-45.rule` | かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties. |  |  | かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an. |
+| `ja-amounts-46.options[1].meaning` | ごとに = every (two years) |  |  | ごとに = setiap (dua tahun) |
+| `ja-amounts-46.options[1].why` | ごとに fits the time, the distance or the age. |  |  | ごとに sesuai dengan masa, jarak atau umur. |
+| `ja-amounts-46.options[2].meaning` | 以来 = ever since |  |  | 以来 = sejak |
+| `ja-amounts-46.options[2].why` | 以来 has a different meaning here. |  |  | 以来 maknanya lain di sini. |
+| `ja-amounts-46.options[3].meaning` | ほどの = about (before a noun) |  |  | ほどの = lebih kurang (sebelum kata nama) |
+| `ja-amounts-46.options[3].why` | ほどの has a different meaning here. |  |  | ほどの maknanya lain di sini. |
+| `ja-amounts-46.rule` | かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties. |  |  | かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an. |
+| `ja-amounts-47.options[1].meaning` | 大半 = the greater part, most |  |  | 大半 = sebahagian besar |
+| `ja-amounts-47.options[1].why` | 大半 fits the amount in the sentence. |  |  | 大半 sesuai dengan jumlah dalam ayat. |
+| `ja-amounts-47.options[2].meaning` | 全部の = all |  |  | 全部の = semua |
+| `ja-amounts-47.options[2].why` | This form is wrong. |  |  | Bentuk ini salah. |
+| `ja-amounts-47.options[3].meaning` | 二番目 = the second |  |  | 二番目 = yang kedua |
+| `ja-amounts-47.options[3].why` | 二番目 has a different meaning here. |  |  | 二番目 maknanya lain di sini. |
+| `ja-amounts-47.rule` | 多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both. |  |  | 多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua. |
+
 ## focus (ja): ja-aspect
 
 | Key | English | 日本語 | JA → EN | Bahasa Melayu |
@@ -17256,6 +17525,300 @@ content/focus/targets/ja/. Drafts for native review.
 | `ja-cnt-45.options[3].why` | 一人以上 is "one person or more". |  |  | 一人以上 ialah "seorang atau lebih". |
 | `ja-cnt-45.rule` | ずつ shares things out (一人二つずつ取る). あたり gives a rate (一人あたり三万円). |  |  | ずつ membahagikan (一人二つずつ取る). あたり memberi kadar (一人あたり三万円). |
 | `ja-cnt-46.rule` | 定員 (the limit) takes 名. 先着順 = first come, first served. |  |  | 定員 (had bilangan) menggunakan 名. 先着順 = siapa cepat dia dapat. |
+
+## focus (ja): ja-describing
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-describing.title` | Describing: 〜そう, 〜すぎる, 〜たことがある | 様子・程度・気持ち・経験 | How things look, degree, feelings, experience | Menghuraikan: 〜そう, 〜すぎる, 〜たことがある |
+| `ja-describing.summary` | おいしそう or おいしいそう, 大きすぎる, うれしがる, and 行ったことがある. Say how things look, how much, how people feel, and what you have done before. | 「おいしそう」と「おいしいそう」、「大きすぎる」、「うれしがる」、「行ったことがある」。様子・程度・気持ち・経験を言います。 | oishisou vs oishii sou, ookisugiru, ureshigaru, itta koto ga aru. Appearance, degree, feelings, experience. | おいしそう atau おいしいそう, 大きすぎる, うれしがる dan 行ったことがある: rupa, darjah, perasaan dan pengalaman. |
+| `ja-describing.topics.looks` | It looks, I hear, it's like | 〜そう・〜みたい・〜らしい | Looks, hear, like | Nampaknya, dengarnya, macam |
+| `ja-describing.topics.degree` | Too, enough, so ... that | 〜すぎる・十分・〜ほど | Too, enough, so...that | Terlalu, cukup, sehingga |
+| `ja-describing.topics.manner` | How it is done: 早く, きれいに | どうやって：早く・きれいに | How: hayaku, kirei ni | Cara: 早く, きれいに |
+| `ja-describing.topics.feelings` | Feelings: mine and other people's | 気持ち：自分と人 | Feelings: self and others | Perasaan: saya dan orang lain |
+| `ja-describing.topics.done` | Have you ever ...? | 〜たことがありますか | Have you ever? | Pernahkah anda ...? |
+| `ja-describing-01.options[1].meaning` | おいしそう = looks delicious |  |  | おいしそう = nampak sedap |
+| `ja-describing-01.options[1].why` | おいしそう fits what the speaker saw or heard. |  |  | おいしそう sesuai dengan apa yang penutur lihat atau dengar. |
+| `ja-describing-01.options[2].meaning` | おいしいそう = I hear it's delicious |  |  | おいしいそう = dengarnya sedap |
+| `ja-describing-01.options[2].why` | おいしいそう is something you heard from others. Here you see it yourself. |  |  | おいしいそう ialah sesuatu yang didengar daripada orang. Di sini anda melihatnya sendiri. |
+| `ja-describing-01.options[3].meaning` | おいしいみたく = a wrong form |  |  | おいしいみたく = bentuk salah |
+| `ja-describing-01.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-01.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-02.options[1].meaning` | 降りそう = it looks as if it will rain |  |  | 降りそう = macam nak hujan |
+| `ja-describing-02.options[1].why` | 降りそう fits what the speaker saw or heard. |  |  | 降りそう sesuai dengan apa yang penutur lihat atau dengar. |
+| `ja-describing-02.options[2].meaning` | 降るそう = I hear it will rain |  |  | 降るそう = dengarnya akan hujan |
+| `ja-describing-02.options[2].why` | 降るそう is something you heard from others. Here you see it yourself. |  |  | 降るそう ialah sesuatu yang didengar daripada orang. Di sini anda melihatnya sendiri. |
+| `ja-describing-02.options[3].meaning` | 降ってそう = a wrong form here |  |  | 降ってそう = bentuk salah di sini |
+| `ja-describing-02.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-02.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-03.options[1].meaning` | 結婚するそう = I hear they will marry |  |  | 結婚するそう = dengarnya akan berkahwin |
+| `ja-describing-03.options[1].why` | 結婚するそう fits what the speaker saw or heard. |  |  | 結婚するそう sesuai dengan apa yang penutur lihat atau dengar. |
+| `ja-describing-03.options[2].meaning` | 結婚しそう = looks about to marry |  |  | 結婚しそう = nampak macam akan berkahwin |
+| `ja-describing-03.options[2].why` | 結婚しそう is from looking at it. Here you heard it from someone. |  |  | 結婚しそう datang daripada melihat. Di sini anda mendengarnya daripada seseorang. |
+| `ja-describing-03.options[3].meaning` | 結婚そう = a wrong form |  |  | 結婚そう = bentuk salah |
+| `ja-describing-03.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-03.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-04.options[1].meaning` | よさそう = looks good |  |  | よさそう = nampak bagus |
+| `ja-describing-04.options[1].why` | よさそう fits what the speaker saw or heard. |  |  | よさそう sesuai dengan apa yang penutur lihat atau dengar. |
+| `ja-describing-04.options[2].meaning` | いさそう = a wrong form of よさそう |  |  | いさそう = bentuk salah bagi よさそう |
+| `ja-describing-04.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-04.options[3].meaning` | いいそう = I hear it's good |  |  | いいそう = dengarnya bagus |
+| `ja-describing-04.options[3].why` | いいそう is something you heard from others. Here you see it yourself. |  |  | いいそう ialah sesuatu yang didengar daripada orang. Di sini anda melihatnya sendiri. |
+| `ja-describing-04.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-05.options[1].meaning` | のような = like a |  |  | のような = seperti |
+| `ja-describing-05.options[1].why` | のような fits what the speaker saw or heard. |  |  | のような sesuai dengan apa yang penutur lihat atau dengar. |
+| `ja-describing-05.options[2].meaning` | のように = like, before a verb or adjective |  |  | のように = seperti, sebelum kata kerja atau adjektif |
+| `ja-describing-05.options[2].why` | のように goes before a verb or adjective. Before a noun, use のような. |  |  | のように digunakan sebelum kata kerja atau adjektif. Sebelum kata nama, guna のような. |
+| `ja-describing-05.options[3].meaning` | そうな = looking (like) |  |  | そうな = yang nampak |
+| `ja-describing-05.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-05.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-06.options[1].meaning` | のよう = like |  |  | のよう = seperti |
+| `ja-describing-06.options[1].why` | のよう fits what the speaker saw or heard. |  |  | のよう sesuai dengan apa yang penutur lihat atau dengar. |
+| `ja-describing-06.options[2].meaning` | らし = a wrong form |  |  | らし = bentuk salah |
+| `ja-describing-06.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-06.options[3].meaning` | みたく = a wrong form here |  |  | みたく = bentuk salah di sini |
+| `ja-describing-06.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-06.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-07.options[1].meaning` | できるそうです = I hear it will be built |  |  | できるそうです = dengarnya akan dibina |
+| `ja-describing-07.options[1].why` | できるそうです fits what the speaker saw or heard. |  |  | できるそうです sesuai dengan apa yang penutur lihat atau dengar. |
+| `ja-describing-07.options[2].meaning` | できてそうです = a wrong form |  |  | できてそうです = bentuk salah |
+| `ja-describing-07.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-07.options[3].meaning` | できようです = a wrong form |  |  | できようです = bentuk salah |
+| `ja-describing-07.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-07.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-08.options[1].meaning` | ように = as if, before a verb |  |  | ように = seolah-olah, sebelum kata kerja |
+| `ja-describing-08.options[1].why` | ように fits what the speaker saw or heard. |  |  | ように sesuai dengan apa yang penutur lihat atau dengar. |
+| `ja-describing-08.options[2].meaning` | ような = like, before a noun |  |  | ような = seperti, sebelum kata nama |
+| `ja-describing-08.options[2].why` | ような goes before a noun. A verb follows here. |  |  | ような digunakan sebelum kata nama. Di sini kata kerja mengikutinya. |
+| `ja-describing-08.options[3].meaning` | そうな = looking (like) |  |  | そうな = yang nampak |
+| `ja-describing-08.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-08.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-09.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-10.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-11.options[1].meaning` | 大きすぎます = too big |  |  | 大きすぎます = terlalu besar |
+| `ja-describing-11.options[1].why` | 大きすぎます gives the right degree. |  |  | 大きすぎます memberi darjah yang betul. |
+| `ja-describing-11.options[2].meaning` | 大きいすぎます = a wrong form |  |  | 大きいすぎます = bentuk salah |
+| `ja-describing-11.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-11.options[3].meaning` | 大きくすぎます = a wrong form |  |  | 大きくすぎます = bentuk salah |
+| `ja-describing-11.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-11.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-12.options[1].meaning` | 食べすぎました = ate too much |  |  | 食べすぎました = makan terlalu banyak |
+| `ja-describing-12.options[1].why` | 食べすぎました gives the right degree. |  |  | 食べすぎました memberi darjah yang betul. |
+| `ja-describing-12.options[2].meaning` | 食べるすぎました = a wrong form |  |  | 食べるすぎました = bentuk salah |
+| `ja-describing-12.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-12.options[3].meaning` | 食べてすぎました = a wrong form |  |  | 食べてすぎました = bentuk salah |
+| `ja-describing-12.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-12.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-13.options[1].meaning` | ほど = so much that; not as ... as |  |  | ほど = sehingga; tidak se... |
+| `ja-describing-13.options[1].why` | ほど gives the right degree. |  |  | ほど memberi darjah yang betul. |
+| `ja-describing-13.options[2].meaning` | より = than |  |  | より = daripada |
+| `ja-describing-13.options[2].why` | With a negative ending, "not as ... as" is ほど. |  |  | Dengan akhiran negatif, "tidak se..." ialah ほど. |
+| `ja-describing-13.options[3].meaning` | だけ = only |  |  | だけ = hanya |
+| `ja-describing-13.options[3].why` | だけ has a different meaning here. |  |  | だけ maknanya lain di sini. |
+| `ja-describing-13.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-14.options[1].meaning` | ほど = so much that; not as ... as |  |  | ほど = sehingga; tidak se... |
+| `ja-describing-14.options[1].why` | ほど gives the right degree. |  |  | ほど memberi darjah yang betul. |
+| `ja-describing-14.options[2].meaning` | より = than |  |  | より = daripada |
+| `ja-describing-14.options[2].why` | より has a different meaning here. |  |  | より maknanya lain di sini. |
+| `ja-describing-14.options[3].meaning` | まで = until; even |  |  | まで = sehingga; malah |
+| `ja-describing-14.options[3].why` | まで has a different meaning here. |  |  | まで maknanya lain di sini. |
+| `ja-describing-14.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-15.options[1].meaning` | 十分 = enough |  |  | 十分 = cukup |
+| `ja-describing-15.options[1].why` | 十分 gives the right degree. |  |  | 十分 memberi darjah yang betul. |
+| `ja-describing-15.options[2].meaning` | あまり = not very, with a negative verb |  |  | あまり = tidak begitu, dengan kata kerja negatif |
+| `ja-describing-15.options[2].why` | あまり has a different meaning here. |  |  | あまり maknanya lain di sini. |
+| `ja-describing-15.options[3].meaning` | ずいぶん = quite, more than expected |  |  | ずいぶん = agak, lebih daripada jangkaan |
+| `ja-describing-15.options[3].why` | ずいぶん has a different meaning here. |  |  | ずいぶん maknanya lain di sini. |
+| `ja-describing-15.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-16.options[1].meaning` | 長すぎて = too long, and so |  |  | 長すぎて = terlalu panjang, lalu |
+| `ja-describing-16.options[1].why` | 長すぎて gives the right degree. |  |  | 長すぎて memberi darjah yang betul. |
+| `ja-describing-16.options[2].meaning` | 長くすぎて = a wrong form |  |  | 長くすぎて = bentuk salah |
+| `ja-describing-16.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-16.options[3].meaning` | 長すぎ = too long (cut short) |  |  | 長すぎ = terlalu panjang (tergantung) |
+| `ja-describing-16.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-16.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-17.options[1].meaning` | ますます = more and more |  |  | ますます = semakin |
+| `ja-describing-17.options[1].why` | ますます gives the right degree. |  |  | ますます memberi darjah yang betul. |
+| `ja-describing-17.options[2].meaning` | やや = slightly (formal) |  |  | やや = sedikit (rasmi) |
+| `ja-describing-17.options[2].why` | やや doesn't fit the facts here. |  |  | やや tidak sesuai dengan fakta di sini. |
+| `ja-describing-17.options[3].meaning` | あまり = not very, with a negative verb |  |  | あまり = tidak begitu, dengan kata kerja negatif |
+| `ja-describing-17.options[3].why` | あまり needs a negative verb. |  |  | あまり memerlukan kata kerja negatif. |
+| `ja-describing-17.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-18.options[1].meaning` | やや = slightly (formal) |  |  | やや = sedikit (rasmi) |
+| `ja-describing-18.options[1].why` | やや gives the right degree. |  |  | やや memberi darjah yang betul. |
+| `ja-describing-18.options[2].meaning` | ますます = more and more |  |  | ますます = semakin |
+| `ja-describing-18.options[2].why` | ますます has a different meaning here. |  |  | ますます maknanya lain di sini. |
+| `ja-describing-18.options[3].meaning` | あまり = not very, with a negative verb |  |  | あまり = tidak begitu, dengan kata kerja negatif |
+| `ja-describing-18.options[3].why` | あまり needs a negative verb. |  |  | あまり memerlukan kata kerja negatif. |
+| `ja-describing-18.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-19.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-20.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
+| `ja-describing-21.options[1].meaning` | 早く = early, quickly |  |  | 早く = awal, cepat |
+| `ja-describing-21.options[1].why` | 早く is the right form before a verb. |  |  | 早く ialah bentuk yang betul sebelum kata kerja. |
+| `ja-describing-21.options[2].meaning` | 早い = early, quick (before a noun) |  |  | 早い = awal, cepat (sebelum kata nama) |
+| `ja-describing-21.options[2].why` | 早い describes a noun. Before a verb, use 早く. |  |  | 早い menerangkan kata nama. Sebelum kata kerja, guna 早く. |
+| `ja-describing-21.options[3].meaning` | 早いに = a wrong form |  |  | 早いに = bentuk salah |
+| `ja-describing-21.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-21.rule` | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |  |  | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |
+| `ja-describing-22.options[1].meaning` | きれいに = neatly, cleanly |  |  | きれいに = dengan kemas, bersih |
+| `ja-describing-22.options[1].why` | きれいに is the right form before a verb. |  |  | きれいに ialah bentuk yang betul sebelum kata kerja. |
+| `ja-describing-22.options[2].meaning` | きれいな = neat, clean (before a noun) |  |  | きれいな = kemas, bersih (sebelum kata nama) |
+| `ja-describing-22.options[2].why` | きれいな describes a noun. Before a verb, use きれいに. |  |  | きれいな menerangkan kata nama. Sebelum kata kerja, guna きれいに. |
+| `ja-describing-22.options[3].meaning` | きれいく = a wrong form |  |  | きれいく = bentuk salah |
+| `ja-describing-22.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-22.rule` | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |  |  | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |
+| `ja-describing-23.options[1].meaning` | 上手に = well, with skill |  |  | 上手に = dengan mahir |
+| `ja-describing-23.options[1].why` | 上手に is the right form before a verb. |  |  | 上手に ialah bentuk yang betul sebelum kata kerja. |
+| `ja-describing-23.options[2].meaning` | 上手な = skilled (before a noun) |  |  | 上手な = mahir (sebelum kata nama) |
+| `ja-describing-23.options[2].why` | 上手な describes a noun. Before a verb, use 上手に. |  |  | 上手な menerangkan kata nama. Sebelum kata kerja, guna 上手に. |
+| `ja-describing-23.options[3].meaning` | 上手だ = is skilled |  |  | 上手だ = mahir |
+| `ja-describing-23.options[3].why` | 上手だ describes a noun. Before a verb, use 上手に. |  |  | 上手だ menerangkan kata nama. Sebelum kata kerja, guna 上手に. |
+| `ja-describing-23.rule` | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |  |  | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |
+| `ja-describing-24.options[1].meaning` | 慎重に = with care |  |  | 慎重に = dengan cermat |
+| `ja-describing-24.options[1].why` | 慎重に is the right form before a verb. |  |  | 慎重に ialah bentuk yang betul sebelum kata kerja. |
+| `ja-describing-24.options[2].meaning` | 慎重な = careful (before a noun) |  |  | 慎重な = cermat (sebelum kata nama) |
+| `ja-describing-24.options[2].why` | 慎重な describes a noun. Before a verb, use 慎重に. |  |  | 慎重な menerangkan kata nama. Sebelum kata kerja, guna 慎重に. |
+| `ja-describing-24.options[3].meaning` | 慎重く = a wrong form |  |  | 慎重く = bentuk salah |
+| `ja-describing-24.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-24.rule` | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |  |  | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |
+| `ja-describing-25.options[1].meaning` | 静かに = quietly |  |  | 静かに = dengan senyap |
+| `ja-describing-25.options[1].why` | 静かに is the right form before a verb. |  |  | 静かに ialah bentuk yang betul sebelum kata kerja. |
+| `ja-describing-25.options[2].meaning` | 静かく = a wrong form |  |  | 静かく = bentuk salah |
+| `ja-describing-25.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-25.options[3].meaning` | 静かで = quiet, and |  |  | 静かで = senyap, dan |
+| `ja-describing-25.options[3].why` | 静かで has a different meaning here. |  |  | 静かで maknanya lain di sini. |
+| `ja-describing-25.rule` | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |  |  | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |
+| `ja-describing-26.options[1].meaning` | よく = well; often |  |  | よく = dengan baik; kerap |
+| `ja-describing-26.options[1].why` | よく is the right form before a verb. |  |  | よく ialah bentuk yang betul sebelum kata kerja. |
+| `ja-describing-26.options[2].meaning` | いく = a wrong form of よく |  |  | いく = bentuk salah bagi よく |
+| `ja-describing-26.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-26.options[3].meaning` | よくて = good, and |  |  | よくて = bagus, dan |
+| `ja-describing-26.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-26.rule` | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |  |  | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |
+| `ja-describing-27.rule` | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |  |  | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |
+| `ja-describing-28.rule` | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |  |  | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |
+| `ja-describing-29.options[1].meaning` | 行きたいです = I want to go |  |  | 行きたいです = saya ingin pergi |
+| `ja-describing-29.options[1].why` | 行きたいです fits whose feeling it is. |  |  | 行きたいです sesuai dengan perasaan siapa. |
+| `ja-describing-29.options[2].meaning` | 行きたがっています = someone wants to go |  |  | 行きたがっています = seseorang ingin pergi |
+| `ja-describing-29.options[2].why` | 行きたがっています is for another person's feeling. Here it is mine. |  |  | 行きたがっています untuk perasaan orang lain. Di sini perasaan sendiri. |
+| `ja-describing-29.options[3].meaning` | 行きたいがります = a wrong form |  |  | 行きたいがります = bentuk salah |
+| `ja-describing-29.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-29.rule` | うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change. |  |  | うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. "Suka" dan "mahu" dalam bahasa Melayu tidak berubah. |
+| `ja-describing-30.options[1].meaning` | 行きたがって = wanting to go (another person) |  |  | 行きたがって = ingin pergi (orang lain) |
+| `ja-describing-30.options[1].why` | 行きたがって fits whose feeling it is. |  |  | 行きたがって sesuai dengan perasaan siapa. |
+| `ja-describing-30.options[2].meaning` | 行きたくて = wanting to go (me) |  |  | 行きたくて = ingin pergi (saya) |
+| `ja-describing-30.options[2].why` | 行きたくて is for my own feeling. Here it is another person's. |  |  | 行きたくて untuk perasaan sendiri. Di sini perasaan orang lain. |
+| `ja-describing-30.options[3].meaning` | 行きたいで = a wrong form |  |  | 行きたいで = bentuk salah |
+| `ja-describing-30.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-30.rule` | うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change. |  |  | うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. "Suka" dan "mahu" dalam bahasa Melayu tidak berubah. |
+| `ja-describing-31.options[1].meaning` | 痛がって = showing that it hurts |  |  | 痛がって = menunjukkan rasa sakit |
+| `ja-describing-31.options[1].why` | 痛がって fits whose feeling it is. |  |  | 痛がって sesuai dengan perasaan siapa. |
+| `ja-describing-31.options[2].meaning` | 痛くて = it hurts (me), and |  |  | 痛くて = (saya) sakit, lalu |
+| `ja-describing-31.options[2].why` | 痛くて is for my own feeling. Here it is another person's. |  |  | 痛くて untuk perasaan sendiri. Di sini perasaan orang lain. |
+| `ja-describing-31.options[3].meaning` | 痛んで = aching; going bad |  |  | 痛んで = berdenyut; rosak |
+| `ja-describing-31.options[3].why` | 痛んで has a different meaning here. |  |  | 痛んで maknanya lain di sini. |
+| `ja-describing-31.rule` | うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change. |  |  | うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. "Suka" dan "mahu" dalam bahasa Melayu tidak berubah. |
+| `ja-describing-32.options[1].meaning` | 興味があります = I'm interested |  |  | 興味があります = saya berminat |
+| `ja-describing-32.options[1].why` | 興味があります fits whose feeling it is. |  |  | 興味があります sesuai dengan perasaan siapa. |
+| `ja-describing-32.options[2].meaning` | おもしろいです = it's interesting |  |  | おもしろいです = menarik |
+| `ja-describing-32.options[2].why` | おもしろいです has a different meaning here. |  |  | おもしろいです maknanya lain di sini. |
+| `ja-describing-32.options[3].meaning` | 興味です = it is an interest (not said) |  |  | 興味です = "ialah minat" (tidak disebut begitu) |
+| `ja-describing-32.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-32.rule` | うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change. |  |  | うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. "Suka" dan "mahu" dalam bahasa Melayu tidak berubah. |
+| `ja-describing-33.options[1].meaning` | 退屈な = boring |  |  | 退屈な = membosankan |
+| `ja-describing-33.options[1].why` | 退屈な fits whose feeling it is. |  |  | 退屈な sesuai dengan perasaan siapa. |
+| `ja-describing-33.options[2].meaning` | 退屈だ = is boring |  |  | 退屈だ = membosankan |
+| `ja-describing-33.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-33.options[3].meaning` | 退屈く = a wrong form |  |  | 退屈く = bentuk salah |
+| `ja-describing-33.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-33.rule` | うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change. |  |  | うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. "Suka" dan "mahu" dalam bahasa Melayu tidak berubah. |
+| `ja-describing-34.options[1].meaning` | うれしがって = showing that they're happy |  |  | うれしがって = menunjukkan rasa gembira |
+| `ja-describing-34.options[1].why` | うれしがって fits whose feeling it is. |  |  | うれしがって sesuai dengan perasaan siapa. |
+| `ja-describing-34.options[2].meaning` | うれしいで = a wrong form |  |  | うれしいで = bentuk salah |
+| `ja-describing-34.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-34.options[3].meaning` | うれしさ = happiness |  |  | うれしさ = kegembiraan |
+| `ja-describing-34.options[3].why` | うれしさ has a different meaning here. |  |  | うれしさ maknanya lain di sini. |
+| `ja-describing-34.rule` | うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change. |  |  | うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. "Suka" dan "mahu" dalam bahasa Melayu tidak berubah. |
+| `ja-describing-35.options[1].meaning` | 心配して = worrying |  |  | 心配して = risau |
+| `ja-describing-35.options[1].why` | 心配して fits whose feeling it is. |  |  | 心配して sesuai dengan perasaan siapa. |
+| `ja-describing-35.options[2].meaning` | 心配な = worrying (before a noun) |  |  | 心配な = merisaukan (sebelum kata nama) |
+| `ja-describing-35.options[2].why` | 心配な describes a noun. Before a verb, use 心配して. |  |  | 心配な menerangkan kata nama. Sebelum kata kerja, guna 心配して. |
+| `ja-describing-35.options[3].meaning` | 心配に = into worry |  |  | 心配に = menjadi risau |
+| `ja-describing-35.options[3].why` | 心配に has a different meaning here. |  |  | 心配に maknanya lain di sini. |
+| `ja-describing-35.rule` | うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change. |  |  | うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. "Suka" dan "mahu" dalam bahasa Melayu tidak berubah. |
+| `ja-describing-36.options[1].meaning` | お喜び申し上げます = I offer my congratulations |  |  | お喜び申し上げます = saya mengucapkan tahniah |
+| `ja-describing-36.options[1].why` | お喜び申し上げます fits whose feeling it is. |  |  | お喜び申し上げます sesuai dengan perasaan siapa. |
+| `ja-describing-36.options[2].meaning` | お喜びになります = the other person is pleased |  |  | お喜びになります = orang itu gembira |
+| `ja-describing-36.options[2].why` | お喜びになります says that the other person is pleased. Here I send my own good wishes. |  |  | お喜びになります bermaksud orang itu gembira. Di sini saya menyampaikan ucapan saya. |
+| `ja-describing-36.options[3].meaning` | 喜ばせていただきます = I'll make someone happy |  |  | 喜ばせていただきます = saya akan menggembirakan orang |
+| `ja-describing-36.options[3].why` | 喜ばせていただきます has a different meaning here. |  |  | 喜ばせていただきます maknanya lain di sini. |
+| `ja-describing-36.rule` | うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change. |  |  | うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. "Suka" dan "mahu" dalam bahasa Melayu tidak berubah. |
+| `ja-describing-37.rule` | うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change. |  |  | うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. "Suka" dan "mahu" dalam bahasa Melayu tidak berubah. |
+| `ja-describing-38.options[1].meaning` | 行ったことがあります = I have been |  |  | 行ったことがあります = saya pernah pergi |
+| `ja-describing-38.options[1].why` | 行ったことがあります fits an experience or a time. |  |  | 行ったことがあります sesuai dengan pengalaman atau masa. |
+| `ja-describing-38.options[2].meaning` | 行くことがあります = I sometimes go |  |  | 行くことがあります = saya kadang-kadang pergi |
+| `ja-describing-38.options[2].why` | 行くことがあります means it sometimes happens. |  |  | 行くことがあります bermaksud kadang-kadang berlaku. |
+| `ja-describing-38.options[3].meaning` | 行ってことがあります = a wrong form |  |  | 行ってことがあります = bentuk salah |
+| `ja-describing-38.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-38.rule` | た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens. |  |  | Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku. |
+| `ja-describing-39.options[1].meaning` | 食べました = ate |  |  | 食べました = sudah makan |
+| `ja-describing-39.options[1].why` | 食べました fits an experience or a time. |  |  | 食べました sesuai dengan pengalaman atau masa. |
+| `ja-describing-39.options[2].meaning` | 食べたことがあります = have eaten before |  |  | 食べたことがあります = pernah makan |
+| `ja-describing-39.options[2].why` | The sentence has a clear time, so use the plain past. |  |  | Ayat ini ada masa yang jelas, jadi guna bentuk lampau biasa. |
+| `ja-describing-39.options[3].meaning` | 食べることがあります = sometimes eat |  |  | 食べることがあります = kadang-kadang makan |
+| `ja-describing-39.options[3].why` | 食べることがあります means it sometimes happens. |  |  | 食べることがあります bermaksud kadang-kadang berlaku. |
+| `ja-describing-39.rule` | た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens. |  |  | Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku. |
+| `ja-describing-40.options[1].meaning` | 食べた = have eaten |  |  | 食べた = pernah makan |
+| `ja-describing-40.options[1].why` | 食べた fits an experience or a time. |  |  | 食べた sesuai dengan pengalaman atau masa. |
+| `ja-describing-40.options[2].meaning` | 食べて = eating, and |  |  | 食べて = makan, lalu |
+| `ja-describing-40.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-40.options[3].meaning` | 食べる = eat |  |  | 食べる = makan |
+| `ja-describing-40.options[3].why` | 食べることがありますか asks whether you sometimes eat it. |  |  | 食べることがありますか bertanya sama ada anda kadang-kadang memakannya. |
+| `ja-describing-40.rule` | た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens. |  |  | Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku. |
+| `ja-describing-41.options[1].meaning` | した = have done |  |  | した = pernah buat |
+| `ja-describing-41.options[1].why` | した fits an experience or a time. |  |  | した sesuai dengan pengalaman atau masa. |
+| `ja-describing-41.options[2].meaning` | して = doing, and |  |  | して = buat, lalu |
+| `ja-describing-41.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-41.options[3].meaning` | しない = not do |  |  | しない = tidak buat |
+| `ja-describing-41.options[3].why` | しない has a different meaning here. |  |  | しない maknanya lain di sini. |
+| `ja-describing-41.rule` | た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens. |  |  | Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku. |
+| `ja-describing-42.options[1].meaning` | 遅れる = be late (sometimes) |  |  | 遅れる = lewat (kadang-kadang) |
+| `ja-describing-42.options[1].why` | 遅れる fits an experience or a time. |  |  | 遅れる sesuai dengan pengalaman atau masa. |
+| `ja-describing-42.options[2].meaning` | 遅れて = late, and |  |  | 遅れて = lewat, lalu |
+| `ja-describing-42.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-42.options[3].meaning` | 遅れ = a delay |  |  | 遅れ = kelewatan |
+| `ja-describing-42.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-42.rule` | た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens. |  |  | Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku. |
+| `ja-describing-43.options[1].meaning` | 担当した = was in charge of |  |  | 担当した = bertanggungjawab atas |
+| `ja-describing-43.options[1].why` | 担当した fits an experience or a time. |  |  | 担当した sesuai dengan pengalaman atau masa. |
+| `ja-describing-43.options[2].meaning` | 担当して = being in charge, and |  |  | 担当して = bertanggungjawab, lalu |
+| `ja-describing-43.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-43.options[3].meaning` | 担当し = being in charge (written) |  |  | 担当し = bertanggungjawab (bertulis) |
+| `ja-describing-43.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-43.rule` | た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens. |  |  | Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku. |
+| `ja-describing-44.rule` | た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens. |  |  | Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku. |
+| `ja-describing-45.rule` | た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens. |  |  | Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku. |
+| `ja-describing-46.options[1].meaning` | なさそう = it doesn't look as if there is any |  |  | なさそう = nampaknya tiada |
+| `ja-describing-46.options[1].why` | なさそう fits what the speaker saw or heard. |  |  | なさそう sesuai dengan apa yang penutur lihat atau dengar. |
+| `ja-describing-46.options[2].meaning` | ないそう = I hear there is none |  |  | ないそう = dengarnya tiada |
+| `ja-describing-46.options[2].why` | ないそう is something you heard from others. Here you see it yourself. |  |  | ないそう ialah sesuatu yang didengar daripada orang. Di sini anda melihatnya sendiri. |
+| `ja-describing-46.options[3].meaning` | なくそう = a wrong form here |  |  | なくそう = bentuk salah di sini |
+| `ja-describing-46.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-46.rule` | Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems. |  |  | Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya. |
+| `ja-describing-47.options[1].meaning` | 控えめに = modestly, in small amounts |  |  | 控えめに = secara sederhana |
+| `ja-describing-47.options[1].why` | 控えめに is the right form before a verb. |  |  | 控えめに ialah bentuk yang betul sebelum kata kerja. |
+| `ja-describing-47.options[2].meaning` | 控えめな = modest (before a noun) |  |  | 控えめな = sederhana (sebelum kata nama) |
+| `ja-describing-47.options[2].why` | 控えめな describes a noun. Before a verb, use 控えめに. |  |  | 控えめな menerangkan kata nama. Sebelum kata kerja, guna 控えめに. |
+| `ja-describing-47.options[3].meaning` | 控えめく = a wrong form |  |  | 控えめく = bentuk salah |
+| `ja-describing-47.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-47.rule` | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |  |  | い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく. |
+| `ja-describing-48.options[1].meaning` | あふれる = to overflow |  |  | あふれる = melimpah |
+| `ja-describing-48.options[1].why` | あふれる gives the right degree. |  |  | あふれる memberi darjah yang betul. |
+| `ja-describing-48.options[2].meaning` | あふれて = overflowing, and |  |  | あふれて = melimpah, lalu |
+| `ja-describing-48.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-48.options[3].meaning` | あふれた = overflowed |  |  | あふれた = telah melimpah |
+| `ja-describing-48.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-describing-48.rule` | Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as. |  |  | Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se... |
 
 ## focus (ja): ja-emails
 
@@ -18139,6 +18702,1408 @@ content/focus/targets/ja/. Drafts for native review.
 | `ja-giv-45.rule` | At events: ごあいさつを頂戴します, ご祝辞を賜ります. The host is always the receiver. |  |  | Dalam majlis: ごあいさつを頂戴します, ご祝辞を賜ります. Tuan rumah sentiasa penerima. |
 | `ja-giv-46.rule` | させていただいてもよろしいでしょうか is a safe way to step into a meeting politely. |  |  | させていただいてもよろしいでしょうか ialah cara selamat untuk mencelah mesyuarat dengan sopan. |
 
+## focus (ja): ja-idioms
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-idioms.title` | Idioms with body words: 手を貸す, 顔が広い | 体の言葉の慣用句：手を貸す・顔が広い | Idioms with body words | Simpulan bahasa dengan anggota badan: 手を貸す, 顔が広い |
+| `ja-idioms.summary` | Common Japanese idioms with 手, 顔, 目, 口, 足 and 腹. You can't guess them word by word, so learn each as one piece, as with ringan tulang or buah tangan. | 手・顔・目・口・足・腹などを使うよくある言い方です。一語ずつ訳さず、まとめて覚えます。マレー語の ringan tulang や buah tangan と同じです。 | Common expressions with hand, face, eye, mouth, foot, belly. Learn as a unit, like Malay ringan tulang. | Ungkapan biasa dengan 手, 顔, 目, 口, 足 dan 腹. Maknanya tidak boleh diteka satu demi satu, seperti ringan tulang atau buah tangan. |
+| `ja-idioms.topics.hand` | 手, 腕 and 肩 | 手・腕・肩 | Hand, arm, shoulder | Tangan, lengan, bahu |
+| `ja-idioms.topics.head` | 頭, 顔 and 口 | 頭・顔・口 | Head, face, mouth | Kepala, muka, mulut |
+| `ja-idioms.topics.eye` | 目, 耳 and 鼻 | 目・耳・鼻 | Eye, ear, nose | Mata, telinga, hidung |
+| `ja-idioms.topics.body` | 足, 腹, 腰, 胸 and 気 | 足・腹・腰・胸・気 | Foot, belly, waist, chest, spirit | Kaki, perut, pinggang, dada, semangat |
+| `ja-idioms-01.options[1].meaning` | 手を貸して = help |  |  | 手を貸して = tolong |
+| `ja-idioms-01.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-01.options[2].meaning` | 足を貸して = a phrase nobody uses |  |  | 足を貸して = ungkapan yang tidak digunakan |
+| `ja-idioms-01.options[2].why` | Idioms are fixed. 足を貸して isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 足を貸して tidak digunakan di sini. |
+| `ja-idioms-01.options[3].meaning` | 手を抜いて = cutting corners |  |  | 手を抜いて = buat kerja sambil lewa |
+| `ja-idioms-01.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-01.rule` | 手を貸す = help. 手が離せない = be too busy to stop. 手がかかる = need a lot of care. 手を抜く = cut corners. 手を打つ = take action. |  |  | 手を貸す = menolong. 手が離せない = terlalu sibuk untuk berhenti. 手がかかる = memerlukan banyak jagaan. 手を抜く = buat kerja sambil lewa. 手を打つ = mengambil tindakan. |
+| `ja-idioms-02.options[1].meaning` | 手が離せません = I'm in the middle of something |  |  | 手が離せません = saya tengah sibuk |
+| `ja-idioms-02.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-02.options[2].meaning` | 手がかかりません = it needs little care |  |  | 手がかかりません = tidak memerlukan banyak jagaan |
+| `ja-idioms-02.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-02.options[3].meaning` | 手が動きません = my hand won't move |  |  | 手が動きません = tangan saya tidak bergerak |
+| `ja-idioms-02.options[3].why` | Idioms are fixed. 手が動きません isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 手が動きません tidak digunakan di sini. |
+| `ja-idioms-02.rule` | 手を貸す = help. 手が離せない = be too busy to stop. 手がかかる = need a lot of care. 手を抜く = cut corners. 手を打つ = take action. |  |  | 手を貸す = menolong. 手が離せない = terlalu sibuk untuk berhenti. 手がかかる = memerlukan banyak jagaan. 手を抜く = buat kerja sambil lewa. 手を打つ = mengambil tindakan. |
+| `ja-idioms-03.options[1].meaning` | 手がかかります = needs a lot of care |  |  | 手がかかります = memerlukan banyak jagaan |
+| `ja-idioms-03.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-03.options[2].meaning` | 手が空きます = becomes free |  |  | 手が空きます = menjadi lapang |
+| `ja-idioms-03.options[2].why` | This idiom means the opposite. |  |  | Simpulan bahasa ini bermaksud sebaliknya. |
+| `ja-idioms-03.options[3].meaning` | 手を切ります = breaks off ties |  |  | 手を切ります = memutuskan hubungan |
+| `ja-idioms-03.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-03.rule` | 手を貸す = help. 手が離せない = be too busy to stop. 手がかかる = need a lot of care. 手を抜く = cut corners. 手を打つ = take action. |  |  | 手を貸す = menolong. 手が離せない = terlalu sibuk untuk berhenti. 手がかかる = memerlukan banyak jagaan. 手を抜く = buat kerja sambil lewa. 手を打つ = mengambil tindakan. |
+| `ja-idioms-04.options[1].meaning` | 腕がいい = skilled |  |  | 腕がいい = mahir |
+| `ja-idioms-04.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-04.options[2].meaning` | 手がいい = a phrase nobody uses |  |  | 手がいい = ungkapan yang tidak digunakan |
+| `ja-idioms-04.options[2].why` | English or Malay may use this body part, but Japanese uses 腕がいい. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 腕がいい. |
+| `ja-idioms-04.options[3].meaning` | 腕が高い = a phrase nobody uses |  |  | 腕が高い = ungkapan yang tidak digunakan |
+| `ja-idioms-04.options[3].why` | Idioms are fixed. 腕が高い isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 腕が高い tidak digunakan di sini. |
+| `ja-idioms-04.rule` | 腕がいい = skilled. 肩の荷が下りる = be relieved of a duty. 肩を持つ = take someone's side. 手に入れる = get. |  |  | 腕がいい = mahir. 肩の荷が下りる = lega kerana tanggungjawab selesai. 肩を持つ = menyebelahi. 手に入れる = memperoleh. |
+| `ja-idioms-05.options[1].meaning` | 肩の荷が下りました = a weight is off my shoulders |  |  | 肩の荷が下りました = lega, tanggungjawab selesai |
+| `ja-idioms-05.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-05.options[2].meaning` | 肩を落としました = was very disappointed |  |  | 肩を落としました = sangat kecewa |
+| `ja-idioms-05.options[2].why` | This idiom means the opposite. |  |  | Simpulan bahasa ini bermaksud sebaliknya. |
+| `ja-idioms-05.options[3].meaning` | 肩が下りました = a phrase nobody uses |  |  | 肩が下りました = ungkapan yang tidak digunakan |
+| `ja-idioms-05.options[3].why` | Idioms are fixed. 肩が下りました isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 肩が下りました tidak digunakan di sini. |
+| `ja-idioms-05.rule` | 腕がいい = skilled. 肩の荷が下りる = be relieved of a duty. 肩を持つ = take someone's side. 手に入れる = get. |  |  | 腕がいい = mahir. 肩の荷が下りる = lega kerana tanggungjawab selesai. 肩を持つ = menyebelahi. 手に入れる = memperoleh. |
+| `ja-idioms-06.options[1].meaning` | 手を抜かずに = without cutting corners |  |  | 手を抜かずに = tanpa sambil lewa |
+| `ja-idioms-06.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-06.options[2].meaning` | 手を貸さずに = without helping |  |  | 手を貸さずに = tanpa menolong |
+| `ja-idioms-06.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-06.options[3].meaning` | 手を切らずに = without breaking off ties |  |  | 手を切らずに = tanpa memutuskan hubungan |
+| `ja-idioms-06.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-06.rule` | 手を貸す = help. 手が離せない = be too busy to stop. 手がかかる = need a lot of care. 手を抜く = cut corners. 手を打つ = take action. |  |  | 手を貸す = menolong. 手が離せない = terlalu sibuk untuk berhenti. 手がかかる = memerlukan banyak jagaan. 手を抜く = buat kerja sambil lewa. 手を打つ = mengambil tindakan. |
+| `ja-idioms-07.options[1].meaning` | 肩 = shoulder |  |  | 肩 = bahu |
+| `ja-idioms-07.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-07.options[2].meaning` | 腰 = waist, lower back |  |  | 腰 = pinggang |
+| `ja-idioms-07.options[2].why` | English or Malay may use this body part, but Japanese uses 肩. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 肩. |
+| `ja-idioms-07.options[3].meaning` | 頭 = head |  |  | 頭 = kepala |
+| `ja-idioms-07.options[3].why` | English or Malay may use this body part, but Japanese uses 肩. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 肩. |
+| `ja-idioms-07.rule` | 腕がいい = skilled. 肩の荷が下りる = be relieved of a duty. 肩を持つ = take someone's side. 手に入れる = get. |  |  | 腕がいい = mahir. 肩の荷が下りる = lega kerana tanggungjawab selesai. 肩を持つ = menyebelahi. 手に入れる = memperoleh. |
+| `ja-idioms-08.rule` | 手を貸す = help. 手が離せない = be too busy to stop. 手がかかる = need a lot of care. 手を抜く = cut corners. 手を打つ = take action. |  |  | 手を貸す = menolong. 手が離せない = terlalu sibuk untuk berhenti. 手がかかる = memerlukan banyak jagaan. 手を抜く = buat kerja sambil lewa. 手を打つ = mengambil tindakan. |
+| `ja-idioms-09.rule` | 腕がいい = skilled. 肩の荷が下りる = be relieved of a duty. 肩を持つ = take someone's side. 手に入れる = get. |  |  | 腕がいい = mahir. 肩の荷が下りる = lega kerana tanggungjawab selesai. 肩を持つ = menyebelahi. 手に入れる = memperoleh. |
+| `ja-idioms-10.options[1].meaning` | 顔が広い = knows many people |  |  | 顔が広い = kenal ramai orang |
+| `ja-idioms-10.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-10.options[2].meaning` | 顔が高い = a phrase nobody uses |  |  | 顔が高い = ungkapan yang tidak digunakan |
+| `ja-idioms-10.options[2].why` | Idioms are fixed. 顔が高い isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 顔が高い tidak digunakan di sini. |
+| `ja-idioms-10.options[3].meaning` | 顔が大きい = has a big face |  |  | 顔が大きい = mukanya besar |
+| `ja-idioms-10.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-10.rule` | 顔が広い = know many people. 顔を出す = drop in. 口が堅い = can keep a secret. 口に合う = suit one's taste. 口を出す = interfere. 口をそろえる = all say the same. |  |  | 顔が広い = kenal ramai orang. 顔を出す = singgah sekejap. 口が堅い = pandai menyimpan rahsia. 口に合う = kena dengan selera. 口を出す = masuk campur. 口をそろえる = sebulat suara. |
+| `ja-idioms-11.options[1].meaning` | 頭にきました = got angry |  |  | 頭にきました = naik marah |
+| `ja-idioms-11.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-11.options[2].meaning` | 頭にいきました = a phrase nobody uses |  |  | 頭にいきました = ungkapan yang tidak digunakan |
+| `ja-idioms-11.options[2].why` | Idioms are fixed. 頭にいきました isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 頭にいきました tidak digunakan di sini. |
+| `ja-idioms-11.options[3].meaning` | 頭が下がりました = felt deep respect |  |  | 頭が下がりました = berasa sangat hormat |
+| `ja-idioms-11.options[3].why` | This idiom means the opposite. |  |  | Simpulan bahasa ini bermaksud sebaliknya. |
+| `ja-idioms-11.rule` | 頭が痛い = be a headache, a worry. 頭にくる = get angry. 頭が下がる = feel deep respect. |  |  | 頭が痛い = memeningkan kepala. 頭にくる = naik marah. 頭が下がる = berasa sangat hormat. |
+| `ja-idioms-12.options[1].meaning` | お口に合えば = if it is to your taste |  |  | お口に合えば = jika kena dengan selera |
+| `ja-idioms-12.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-12.options[2].meaning` | お舌に合えば = a phrase nobody uses |  |  | お舌に合えば = ungkapan yang tidak digunakan |
+| `ja-idioms-12.options[2].why` | English or Malay may use this body part, but Japanese uses お口に合えば. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan お口に合えば. |
+| `ja-idioms-12.options[3].meaning` | お口に入れば = if it goes into your mouth |  |  | お口に入れば = jika masuk ke mulut |
+| `ja-idioms-12.options[3].why` | Idioms are fixed. お口に入れば isn't said here. |  |  | Simpulan bahasa bentuknya tetap. お口に入れば tidak digunakan di sini. |
+| `ja-idioms-12.rule` | 顔が広い = know many people. 顔を出す = drop in. 口が堅い = can keep a secret. 口に合う = suit one's taste. 口を出す = interfere. 口をそろえる = all say the same. |  |  | 顔が広い = kenal ramai orang. 顔を出す = singgah sekejap. 口が堅い = pandai menyimpan rahsia. 口に合う = kena dengan selera. 口を出す = masuk campur. 口をそろえる = sebulat suara. |
+| `ja-idioms-13.options[1].meaning` | 口が堅い = can keep a secret |  |  | 口が堅い = pandai menyimpan rahsia |
+| `ja-idioms-13.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-13.options[2].meaning` | 口が軽い = can't keep a secret |  |  | 口が軽い = tidak pandai menyimpan rahsia |
+| `ja-idioms-13.options[2].why` | This idiom means the opposite. |  |  | Simpulan bahasa ini bermaksud sebaliknya. |
+| `ja-idioms-13.options[3].meaning` | 口がうまい = a smooth talker |  |  | 口がうまい = pandai bermulut manis |
+| `ja-idioms-13.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-13.rule` | 顔が広い = know many people. 顔を出す = drop in. 口が堅い = can keep a secret. 口に合う = suit one's taste. 口を出す = interfere. 口をそろえる = all say the same. |  |  | 顔が広い = kenal ramai orang. 顔を出す = singgah sekejap. 口が堅い = pandai menyimpan rahsia. 口に合う = kena dengan selera. 口を出す = masuk campur. 口をそろえる = sebulat suara. |
+| `ja-idioms-14.options[1].meaning` | 頭が下がります = I respect them deeply |  |  | 頭が下がります = saya sangat menghormati mereka |
+| `ja-idioms-14.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-14.options[2].meaning` | 頭が上がります = a phrase nobody uses here |  |  | 頭が上がります = ungkapan yang tidak digunakan di sini |
+| `ja-idioms-14.options[2].why` | Idioms are fixed. 頭が上がります isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 頭が上がります tidak digunakan di sini. |
+| `ja-idioms-14.options[3].meaning` | 頭にきます = makes me angry |  |  | 頭にきます = membuat saya marah |
+| `ja-idioms-14.options[3].why` | This idiom means the opposite. |  |  | Simpulan bahasa ini bermaksud sebaliknya. |
+| `ja-idioms-14.rule` | 頭が痛い = be a headache, a worry. 頭にくる = get angry. 頭が下がる = feel deep respect. |  |  | 頭が痛い = memeningkan kepala. 頭にくる = naik marah. 頭が下がる = berasa sangat hormat. |
+| `ja-idioms-15.options[1].meaning` | 顔 = face |  |  | 顔 = muka |
+| `ja-idioms-15.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-15.options[2].meaning` | 頭 = head |  |  | 頭 = kepala |
+| `ja-idioms-15.options[2].why` | English or Malay may use this body part, but Japanese uses 顔. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 顔. |
+| `ja-idioms-15.options[3].meaning` | 鼻 = nose |  |  | 鼻 = hidung |
+| `ja-idioms-15.options[3].why` | English or Malay may use this body part, but Japanese uses 顔. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 顔. |
+| `ja-idioms-15.rule` | 顔が広い = know many people. 顔を出す = drop in. 口が堅い = can keep a secret. 口に合う = suit one's taste. 口を出す = interfere. 口をそろえる = all say the same. |  |  | 顔が広い = kenal ramai orang. 顔を出す = singgah sekejap. 口が堅い = pandai menyimpan rahsia. 口に合う = kena dengan selera. 口を出す = masuk campur. 口をそろえる = sebulat suara. |
+| `ja-idioms-16.options[1].meaning` | 頭 = head |  |  | 頭 = kepala |
+| `ja-idioms-16.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-16.options[2].meaning` | 腰 = waist, lower back |  |  | 腰 = pinggang |
+| `ja-idioms-16.options[2].why` | English or Malay may use this body part, but Japanese uses 頭. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 頭. |
+| `ja-idioms-16.options[3].meaning` | 腹 = belly |  |  | 腹 = perut |
+| `ja-idioms-16.options[3].why` | English or Malay may use this body part, but Japanese uses 頭. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 頭. |
+| `ja-idioms-16.rule` | 頭が痛い = be a headache, a worry. 頭にくる = get angry. 頭が下がる = feel deep respect. |  |  | 頭が痛い = memeningkan kepala. 頭にくる = naik marah. 頭が下がる = berasa sangat hormat. |
+| `ja-idioms-17.rule` | 顔が広い = know many people. 顔を出す = drop in. 口が堅い = can keep a secret. 口に合う = suit one's taste. 口を出す = interfere. 口をそろえる = all say the same. |  |  | 顔が広い = kenal ramai orang. 顔を出す = singgah sekejap. 口が堅い = pandai menyimpan rahsia. 口に合う = kena dengan selera. 口を出す = masuk campur. 口をそろえる = sebulat suara. |
+| `ja-idioms-18.rule` | 顔が広い = know many people. 顔を出す = drop in. 口が堅い = can keep a secret. 口に合う = suit one's taste. 口を出す = interfere. 口をそろえる = all say the same. |  |  | 顔が広い = kenal ramai orang. 顔を出す = singgah sekejap. 口が堅い = pandai menyimpan rahsia. 口に合う = kena dengan selera. 口を出す = masuk campur. 口をそろえる = sebulat suara. |
+| `ja-idioms-19.options[1].meaning` | 目を通して = look through |  |  | 目を通して = baca sepintas lalu |
+| `ja-idioms-19.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-19.options[2].meaning` | 目を回して = fainting |  |  | 目を回して = pengsan |
+| `ja-idioms-19.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-19.options[3].meaning` | 目を入れて = a phrase nobody uses here |  |  | 目を入れて = ungkapan yang tidak digunakan di sini |
+| `ja-idioms-19.options[3].why` | Idioms are fixed. 目を入れて isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 目を入れて tidak digunakan di sini. |
+| `ja-idioms-19.rule` | 目を通す = look through. 目が回る = be dizzy or terribly busy. 目がない = love something. 目に入る = come into view. 目を疑う = not believe your eyes. |  |  | 目を通す = membaca sepintas lalu. 目が回る = pening atau terlalu sibuk. 目がない = sangat suka. 目に入る = ternampak. 目を疑う = tidak percaya apa yang dilihat. |
+| `ja-idioms-20.options[1].meaning` | 目がありません = love something |  |  | 目がありません = sangat suka |
+| `ja-idioms-20.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-20.options[2].meaning` | 目が高いです = has good taste |  |  | 目が高いです = pandai menilai |
+| `ja-idioms-20.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-20.options[3].meaning` | 目を持ちません = a phrase nobody uses |  |  | 目を持ちません = ungkapan yang tidak digunakan |
+| `ja-idioms-20.options[3].why` | Idioms are fixed. 目を持ちません isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 目を持ちません tidak digunakan di sini. |
+| `ja-idioms-20.rule` | 目を通す = look through. 目が回る = be dizzy or terribly busy. 目がない = love something. 目に入る = come into view. 目を疑う = not believe your eyes. |  |  | 目を通す = membaca sepintas lalu. 目が回る = pening atau terlalu sibuk. 目がない = sangat suka. 目に入る = ternampak. 目を疑う = tidak percaya apa yang dilihat. |
+| `ja-idioms-21.options[1].meaning` | 目が回る = terribly busy; dizzy |  |  | 目が回る = terlalu sibuk; pening |
+| `ja-idioms-21.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-21.options[2].meaning` | 目が回す = a wrong form |  |  | 目が回す = bentuk salah |
+| `ja-idioms-21.options[2].why` | Idioms are fixed. 目が回す isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 目が回す tidak digunakan di sini. |
+| `ja-idioms-21.options[3].meaning` | 目が覚める = wake up |  |  | 目が覚める = terjaga |
+| `ja-idioms-21.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-21.rule` | 目を通す = look through. 目が回る = be dizzy or terribly busy. 目がない = love something. 目に入る = come into view. 目を疑う = not believe your eyes. |  |  | 目を通す = membaca sepintas lalu. 目が回る = pening atau terlalu sibuk. 目がない = sangat suka. 目に入る = ternampak. 目を疑う = tidak percaya apa yang dilihat. |
+| `ja-idioms-22.options[1].meaning` | 鼻が高い = proud |  |  | 鼻が高い = bangga |
+| `ja-idioms-22.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-22.options[2].meaning` | 鼻が長い = has a long nose |  |  | 鼻が長い = hidungnya panjang |
+| `ja-idioms-22.options[2].why` | Idioms are fixed. 鼻が長い isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 鼻が長い tidak digunakan di sini. |
+| `ja-idioms-22.options[3].meaning` | 耳が高い = a phrase nobody uses |  |  | 耳が高い = ungkapan yang tidak digunakan |
+| `ja-idioms-22.options[3].why` | English or Malay may use this body part, but Japanese uses 鼻が高い. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 鼻が高い. |
+| `ja-idioms-22.rule` | 耳が痛い = hurt to hear because it is true. 耳を傾ける = listen with care. 鼻が高い = be proud. 耳にする = happen to hear. |  |  | 耳が痛い = pedih didengar kerana benar. 耳を傾ける = mendengar dengan teliti. 鼻が高い = bangga. 耳にする = terdengar. |
+| `ja-idioms-23.options[1].meaning` | 耳が痛い = hurts to hear because it's true |  |  | 耳が痛い = pedih didengar kerana benar |
+| `ja-idioms-23.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-23.options[2].meaning` | 耳が遠い = hard of hearing |  |  | 耳が遠い = kurang pendengaran |
+| `ja-idioms-23.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-23.options[3].meaning` | 耳が早い = quick to hear news |  |  | 耳が早い = cepat mendengar berita |
+| `ja-idioms-23.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-23.rule` | 耳が痛い = hurt to hear because it is true. 耳を傾ける = listen with care. 鼻が高い = be proud. 耳にする = happen to hear. |  |  | 耳が痛い = pedih didengar kerana benar. 耳を傾ける = mendengar dengan teliti. 鼻が高い = bangga. 耳にする = terdengar. |
+| `ja-idioms-24.options[1].meaning` | 耳を傾ける = listen with care |  |  | 耳を傾ける = mendengar dengan teliti |
+| `ja-idioms-24.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-24.options[2].meaning` | 耳を貸さない = refuse to listen |  |  | 耳を貸さない = enggan mendengar |
+| `ja-idioms-24.options[2].why` | This idiom means the opposite. |  |  | Simpulan bahasa ini bermaksud sebaliknya. |
+| `ja-idioms-24.options[3].meaning` | 耳を曲げる = a phrase nobody uses |  |  | 耳を曲げる = ungkapan yang tidak digunakan |
+| `ja-idioms-24.options[3].why` | Idioms are fixed. 耳を曲げる isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 耳を曲げる tidak digunakan di sini. |
+| `ja-idioms-24.rule` | 耳が痛い = hurt to hear because it is true. 耳を傾ける = listen with care. 鼻が高い = be proud. 耳にする = happen to hear. |  |  | 耳が痛い = pedih didengar kerana benar. 耳を傾ける = mendengar dengan teliti. 鼻が高い = bangga. 耳にする = terdengar. |
+| `ja-idioms-25.options[1].meaning` | 目 = eye |  |  | 目 = mata |
+| `ja-idioms-25.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-25.options[2].meaning` | 顔 = face |  |  | 顔 = muka |
+| `ja-idioms-25.options[2].why` | English or Malay may use this body part, but Japanese uses 目. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 目. |
+| `ja-idioms-25.options[3].meaning` | 頭 = head |  |  | 頭 = kepala |
+| `ja-idioms-25.options[3].why` | English or Malay may use this body part, but Japanese uses 目. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 目. |
+| `ja-idioms-25.rule` | 目を通す = look through. 目が回る = be dizzy or terribly busy. 目がない = love something. 目に入る = come into view. 目を疑う = not believe your eyes. |  |  | 目を通す = membaca sepintas lalu. 目が回る = pening atau terlalu sibuk. 目がない = sangat suka. 目に入る = ternampak. 目を疑う = tidak percaya apa yang dilihat. |
+| `ja-idioms-26.options[1].meaning` | 耳に = to the ear |  |  | 耳に = ke telinga |
+| `ja-idioms-26.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-26.options[2].meaning` | 口に = to the mouth |  |  | 口に = ke mulut |
+| `ja-idioms-26.options[2].why` | English or Malay may use this body part, but Japanese uses 耳に. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 耳に. |
+| `ja-idioms-26.options[3].meaning` | 鼻に = to the nose |  |  | 鼻に = ke hidung |
+| `ja-idioms-26.options[3].why` | English or Malay may use this body part, but Japanese uses 耳に. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 耳に. |
+| `ja-idioms-26.rule` | 耳が痛い = hurt to hear because it is true. 耳を傾ける = listen with care. 鼻が高い = be proud. 耳にする = happen to hear. |  |  | 耳が痛い = pedih didengar kerana benar. 耳を傾ける = mendengar dengan teliti. 鼻が高い = bangga. 耳にする = terdengar. |
+| `ja-idioms-27.rule` | 目を通す = look through. 目が回る = be dizzy or terribly busy. 目がない = love something. 目に入る = come into view. 目を疑う = not believe your eyes. |  |  | 目を通す = membaca sepintas lalu. 目が回る = pening atau terlalu sibuk. 目がない = sangat suka. 目に入る = ternampak. 目を疑う = tidak percaya apa yang dilihat. |
+| `ja-idioms-28.options[1].meaning` | 気が合います = get on well |  |  | 気が合います = serasi |
+| `ja-idioms-28.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-28.options[2].meaning` | 気が短いです = short-tempered |  |  | 気が短いです = cepat marah |
+| `ja-idioms-28.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-28.options[3].meaning` | 心が合います = a phrase that isn't used here |  |  | 心が合います = ungkapan yang tidak digunakan di sini |
+| `ja-idioms-28.options[3].why` | Idioms are fixed. 心が合います isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 心が合います tidak digunakan di sini. |
+| `ja-idioms-28.rule` | 腰が低い = be modest. 胸を張る = be proud and confident. 気が合う = get on well. 気をつける = be careful. |  |  | 腰が低い = rendah diri. 胸を張る = bangga dan yakin. 気が合う = serasi. 気をつける = berhati-hati. |
+| `ja-idioms-29.options[1].meaning` | 気をつけて = be careful |  |  | 気をつけて = berhati-hati |
+| `ja-idioms-29.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-29.options[2].meaning` | 気がついて = noticing |  |  | 気がついて = perasan |
+| `ja-idioms-29.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-29.options[3].meaning` | 気を使って = being considerate |  |  | 気を使って = bertimbang rasa |
+| `ja-idioms-29.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-29.rule` | 腰が低い = be modest. 胸を張る = be proud and confident. 気が合う = get on well. 気をつける = be careful. |  |  | 腰が低い = rendah diri. 胸を張る = bangga dan yakin. 気が合う = serasi. 気をつける = berhati-hati. |
+| `ja-idioms-30.options[1].meaning` | 腹が立ちました = got angry |  |  | 腹が立ちました = marah |
+| `ja-idioms-30.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-30.options[2].meaning` | 腹が減りました = got hungry |  |  | 腹が減りました = lapar |
+| `ja-idioms-30.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-30.options[3].meaning` | 腹が起きました = a phrase nobody uses |  |  | 腹が起きました = ungkapan yang tidak digunakan |
+| `ja-idioms-30.options[3].why` | Idioms are fixed. 腹が起きました isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 腹が起きました tidak digunakan di sini. |
+| `ja-idioms-30.rule` | 足を運ぶ = go in person. 足が出る = go over budget. 腹が立つ = get angry. 腹を割る = speak openly. |  |  | 足を運ぶ = pergi sendiri. 足が出る = lebih belanja. 腹が立つ = marah. 腹を割る = berterus terang. |
+| `ja-idioms-31.options[1].meaning` | 腰が低い = modest and polite |  |  | 腰が低い = rendah diri |
+| `ja-idioms-31.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-31.options[2].meaning` | 腰が重い = slow to act |  |  | 腰が重い = lambat bertindak |
+| `ja-idioms-31.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-31.options[3].meaning` | 背が低い = short in height |  |  | 背が低い = rendah (tubuh) |
+| `ja-idioms-31.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-31.rule` | 腰が低い = be modest. 胸を張る = be proud and confident. 気が合う = get on well. 気をつける = be careful. |  |  | 腰が低い = rendah diri. 胸を張る = bangga dan yakin. 気が合う = serasi. 気をつける = berhati-hati. |
+| `ja-idioms-32.options[1].meaning` | 足を運んで = going in person |  |  | 足を運んで = pergi sendiri |
+| `ja-idioms-32.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-32.options[2].meaning` | 足を引っ張って = holding others back |  |  | 足を引っ張って = melambatkan orang lain |
+| `ja-idioms-32.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-32.options[3].meaning` | 足を送って = a phrase nobody uses |  |  | 足を送って = ungkapan yang tidak digunakan |
+| `ja-idioms-32.options[3].why` | Idioms are fixed. 足を送って isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 足を送って tidak digunakan di sini. |
+| `ja-idioms-32.rule` | 足を運ぶ = go in person. 足が出る = go over budget. 腹が立つ = get angry. 腹を割る = speak openly. |  |  | 足を運ぶ = pergi sendiri. 足が出る = lebih belanja. 腹が立つ = marah. 腹を割る = berterus terang. |
+| `ja-idioms-33.options[1].meaning` | 腹を割って = speaking openly |  |  | 腹を割って = berterus terang |
+| `ja-idioms-33.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-33.options[2].meaning` | 腹を立てて = getting angry |  |  | 腹を立てて = menjadi marah |
+| `ja-idioms-33.options[2].why` | This idiom means the opposite. |  |  | Simpulan bahasa ini bermaksud sebaliknya. |
+| `ja-idioms-33.options[3].meaning` | 腹を開いて = a phrase nobody uses here |  |  | 腹を開いて = ungkapan yang tidak digunakan di sini |
+| `ja-idioms-33.options[3].why` | Idioms are fixed. 腹を開いて isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 腹を開いて tidak digunakan di sini. |
+| `ja-idioms-33.rule` | 足を運ぶ = go in person. 足が出る = go over budget. 腹が立つ = get angry. 腹を割る = speak openly. |  |  | 足を運ぶ = pergi sendiri. 足が出る = lebih belanja. 腹が立つ = marah. 腹を割る = berterus terang. |
+| `ja-idioms-34.options[1].meaning` | 足 = foot, leg |  |  | 足 = kaki |
+| `ja-idioms-34.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-34.options[2].meaning` | 首 = neck |  |  | 首 = leher |
+| `ja-idioms-34.options[2].why` | English or Malay may use this body part, but Japanese uses 足. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 足. |
+| `ja-idioms-34.options[3].meaning` | 腰 = waist, lower back |  |  | 腰 = pinggang |
+| `ja-idioms-34.options[3].why` | English or Malay may use this body part, but Japanese uses 足. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 足. |
+| `ja-idioms-34.rule` | 足を運ぶ = go in person. 足が出る = go over budget. 腹が立つ = get angry. 腹を割る = speak openly. |  |  | 足を運ぶ = pergi sendiri. 足が出る = lebih belanja. 腹が立つ = marah. 腹を割る = berterus terang. |
+| `ja-idioms-35.options[1].meaning` | 胸 = chest |  |  | 胸 = dada |
+| `ja-idioms-35.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-35.options[2].meaning` | 肩 = shoulder |  |  | 肩 = bahu |
+| `ja-idioms-35.options[2].why` | English or Malay may use this body part, but Japanese uses 胸. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 胸. |
+| `ja-idioms-35.options[3].meaning` | 顔 = face |  |  | 顔 = muka |
+| `ja-idioms-35.options[3].why` | English or Malay may use this body part, but Japanese uses 胸. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 胸. |
+| `ja-idioms-35.rule` | 腰が低い = be modest. 胸を張る = be proud and confident. 気が合う = get on well. 気をつける = be careful. |  |  | 腰が低い = rendah diri. 胸を張る = bangga dan yakin. 気が合う = serasi. 気をつける = berhati-hati. |
+| `ja-idioms-36.rule` | 腰が低い = be modest. 胸を張る = be proud and confident. 気が合う = get on well. 気をつける = be careful. |  |  | 腰が低い = rendah diri. 胸を張る = bangga dan yakin. 気が合う = serasi. 気をつける = berhati-hati. |
+| `ja-idioms-37.rule` | 足を運ぶ = go in person. 足が出る = go over budget. 腹が立つ = get angry. 腹を割る = speak openly. |  |  | 足を運ぶ = pergi sendiri. 足が出る = lebih belanja. 腹が立つ = marah. 腹を割る = berterus terang. |
+| `ja-idioms-38.rule` | 足を運ぶ = go in person. 足が出る = go over budget. 腹が立つ = get angry. 腹を割る = speak openly. |  |  | 足を運ぶ = pergi sendiri. 足が出る = lebih belanja. 腹が立つ = marah. 腹を割る = berterus terang. |
+| `ja-idioms-39.options[1].meaning` | 目 = eye |  |  | 目 = mata |
+| `ja-idioms-39.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-39.options[2].meaning` | 口 = mouth |  |  | 口 = mulut |
+| `ja-idioms-39.options[2].why` | English or Malay may use this body part, but Japanese uses 目. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 目. |
+| `ja-idioms-39.options[3].meaning` | 腹 = belly |  |  | 腹 = perut |
+| `ja-idioms-39.options[3].why` | English or Malay may use this body part, but Japanese uses 目. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 目. |
+| `ja-idioms-39.rule` | 目を通す = look through. 目が回る = be dizzy or terribly busy. 目がない = love something. 目に入る = come into view. 目を疑う = not believe your eyes. |  |  | 目を通す = membaca sepintas lalu. 目が回る = pening atau terlalu sibuk. 目がない = sangat suka. 目に入る = ternampak. 目を疑う = tidak percaya apa yang dilihat. |
+| `ja-idioms-40.options[1].meaning` | 手 = hand |  |  | 手 = tangan |
+| `ja-idioms-40.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-40.options[2].meaning` | 耳 = ear |  |  | 耳 = telinga |
+| `ja-idioms-40.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-40.options[3].meaning` | 顔 = face |  |  | 顔 = muka |
+| `ja-idioms-40.options[3].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-40.rule` | 手を貸す = help. 手が離せない = be too busy to stop. 手がかかる = need a lot of care. 手を抜く = cut corners. 手を打つ = take action. |  |  | 手を貸す = menolong. 手が離せない = terlalu sibuk untuk berhenti. 手がかかる = memerlukan banyak jagaan. 手を抜く = buat kerja sambil lewa. 手を打つ = mengambil tindakan. |
+| `ja-idioms-41.options[1].meaning` | 目を疑いました = couldn't believe my eyes |  |  | 目を疑いました = tidak percaya apa yang dilihat |
+| `ja-idioms-41.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-41.options[2].meaning` | 目を閉じました = closed my eyes |  |  | 目を閉じました = menutup mata |
+| `ja-idioms-41.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-41.options[3].meaning` | 目を食べました = a phrase nobody uses |  |  | 目を食べました = ungkapan yang tidak digunakan |
+| `ja-idioms-41.options[3].why` | Idioms are fixed. 目を食べました isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 目を食べました tidak digunakan di sini. |
+| `ja-idioms-41.rule` | 目を通す = look through. 目が回る = be dizzy or terribly busy. 目がない = love something. 目に入る = come into view. 目を疑う = not believe your eyes. |  |  | 目を通す = membaca sepintas lalu. 目が回る = pening atau terlalu sibuk. 目がない = sangat suka. 目に入る = ternampak. 目を疑う = tidak percaya apa yang dilihat. |
+| `ja-idioms-42.options[1].meaning` | 口 = mouth |  |  | 口 = mulut |
+| `ja-idioms-42.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-42.options[2].meaning` | 腹 = belly |  |  | 腹 = perut |
+| `ja-idioms-42.options[2].why` | English or Malay may use this body part, but Japanese uses 口. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 口. |
+| `ja-idioms-42.options[3].meaning` | 鼻 = nose |  |  | 鼻 = hidung |
+| `ja-idioms-42.options[3].why` | English or Malay may use this body part, but Japanese uses 口. |  |  | Bahasa lain mungkin guna anggota ini, tetapi bahasa Jepun menggunakan 口. |
+| `ja-idioms-42.rule` | 顔が広い = know many people. 顔を出す = drop in. 口が堅い = can keep a secret. 口に合う = suit one's taste. 口を出す = interfere. 口をそろえる = all say the same. |  |  | 顔が広い = kenal ramai orang. 顔を出す = singgah sekejap. 口が堅い = pandai menyimpan rahsia. 口に合う = kena dengan selera. 口を出す = masuk campur. 口をそろえる = sebulat suara. |
+| `ja-idioms-43.options[1].meaning` | 口をそろえて = all saying the same thing |  |  | 口をそろえて = sebulat suara |
+| `ja-idioms-43.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-43.options[2].meaning` | 口を滑らせて = letting a secret slip |  |  | 口を滑らせて = terlepas cakap |
+| `ja-idioms-43.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-43.options[3].meaning` | 口を並べて = a phrase nobody uses |  |  | 口を並べて = ungkapan yang tidak digunakan |
+| `ja-idioms-43.options[3].why` | Idioms are fixed. 口を並べて isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 口を並べて tidak digunakan di sini. |
+| `ja-idioms-43.rule` | 顔が広い = know many people. 顔を出す = drop in. 口が堅い = can keep a secret. 口に合う = suit one's taste. 口を出す = interfere. 口をそろえる = all say the same. |  |  | 顔が広い = kenal ramai orang. 顔を出す = singgah sekejap. 口が堅い = pandai menyimpan rahsia. 口に合う = kena dengan selera. 口を出す = masuk campur. 口をそろえる = sebulat suara. |
+| `ja-idioms-44.options[1].meaning` | 手を打つ = take action |  |  | 手を打つ = mengambil tindakan |
+| `ja-idioms-44.options[1].why` | It fits the situation, and the words are fixed. |  |  | Ini sesuai dengan keadaan, dan bentuknya tetap. |
+| `ja-idioms-44.options[2].meaning` | 手を焼く = have trouble with |  |  | 手を焼く = susah hendak menguruskan |
+| `ja-idioms-44.options[2].why` | This is a real idiom, but its meaning doesn't fit here. |  |  | Ini memang simpulan bahasa, tetapi maknanya tidak sesuai di sini. |
+| `ja-idioms-44.options[3].meaning` | 手を足す = a phrase nobody uses |  |  | 手を足す = ungkapan yang tidak digunakan |
+| `ja-idioms-44.options[3].why` | Idioms are fixed. 手を足す isn't said here. |  |  | Simpulan bahasa bentuknya tetap. 手を足す tidak digunakan di sini. |
+| `ja-idioms-44.rule` | 手を貸す = help. 手が離せない = be too busy to stop. 手がかかる = need a lot of care. 手を抜く = cut corners. 手を打つ = take action. |  |  | 手を貸す = menolong. 手が離せない = terlalu sibuk untuk berhenti. 手がかかる = memerlukan banyak jagaan. 手を抜く = buat kerja sambil lewa. 手を打つ = mengambil tindakan. |
+| `ja-idioms-45.rule` | 腰が低い = be modest. 胸を張る = be proud and confident. 気が合う = get on well. 気をつける = be careful. |  |  | 腰が低い = rendah diri. 胸を張る = bangga dan yakin. 気が合う = serasi. 気をつける = berhati-hati. |
+
+## focus (ja): ja-joining
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-joining.title` | Joining ideas: から, のに, たら, まで | 文をつなぐ：から・のに・たら・まで | Joining ideas: から, のに, たら, まで | Menyambung idea: から, のに, たら, まで |
+| `ja-joining.summary` | Because, although, when, if, until. In Japanese the joining word goes at the end of the first part, not at the start as kerana, walaupun and kalau do. | 理由・逆接・時・条件。日本語ではつなぐ言葉が前の文の終わりに来ます。マレー語の kerana, walaupun, kalau は始めに来ます。 | Reason, contrast, time, condition. In Japanese the connector comes at the end of the first clause; Malay kerana, walaupun, kalau come first. | Sebab, walaupun, apabila, kalau, sehingga. Dalam bahasa Jepun kata hubung berada di hujung bahagian pertama, bukan di awal seperti kerana, walaupun dan kalau. |
+| `ja-joining.topics.reason` | Because, so, thanks to | 理由：から・ので・ために | Reason | Sebab: から, ので, ために |
+| `ja-joining.topics.contrast` | Although, but, even if | 逆接：のに・けれど・ても | Contrast | Walaupun: のに, けれど, ても |
+| `ja-joining.topics.time` | When, before, while, until | 時：とき・前に・ながら・まで | Time | Masa: とき, 前に, ながら, まで |
+| `ja-joining.topics.condition` | If and when: たら, ば, なら, と | 条件：たら・ば・なら・と | Condition | Kalau: たら, ば, なら, と |
+| `ja-joining-01.options[1].meaning` | ので = because, softer |  |  | ので = kerana, lebih lembut |
+| `ja-joining-01.options[1].why` | ので joins the reason to the result here. |  |  | ので menyambung sebab dengan hasilnya di sini. |
+| `ja-joining-01.options[2].meaning` | のに = although |  |  | のに = walaupun |
+| `ja-joining-01.options[2].why` | のに says the opposite: a surprise. Here the result is what you expect. |  |  | のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-01.options[3].meaning` | までに = by, no later than |  |  | までに = selewat-lewatnya |
+| `ja-joining-01.options[3].why` | までに has a different meaning here. |  |  | までに maknanya lain di sini. |
+| `ja-joining-01.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-02.options[1].meaning` | から = because; after a verb or adjective |  |  | から = kerana; selepas kata kerja atau adjektif |
+| `ja-joining-02.options[1].why` | から joins the reason to the result here. |  |  | から menyambung sebab dengan hasilnya di sini. |
+| `ja-joining-02.options[2].meaning` | でも = but, starting a new sentence; even |  |  | でも = tetapi, memulakan ayat baharu; walaupun |
+| `ja-joining-02.options[2].why` | This word starts a new sentence. It can't join two parts. |  |  | Perkataan ini memulakan ayat baharu. Ia tidak boleh menyambung dua bahagian. |
+| `ja-joining-02.options[3].meaning` | のに = although |  |  | のに = walaupun |
+| `ja-joining-02.options[3].why` | のに says the opposite: a surprise. Here the result is what you expect. |  |  | のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-02.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-03.options[1].meaning` | なので = because, after a noun |  |  | なので = kerana, selepas kata nama |
+| `ja-joining-03.options[1].why` | なので joins the reason to the result here. |  |  | なので menyambung sebab dengan hasilnya di sini. |
+| `ja-joining-03.options[2].meaning` | だので = a wrong form of なので |  |  | だので = bentuk salah bagi なので |
+| `ja-joining-03.options[2].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-03.options[3].meaning` | なのに = although, after a noun |  |  | なのに = walaupun, selepas kata nama |
+| `ja-joining-03.options[3].why` | なのに says the opposite: a surprise. Here the result is what you expect. |  |  | なのに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-03.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-04.options[1].meaning` | のおかげで = thanks to |  |  | のおかげで = berkat |
+| `ja-joining-04.options[1].why` | のおかげで joins the reason to the result here. |  |  | のおかげで menyambung sebab dengan hasilnya di sini. |
+| `ja-joining-04.options[2].meaning` | のせいで = because of, for a bad result |  |  | のせいで = gara-gara, untuk hasil buruk |
+| `ja-joining-04.options[2].why` | のせいで blames something for a bad result. |  |  | のせいで menyalahkan sesuatu atas hasil yang buruk. |
+| `ja-joining-04.options[3].meaning` | のなのに = a doubled form |  |  | のなのに = bentuk berganda |
+| `ja-joining-04.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-04.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-05.options[1].meaning` | ために = in order to |  |  | ために = untuk, supaya |
+| `ja-joining-05.options[1].why` | ために shows the aim. |  |  | ために menunjukkan tujuan. |
+| `ja-joining-05.options[2].meaning` | けれど = but |  |  | けれど = tetapi |
+| `ja-joining-05.options[2].why` | けれど says the opposite: a surprise. Here the result is what you expect. |  |  | けれど bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-05.options[3].meaning` | ながら = while doing, same person |  |  | ながら = sambil |
+| `ja-joining-05.options[3].why` | ながら has a different meaning here. |  |  | ながら maknanya lain di sini. |
+| `ja-joining-05.rule` | Verb + ために = in order to do it. Verb + ように = so that it becomes possible or happens. |  |  | Kata kerja + ために = untuk melakukannya. Kata kerja + ように = supaya menjadi boleh atau berlaku. |
+| `ja-joining-06.options[1].meaning` | ように = so that |  |  | ように = supaya |
+| `ja-joining-06.options[1].why` | ように shows the aim. |  |  | ように menunjukkan tujuan. |
+| `ja-joining-06.options[2].meaning` | けれど = but |  |  | けれど = tetapi |
+| `ja-joining-06.options[2].why` | けれど says the opposite: a surprise. Here the result is what you expect. |  |  | けれど bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-06.options[3].meaning` | ので = because, softer |  |  | ので = kerana, lebih lembut |
+| `ja-joining-06.options[3].why` | ので gives a reason. Here it is the aim, so use ように. |  |  | ので memberi sebab. Di sini ia tujuan, jadi guna ように. |
+| `ja-joining-06.rule` | Verb + ために = in order to do it. Verb + ように = so that it becomes possible or happens. |  |  | Kata kerja + ために = untuk melakukannya. Kata kerja + ように = supaya menjadi boleh atau berlaku. |
+| `ja-joining-07.options[1].meaning` | につき = on account of, on notices |  |  | につき = disebabkan, pada notis |
+| `ja-joining-07.options[1].why` | につき joins the reason to the result here. |  |  | につき menyambung sebab dengan hasilnya di sini. |
+| `ja-joining-07.options[2].meaning` | に対して = in contrast to; towards |  |  | に対して = berbanding; terhadap |
+| `ja-joining-07.options[2].why` | に対して has a different meaning here. |  |  | に対して maknanya lain di sini. |
+| `ja-joining-07.options[3].meaning` | のに = although |  |  | のに = walaupun |
+| `ja-joining-07.options[3].why` | のに says the opposite: a surprise. Here the result is what you expect. |  |  | のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-07.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-08.options[1].meaning` | ため = because of, formal |  |  | ため = disebabkan, rasmi |
+| `ja-joining-08.options[1].why` | ため joins the reason to the result here. |  |  | ため menyambung sebab dengan hasilnya di sini. |
+| `ja-joining-08.options[2].meaning` | ものの = although, written style |  |  | ものの = walaupun, gaya bertulis |
+| `ja-joining-08.options[2].why` | ものの says the opposite: a surprise. Here the result is what you expect. |  |  | ものの bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-08.options[3].meaning` | くせに = although, with blame |  |  | くせに = walaupun, dengan nada menyalahkan |
+| `ja-joining-08.options[3].why` | くせに says the opposite: a surprise. Here the result is what you expect. |  |  | くせに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-08.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-09.options[1].meaning` | から = because; after a verb or adjective |  |  | から = kerana; selepas kata kerja atau adjektif |
+| `ja-joining-09.options[1].why` | から joins the reason to the result here. |  |  | から menyambung sebab dengan hasilnya di sini. |
+| `ja-joining-09.options[2].meaning` | でも = but, starting a new sentence; even |  |  | でも = tetapi, memulakan ayat baharu; walaupun |
+| `ja-joining-09.options[2].why` | This word starts a new sentence. It can't join two parts. |  |  | Perkataan ini memulakan ayat baharu. Ia tidak boleh menyambung dua bahagian. |
+| `ja-joining-09.options[3].meaning` | のに = although |  |  | のに = walaupun |
+| `ja-joining-09.options[3].why` | のに says the opposite: a surprise. Here the result is what you expect. |  |  | のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-09.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-10.options[1].meaning` | せいで = because of, for a bad result |  |  | せいで = gara-gara, untuk hasil buruk |
+| `ja-joining-10.options[1].why` | せいで joins the reason to the result here. |  |  | せいで menyambung sebab dengan hasilnya di sini. |
+| `ja-joining-10.options[2].meaning` | ように = so that |  |  | ように = supaya |
+| `ja-joining-10.options[2].why` | ように has a different meaning here. |  |  | ように maknanya lain di sini. |
+| `ja-joining-10.options[3].meaning` | のに = although |  |  | のに = walaupun |
+| `ja-joining-10.options[3].why` | のに says the opposite: a surprise. Here the result is what you expect. |  |  | のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-10.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-11.options[1].meaning` | ように = so that |  |  | ように = supaya |
+| `ja-joining-11.options[1].why` | ように shows the aim. |  |  | ように menunjukkan tujuan. |
+| `ja-joining-11.options[2].meaning` | ものの = although, written style |  |  | ものの = walaupun, gaya bertulis |
+| `ja-joining-11.options[2].why` | ものの says the opposite: a surprise. Here the result is what you expect. |  |  | ものの bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-11.options[3].meaning` | くせに = although, with blame |  |  | くせに = walaupun, dengan nada menyalahkan |
+| `ja-joining-11.options[3].why` | くせに says the opposite: a surprise. Here the result is what you expect. |  |  | くせに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-11.rule` | Verb + ために = in order to do it. Verb + ように = so that it becomes possible or happens. |  |  | Kata kerja + ために = untuk melakukannya. Kata kerja + ように = supaya menjadi boleh atau berlaku. |
+| `ja-joining-12.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-13.rule` | Verb + ために = in order to do it. Verb + ように = so that it becomes possible or happens. |  |  | Kata kerja + ために = untuk melakukannya. Kata kerja + ように = supaya menjadi boleh atau berlaku. |
+| `ja-joining-14.rule` | から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one. |  |  | から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk. |
+| `ja-joining-15.options[1].meaning` | 高いのに = although it is expensive |  |  | 高いのに = walaupun mahal |
+| `ja-joining-15.options[1].why` | 高いのに shows that the second part is not what you would expect. |  |  | 高いのに menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-15.options[2].meaning` | 高いから = because it is expensive |  |  | 高いから = kerana mahal |
+| `ja-joining-15.options[2].why` | 高いから says the result is natural. Here it is a surprise. |  |  | 高いから bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan. |
+| `ja-joining-15.options[3].meaning` | 高いなら = if it is expensive |  |  | 高いなら = kalau mahal |
+| `ja-joining-15.options[3].why` | 高いなら has a different meaning here. |  |  | 高いなら maknanya lain di sini. |
+| `ja-joining-15.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-16.options[1].meaning` | けれど = but |  |  | けれど = tetapi |
+| `ja-joining-16.options[1].why` | けれど shows that the second part is not what you would expect. |  |  | けれど menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-16.options[2].meaning` | ので = because, softer |  |  | ので = kerana, lebih lembut |
+| `ja-joining-16.options[2].why` | ので says the result is natural. Here it is a surprise. |  |  | ので bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan. |
+| `ja-joining-16.options[3].meaning` | ために = in order to |  |  | ために = untuk, supaya |
+| `ja-joining-16.options[3].why` | ために says the result is natural. Here it is a surprise. |  |  | ために bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan. |
+| `ja-joining-16.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-17.options[1].meaning` | なのに = although, after a noun |  |  | なのに = walaupun, selepas kata nama |
+| `ja-joining-17.options[1].why` | なのに shows that the second part is not what you would expect. |  |  | なのに menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-17.options[2].meaning` | なので = because, after a noun |  |  | なので = kerana, selepas kata nama |
+| `ja-joining-17.options[2].why` | なので says the result is natural. Here it is a surprise. |  |  | なので bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan. |
+| `ja-joining-17.options[3].meaning` | のおかげで = thanks to |  |  | のおかげで = berkat |
+| `ja-joining-17.options[3].why` | のおかげで is for a good result. |  |  | のおかげで untuk hasil yang baik. |
+| `ja-joining-17.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-18.options[1].meaning` | 降っても = even if it rains |  |  | 降っても = walaupun hujan |
+| `ja-joining-18.options[1].why` | 降っても shows that the second part is not what you would expect. |  |  | 降っても menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-18.options[2].meaning` | 降ったら = if it rains |  |  | 降ったら = kalau hujan |
+| `ja-joining-18.options[2].why` | 降ったら would mean the match happens only if it rains. |  |  | 降ったら bermaksud perlawanan diadakan hanya kalau hujan. |
+| `ja-joining-18.options[3].meaning` | 降るので = because it rains |  |  | 降るので = kerana hujan |
+| `ja-joining-18.options[3].why` | 降るので says the result is natural. Here it is a surprise. |  |  | 降るので bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan. |
+| `ja-joining-18.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-19.options[1].meaning` | のに = although |  |  | のに = walaupun |
+| `ja-joining-19.options[1].why` | のに shows that the second part is not what you would expect. |  |  | のに menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-19.options[2].meaning` | から = because; after a verb or adjective |  |  | から = kerana; selepas kata kerja atau adjektif |
+| `ja-joining-19.options[2].why` | から says the result is natural. Here it is a surprise. |  |  | から bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan. |
+| `ja-joining-19.options[3].meaning` | までに = by, no later than |  |  | までに = selewat-lewatnya |
+| `ja-joining-19.options[3].why` | までに has a different meaning here. |  |  | までに maknanya lain di sini. |
+| `ja-joining-19.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-20.options[1].meaning` | のに = although |  |  | のに = walaupun |
+| `ja-joining-20.options[1].why` | のに shows that the second part is not what you would expect. |  |  | のに menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-20.options[2].meaning` | ので = because, softer |  |  | ので = kerana, lebih lembut |
+| `ja-joining-20.options[2].why` | ので says the result is natural. Here it is a surprise. |  |  | ので bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan. |
+| `ja-joining-20.options[3].meaning` | ように = so that |  |  | ように = supaya |
+| `ja-joining-20.options[3].why` | ように has a different meaning here. |  |  | ように maknanya lain di sini. |
+| `ja-joining-20.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-21.options[1].meaning` | 押しても = even if you press it |  |  | 押しても = walaupun ditekan |
+| `ja-joining-21.options[1].why` | 押しても shows that the second part is not what you would expect. |  |  | 押しても menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-21.options[2].meaning` | 押すなら = if you are going to press it |  |  | 押すなら = kalau hendak menekan |
+| `ja-joining-21.options[2].why` | 押すなら has a different meaning here. |  |  | 押すなら maknanya lain di sini. |
+| `ja-joining-21.options[3].meaning` | 押して = press, and |  |  | 押して = tekan, lalu |
+| `ja-joining-21.options[3].why` | 押して has a different meaning here. |  |  | 押して maknanya lain di sini. |
+| `ja-joining-21.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-22.options[1].meaning` | ものの = although, written style |  |  | ものの = walaupun, gaya bertulis |
+| `ja-joining-22.options[1].why` | ものの shows that the second part is not what you would expect. |  |  | ものの menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-22.options[2].meaning` | ため = because of, formal |  |  | ため = disebabkan, rasmi |
+| `ja-joining-22.options[2].why` | ため says the result is natural. Here it is a surprise. |  |  | ため bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan. |
+| `ja-joining-22.options[3].meaning` | につき = on account of, on notices |  |  | につき = disebabkan, pada notis |
+| `ja-joining-22.options[3].why` | につき says the result is natural. Here it is a surprise. |  |  | につき bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan. |
+| `ja-joining-22.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-23.options[1].meaning` | にもかかわらず = in spite of, formal |  |  | にもかかわらず = walaupun, rasmi |
+| `ja-joining-23.options[1].why` | にもかかわらず shows that the second part is not what you would expect. |  |  | にもかかわらず menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-23.options[2].meaning` | おかげで = thanks to |  |  | おかげで = berkat |
+| `ja-joining-23.options[2].why` | おかげで is for a good result. |  |  | おかげで untuk hasil yang baik. |
+| `ja-joining-23.options[3].meaning` | せいで = because of, for a bad result |  |  | せいで = gara-gara, untuk hasil buruk |
+| `ja-joining-23.options[3].why` | せいで blames something for a bad result. |  |  | せいで menyalahkan sesuatu atas hasil yang buruk. |
+| `ja-joining-23.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-24.options[1].meaning` | のに対して = in contrast to; whereas |  |  | のに対して = manakala; berbanding |
+| `ja-joining-24.options[1].why` | のに対して shows that the second part is not what you would expect. |  |  | のに対して menunjukkan bahagian kedua tidak seperti yang dijangka. |
+| `ja-joining-24.options[2].meaning` | おかげで = thanks to |  |  | おかげで = berkat |
+| `ja-joining-24.options[2].why` | おかげで is for a good result. |  |  | おかげで untuk hasil yang baik. |
+| `ja-joining-24.options[3].meaning` | とたん = the very moment, by surprise |  |  | とたん = sebaik sahaja, secara mengejut |
+| `ja-joining-24.options[3].why` | とたん has a different meaning here. |  |  | とたん maknanya lain di sini. |
+| `ja-joining-24.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-25.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-26.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-27.rule` | のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに. |  |  | のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに. |
+| `ja-joining-28.options[1].meaning` | 食べる前に = before eating |  |  | 食べる前に = sebelum makan |
+| `ja-joining-28.options[1].why` | 食べる前に puts the two actions in the right order in time. |  |  | 食べる前に meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-28.options[2].meaning` | 食べた前に = a wrong form: 前に takes the dictionary form |  |  | 食べた前に = bentuk salah; 前に memerlukan bentuk kamus |
+| `ja-joining-28.options[2].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-28.options[3].meaning` | 食べて前に = a wrong form: 前に takes the dictionary form |  |  | 食べて前に = bentuk salah; 前に memerlukan bentuk kamus |
+| `ja-joining-28.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-28.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-29.options[1].meaning` | 終わった後で = after it ends |  |  | 終わった後で = selepas tamat |
+| `ja-joining-29.options[1].why` | 終わった後で puts the two actions in the right order in time. |  |  | 終わった後で meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-29.options[2].meaning` | 終わる後で = a wrong form: 後で takes the た form |  |  | 終わる後で = bentuk salah; 後で memerlukan bentuk た |
+| `ja-joining-29.options[2].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-29.options[3].meaning` | 終わって前に = a wrong form |  |  | 終わって前に = bentuk salah |
+| `ja-joining-29.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-29.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-30.options[1].meaning` | 聞きながら = while listening |  |  | 聞きながら = sambil mendengar |
+| `ja-joining-30.options[1].why` | 聞きながら puts the two actions in the right order in time. |  |  | 聞きながら meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-30.options[2].meaning` | 聞くながら = a wrong form: ながら takes the ます stem |  |  | 聞くながら = bentuk salah; ながら memerlukan kata dasar ます |
+| `ja-joining-30.options[2].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-30.options[3].meaning` | 聞いてながら = a wrong form: ながら takes the ます stem |  |  | 聞いてながら = bentuk salah; ながら memerlukan kata dasar ます |
+| `ja-joining-30.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-30.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-31.options[1].meaning` | までに = by, no later than |  |  | までに = selewat-lewatnya |
+| `ja-joining-31.options[1].why` | までに puts the two actions in the right order in time. |  |  | までに meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-31.options[2].meaning` | まで = until |  |  | まで = sehingga |
+| `ja-joining-31.options[2].why` | まで means it goes on all the time. Here it is a deadline. |  |  | まで bermaksud berterusan. Di sini ia tarikh akhir. |
+| `ja-joining-31.options[3].meaning` | 間 = while, all through |  |  | 間 = sepanjang masa |
+| `ja-joining-31.options[3].why` | 間 has a different meaning here. |  |  | 間 maknanya lain di sini. |
+| `ja-joining-31.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-32.options[1].meaning` | まで = until |  |  | まで = sehingga |
+| `ja-joining-32.options[1].why` | まで puts the two actions in the right order in time. |  |  | まで meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-32.options[2].meaning` | までに = by, no later than |  |  | までに = selewat-lewatnya |
+| `ja-joining-32.options[2].why` | までに is for a deadline. Here the action goes on all the time. |  |  | までに untuk tarikh akhir. Di sini perbuatan itu berterusan. |
+| `ja-joining-32.options[3].meaning` | 後で = after |  |  | 後で = selepas |
+| `ja-joining-32.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-32.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-33.options[1].meaning` | 間に = during, at some point in |  |  | 間に = semasa, pada satu ketika |
+| `ja-joining-33.options[1].why` | 間に puts the two actions in the right order in time. |  |  | 間に meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-33.options[2].meaning` | ながら = while doing, same person |  |  | ながら = sambil |
+| `ja-joining-33.options[2].why` | ながら has a different meaning here. |  |  | ながら maknanya lain di sini. |
+| `ja-joining-33.options[3].meaning` | までに = by, no later than |  |  | までに = selewat-lewatnya |
+| `ja-joining-33.options[3].why` | までに has a different meaning here. |  |  | までに maknanya lain di sini. |
+| `ja-joining-33.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-34.options[1].meaning` | とき = when |  |  | とき = apabila, semasa |
+| `ja-joining-34.options[1].why` | とき puts the two actions in the right order in time. |  |  | とき meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-34.options[2].meaning` | ながら = while doing, same person |  |  | ながら = sambil |
+| `ja-joining-34.options[2].why` | ながら has a different meaning here. |  |  | ながら maknanya lain di sini. |
+| `ja-joining-34.options[3].meaning` | まで = until |  |  | まで = sehingga |
+| `ja-joining-34.options[3].why` | まで has a different meaning here. |  |  | まで maknanya lain di sini. |
+| `ja-joining-34.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-35.options[1].meaning` | うちに = while it is still |  |  | うちに = selagi masih |
+| `ja-joining-35.options[1].why` | うちに puts the two actions in the right order in time. |  |  | うちに meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-35.options[2].meaning` | ながら = while doing, same person |  |  | ながら = sambil |
+| `ja-joining-35.options[2].why` | ながら has a different meaning here. |  |  | ながら maknanya lain di sini. |
+| `ja-joining-35.options[3].meaning` | 後で = after |  |  | 後で = selepas |
+| `ja-joining-35.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-35.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-36.options[1].meaning` | 次第 = as soon as |  |  | 次第 = sebaik sahaja |
+| `ja-joining-36.options[1].why` | 次第 puts the two actions in the right order in time. |  |  | 次第 meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-36.options[2].meaning` | とたん = the very moment, by surprise |  |  | とたん = sebaik sahaja, secara mengejut |
+| `ja-joining-36.options[2].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-36.options[3].meaning` | 限り = as long as |  |  | 限り = selagi |
+| `ja-joining-36.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-36.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-37.options[1].meaning` | とたん = the very moment, by surprise |  |  | とたん = sebaik sahaja, secara mengejut |
+| `ja-joining-37.options[1].why` | とたん puts the two actions in the right order in time. |  |  | とたん meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-37.options[2].meaning` | 限り = as long as |  |  | 限り = selagi |
+| `ja-joining-37.options[2].why` | 限り has a different meaning here. |  |  | 限り maknanya lain di sini. |
+| `ja-joining-37.options[3].meaning` | までに = by, no later than |  |  | までに = selewat-lewatnya |
+| `ja-joining-37.options[3].why` | までに has a different meaning here. |  |  | までに maknanya lain di sini. |
+| `ja-joining-37.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-38.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-39.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-40.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+| `ja-joining-41.options[1].meaning` | 着いたら = when you arrive |  |  | 着いたら = apabila sampai |
+| `ja-joining-41.options[1].why` | 着いたら fits this kind of "if". |  |  | 着いたら sesuai dengan jenis "kalau" ini. |
+| `ja-joining-41.options[2].meaning` | 着くと = whenever you arrive |  |  | 着くと = setiap kali sampai |
+| `ja-joining-41.options[2].why` | 着くと is for what always happens, so no request or plan can follow it. |  |  | 着くと untuk perkara yang sentiasa berlaku, jadi permintaan atau rancangan tidak boleh mengikutinya. |
+| `ja-joining-41.options[3].meaning` | 着いて = arrive, and |  |  | 着いて = sampai, lalu |
+| `ja-joining-41.options[3].why` | 着いて has a different meaning here. |  |  | 着いて maknanya lain di sini. |
+| `ja-joining-41.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-42.options[1].meaning` | 押すと = if you press it, always |  |  | 押すと = kalau ditekan, sentiasa |
+| `ja-joining-42.options[1].why` | 押すと fits this kind of "if". |  |  | 押すと sesuai dengan jenis "kalau" ini. |
+| `ja-joining-42.options[2].meaning` | 押しても = even if you press it |  |  | 押しても = walaupun ditekan |
+| `ja-joining-42.options[2].why` | 押しても says the opposite: a surprise. Here the result is what you expect. |  |  | 押しても bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-42.options[3].meaning` | 押すなら = if you are going to press it |  |  | 押すなら = kalau hendak menekan |
+| `ja-joining-42.options[3].why` | 押すなら has a different meaning here. |  |  | 押すなら maknanya lain di sini. |
+| `ja-joining-42.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-43.options[1].meaning` | 安ければ = if it is cheap |  |  | 安ければ = kalau murah |
+| `ja-joining-43.options[1].why` | 安ければ fits this kind of "if". |  |  | 安ければ sesuai dengan jenis "kalau" ini. |
+| `ja-joining-43.options[2].meaning` | 安いければ = a wrong form of 安ければ |  |  | 安いければ = bentuk salah bagi 安ければ |
+| `ja-joining-43.options[2].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-43.options[3].meaning` | 安いれば = a wrong form of 安ければ |  |  | 安いれば = bentuk salah bagi 安ければ |
+| `ja-joining-43.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-43.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-44.options[1].meaning` | なら = if it is as you say |  |  | なら = kalau begitu |
+| `ja-joining-44.options[1].why` | なら fits this kind of "if". |  |  | なら sesuai dengan jenis "kalau" ini. |
+| `ja-joining-44.options[2].meaning` | と = if, whenever it always happens |  |  | と = kalau, setiap kali |
+| `ja-joining-44.options[2].why` | と has a different meaning here. |  |  | と maknanya lain di sini. |
+| `ja-joining-44.options[3].meaning` | まで = until |  |  | まで = sehingga |
+| `ja-joining-44.options[3].why` | まで has a different meaning here. |  |  | まで maknanya lain di sini. |
+| `ja-joining-44.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-45.options[1].meaning` | 場合は = in case of |  |  | 場合は = dalam keadaan |
+| `ja-joining-45.options[1].why` | 場合は fits this kind of "if". |  |  | 場合は sesuai dengan jenis "kalau" ini. |
+| `ja-joining-45.options[2].meaning` | とたん = the very moment, by surprise |  |  | とたん = sebaik sahaja, secara mengejut |
+| `ja-joining-45.options[2].why` | とたん has a different meaning here. |  |  | とたん maknanya lain di sini. |
+| `ja-joining-45.options[3].meaning` | のに = although |  |  | のに = walaupun |
+| `ja-joining-45.options[3].why` | のに says the opposite: a surprise. Here the result is what you expect. |  |  | のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-45.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-46.options[1].meaning` | よかったら = if it is good |  |  | よかったら = kalau baik |
+| `ja-joining-46.options[1].why` | よかったら fits this kind of "if". |  |  | よかったら sesuai dengan jenis "kalau" ini. |
+| `ja-joining-46.options[2].meaning` | いいだったら = a wrong form of よかったら |  |  | いいだったら = bentuk salah bagi よかったら |
+| `ja-joining-46.options[2].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-46.options[3].meaning` | よくたら = a wrong form of よかったら |  |  | よくたら = bentuk salah bagi よかったら |
+| `ja-joining-46.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-46.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-47.options[1].meaning` | 行くと = if you go, you will find |  |  | 行くと = kalau pergi, nescaya jumpa |
+| `ja-joining-47.options[1].why` | 行くと fits this kind of "if". |  |  | 行くと sesuai dengan jenis "kalau" ini. |
+| `ja-joining-47.options[2].meaning` | 行くのに = although you go; for going |  |  | 行くのに = walaupun pergi; untuk pergi |
+| `ja-joining-47.options[2].why` | 行くのに says the opposite: a surprise. Here the result is what you expect. |  |  | 行くのに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-47.options[3].meaning` | 行きながら = while going |  |  | 行きながら = sambil pergi |
+| `ja-joining-47.options[3].why` | 行きながら has a different meaning here. |  |  | 行きながら maknanya lain di sini. |
+| `ja-joining-47.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-48.options[1].meaning` | 限り = as long as |  |  | 限り = selagi |
+| `ja-joining-48.options[1].why` | 限り fits this kind of "if". |  |  | 限り sesuai dengan jenis "kalau" ini. |
+| `ja-joining-48.options[2].meaning` | 次第 = as soon as |  |  | 次第 = sebaik sahaja |
+| `ja-joining-48.options[2].why` | 次第 has a different meaning here. |  |  | 次第 maknanya lain di sini. |
+| `ja-joining-48.options[3].meaning` | くせに = although, with blame |  |  | くせに = walaupun, dengan nada menyalahkan |
+| `ja-joining-48.options[3].why` | くせに says the opposite: a surprise. Here the result is what you expect. |  |  | くせに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-48.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-49.options[1].meaning` | なければ = if not, unless |  |  | なければ = jika tidak |
+| `ja-joining-49.options[1].why` | なければ fits this kind of "if". |  |  | なければ sesuai dengan jenis "kalau" ini. |
+| `ja-joining-49.options[2].meaning` | ないのに = although not |  |  | ないのに = walaupun tidak |
+| `ja-joining-49.options[2].why` | ないのに says the opposite: a surprise. Here the result is what you expect. |  |  | ないのに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka. |
+| `ja-joining-49.options[3].meaning` | なくて = not, and so |  |  | なくて = tidak, lalu |
+| `ja-joining-49.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-49.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-50.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-51.rule` | たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said. |  |  | たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi. |
+| `ja-joining-52.options[1].meaning` | てから = after doing |  |  | てから = selepas melakukan |
+| `ja-joining-52.options[1].why` | てから puts the two actions in the right order in time. |  |  | てから meletakkan dua perbuatan itu pada masa yang betul. |
+| `ja-joining-52.options[2].meaning` | ながら = while doing, same person |  |  | ながら = sambil |
+| `ja-joining-52.options[2].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-52.options[3].meaning` | とたん = the very moment, by surprise |  |  | とたん = sebaik sahaja, secara mengejut |
+| `ja-joining-52.options[3].why` | The form before the joining word is wrong. |  |  | Bentuk sebelum kata hubung ini salah. |
+| `ja-joining-52.rule` | Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by. |  |  | Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya. |
+
+## focus (ja): ja-must-might
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-must-might.title` | Must, may, should, might | しなければ・してもいい・したほうがいい・かもしれない | Must, may, should, might | Mesti, boleh, patut, mungkin |
+| `ja-must-might.summary` | なければならない, なくてもいい, てはいけない, たほうがいい, かもしれない, はず. Malay has one short word for each; Japanese puts it at the end of the verb. | 義務・許可・助言・推量。マレー語では mesti, boleh, patut, mungkin と一語ですが、日本語では動詞の終わりにつけます。 | Obligation, permission, advice, conjecture. One word each in Malay; attached to the verb ending in Japanese. | なければならない, なくてもいい, てはいけない, たほうがいい, かもしれない, はず. Bahasa Melayu ada satu perkataan pendek; bahasa Jepun meletakkannya di hujung kata kerja. |
+| `ja-must-might.topics.must` | Must, needn't, mustn't | しなければならない・しなくてもいい・してはいけない | Must, needn't, mustn't | Mesti, tidak perlu, tidak boleh |
+| `ja-must-might.topics.may` | May I? You may | 〜てもいいですか | May I? | Boleh saya? Boleh |
+| `ja-must-might.topics.advice` | Advice: should, had better | 助言：〜たほうがいい・〜べき | Advice | Nasihat: patut, lebih baik |
+| `ja-must-might.topics.sure` | How sure are you? | どのくらい確か？ | How certain? | Sejauh mana anda pasti? |
+| `ja-must-might-01.options[1].meaning` | 払わなければなりません = must pay |  |  | 払わなければなりません = mesti bayar |
+| `ja-must-might-01.options[1].why` | 払わなければなりません has the right force: a must, a choice or a ban. |  |  | 払わなければなりません membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-01.options[2].meaning` | 払わなくてもいいです = needn't pay |  |  | 払わなくてもいいです = tidak perlu bayar |
+| `ja-must-might-01.options[2].why` | 払わなくてもいいです means there is a choice. Here there is none. |  |  | 払わなくてもいいです bermaksud ada pilihan. Di sini tiada pilihan. |
+| `ja-must-might-01.options[3].meaning` | 払ってはいけません = mustn't pay |  |  | 払ってはいけません = tidak boleh bayar |
+| `ja-must-might-01.options[3].why` | 払ってはいけません forbids it. That doesn't fit here. |  |  | 払ってはいけません melarangnya. Itu tidak sesuai di sini. |
+| `ja-must-might-01.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-02.options[1].meaning` | しなくてもいいです = needn't wear or do |  |  | しなくてもいいです = tidak perlu pakai atau buat |
+| `ja-must-might-02.options[1].why` | しなくてもいいです has the right force: a must, a choice or a ban. |  |  | しなくてもいいです membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-02.options[2].meaning` | しなければなりません = must wear or do |  |  | しなければなりません = mesti pakai atau buat |
+| `ja-must-might-02.options[2].why` | しなければなりません says it must be done. Here it isn't needed. |  |  | しなければなりません bermaksud mesti dilakukan. Di sini tidak perlu. |
+| `ja-must-might-02.options[3].meaning` | してはいけません = mustn't wear or do |  |  | してはいけません = tidak boleh pakai atau buat |
+| `ja-must-might-02.options[3].why` | してはいけません forbids it. That doesn't fit here. |  |  | してはいけません melarangnya. Itu tidak sesuai di sini. |
+| `ja-must-might-02.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-03.options[1].meaning` | 触ってはいけません = mustn't touch |  |  | 触ってはいけません = tidak boleh sentuh |
+| `ja-must-might-03.options[1].why` | 触ってはいけません has the right force: a must, a choice or a ban. |  |  | 触ってはいけません membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-03.options[2].meaning` | 触らなくてもいいです = needn't touch |  |  | 触らなくてもいいです = tidak perlu sentuh |
+| `ja-must-might-03.options[2].why` | 触らなくてもいいです means there is a choice. Here there is none. |  |  | 触らなくてもいいです bermaksud ada pilihan. Di sini tiada pilihan. |
+| `ja-must-might-03.options[3].meaning` | 触ってもいいです = may touch |  |  | 触ってもいいです = boleh sentuh |
+| `ja-must-might-03.options[3].why` | 触ってもいいです says the opposite. |  |  | 触ってもいいです bermaksud sebaliknya. |
+| `ja-must-might-03.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-04.options[1].meaning` | 行かなきゃ = have to go (casual) |  |  | 行かなきゃ = kena pergi (santai) |
+| `ja-must-might-04.options[1].why` | 行かなきゃ has the right force: a must, a choice or a ban. |  |  | 行かなきゃ membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-04.options[2].meaning` | 行かなくて = not going, and so |  |  | 行かなくて = tidak pergi, lalu |
+| `ja-must-might-04.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-04.options[3].meaning` | 行ってもいい = may go |  |  | 行ってもいい = boleh pergi |
+| `ja-must-might-04.options[3].why` | 行ってもいい has a different meaning here. |  |  | 行ってもいい maknanya lain di sini. |
+| `ja-must-might-04.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-05.options[1].meaning` | 予約しなくても = even without booking |  |  | 予約しなくても = walaupun tanpa tempahan |
+| `ja-must-might-05.options[1].why` | 予約しなくても has the right force: a must, a choice or a ban. |  |  | 予約しなくても membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-05.options[2].meaning` | 予約しなければ = if you don't book |  |  | 予約しなければ = kalau tidak menempah |
+| `ja-must-might-05.options[2].why` | 予約しなければ says the opposite. |  |  | 予約しなければ bermaksud sebaliknya. |
+| `ja-must-might-05.options[3].meaning` | 予約しては = if you book (and it's not allowed) |  |  | 予約しては = kalau menempah (dilarang) |
+| `ja-must-might-05.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-05.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-06.options[1].meaning` | 必要はありません = there is no need |  |  | 必要はありません = tidak perlu |
+| `ja-must-might-06.options[1].why` | 必要はありません has the right force: a must, a choice or a ban. |  |  | 必要はありません membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-06.options[2].meaning` | 必要があります = there is a need |  |  | 必要があります = perlu |
+| `ja-must-might-06.options[2].why` | 必要があります says the opposite. |  |  | 必要があります bermaksud sebaliknya. |
+| `ja-must-might-06.options[3].meaning` | はずです = it should be so |  |  | はずです = sepatutnya begitu |
+| `ja-must-might-06.options[3].why` | はずです has a different meaning here. |  |  | はずです maknanya lain di sini. |
+| `ja-must-might-06.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-07.options[1].meaning` | 脱がなければ = if you don't take off (then: must) |  |  | 脱がなければ = kalau tidak menanggalkan (= mesti) |
+| `ja-must-might-07.options[1].why` | 脱がなければ has the right force: a must, a choice or a ban. |  |  | 脱がなければ membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-07.options[2].meaning` | 脱いでも = even if you take off |  |  | 脱いでも = walaupun menanggalkan |
+| `ja-must-might-07.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-07.options[3].meaning` | 脱ぐと = if you take off |  |  | 脱ぐと = kalau menanggalkan |
+| `ja-must-might-07.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-07.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-08.options[1].meaning` | 撮っては = if you take a photo (then: mustn't) |  |  | 撮っては = kalau mengambil gambar (= tidak boleh) |
+| `ja-must-might-08.options[1].why` | 撮っては has the right force: a must, a choice or a ban. |  |  | 撮っては membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-08.options[2].meaning` | 撮らないと = if you don't take a photo (then: must) |  |  | 撮らないと = kalau tidak mengambil gambar (= mesti) |
+| `ja-must-might-08.options[2].why` | 撮らないと says the opposite. |  |  | 撮らないと bermaksud sebaliknya. |
+| `ja-must-might-08.options[3].meaning` | 撮れば = if you take a photo |  |  | 撮れば = kalau mengambil gambar |
+| `ja-must-might-08.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-08.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-09.options[1].meaning` | わけにはいきません = can't, because it wouldn't be right |  |  | わけにはいきません = tidak boleh, kerana tidak wajar |
+| `ja-must-might-09.options[1].why` | わけにはいきません has the right force: a must, a choice or a ban. |  |  | わけにはいきません membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-09.options[2].meaning` | はずです = it should be so |  |  | はずです = sepatutnya begitu |
+| `ja-must-might-09.options[2].why` | はずです has a different meaning here. |  |  | はずです maknanya lain di sini. |
+| `ja-must-might-09.options[3].meaning` | ことにします = I'll decide to |  |  | ことにします = saya membuat keputusan untuk |
+| `ja-must-might-09.options[3].why` | ことにします has a different meaning here. |  |  | ことにします maknanya lain di sini. |
+| `ja-must-might-09.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-10.options[1].meaning` | 提出しなければ = if not handed in (then: must) |  |  | 提出しなければ = kalau tidak dihantar (= mesti) |
+| `ja-must-might-10.options[1].why` | 提出しなければ has the right force: a must, a choice or a ban. |  |  | 提出しなければ membawa makna yang betul: wajib, pilihan atau larangan. |
+| `ja-must-might-10.options[2].meaning` | 提出しては = if handed in (then: mustn't) |  |  | 提出しては = kalau dihantar (= tidak boleh) |
+| `ja-must-might-10.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-10.options[3].meaning` | 提出すると = if handed in |  |  | 提出すると = kalau dihantar |
+| `ja-must-might-10.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-10.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-11.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-12.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-13.rule` | なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ. |  |  | なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ. |
+| `ja-must-might-14.options[1].meaning` | 使ってもいいですか = may I use it? |  |  | 使ってもいいですか = boleh saya guna? |
+| `ja-must-might-14.options[1].why` | 使ってもいいですか asks for or gives permission politely enough here. |  |  | 使ってもいいですか meminta atau memberi izin dengan cukup sopan di sini. |
+| `ja-must-might-14.options[2].meaning` | 使わなくてもいいですか = is it all right not to use it? |  |  | 使わなくてもいいですか = boleh saya tak guna? |
+| `ja-must-might-14.options[2].why` | 使わなくてもいいですか says the opposite. |  |  | 使わなくてもいいですか bermaksud sebaliknya. |
+| `ja-must-might-14.options[3].meaning` | 使ったほうがいいですか = should I use it? |  |  | 使ったほうがいいですか = patutkah saya guna? |
+| `ja-must-might-14.options[3].why` | 使ったほうがいいですか has a different meaning here. |  |  | 使ったほうがいいですか maknanya lain di sini. |
+| `ja-must-might-14.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-15.options[1].meaning` | いいですよ = sure, go ahead |  |  | いいですよ = boleh, silakan |
+| `ja-must-might-15.options[1].why` | いいですよ asks for or gives permission politely enough here. |  |  | いいですよ meminta atau memberi izin dengan cukup sopan di sini. |
+| `ja-must-might-15.options[2].meaning` | いけませんよ = no, you mustn't |  |  | いけませんよ = tidak boleh |
+| `ja-must-might-15.options[2].why` | いけませんよ says the opposite. |  |  | いけませんよ bermaksud sebaliknya. |
+| `ja-must-might-15.options[3].meaning` | いいでしたよ = a wrong form |  |  | いいでしたよ = bentuk salah |
+| `ja-must-might-15.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-15.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-16.options[1].meaning` | それはちょっと… = that's a bit difficult... |  |  | それはちょっと… = itu susah sikit… |
+| `ja-must-might-16.options[1].why` | それはちょっと… asks for or gives permission politely enough here. |  |  | それはちょっと… meminta atau memberi izin dengan cukup sopan di sini. |
+| `ja-must-might-16.options[2].meaning` | それはちょっとです = a phrase nobody says |  |  | それはちょっとです = ungkapan yang tidak digunakan |
+| `ja-must-might-16.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-16.options[3].meaning` | それはいけません = that is wrong |  |  | それはいけません = itu tidak boleh |
+| `ja-must-might-16.options[3].why` | それはいけません is too strong for this person. |  |  | それはいけません terlalu keras untuk orang ini. |
+| `ja-must-might-16.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-17.options[1].meaning` | てもよろしいでしょうか = would it be all right if I...? |  |  | てもよろしいでしょうか = bolehkah sekiranya saya...? |
+| `ja-must-might-17.options[1].why` | てもよろしいでしょうか asks for or gives permission politely enough here. |  |  | てもよろしいでしょうか meminta atau memberi izin dengan cukup sopan di sini. |
+| `ja-must-might-17.options[2].meaning` | てもいい？ = is it OK if I...? |  |  | てもいい？ = boleh tak kalau saya...? |
+| `ja-must-might-17.options[2].why` | てもいい？ is too casual for this person. |  |  | てもいい？ terlalu santai untuk orang ini. |
+| `ja-must-might-17.options[3].meaning` | なければいけませんか = must I...? |  |  | なければいけませんか = mestikah saya...? |
+| `ja-must-might-17.options[3].why` | なければいけませんか has a different meaning here. |  |  | なければいけませんか maknanya lain di sini. |
+| `ja-must-might-17.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-18.options[1].meaning` | かけても = even if I call (then: may) |  |  | かけても = walaupun menelefon (= boleh) |
+| `ja-must-might-18.options[1].why` | かけても asks for or gives permission politely enough here. |  |  | かけても meminta atau memberi izin dengan cukup sopan di sini. |
+| `ja-must-might-18.options[2].meaning` | かけたも = a wrong form |  |  | かけたも = bentuk salah |
+| `ja-must-might-18.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-18.options[3].meaning` | かけては = if I call (then: mustn't) |  |  | かけては = kalau menelefon (= tidak boleh) |
+| `ja-must-might-18.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-18.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-19.options[1].meaning` | 飲んでも = even if you drink (then: may) |  |  | 飲んでも = walaupun minum (= boleh) |
+| `ja-must-might-19.options[1].why` | 飲んでも asks for or gives permission politely enough here. |  |  | 飲んでも meminta atau memberi izin dengan cukup sopan di sini. |
+| `ja-must-might-19.options[2].meaning` | 飲んでは = if you drink (then: mustn't) |  |  | 飲んでは = kalau minum (= tidak boleh) |
+| `ja-must-might-19.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-19.options[3].meaning` | 飲みも = a wrong form |  |  | 飲みも = bentuk salah |
+| `ja-must-might-19.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-19.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-20.options[1].meaning` | 使用しても = even if we use (then: may) |  |  | 使用しても = walaupun menggunakan (= boleh) |
+| `ja-must-might-20.options[1].why` | 使用しても asks for or gives permission politely enough here. |  |  | 使用しても meminta atau memberi izin dengan cukup sopan di sini. |
+| `ja-must-might-20.options[2].meaning` | 使用しては = if we use (then: mustn't) |  |  | 使用しては = kalau menggunakan (= tidak boleh) |
+| `ja-must-might-20.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-20.options[3].meaning` | 使用すれば = if we use |  |  | 使用すれば = kalau menggunakan |
+| `ja-must-might-20.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-20.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-21.options[1].meaning` | いただいてもよろしい = would it be all right to have you let me |  |  | いただいてもよろしい = bolehkah saya dibenarkan (sopan) |
+| `ja-must-might-21.options[1].why` | いただいてもよろしい asks for or gives permission politely enough here. |  |  | いただいてもよろしい meminta atau memberi izin dengan cukup sopan di sini. |
+| `ja-must-might-21.options[2].meaning` | くれてもいい = you may do it for me (casual) |  |  | くれてもいい = boleh buat untuk saya (santai) |
+| `ja-must-might-21.options[2].why` | くれてもいい is too casual for this person. |  |  | くれてもいい terlalu santai untuk orang ini. |
+| `ja-must-might-21.options[3].meaning` | もらわなければいけない = must have it done |  |  | もらわなければいけない = mesti minta dibuat |
+| `ja-must-might-21.options[3].why` | もらわなければいけない has a different meaning here. |  |  | もらわなければいけない maknanya lain di sini. |
+| `ja-must-might-21.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-22.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-23.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-24.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-25.options[1].meaning` | 休んだほうがいいです = you should rest |  |  | 休んだほうがいいです = patut berehat |
+| `ja-must-might-25.options[1].why` | 休んだほうがいいです gives advice in the right form and strength. |  |  | 休んだほうがいいです memberi nasihat dengan bentuk dan kekuatan yang betul. |
+| `ja-must-might-25.options[2].meaning` | 休むのほうがいいです = a wrong form |  |  | 休むのほうがいいです = bentuk salah |
+| `ja-must-might-25.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-25.options[3].meaning` | 休みほうがいいです = a wrong form |  |  | 休みほうがいいです = bentuk salah |
+| `ja-must-might-25.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-25.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-26.options[1].meaning` | 飲まないほうがいいです = you shouldn't drink |  |  | 飲まないほうがいいです = tidak patut minum |
+| `ja-must-might-26.options[1].why` | 飲まないほうがいいです gives advice in the right form and strength. |  |  | 飲まないほうがいいです memberi nasihat dengan bentuk dan kekuatan yang betul. |
+| `ja-must-might-26.options[2].meaning` | 飲んだほうがいいです = you should drink |  |  | 飲んだほうがいいです = patut minum |
+| `ja-must-might-26.options[2].why` | 飲んだほうがいいです says the opposite. |  |  | 飲んだほうがいいです bermaksud sebaliknya. |
+| `ja-must-might-26.options[3].meaning` | 飲まなかったほうがいいです = a wrong form |  |  | 飲まなかったほうがいいです = bentuk salah |
+| `ja-must-might-26.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-26.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-27.options[1].meaning` | 言うべきでした = should have said |  |  | 言うべきでした = sepatutnya berkata |
+| `ja-must-might-27.options[1].why` | 言うべきでした gives advice in the right form and strength. |  |  | 言うべきでした memberi nasihat dengan bentuk dan kekuatan yang betul. |
+| `ja-must-might-27.options[2].meaning` | 言ったべきでした = a wrong form |  |  | 言ったべきでした = bentuk salah |
+| `ja-must-might-27.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-27.options[3].meaning` | 言うべきです = should say |  |  | 言うべきです = patut berkata |
+| `ja-must-might-27.options[3].why` | 言うべきです is about now. The chance has gone, so the past is needed. |  |  | 言うべきです tentang sekarang. Peluang sudah berlalu, jadi bentuk lampau diperlukan. |
+| `ja-must-might-27.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-28.options[1].meaning` | 予約なさってはいかがでしょうか = how about booking? (polite) |  |  | 予約なさってはいかがでしょうか = bagaimana kalau tuan menempah? (sopan) |
+| `ja-must-might-28.options[1].why` | 予約なさってはいかがでしょうか gives advice in the right form and strength. |  |  | 予約なさってはいかがでしょうか memberi nasihat dengan bentuk dan kekuatan yang betul. |
+| `ja-must-might-28.options[2].meaning` | 予約するべきです = you should book (strong) |  |  | 予約するべきです = patut menempah (keras) |
+| `ja-must-might-28.options[2].why` | 予約するべきです is too strong for this person. |  |  | 予約するべきです terlalu keras untuk orang ini. |
+| `ja-must-might-28.options[3].meaning` | 予約したほうがいいよ = you'd better book (casual) |  |  | 予約したほうがいいよ = lebih baik tempah (santai) |
+| `ja-must-might-28.options[3].why` | 予約したほうがいいよ is too casual for this person. |  |  | 予約したほうがいいよ terlalu santai untuk orang ini. |
+| `ja-must-might-28.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-29.options[1].meaning` | 持って行った = took along; the right form before ほうがいい |  |  | 持って行った = membawa; bentuk betul sebelum ほうがいい |
+| `ja-must-might-29.options[1].why` | 持って行った gives advice in the right form and strength. |  |  | 持って行った memberi nasihat dengan bentuk dan kekuatan yang betul. |
+| `ja-must-might-29.options[2].meaning` | 持って行き = a wrong form here |  |  | 持って行き = bentuk salah di sini |
+| `ja-must-might-29.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-29.options[3].meaning` | 持って行って = take along, and |  |  | 持って行って = membawa, lalu |
+| `ja-must-might-29.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-29.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-30.options[1].meaning` | 通らない = not go along; the right form before ほうがいい |  |  | 通らない = tidak lalu; bentuk betul sebelum ほうがいい |
+| `ja-must-might-30.options[1].why` | 通らない gives advice in the right form and strength. |  |  | 通らない memberi nasihat dengan bentuk dan kekuatan yang betul. |
+| `ja-must-might-30.options[2].meaning` | 通って = going along |  |  | 通って = melalui |
+| `ja-must-might-30.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-30.options[3].meaning` | 通り = a street; a wrong form here |  |  | 通り = jalan; bentuk salah di sini |
+| `ja-must-might-30.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-30.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-31.options[1].meaning` | 見直す = to review; the right form before べき |  |  | 見直す = menyemak semula; bentuk betul sebelum べき |
+| `ja-must-might-31.options[1].why` | 見直す gives advice in the right form and strength. |  |  | 見直す memberi nasihat dengan bentuk dan kekuatan yang betul. |
+| `ja-must-might-31.options[2].meaning` | 見直し = a review |  |  | 見直し = semakan semula |
+| `ja-must-might-31.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-31.options[3].meaning` | 見直して = reviewing |  |  | 見直して = menyemak semula |
+| `ja-must-might-31.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-31.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-32.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-33.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-34.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+| `ja-must-might-35.options[1].meaning` | かもしれません = maybe |  |  | かもしれません = mungkin |
+| `ja-must-might-35.options[1].why` | かもしれません fits how sure the speaker can be. |  |  | かもしれません sesuai dengan sejauh mana penutur pasti. |
+| `ja-must-might-35.options[2].meaning` | に違いありません = it must be so |  |  | に違いありません = sudah tentu |
+| `ja-must-might-35.options[2].why` | に違いありません is too sure. The speaker doesn't know. |  |  | に違いありません terlalu pasti. Penutur tidak tahu. |
+| `ja-must-might-35.options[3].meaning` | はずがありません = it can't be |  |  | はずがありません = mustahil |
+| `ja-must-might-35.options[3].why` | はずがありません says the opposite. |  |  | はずがありません bermaksud sebaliknya. |
+| `ja-must-might-35.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-36.options[1].meaning` | 休みのはずです = it should be a holiday |  |  | 休みのはずです = sepatutnya cuti |
+| `ja-must-might-36.options[1].why` | 休みのはずです fits how sure the speaker can be. |  |  | 休みのはずです sesuai dengan sejauh mana penutur pasti. |
+| `ja-must-might-36.options[2].meaning` | 休みはずです = a wrong form: a noun takes のはず |  |  | 休みはずです = bentuk salah; kata nama memerlukan のはず |
+| `ja-must-might-36.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-36.options[3].meaning` | 休みだはずです = a wrong form: a noun takes のはず |  |  | 休みだはずです = bentuk salah; kata nama memerlukan のはず |
+| `ja-must-might-36.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-36.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-37.options[1].meaning` | はずがありません = it can't be |  |  | はずがありません = mustahil |
+| `ja-must-might-37.options[1].why` | はずがありません fits how sure the speaker can be. |  |  | はずがありません sesuai dengan sejauh mana penutur pasti. |
+| `ja-must-might-37.options[2].meaning` | に違いありません = it must be so |  |  | に違いありません = sudah tentu |
+| `ja-must-might-37.options[2].why` | に違いありません says the opposite. |  |  | に違いありません bermaksud sebaliknya. |
+| `ja-must-might-37.options[3].meaning` | かもしれません = maybe |  |  | かもしれません = mungkin |
+| `ja-must-might-37.options[3].why` | かもしれません is not sure enough for these facts. |  |  | かもしれません kurang pasti untuk fakta ini. |
+| `ja-must-might-37.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-38.options[1].meaning` | に違いありません = it must be so |  |  | に違いありません = sudah tentu |
+| `ja-must-might-38.options[1].why` | に違いありません fits how sure the speaker can be. |  |  | に違いありません sesuai dengan sejauh mana penutur pasti. |
+| `ja-must-might-38.options[2].meaning` | はずがありません = it can't be |  |  | はずがありません = mustahil |
+| `ja-must-might-38.options[2].why` | はずがありません says the opposite. |  |  | はずがありません bermaksud sebaliknya. |
+| `ja-must-might-38.options[3].meaning` | つもりです = I intend to |  |  | つもりです = saya bercadang untuk |
+| `ja-must-might-38.options[3].why` | つもりです has a different meaning here. |  |  | つもりです maknanya lain di sini. |
+| `ja-must-might-38.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-39.options[1].meaning` | 降る = to rain; the right form here |  |  | 降る = hujan; bentuk betul di sini |
+| `ja-must-might-39.options[1].why` | 降る fits how sure the speaker can be. |  |  | 降る sesuai dengan sejauh mana penutur pasti. |
+| `ja-must-might-39.options[2].meaning` | 降り = a wrong form here |  |  | 降り = bentuk salah di sini |
+| `ja-must-might-39.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-39.options[3].meaning` | 降ろう = a wrong form here |  |  | 降ろう = bentuk salah di sini |
+| `ja-must-might-39.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-39.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-40.options[1].meaning` | はず = it should be so, for a reason |  |  | はず = sepatutnya begitu |
+| `ja-must-might-40.options[1].why` | はず fits how sure the speaker can be. |  |  | はず sesuai dengan sejauh mana penutur pasti. |
+| `ja-must-might-40.options[2].meaning` | ところ = about to; just now |  |  | ところ = baru hendak; sedang |
+| `ja-must-might-40.options[2].why` | ところ has a different meaning here. |  |  | ところ maknanya lain di sini. |
+| `ja-must-might-40.options[3].meaning` | ため = because; for |  |  | ため = kerana; untuk |
+| `ja-must-might-40.options[3].why` | ため has a different meaning here. |  |  | ため maknanya lain di sini. |
+| `ja-must-might-40.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-41.options[1].meaning` | 恐れがある = there is a risk that |  |  | 恐れがある = dikhuatiri |
+| `ja-must-might-41.options[1].why` | 恐れがある fits how sure the speaker can be. |  |  | 恐れがある sesuai dengan sejauh mana penutur pasti. |
+| `ja-must-might-41.options[2].meaning` | べきである = ought to |  |  | べきである = sepatutnya, patut |
+| `ja-must-might-41.options[2].why` | べきである has a different meaning here. |  |  | べきである maknanya lain di sini. |
+| `ja-must-might-41.options[3].meaning` | つもりである = intends to |  |  | つもりである = bercadang untuk |
+| `ja-must-might-41.options[3].why` | つもりである has a different meaning here. |  |  | つもりである maknanya lain di sini. |
+| `ja-must-might-41.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-42.options[1].meaning` | ものと思われます = it is thought that |  |  | ものと思われます = dipercayai bahawa |
+| `ja-must-might-42.options[1].why` | ものと思われます fits how sure the speaker can be. |  |  | ものと思われます sesuai dengan sejauh mana penutur pasti. |
+| `ja-must-might-42.options[2].meaning` | つもりだと思います = I think they intend to |  |  | つもりだと思います = saya fikir mereka bercadang untuk |
+| `ja-must-might-42.options[2].why` | つもりだと思います has a different meaning here. |  |  | つもりだと思います maknanya lain di sini. |
+| `ja-must-might-42.options[3].meaning` | ところと思われます = a phrase that isn't used |  |  | ところと思われます = ungkapan yang tidak digunakan |
+| `ja-must-might-42.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-42.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-43.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-44.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-45.options[1].meaning` | ご遠慮いただいて = asking you kindly not to |  |  | ご遠慮いただいて = meminta tuan supaya tidak berbuat demikian |
+| `ja-must-might-45.options[1].why` | ご遠慮いただいて asks for or gives permission politely enough here. |  |  | ご遠慮いただいて meminta atau memberi izin dengan cukup sopan di sini. |
+| `ja-must-might-45.options[2].meaning` | お許しして = allowing |  |  | お許しして = membenarkan |
+| `ja-must-might-45.options[2].why` | お許しして says the opposite. |  |  | お許しして bermaksud sebaliknya. |
+| `ja-must-might-45.options[3].meaning` | お勧めして = recommending |  |  | お勧めして = mengesyorkan |
+| `ja-must-might-45.options[3].why` | お勧めして says the opposite. |  |  | お勧めして bermaksud sebaliknya. |
+| `ja-must-might-45.rule` | てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと…. |  |  | てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…. |
+| `ja-must-might-46.options[1].meaning` | 見込み = expected, forecast |  |  | 見込み = dijangka |
+| `ja-must-might-46.options[1].why` | 見込み fits how sure the speaker can be. |  |  | 見込み sesuai dengan sejauh mana penutur pasti. |
+| `ja-must-might-46.options[2].meaning` | つもり = intention |  |  | つもり = niat |
+| `ja-must-might-46.options[2].why` | つもり has a different meaning here. |  |  | つもり maknanya lain di sini. |
+| `ja-must-might-46.options[3].meaning` | べき = ought to |  |  | べき = sepatutnya |
+| `ja-must-might-46.options[3].why` | べき has a different meaning here. |  |  | べき maknanya lain di sini. |
+| `ja-must-might-46.rule` | かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be. |  |  | かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil. |
+| `ja-must-might-47.options[1].meaning` | おく = do in advance; the right form before べき |  |  | おく = buat lebih awal; bentuk betul sebelum べき |
+| `ja-must-might-47.options[1].why` | おく gives advice in the right form and strength. |  |  | おく memberi nasihat dengan bentuk dan kekuatan yang betul. |
+| `ja-must-might-47.options[2].meaning` | おいた = a wrong form here |  |  | おいた = bentuk salah di sini |
+| `ja-must-might-47.options[2].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-47.options[3].meaning` | おき = a wrong form here |  |  | おき = bentuk salah di sini |
+| `ja-must-might-47.options[3].why` | The form before the ending is wrong. |  |  | Bentuk sebelum akhiran ini salah. |
+| `ja-must-might-47.rule` | た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか. |  |  | Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか. |
+
+## focus (ja): ja-names
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-names.title` | Names, titles, and spoken or written style | 呼び方と、話し言葉・書き言葉 | Names, titles, spoken/written style | Nama, gelaran, dan gaya lisan atau bertulis |
+| `ja-names.summary` | さん for others, never for yourself; 母 or お母さん; 弊社 or 御社; and すごく in a chat against 大変 in a letter. Encik, Puan and Cik go before a name; さん and 様 go after it. | 「さん」は自分につけません。「母」と「お母さん」、「弊社」と「御社」、会話の「すごく」と手紙の「大変」。Encik, Puan は名前の前、「さん」「様」は後です。 | san not for oneself; haha vs okaasan; heisha vs onsha; sugoku vs taihen. Encik/Puan before the name, san/sama after. | さん untuk orang lain, bukan diri sendiri; 母 atau お母さん; 弊社 atau 御社; dan すごく dalam perbualan berbanding 大変 dalam surat. Encik, Puan dan Cik di depan nama; さん dan 様 di belakang nama. |
+| `ja-names.topics.titles` | さん, 様, 先生, 部長 | さん・様・先生・部長 | san, sama, sensei, buchou | さん, 様, 先生, 部長 |
+| `ja-names.topics.inout` | Inside or outside: 母, 弊社 | うちとそと：母・弊社 | Inside and outside | Dalam dan luar: 母, 弊社 |
+| `ja-names.topics.person` | Who is it? Leaving out 私 and あなた | だれのこと？ 「私」「あなた」を言わない | Who is it? Omitting watashi/anata | Siapa? Menggugurkan 私 dan あなた |
+| `ja-names.topics.style` | Spoken word or written word? | 話し言葉か書き言葉か | Spoken or written? | Perkataan lisan atau bertulis? |
+| `ja-names-01.options[1].meaning` | 佐藤 = Sato, with no title |  |  | 佐藤 = Sato, tanpa gelaran |
+| `ja-names-01.options[1].why` | 佐藤 is the right way to call this person here. |  |  | 佐藤 ialah cara yang betul untuk memanggil orang ini di sini. |
+| `ja-names-01.options[2].meaning` | 佐藤さん = Sato, with さん |  |  | 佐藤さん = Sato, dengan さん |
+| `ja-names-01.options[2].why` | さん, 様 and other titles are never for yourself or your own side. |  |  | さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri. |
+| `ja-names-01.options[3].meaning` | 佐藤様 = Sato, with 様 |  |  | 佐藤様 = Sato, dengan 様 |
+| `ja-names-01.options[3].why` | さん, 様 and other titles are never for yourself or your own side. |  |  | さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri. |
+| `ja-names-01.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-02.options[1].meaning` | さん = Mr, Ms; polite, after a name |  |  | さん = Encik, Cik, Puan; selepas nama |
+| `ja-names-02.options[1].why` | さん is the right way to call this person here. |  |  | さん ialah cara yang betul untuk memanggil orang ini di sini. |
+| `ja-names-02.options[2].meaning` | 各位 = to all concerned |  |  | 各位 = kepada semua yang berkenaan |
+| `ja-names-02.options[2].why` | 各位 has a different meaning here. |  |  | 各位 maknanya lain di sini. |
+| `ja-names-02.options[3].meaning` | 御中 = to a company or department, on an envelope |  |  | 御中 = kepada syarikat atau jabatan, pada sampul surat |
+| `ja-names-02.options[3].why` | 御中 has a different meaning here. |  |  | 御中 maknanya lain di sini. |
+| `ja-names-02.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-03.options[1].meaning` | リム部長 = Manager Lim |  |  | リム部長 = Pengurus Lim |
+| `ja-names-03.options[1].why` | リム部長 is the right way to call this person here. |  |  | リム部長 ialah cara yang betul untuk memanggil orang ini di sini. |
+| `ja-names-03.options[2].meaning` | リム部長さん = two titles together |  |  | リム部長さん = dua gelaran bersama |
+| `ja-names-03.options[2].why` | リム部長さん has two titles. The job title is already polite. |  |  | リム部長さん ada dua gelaran. Jawatan itu sudah sopan. |
+| `ja-names-03.options[3].meaning` | 部長リム = the Malay order |  |  | 部長リム = susunan bahasa Melayu |
+| `ja-names-03.options[3].why` | The title goes after the name, not before it as Encik does. |  |  | Gelaran datang selepas nama, bukan sebelumnya seperti Encik. |
+| `ja-names-03.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-04.options[1].meaning` | 田中先生 = Dr or Teacher Tanaka |  |  | 田中先生 = Dr atau Cikgu Tanaka |
+| `ja-names-04.options[1].why` | 田中先生 is the right way to call this person here. |  |  | 田中先生 ialah cara yang betul untuk memanggil orang ini di sini. |
+| `ja-names-04.options[2].meaning` | 先生田中 = the Malay order |  |  | 先生田中 = susunan bahasa Melayu |
+| `ja-names-04.options[2].why` | The title goes after the name, not before it as Encik does. |  |  | Gelaran datang selepas nama, bukan sebelumnya seperti Encik. |
+| `ja-names-04.options[3].meaning` | 田中先生さん = two titles together |  |  | 田中先生さん = dua gelaran bersama |
+| `ja-names-04.options[3].why` | 田中先生さん has two titles. The job title is already polite. |  |  | 田中先生さん ada dua gelaran. Jawatan itu sudah sopan. |
+| `ja-names-04.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-05.options[1].meaning` | 様 = Mr, Ms; for clients and letters |  |  | 様 = Tuan, Puan; untuk pelanggan dan surat |
+| `ja-names-05.options[1].why` | 様 is the right way to call this person here. |  |  | 様 ialah cara yang betul untuk memanggil orang ini di sini. |
+| `ja-names-05.options[2].meaning` | ちゃん = for small children and close friends |  |  | ちゃん = untuk kanak-kanak dan kawan rapat |
+| `ja-names-05.options[2].why` | ちゃん is for small children or close friends. |  |  | ちゃん untuk kanak-kanak atau kawan rapat. |
+| `ja-names-05.options[3].meaning` | 御中 = to a company or department, on an envelope |  |  | 御中 = kepada syarikat atau jabatan, pada sampul surat |
+| `ja-names-05.options[3].why` | 御中 is for a company or department. This line has a person's name. |  |  | 御中 untuk syarikat atau jabatan. Baris ini ada nama orang. |
+| `ja-names-05.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-06.options[1].meaning` | 田中様 = Mr or Ms Tanaka (to a guest) |  |  | 田中様 = Tuan atau Puan Tanaka (kepada tetamu) |
+| `ja-names-06.options[1].why` | 田中様 is the right way to call this person here. |  |  | 田中様 ialah cara yang betul untuk memanggil orang ini di sini. |
+| `ja-names-06.options[2].meaning` | 田中 = Tanaka, with no title |  |  | 田中 = Tanaka, tanpa gelaran |
+| `ja-names-06.options[2].why` | Using the bare name sounds rude here. |  |  | Menyebut nama sahaja kedengaran biadab di sini. |
+| `ja-names-06.options[3].meaning` | 田中ちゃん = Tanaka, as to a small child |  |  | 田中ちゃん = Tanaka, seperti kepada kanak-kanak |
+| `ja-names-06.options[3].why` | 田中ちゃん is for small children or close friends. |  |  | 田中ちゃん untuk kanak-kanak atau kawan rapat. |
+| `ja-names-06.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-07.options[1].meaning` | 佐藤 = Sato, with no title |  |  | 佐藤 = Sato, tanpa gelaran |
+| `ja-names-07.options[1].why` | 佐藤 is the right way to call this person here. |  |  | 佐藤 ialah cara yang betul untuk memanggil orang ini di sini. |
+| `ja-names-07.options[2].meaning` | 佐藤様 = Sato, with 様 |  |  | 佐藤様 = Sato, dengan 様 |
+| `ja-names-07.options[2].why` | さん, 様 and other titles are never for yourself or your own side. |  |  | さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri. |
+| `ja-names-07.options[3].meaning` | 佐藤先生 = Sato as a teacher or doctor |  |  | 佐藤先生 = Sato sebagai guru atau doktor |
+| `ja-names-07.options[3].why` | さん, 様 and other titles are never for yourself or your own side. |  |  | さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri. |
+| `ja-names-07.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-08.options[1].meaning` | 御中 = to a company or department, on an envelope |  |  | 御中 = kepada syarikat atau jabatan, pada sampul surat |
+| `ja-names-08.options[1].why` | 御中 is the right way to call this person here. |  |  | 御中 ialah cara yang betul untuk memanggil orang ini di sini. |
+| `ja-names-08.options[2].meaning` | さん = Mr, Ms; polite, after a name |  |  | さん = Encik, Cik, Puan; selepas nama |
+| `ja-names-08.options[2].why` | さん is for a chat. This is a letter, a notice or a report. |  |  | さん untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-08.options[3].meaning` | 様方 = care of (another person's house) |  |  | 様方 = di alamat (rumah orang lain) |
+| `ja-names-08.options[3].why` | 様方 has a different meaning here. |  |  | 様方 maknanya lain di sini. |
+| `ja-names-08.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-09.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-10.rule` | Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name. |  |  | Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri. |
+| `ja-names-11.options[1].meaning` | 母 = my mother |  |  | 母 = emak saya |
+| `ja-names-11.options[1].why` | 母 fits whose family or company it is. |  |  | 母 sesuai dengan keluarga atau syarikat siapa. |
+| `ja-names-11.options[2].meaning` | お母様 = your mother (very polite) |  |  | お母様 = emak tuan (sangat sopan) |
+| `ja-names-11.options[2].why` | お母様 honours the other side. Here it is your own. |  |  | お母様 menghormati pihak lain. Di sini milik sendiri. |
+| `ja-names-11.options[3].meaning` | ご両親 = your parents |  |  | ご両親 = ibu bapa awak |
+| `ja-names-11.options[3].why` | ご両親 honours the other side. Here it is your own. |  |  | ご両親 menghormati pihak lain. Di sini milik sendiri. |
+| `ja-names-11.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-12.options[1].meaning` | お母さん = someone's mother; Mum |  |  | お母さん = emak orang lain; Emak |
+| `ja-names-12.options[1].why` | お母さん fits whose family or company it is. |  |  | お母さん sesuai dengan keluarga atau syarikat siapa. |
+| `ja-names-12.options[2].meaning` | 母 = my mother |  |  | 母 = emak saya |
+| `ja-names-12.options[2].why` | 母 is for your own side. Here it is theirs. |  |  | 母 untuk pihak sendiri. Di sini milik mereka. |
+| `ja-names-12.options[3].meaning` | 両親 = my parents |  |  | 両親 = ibu bapa saya |
+| `ja-names-12.options[3].why` | 両親 is for your own side. Here it is theirs. |  |  | 両親 untuk pihak sendiri. Di sini milik mereka. |
+| `ja-names-12.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-13.options[1].meaning` | 弊社 = our company (humble) |  |  | 弊社 = syarikat kami (merendah diri) |
+| `ja-names-13.options[1].why` | 弊社 fits whose family or company it is. |  |  | 弊社 sesuai dengan keluarga atau syarikat siapa. |
+| `ja-names-13.options[2].meaning` | 御社 = your company (in speech) |  |  | 御社 = syarikat tuan (lisan) |
+| `ja-names-13.options[2].why` | 御社 honours the other side. Here it is your own. |  |  | 御社 menghormati pihak lain. Di sini milik sendiri. |
+| `ja-names-13.options[3].meaning` | 貴社 = your company (in writing) |  |  | 貴社 = syarikat tuan (bertulis) |
+| `ja-names-13.options[3].why` | 貴社 honours the other side. Here it is your own. |  |  | 貴社 menghormati pihak lain. Di sini milik sendiri. |
+| `ja-names-13.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-14.options[1].meaning` | 部長の佐藤 = Sato, our manager (to outsiders) |  |  | 部長の佐藤 = Sato, pengurus kami (kepada orang luar) |
+| `ja-names-14.options[1].why` | 部長の佐藤 fits whose family or company it is. |  |  | 部長の佐藤 sesuai dengan keluarga atau syarikat siapa. |
+| `ja-names-14.options[2].meaning` | 佐藤部長様 = two titles for your own side |  |  | 佐藤部長様 = dua gelaran untuk pihak sendiri |
+| `ja-names-14.options[2].why` | さん, 様 and other titles are never for yourself or your own side. |  |  | さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri. |
+| `ja-names-14.options[3].meaning` | 佐藤さん = Sato, with さん |  |  | 佐藤さん = Sato, dengan さん |
+| `ja-names-14.options[3].why` | さん, 様 and other titles are never for yourself or your own side. |  |  | さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri. |
+| `ja-names-14.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-15.options[1].meaning` | お子さん = your child |  |  | お子さん = anak awak |
+| `ja-names-15.options[1].why` | お子さん fits whose family or company it is. |  |  | お子さん sesuai dengan keluarga atau syarikat siapa. |
+| `ja-names-15.options[2].meaning` | 子どもめ = a wrong form here |  |  | 子どもめ = bentuk salah di sini |
+| `ja-names-15.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-names-15.options[3].meaning` | うちの子 = my child |  |  | うちの子 = anak saya |
+| `ja-names-15.options[3].why` | うちの子 is for your own side. Here it is theirs. |  |  | うちの子 untuk pihak sendiri. Di sini milik mereka. |
+| `ja-names-15.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-16.options[1].meaning` | 主人 = my husband |  |  | 主人 = suami saya |
+| `ja-names-16.options[1].why` | 主人 fits whose family or company it is. |  |  | 主人 sesuai dengan keluarga atau syarikat siapa. |
+| `ja-names-16.options[2].meaning` | 旦那様 = your husband (polite) |  |  | 旦那様 = suami puan (sopan) |
+| `ja-names-16.options[2].why` | 旦那様 honours the other side. Here it is your own. |  |  | 旦那様 menghormati pihak lain. Di sini milik sendiri. |
+| `ja-names-16.options[3].meaning` | ご亭主 = your husband (old-fashioned) |  |  | ご亭主 = suami puan (gaya lama) |
+| `ja-names-16.options[3].why` | ご亭主 honours the other side. Here it is your own. |  |  | ご亭主 menghormati pihak lain. Di sini milik sendiri. |
+| `ja-names-16.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-17.options[1].meaning` | 貴社 = your company (in writing) |  |  | 貴社 = syarikat tuan (bertulis) |
+| `ja-names-17.options[1].why` | 貴社 fits whose family or company it is. |  |  | 貴社 sesuai dengan keluarga atau syarikat siapa. |
+| `ja-names-17.options[2].meaning` | 弊社 = our company (humble) |  |  | 弊社 = syarikat kami (merendah diri) |
+| `ja-names-17.options[2].why` | 弊社 is for your own side. Here it is theirs. |  |  | 弊社 untuk pihak sendiri. Di sini milik mereka. |
+| `ja-names-17.options[3].meaning` | 当社 = this company of ours |  |  | 当社 = syarikat kami ini |
+| `ja-names-17.options[3].why` | 当社 is for your own side. Here it is theirs. |  |  | 当社 untuk pihak sendiri. Di sini milik mereka. |
+| `ja-names-17.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-18.options[1].meaning` | 御社 = your company (in speech) |  |  | 御社 = syarikat tuan (lisan) |
+| `ja-names-18.options[1].why` | 御社 fits whose family or company it is. |  |  | 御社 sesuai dengan keluarga atau syarikat siapa. |
+| `ja-names-18.options[2].meaning` | 当社 = this company of ours |  |  | 当社 = syarikat kami ini |
+| `ja-names-18.options[2].why` | 当社 is for your own side. Here it is theirs. |  |  | 当社 untuk pihak sendiri. Di sini milik mereka. |
+| `ja-names-18.options[3].meaning` | 本社 = the head office |  |  | 本社 = ibu pejabat |
+| `ja-names-18.options[3].why` | 本社 has a different meaning here. |  |  | 本社 maknanya lain di sini. |
+| `ja-names-18.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-19.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-20.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-21.options[1].meaning` | リーさん = Lee, used in place of "you" |  |  | リーさん = Lee, sebagai ganti "awak" |
+| `ja-names-21.options[1].why` | リーさん makes clear who it is, in a natural way. |  |  | リーさん menjelaskan siapa orangnya dengan cara yang biasa. |
+| `ja-names-21.options[2].meaning` | あなた = you; cold to someone you know |  |  | あなた = awak; dingin kepada orang yang dikenali |
+| `ja-names-21.options[2].why` | あなた sounds cold or rude to someone whose name you know. |  |  | あなた kedengaran dingin atau biadab kepada orang yang anda tahu namanya. |
+| `ja-names-21.options[3].meaning` | あの人 = that person over there |  |  | あの人 = orang itu |
+| `ja-names-21.options[3].why` | あの人 has a different meaning here. |  |  | あの人 maknanya lain di sini. |
+| `ja-names-21.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-22.options[1].meaning` | こちら = this person (polite); this way |  |  | こちら = orang ini (sopan); arah ini |
+| `ja-names-22.options[1].why` | こちら makes clear who it is, in a natural way. |  |  | こちら menjelaskan siapa orangnya dengan cara yang biasa. |
+| `ja-names-22.options[2].meaning` | これ = this thing |  |  | これ = benda ini |
+| `ja-names-22.options[2].why` | これ has a different meaning here. |  |  | これ maknanya lain di sini. |
+| `ja-names-22.options[3].meaning` | こいつ = this guy (rude) |  |  | こいつ = si ini (kasar) |
+| `ja-names-22.options[3].why` | こいつ is rude here. |  |  | こいつ kasar di sini. |
+| `ja-names-22.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-23.options[1].meaning` | お互いに = each other |  |  | お互いに = satu sama lain |
+| `ja-names-23.options[1].why` | お互いに makes clear who it is, in a natural way. |  |  | お互いに menjelaskan siapa orangnya dengan cara yang biasa. |
+| `ja-names-23.options[2].meaning` | 自分に = to oneself |  |  | 自分に = kepada diri sendiri |
+| `ja-names-23.options[2].why` | 自分に has a different meaning here. |  |  | 自分に maknanya lain di sini. |
+| `ja-names-23.options[3].meaning` | 一人で = alone |  |  | 一人で = seorang diri |
+| `ja-names-23.options[3].why` | 一人で has a different meaning here. |  |  | 一人で maknanya lain di sini. |
+| `ja-names-23.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-24.options[1].meaning` | 自分で = by oneself |  |  | 自分で = sendiri |
+| `ja-names-24.options[1].why` | 自分で makes clear who it is, in a natural way. |  |  | 自分で menjelaskan siapa orangnya dengan cara yang biasa. |
+| `ja-names-24.options[2].meaning` | お互いに = each other |  |  | お互いに = satu sama lain |
+| `ja-names-24.options[2].why` | お互いに has a different meaning here. |  |  | お互いに maknanya lain di sini. |
+| `ja-names-24.options[3].meaning` | みんなで = all together |  |  | みんなで = bersama-sama |
+| `ja-names-24.options[3].why` | みんなで says the opposite. |  |  | みんなで bermaksud sebaliknya. |
+| `ja-names-24.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-25.options[1].meaning` | 方 = a person (polite) |  |  | 方 = orang (sopan) |
+| `ja-names-25.options[1].why` | 方 makes clear who it is, in a natural way. |  |  | 方 menjelaskan siapa orangnya dengan cara yang biasa. |
+| `ja-names-25.options[2].meaning` | 者 = a person (humble) |  |  | 者 = orang (merendah diri) |
+| `ja-names-25.options[2].why` | 者 is humble, for your own side. A guest is 方. |  |  | 者 merendah diri, untuk pihak sendiri. Tetamu ialah 方. |
+| `ja-names-25.options[3].meaning` | やつ = a guy (rude) |  |  | やつ = si dia (kasar) |
+| `ja-names-25.options[3].why` | やつ is rude here. |  |  | やつ kasar di sini. |
+| `ja-names-25.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-26.options[1].meaning` | 先生 = teacher, used in place of "you" |  |  | 先生 = guru, sebagai ganti "awak" |
+| `ja-names-26.options[1].why` | 先生 makes clear who it is, in a natural way. |  |  | 先生 menjelaskan siapa orangnya dengan cara yang biasa. |
+| `ja-names-26.options[2].meaning` | 君 = for boys or juniors |  |  | 君 = untuk budak lelaki atau orang bawahan |
+| `ja-names-26.options[2].why` | 君 is rude here. |  |  | 君 kasar di sini. |
+| `ja-names-26.options[3].meaning` | おまえ = you (rude) |  |  | おまえ = engkau (kasar) |
+| `ja-names-26.options[3].why` | おまえ is rude here. |  |  | おまえ kasar di sini. |
+| `ja-names-26.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-27.options[1].meaning` | あの方 = that person (polite) |  |  | あの方 = orang itu (sopan) |
+| `ja-names-27.options[1].why` | あの方 makes clear who it is, in a natural way. |  |  | あの方 menjelaskan siapa orangnya dengan cara yang biasa. |
+| `ja-names-27.options[2].meaning` | あれ = that thing |  |  | あれ = benda itu |
+| `ja-names-27.options[2].why` | あれ has a different meaning here. |  |  | あれ maknanya lain di sini. |
+| `ja-names-27.options[3].meaning` | あそこ = over there |  |  | あそこ = di sana |
+| `ja-names-27.options[3].why` | あそこ has a different meaning here. |  |  | あそこ maknanya lain di sini. |
+| `ja-names-27.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-28.options[1].meaning` | 各自 = each person for themselves |  |  | 各自 = masing-masing |
+| `ja-names-28.options[1].why` | 各自 makes clear who it is, in a natural way. |  |  | 各自 menjelaskan siapa orangnya dengan cara yang biasa. |
+| `ja-names-28.options[2].meaning` | お前ら = you lot (rude) |  |  | お前ら = kamu semua (kasar) |
+| `ja-names-28.options[2].why` | お前ら is rude here. |  |  | お前ら kasar di sini. |
+| `ja-names-28.options[3].meaning` | 相手 = the other party |  |  | 相手 = pihak yang satu lagi |
+| `ja-names-28.options[3].why` | 相手 has a different meaning here. |  |  | 相手 maknanya lain di sini. |
+| `ja-names-28.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-29.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-30.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-31.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+| `ja-names-32.options[1].meaning` | すごく = very (casual) |  |  | すごく = sangat (santai) |
+| `ja-names-32.options[1].why` | すごく fits the style of the whole text. |  |  | すごく sesuai dengan gaya seluruh teks. |
+| `ja-names-32.options[2].meaning` | 誠に = truly (very formal) |  |  | 誠に = sesungguhnya (sangat rasmi) |
+| `ja-names-32.options[2].why` | 誠に is too stiff for a chat with a friend. |  |  | 誠に terlalu kaku untuk berbual dengan kawan. |
+| `ja-names-32.options[3].meaning` | 極めて = extremely (written) |  |  | 極めて = teramat (bertulis) |
+| `ja-names-32.options[3].why` | 極めて is too stiff for a chat with a friend. |  |  | 極めて terlalu kaku untuk berbual dengan kawan. |
+| `ja-names-32.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-33.options[1].meaning` | 大変 = very (formal) |  |  | 大変 = amat (rasmi) |
+| `ja-names-33.options[1].why` | 大変 fits the style of the whole text. |  |  | 大変 sesuai dengan gaya seluruh teks. |
+| `ja-names-33.options[2].meaning` | すごく = very (casual) |  |  | すごく = sangat (santai) |
+| `ja-names-33.options[2].why` | すごく is for a chat. This is a letter, a notice or a report. |  |  | すごく untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-33.options[3].meaning` | めっちゃ = super (slang) |  |  | めっちゃ = gila-gila (slanga) |
+| `ja-names-33.options[3].why` | めっちゃ is for a chat. This is a letter, a notice or a report. |  |  | めっちゃ untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-33.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-34.options[1].meaning` | 少々 = a little (formal) |  |  | 少々 = sedikit (rasmi) |
+| `ja-names-34.options[1].why` | 少々 fits the style of the whole text. |  |  | 少々 sesuai dengan gaya seluruh teks. |
+| `ja-names-34.options[2].meaning` | ちょっぴり = a tiny bit (casual) |  |  | ちょっぴり = sikit je (santai) |
+| `ja-names-34.options[2].why` | ちょっぴり is for a chat. This is a letter, a notice or a report. |  |  | ちょっぴり untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-34.options[3].meaning` | ちょいと = a bit (old, casual) |  |  | ちょいと = sikit (gaya lama, santai) |
+| `ja-names-34.options[3].why` | ちょいと is for a chat. This is a letter, a notice or a report. |  |  | ちょいと untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-34.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-35.options[1].meaning` | しかし = however (written) |  |  | しかし = namun (bertulis) |
+| `ja-names-35.options[1].why` | しかし fits the style of the whole text. |  |  | しかし sesuai dengan gaya seluruh teks. |
+| `ja-names-35.options[2].meaning` | だけど = but (casual) |  |  | だけど = tapi (santai) |
+| `ja-names-35.options[2].why` | だけど is for a chat. This is a letter, a notice or a report. |  |  | だけど untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-35.options[3].meaning` | でもさ = but, you know (casual) |  |  | でもさ = tapi kan (santai) |
+| `ja-names-35.options[3].why` | でもさ is for a chat. This is a letter, a notice or a report. |  |  | でもさ untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-35.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-36.options[1].meaning` | ある = there is (written plain style) |  |  | ある = ada (gaya bertulis) |
+| `ja-names-36.options[1].why` | ある fits the style of the whole text. |  |  | ある sesuai dengan gaya seluruh teks. |
+| `ja-names-36.options[2].meaning` | あるよね = there is, right? (casual) |  |  | あるよね = ada kan (santai) |
+| `ja-names-36.options[2].why` | あるよね is for a chat. This is a letter, a notice or a report. |  |  | あるよね untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-36.options[3].meaning` | あるんだって = they say there is (casual) |  |  | あるんだって = ada katanya (santai) |
+| `ja-names-36.options[3].why` | あるんだって is for a chat. This is a letter, a notice or a report. |  |  | あるんだって untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-36.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-37.options[1].meaning` | 食べない？ = shall we eat? (casual) |  |  | 食べない？ = nak makan tak? (santai) |
+| `ja-names-37.options[1].why` | 食べない？ fits the style of the whole text. |  |  | 食べない？ sesuai dengan gaya seluruh teks. |
+| `ja-names-37.options[2].meaning` | いただきますか = humble "eat", odd as an invitation |  |  | いただきますか = "makan" merendah diri, janggal sebagai pelawaan |
+| `ja-names-37.options[2].why` | いただきますか is too stiff for a chat with a friend. |  |  | いただきますか terlalu kaku untuk berbual dengan kawan. |
+| `ja-names-37.options[3].meaning` | お食事なさいますか = will you dine? (very polite) |  |  | お食事なさいますか = adakah tuan hendak bersantap? (sangat sopan) |
+| `ja-names-37.options[3].why` | お食事なさいますか is too stiff for a chat with a friend. |  |  | お食事なさいますか terlalu kaku untuk berbual dengan kawan. |
+| `ja-names-37.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-38.options[1].meaning` | できません = cannot (polite) |  |  | できません = tidak boleh (sopan) |
+| `ja-names-38.options[1].why` | できません fits the style of the whole text. |  |  | できません sesuai dengan gaya seluruh teks. |
+| `ja-names-38.options[2].meaning` | できないね = can't, eh (casual) |  |  | できないね = tak boleh kan (santai) |
+| `ja-names-38.options[2].why` | できないね is for a chat. This is a letter, a notice or a report. |  |  | できないね untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-38.options[3].meaning` | できないさ = can't, of course (casual) |  |  | できないさ = memang tak boleh (santai) |
+| `ja-names-38.options[3].why` | できないさ is for a chat. This is a letter, a notice or a report. |  |  | できないさ untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-38.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-39.options[1].meaning` | ご確認ください = please check (polite) |  |  | ご確認ください = sila semak (sopan) |
+| `ja-names-39.options[1].why` | ご確認ください fits the style of the whole text. |  |  | ご確認ください sesuai dengan gaya seluruh teks. |
+| `ja-names-39.options[2].meaning` | 見といて = have a look (casual) |  |  | 見といて = tengoklah nanti (santai) |
+| `ja-names-39.options[2].why` | 見といて is for a chat. This is a letter, a notice or a report. |  |  | 見といて untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-39.options[3].meaning` | チェックよろしく = check it, thanks (casual) |  |  | チェックよろしく = semak ya (santai) |
+| `ja-names-39.options[3].why` | チェックよろしく is for a chat. This is a letter, a notice or a report. |  |  | チェックよろしく untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-39.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-40.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-41.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-42.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-43.options[1].meaning` | 部長の佐藤が = our manager Sato (to outsiders) |  |  | 部長の佐藤が = pengurus kami, Sato (kepada orang luar) |
+| `ja-names-43.options[1].why` | 部長の佐藤が fits whose family or company it is. |  |  | 部長の佐藤が sesuai dengan keluarga atau syarikat siapa. |
+| `ja-names-43.options[2].meaning` | 佐藤部長さんが = two titles for your own side |  |  | 佐藤部長さんが = dua gelaran untuk pihak sendiri |
+| `ja-names-43.options[2].why` | さん, 様 and other titles are never for yourself or your own side. |  |  | さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri. |
+| `ja-names-43.options[3].meaning` | 佐藤様が = Sato, with 様 |  |  | 佐藤様が = Sato, dengan 様 |
+| `ja-names-43.options[3].why` | さん, 様 and other titles are never for yourself or your own side. |  |  | さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri. |
+| `ja-names-43.rule` | To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社. |  |  | Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社. |
+| `ja-names-44.options[1].meaning` | 行う予定である = is planned (written) |  |  | 行う予定である = dirancang (bertulis) |
+| `ja-names-44.options[1].why` | 行う予定である fits the style of the whole text. |  |  | 行う予定である sesuai dengan gaya seluruh teks. |
+| `ja-names-44.options[2].meaning` | 行う予定だよ = is planned (casual) |  |  | 行う予定だよ = dirancang (santai) |
+| `ja-names-44.options[2].why` | 行う予定だよ is for a chat. This is a letter, a notice or a report. |  |  | 行う予定だよ untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-44.options[3].meaning` | 行う予定なんだ = is planned, you see (casual) |  |  | 行う予定なんだ = dirancanglah (santai) |
+| `ja-names-44.options[3].why` | 行う予定なんだ is for a chat. This is a letter, a notice or a report. |  |  | 行う予定なんだ untuk perbualan. Ini surat, notis atau laporan. |
+| `ja-names-44.rule` | Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them. |  |  | Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan. |
+| `ja-names-45.options[1].meaning` | お客様ご自身 = you yourself (polite, to a client) |  |  | お客様ご自身 = tuan sendiri (sopan, kepada pelanggan) |
+| `ja-names-45.options[1].why` | お客様ご自身 makes clear who it is, in a natural way. |  |  | お客様ご自身 menjelaskan siapa orangnya dengan cara yang biasa. |
+| `ja-names-45.options[2].meaning` | お客様自分 = a wrong form |  |  | お客様自分 = bentuk salah |
+| `ja-names-45.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-names-45.options[3].meaning` | お前自身 = you yourself (rude) |  |  | お前自身 = engkau sendiri (kasar) |
+| `ja-names-45.options[3].why` | お前自身 is rude here. |  |  | お前自身 kasar di sini. |
+| `ja-names-45.rule` | Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other. |  |  | Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain. |
+
+## focus (ja): ja-negation
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-negation.title` | No, not all, without, only | 「いいえ」「全部ではない」「〜ないで」「しか」 | No, not all, without, only | Tidak, bukan semua, tanpa, hanya |
+| `ja-negation.summary` | Answering 〜ませんか, ないで or なくて, 全員が〜わけではない, and しか with a negative verb. In Japanese はい can mean "you're right, I don't". | 「〜ないんですか」への答え、「ないで」と「なくて」、「〜わけではない」、「しか〜ない」。日本語の「はい」は「その通り、しません」の意味にもなります。 | Answers to negative questions, naide vs nakute, wake de wa nai, shika. "Hai" can also mean "right, I don't". | Menjawab soalan negatif, ないで atau なくて, "bukan semua", dan しか. Dalam bahasa Jepun, はい boleh bermaksud "betul, saya tidak". |
+| `ja-negation.topics.answers` | Answering "don't you ...?" | 「〜ないんですか」への答え | Answering "don't you?" | Menjawab soalan negatif |
+| `ja-negation.topics.naide` | ないで, なくて or ずに? | ないで・なくて・ずに | naide, nakute, zu ni | ないで, なくて atau ずに? |
+| `ja-negation.topics.partial` | Not all, not always, hardly | 全部ではない・いつもではない・ほとんど〜ない | Not all, not always, hardly | Bukan semua, tidak selalu, hampir tidak |
+| `ja-negation.topics.shika` | Only: しか, だけ | 「しか」と「だけ」 | Only | Hanya: しか, だけ |
+| `ja-negation-01.options[1].meaning` | はい、飲みません = right, I don't drink it |  |  | はい、飲みません = betul, saya tak minum |
+| `ja-negation-01.options[1].why` | The answer agrees or disagrees with what was asked. |  |  | Jawapan ini bersetuju atau tidak bersetuju dengan soalan. |
+| `ja-negation-01.options[2].meaning` | いいえ、飲みません = a mixed answer: いいえ would mean "I do" |  |  | いいえ、飲みません = jawapan bercampur; いいえ bermaksud "saya minum" |
+| `ja-negation-01.options[2].why` | いいえ and what follows don't agree with the question that was asked. |  |  | いいえ dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-01.options[3].meaning` | はい、飲みます = a mixed answer: はい would mean "I don't" |  |  | はい、飲みます = jawapan bercampur; はい bermaksud "saya tak minum" |
+| `ja-negation-01.options[3].why` | はい and what follows don't agree with the question that was asked. |  |  | はい dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-01.rule` | はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do). |  |  | はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum). |
+| `ja-negation-02.options[1].meaning` | いいえ、行きます = no, I am going |  |  | いいえ、行きます = bukan, saya pergi |
+| `ja-negation-02.options[1].why` | The answer agrees or disagrees with what was asked. |  |  | Jawapan ini bersetuju atau tidak bersetuju dengan soalan. |
+| `ja-negation-02.options[2].meaning` | はい、行きます = a mixed answer to 行かないんですか |  |  | はい、行きます = jawapan bercampur bagi 行かないんですか |
+| `ja-negation-02.options[2].why` | はい and what follows don't agree with the question that was asked. |  |  | はい dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-02.options[3].meaning` | いいえ、行きません = a mixed answer to 行かないんですか |  |  | いいえ、行きません = jawapan bercampur bagi 行かないんですか |
+| `ja-negation-02.options[3].why` | いいえ and what follows don't agree with the question that was asked. |  |  | いいえ dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-02.rule` | はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do). |  |  | はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum). |
+| `ja-negation-03.options[1].meaning` | ええ、ぜひ = yes, I'd love to |  |  | ええ、ぜひ = ya, tentu |
+| `ja-negation-03.options[1].why` | This answers the invitation, not only the words. |  |  | Ini menjawab pelawaan, bukan sekadar perkataannya. |
+| `ja-negation-03.options[2].meaning` | はい、食べません = right, I don't eat |  |  | はい、食べません = betul, saya tak makan |
+| `ja-negation-03.options[2].why` | This doesn't fit the facts in the situation. |  |  | Ini tidak sesuai dengan fakta dalam situasi itu. |
+| `ja-negation-03.options[3].meaning` | いいえ、食べます = no, I do eat |  |  | いいえ、食べます = tak, saya makan |
+| `ja-negation-03.options[3].why` | This sounds cold as an answer to an invitation. |  |  | Ini kedengaran dingin sebagai jawapan kepada pelawaan. |
+| `ja-negation-03.rule` | 〜ませんか is often an invitation, not a question about facts. Say ええ、ぜひ to accept, or すみません、ちょっと… to refuse. |  |  | 〜ませんか selalunya pelawaan, bukan soalan. Sebut ええ、ぜひ untuk terima, atau すみません、ちょっと… untuk menolak. |
+| `ja-negation-04.options[1].meaning` | すみません、今日はちょっと… = sorry, today is a little difficult |  |  | すみません、今日はちょっと… = maaf, hari ini susah sikit |
+| `ja-negation-04.options[1].why` | This answers the invitation, not only the words. |  |  | Ini menjawab pelawaan, bukan sekadar perkataannya. |
+| `ja-negation-04.options[2].meaning` | いいえ、しません = no, I won't |  |  | いいえ、しません = tak, saya tak buat |
+| `ja-negation-04.options[2].why` | This sounds cold as an answer to an invitation. |  |  | Ini kedengaran dingin sebagai jawapan kepada pelawaan. |
+| `ja-negation-04.options[3].meaning` | はい、しません = right, I don't do it |  |  | はい、しません = betul, saya tak buat |
+| `ja-negation-04.options[3].why` | This sounds cold as an answer to an invitation. |  |  | Ini kedengaran dingin sebagai jawapan kepada pelawaan. |
+| `ja-negation-04.rule` | 〜ませんか is often an invitation, not a question about facts. Say ええ、ぜひ to accept, or すみません、ちょっと… to refuse. |  |  | 〜ませんか selalunya pelawaan, bukan soalan. Sebut ええ、ぜひ untuk terima, atau すみません、ちょっと… untuk menolak. |
+| `ja-negation-05.options[1].meaning` | 私も好きじゃないです = I don't like it either |  |  | 私も好きじゃないです = saya pun tak suka |
+| `ja-negation-05.options[1].why` | The answer agrees or disagrees with what was asked. |  |  | Jawapan ini bersetuju atau tidak bersetuju dengan soalan. |
+| `ja-negation-05.options[2].meaning` | 私も好きです = I like it too |  |  | 私も好きです = saya pun suka |
+| `ja-negation-05.options[2].why` | This doesn't fit the facts in the situation. |  |  | Ini tidak sesuai dengan fakta dalam situasi itu. |
+| `ja-negation-05.options[3].meaning` | 私は好きです = I like it, though |  |  | 私は好きです = saya pula suka |
+| `ja-negation-05.options[3].why` | This doesn't fit the facts in the situation. |  |  | Ini tidak sesuai dengan fakta dalam situasi itu. |
+| `ja-negation-05.rule` | はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do). |  |  | はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum). |
+| `ja-negation-06.options[1].meaning` | ええ、まだです = right, not yet |  |  | ええ、まだです = ya, belum lagi |
+| `ja-negation-06.options[1].why` | The answer agrees or disagrees with what was asked. |  |  | Jawapan ini bersetuju atau tidak bersetuju dengan soalan. |
+| `ja-negation-06.options[2].meaning` | いいえ、まだです = a mixed answer to まだですか |  |  | いいえ、まだです = jawapan bercampur bagi まだですか |
+| `ja-negation-06.options[2].why` | いいえ and what follows don't agree with the question that was asked. |  |  | いいえ dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-06.options[3].meaning` | ええ、もうです = a phrase nobody says |  |  | ええ、もうです = ungkapan yang tidak digunakan |
+| `ja-negation-06.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-06.rule` | はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do). |  |  | はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum). |
+| `ja-negation-07.options[1].meaning` | はい = yes; right, as you say |  |  | はい = ya; betul seperti kata awak |
+| `ja-negation-07.options[1].why` | The answer agrees or disagrees with what was asked. |  |  | Jawapan ini bersetuju atau tidak bersetuju dengan soalan. |
+| `ja-negation-07.options[2].meaning` | でも = but |  |  | でも = tetapi |
+| `ja-negation-07.options[2].why` | でも has a different meaning here. |  |  | でも maknanya lain di sini. |
+| `ja-negation-07.options[3].meaning` | では = well then |  |  | では = kalau begitu |
+| `ja-negation-07.options[3].why` | では has a different meaning here. |  |  | では maknanya lain di sini. |
+| `ja-negation-07.rule` | はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do). |  |  | はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum). |
+| `ja-negation-08.options[1].meaning` | いいえ = no; that's not so |  |  | いいえ = tidak; bukan begitu |
+| `ja-negation-08.options[1].why` | The answer agrees or disagrees with what was asked. |  |  | Jawapan ini bersetuju atau tidak bersetuju dengan soalan. |
+| `ja-negation-08.options[2].meaning` | ええ = yes, softer |  |  | ええ = ya, lebih lembut |
+| `ja-negation-08.options[2].why` | はい and what follows don't agree with the question that was asked. |  |  | はい dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-08.options[3].meaning` | では = well then |  |  | では = kalau begitu |
+| `ja-negation-08.options[3].why` | では has a different meaning here. |  |  | では maknanya lain di sini. |
+| `ja-negation-08.rule` | はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do). |  |  | はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum). |
+| `ja-negation-09.options[1].meaning` | はい、ございません = right, there is none (polite) |  |  | はい、ございません = betul, tiada (sopan) |
+| `ja-negation-09.options[1].why` | The answer agrees or disagrees with what was asked. |  |  | Jawapan ini bersetuju atau tidak bersetuju dengan soalan. |
+| `ja-negation-09.options[2].meaning` | いいえ、ございません = a mixed answer: いいえ would mean "there is" |  |  | いいえ、ございません = jawapan bercampur; いいえ bermaksud "ada" |
+| `ja-negation-09.options[2].why` | いいえ and what follows don't agree with the question that was asked. |  |  | いいえ dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-09.options[3].meaning` | はい、ございます = a mixed answer: はい would mean "there is none" |  |  | はい、ございます = jawapan bercampur; はい bermaksud "tiada" |
+| `ja-negation-09.options[3].why` | はい and what follows don't agree with the question that was asked. |  |  | はい dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-09.rule` | はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do). |  |  | はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum). |
+| `ja-negation-10.options[1].meaning` | いいえ、ございました = no, there was one (polite) |  |  | いいえ、ございました = bukan, ada (sopan) |
+| `ja-negation-10.options[1].why` | The answer agrees or disagrees with what was asked. |  |  | Jawapan ini bersetuju atau tidak bersetuju dengan soalan. |
+| `ja-negation-10.options[2].meaning` | はい、ございました = a mixed answer to なかったのですか |  |  | はい、ございました = jawapan bercampur bagi なかったのですか |
+| `ja-negation-10.options[2].why` | はい and what follows don't agree with the question that was asked. |  |  | はい dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-10.options[3].meaning` | いいえ、ございませんでした = a mixed answer to なかったのですか |  |  | いいえ、ございませんでした = jawapan bercampur bagi なかったのですか |
+| `ja-negation-10.options[3].why` | いいえ and what follows don't agree with the question that was asked. |  |  | いいえ dan ayat selepasnya tidak sepadan dengan soalan. |
+| `ja-negation-10.rule` | はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do). |  |  | はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum). |
+| `ja-negation-11.rule` | はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do). |  |  | はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum). |
+| `ja-negation-12.options[1].meaning` | 食べないで = without eating |  |  | 食べないで = tanpa makan |
+| `ja-negation-12.options[1].why` | 食べないで joins the negative part to the rest in the right way. |  |  | 食べないで menyambung bahagian negatif dengan betul. |
+| `ja-negation-12.options[2].meaning` | 食べなくて = not eating, and so |  |  | 食べなくて = tidak makan, lalu |
+| `ja-negation-12.options[2].why` | 食べなくて gives a cause. Here it means "without doing". |  |  | 食べなくて memberi sebab. Di sini maksudnya "tanpa melakukan". |
+| `ja-negation-12.options[3].meaning` | 食べないに = a wrong form |  |  | 食べないに = bentuk salah |
+| `ja-negation-12.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-12.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-13.options[1].meaning` | 来なくて = not coming, and so |  |  | 来なくて = tidak datang, lalu |
+| `ja-negation-13.options[1].why` | 来なくて joins the negative part to the rest in the right way. |  |  | 来なくて menyambung bahagian negatif dengan betul. |
+| `ja-negation-13.options[2].meaning` | 来ないで = without coming |  |  | 来ないで = tanpa datang |
+| `ja-negation-13.options[2].why` | 来ないで means "without doing". Here the negative part is the cause. |  |  | 来ないで bermaksud "tanpa melakukan". Di sini bahagian negatif ialah sebabnya. |
+| `ja-negation-13.options[3].meaning` | 来ないと = if they don't come |  |  | 来ないと = kalau tidak datang |
+| `ja-negation-13.options[3].why` | 来ないと has a different meaning here. |  |  | 来ないと maknanya lain di sini. |
+| `ja-negation-13.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-14.options[1].meaning` | 言わずに = without saying |  |  | 言わずに = tanpa berkata |
+| `ja-negation-14.options[1].why` | 言わずに joins the negative part to the rest in the right way. |  |  | 言わずに menyambung bahagian negatif dengan betul. |
+| `ja-negation-14.options[2].meaning` | 言わなくて = not saying, and so |  |  | 言わなくて = tidak berkata, lalu |
+| `ja-negation-14.options[2].why` | 言わなくて gives a cause. Here it means "without doing". |  |  | 言わなくて memberi sebab. Di sini maksudnya "tanpa melakukan". |
+| `ja-negation-14.options[3].meaning` | 言わないに = a wrong form |  |  | 言わないに = bentuk salah |
+| `ja-negation-14.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-14.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-15.options[1].meaning` | 分からなくて = not understanding, and so |  |  | 分からなくて = tidak faham, lalu |
+| `ja-negation-15.options[1].why` | 分からなくて joins the negative part to the rest in the right way. |  |  | 分からなくて menyambung bahagian negatif dengan betul. |
+| `ja-negation-15.options[2].meaning` | 分からずと = a wrong form |  |  | 分からずと = bentuk salah |
+| `ja-negation-15.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-15.options[3].meaning` | 分からないに = a wrong form |  |  | 分からないに = bentuk salah |
+| `ja-negation-15.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-15.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-16.options[1].meaning` | 使わないで = instead of using, without using |  |  | 使わないで = tanpa menggunakan |
+| `ja-negation-16.options[1].why` | 使わないで joins the negative part to the rest in the right way. |  |  | 使わないで menyambung bahagian negatif dengan betul. |
+| `ja-negation-16.options[2].meaning` | 使わなくて = not using, and so |  |  | 使わなくて = tidak menggunakan, lalu |
+| `ja-negation-16.options[2].why` | 使わなくて gives a cause. Here it means "without doing". |  |  | 使わなくて memberi sebab. Di sini maksudnya "tanpa melakukan". |
+| `ja-negation-16.options[3].meaning` | 使わないし = don't use, and besides |  |  | 使わないし = tidak guna, lagi pun |
+| `ja-negation-16.options[3].why` | 使わないし has a different meaning here. |  |  | 使わないし maknanya lain di sini. |
+| `ja-negation-16.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-17.options[1].meaning` | かぶらないで = without wearing |  |  | かぶらないで = tanpa memakai |
+| `ja-negation-17.options[1].why` | かぶらないで joins the negative part to the rest in the right way. |  |  | かぶらないで menyambung bahagian negatif dengan betul. |
+| `ja-negation-17.options[2].meaning` | かぶらないに = a wrong form |  |  | かぶらないに = bentuk salah |
+| `ja-negation-17.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-17.options[3].meaning` | かぶって = wearing |  |  | かぶって = memakai |
+| `ja-negation-17.options[3].why` | This doesn't fit the facts in the situation. |  |  | Ini tidak sesuai dengan fakta dalam situasi itu. |
+| `ja-negation-17.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-18.options[1].meaning` | できなくて = not able to, and so |  |  | できなくて = tidak dapat, lalu |
+| `ja-negation-18.options[1].why` | できなくて joins the negative part to the rest in the right way. |  |  | できなくて menyambung bahagian negatif dengan betul. |
+| `ja-negation-18.options[2].meaning` | できずと = a wrong form |  |  | できずと = bentuk salah |
+| `ja-negation-18.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-18.options[3].meaning` | できないに = a wrong form |  |  | できないに = bentuk salah |
+| `ja-negation-18.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-18.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-19.options[1].meaning` | ずに = without doing, written style |  |  | ずに = tanpa melakukan, gaya bertulis |
+| `ja-negation-19.options[1].why` | ずに joins the negative part to the rest in the right way. |  |  | ずに menyambung bahagian negatif dengan betul. |
+| `ja-negation-19.options[2].meaning` | なくて = not, and so |  |  | なくて = tidak, lalu |
+| `ja-negation-19.options[2].why` | なくて gives a cause. Here it means "without doing". |  |  | なくて memberi sebab. Di sini maksudnya "tanpa melakukan". |
+| `ja-negation-19.options[3].meaning` | ないと = if not |  |  | ないと = kalau tidak |
+| `ja-negation-19.options[3].why` | ないと has a different meaning here. |  |  | ないと maknanya lain di sini. |
+| `ja-negation-19.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-20.options[1].meaning` | せずに = without doing, written style |  |  | せずに = tanpa melakukan, gaya bertulis |
+| `ja-negation-20.options[1].why` | せずに joins the negative part to the rest in the right way. |  |  | せずに menyambung bahagian negatif dengan betul. |
+| `ja-negation-20.options[2].meaning` | しないに = a wrong form |  |  | しないに = bentuk salah |
+| `ja-negation-20.options[2].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-20.options[3].meaning` | しなくて = not doing, and so |  |  | しなくて = tidak melakukan, lalu |
+| `ja-negation-20.options[3].why` | しなくて gives a cause. Here it means "without doing". |  |  | しなくて memberi sebab. Di sini maksudnya "tanpa melakukan". |
+| `ja-negation-20.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-21.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-22.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-23.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-24.options[1].meaning` | わけではありません = it doesn't mean that |  |  | わけではありません = tidak bermakna begitu |
+| `ja-negation-24.options[1].why` | わけではありません leaves room for exceptions, as the facts do. |  |  | わけではありません memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-24.options[2].meaning` | わけです = that is why it is so |  |  | わけです = itulah sebabnya begitu |
+| `ja-negation-24.options[2].why` | わけです says it is always so. The facts say otherwise. |  |  | わけです bermaksud sentiasa begitu. Faktanya lain. |
+| `ja-negation-24.options[3].meaning` | はずです = it should be so |  |  | はずです = sepatutnya begitu |
+| `ja-negation-24.options[3].why` | はずです says it is always so. The facts say otherwise. |  |  | はずです bermaksud sentiasa begitu. Faktanya lain. |
+| `ja-negation-24.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-25.options[1].meaning` | めったに = hardly ever, with a negative verb |  |  | めったに = jarang sekali, dengan kata kerja negatif |
+| `ja-negation-25.options[1].why` | めったに leaves room for exceptions, as the facts do. |  |  | めったに memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-25.options[2].meaning` | よく = often |  |  | よく = selalu, kerap |
+| `ja-negation-25.options[2].why` | よく says it is always so. The facts say otherwise. |  |  | よく bermaksud sentiasa begitu. Faktanya lain. |
+| `ja-negation-25.options[3].meaning` | たいてい = usually |  |  | たいてい = biasanya |
+| `ja-negation-25.options[3].why` | たいてい says it happens often. The verb here is negative, so the sense breaks. |  |  | たいてい bermaksud kerap. Kata kerja di sini negatif, jadi maknanya tidak kena. |
+| `ja-negation-25.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-26.options[1].meaning` | とは限りません = not necessarily |  |  | とは限りません = tidak semestinya |
+| `ja-negation-26.options[1].why` | とは限りません leaves room for exceptions, as the facts do. |  |  | とは限りません memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-26.options[2].meaning` | に決まっています = it is certainly so |  |  | に決まっています = sudah tentu begitu |
+| `ja-negation-26.options[2].why` | に決まっています says it is always so. The facts say otherwise. |  |  | に決まっています bermaksud sentiasa begitu. Faktanya lain. |
+| `ja-negation-26.options[3].meaning` | ことにします = I'll decide to |  |  | ことにします = saya membuat keputusan untuk |
+| `ja-negation-26.options[3].why` | ことにします has a different meaning here. |  |  | ことにします maknanya lain di sini. |
+| `ja-negation-26.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-27.options[1].meaning` | ほとんど = hardly, with a negative verb; almost all |  |  | ほとんど = hampir tidak; hampir semua |
+| `ja-negation-27.options[1].why` | ほとんど leaves room for exceptions, as the facts do. |  |  | ほとんど memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-27.options[2].meaning` | 全員 = everybody |  |  | 全員 = semua orang |
+| `ja-negation-27.options[2].why` | 全員 has a different meaning here. |  |  | 全員 maknanya lain di sini. |
+| `ja-negation-27.options[3].meaning` | いつも = always |  |  | いつも = selalu |
+| `ja-negation-27.options[3].why` | いつも has a different meaning here. |  |  | いつも maknanya lain di sini. |
+| `ja-negation-27.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-28.options[1].meaning` | あまり = not very, with a negative verb |  |  | あまり = tidak begitu, dengan kata kerja negatif |
+| `ja-negation-28.options[1].why` | あまり leaves room for exceptions, as the facts do. |  |  | あまり memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-28.options[2].meaning` | たいてい = usually |  |  | たいてい = biasanya |
+| `ja-negation-28.options[2].why` | たいてい says it happens often. The verb here is negative, so the sense breaks. |  |  | たいてい bermaksud kerap. Kata kerja di sini negatif, jadi maknanya tidak kena. |
+| `ja-negation-28.options[3].meaning` | きっと = surely |  |  | きっと = tentu |
+| `ja-negation-28.options[3].why` | きっと has a different meaning here. |  |  | きっと maknanya lain di sini. |
+| `ja-negation-28.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-29.options[1].meaning` | 必ず = without fail |  |  | 必ず = pasti |
+| `ja-negation-29.options[1].why` | 必ず leaves room for exceptions, as the facts do. |  |  | 必ず memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-29.options[2].meaning` | めったに = hardly ever, with a negative verb |  |  | めったに = jarang sekali, dengan kata kerja negatif |
+| `ja-negation-29.options[2].why` | めったに needs a negative verb, but the verb here is positive. |  |  | めったに memerlukan kata kerja negatif, tetapi kata kerja di sini positif. |
+| `ja-negation-29.options[3].meaning` | あまり = not very, with a negative verb |  |  | あまり = tidak begitu, dengan kata kerja negatif |
+| `ja-negation-29.options[3].why` | あまり needs a negative verb, but the verb here is positive. |  |  | あまり memerlukan kata kerja negatif, tetapi kata kerja di sini positif. |
+| `ja-negation-29.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-30.options[1].meaning` | 必ずしも = not necessarily, with a negative ending |  |  | 必ずしも = tidak semestinya |
+| `ja-negation-30.options[1].why` | 必ずしも leaves room for exceptions, as the facts do. |  |  | 必ずしも memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-30.options[2].meaning` | 必ず = without fail |  |  | 必ず = pasti |
+| `ja-negation-30.options[2].why` | 必ず doesn't pair with とは限らない. |  |  | 必ず tidak berpasangan dengan とは限らない. |
+| `ja-negation-30.options[3].meaning` | きっと = surely |  |  | きっと = tentu |
+| `ja-negation-30.options[3].why` | きっと doesn't pair with とは限らない. |  |  | きっと tidak berpasangan dengan とは限らない. |
+| `ja-negation-30.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-31.options[1].meaning` | わけではありません = it doesn't mean that |  |  | わけではありません = tidak bermakna begitu |
+| `ja-negation-31.options[1].why` | わけではありません leaves room for exceptions, as the facts do. |  |  | わけではありません memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-31.options[2].meaning` | に決まっています = it is certainly so |  |  | に決まっています = sudah tentu begitu |
+| `ja-negation-31.options[2].why` | This doesn't fit the facts in the situation. |  |  | Ini tidak sesuai dengan fakta dalam situasi itu. |
+| `ja-negation-31.options[3].meaning` | わけです = that is why it is so |  |  | わけです = itulah sebabnya begitu |
+| `ja-negation-31.options[3].why` | This doesn't fit the facts in the situation. |  |  | Ini tidak sesuai dengan fakta dalam situasi itu. |
+| `ja-negation-31.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-32.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-33.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-34.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-35.options[1].meaning` | しか = only, with a negative verb |  |  | しか = hanya, dengan kata kerja negatif |
+| `ja-negation-35.options[1].why` | しか fits the verb at the end of the sentence. |  |  | しか sesuai dengan kata kerja di hujung ayat. |
+| `ja-negation-35.options[2].meaning` | だけ = only, with a positive verb |  |  | だけ = hanya, dengan kata kerja positif |
+| `ja-negation-35.options[2].why` | だけ goes with a positive verb. The verb here is negative. |  |  | だけ digunakan dengan kata kerja positif. Kata kerja di sini negatif. |
+| `ja-negation-35.options[3].meaning` | ぐらい = about |  |  | ぐらい = lebih kurang |
+| `ja-negation-35.options[3].why` | ぐらい has a different meaning here. |  |  | ぐらい maknanya lain di sini. |
+| `ja-negation-35.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+| `ja-negation-36.options[1].meaning` | だけ = only, with a positive verb |  |  | だけ = hanya, dengan kata kerja positif |
+| `ja-negation-36.options[1].why` | だけ fits the verb at the end of the sentence. |  |  | だけ sesuai dengan kata kerja di hujung ayat. |
+| `ja-negation-36.options[2].meaning` | しか = only, with a negative verb |  |  | しか = hanya, dengan kata kerja negatif |
+| `ja-negation-36.options[2].why` | しか needs a negative verb, but the verb here is positive. |  |  | しか memerlukan kata kerja negatif, tetapi kata kerja di sini positif. |
+| `ja-negation-36.options[3].meaning` | まで = until; even |  |  | まで = sehingga; malah |
+| `ja-negation-36.options[3].why` | まで has a different meaning here. |  |  | まで maknanya lain di sini. |
+| `ja-negation-36.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+| `ja-negation-37.options[1].meaning` | ありません = there is not |  |  | ありません = tidak ada |
+| `ja-negation-37.options[1].why` | ありません fits the verb at the end of the sentence. |  |  | ありません sesuai dengan kata kerja di hujung ayat. |
+| `ja-negation-37.options[2].meaning` | あります = there is |  |  | あります = ada |
+| `ja-negation-37.options[2].why` | しか needs a negative verb after it. |  |  | しか memerlukan kata kerja negatif selepasnya. |
+| `ja-negation-37.options[3].meaning` | ございます = there is (polite) |  |  | ございます = ada (sopan) |
+| `ja-negation-37.options[3].why` | しか needs a negative verb after it. |  |  | しか memerlukan kata kerja negatif selepasnya. |
+| `ja-negation-37.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+| `ja-negation-38.options[1].meaning` | しか = only, with a negative verb |  |  | しか = hanya, dengan kata kerja negatif |
+| `ja-negation-38.options[1].why` | しか fits the verb at the end of the sentence. |  |  | しか sesuai dengan kata kerja di hujung ayat. |
+| `ja-negation-38.options[2].meaning` | も = as many as; too |  |  | も = sampai; juga |
+| `ja-negation-38.options[2].why` | も has a different meaning here. |  |  | も maknanya lain di sini. |
+| `ja-negation-38.options[3].meaning` | まで = until; even |  |  | まで = sehingga; malah |
+| `ja-negation-38.options[3].why` | まで has a different meaning here. |  |  | まで maknanya lain di sini. |
+| `ja-negation-38.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+| `ja-negation-39.options[1].meaning` | だけ = only, with a positive verb |  |  | だけ = hanya, dengan kata kerja positif |
+| `ja-negation-39.options[1].why` | だけ fits the verb at the end of the sentence. |  |  | だけ sesuai dengan kata kerja di hujung ayat. |
+| `ja-negation-39.options[2].meaning` | ばかり = nothing but, too much of |  |  | ばかり = asyik, terlalu banyak |
+| `ja-negation-39.options[2].why` | ばかり has a different meaning here. |  |  | ばかり maknanya lain di sini. |
+| `ja-negation-39.options[3].meaning` | まで = until; even |  |  | まで = sehingga; malah |
+| `ja-negation-39.options[3].why` | まで has a different meaning here. |  |  | まで maknanya lain di sini. |
+| `ja-negation-39.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+| `ja-negation-40.options[1].meaning` | しか = only, with a negative verb |  |  | しか = hanya, dengan kata kerja negatif |
+| `ja-negation-40.options[1].why` | しか fits the verb at the end of the sentence. |  |  | しか sesuai dengan kata kerja di hujung ayat. |
+| `ja-negation-40.options[2].meaning` | だけ = only, with a positive verb |  |  | だけ = hanya, dengan kata kerja positif |
+| `ja-negation-40.options[2].why` | だけ goes with a positive verb. The verb here is negative. |  |  | だけ digunakan dengan kata kerja positif. Kata kerja di sini negatif. |
+| `ja-negation-40.options[3].meaning` | ばかり = nothing but, too much of |  |  | ばかり = asyik, terlalu banyak |
+| `ja-negation-40.options[3].why` | ばかり has a different meaning here. |  |  | ばかり maknanya lain di sini. |
+| `ja-negation-40.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+| `ja-negation-41.options[1].meaning` | しか = only, with a negative verb |  |  | しか = hanya, dengan kata kerja negatif |
+| `ja-negation-41.options[1].why` | しか fits the verb at the end of the sentence. |  |  | しか sesuai dengan kata kerja di hujung ayat. |
+| `ja-negation-41.options[2].meaning` | だけ = only, with a positive verb |  |  | だけ = hanya, dengan kata kerja positif |
+| `ja-negation-41.options[2].why` | だけ goes with a positive verb. The verb here is negative. |  |  | だけ digunakan dengan kata kerja positif. Kata kerja di sini negatif. |
+| `ja-negation-41.options[3].meaning` | まで = until; even |  |  | まで = sehingga; malah |
+| `ja-negation-41.options[3].why` | まで has a different meaning here. |  |  | まで maknanya lain di sini. |
+| `ja-negation-41.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+| `ja-negation-42.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+| `ja-negation-43.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+| `ja-negation-44.options[1].meaning` | 休まずに = without resting |  |  | 休まずに = tanpa berehat |
+| `ja-negation-44.options[1].why` | 休まずに joins the negative part to the rest in the right way. |  |  | 休まずに menyambung bahagian negatif dengan betul. |
+| `ja-negation-44.options[2].meaning` | 休まなくて = not resting, and so |  |  | 休まなくて = tidak berehat, lalu |
+| `ja-negation-44.options[2].why` | 休まなくて gives a cause. Here it means "without doing". |  |  | 休まなくて memberi sebab. Di sini maksudnya "tanpa melakukan". |
+| `ja-negation-44.options[3].meaning` | 休まないに = a wrong form |  |  | 休まないに = bentuk salah |
+| `ja-negation-44.options[3].why` | This form doesn't exist in Japanese. |  |  | Bentuk ini tidak wujud dalam bahasa Jepun. |
+| `ja-negation-44.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-45.options[1].meaning` | めったにない = that hardly ever comes |  |  | めったにない = yang jarang datang |
+| `ja-negation-45.options[1].why` | めったにない leaves room for exceptions, as the facts do. |  |  | めったにない memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-45.options[2].meaning` | めったにある = a wrong pair: めったに needs a negative |  |  | めったにある = pasangan salah; めったに memerlukan bentuk negatif |
+| `ja-negation-45.options[2].why` | めったにある needs a negative verb, but the verb here is positive. |  |  | めったにある memerlukan kata kerja negatif, tetapi kata kerja di sini positif. |
+| `ja-negation-45.options[3].meaning` | よくない = not good |  |  | よくない = tidak baik |
+| `ja-negation-45.options[3].why` | よくない has a different meaning here. |  |  | よくない maknanya lain di sini. |
+| `ja-negation-45.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-46.options[1].meaning` | わけではない = it doesn't mean that |  |  | わけではない = tidak bermakna begitu |
+| `ja-negation-46.options[1].why` | わけではない leaves room for exceptions, as the facts do. |  |  | わけではない memberi ruang untuk pengecualian, seperti faktanya. |
+| `ja-negation-46.options[2].meaning` | はずだ = it should be so |  |  | はずだ = sepatutnya begitu |
+| `ja-negation-46.options[2].why` | はずだ says it is always so. The facts say otherwise. |  |  | はずだ bermaksud sentiasa begitu. Faktanya lain. |
+| `ja-negation-46.options[3].meaning` | に決まっている = it is certainly so |  |  | に決まっている = sudah tentu begitu |
+| `ja-negation-46.options[3].why` | に決まっている says it is always so. The facts say otherwise. |  |  | に決まっている bermaksud sentiasa begitu. Faktanya lain. |
+| `ja-negation-46.rule` | わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb. |  |  | わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif. |
+| `ja-negation-47.rule` | ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling. |  |  | ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan. |
+| `ja-negation-48.rule` | しか goes with a negative verb and sounds like "too few". だけ goes with a positive verb and only states the number. |  |  | しか memerlukan kata kerja negatif dan membawa rasa "terlalu sedikit". だけ memakai kata kerja positif dan hanya menyatakan jumlah. |
+
 ## focus (ja): ja-pairs
 
 | Key | English | 日本語 | JA → EN | Bahasa Melayu |
@@ -18710,6 +20675,295 @@ content/focus/targets/ja/. Drafts for native review.
 | `ja-par-44.rule` | The person you explain to takes に, even where Malay says 'maklumkan pelanggan' with no preposition: お客様にご説明いたしました. |  |  | Orang yang diberi penerangan menggunakan に, walaupun bahasa Melayu menyebut 'maklumkan pelanggan' tanpa kata sendi: お客様にご説明いたしました. |
 | `ja-par-45.rule` | Time + をもちまして = formal 'as of (this time)', for something that ends: 本日をもちまして終了いたしました. までに sets a deadline. |  |  | Masa + をもちまして = 'mulai (masa ini)' yang formal, untuk sesuatu yang tamat: 本日をもちまして終了いたしました. までに menetapkan tarikh akhir. |
 
+## focus (ja): ja-passive
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-passive.title` | The passive: 褒められた, 盗まれた | 受身：褒められた・盗まれた | The passive | Ayat pasif: 褒められた, 盗まれた |
+| `ja-passive.summary` | られる for things done to you, also when you are troubled by them: 雨に降られた. Malay puts the thing first (dompet saya dicuri); Japanese puts the person first (財布を盗まれた). | 「〜られる」は、自分がされたこと、迷惑に思うことを言います：雨に降られた。マレー語は物が主語（dompet saya dicuri）、日本語は人が主語（財布を盗まれた）です。 | "-rareru" for things done to you, including nuisance. Malay makes the thing the subject; Japanese the person. | られる untuk perkara yang dilakukan kepada kita, termasuk yang menyusahkan: 雨に降られた. Bahasa Melayu mendahulukan benda (dompet saya dicuri); bahasa Jepun mendahulukan orangnya (財布を盗まれた). |
+| `ja-passive.topics.form` | Making the form | 形の作り方 | Making the form | Membentuk kata kerja pasif |
+| `ja-passive.topics.person` | Something is done to me | 私が〜される | Done to me | Sesuatu dilakukan kepada saya |
+| `ja-passive.topics.trouble` | Something troubles me | 迷惑の受身 | Nuisance passive | Sesuatu yang menyusahkan saya |
+| `ja-passive.topics.doer` | Who did it: に, から, によって | だれに：に・から・によって | By whom | Siapa pelakunya: に, から, によって |
+| `ja-passive.topics.notices` | In news and notices | ニュース・お知らせで | In news and notices | Dalam berita dan notis |
+| `ja-passive-01.options[1].meaning` | 書かれて = written |  |  | 書かれて = ditulis |
+| `ja-passive-01.options[1].why` | 書かれて is the right passive form. |  |  | 書かれて ialah bentuk pasif yang betul. |
+| `ja-passive-01.options[2].meaning` | 書かられて = a wrong form of 書かれて |  |  | 書かられて = bentuk salah bagi 書かれて |
+| `ja-passive-01.options[2].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-01.options[3].meaning` | 書けて = able to write |  |  | 書けて = boleh menulis |
+| `ja-passive-01.options[3].why` | 書けて has a different meaning here. |  |  | 書けて maknanya lain di sini. |
+| `ja-passive-01.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-02.options[1].meaning` | 呼ばれました = was called |  |  | 呼ばれました = dipanggil |
+| `ja-passive-02.options[1].why` | 呼ばれました is the right passive form. |  |  | 呼ばれました ialah bentuk pasif yang betul. |
+| `ja-passive-02.options[2].meaning` | 呼べました = was able to call |  |  | 呼べました = dapat memanggil |
+| `ja-passive-02.options[2].why` | 呼べました has a different meaning here. |  |  | 呼べました maknanya lain di sini. |
+| `ja-passive-02.options[3].meaning` | 呼ばせました = made someone call |  |  | 呼ばせました = menyuruh orang memanggil |
+| `ja-passive-02.options[3].why` | 呼ばせました means to make or let someone do it. |  |  | 呼ばせました bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-02.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-03.options[1].meaning` | 食べられました = was eaten |  |  | 食べられました = dimakan |
+| `ja-passive-03.options[1].why` | 食べられました is the right passive form. |  |  | 食べられました ialah bentuk pasif yang betul. |
+| `ja-passive-03.options[2].meaning` | 食べれました = a casual form of "could eat" |  |  | 食べれました = bentuk santai "dapat makan" |
+| `ja-passive-03.options[2].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-03.options[3].meaning` | 食べされました = a wrong form |  |  | 食べされました = bentuk salah |
+| `ja-passive-03.options[3].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-03.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-04.options[1].meaning` | 注意されました = was warned |  |  | 注意されました = ditegur |
+| `ja-passive-04.options[1].why` | 注意されました is the right passive form. |  |  | 注意されました ialah bentuk pasif yang betul. |
+| `ja-passive-04.options[2].meaning` | 注意しられました = a wrong form of 注意されました |  |  | 注意しられました = bentuk salah bagi 注意されました |
+| `ja-passive-04.options[2].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-04.options[3].meaning` | 注意しました = warned someone |  |  | 注意しました = menegur |
+| `ja-passive-04.options[3].why` | 注意しました is active: the subject would be the one who does it. |  |  | 注意しました ialah bentuk aktif: subjeknya menjadi pelaku. |
+| `ja-passive-04.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-05.options[1].meaning` | 建てられました = was built |  |  | 建てられました = dibina |
+| `ja-passive-05.options[1].why` | 建てられました is the right passive form. |  |  | 建てられました ialah bentuk pasif yang betul. |
+| `ja-passive-05.options[2].meaning` | 建たれました = a wrong form |  |  | 建たれました = bentuk salah |
+| `ja-passive-05.options[2].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-05.options[3].meaning` | 建てれました = a wrong form |  |  | 建てれました = bentuk salah |
+| `ja-passive-05.options[3].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-05.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-06.options[1].meaning` | 使われて = used |  |  | 使われて = digunakan |
+| `ja-passive-06.options[1].why` | 使われて is the right passive form. |  |  | 使われて ialah bentuk pasif yang betul. |
+| `ja-passive-06.options[2].meaning` | 使って = using |  |  | 使って = menggunakan |
+| `ja-passive-06.options[2].why` | 使って is active: the subject would be the one who does it. |  |  | 使って ialah bentuk aktif: subjeknya menjadi pelaku. |
+| `ja-passive-06.options[3].meaning` | 使わせて = letting someone use |  |  | 使わせて = membenarkan orang guna |
+| `ja-passive-06.options[3].why` | 使わせて means to make or let someone do it. |  |  | 使わせて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-06.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-07.options[1].meaning` | 聞かれて = being asked |  |  | 聞かれて = ditanya |
+| `ja-passive-07.options[1].why` | 聞かれて is the right passive form. |  |  | 聞かれて ialah bentuk pasif yang betul. |
+| `ja-passive-07.options[2].meaning` | 聞いて = asking; hearing |  |  | 聞いて = bertanya; mendengar |
+| `ja-passive-07.options[2].why` | 聞いて is active: the subject would be the one who does it. |  |  | 聞いて ialah bentuk aktif: subjeknya menjadi pelaku. |
+| `ja-passive-07.options[3].meaning` | 聞かせて = letting someone hear |  |  | 聞かせて = memperdengarkan |
+| `ja-passive-07.options[3].why` | 聞かせて means to make or let someone do it. |  |  | 聞かせて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-07.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-08.options[1].meaning` | 検討されました = was looked into |  |  | 検討されました = dipertimbangkan |
+| `ja-passive-08.options[1].why` | 検討されました is the right passive form. |  |  | 検討されました ialah bentuk pasif yang betul. |
+| `ja-passive-08.options[2].meaning` | 検討させました = made someone look into it |  |  | 検討させました = menyuruh orang mempertimbangkan |
+| `ja-passive-08.options[2].why` | 検討させました means to make or let someone do it. |  |  | 検討させました bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-08.options[3].meaning` | 検討しれました = a wrong form |  |  | 検討しれました = bentuk salah |
+| `ja-passive-08.options[3].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-08.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-09.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-10.rule` | Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |  |  | Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる. |
+| `ja-passive-11.options[1].meaning` | 褒められました = was praised |  |  | 褒められました = dipuji |
+| `ja-passive-11.options[1].why` | 褒められました shows that it was done to the person in the sentence. |  |  | 褒められました menunjukkan perkara itu dilakukan kepada orang dalam ayat. |
+| `ja-passive-11.options[2].meaning` | 褒めました = praised someone |  |  | 褒めました = memuji |
+| `ja-passive-11.options[2].why` | 褒めました is active: the subject would be the one who does it. |  |  | 褒めました ialah bentuk aktif: subjeknya menjadi pelaku. |
+| `ja-passive-11.options[3].meaning` | 褒めさせました = made someone praise |  |  | 褒めさせました = menyuruh orang memuji |
+| `ja-passive-11.options[3].why` | 褒めさせました means to make or let someone do it. |  |  | 褒めさせました bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-11.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-12.options[1].meaning` | 頼まれました = was asked to do it |  |  | 頼まれました = diminta |
+| `ja-passive-12.options[1].why` | 頼まれました shows that it was done to the person in the sentence. |  |  | 頼まれました menunjukkan perkara itu dilakukan kepada orang dalam ayat. |
+| `ja-passive-12.options[2].meaning` | 頼みました = asked someone |  |  | 頼みました = meminta |
+| `ja-passive-12.options[2].why` | 頼みました would mean that I asked them. Here they asked me. |  |  | 頼みました bermaksud saya yang meminta. Di sini mereka yang meminta saya. |
+| `ja-passive-12.options[3].meaning` | 頼ませました = made someone ask |  |  | 頼ませました = menyuruh orang meminta |
+| `ja-passive-12.options[3].why` | 頼ませました means to make or let someone do it. |  |  | 頼ませました bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-12.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-13.options[1].meaning` | 誘われました = was invited |  |  | 誘われました = diajak |
+| `ja-passive-13.options[1].why` | 誘われました shows that it was done to the person in the sentence. |  |  | 誘われました menunjukkan perkara itu dilakukan kepada orang dalam ayat. |
+| `ja-passive-13.options[2].meaning` | 誘いました = invited someone |  |  | 誘いました = mengajak |
+| `ja-passive-13.options[2].why` | 誘いました would mean that I asked them. Here they asked me. |  |  | 誘いました bermaksud saya yang meminta. Di sini mereka yang meminta saya. |
+| `ja-passive-13.options[3].meaning` | 誘わせました = made someone invite |  |  | 誘わせました = menyuruh orang mengajak |
+| `ja-passive-13.options[3].why` | 誘わせました means to make or let someone do it. |  |  | 誘わせました bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-13.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-14.options[1].meaning` | に = by (a person) |  |  | に = oleh (orang) |
+| `ja-passive-14.options[1].why` | に shows that it was done to the person in the sentence. |  |  | に menunjukkan perkara itu dilakukan kepada orang dalam ayat. |
+| `ja-passive-14.options[2].meaning` | が = marks the subject |  |  | が = menanda subjek |
+| `ja-passive-14.options[2].why` | が doesn't mark the doer in this sentence. |  |  | が tidak menandakan pelaku dalam ayat ini. |
+| `ja-passive-14.options[3].meaning` | で = at; with |  |  | で = di; dengan |
+| `ja-passive-14.options[3].why` | で doesn't mark the doer in this sentence. |  |  | で tidak menandakan pelaku dalam ayat ini. |
+| `ja-passive-14.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-15.options[1].meaning` | 頼まれて = being asked |  |  | 頼まれて = diminta |
+| `ja-passive-15.options[1].why` | 頼まれて shows that it was done to the person in the sentence. |  |  | 頼まれて menunjukkan perkara itu dilakukan kepada orang dalam ayat. |
+| `ja-passive-15.options[2].meaning` | 頼ませて = making someone ask |  |  | 頼ませて = menyuruh orang meminta |
+| `ja-passive-15.options[2].why` | 頼ませて means to make or let someone do it. |  |  | 頼ませて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-15.options[3].meaning` | 頼めて = able to ask |  |  | 頼めて = dapat meminta |
+| `ja-passive-15.options[3].why` | 頼めて has a different meaning here. |  |  | 頼めて maknanya lain di sini. |
+| `ja-passive-15.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-16.options[1].meaning` | 任命される = to be appointed |  |  | 任命される = dilantik |
+| `ja-passive-16.options[1].why` | 任命される shows that it was done to the person in the sentence. |  |  | 任命される menunjukkan perkara itu dilakukan kepada orang dalam ayat. |
+| `ja-passive-16.options[2].meaning` | 任命する = to appoint |  |  | 任命する = melantik |
+| `ja-passive-16.options[2].why` | 任命する is active: the subject would be the one who does it. |  |  | 任命する ialah bentuk aktif: subjeknya menjadi pelaku. |
+| `ja-passive-16.options[3].meaning` | 任命させる = to make someone appoint |  |  | 任命させる = menyuruh orang melantik |
+| `ja-passive-16.options[3].why` | 任命させる means to make or let someone do it. |  |  | 任命させる bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-16.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-17.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-18.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-19.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-20.options[1].meaning` | 財布を = the wallet, as the thing taken |  |  | 財布を = dompet, sebagai barang yang diambil |
+| `ja-passive-20.options[1].why` | 財布を shows that it happened to me and troubled me. |  |  | 財布を menunjukkan perkara itu menimpa saya dan menyusahkan saya. |
+| `ja-passive-20.options[2].meaning` | 財布に = to the wallet |  |  | 財布に = kepada dompet |
+| `ja-passive-20.options[2].why` | The thing that was taken keeps を. |  |  | Barang yang diambil kekal dengan を. |
+| `ja-passive-20.options[3].meaning` | 私が = I, as the subject |  |  | 私が = saya, sebagai subjek |
+| `ja-passive-20.options[3].why` | 私が would make "I" the thing that was stolen, as there is no を. |  |  | 私が menjadikan "saya" benda yang dicuri kerana tiada を. |
+| `ja-passive-20.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-21.options[1].meaning` | 降られて = rained on, to my trouble |  |  | 降られて = ditimpa hujan |
+| `ja-passive-21.options[1].why` | 降られて shows that it happened to me and troubled me. |  |  | 降られて menunjukkan perkara itu menimpa saya dan menyusahkan saya. |
+| `ja-passive-21.options[2].meaning` | 降って = raining |  |  | 降って = turun (hujan) |
+| `ja-passive-21.options[2].why` | The rain is marked by に, so the passive is needed. |  |  | Hujan ditandai に, jadi bentuk pasif diperlukan. |
+| `ja-passive-21.options[3].meaning` | 降らせて = making it rain |  |  | 降らせて = menurunkan hujan |
+| `ja-passive-21.options[3].why` | 降らせて means to make or let someone do it. |  |  | 降らせて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-21.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-22.options[1].meaning` | 踏まれました = was stepped on |  |  | 踏まれました = dipijak |
+| `ja-passive-22.options[1].why` | 踏まれました shows that it happened to me and troubled me. |  |  | 踏まれました menunjukkan perkara itu menimpa saya dan menyusahkan saya. |
+| `ja-passive-22.options[2].meaning` | 踏みました = stepped on something |  |  | 踏みました = memijak |
+| `ja-passive-22.options[2].why` | 踏みました is active: the subject would be the one who does it. |  |  | 踏みました ialah bentuk aktif: subjeknya menjadi pelaku. |
+| `ja-passive-22.options[3].meaning` | 踏んでもらいました = had someone step on it, gladly |  |  | 踏んでもらいました = minta orang pijak, dengan senang hati |
+| `ja-passive-22.options[3].why` | 踏んでもらいました sounds as if I was glad about it. |  |  | 踏んでもらいました kedengaran seolah-olah saya gembira dengannya. |
+| `ja-passive-22.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-23.options[1].meaning` | 泣かれて = troubled by someone's crying |  |  | 泣かれて = terganggu oleh tangisan |
+| `ja-passive-23.options[1].why` | 泣かれて shows that it happened to me and troubled me. |  |  | 泣かれて menunjukkan perkara itu menimpa saya dan menyusahkan saya. |
+| `ja-passive-23.options[2].meaning` | 泣いてもらって = having someone cry for me |  |  | 泣いてもらって = minta orang menangis untuk saya |
+| `ja-passive-23.options[2].why` | 泣いてもらって sounds as if I was glad about it. |  |  | 泣いてもらって kedengaran seolah-olah saya gembira dengannya. |
+| `ja-passive-23.options[3].meaning` | 泣かせて = making someone cry |  |  | 泣かせて = membuat orang menangis |
+| `ja-passive-23.options[3].why` | 泣かせて means to make or let someone do it. |  |  | 泣かせて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-23.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-24.options[1].meaning` | 休まれて = troubled by someone's absence |  |  | 休まれて = susah kerana orang tidak hadir |
+| `ja-passive-24.options[1].why` | 休まれて shows that it happened to me and troubled me. |  |  | 休まれて menunjukkan perkara itu menimpa saya dan menyusahkan saya. |
+| `ja-passive-24.options[2].meaning` | 休んでもらって = having someone take a day off, as I wished |  |  | 休んでもらって = minta orang bercuti |
+| `ja-passive-24.options[2].why` | 休んでもらって sounds as if I was glad about it. |  |  | 休んでもらって kedengaran seolah-olah saya gembira dengannya. |
+| `ja-passive-24.options[3].meaning` | 休ませて = letting someone take a day off |  |  | 休ませて = membenarkan orang bercuti |
+| `ja-passive-24.options[3].why` | 休ませて means to make or let someone do it. |  |  | 休ませて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-24.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-25.options[1].meaning` | 自転車を = the bicycle, as the thing taken |  |  | 自転車を = basikal, sebagai barang yang diambil |
+| `ja-passive-25.options[1].why` | 自転車を shows that it happened to me and troubled me. |  |  | 自転車を menunjukkan perkara itu menimpa saya dan menyusahkan saya. |
+| `ja-passive-25.options[2].meaning` | 自転車に = to or on the bicycle |  |  | 自転車に = kepada basikal |
+| `ja-passive-25.options[2].why` | The thing that was taken keeps を. |  |  | Barang yang diambil kekal dengan を. |
+| `ja-passive-25.options[3].meaning` | 自転車で = by bicycle |  |  | 自転車で = dengan basikal |
+| `ja-passive-25.options[3].why` | The thing that was taken keeps を. |  |  | Barang yang diambil kekal dengan を. |
+| `ja-passive-25.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-26.options[1].meaning` | 読まれて = read by someone, to my trouble |  |  | 読まれて = dibaca orang, saya tidak suka |
+| `ja-passive-26.options[1].why` | 読まれて shows that it happened to me and troubled me. |  |  | 読まれて menunjukkan perkara itu menimpa saya dan menyusahkan saya. |
+| `ja-passive-26.options[2].meaning` | 読ませて = letting someone read |  |  | 読ませて = membenarkan orang membaca |
+| `ja-passive-26.options[2].why` | 読ませて means to make or let someone do it. |  |  | 読ませて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-26.options[3].meaning` | 読んでもらって = having someone read it, gladly |  |  | 読んでもらって = minta orang membacanya, dengan senang hati |
+| `ja-passive-26.options[3].why` | 読んでもらって sounds as if I was glad about it. |  |  | 読んでもらって kedengaran seolah-olah saya gembira dengannya. |
+| `ja-passive-26.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-27.options[1].meaning` | 出されて = put out by someone, to our trouble |  |  | 出されて = dikeluarkan orang, menyusahkan kami |
+| `ja-passive-27.options[1].why` | 出されて shows that it happened to me and troubled me. |  |  | 出されて menunjukkan perkara itu menimpa saya dan menyusahkan saya. |
+| `ja-passive-27.options[2].meaning` | 出してもらって = having someone put it out for us |  |  | 出してもらって = minta orang mengeluarkannya |
+| `ja-passive-27.options[2].why` | 出してもらって sounds as if I was glad about it. |  |  | 出してもらって kedengaran seolah-olah saya gembira dengannya. |
+| `ja-passive-27.options[3].meaning` | 出させて = making someone put it out |  |  | 出させて = menyuruh orang mengeluarkannya |
+| `ja-passive-27.options[3].why` | 出させて means to make or let someone do it. |  |  | 出させて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-27.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-28.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-29.rule` | When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works. |  |  | Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul. |
+| `ja-passive-30.options[1].meaning` | に = by (a person) |  |  | に = oleh (orang) |
+| `ja-passive-30.options[1].why` | に marks the doer or the cause in the right way. |  |  | に menandakan pelaku atau punca dengan betul. |
+| `ja-passive-30.options[2].meaning` | を = marks the thing |  |  | を = menanda benda |
+| `ja-passive-30.options[2].why` | を doesn't mark the doer in this sentence. |  |  | を tidak menandakan pelaku dalam ayat ini. |
+| `ja-passive-30.options[3].meaning` | で = at; with |  |  | で = di; dengan |
+| `ja-passive-30.options[3].why` | で doesn't mark the doer in this sentence. |  |  | で tidak menandakan pelaku dalam ayat ini. |
+| `ja-passive-30.rule` | に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone. |  |  | に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang. |
+| `ja-passive-31.options[1].meaning` | によって = by (a maker or cause) |  |  | によって = oleh (pencipta atau punca) |
+| `ja-passive-31.options[1].why` | によって marks the doer or the cause in the right way. |  |  | によって menandakan pelaku atau punca dengan betul. |
+| `ja-passive-31.options[2].meaning` | にとって = for, from the point of view of |  |  | にとって = bagi, dari sudut pandangan |
+| `ja-passive-31.options[2].why` | にとって has a different meaning here. |  |  | にとって maknanya lain di sini. |
+| `ja-passive-31.options[3].meaning` | について = about |  |  | について = tentang |
+| `ja-passive-31.options[3].why` | について has a different meaning here. |  |  | について maknanya lain di sini. |
+| `ja-passive-31.rule` | に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone. |  |  | に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang. |
+| `ja-passive-32.options[1].meaning` | によって = by (a maker or cause) |  |  | によって = oleh (pencipta atau punca) |
+| `ja-passive-32.options[1].why` | によって marks the doer or the cause in the right way. |  |  | によって menandakan pelaku atau punca dengan betul. |
+| `ja-passive-32.options[2].meaning` | に対して = towards |  |  | に対して = terhadap |
+| `ja-passive-32.options[2].why` | に対して has a different meaning here. |  |  | に対して maknanya lain di sini. |
+| `ja-passive-32.options[3].meaning` | まで = until |  |  | まで = sehingga |
+| `ja-passive-32.options[3].why` | まで has a different meaning here. |  |  | まで maknanya lain di sini. |
+| `ja-passive-32.rule` | に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone. |  |  | に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang. |
+| `ja-passive-33.options[1].meaning` | に = by (a person) |  |  | に = oleh (orang) |
+| `ja-passive-33.options[1].why` | に marks the doer or the cause in the right way. |  |  | に menandakan pelaku atau punca dengan betul. |
+| `ja-passive-33.options[2].meaning` | で = at; with |  |  | で = di; dengan |
+| `ja-passive-33.options[2].why` | で doesn't mark the doer in this sentence. |  |  | で tidak menandakan pelaku dalam ayat ini. |
+| `ja-passive-33.options[3].meaning` | が = marks the subject |  |  | が = menanda subjek |
+| `ja-passive-33.options[3].why` | が doesn't mark the doer in this sentence. |  |  | が tidak menandakan pelaku dalam ayat ini. |
+| `ja-passive-33.rule` | に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone. |  |  | に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang. |
+| `ja-passive-34.options[1].meaning` | によって = by (a maker or cause) |  |  | によって = oleh (pencipta atau punca) |
+| `ja-passive-34.options[1].why` | によって marks the doer or the cause in the right way. |  |  | によって menandakan pelaku atau punca dengan betul. |
+| `ja-passive-34.options[2].meaning` | にとって = for, from the point of view of |  |  | にとって = bagi, dari sudut pandangan |
+| `ja-passive-34.options[2].why` | にとって has a different meaning here. |  |  | にとって maknanya lain di sini. |
+| `ja-passive-34.options[3].meaning` | に対して = towards |  |  | に対して = terhadap |
+| `ja-passive-34.options[3].why` | に対して has a different meaning here. |  |  | に対して maknanya lain di sini. |
+| `ja-passive-34.rule` | に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone. |  |  | に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang. |
+| `ja-passive-35.options[1].meaning` | から = from |  |  | から = daripada |
+| `ja-passive-35.options[1].why` | から marks the doer or the cause in the right way. |  |  | から menandakan pelaku atau punca dengan betul. |
+| `ja-passive-35.options[2].meaning` | を = marks the thing |  |  | を = menanda benda |
+| `ja-passive-35.options[2].why` | を doesn't mark the doer in this sentence. |  |  | を tidak menandakan pelaku dalam ayat ini. |
+| `ja-passive-35.options[3].meaning` | まで = until |  |  | まで = sehingga |
+| `ja-passive-35.options[3].why` | まで has a different meaning here. |  |  | まで maknanya lain di sini. |
+| `ja-passive-35.rule` | に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone. |  |  | に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang. |
+| `ja-passive-36.rule` | に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone. |  |  | に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang. |
+| `ja-passive-37.rule` | に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone. |  |  | に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang. |
+| `ja-passive-38.options[1].meaning` | 開かれます = will be held |  |  | 開かれます = akan diadakan |
+| `ja-passive-38.options[1].why` | 開かれます tells the news without saying who does it. |  |  | 開かれます menyampaikan berita tanpa menyebut pelakunya. |
+| `ja-passive-38.options[2].meaning` | 開かせます = makes someone open it |  |  | 開かせます = menyuruh orang membuka |
+| `ja-passive-38.options[2].why` | 開かせます means to make or let someone do it. |  |  | 開かせます bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-38.options[3].meaning` | 開けます = opens (a door) |  |  | 開けます = membuka (pintu) |
+| `ja-passive-38.options[3].why` | 開けます has a different meaning here. |  |  | 開けます maknanya lain di sini. |
+| `ja-passive-38.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-39.options[1].meaning` | 発売されました = was put on sale |  |  | 発売されました = dilancarkan untuk jualan |
+| `ja-passive-39.options[1].why` | 発売されました tells the news without saying who does it. |  |  | 発売されました menyampaikan berita tanpa menyebut pelakunya. |
+| `ja-passive-39.options[2].meaning` | 発売しました = put it on sale |  |  | 発売しました = melancarkan jualan |
+| `ja-passive-39.options[2].why` | 発売しました is active: the subject would be the one who does it. |  |  | 発売しました ialah bentuk aktif: subjeknya menjadi pelaku. |
+| `ja-passive-39.options[3].meaning` | 発売させました = made someone sell it |  |  | 発売させました = menyuruh orang melancarkan |
+| `ja-passive-39.options[3].why` | 発売させました means to make or let someone do it. |  |  | 発売させました bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-39.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-40.options[1].meaning` | 言われています = it is said |  |  | 言われています = dikatakan |
+| `ja-passive-40.options[1].why` | 言われています tells the news without saying who does it. |  |  | 言われています menyampaikan berita tanpa menyebut pelakunya. |
+| `ja-passive-40.options[2].meaning` | 言わせています = making someone say |  |  | 言わせています = menyuruh orang berkata |
+| `ja-passive-40.options[2].why` | 言わせています means to make or let someone do it. |  |  | 言わせています bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-40.options[3].meaning` | 言えています = it is well said |  |  | 言えています = memang tepat katanya |
+| `ja-passive-40.options[3].why` | 言えています has a different meaning here. |  |  | 言えています maknanya lain di sini. |
+| `ja-passive-40.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-41.options[1].meaning` | 禁じられて = forbidden |  |  | 禁じられて = dilarang |
+| `ja-passive-41.options[1].why` | 禁じられて tells the news without saying who does it. |  |  | 禁じられて menyampaikan berita tanpa menyebut pelakunya. |
+| `ja-passive-41.options[2].meaning` | 禁じさせて = making someone forbid |  |  | 禁じさせて = menyuruh orang melarang |
+| `ja-passive-41.options[2].why` | 禁じさせて means to make or let someone do it. |  |  | 禁じさせて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-41.options[3].meaning` | 禁じれて = a wrong form |  |  | 禁じれて = bentuk salah |
+| `ja-passive-41.options[3].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-41.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-42.options[1].meaning` | 見られています = it is thought |  |  | 見られています = dijangka |
+| `ja-passive-42.options[1].why` | 見られています tells the news without saying who does it. |  |  | 見られています menyampaikan berita tanpa menyebut pelakunya. |
+| `ja-passive-42.options[2].meaning` | 見せています = is showing it |  |  | 見せています = sedang menunjukkan |
+| `ja-passive-42.options[2].why` | 見せています has a different meaning here. |  |  | 見せています maknanya lain di sini. |
+| `ja-passive-42.options[3].meaning` | 見えられています = a wrong form |  |  | 見えられています = bentuk salah |
+| `ja-passive-42.options[3].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-42.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-43.options[1].meaning` | 求められて = required, asked for |  |  | 求められて = dituntut, diminta |
+| `ja-passive-43.options[1].why` | 求められて tells the news without saying who does it. |  |  | 求められて menyampaikan berita tanpa menyebut pelakunya. |
+| `ja-passive-43.options[2].meaning` | 求めて = seeking |  |  | 求めて = mencari |
+| `ja-passive-43.options[2].why` | 求めて is active: the subject would be the one who does it. |  |  | 求めて ialah bentuk aktif: subjeknya menjadi pelaku. |
+| `ja-passive-43.options[3].meaning` | 求めさせて = making someone seek |  |  | 求めさせて = menyuruh orang mencari |
+| `ja-passive-43.options[3].why` | 求めさせて means to make or let someone do it. |  |  | 求めさせて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-43.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-44.options[1].meaning` | 採用されて = adopted |  |  | 採用されて = digunakan, diterima pakai |
+| `ja-passive-44.options[1].why` | 採用されて tells the news without saying who does it. |  |  | 採用されて menyampaikan berita tanpa menyebut pelakunya. |
+| `ja-passive-44.options[2].meaning` | 採用させて = making someone adopt |  |  | 採用させて = menyuruh orang menggunakannya |
+| `ja-passive-44.options[2].why` | 採用させて means to make or let someone do it. |  |  | 採用させて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-44.options[3].meaning` | 採用しられて = a wrong form |  |  | 採用しられて = bentuk salah |
+| `ja-passive-44.options[3].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-44.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-45.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-46.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-47.options[1].meaning` | 値上げされる = to be put up in price |  |  | 値上げされる = dinaikkan harganya |
+| `ja-passive-47.options[1].why` | 値上げされる tells the news without saying who does it. |  |  | 値上げされる menyampaikan berita tanpa menyebut pelakunya. |
+| `ja-passive-47.options[2].meaning` | 値上げさせる = to make someone put the price up |  |  | 値上げさせる = menyuruh orang menaikkan harga |
+| `ja-passive-47.options[2].why` | 値上げさせる means to make or let someone do it. |  |  | 値上げさせる bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-47.options[3].meaning` | 値上げしられる = a wrong form |  |  | 値上げしられる = bentuk salah |
+| `ja-passive-47.options[3].why` | This form doesn't exist. Check the verb group. |  |  | Bentuk ini tidak wujud. Semak kumpulan kata kerjanya. |
+| `ja-passive-47.rule` | News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています. |  |  | Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています. |
+| `ja-passive-48.options[1].meaning` | 高く評価されて = highly rated |  |  | 高く評価されて = dinilai tinggi |
+| `ja-passive-48.options[1].why` | 高く評価されて shows that it was done to the person in the sentence. |  |  | 高く評価されて menunjukkan perkara itu dilakukan kepada orang dalam ayat. |
+| `ja-passive-48.options[2].meaning` | 高く評価して = rating highly |  |  | 高く評価して = menilai tinggi |
+| `ja-passive-48.options[2].why` | 高く評価して is active: the subject would be the one who does it. |  |  | 高く評価して ialah bentuk aktif: subjeknya menjadi pelaku. |
+| `ja-passive-48.options[3].meaning` | 高く評価させて = making someone rate highly |  |  | 高く評価させて = menyuruh orang menilai tinggi |
+| `ja-passive-48.options[3].why` | 高く評価させて means to make or let someone do it. |  |  | 高く評価させて bermaksud menyuruh atau membenarkan orang melakukannya. |
+| `ja-passive-48.rule` | The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました. |  |  | Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました. |
+| `ja-passive-49.options[1].meaning` | によって = by (a maker or cause) |  |  | によって = oleh (pencipta atau punca) |
+| `ja-passive-49.options[1].why` | によって marks the doer or the cause in the right way. |  |  | によって menandakan pelaku atau punca dengan betul. |
+| `ja-passive-49.options[2].meaning` | にとって = for, from the point of view of |  |  | にとって = bagi, dari sudut pandangan |
+| `ja-passive-49.options[2].why` | にとって has a different meaning here. |  |  | にとって maknanya lain di sini. |
+| `ja-passive-49.options[3].meaning` | について = about |  |  | について = tentang |
+| `ja-passive-49.options[3].why` | について has a different meaning here. |  |  | について maknanya lain di sini. |
+| `ja-passive-49.rule` | に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone. |  |  | に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang. |
+
 ## focus (ja): ja-polite
 
 | Key | English | 日本語 | JA → EN | Bahasa Melayu |
@@ -19198,6 +21452,559 @@ content/focus/targets/ja/. Drafts for native review.
 | `ja-talk-suggestion.topic` | Suggest a way to improve work | 仕事の改善を提案する |  | Cadangkan cara untuk menambah baik kerja |
 | `ja-talk-mistake.topic` | A mistake you learnt from | 失敗から学んだこと |  | Kesilapan yang memberi anda pengajaran |
 | `ja-talk-career.topic` | Talk about your career plans | 今後のキャリアについて話す |  | Ceritakan rancangan kerjaya anda |
+
+## focus (ja): ja-telling
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-telling.title` | Saying, asking and passing on words | 言う・聞く・頼む・伝える | Say, ask, request, convey | Berkata, bertanya, meminta, menyampaikan |
+| `ja-telling.summary` | と言う, と聞く, ように言う, って. Who said it, who asked, and how to pass a message on. Malay kata, tanya and minta come first; in Japanese the words come first and と follows. | 「と言う」「と聞く」「ように言う」「って」。だれが言い、だれに伝えるか。マレー語は kata, tanya, minta が先、日本語は言った内容が先です。 | to iu, to kiku, you ni iu, tte. Malay kata/tanya/minta come first; in Japanese the content comes first, then to. | と言う, と聞く, ように言う, って. "Kata", "tanya" dan "minta" datang dahulu dalam bahasa Melayu; dalam bahasa Jepun kandungannya dahulu, kemudian と. |
+| `ja-telling.topics.say` | Say, tell, talk, speak | 言う・話す・伝える・教える | Say, talk, convey, tell | Berkata, bercakap, memberitahu |
+| `ja-telling.topics.quote` | What someone said: と, って | 人が言ったこと：と・って | What someone said | Apa yang dikatakan orang: と, って |
+| `ja-telling.topics.ask` | Asking a question, asking for something | 聞く・頼む | Ask, request | Bertanya dan meminta |
+| `ja-telling.topics.pass` | Passing on requests and orders | 頼まれたこと・指示を伝える | Conveying requests and orders | Menyampaikan permintaan dan arahan |
+| `ja-telling-01.options[1].meaning` | 話します = speaks, talks |  |  | 話します = bercakap, bertutur |
+| `ja-telling-01.options[1].why` | 話します is the right word for this kind of speaking. |  |  | 話します ialah perkataan yang betul untuk jenis percakapan ini. |
+| `ja-telling-01.options[2].meaning` | 言います = says |  |  | 言います = berkata |
+| `ja-telling-01.options[2].why` | For a language, use 話す, not 言います. |  |  | Untuk bahasa, guna 話す, bukan 言います. |
+| `ja-telling-01.options[3].meaning` | 伝えます = passes on |  |  | 伝えます = menyampaikan |
+| `ja-telling-01.options[3].why` | 伝えます has a different meaning here. |  |  | 伝えます maknanya lain di sini. |
+| `ja-telling-01.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-02.options[1].meaning` | 教えて = telling, teaching |  |  | 教えて = memberitahu, mengajar |
+| `ja-telling-02.options[1].why` | 教えて is the right word for this kind of speaking. |  |  | 教えて ialah perkataan yang betul untuk jenis percakapan ini. |
+| `ja-telling-02.options[2].meaning` | 話して = talking |  |  | 話して = bercakap |
+| `ja-telling-02.options[2].why` | 話して has a different meaning here. |  |  | 話して maknanya lain di sini. |
+| `ja-telling-02.options[3].meaning` | 言われて = being told |  |  | 言われて = diberitahu |
+| `ja-telling-02.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-02.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-03.options[1].meaning` | 言いました = said |  |  | 言いました = berkata |
+| `ja-telling-03.options[1].why` | 言いました is the right word for this kind of speaking. |  |  | 言いました ialah perkataan yang betul untuk jenis percakapan ini. |
+| `ja-telling-03.options[2].meaning` | 話しました = talked |  |  | 話しました = bercakap |
+| `ja-telling-03.options[2].why` | 話しました has a different meaning here. |  |  | 話しました maknanya lain di sini. |
+| `ja-telling-03.options[3].meaning` | 教えました = told, taught |  |  | 教えました = memberitahu, mengajar |
+| `ja-telling-03.options[3].why` | 教えました has a different meaning here. |  |  | 教えました maknanya lain di sini. |
+| `ja-telling-03.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-04.options[1].meaning` | 伝えて = passing on |  |  | 伝えて = menyampaikan |
+| `ja-telling-04.options[1].why` | 伝えて is the right word for this kind of speaking. |  |  | 伝えて ialah perkataan yang betul untuk jenis percakapan ini. |
+| `ja-telling-04.options[2].meaning` | 話せて = able to talk, and |  |  | 話せて = dapat bercakap, lalu |
+| `ja-telling-04.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-04.options[3].meaning` | 相談して = asking for advice |  |  | 相談して = meminta nasihat |
+| `ja-telling-04.options[3].why` | 相談して has a different meaning here. |  |  | 相談して maknanya lain di sini. |
+| `ja-telling-04.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-05.options[1].meaning` | 相談して = asking for advice |  |  | 相談して = meminta nasihat |
+| `ja-telling-05.options[1].why` | 相談して is the right word for this kind of speaking. |  |  | 相談して ialah perkataan yang betul untuk jenis percakapan ini. |
+| `ja-telling-05.options[2].meaning` | 言われて = being told |  |  | 言われて = diberitahu |
+| `ja-telling-05.options[2].why` | 言われて makes the wrong person ask or speak. |  |  | 言われて menjadikan orang yang salah bertanya atau bercakap. |
+| `ja-telling-05.options[3].meaning` | 教わって = being taught by someone |  |  | 教わって = belajar daripada seseorang |
+| `ja-telling-05.options[3].why` | 教わって has a different meaning here. |  |  | 教わって maknanya lain di sini. |
+| `ja-telling-05.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-06.options[1].meaning` | 話せます = can speak |  |  | 話せます = boleh bertutur |
+| `ja-telling-06.options[1].why` | 話せます is the right word for this kind of speaking. |  |  | 話せます ialah perkataan yang betul untuk jenis percakapan ini. |
+| `ja-telling-06.options[2].meaning` | 伝えられます = can be passed on |  |  | 伝えられます = boleh disampaikan |
+| `ja-telling-06.options[2].why` | 伝えられます has a different meaning here. |  |  | 伝えられます maknanya lain di sini. |
+| `ja-telling-06.options[3].meaning` | 教われます = can be taught |  |  | 教われます = boleh belajar daripada orang |
+| `ja-telling-06.options[3].why` | 教われます has a different meaning here. |  |  | 教われます maknanya lain di sini. |
+| `ja-telling-06.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-07.options[1].meaning` | 教えて = telling, teaching |  |  | 教えて = memberitahu, mengajar |
+| `ja-telling-07.options[1].why` | 教えて is the right word for this kind of speaking. |  |  | 教えて ialah perkataan yang betul untuk jenis percakapan ini. |
+| `ja-telling-07.options[2].meaning` | 言われて = being told |  |  | 言われて = diberitahu |
+| `ja-telling-07.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-07.options[3].meaning` | 相談して = asking for advice |  |  | 相談して = meminta nasihat |
+| `ja-telling-07.options[3].why` | 相談して has a different meaning here. |  |  | 相談して maknanya lain di sini. |
+| `ja-telling-07.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-08.options[1].meaning` | 報告して = reporting |  |  | 報告して = melaporkan |
+| `ja-telling-08.options[1].why` | 報告して is the right word for this kind of speaking. |  |  | 報告して ialah perkataan yang betul untuk jenis percakapan ini. |
+| `ja-telling-08.options[2].meaning` | 相談されて = being asked for advice |  |  | 相談されて = diminta nasihat |
+| `ja-telling-08.options[2].why` | 相談されて makes the wrong person ask or speak. |  |  | 相談されて menjadikan orang yang salah bertanya atau bercakap. |
+| `ja-telling-08.options[3].meaning` | 言われて = being told |  |  | 言われて = diberitahu |
+| `ja-telling-08.options[3].why` | 言われて makes the wrong person ask or speak. |  |  | 言われて menjadikan orang yang salah bertanya atau bercakap. |
+| `ja-telling-08.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-09.options[1].meaning` | 申し伝え = pass on (humble) |  |  | 申し伝え = menyampaikan (merendah diri) |
+| `ja-telling-09.options[1].why` | 申し伝え is the right word for this kind of speaking. |  |  | 申し伝え ialah perkataan yang betul untuk jenis percakapan ini. |
+| `ja-telling-09.options[2].meaning` | 申し上げられ = a wrong form here |  |  | 申し上げられ = bentuk salah di sini |
+| `ja-telling-09.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-09.options[3].meaning` | お話しになり = talk (honouring the other person) |  |  | お話しになり = bercakap (menghormati orang itu) |
+| `ja-telling-09.options[3].why` | お話しになり has a different meaning here. |  |  | お話しになり maknanya lain di sini. |
+| `ja-telling-09.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-10.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-11.rule` | 言う = say (words). 話す = talk, speak a language. 伝える = pass on. 教える = tell a fact, teach. 相談する = ask for advice. |  |  | 言う = berkata. 話す = bercakap, bertutur bahasa. 伝える = menyampaikan. 教える = memberitahu fakta, mengajar. 相談する = meminta nasihat. |
+| `ja-telling-12.options[1].meaning` | と = marks what was said |  |  | と = menanda kata-kata yang disebut |
+| `ja-telling-12.options[1].why` | と is the right form before or after the words that are passed on. |  |  | と ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-12.options[2].meaning` | を = marks the thing |  |  | を = menanda benda |
+| `ja-telling-12.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-12.options[3].meaning` | が = marks the subject |  |  | が = menanda subjek |
+| `ja-telling-12.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-12.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-13.options[1].meaning` | 休みだと = that it's a holiday |  |  | 休みだと = bahawa ia cuti |
+| `ja-telling-13.options[1].why` | 休みだと is the right form before or after the words that are passed on. |  |  | 休みだと ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-13.options[2].meaning` | 休みと = a form without だ |  |  | 休みと = bentuk tanpa だ |
+| `ja-telling-13.options[2].why` | A noun or な-adjective needs だ before と. |  |  | Kata nama atau kata adjektif な memerlukan だ sebelum と. |
+| `ja-telling-13.options[3].meaning` | 休みのと = a wrong form |  |  | 休みのと = bentuk salah |
+| `ja-telling-13.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-13.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-14.options[1].meaning` | 忙しいと = that they are busy |  |  | 忙しいと = bahawa sibuk |
+| `ja-telling-14.options[1].why` | 忙しいと is the right form before or after the words that are passed on. |  |  | 忙しいと ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-14.options[2].meaning` | 忙しいだと = a wrong form |  |  | 忙しいだと = bentuk salah |
+| `ja-telling-14.options[2].why` | A verb or い-adjective takes と with no だ. |  |  | Kata kerja atau kata adjektif い tidak memerlukan だ sebelum と. |
+| `ja-telling-14.options[3].meaning` | 忙しくと = a wrong form |  |  | 忙しくと = bentuk salah |
+| `ja-telling-14.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-14.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-15.options[1].meaning` | って = casual form of と |  |  | って = bentuk santai bagi と |
+| `ja-telling-15.options[1].why` | って is the right form before or after the words that are passed on. |  |  | って ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-15.options[2].meaning` | を = marks the thing |  |  | を = menanda benda |
+| `ja-telling-15.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-15.options[3].meaning` | かどうか = whether or not |  |  | かどうか = sama ada atau tidak |
+| `ja-telling-15.options[3].why` | かどうか has a different meaning here. |  |  | かどうか maknanya lain di sini. |
+| `ja-telling-15.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-16.options[1].meaning` | 来ると = that they will come |  |  | 来ると = bahawa akan datang |
+| `ja-telling-16.options[1].why` | 来ると is the right form before or after the words that are passed on. |  |  | 来ると ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-16.options[2].meaning` | 来るだと = a wrong form |  |  | 来るだと = bentuk salah |
+| `ja-telling-16.options[2].why` | A verb or い-adjective takes と with no だ. |  |  | Kata kerja atau kata adjektif い tidak memerlukan だ sebelum と. |
+| `ja-telling-16.options[3].meaning` | 来てと = "come!", as an order |  |  | 来てと = "datanglah", sebagai arahan |
+| `ja-telling-16.options[3].why` | 来てと has a different meaning here. |  |  | 来てと maknanya lain di sini. |
+| `ja-telling-16.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-17.options[1].meaning` | おもしろいと = that it is interesting |  |  | おもしろいと = bahawa ia menarik |
+| `ja-telling-17.options[1].why` | おもしろいと is the right form before or after the words that are passed on. |  |  | おもしろいと ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-17.options[2].meaning` | おもしろいを = a wrong form |  |  | おもしろいを = bentuk salah |
+| `ja-telling-17.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-17.options[3].meaning` | おもしろくと = a wrong form |  |  | おもしろくと = bentuk salah |
+| `ja-telling-17.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-17.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-18.options[1].meaning` | 有名だと = that it is famous |  |  | 有名だと = bahawa ia terkenal |
+| `ja-telling-18.options[1].why` | 有名だと is the right form before or after the words that are passed on. |  |  | 有名だと ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-18.options[2].meaning` | 有名なと = a wrong form |  |  | 有名なと = bentuk salah |
+| `ja-telling-18.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-18.options[3].meaning` | 有名いと = a wrong form |  |  | 有名いと = bentuk salah |
+| `ja-telling-18.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-18.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-19.options[1].meaning` | 難しい = difficult |  |  | 難しい = sukar |
+| `ja-telling-19.options[1].why` | 難しい is the right form before or after the words that are passed on. |  |  | 難しい ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-19.options[2].meaning` | 難しく = a wrong form here |  |  | 難しく = bentuk salah di sini |
+| `ja-telling-19.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-19.options[3].meaning` | 難しさ = difficulty |  |  | 難しさ = kesukaran |
+| `ja-telling-19.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-19.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-20.options[1].meaning` | との = that ... (before a noun) |  |  | との = bahawa ... (sebelum kata nama) |
+| `ja-telling-20.options[1].why` | との is the right form before or after the words that are passed on. |  |  | との ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-20.options[2].meaning` | とか = such as; I hear vaguely |  |  | とか = seperti; dengarnya |
+| `ja-telling-20.options[2].why` | とか has a different meaning here. |  |  | とか maknanya lain di sini. |
+| `ja-telling-20.options[3].meaning` | をの = a wrong form |  |  | をの = bentuk salah |
+| `ja-telling-20.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-20.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-21.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-22.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+| `ja-telling-23.options[1].meaning` | 聞きました = asked; heard |  |  | 聞きました = bertanya; mendengar |
+| `ja-telling-23.options[1].why` | 聞きました fits the question or the request here. |  |  | 聞きました sesuai dengan soalan atau permintaan di sini. |
+| `ja-telling-23.options[2].meaning` | 頼みました = asked someone to do it |  |  | 頼みました = meminta orang melakukannya |
+| `ja-telling-23.options[2].why` | 頼みました has a different meaning here. |  |  | 頼みました maknanya lain di sini. |
+| `ja-telling-23.options[3].meaning` | 答えました = answered |  |  | 答えました = menjawab |
+| `ja-telling-23.options[3].why` | 答えました makes the wrong person ask or speak. |  |  | 答えました menjadikan orang yang salah bertanya atau bercakap. |
+| `ja-telling-23.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-24.options[1].meaning` | 頼みました = asked someone to do it |  |  | 頼みました = meminta orang melakukannya |
+| `ja-telling-24.options[1].why` | 頼みました fits the question or the request here. |  |  | 頼みました sesuai dengan soalan atau permintaan di sini. |
+| `ja-telling-24.options[2].meaning` | 聞きました = asked; heard |  |  | 聞きました = bertanya; mendengar |
+| `ja-telling-24.options[2].why` | 聞きました has a different meaning here. |  |  | 聞きました maknanya lain di sini. |
+| `ja-telling-24.options[3].meaning` | 答えました = answered |  |  | 答えました = menjawab |
+| `ja-telling-24.options[3].why` | 答えました has a different meaning here. |  |  | 答えました maknanya lain di sini. |
+| `ja-telling-24.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-25.options[1].meaning` | 来るか = when/who will come (question) |  |  | 来るか = (soalan) datang |
+| `ja-telling-25.options[1].why` | 来るか fits the question or the request here. |  |  | 来るか sesuai dengan soalan atau permintaan di sini. |
+| `ja-telling-25.options[2].meaning` | 来るかどうか = whether they will come |  |  | 来るかどうか = sama ada akan datang |
+| `ja-telling-25.options[2].why` | With a question word such as いつ, use か, not かどうか. |  |  | Dengan kata tanya seperti いつ, guna か, bukan かどうか. |
+| `ja-telling-25.options[3].meaning` | 来ると = that they will come |  |  | 来ると = bahawa akan datang |
+| `ja-telling-25.options[3].why` | 来ると passes on a statement. Here it is a question. |  |  | 来ると menyampaikan pernyataan. Di sini ia soalan. |
+| `ja-telling-25.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-26.options[1].meaning` | 開いているかどうか = whether it is open |  |  | 開いているかどうか = sama ada dibuka |
+| `ja-telling-26.options[1].why` | 開いているかどうか fits the question or the request here. |  |  | 開いているかどうか sesuai dengan soalan atau permintaan di sini. |
+| `ja-telling-26.options[2].meaning` | 開いていると = that it is open |  |  | 開いていると = bahawa ia dibuka |
+| `ja-telling-26.options[2].why` | 開いていると passes on a statement. Here it is a question. |  |  | 開いていると menyampaikan pernyataan. Di sini ia soalan. |
+| `ja-telling-26.options[3].meaning` | 開いているを = a wrong form |  |  | 開いているを = bentuk salah |
+| `ja-telling-26.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-26.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-27.options[1].meaning` | か = marks a question |  |  | か = menanda soalan |
+| `ja-telling-27.options[1].why` | か fits the question or the request here. |  |  | か sesuai dengan soalan atau permintaan di sini. |
+| `ja-telling-27.options[2].meaning` | を = marks the thing |  |  | を = menanda benda |
+| `ja-telling-27.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-27.options[3].meaning` | かどうか = whether or not |  |  | かどうか = sama ada atau tidak |
+| `ja-telling-27.options[3].why` | With a question word such as いつ, use か, not かどうか. |  |  | Dengan kata tanya seperti いつ, guna か, bukan かどうか. |
+| `ja-telling-27.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-28.options[1].meaning` | かどうか = whether or not |  |  | かどうか = sama ada atau tidak |
+| `ja-telling-28.options[1].why` | かどうか fits the question or the request here. |  |  | かどうか sesuai dengan soalan atau permintaan di sini. |
+| `ja-telling-28.options[2].meaning` | を = marks the thing |  |  | を = menanda benda |
+| `ja-telling-28.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-28.options[3].meaning` | って = casual form of と |  |  | って = bentuk santai bagi と |
+| `ja-telling-28.options[3].why` | って passes on a statement. Here it is a question. |  |  | って menyampaikan pernyataan. Di sini ia soalan. |
+| `ja-telling-28.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-29.options[1].meaning` | よろしいかどうか = whether it suits you (polite) |  |  | よろしいかどうか = sama ada sesuai (sopan) |
+| `ja-telling-29.options[1].why` | よろしいかどうか fits the question or the request here. |  |  | よろしいかどうか sesuai dengan soalan atau permintaan di sini. |
+| `ja-telling-29.options[2].meaning` | よろしいだと = a wrong form |  |  | よろしいだと = bentuk salah |
+| `ja-telling-29.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-29.options[3].meaning` | よろしいのを = a wrong form |  |  | よろしいのを = bentuk salah |
+| `ja-telling-29.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-29.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-30.options[1].meaning` | のか = why/what it is that |  |  | のか = (soalan) mengapa atau apa |
+| `ja-telling-30.options[1].why` | のか fits the question or the request here. |  |  | のか sesuai dengan soalan atau permintaan di sini. |
+| `ja-telling-30.options[2].meaning` | かどうか = whether or not |  |  | かどうか = sama ada atau tidak |
+| `ja-telling-30.options[2].why` | With a question word such as いつ, use か, not かどうか. |  |  | Dengan kata tanya seperti いつ, guna か, bukan かどうか. |
+| `ja-telling-30.options[3].meaning` | って = casual form of と |  |  | って = bentuk santai bagi と |
+| `ja-telling-30.options[3].why` | って is too casual here. |  |  | って terlalu santai di sini. |
+| `ja-telling-30.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-31.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-32.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-33.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-34.options[1].meaning` | 待つように = to wait |  |  | 待つように = supaya menunggu |
+| `ja-telling-34.options[1].why` | 待つように passes on the request in the right form. |  |  | 待つように menyampaikan permintaan dengan bentuk yang betul. |
+| `ja-telling-34.options[2].meaning` | 待つを = a wrong form |  |  | 待つを = bentuk salah |
+| `ja-telling-34.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-34.options[3].meaning` | 待ってように = a wrong form |  |  | 待ってように = bentuk salah |
+| `ja-telling-34.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-34.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-35.options[1].meaning` | 触らないように = not to touch |  |  | 触らないように = supaya tidak menyentuh |
+| `ja-telling-35.options[1].why` | 触らないように passes on the request in the right form. |  |  | 触らないように menyampaikan permintaan dengan bentuk yang betul. |
+| `ja-telling-35.options[2].meaning` | 触るように = to touch |  |  | 触るように = supaya menyentuh |
+| `ja-telling-35.options[2].why` | 触るように says the opposite. |  |  | 触るように bermaksud sebaliknya. |
+| `ja-telling-35.options[3].meaning` | 触らなくように = a wrong form |  |  | 触らなくように = bentuk salah |
+| `ja-telling-35.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-35.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-36.options[1].meaning` | 言われました = was told |  |  | 言われました = diberitahu, disuruh |
+| `ja-telling-36.options[1].why` | 言われました passes on the request in the right form. |  |  | 言われました menyampaikan permintaan dengan bentuk yang betul. |
+| `ja-telling-36.options[2].meaning` | 言わせました = made someone say |  |  | 言わせました = menyuruh orang berkata |
+| `ja-telling-36.options[2].why` | 言わせました makes the wrong person ask or speak. |  |  | 言わせました menjadikan orang yang salah bertanya atau bercakap. |
+| `ja-telling-36.options[3].meaning` | 言いました = said |  |  | 言いました = berkata |
+| `ja-telling-36.options[3].why` | 言いました makes the wrong person ask or speak. |  |  | 言いました menjadikan orang yang salah bertanya atau bercakap. |
+| `ja-telling-36.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-37.options[1].meaning` | 飲まない = not drink |  |  | 飲まない = tidak minum |
+| `ja-telling-37.options[1].why` | 飲まない passes on the request in the right form. |  |  | 飲まない menyampaikan permintaan dengan bentuk yang betul. |
+| `ja-telling-37.options[2].meaning` | 飲んで = drinking, and |  |  | 飲んで = minum, lalu |
+| `ja-telling-37.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-37.options[3].meaning` | 飲まなく = a wrong form here |  |  | 飲まなく = bentuk salah di sini |
+| `ja-telling-37.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-37.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-38.options[1].meaning` | 電話する = to call; the right form before ように |  |  | 電話する = menelefon; bentuk betul sebelum ように |
+| `ja-telling-38.options[1].why` | 電話する passes on the request in the right form. |  |  | 電話する menyampaikan permintaan dengan bentuk yang betul. |
+| `ja-telling-38.options[2].meaning` | 電話した = called |  |  | 電話した = telah menelefon |
+| `ja-telling-38.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-38.options[3].meaning` | 電話 = a phone call |  |  | 電話 = panggilan telefon |
+| `ja-telling-38.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-38.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-39.options[1].meaning` | よう = so as to (formal ように) |  |  | よう = supaya (bentuk rasmi ように) |
+| `ja-telling-39.options[1].why` | よう passes on the request in the right form. |  |  | よう menyampaikan permintaan dengan bentuk yang betul. |
+| `ja-telling-39.options[2].meaning` | そう = I hear that |  |  | そう = dengarnya |
+| `ja-telling-39.options[2].why` | そう has a different meaning here. |  |  | そう maknanya lain di sini. |
+| `ja-telling-39.options[3].meaning` | こと = a thing, a matter |  |  | こと = perkara |
+| `ja-telling-39.options[3].why` | A verb needs という before こと here: 努めるという指示. |  |  | Kata kerja memerlukan という di sini: 努めるという指示. |
+| `ja-telling-39.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-40.options[1].meaning` | 納品して = deliver; the right form before ほしい |  |  | 納品して = menghantar barang; bentuk betul sebelum ほしい |
+| `ja-telling-40.options[1].why` | 納品して passes on the request in the right form. |  |  | 納品して menyampaikan permintaan dengan bentuk yang betul. |
+| `ja-telling-40.options[2].meaning` | 納品した = delivered |  |  | 納品した = telah menghantar barang |
+| `ja-telling-40.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-40.options[3].meaning` | 納品するを = a wrong form |  |  | 納品するを = bentuk salah |
+| `ja-telling-40.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-40.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-41.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-42.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-43.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-44.options[1].meaning` | ないよう = so as not to (formal) |  |  | ないよう = supaya tidak (rasmi) |
+| `ja-telling-44.options[1].why` | ないよう passes on the request in the right form. |  |  | ないよう menyampaikan permintaan dengan bentuk yang betul. |
+| `ja-telling-44.options[2].meaning` | なくよう = a wrong form |  |  | なくよう = bentuk salah |
+| `ja-telling-44.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-44.options[3].meaning` | ずよう = a wrong form |  |  | ずよう = bentuk salah |
+| `ja-telling-44.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-44.rule` | Dictionary form or ない form + ように言う passes on a request or order: 待つように言われました, 触らないように. てほしい = I want you to. |  |  | Bentuk kamus atau ない + ように言う menyampaikan permintaan atau arahan: 待つように言われました, 触らないように. てほしい = saya mahu awak. |
+| `ja-telling-45.options[1].meaning` | どこにするか = where to hold it |  |  | どこにするか = di mana hendak diadakan |
+| `ja-telling-45.options[1].why` | どこにするか fits the question or the request here. |  |  | どこにするか sesuai dengan soalan atau permintaan di sini. |
+| `ja-telling-45.options[2].meaning` | どこにするかどうか = a wrong form with a question word |  |  | どこにするかどうか = bentuk salah dengan kata tanya |
+| `ja-telling-45.options[2].why` | With a question word such as いつ, use か, not かどうか. |  |  | Dengan kata tanya seperti いつ, guna か, bukan かどうか. |
+| `ja-telling-45.options[3].meaning` | どこにすると = that ... where (not a question) |  |  | どこにすると = bukan bentuk soalan |
+| `ja-telling-45.options[3].why` | どこにすると passes on a statement. Here it is a question. |  |  | どこにすると menyampaikan pernyataan. Di sini ia soalan. |
+| `ja-telling-45.rule` | A question inside a sentence takes か, or かどうか for yes/no: いつ来るか, 来るかどうか. 聞く = ask, 頼む = ask someone to do it. |  |  | Soalan dalam ayat memakai か, atau かどうか untuk ya/tidak: いつ来るか, 来るかどうか. 聞く = bertanya, 頼む = meminta orang melakukannya. |
+| `ja-telling-46.options[1].meaning` | と = marks what was said |  |  | と = menanda kata-kata yang disebut |
+| `ja-telling-46.options[1].why` | と is the right form before or after the words that are passed on. |  |  | と ialah bentuk yang betul untuk kata-kata yang disampaikan. |
+| `ja-telling-46.options[2].meaning` | か = marks a question |  |  | か = menanda soalan |
+| `ja-telling-46.options[2].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-46.options[3].meaning` | を = marks the thing |  |  | を = menanda benda |
+| `ja-telling-46.options[3].why` | This form is wrong here. |  |  | Bentuk ini salah di sini. |
+| `ja-telling-46.rule` | Plain form + と言っていました passes on words. A noun or な-adjective takes だ: 休みだと. って is the casual form. |  |  | Bentuk biasa + と言っていました menyampaikan kata orang. Kata nama dan kata adjektif な memerlukan だ: 休みだと. って ialah bentuk santai. |
+
+## focus (ja): ja-word-building
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ja-word-building.title` | Building words: 〜者, 〜さ, 不〜, 〜的 | 言葉を作る：〜者・〜さ・不〜・〜的 | Building words | Membina perkataan: 〜者, 〜さ, 不〜, 〜的 |
+| `ja-word-building.summary` | 運転手, 高さ, 不便, 安全性, 読みやすい, 食べ始める. One small part tells you who, how much, not, or how easy, as pe-, ke-an and tidak do in Malay. | 運転手・高さ・不便・安全性・読みやすい・食べ始める。小さい部分で「だれ・どのくらい・〜ない・しやすさ」が分かります。マレー語の pe-, ke-an, tidak と同じ働きです。 | Small parts show who, how much, not, how easy, like Malay pe-, ke-an, tidak. | 運転手, 高さ, 不便, 安全性, 読みやすい, 食べ始める. Satu bahagian kecil menunjukkan siapa, berapa, bukan, atau semudah mana, seperti pe-, ke-an dan tidak. |
+| `ja-word-building.topics.people` | People: 〜者, 〜員, 〜手, 〜家 | 人：〜者・〜員・〜手・〜家 | People | Orang: 〜者, 〜員, 〜手, 〜家 |
+| `ja-word-building.topics.nouns` | Nouns: 〜さ, 〜み, 〜性, 〜化 | 名詞：〜さ・〜み・〜性・〜化 | Nouns | Kata nama: 〜さ, 〜み, 〜性, 〜化 |
+| `ja-word-building.topics.not` | Not: 不, 無, 非, 未 | 「〜ない」：不・無・非・未 | Not | Bukan: 不, 無, 非, 未 |
+| `ja-word-building.topics.verbs` | Two verbs in one: 〜始める, 〜やすい | 二つの動詞：〜始める・〜やすい | Compound verbs | Dua kata kerja: 〜始める, 〜やすい |
+| `ja-word-building.topics.shapes` | 〜的, 〜用, 〜中, 再〜, 最〜 | 〜的・〜用・〜中・再〜・最〜 | teki, you, chuu, sai, sai | 〜的, 〜用, 〜中, 再〜, 最〜 |
+| `ja-word-building-01.options[1].meaning` | 店員 = shop staff |  |  | 店員 = pekerja kedai |
+| `ja-word-building-01.options[1].why` | 店員 is the word for this person. |  |  | 店員 ialah perkataan bagi orang ini. |
+| `ja-word-building-01.options[2].meaning` | 店手 = a word nobody uses |  |  | 店手 = perkataan yang tidak digunakan |
+| `ja-word-building-01.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-01.options[3].meaning` | お店 = a shop |  |  | お店 = kedai |
+| `ja-word-building-01.options[3].why` | お店 is a place, not a person. |  |  | お店 ialah tempat, bukan orang. |
+| `ja-word-building-01.rule` | 〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop. |  |  | 〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai. |
+| `ja-word-building-02.options[1].meaning` | 運転手 = a driver |  |  | 運転手 = pemandu |
+| `ja-word-building-02.options[1].why` | 運転手 is the word for this person. |  |  | 運転手 ialah perkataan bagi orang ini. |
+| `ja-word-building-02.options[2].meaning` | 運転家 = a word nobody uses |  |  | 運転家 = perkataan yang tidak digunakan |
+| `ja-word-building-02.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-02.options[3].meaning` | 運転 = driving |  |  | 運転 = pemanduan |
+| `ja-word-building-02.options[3].why` | 運転 is a real word, but it means something else. |  |  | 運転 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-02.rule` | 〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop. |  |  | 〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai. |
+| `ja-word-building-03.options[1].meaning` | 参加者 = a participant |  |  | 参加者 = peserta |
+| `ja-word-building-03.options[1].why` | 参加者 is the word for this person. |  |  | 参加者 ialah perkataan bagi orang ini. |
+| `ja-word-building-03.options[2].meaning` | 参加手 = a word nobody uses |  |  | 参加手 = perkataan yang tidak digunakan |
+| `ja-word-building-03.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-03.options[3].meaning` | 参加費 = an entry fee |  |  | 参加費 = yuran penyertaan |
+| `ja-word-building-03.options[3].why` | 参加費 is a real word, but it means something else. |  |  | 参加費 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-03.rule` | 〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop. |  |  | 〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai. |
+| `ja-word-building-04.options[1].meaning` | 画家 = a painter |  |  | 画家 = pelukis |
+| `ja-word-building-04.options[1].why` | 画家 is the word for this person. |  |  | 画家 ialah perkataan bagi orang ini. |
+| `ja-word-building-04.options[2].meaning` | 画員 = a word nobody uses today |  |  | 画員 = perkataan yang tidak digunakan |
+| `ja-word-building-04.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-04.options[3].meaning` | 絵画 = a painting |  |  | 絵画 = lukisan |
+| `ja-word-building-04.options[3].why` | 絵画 is a real word, but it means something else. |  |  | 絵画 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-04.rule` | 〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop. |  |  | 〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai. |
+| `ja-word-building-05.options[1].meaning` | 経営者 = a business owner or manager |  |  | 経営者 = pengurus atau pemilik perniagaan |
+| `ja-word-building-05.options[1].why` | 経営者 is the word for this person. |  |  | 経営者 ialah perkataan bagi orang ini. |
+| `ja-word-building-05.options[2].meaning` | 経営手 = a word nobody uses |  |  | 経営手 = perkataan yang tidak digunakan |
+| `ja-word-building-05.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-05.options[3].meaning` | 経営学 = business studies |  |  | 経営学 = pengajian perniagaan |
+| `ja-word-building-05.options[3].why` | 経営学 is a real word, but it means something else. |  |  | 経営学 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-05.rule` | 〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop. |  |  | 〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai. |
+| `ja-word-building-06.options[1].meaning` | 歌手 = a singer |  |  | 歌手 = penyanyi |
+| `ja-word-building-06.options[1].why` | 歌手 is the word for this person. |  |  | 歌手 ialah perkataan bagi orang ini. |
+| `ja-word-building-06.options[2].meaning` | 歌員 = a word nobody uses |  |  | 歌員 = perkataan yang tidak digunakan |
+| `ja-word-building-06.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-06.options[3].meaning` | 歌屋 = a word nobody uses here |  |  | 歌屋 = perkataan yang tidak digunakan di sini |
+| `ja-word-building-06.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-06.rule` | 〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop. |  |  | 〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai. |
+| `ja-word-building-07.options[1].meaning` | 専門家 = an expert |  |  | 専門家 = pakar |
+| `ja-word-building-07.options[1].why` | 専門家 is the word for this person. |  |  | 専門家 ialah perkataan bagi orang ini. |
+| `ja-word-building-07.options[2].meaning` | 専門店 = a specialist shop |  |  | 専門店 = kedai khusus |
+| `ja-word-building-07.options[2].why` | 専門店 is a real word, but it means something else. |  |  | 専門店 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-07.options[3].meaning` | 専門手 = a word nobody uses |  |  | 専門手 = perkataan yang tidak digunakan |
+| `ja-word-building-07.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-07.rule` | 〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop. |  |  | 〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai. |
+| `ja-word-building-08.rule` | 〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop. |  |  | 〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai. |
+| `ja-word-building-09.rule` | 〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop. |  |  | 〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai. |
+| `ja-word-building-10.options[1].meaning` | 高さ = height |  |  | 高さ = ketinggian |
+| `ja-word-building-10.options[1].why` | 高さ is the noun that fits here. |  |  | 高さ ialah kata nama yang sesuai di sini. |
+| `ja-word-building-10.options[2].meaning` | 高い = high |  |  | 高い = tinggi |
+| `ja-word-building-10.options[2].why` | 高い is an adjective. A noun is needed here. |  |  | 高い ialah kata adjektif. Kata nama diperlukan di sini. |
+| `ja-word-building-10.options[3].meaning` | 高み = a high place, a height to aim for |  |  | 高み = tempat tinggi, puncak yang dituju |
+| `ja-word-building-10.options[3].why` | 高み is a real word, but it means something else. |  |  | 高み memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-10.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-11.options[1].meaning` | 痛み = pain |  |  | 痛み = kesakitan |
+| `ja-word-building-11.options[1].why` | 痛み is the noun that fits here. |  |  | 痛み ialah kata nama yang sesuai di sini. |
+| `ja-word-building-11.options[2].meaning` | 痛い = painful |  |  | 痛い = sakit |
+| `ja-word-building-11.options[2].why` | 痛い is an adjective. A noun is needed here. |  |  | 痛い ialah kata adjektif. Kata nama diperlukan di sini. |
+| `ja-word-building-11.options[3].meaning` | 痛化 = a word nobody uses |  |  | 痛化 = perkataan yang tidak digunakan |
+| `ja-word-building-11.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-11.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-12.options[1].meaning` | 便利さ = convenience |  |  | 便利さ = kemudahan |
+| `ja-word-building-12.options[1].why` | 便利さ is the noun that fits here. |  |  | 便利さ ialah kata nama yang sesuai di sini. |
+| `ja-word-building-12.options[2].meaning` | 便利な = convenient |  |  | 便利な = mudah digunakan |
+| `ja-word-building-12.options[2].why` | 便利な is an adjective. A noun is needed here. |  |  | 便利な ialah kata adjektif. Kata nama diperlukan di sini. |
+| `ja-word-building-12.options[3].meaning` | 便利み = a word nobody uses |  |  | 便利み = perkataan yang tidak digunakan |
+| `ja-word-building-12.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-12.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-13.options[1].meaning` | 安全性 = safety, as a quality |  |  | 安全性 = tahap keselamatan |
+| `ja-word-building-13.options[1].why` | 安全性 is the noun that fits here. |  |  | 安全性 ialah kata nama yang sesuai di sini. |
+| `ja-word-building-13.options[2].meaning` | 安全な = safe |  |  | 安全な = selamat |
+| `ja-word-building-13.options[2].why` | 安全な is an adjective. A noun is needed here. |  |  | 安全な ialah kata adjektif. Kata nama diperlukan di sini. |
+| `ja-word-building-13.options[3].meaning` | 安全だ = is safe |  |  | 安全だ = selamat |
+| `ja-word-building-13.options[3].why` | 安全だ is an adjective. A noun is needed here. |  |  | 安全だ ialah kata adjektif. Kata nama diperlukan di sini. |
+| `ja-word-building-13.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-14.options[1].meaning` | 自動化 = automation |  |  | 自動化 = automasi |
+| `ja-word-building-14.options[1].why` | 自動化 is the noun that fits here. |  |  | 自動化 ialah kata nama yang sesuai di sini. |
+| `ja-word-building-14.options[2].meaning` | 自動的な = automatic |  |  | 自動的な = automatik |
+| `ja-word-building-14.options[2].why` | 自動的な is an adjective. A noun is needed here. |  |  | 自動的な ialah kata adjektif. Kata nama diperlukan di sini. |
+| `ja-word-building-14.options[3].meaning` | 自動車 = a car |  |  | 自動車 = kereta |
+| `ja-word-building-14.options[3].why` | 自動車 is a real word, but it means something else. |  |  | 自動車 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-14.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-15.options[1].meaning` | 重さ = weight |  |  | 重さ = berat (kata nama) |
+| `ja-word-building-15.options[1].why` | 重さ is the noun that fits here. |  |  | 重さ ialah kata nama yang sesuai di sini. |
+| `ja-word-building-15.options[2].meaning` | 重たい = heavy |  |  | 重たい = berat (kata adjektif) |
+| `ja-word-building-15.options[2].why` | 重たい is an adjective. A noun is needed here. |  |  | 重たい ialah kata adjektif. Kata nama diperlukan di sini. |
+| `ja-word-building-15.options[3].meaning` | 重化 = a word nobody uses here |  |  | 重化 = perkataan yang tidak digunakan di sini |
+| `ja-word-building-15.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-15.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-16.options[1].meaning` | 楽しみ = something to look forward to |  |  | 楽しみ = sesuatu yang dinantikan |
+| `ja-word-building-16.options[1].why` | 楽しみ is the noun that fits here. |  |  | 楽しみ ialah kata nama yang sesuai di sini. |
+| `ja-word-building-16.options[2].meaning` | 楽しさ = how enjoyable it is |  |  | 楽しさ = keseronokan |
+| `ja-word-building-16.options[2].why` | 楽しさ is a real word, but it means something else. |  |  | 楽しさ memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-16.options[3].meaning` | 楽しく = happily, before a verb |  |  | 楽しく = dengan seronok, sebelum kata kerja |
+| `ja-word-building-16.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-16.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-17.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-18.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-19.options[1].meaning` | 不便 = inconvenient |  |  | 不便 = menyusahkan |
+| `ja-word-building-19.options[1].why` | 不便 has the right kind of "not". |  |  | 不便 mempunyai jenis "bukan" yang betul. |
+| `ja-word-building-19.options[2].meaning` | 無便 = a word nobody uses |  |  | 無便 = perkataan yang tidak digunakan |
+| `ja-word-building-19.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-19.options[3].meaning` | 便利 = convenient |  |  | 便利 = mudah |
+| `ja-word-building-19.options[3].why` | 便利 says the opposite. |  |  | 便利 bermaksud sebaliknya. |
+| `ja-word-building-19.rule` | 不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い). |  |  | 不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い). |
+| `ja-word-building-20.options[1].meaning` | 無料 = free of charge |  |  | 無料 = percuma |
+| `ja-word-building-20.options[1].why` | 無料 has the right kind of "not". |  |  | 無料 mempunyai jenis "bukan" yang betul. |
+| `ja-word-building-20.options[2].meaning` | 不料 = a word nobody uses |  |  | 不料 = perkataan yang tidak digunakan |
+| `ja-word-building-20.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-20.options[3].meaning` | 有料 = with a charge |  |  | 有料 = berbayar |
+| `ja-word-building-20.options[3].why` | 有料 says the opposite. |  |  | 有料 bermaksud sebaliknya. |
+| `ja-word-building-20.rule` | 不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い). |  |  | 不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い). |
+| `ja-word-building-21.options[1].meaning` | 未定 = not decided yet |  |  | 未定 = belum ditetapkan |
+| `ja-word-building-21.options[1].why` | 未定 has the right kind of "not". |  |  | 未定 mempunyai jenis "bukan" yang betul. |
+| `ja-word-building-21.options[2].meaning` | 無定 = a word nobody uses here |  |  | 無定 = perkataan yang tidak digunakan di sini |
+| `ja-word-building-21.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-21.options[3].meaning` | 予定 = a plan |  |  | 予定 = rancangan |
+| `ja-word-building-21.options[3].why` | 予定 is a real word, but it means something else. |  |  | 予定 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-21.rule` | 不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い). |  |  | 不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い). |
+| `ja-word-building-22.options[1].meaning` | 非公開 = not open to the public |  |  | 非公開 = tidak dibuka kepada umum |
+| `ja-word-building-22.options[1].why` | 非公開 has the right kind of "not". |  |  | 非公開 mempunyai jenis "bukan" yang betul. |
+| `ja-word-building-22.options[2].meaning` | 不公開 = a word nobody uses |  |  | 不公開 = perkataan yang tidak digunakan |
+| `ja-word-building-22.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-22.options[3].meaning` | 公開 = open to the public |  |  | 公開 = terbuka kepada umum |
+| `ja-word-building-22.options[3].why` | 公開 says the opposite. |  |  | 公開 bermaksud sebaliknya. |
+| `ja-word-building-22.rule` | 不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い). |  |  | 不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い). |
+| `ja-word-building-23.options[1].meaning` | 不安 = anxious |  |  | 不安 = bimbang |
+| `ja-word-building-23.options[1].why` | 不安 has the right kind of "not". |  |  | 不安 mempunyai jenis "bukan" yang betul. |
+| `ja-word-building-23.options[2].meaning` | 安心 = relieved, at ease |  |  | 安心 = lega |
+| `ja-word-building-23.options[2].why` | 安心 says the opposite. |  |  | 安心 bermaksud sebaliknya. |
+| `ja-word-building-23.options[3].meaning` | 非安 = a word nobody uses |  |  | 非安 = perkataan yang tidak digunakan |
+| `ja-word-building-23.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-23.rule` | 不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い). |  |  | 不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い). |
+| `ja-word-building-24.options[1].meaning` | 非常口 = an emergency exit |  |  | 非常口 = pintu kecemasan |
+| `ja-word-building-24.options[1].why` | 非常口 has the right kind of "not". |  |  | 非常口 mempunyai jenis "bukan" yang betul. |
+| `ja-word-building-24.options[2].meaning` | 入り口 = an entrance |  |  | 入り口 = pintu masuk |
+| `ja-word-building-24.options[2].why` | 入り口 is a real word, but it means something else. |  |  | 入り口 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-24.options[3].meaning` | 無常口 = a word nobody uses |  |  | 無常口 = perkataan yang tidak digunakan |
+| `ja-word-building-24.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-24.rule` | 不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い). |  |  | 不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い). |
+| `ja-word-building-25.options[1].meaning` | 未払い = not yet paid |  |  | 未払い = belum dibayar |
+| `ja-word-building-25.options[1].why` | 未払い has the right kind of "not". |  |  | 未払い mempunyai jenis "bukan" yang betul. |
+| `ja-word-building-25.options[2].meaning` | 前払い = paid in advance |  |  | 前払い = bayaran pendahuluan |
+| `ja-word-building-25.options[2].why` | 前払い says the opposite. |  |  | 前払い bermaksud sebaliknya. |
+| `ja-word-building-25.options[3].meaning` | 不払う = a wrong form |  |  | 不払う = bentuk salah |
+| `ja-word-building-25.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-25.rule` | 不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い). |  |  | 不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い). |
+| `ja-word-building-26.rule` | 不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い). |  |  | 不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い). |
+| `ja-word-building-27.options[1].meaning` | 読みやすい = easy to read |  |  | 読みやすい = mudah dibaca |
+| `ja-word-building-27.options[1].why` | 読みやすい joins the two parts in the right form. |  |  | 読みやすい menyambung dua bahagian dengan bentuk yang betul. |
+| `ja-word-building-27.options[2].meaning` | 読むやすい = a wrong form |  |  | 読むやすい = bentuk salah |
+| `ja-word-building-27.options[2].why` | Use the ます stem before this part: 読み, 食べ. |  |  | Guna kata dasar ます sebelum bahagian ini: 読み, 食べ. |
+| `ja-word-building-27.options[3].meaning` | 読みにくい = hard to read |  |  | 読みにくい = sukar dibaca |
+| `ja-word-building-27.options[3].why` | 読みにくい says the opposite. |  |  | 読みにくい bermaksud sebaliknya. |
+| `ja-word-building-27.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
+| `ja-word-building-28.options[1].meaning` | 降り始めました = started to rain |  |  | 降り始めました = mula hujan |
+| `ja-word-building-28.options[1].why` | 降り始めました joins the two parts in the right form. |  |  | 降り始めました menyambung dua bahagian dengan bentuk yang betul. |
+| `ja-word-building-28.options[2].meaning` | 降る始めました = a wrong form |  |  | 降る始めました = bentuk salah |
+| `ja-word-building-28.options[2].why` | Use the ます stem before this part: 読み, 食べ. |  |  | Guna kata dasar ます sebelum bahagian ini: 読み, 食べ. |
+| `ja-word-building-28.options[3].meaning` | 降り終わりました = finished raining |  |  | 降り終わりました = habis hujan |
+| `ja-word-building-28.options[3].why` | 降り終わりました says the opposite. |  |  | 降り終わりました bermaksud sebaliknya. |
+| `ja-word-building-28.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
+| `ja-word-building-29.options[1].meaning` | 書き直して = writing again |  |  | 書き直して = menulis semula |
+| `ja-word-building-29.options[1].why` | 書き直して joins the two parts in the right form. |  |  | 書き直して menyambung dua bahagian dengan bentuk yang betul. |
+| `ja-word-building-29.options[2].meaning` | 書いて直して = a wrong form |  |  | 書いて直して = bentuk salah |
+| `ja-word-building-29.options[2].why` | Use the ます stem before this part: 読み, 食べ. |  |  | Guna kata dasar ます sebelum bahagian ini: 読み, 食べ. |
+| `ja-word-building-29.options[3].meaning` | 書き終わって = finishing writing |  |  | 書き終わって = habis menulis |
+| `ja-word-building-29.options[3].why` | 書き終わって is a real word, but it means something else. |  |  | 書き終わって memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-29.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
+| `ja-word-building-30.options[1].meaning` | 話し合い = talk with each other |  |  | 話し合い = berbincang |
+| `ja-word-building-30.options[1].why` | 話し合い joins the two parts in the right form. |  |  | 話し合い menyambung dua bahagian dengan bentuk yang betul. |
+| `ja-word-building-30.options[2].meaning` | 話して合い = a wrong form |  |  | 話して合い = bentuk salah |
+| `ja-word-building-30.options[2].why` | Use the ます stem before this part: 読み, 食べ. |  |  | Guna kata dasar ます sebelum bahagian ini: 読み, 食べ. |
+| `ja-word-building-30.options[3].meaning` | 話しすぎ = talk too much |  |  | 話しすぎ = bercakap terlalu banyak |
+| `ja-word-building-30.options[3].why` | 話しすぎ is a real word, but it means something else. |  |  | 話しすぎ memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-30.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
+| `ja-word-building-31.options[1].meaning` | 使い続けられて = still being used |  |  | 使い続けられて = terus digunakan |
+| `ja-word-building-31.options[1].why` | 使い続けられて joins the two parts in the right form. |  |  | 使い続けられて menyambung dua bahagian dengan bentuk yang betul. |
+| `ja-word-building-31.options[2].meaning` | 使って続けられて = a wrong form |  |  | 使って続けられて = bentuk salah |
+| `ja-word-building-31.options[2].why` | Use the ます stem before this part: 読み, 食べ. |  |  | Guna kata dasar ます sebelum bahagian ini: 読み, 食べ. |
+| `ja-word-building-31.options[3].meaning` | 使い始められて = starting to be used |  |  | 使い始められて = mula digunakan |
+| `ja-word-building-31.options[3].why` | 使い始められて is a real word, but it means something else. |  |  | 使い始められて memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-31.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
+| `ja-word-building-32.options[1].meaning` | 覚えにくい = hard to remember |  |  | 覚えにくい = sukar diingat |
+| `ja-word-building-32.options[1].why` | 覚えにくい joins the two parts in the right form. |  |  | 覚えにくい menyambung dua bahagian dengan bentuk yang betul. |
+| `ja-word-building-32.options[2].meaning` | 覚えやすい = easy to remember |  |  | 覚えやすい = mudah diingat |
+| `ja-word-building-32.options[2].why` | 覚えやすい says the opposite. |  |  | 覚えやすい bermaksud sebaliknya. |
+| `ja-word-building-32.options[3].meaning` | 覚えてにくい = a wrong form |  |  | 覚えてにくい = bentuk salah |
+| `ja-word-building-32.options[3].why` | Use the ます stem before this part: 読み, 食べ. |  |  | Guna kata dasar ます sebelum bahagian ini: 読み, 食べ. |
+| `ja-word-building-32.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
+| `ja-word-building-33.options[1].meaning` | 見直して = checking again |  |  | 見直して = menyemak semula |
+| `ja-word-building-33.options[1].why` | 見直して joins the two parts in the right form. |  |  | 見直して menyambung dua bahagian dengan bentuk yang betul. |
+| `ja-word-building-33.options[2].meaning` | 見慣れて = being used to seeing |  |  | 見慣れて = sudah biasa melihat |
+| `ja-word-building-33.options[2].why` | 見慣れて is a real word, but it means something else. |  |  | 見慣れて memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-33.options[3].meaning` | 見る直して = a wrong form |  |  | 見る直して = bentuk salah |
+| `ja-word-building-33.options[3].why` | Use the ます stem before this part: 読み, 食べ. |  |  | Guna kata dasar ます sebelum bahagian ini: 読み, 食べ. |
+| `ja-word-building-33.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
+| `ja-word-building-34.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
+| `ja-word-building-35.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
+| `ja-word-building-36.options[1].meaning` | 会議中 = in a meeting |  |  | 会議中 = sedang bermesyuarat |
+| `ja-word-building-36.options[1].why` | 会議中 has the ending or beginning that fits. |  |  | 会議中 mempunyai awalan atau akhiran yang sesuai. |
+| `ja-word-building-36.options[2].meaning` | 会議用 = for meetings |  |  | 会議用 = untuk mesyuarat |
+| `ja-word-building-36.options[2].why` | 会議用 is a real word, but it means something else. |  |  | 会議用 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-36.options[3].meaning` | 会議的 = a word nobody uses |  |  | 会議的 = perkataan yang tidak digunakan |
+| `ja-word-building-36.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-36.rule` | 〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新). |  |  | 〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新). |
+| `ja-word-building-37.options[1].meaning` | 子ども用 = for children's use |  |  | 子ども用 = untuk kanak-kanak |
+| `ja-word-building-37.options[1].why` | 子ども用 has the ending or beginning that fits. |  |  | 子ども用 mempunyai awalan atau akhiran yang sesuai. |
+| `ja-word-building-37.options[2].meaning` | 子ども中 = a word nobody uses |  |  | 子ども中 = perkataan yang tidak digunakan |
+| `ja-word-building-37.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-37.options[3].meaning` | 子ども的 = a word nobody uses |  |  | 子ども的 = perkataan yang tidak digunakan |
+| `ja-word-building-37.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-37.rule` | 〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新). |  |  | 〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新). |
+| `ja-word-building-38.options[1].meaning` | 再利用 = reuse |  |  | 再利用 = guna semula |
+| `ja-word-building-38.options[1].why` | 再利用 has the ending or beginning that fits. |  |  | 再利用 mempunyai awalan atau akhiran yang sesuai. |
+| `ja-word-building-38.options[2].meaning` | 最利用 = a word nobody uses |  |  | 最利用 = perkataan yang tidak digunakan |
+| `ja-word-building-38.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-38.options[3].meaning` | 利用者 = a user |  |  | 利用者 = pengguna |
+| `ja-word-building-38.options[3].why` | 利用者 is a real word, but it means something else. |  |  | 利用者 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-38.rule` | 〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新). |  |  | 〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新). |
+| `ja-word-building-39.options[1].meaning` | 最新 = the newest |  |  | 最新 = terkini |
+| `ja-word-building-39.options[1].why` | 最新 has the ending or beginning that fits. |  |  | 最新 mempunyai awalan atau akhiran yang sesuai. |
+| `ja-word-building-39.options[2].meaning` | 再新 = a word nobody uses |  |  | 再新 = perkataan yang tidak digunakan |
+| `ja-word-building-39.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-39.options[3].meaning` | 新しさ = newness |  |  | 新しさ = kebaharuan |
+| `ja-word-building-39.options[3].why` | 新しさ is a real word, but it means something else. |  |  | 新しさ memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-39.rule` | 〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新). |  |  | 〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新). |
+| `ja-word-building-40.options[1].meaning` | 再起動 = a restart |  |  | 再起動 = mula semula |
+| `ja-word-building-40.options[1].why` | 再起動 has the ending or beginning that fits. |  |  | 再起動 mempunyai awalan atau akhiran yang sesuai. |
+| `ja-word-building-40.options[2].meaning` | 再利用 = reuse |  |  | 再利用 = guna semula |
+| `ja-word-building-40.options[2].why` | 再利用 is a real word, but it means something else. |  |  | 再利用 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-40.options[3].meaning` | 起動中 = starting up |  |  | 起動中 = sedang dihidupkan |
+| `ja-word-building-40.options[3].why` | 起動中 is a real word, but it means something else. |  |  | 起動中 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-40.rule` | 〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新). |  |  | 〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新). |
+| `ja-word-building-41.options[1].meaning` | 経済的 = economical |  |  | 経済的 = jimat |
+| `ja-word-building-41.options[1].why` | 経済的 has the ending or beginning that fits. |  |  | 経済的 mempunyai awalan atau akhiran yang sesuai. |
+| `ja-word-building-41.options[2].meaning` | 経済用 = a word nobody uses |  |  | 経済用 = perkataan yang tidak digunakan |
+| `ja-word-building-41.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-41.options[3].meaning` | 経済中 = a word nobody uses |  |  | 経済中 = perkataan yang tidak digunakan |
+| `ja-word-building-41.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-41.rule` | 〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新). |  |  | 〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新). |
+| `ja-word-building-42.rule` | 〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新). |  |  | 〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新). |
+| `ja-word-building-43.rule` | 〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新). |  |  | 〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新). |
+| `ja-word-building-44.options[1].meaning` | 高齢化 = ageing (of a population) |  |  | 高齢化 = penuaan penduduk |
+| `ja-word-building-44.options[1].why` | 高齢化 is the noun that fits here. |  |  | 高齢化 ialah kata nama yang sesuai di sini. |
+| `ja-word-building-44.options[2].meaning` | 高齢者 = an older person |  |  | 高齢者 = warga emas |
+| `ja-word-building-44.options[2].why` | 高齢者 is a real word, but it means something else. |  |  | 高齢者 memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-44.options[3].meaning` | 高齢性 = a word nobody uses |  |  | 高齢性 = perkataan yang tidak digunakan |
+| `ja-word-building-44.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-44.rule` | い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化). |  |  | Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化). |
+| `ja-word-building-45.options[1].meaning` | 協力的な = cooperative |  |  | 協力的な = suka bekerjasama |
+| `ja-word-building-45.options[1].why` | 協力的な has the ending or beginning that fits. |  |  | 協力的な mempunyai awalan atau akhiran yang sesuai. |
+| `ja-word-building-45.options[2].meaning` | 協力用な = a word nobody uses |  |  | 協力用な = perkataan yang tidak digunakan |
+| `ja-word-building-45.options[2].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-45.options[3].meaning` | 協力さ = a word nobody uses |  |  | 協力さ = perkataan yang tidak digunakan |
+| `ja-word-building-45.options[3].why` | Japanese doesn't use this word. The ending or beginning is wrong. |  |  | Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah. |
+| `ja-word-building-45.rule` | 〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新). |  |  | 〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新). |
+| `ja-word-building-46.options[1].meaning` | 聞き返さ = ask back; ask again |  |  | 聞き返さ = bertanya semula |
+| `ja-word-building-46.options[1].why` | 聞き返さ joins the two parts in the right form. |  |  | 聞き返さ menyambung dua bahagian dengan bentuk yang betul. |
+| `ja-word-building-46.options[2].meaning` | 聞いて返さ = a wrong form |  |  | 聞いて返さ = bentuk salah |
+| `ja-word-building-46.options[2].why` | Use the ます stem before this part: 読み, 食べ. |  |  | Guna kata dasar ます sebelum bahagian ini: 読み, 食べ. |
+| `ja-word-building-46.options[3].meaning` | 聞き流さ = hear and ignore |  |  | 聞き流さ = dengar tetapi tidak endahkan |
+| `ja-word-building-46.options[3].why` | 聞き流さ is a real word, but it means something else. |  |  | 聞き流さ memang perkataan, tetapi maknanya lain. |
+| `ja-word-building-46.rule` | ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again). |  |  | Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula). |
 
 ## focus (ja): self-check
 

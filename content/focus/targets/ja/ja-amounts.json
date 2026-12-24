@@ -1,0 +1,1901 @@
+{
+ "id": "ja-amounts",
+ "kind": "grammar",
+ "icon": "📏",
+ "order": 15,
+ "group": "trouble",
+ "title": {
+  "en": "How many, how much, how long",
+  "ja": "どのくらい？ 数・割合・時間",
+  "ja_en": "How many, share, time",
+  "ms": "Berapa banyak, berapa bahagian, berapa lama"
+ },
+ "summary": {
+  "en": "一万 is sepuluh ribu, 三割 is 30 per cent, 三分の一 is a third. Also ほとんど, それぞれ, 以上, おき and 〜に増える or 〜増える.",
+  "ja": "一万は sepuluh ribu、三割は30パーセント、三分の一は sepertiga。「ほとんど」「それぞれ」「以上」「〜に増える・〜増える」も練習します。",
+  "ja_en": "ichiman = 10,000; san-wari = 30%; sanbun no ichi = 1/3. Also hotondo, sorezore, ijou, \"increase to/by\".",
+  "ms": "一万 ialah sepuluh ribu, 三割 ialah 30 peratus, 三分の一 ialah sepertiga. Juga ほとんど, それぞれ, 以上 dan 〜に増える atau 〜増える."
+ },
+ "topics": {
+  "many": {
+   "en": "Many, most, some, each",
+   "ja": "多い・ほとんど・一部・それぞれ",
+   "ja_en": "Many, most, some, each",
+   "ms": "Banyak, kebanyakan, sebahagian, setiap"
+  },
+  "big": {
+   "en": "Big numbers: 万 and 億",
+   "ja": "大きな数：万と億",
+   "ja_en": "Big numbers",
+   "ms": "Nombor besar: 万 dan 億"
+  },
+  "shares": {
+   "en": "Half, a third, 30%, by and to",
+   "ja": "半分・三分の一・割・「〜だけ」「〜まで」",
+   "ja_en": "Half, third, 30%, by/to",
+   "ms": "Separuh, sepertiga, 30%, sebanyak dan kepada"
+  },
+  "limits": {
+   "en": "At least, up to, over, under",
+   "ja": "少なくとも・〜まで・以上・未満",
+   "ja_en": "At least, up to, over, under",
+   "ms": "Sekurang-kurangnya, sehingga, atas, bawah"
+  },
+  "lengths": {
+   "en": "How long, how far, how old",
+   "ja": "時間・距離・年齢",
+   "ja_en": "How long, far, old",
+   "ms": "Berapa lama, jauh dan umur"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-amounts-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "many",
+   "context": "A weekend market",
+   "prompt": "週末の市場には、___人が来ます。",
+   "options": [
+    {
+     "text": "多くの",
+     "meaning": {
+      "en": "多くの = many (before a noun)",
+      "ms": "多くの = banyak (sebelum kata nama)"
+     },
+     "why": {
+      "en": "多くの fits the amount in the sentence.",
+      "ms": "多くの sesuai dengan jumlah dalam ayat."
+     }
+    },
+    {
+     "text": "多い",
+     "meaning": {
+      "en": "多い = many, at the end of a sentence",
+      "ms": "多い = banyak, di hujung ayat"
+     },
+     "why": {
+      "en": "多い can't go straight before a noun like this. Use 多くの.",
+      "ms": "多い tidak boleh terus mendahului kata nama begini. Guna 多くの."
+     }
+    },
+    {
+     "text": "多く",
+     "meaning": {
+      "en": "多く = many; much (before a verb)",
+      "ms": "多く = banyak (sebelum kata kerja)"
+     },
+     "why": {
+      "en": "多い can't go straight before a noun like this. Use 多くの.",
+      "ms": "多い tidak boleh terus mendahului kata nama begini. Guna 多くの."
+     }
+    }
+   ],
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  },
+  {
+   "id": "ja-amounts-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "many",
+   "context": "28 of 30 students came",
+   "prompt": "今日は___学生が来ました。休みは二人だけです。",
+   "options": [
+    {
+     "text": "ほとんどの",
+     "meaning": {
+      "en": "ほとんどの = most",
+      "ms": "ほとんどの = kebanyakan"
+     },
+     "why": {
+      "en": "ほとんどの fits the amount in the sentence.",
+      "ms": "ほとんどの sesuai dengan jumlah dalam ayat."
+     }
+    },
+    {
+     "text": "少しの",
+     "meaning": {
+      "en": "少しの = a little",
+      "ms": "少しの = sedikit"
+     },
+     "why": {
+      "en": "少しの doesn't fit the figures or facts here.",
+      "ms": "少しの tidak sesuai dengan angka atau fakta di sini."
+     }
+    },
+    {
+     "text": "すべての",
+     "meaning": {
+      "en": "すべての = every, all",
+      "ms": "すべての = semua"
+     },
+     "why": {
+      "en": "すべての doesn't fit the figures or facts here.",
+      "ms": "すべての tidak sesuai dengan angka atau fakta di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  },
+  {
+   "id": "ja-amounts-03",
+   "type": "choose",
+   "band": 3,
+   "topic": "many",
+   "context": "Some shops close on Sundays and some don't",
+   "prompt": "日曜日は、___店が閉まっています。",
+   "options": [
+    {
+     "text": "一部の",
+     "meaning": {
+      "en": "一部の = some, a part of",
+      "ms": "一部の = sebahagian"
+     },
+     "why": {
+      "en": "一部の fits the amount in the sentence.",
+      "ms": "一部の sesuai dengan jumlah dalam ayat."
+     }
+    },
+    {
+     "text": "すべての",
+     "meaning": {
+      "en": "すべての = every, all",
+      "ms": "すべての = semua"
+     },
+     "why": {
+      "en": "すべての doesn't fit the figures or facts here.",
+      "ms": "すべての tidak sesuai dengan angka atau fakta di sini."
+     }
+    },
+    {
+     "text": "二番目",
+     "meaning": {
+      "en": "二番目 = the second",
+      "ms": "二番目 = yang kedua"
+     },
+     "why": {
+      "en": "二番目 has a different meaning here.",
+      "ms": "二番目 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  },
+  {
+   "id": "ja-amounts-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "many",
+   "context": "Two shirts look good on you",
+   "prompt": "この二枚、どちらも似合いますね。___買ったらどうですか。",
+   "options": [
+    {
+     "text": "両方",
+     "meaning": {
+      "en": "両方 = both",
+      "ms": "両方 = kedua-dua"
+     },
+     "why": {
+      "en": "両方 fits the amount in the sentence.",
+      "ms": "両方 sesuai dengan jumlah dalam ayat."
+     }
+    },
+    {
+     "text": "二番目",
+     "meaning": {
+      "en": "二番目 = the second",
+      "ms": "二番目 = yang kedua"
+     },
+     "why": {
+      "en": "二番目 doesn't fit the figures or facts here.",
+      "ms": "二番目 tidak sesuai dengan angka atau fakta di sini."
+     }
+    },
+    {
+     "text": "いくつ",
+     "meaning": {
+      "en": "いくつ = how many; how old",
+      "ms": "いくつ = berapa"
+     },
+     "why": {
+      "en": "いくつ has a different meaning here.",
+      "ms": "いくつ maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  },
+  {
+   "id": "ja-amounts-05",
+   "type": "choose",
+   "band": 4,
+   "topic": "many",
+   "context": "Minutes of a meeting",
+   "prompt": "参加者は、___の立場から意見を述べた。",
+   "options": [
+    {
+     "text": "それぞれ",
+     "meaning": {
+      "en": "それぞれ = each",
+      "ms": "それぞれ = masing-masing"
+     },
+     "why": {
+      "en": "それぞれ fits the amount in the sentence.",
+      "ms": "それぞれ sesuai dengan jumlah dalam ayat."
+     }
+    },
+    {
+     "text": "いつも",
+     "meaning": {
+      "en": "いつも = always",
+      "ms": "いつも = selalu"
+     },
+     "why": {
+      "en": "いつも has a different meaning here.",
+      "ms": "いつも maknanya lain di sini."
+     }
+    },
+    {
+     "text": "いくら",
+     "meaning": {
+      "en": "いくら = how much (price)",
+      "ms": "いくら = berapa (harga)"
+     },
+     "why": {
+      "en": "いくら has a different meaning here.",
+      "ms": "いくら maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  },
+  {
+   "id": "ja-amounts-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "many",
+   "context": "Talking about a trip",
+   "sentence": "旅行で [多い] 写真を 撮りました。",
+   "options": [
+    {
+     "text": "たくさん",
+     "meaning": {
+      "en": "たくさん = a lot",
+      "ms": "たくさん = banyak"
+     },
+     "why": {
+      "en": "たくさん fits the amount in the sentence.",
+      "ms": "たくさん sesuai dengan jumlah dalam ayat."
+     }
+    },
+    {
+     "text": "いくつ",
+     "meaning": {
+      "en": "いくつ = how many; how old",
+      "ms": "いくつ = berapa"
+     },
+     "why": {
+      "en": "いくつ has a different meaning here.",
+      "ms": "いくつ maknanya lain di sini."
+     }
+    },
+    {
+     "text": "半分",
+     "meaning": {
+      "en": "半分 = half",
+      "ms": "半分 = separuh"
+     },
+     "why": {
+      "en": "半分 has a different meaning here.",
+      "ms": "半分 maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "旅行で たくさん 写真を 撮りました。",
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  },
+  {
+   "id": "ja-amounts-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "many",
+   "context": "Talking about books",
+   "sentence": "新しい 本を [いくつ] 買って、 残りは 借りました。",
+   "options": [
+    {
+     "text": "何冊か",
+     "meaning": {
+      "en": "何冊か = a few (books)",
+      "ms": "何冊か = beberapa buah (buku)"
+     },
+     "why": {
+      "en": "何冊か fits the amount in the sentence.",
+      "ms": "何冊か sesuai dengan jumlah dalam ayat."
+     }
+    },
+    {
+     "text": "いくら",
+     "meaning": {
+      "en": "いくら = how much (price)",
+      "ms": "いくら = berapa (harga)"
+     },
+     "why": {
+      "en": "いくら has a different meaning here.",
+      "ms": "いくら maknanya lain di sini."
+     }
+    },
+    {
+     "text": "どれも",
+     "meaning": {
+      "en": "どれも = every one of them",
+      "ms": "どれも = semuanya"
+     },
+     "why": {
+      "en": "どれも has a different meaning here.",
+      "ms": "どれも maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "新しい 本を 何冊か 買って、 残りは 借りました。",
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  },
+  {
+   "id": "ja-amounts-08",
+   "type": "build",
+   "band": 2,
+   "topic": "many",
+   "context": "Talking about a class",
+   "target": "ほとんどの 学生が バスで学校に 来ます。",
+   "distractors": [
+    "多い"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  },
+  {
+   "id": "ja-amounts-09",
+   "type": "build",
+   "band": 4,
+   "topic": "many",
+   "context": "A report on a survey",
+   "target": "多くの 利用者が 新しい画面に 満足して いる。",
+   "distractors": [
+    "多い"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  },
+  {
+   "id": "ja-amounts-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "big",
+   "context": "10,000 in Japanese",
+   "prompt": "マレー語の「sepuluh ribu」は、日本語で___です。",
+   "options": [
+    {
+     "text": "一万",
+     "meaning": {
+      "en": "一万 = 10,000",
+      "ms": "一万 = sepuluh ribu"
+     },
+     "why": {
+      "en": "一万 is the right size.",
+      "ms": "一万 ialah saiz yang betul."
+     }
+    },
+    {
+     "text": "十千",
+     "meaning": {
+      "en": "十千 = a wrong form of 10,000",
+      "ms": "十千 = bentuk salah bagi sepuluh ribu"
+     },
+     "why": {
+      "en": "This counts in thousands, as Malay does. Japanese uses 万.",
+      "ms": "Ini mengira dalam ribu seperti bahasa Melayu. Bahasa Jepun guna 万."
+     }
+    },
+    {
+     "text": "千",
+     "meaning": {
+      "en": "千 = 1,000",
+      "ms": "千 = seribu"
+     },
+     "why": {
+      "en": "千 is the wrong size. Count the zeros in groups of four.",
+      "ms": "千 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta.",
+    "ms": "Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta."
+   }
+  },
+  {
+   "id": "ja-amounts-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "big",
+   "context": "A city of 100,000 people",
+   "prompt": "この町の人口は100,000、つまり___人です。",
+   "options": [
+    {
+     "text": "十万",
+     "meaning": {
+      "en": "十万 = 100,000",
+      "ms": "十万 = seratus ribu"
+     },
+     "why": {
+      "en": "十万 is the right size.",
+      "ms": "十万 ialah saiz yang betul."
+     }
+    },
+    {
+     "text": "百千",
+     "meaning": {
+      "en": "百千 = a wrong form of 100,000",
+      "ms": "百千 = bentuk salah bagi seratus ribu"
+     },
+     "why": {
+      "en": "This counts in thousands, as Malay does. Japanese uses 万.",
+      "ms": "Ini mengira dalam ribu seperti bahasa Melayu. Bahasa Jepun guna 万."
+     }
+    },
+    {
+     "text": "百万",
+     "meaning": {
+      "en": "百万 = 1,000,000",
+      "ms": "百万 = sejuta"
+     },
+     "why": {
+      "en": "百万 is the wrong size. Count the zeros in groups of four.",
+      "ms": "百万 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta.",
+    "ms": "Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta."
+   }
+  },
+  {
+   "id": "ja-amounts-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "big",
+   "context": "A budget of RM500,000",
+   "prompt": "予算はRM500,000、つまり___リンギットです。",
+   "options": [
+    {
+     "text": "五十万",
+     "meaning": {
+      "en": "五十万 = 500,000",
+      "ms": "五十万 = lima ratus ribu"
+     },
+     "why": {
+      "en": "五十万 is the right size.",
+      "ms": "五十万 ialah saiz yang betul."
+     }
+    },
+    {
+     "text": "五百千",
+     "meaning": {
+      "en": "五百千 = a wrong form of 500,000",
+      "ms": "五百千 = bentuk salah bagi lima ratus ribu"
+     },
+     "why": {
+      "en": "This counts in thousands, as Malay does. Japanese uses 万.",
+      "ms": "Ini mengira dalam ribu seperti bahasa Melayu. Bahasa Jepun guna 万."
+     }
+    },
+    {
+     "text": "五百万",
+     "meaning": {
+      "en": "五百万 = 5,000,000",
+      "ms": "五百万 = lima juta"
+     },
+     "why": {
+      "en": "五百万 is the wrong size. Count the zeros in groups of four.",
+      "ms": "五百万 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta.",
+    "ms": "Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta."
+   }
+  },
+  {
+   "id": "ja-amounts-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "big",
+   "context": "A report in yen: 20,000,000",
+   "prompt": "売り上げは20,000,000円、つまり___円でした。",
+   "options": [
+    {
+     "text": "二千万",
+     "meaning": {
+      "en": "二千万 = 20,000,000",
+      "ms": "二千万 = dua puluh juta"
+     },
+     "why": {
+      "en": "二千万 is the right size.",
+      "ms": "二千万 ialah saiz yang betul."
+     }
+    },
+    {
+     "text": "二百万",
+     "meaning": {
+      "en": "二百万 = 2,000,000",
+      "ms": "二百万 = dua juta"
+     },
+     "why": {
+      "en": "二百万 is the wrong size. Count the zeros in groups of four.",
+      "ms": "二百万 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    },
+    {
+     "text": "二億",
+     "meaning": {
+      "en": "二億 = 200,000,000",
+      "ms": "二億 = dua ratus juta"
+     },
+     "why": {
+      "en": "二億 is the wrong size. Count the zeros in groups of four.",
+      "ms": "二億 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta.",
+    "ms": "Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta."
+   }
+  },
+  {
+   "id": "ja-amounts-14",
+   "type": "choose",
+   "band": 4,
+   "topic": "big",
+   "context": "The population of a country: 100,000,000",
+   "prompt": "この国の人口は100,000,000人、つまり___人を超えました。",
+   "options": [
+    {
+     "text": "一億",
+     "meaning": {
+      "en": "一億 = 100,000,000",
+      "ms": "一億 = seratus juta"
+     },
+     "why": {
+      "en": "一億 is the right size.",
+      "ms": "一億 ialah saiz yang betul."
+     }
+    },
+    {
+     "text": "千万",
+     "meaning": {
+      "en": "千万 = 10,000,000",
+      "ms": "千万 = sepuluh juta"
+     },
+     "why": {
+      "en": "千万 is the wrong size. Count the zeros in groups of four.",
+      "ms": "千万 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    },
+    {
+     "text": "十億",
+     "meaning": {
+      "en": "十億 = 1,000,000,000",
+      "ms": "十億 = satu bilion"
+     },
+     "why": {
+      "en": "十億 is the wrong size. Count the zeros in groups of four.",
+      "ms": "十億 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta.",
+    "ms": "Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta."
+   }
+  },
+  {
+   "id": "ja-amounts-15",
+   "type": "fix",
+   "band": 2,
+   "topic": "big",
+   "context": "Reading RM50,000 aloud",
+   "sentence": "この 車は [五十千] リンギットです。",
+   "options": [
+    {
+     "text": "五万",
+     "meaning": {
+      "en": "五万 = 50,000",
+      "ms": "五万 = lima puluh ribu"
+     },
+     "why": {
+      "en": "五万 is the right size.",
+      "ms": "五万 ialah saiz yang betul."
+     }
+    },
+    {
+     "text": "五千",
+     "meaning": {
+      "en": "五千 = 5,000",
+      "ms": "五千 = lima ribu"
+     },
+     "why": {
+      "en": "五千 is the wrong size. Count the zeros in groups of four.",
+      "ms": "五千 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    },
+    {
+     "text": "五十万",
+     "meaning": {
+      "en": "五十万 = 500,000",
+      "ms": "五十万 = lima ratus ribu"
+     },
+     "why": {
+      "en": "五十万 is the wrong size. Count the zeros in groups of four.",
+      "ms": "五十万 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    }
+   ],
+   "corrected": "この 車は 五万 リンギットです。",
+   "rule": {
+    "en": "Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta.",
+    "ms": "Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta."
+   }
+  },
+  {
+   "id": "ja-amounts-16",
+   "type": "fix",
+   "band": 4,
+   "topic": "big",
+   "context": "Reading 1,000,000 aloud in a presentation",
+   "sentence": "会員数が [千千]人に 達しました。",
+   "options": [
+    {
+     "text": "百万",
+     "meaning": {
+      "en": "百万 = 1,000,000",
+      "ms": "百万 = sejuta"
+     },
+     "why": {
+      "en": "百万 is the right size.",
+      "ms": "百万 ialah saiz yang betul."
+     }
+    },
+    {
+     "text": "十万",
+     "meaning": {
+      "en": "十万 = 100,000",
+      "ms": "十万 = seratus ribu"
+     },
+     "why": {
+      "en": "十万 is the wrong size. Count the zeros in groups of four.",
+      "ms": "十万 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    },
+    {
+     "text": "千万",
+     "meaning": {
+      "en": "千万 = 10,000,000",
+      "ms": "千万 = sepuluh juta"
+     },
+     "why": {
+      "en": "千万 is the wrong size. Count the zeros in groups of four.",
+      "ms": "千万 saiz yang salah. Kira sifar dalam kumpulan empat."
+     }
+    }
+   ],
+   "corrected": "会員数が 百万人に 達しました。",
+   "rule": {
+    "en": "Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta.",
+    "ms": "Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta."
+   }
+  },
+  {
+   "id": "ja-amounts-17",
+   "type": "build",
+   "band": 3,
+   "topic": "big",
+   "context": "Talking about a festival",
+   "target": "昨日は 何千人もの 人が 花火を見に来ました。",
+   "distractors": [
+    "千何人"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta.",
+    "ms": "Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta."
+   }
+  },
+  {
+   "id": "ja-amounts-18",
+   "type": "build",
+   "band": 4,
+   "topic": "big",
+   "context": "A company profile",
+   "target": "当社は 年間 約二十万箱を 出荷して います。",
+   "distractors": [
+    "約二百千箱を"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Japanese counts in ten thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta.",
+    "ms": "Bahasa Jepun mengira dalam puluh ribu: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta, 一億 = seratus juta."
+   }
+  },
+  {
+   "id": "ja-amounts-19",
+   "type": "choose",
+   "band": 2,
+   "topic": "shares",
+   "context": "Six pieces for two people",
+   "prompt": "ケーキは六つありますから、___ずつ食べましょう。",
+   "options": [
+    {
+     "text": "三つ",
+     "meaning": {
+      "en": "三つ = three",
+      "ms": "三つ = tiga"
+     },
+     "why": {
+      "en": "三つ fits the figures.",
+      "ms": "三つ sesuai dengan angkanya."
+     }
+    },
+    {
+     "text": "二つ",
+     "meaning": {
+      "en": "二つ = two",
+      "ms": "二つ = dua"
+     },
+     "why": {
+      "en": "二つ doesn't fit the figures or facts here.",
+      "ms": "二つ tidak sesuai dengan angka atau fakta di sini."
+     }
+    },
+    {
+     "text": "六つ",
+     "meaning": {
+      "en": "六つ = six",
+      "ms": "六つ = enam"
+     },
+     "why": {
+      "en": "六つ doesn't fit the figures or facts here.",
+      "ms": "六つ tidak sesuai dengan angka atau fakta di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-20",
+   "type": "choose",
+   "band": 3,
+   "topic": "shares",
+   "context": "200 of 300 people said yes",
+   "prompt": "三百人のうち二百人、つまり___が賛成しました。",
+   "options": [
+    {
+     "text": "三分の二",
+     "meaning": {
+      "en": "三分の二 = two thirds",
+      "ms": "三分の二 = dua pertiga"
+     },
+     "why": {
+      "en": "三分の二 fits the figures.",
+      "ms": "三分の二 sesuai dengan angkanya."
+     }
+    },
+    {
+     "text": "二分の三",
+     "meaning": {
+      "en": "二分の三 = three halves",
+      "ms": "二分の三 = tiga perdua"
+     },
+     "why": {
+      "en": "The top and bottom numbers have changed places.",
+      "ms": "Nombor atas dan bawah tertukar."
+     }
+    },
+    {
+     "text": "二三分",
+     "meaning": {
+      "en": "二三分 = two or three minutes",
+      "ms": "二三分 = dua tiga minit"
+     },
+     "why": {
+      "en": "二三分 has a different meaning here.",
+      "ms": "二三分 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-21",
+   "type": "choose",
+   "band": 3,
+   "topic": "shares",
+   "context": "30 of 100 customers",
+   "prompt": "百人中三十人、つまり___のお客様が再び来店しました。",
+   "options": [
+    {
+     "text": "三割",
+     "meaning": {
+      "en": "三割 = 30 per cent",
+      "ms": "三割 = 30 peratus"
+     },
+     "why": {
+      "en": "三割 fits the figures.",
+      "ms": "三割 sesuai dengan angkanya."
+     }
+    },
+    {
+     "text": "三倍",
+     "meaning": {
+      "en": "三倍 = three times as much",
+      "ms": "三倍 = tiga kali ganda"
+     },
+     "why": {
+      "en": "三倍 has a different meaning here.",
+      "ms": "三倍 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "三分",
+     "meaning": {
+      "en": "三分 = three minutes",
+      "ms": "三分 = tiga minit"
+     },
+     "why": {
+      "en": "三分 has a different meaning here.",
+      "ms": "三分 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-22",
+   "type": "choose",
+   "band": 4,
+   "topic": "shares",
+   "context": "Sales went from 100 to 120",
+   "prompt": "売り上げは前年に比べて___増えた。",
+   "options": [
+    {
+     "text": "二割",
+     "meaning": {
+      "en": "二割 = 20 per cent",
+      "ms": "二割 = 20 peratus"
+     },
+     "why": {
+      "en": "二割 fits the figures.",
+      "ms": "二割 sesuai dengan angkanya."
+     }
+    },
+    {
+     "text": "二倍",
+     "meaning": {
+      "en": "二倍 = twice as much",
+      "ms": "二倍 = dua kali ganda"
+     },
+     "why": {
+      "en": "二倍 doesn't fit the figures or facts here.",
+      "ms": "二倍 tidak sesuai dengan angka atau fakta di sini."
+     }
+    },
+    {
+     "text": "二割に",
+     "meaning": {
+      "en": "二割に = to 20 per cent",
+      "ms": "二割に = kepada 20 peratus"
+     },
+     "why": {
+      "en": "二割に gives the new level. Here it is how much it changed.",
+      "ms": "二割に memberi paras baharu. Di sini jumlah perubahannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-23",
+   "type": "choose",
+   "band": 4,
+   "topic": "shares",
+   "context": "The price was RM80 and is now RM60",
+   "prompt": "価格は八十リンギットから___下がった。",
+   "options": [
+    {
+     "text": "六十リンギットに",
+     "meaning": {
+      "en": "六十リンギットに = to 60 ringgit",
+      "ms": "六十リンギットに = kepada 60 ringgit"
+     },
+     "why": {
+      "en": "六十リンギットに fits the figures.",
+      "ms": "六十リンギットに sesuai dengan angkanya."
+     }
+    },
+    {
+     "text": "六十リンギット",
+     "meaning": {
+      "en": "六十リンギット = by 60 ringgit",
+      "ms": "六十リンギット = sebanyak 60 ringgit"
+     },
+     "why": {
+      "en": "六十リンギット gives how much it changed. Here it is the new level.",
+      "ms": "六十リンギット memberi jumlah perubahan. Di sini paras baharunya."
+     }
+    },
+    {
+     "text": "六十リンギットで",
+     "meaning": {
+      "en": "六十リンギットで = for 60 ringgit",
+      "ms": "六十リンギットで = dengan harga 60 ringgit"
+     },
+     "why": {
+      "en": "六十リンギットで has a different meaning here.",
+      "ms": "六十リンギットで maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-24",
+   "type": "fix",
+   "band": 2,
+   "topic": "shares",
+   "context": "Sharing a cake",
+   "sentence": "ケーキを [半分の] に 切って ください。",
+   "options": [
+    {
+     "text": "半分",
+     "meaning": {
+      "en": "半分 = half",
+      "ms": "半分 = separuh"
+     },
+     "why": {
+      "en": "半分 fits the figures.",
+      "ms": "半分 sesuai dengan angkanya."
+     }
+    },
+    {
+     "text": "半分ずつの",
+     "meaning": {
+      "en": "半分ずつの = a wrong form here",
+      "ms": "半分ずつの = bentuk salah di sini"
+     },
+     "why": {
+      "en": "This form is wrong.",
+      "ms": "Bentuk ini salah."
+     }
+    },
+    {
+     "text": "半分だけの",
+     "meaning": {
+      "en": "半分だけの = a wrong form here",
+      "ms": "半分だけの = bentuk salah di sini"
+     },
+     "why": {
+      "en": "This form is wrong.",
+      "ms": "Bentuk ini salah."
+     }
+    }
+   ],
+   "corrected": "ケーキを 半分 に 切って ください。",
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-25",
+   "type": "fix",
+   "band": 3,
+   "topic": "shares",
+   "context": "A project update: 75% is done",
+   "sentence": "工事の [三分の四] が 終わりました。",
+   "options": [
+    {
+     "text": "四分の三",
+     "meaning": {
+      "en": "四分の三 = three quarters",
+      "ms": "四分の三 = tiga suku"
+     },
+     "why": {
+      "en": "四分の三 fits the figures.",
+      "ms": "四分の三 sesuai dengan angkanya."
+     }
+    },
+    {
+     "text": "三四分",
+     "meaning": {
+      "en": "三四分 = three or four minutes",
+      "ms": "三四分 = tiga empat minit"
+     },
+     "why": {
+      "en": "三四分 has a different meaning here.",
+      "ms": "三四分 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "四倍の三",
+     "meaning": {
+      "en": "四倍の三 = a wrong form",
+      "ms": "四倍の三 = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong.",
+      "ms": "Bentuk ini salah."
+     }
+    }
+   ],
+   "corrected": "工事の 四分の三 が 終わりました。",
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-26",
+   "type": "build",
+   "band": 2,
+   "topic": "shares",
+   "context": "Ordering drinks",
+   "target": "私たちの 半分は お茶を 頼みました。",
+   "distractors": [
+    "半分の"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-27",
+   "type": "build",
+   "band": 3,
+   "topic": "shares",
+   "context": "Shopping in a sale",
+   "target": "この くつは 三割引きで 買いました。",
+   "distractors": [
+    "三倍引きで"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-28",
+   "type": "build",
+   "band": 4,
+   "topic": "shares",
+   "context": "A market report",
+   "target": "原油の 価格は先月より 三パーセント 上昇した。",
+   "distractors": [
+    "三パーセントに"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The bottom number comes first: 三分の一 = 1/3. 一割 = 10%. 二割増える = up by 20%. 百二十に増える = up to 120.",
+    "ms": "Nombor bawah datang dahulu: 三分の一 = 1/3. 一割 = 10%. 二割増える = naik sebanyak 20%. 百二十に増える = naik kepada 120."
+   }
+  },
+  {
+   "id": "ja-amounts-29",
+   "type": "choose",
+   "band": 2,
+   "topic": "limits",
+   "context": "Eight or more people are coming",
+   "prompt": "いすは___八つ必要です。十あれば安心です。",
+   "options": [
+    {
+     "text": "少なくとも",
+     "meaning": {
+      "en": "少なくとも = at least",
+      "ms": "少なくとも = sekurang-kurangnya"
+     },
+     "why": {
+      "en": "少なくとも sets the right limit.",
+      "ms": "少なくとも menunjukkan had yang betul."
+     }
+    },
+    {
+     "text": "多くても",
+     "meaning": {
+      "en": "多くても = at most",
+      "ms": "多くても = paling banyak"
+     },
+     "why": {
+      "en": "多くても doesn't fit the figures or facts here.",
+      "ms": "多くても tidak sesuai dengan angka atau fakta di sini."
+     }
+    },
+    {
+     "text": "せっかく",
+     "meaning": {
+      "en": "せっかく = with special effort",
+      "ms": "せっかく = dengan susah payah"
+     },
+     "why": {
+      "en": "せっかく has a different meaning here.",
+      "ms": "せっかく maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within.",
+    "ms": "以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa."
+   }
+  },
+  {
+   "id": "ja-amounts-30",
+   "type": "choose",
+   "band": 3,
+   "topic": "limits",
+   "context": "A film for people of 18 and older",
+   "prompt": "この映画は十八歳___の人だけ見られます。",
+   "options": [
+    {
+     "text": "以上",
+     "meaning": {
+      "en": "以上 = or more",
+      "ms": "以上 = dan ke atas"
+     },
+     "why": {
+      "en": "以上 sets the right limit.",
+      "ms": "以上 menunjukkan had yang betul."
+     }
+    },
+    {
+     "text": "以下",
+     "meaning": {
+      "en": "以下 = or less",
+      "ms": "以下 = dan ke bawah"
+     },
+     "why": {
+      "en": "以下 doesn't fit the figures or facts here.",
+      "ms": "以下 tidak sesuai dengan angka atau fakta di sini."
+     }
+    },
+    {
+     "text": "未満",
+     "meaning": {
+      "en": "未満 = under, not including the number",
+      "ms": "未満 = di bawah, tidak termasuk nombor itu"
+     },
+     "why": {
+      "en": "未満 doesn't fit the figures or facts here.",
+      "ms": "未満 tidak sesuai dengan angka atau fakta di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within.",
+    "ms": "以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa."
+   }
+  },
+  {
+   "id": "ja-amounts-31",
+   "type": "choose",
+   "band": 3,
+   "topic": "limits",
+   "context": "Today is Monday. The parcel comes by Thursday.",
+   "prompt": "荷物は三日___届きます。",
+   "options": [
+    {
+     "text": "以内に",
+     "meaning": {
+      "en": "以内に = within",
+      "ms": "以内に = dalam masa"
+     },
+     "why": {
+      "en": "以内に sets the right limit.",
+      "ms": "以内に menunjukkan had yang betul."
+     }
+    },
+    {
+     "text": "以来",
+     "meaning": {
+      "en": "以来 = ever since",
+      "ms": "以来 = sejak"
+     },
+     "why": {
+      "en": "以来 has a different meaning here.",
+      "ms": "以来 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "以外に",
+     "meaning": {
+      "en": "以外に = other than",
+      "ms": "以外に = selain"
+     },
+     "why": {
+      "en": "以外に has a different meaning here.",
+      "ms": "以外に maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within.",
+    "ms": "以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa."
+   }
+  },
+  {
+   "id": "ja-amounts-32",
+   "type": "choose",
+   "band": 4,
+   "topic": "limits",
+   "context": "Free for children under six. A six-year-old pays.",
+   "prompt": "六歳___のお子様は無料です。",
+   "options": [
+    {
+     "text": "未満",
+     "meaning": {
+      "en": "未満 = under, not including the number",
+      "ms": "未満 = di bawah, tidak termasuk nombor itu"
+     },
+     "why": {
+      "en": "未満 sets the right limit.",
+      "ms": "未満 menunjukkan had yang betul."
+     }
+    },
+    {
+     "text": "以下",
+     "meaning": {
+      "en": "以下 = or less",
+      "ms": "以下 = dan ke bawah"
+     },
+     "why": {
+      "en": "以下 doesn't fit: check whether the number itself is included.",
+      "ms": "以下 tidak sesuai: semak sama ada nombor itu termasuk."
+     }
+    },
+    {
+     "text": "以上",
+     "meaning": {
+      "en": "以上 = or more",
+      "ms": "以上 = dan ke atas"
+     },
+     "why": {
+      "en": "以上 doesn't fit the figures or facts here.",
+      "ms": "以上 tidak sesuai dengan angka atau fakta di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within.",
+    "ms": "以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa."
+   }
+  },
+  {
+   "id": "ja-amounts-33",
+   "type": "fix",
+   "band": 2,
+   "topic": "limits",
+   "context": "A lift for ten people at most",
+   "sentence": "この エレベーターは 十人 [より] 乗れます。",
+   "options": [
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = up to",
+      "ms": "まで = sehingga"
+     },
+     "why": {
+      "en": "まで sets the right limit.",
+      "ms": "まで menunjukkan had yang betul."
+     }
+    },
+    {
+     "text": "から",
+     "meaning": {
+      "en": "から = from",
+      "ms": "から = dari"
+     },
+     "why": {
+      "en": "から has a different meaning here.",
+      "ms": "から maknanya lain di sini."
+     }
+    },
+    {
+     "text": "しか",
+     "meaning": {
+      "en": "しか = only, with a negative verb",
+      "ms": "しか = hanya, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "しか has a different meaning here.",
+      "ms": "しか maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "この エレベーターは 十人 まで 乗れます。",
+   "rule": {
+    "en": "以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within.",
+    "ms": "以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa."
+   }
+  },
+  {
+   "id": "ja-amounts-34",
+   "type": "fix",
+   "band": 4,
+   "topic": "limits",
+   "context": "The cabin bag rule: 7 kg or lighter",
+   "sentence": "機内に 持ち込める 荷物は、 七キロ [以上] です。",
+   "options": [
+    {
+     "text": "以下",
+     "meaning": {
+      "en": "以下 = or less",
+      "ms": "以下 = dan ke bawah"
+     },
+     "why": {
+      "en": "以下 sets the right limit.",
+      "ms": "以下 menunjukkan had yang betul."
+     }
+    },
+    {
+     "text": "以来",
+     "meaning": {
+      "en": "以来 = ever since",
+      "ms": "以来 = sejak"
+     },
+     "why": {
+      "en": "以来 has a different meaning here.",
+      "ms": "以来 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "以外",
+     "meaning": {
+      "en": "以外 = other than",
+      "ms": "以外 = selain"
+     },
+     "why": {
+      "en": "以外 has a different meaning here.",
+      "ms": "以外 maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "機内に 持ち込める 荷物は、 七キロ 以下 です。",
+   "rule": {
+    "en": "以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within.",
+    "ms": "以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa."
+   }
+  },
+  {
+   "id": "ja-amounts-35",
+   "type": "build",
+   "band": 2,
+   "topic": "limits",
+   "context": "A class for 20 people or fewer",
+   "target": "この クラスは 多くても 二十人です。",
+   "distractors": [
+    "少なくとも",
+    "多い"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within.",
+    "ms": "以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa."
+   }
+  },
+  {
+   "id": "ja-amounts-36",
+   "type": "build",
+   "band": 3,
+   "topic": "limits",
+   "context": "A discount for big groups",
+   "target": "十人以上の グループは 料金が 安く なります。",
+   "distractors": [
+    "十人以下の"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within.",
+    "ms": "以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa."
+   }
+  },
+  {
+   "id": "ja-amounts-37",
+   "type": "build",
+   "band": 4,
+   "topic": "limits",
+   "context": "A job advertisement",
+   "target": "応募には 五年以上の 実務経験が 必要です。",
+   "distractors": [
+    "五年以来の"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "以上, 以下 include the number. 未満 doesn't. 少なくとも = at least. 多くても = at most. 〜以内 = within.",
+    "ms": "以上 dan 以下 termasuk nombor itu. 未満 tidak. 少なくとも = sekurang-kurangnya. 多くても = paling banyak. 〜以内 = dalam masa."
+   }
+  },
+  {
+   "id": "ja-amounts-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "lengths",
+   "context": "Talking about the way to work",
+   "prompt": "家から会社まで四十分___。",
+   "options": [
+    {
+     "text": "かかります",
+     "meaning": {
+      "en": "かかります = takes (time, money)",
+      "ms": "かかります = mengambil (masa, wang)"
+     },
+     "why": {
+      "en": "かかります fits the time, the distance or the age.",
+      "ms": "かかります sesuai dengan masa, jarak atau umur."
+     }
+    },
+    {
+     "text": "取ります",
+     "meaning": {
+      "en": "取ります = takes (with the hand)",
+      "ms": "取ります = mengambil (dengan tangan)"
+     },
+     "why": {
+      "en": "取ります has a different meaning here.",
+      "ms": "取ります maknanya lain di sini."
+     }
+    },
+    {
+     "text": "行きます",
+     "meaning": {
+      "en": "行きます = goes",
+      "ms": "行きます = pergi"
+     },
+     "why": {
+      "en": "行きます has a different meaning here.",
+      "ms": "行きます maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties.",
+    "ms": "かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an."
+   }
+  },
+  {
+   "id": "ja-amounts-39",
+   "type": "choose",
+   "band": 2,
+   "topic": "lengths",
+   "context": "Asking about a trip",
+   "prompt": "空港まで___かかりますか。",
+   "options": [
+    {
+     "text": "どのくらい",
+     "meaning": {
+      "en": "どのくらい = how long, how far, how much",
+      "ms": "どのくらい = berapa lama, jauh, banyak"
+     },
+     "why": {
+      "en": "どのくらい fits the time, the distance or the age.",
+      "ms": "どのくらい sesuai dengan masa, jarak atau umur."
+     }
+    },
+    {
+     "text": "何時",
+     "meaning": {
+      "en": "何時 = what time",
+      "ms": "何時 = pukul berapa"
+     },
+     "why": {
+      "en": "何時 has a different meaning here.",
+      "ms": "何時 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "だれが",
+     "meaning": {
+      "en": "だれが = who",
+      "ms": "だれが = siapa"
+     },
+     "why": {
+      "en": "だれが has a different meaning here.",
+      "ms": "だれが maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties.",
+    "ms": "かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an."
+   }
+  },
+  {
+   "id": "ja-amounts-40",
+   "type": "choose",
+   "band": 3,
+   "topic": "lengths",
+   "context": "Monday, Wednesday, Friday",
+   "prompt": "薬は___飲んでください。月、水、金です。",
+   "options": [
+    {
+     "text": "一日おきに",
+     "meaning": {
+      "en": "一日おきに = every other day",
+      "ms": "一日おきに = selang sehari"
+     },
+     "why": {
+      "en": "一日おきに fits the time, the distance or the age.",
+      "ms": "一日おきに sesuai dengan masa, jarak atau umur."
+     }
+    },
+    {
+     "text": "毎日",
+     "meaning": {
+      "en": "毎日 = every day",
+      "ms": "毎日 = setiap hari"
+     },
+     "why": {
+      "en": "毎日 doesn't fit the figures or facts here.",
+      "ms": "毎日 tidak sesuai dengan angka atau fakta di sini."
+     }
+    },
+    {
+     "text": "一日中",
+     "meaning": {
+      "en": "一日中 = all day long",
+      "ms": "一日中 = sepanjang hari"
+     },
+     "why": {
+      "en": "一日中 has a different meaning here.",
+      "ms": "一日中 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties.",
+    "ms": "かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an."
+   }
+  },
+  {
+   "id": "ja-amounts-41",
+   "type": "choose",
+   "band": 4,
+   "topic": "lengths",
+   "context": "Describing a customer",
+   "prompt": "お客様は___と思われる男性でした。",
+   "options": [
+    {
+     "text": "三十代",
+     "meaning": {
+      "en": "三十代 = in their thirties",
+      "ms": "三十代 = umur 30-an"
+     },
+     "why": {
+      "en": "三十代 fits the time, the distance or the age.",
+      "ms": "三十代 sesuai dengan masa, jarak atau umur."
+     }
+    },
+    {
+     "text": "三十年",
+     "meaning": {
+      "en": "三十年 = thirty years",
+      "ms": "三十年 = tiga puluh tahun"
+     },
+     "why": {
+      "en": "三十年 has a different meaning here.",
+      "ms": "三十年 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "三十番",
+     "meaning": {
+      "en": "三十番 = number thirty",
+      "ms": "三十番 = nombor tiga puluh"
+     },
+     "why": {
+      "en": "三十番 has a different meaning here.",
+      "ms": "三十番 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties.",
+    "ms": "かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an."
+   }
+  },
+  {
+   "id": "ja-amounts-42",
+   "type": "fix",
+   "band": 2,
+   "topic": "lengths",
+   "context": "Talking about a daughter",
+   "sentence": "娘は 今年で 六 [年] です。",
+   "options": [
+    {
+     "text": "歳",
+     "meaning": {
+      "en": "歳 = years old",
+      "ms": "歳 = tahun (umur)"
+     },
+     "why": {
+      "en": "歳 fits the time, the distance or the age.",
+      "ms": "歳 sesuai dengan masa, jarak atau umur."
+     }
+    },
+    {
+     "text": "回",
+     "meaning": {
+      "en": "回 = times",
+      "ms": "回 = kali"
+     },
+     "why": {
+      "en": "回 has a different meaning here.",
+      "ms": "回 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "番",
+     "meaning": {
+      "en": "番 = number (in order)",
+      "ms": "番 = nombor"
+     },
+     "why": {
+      "en": "番 has a different meaning here.",
+      "ms": "番 maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "娘は 今年で 六 歳 です。",
+   "rule": {
+    "en": "かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties.",
+    "ms": "かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an."
+   }
+  },
+  {
+   "id": "ja-amounts-43",
+   "type": "fix",
+   "band": 3,
+   "topic": "lengths",
+   "context": "Telling a visitor about a hotel",
+   "sentence": "ホテルは 駅から 二キロ [長い] です。",
+   "options": [
+    {
+     "text": "ぐらい",
+     "meaning": {
+      "en": "ぐらい = about",
+      "ms": "ぐらい = lebih kurang"
+     },
+     "why": {
+      "en": "ぐらい fits the time, the distance or the age.",
+      "ms": "ぐらい sesuai dengan masa, jarak atau umur."
+     }
+    },
+    {
+     "text": "遠い",
+     "meaning": {
+      "en": "遠い = far",
+      "ms": "遠い = jauh"
+     },
+     "why": {
+      "en": "This form is wrong.",
+      "ms": "Bentuk ini salah."
+     }
+    },
+    {
+     "text": "高い",
+     "meaning": {
+      "en": "高い = high; expensive",
+      "ms": "高い = tinggi; mahal"
+     },
+     "why": {
+      "en": "高い has a different meaning here.",
+      "ms": "高い maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "ホテルは 駅から 二キロ ぐらい です。",
+   "rule": {
+    "en": "かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties.",
+    "ms": "かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an."
+   }
+  },
+  {
+   "id": "ja-amounts-44",
+   "type": "build",
+   "band": 3,
+   "topic": "lengths",
+   "context": "Talking about a delay",
+   "target": "道が 込んで いて、 二時間も かかりました。",
+   "distractors": [
+    "取りました。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties.",
+    "ms": "かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an."
+   }
+  },
+  {
+   "id": "ja-amounts-45",
+   "type": "build",
+   "band": 4,
+   "topic": "lengths",
+   "context": "Planning a visit",
+   "target": "工場は 空港から車で 三十分ほどの 所に あります。",
+   "distractors": [
+    "三十時ほどの"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties.",
+    "ms": "かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an."
+   }
+  },
+  {
+   "id": "ja-amounts-46",
+   "type": "choose",
+   "band": 4,
+   "topic": "lengths",
+   "context": "A letter about a contract",
+   "prompt": "契約の更新は、二年___行われます。",
+   "options": [
+    {
+     "text": "ごとに",
+     "meaning": {
+      "en": "ごとに = every (two years)",
+      "ms": "ごとに = setiap (dua tahun)"
+     },
+     "why": {
+      "en": "ごとに fits the time, the distance or the age.",
+      "ms": "ごとに sesuai dengan masa, jarak atau umur."
+     }
+    },
+    {
+     "text": "以来",
+     "meaning": {
+      "en": "以来 = ever since",
+      "ms": "以来 = sejak"
+     },
+     "why": {
+      "en": "以来 has a different meaning here.",
+      "ms": "以来 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "ほどの",
+     "meaning": {
+      "en": "ほどの = about (before a noun)",
+      "ms": "ほどの = lebih kurang (sebelum kata nama)"
+     },
+     "why": {
+      "en": "ほどの has a different meaning here.",
+      "ms": "ほどの maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かかる = take (time, money). どのくらい = how long, how far. 一日おきに = every other day. Age: 〜歳, and 二十代 = in one's twenties.",
+    "ms": "かかる = mengambil (masa, wang). どのくらい = berapa lama, berapa jauh. 一日おきに = selang sehari. Umur: 〜歳, dan 二十代 = umur 20-an."
+   }
+  },
+  {
+   "id": "ja-amounts-47",
+   "type": "choose",
+   "band": 4,
+   "topic": "many",
+   "context": "A notice about a survey",
+   "prompt": "回答者の___は、現在の価格を妥当だと答えた。",
+   "options": [
+    {
+     "text": "大半",
+     "meaning": {
+      "en": "大半 = the greater part, most",
+      "ms": "大半 = sebahagian besar"
+     },
+     "why": {
+      "en": "大半 fits the amount in the sentence.",
+      "ms": "大半 sesuai dengan jumlah dalam ayat."
+     }
+    },
+    {
+     "text": "全部の",
+     "meaning": {
+      "en": "全部の = all",
+      "ms": "全部の = semua"
+     },
+     "why": {
+      "en": "This form is wrong.",
+      "ms": "Bentuk ini salah."
+     }
+    },
+    {
+     "text": "二番目",
+     "meaning": {
+      "en": "二番目 = the second",
+      "ms": "二番目 = yang kedua"
+     },
+     "why": {
+      "en": "二番目 has a different meaning here.",
+      "ms": "二番目 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "多くの, たくさんの go before a noun. 多い can't: 多くの人, not 多い人. ほとんどの = most. 一部の = some. それぞれ = each. 両方 = both.",
+    "ms": "多くの, たくさんの datang sebelum kata nama. 多い tidak boleh: 多くの人, bukan 多い人. ほとんどの = kebanyakan. 一部の = sebahagian. それぞれ = setiap. 両方 = kedua-dua."
+   }
+  }
+ ]
+}

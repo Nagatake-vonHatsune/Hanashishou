@@ -1,0 +1,1947 @@
+{
+ "id": "ja-word-building",
+ "kind": "grammar",
+ "icon": "🧱",
+ "order": 17,
+ "group": "trouble",
+ "title": {
+  "en": "Building words: 〜者, 〜さ, 不〜, 〜的",
+  "ja": "言葉を作る：〜者・〜さ・不〜・〜的",
+  "ja_en": "Building words",
+  "ms": "Membina perkataan: 〜者, 〜さ, 不〜, 〜的"
+ },
+ "summary": {
+  "en": "運転手, 高さ, 不便, 安全性, 読みやすい, 食べ始める. One small part tells you who, how much, not, or how easy, as pe-, ke-an and tidak do in Malay.",
+  "ja": "運転手・高さ・不便・安全性・読みやすい・食べ始める。小さい部分で「だれ・どのくらい・〜ない・しやすさ」が分かります。マレー語の pe-, ke-an, tidak と同じ働きです。",
+  "ja_en": "Small parts show who, how much, not, how easy, like Malay pe-, ke-an, tidak.",
+  "ms": "運転手, 高さ, 不便, 安全性, 読みやすい, 食べ始める. Satu bahagian kecil menunjukkan siapa, berapa, bukan, atau semudah mana, seperti pe-, ke-an dan tidak."
+ },
+ "topics": {
+  "people": {
+   "en": "People: 〜者, 〜員, 〜手, 〜家",
+   "ja": "人：〜者・〜員・〜手・〜家",
+   "ja_en": "People",
+   "ms": "Orang: 〜者, 〜員, 〜手, 〜家"
+  },
+  "nouns": {
+   "en": "Nouns: 〜さ, 〜み, 〜性, 〜化",
+   "ja": "名詞：〜さ・〜み・〜性・〜化",
+   "ja_en": "Nouns",
+   "ms": "Kata nama: 〜さ, 〜み, 〜性, 〜化"
+  },
+  "not": {
+   "en": "Not: 不, 無, 非, 未",
+   "ja": "「〜ない」：不・無・非・未",
+   "ja_en": "Not",
+   "ms": "Bukan: 不, 無, 非, 未"
+  },
+  "verbs": {
+   "en": "Two verbs in one: 〜始める, 〜やすい",
+   "ja": "二つの動詞：〜始める・〜やすい",
+   "ja_en": "Compound verbs",
+   "ms": "Dua kata kerja: 〜始める, 〜やすい"
+  },
+  "shapes": {
+   "en": "〜的, 〜用, 〜中, 再〜, 最〜",
+   "ja": "〜的・〜用・〜中・再〜・最〜",
+   "ja_en": "teki, you, chuu, sai, sai",
+   "ms": "〜的, 〜用, 〜中, 再〜, 最〜"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-word-building-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "people",
+   "context": "Asking for help in a shop",
+   "prompt": "すみません、___さんに値段を聞きましょう。",
+   "options": [
+    {
+     "text": "店員",
+     "meaning": {
+      "en": "店員 = shop staff",
+      "ms": "店員 = pekerja kedai"
+     },
+     "why": {
+      "en": "店員 is the word for this person.",
+      "ms": "店員 ialah perkataan bagi orang ini."
+     }
+    },
+    {
+     "text": "店手",
+     "meaning": {
+      "en": "店手 = a word nobody uses",
+      "ms": "店手 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "お店",
+     "meaning": {
+      "en": "お店 = a shop",
+      "ms": "お店 = kedai"
+     },
+     "why": {
+      "en": "お店 is a place, not a person.",
+      "ms": "お店 ialah tempat, bukan orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop.",
+    "ms": "〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai."
+   }
+  },
+  {
+   "id": "ja-word-building-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "people",
+   "context": "Talking about a bus",
+   "prompt": "このバスの___さんはとても親切です。",
+   "options": [
+    {
+     "text": "運転手",
+     "meaning": {
+      "en": "運転手 = a driver",
+      "ms": "運転手 = pemandu"
+     },
+     "why": {
+      "en": "運転手 is the word for this person.",
+      "ms": "運転手 ialah perkataan bagi orang ini."
+     }
+    },
+    {
+     "text": "運転家",
+     "meaning": {
+      "en": "運転家 = a word nobody uses",
+      "ms": "運転家 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "運転",
+     "meaning": {
+      "en": "運転 = driving",
+      "ms": "運転 = pemanduan"
+     },
+     "why": {
+      "en": "運転 is a real word, but it means something else.",
+      "ms": "運転 memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop.",
+    "ms": "〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai."
+   }
+  },
+  {
+   "id": "ja-word-building-03",
+   "type": "choose",
+   "band": 3,
+   "topic": "people",
+   "context": "Counting people at an event",
+   "prompt": "今日の___は五十人でした。",
+   "options": [
+    {
+     "text": "参加者",
+     "meaning": {
+      "en": "参加者 = a participant",
+      "ms": "参加者 = peserta"
+     },
+     "why": {
+      "en": "参加者 is the word for this person.",
+      "ms": "参加者 ialah perkataan bagi orang ini."
+     }
+    },
+    {
+     "text": "参加手",
+     "meaning": {
+      "en": "参加手 = a word nobody uses",
+      "ms": "参加手 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "参加費",
+     "meaning": {
+      "en": "参加費 = an entry fee",
+      "ms": "参加費 = yuran penyertaan"
+     },
+     "why": {
+      "en": "参加費 is a real word, but it means something else.",
+      "ms": "参加費 memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop.",
+    "ms": "〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai."
+   }
+  },
+  {
+   "id": "ja-word-building-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "people",
+   "context": "Talking about a painting",
+   "prompt": "この絵は、ペナン出身の___がかきました。",
+   "options": [
+    {
+     "text": "画家",
+     "meaning": {
+      "en": "画家 = a painter",
+      "ms": "画家 = pelukis"
+     },
+     "why": {
+      "en": "画家 is the word for this person.",
+      "ms": "画家 ialah perkataan bagi orang ini."
+     }
+    },
+    {
+     "text": "画員",
+     "meaning": {
+      "en": "画員 = a word nobody uses today",
+      "ms": "画員 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "絵画",
+     "meaning": {
+      "en": "絵画 = a painting",
+      "ms": "絵画 = lukisan"
+     },
+     "why": {
+      "en": "絵画 is a real word, but it means something else.",
+      "ms": "絵画 memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop.",
+    "ms": "〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai."
+   }
+  },
+  {
+   "id": "ja-word-building-05",
+   "type": "choose",
+   "band": 4,
+   "topic": "people",
+   "context": "A business article",
+   "prompt": "中小企業の___を対象に、調査が行われた。",
+   "options": [
+    {
+     "text": "経営者",
+     "meaning": {
+      "en": "経営者 = a business owner or manager",
+      "ms": "経営者 = pengurus atau pemilik perniagaan"
+     },
+     "why": {
+      "en": "経営者 is the word for this person.",
+      "ms": "経営者 ialah perkataan bagi orang ini."
+     }
+    },
+    {
+     "text": "経営手",
+     "meaning": {
+      "en": "経営手 = a word nobody uses",
+      "ms": "経営手 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "経営学",
+     "meaning": {
+      "en": "経営学 = business studies",
+      "ms": "経営学 = pengajian perniagaan"
+     },
+     "why": {
+      "en": "経営学 is a real word, but it means something else.",
+      "ms": "経営学 memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop.",
+    "ms": "〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai."
+   }
+  },
+  {
+   "id": "ja-word-building-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "people",
+   "context": "Talking about a famous singer",
+   "sentence": "彼女は 日本で 有名な [歌者] です。",
+   "options": [
+    {
+     "text": "歌手",
+     "meaning": {
+      "en": "歌手 = a singer",
+      "ms": "歌手 = penyanyi"
+     },
+     "why": {
+      "en": "歌手 is the word for this person.",
+      "ms": "歌手 ialah perkataan bagi orang ini."
+     }
+    },
+    {
+     "text": "歌員",
+     "meaning": {
+      "en": "歌員 = a word nobody uses",
+      "ms": "歌員 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "歌屋",
+     "meaning": {
+      "en": "歌屋 = a word nobody uses here",
+      "ms": "歌屋 = perkataan yang tidak digunakan di sini"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "corrected": "彼女は 日本で 有名な 歌手 です。",
+   "rule": {
+    "en": "〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop.",
+    "ms": "〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai."
+   }
+  },
+  {
+   "id": "ja-word-building-07",
+   "type": "fix",
+   "band": 4,
+   "topic": "people",
+   "context": "A notice about a lecture",
+   "sentence": "本日の 講演は、 環境問題の [専門員家] が 担当します。",
+   "options": [
+    {
+     "text": "専門家",
+     "meaning": {
+      "en": "専門家 = an expert",
+      "ms": "専門家 = pakar"
+     },
+     "why": {
+      "en": "専門家 is the word for this person.",
+      "ms": "専門家 ialah perkataan bagi orang ini."
+     }
+    },
+    {
+     "text": "専門店",
+     "meaning": {
+      "en": "専門店 = a specialist shop",
+      "ms": "専門店 = kedai khusus"
+     },
+     "why": {
+      "en": "専門店 is a real word, but it means something else.",
+      "ms": "専門店 memang perkataan, tetapi maknanya lain."
+     }
+    },
+    {
+     "text": "専門手",
+     "meaning": {
+      "en": "専門手 = a word nobody uses",
+      "ms": "専門手 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "corrected": "本日の 講演は、 環境問題の 専門家 が 担当します。",
+   "rule": {
+    "en": "〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop.",
+    "ms": "〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai."
+   }
+  },
+  {
+   "id": "ja-word-building-08",
+   "type": "build",
+   "band": 3,
+   "topic": "people",
+   "context": "Talking about a company",
+   "target": "新しく 入った 社員が来週から 働き始めます。",
+   "distractors": [
+    "会社手が来週から"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop.",
+    "ms": "〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai."
+   }
+  },
+  {
+   "id": "ja-word-building-09",
+   "type": "build",
+   "band": 4,
+   "topic": "people",
+   "context": "A news report",
+   "target": "科学者たちは 新しい薬の 研究を 続けて いる。",
+   "distractors": [
+    "科学手たちは"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "〜員 = member of staff (店員). 〜手 = by hand or voice (運転手, 歌手). 〜者 = a person who does it (参加者). 〜家 = by art or profession (画家, 作家). 〜屋 = a shop.",
+    "ms": "〜員 = kakitangan (店員). 〜手 = dengan tangan atau suara (運転手, 歌手). 〜者 = orang yang melakukannya (参加者). 〜家 = seni atau profesion (画家, 作家). 〜屋 = kedai."
+   }
+  },
+  {
+   "id": "ja-word-building-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "nouns",
+   "context": "Asking about a mountain",
+   "prompt": "あの山の___はどのくらいですか。",
+   "options": [
+    {
+     "text": "高さ",
+     "meaning": {
+      "en": "高さ = height",
+      "ms": "高さ = ketinggian"
+     },
+     "why": {
+      "en": "高さ is the noun that fits here.",
+      "ms": "高さ ialah kata nama yang sesuai di sini."
+     }
+    },
+    {
+     "text": "高い",
+     "meaning": {
+      "en": "高い = high",
+      "ms": "高い = tinggi"
+     },
+     "why": {
+      "en": "高い is an adjective. A noun is needed here.",
+      "ms": "高い ialah kata adjektif. Kata nama diperlukan di sini."
+     }
+    },
+    {
+     "text": "高み",
+     "meaning": {
+      "en": "高み = a high place, a height to aim for",
+      "ms": "高み = tempat tinggi, puncak yang dituju"
+     },
+     "why": {
+      "en": "高み is a real word, but it means something else.",
+      "ms": "高み memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "nouns",
+   "context": "Taking medicine",
+   "prompt": "この薬を飲めば、___がなくなりますよ。",
+   "options": [
+    {
+     "text": "痛み",
+     "meaning": {
+      "en": "痛み = pain",
+      "ms": "痛み = kesakitan"
+     },
+     "why": {
+      "en": "痛み is the noun that fits here.",
+      "ms": "痛み ialah kata nama yang sesuai di sini."
+     }
+    },
+    {
+     "text": "痛い",
+     "meaning": {
+      "en": "痛い = painful",
+      "ms": "痛い = sakit"
+     },
+     "why": {
+      "en": "痛い is an adjective. A noun is needed here.",
+      "ms": "痛い ialah kata adjektif. Kata nama diperlukan di sini."
+     }
+    },
+    {
+     "text": "痛化",
+     "meaning": {
+      "en": "痛化 = a word nobody uses",
+      "ms": "痛化 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "nouns",
+   "context": "Talking about living near a station",
+   "prompt": "一度住むと、駅の近くの___が分かります。",
+   "options": [
+    {
+     "text": "便利さ",
+     "meaning": {
+      "en": "便利さ = convenience",
+      "ms": "便利さ = kemudahan"
+     },
+     "why": {
+      "en": "便利さ is the noun that fits here.",
+      "ms": "便利さ ialah kata nama yang sesuai di sini."
+     }
+    },
+    {
+     "text": "便利な",
+     "meaning": {
+      "en": "便利な = convenient",
+      "ms": "便利な = mudah digunakan"
+     },
+     "why": {
+      "en": "便利な is an adjective. A noun is needed here.",
+      "ms": "便利な ialah kata adjektif. Kata nama diperlukan di sini."
+     }
+    },
+    {
+     "text": "便利み",
+     "meaning": {
+      "en": "便利み = a word nobody uses",
+      "ms": "便利み = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-13",
+   "type": "choose",
+   "band": 4,
+   "topic": "nouns",
+   "context": "A report on a new product",
+   "prompt": "発売前に、製品の___を確認する必要がある。",
+   "options": [
+    {
+     "text": "安全性",
+     "meaning": {
+      "en": "安全性 = safety, as a quality",
+      "ms": "安全性 = tahap keselamatan"
+     },
+     "why": {
+      "en": "安全性 is the noun that fits here.",
+      "ms": "安全性 ialah kata nama yang sesuai di sini."
+     }
+    },
+    {
+     "text": "安全な",
+     "meaning": {
+      "en": "安全な = safe",
+      "ms": "安全な = selamat"
+     },
+     "why": {
+      "en": "安全な is an adjective. A noun is needed here.",
+      "ms": "安全な ialah kata adjektif. Kata nama diperlukan di sini."
+     }
+    },
+    {
+     "text": "安全だ",
+     "meaning": {
+      "en": "安全だ = is safe",
+      "ms": "安全だ = selamat"
+     },
+     "why": {
+      "en": "安全だ is an adjective. A noun is needed here.",
+      "ms": "安全だ ialah kata adjektif. Kata nama diperlukan di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-14",
+   "type": "choose",
+   "band": 4,
+   "topic": "nouns",
+   "context": "A plan for a factory",
+   "prompt": "作業の___により、人手不足を補う。",
+   "options": [
+    {
+     "text": "自動化",
+     "meaning": {
+      "en": "自動化 = automation",
+      "ms": "自動化 = automasi"
+     },
+     "why": {
+      "en": "自動化 is the noun that fits here.",
+      "ms": "自動化 ialah kata nama yang sesuai di sini."
+     }
+    },
+    {
+     "text": "自動的な",
+     "meaning": {
+      "en": "自動的な = automatic",
+      "ms": "自動的な = automatik"
+     },
+     "why": {
+      "en": "自動的な is an adjective. A noun is needed here.",
+      "ms": "自動的な ialah kata adjektif. Kata nama diperlukan di sini."
+     }
+    },
+    {
+     "text": "自動車",
+     "meaning": {
+      "en": "自動車 = a car",
+      "ms": "自動車 = kereta"
+     },
+     "why": {
+      "en": "自動車 is a real word, but it means something else.",
+      "ms": "自動車 memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-15",
+   "type": "fix",
+   "band": 2,
+   "topic": "nouns",
+   "context": "Talking about a box",
+   "sentence": "この 箱の [重い] を 量って ください。",
+   "options": [
+    {
+     "text": "重さ",
+     "meaning": {
+      "en": "重さ = weight",
+      "ms": "重さ = berat (kata nama)"
+     },
+     "why": {
+      "en": "重さ is the noun that fits here.",
+      "ms": "重さ ialah kata nama yang sesuai di sini."
+     }
+    },
+    {
+     "text": "重たい",
+     "meaning": {
+      "en": "重たい = heavy",
+      "ms": "重たい = berat (kata adjektif)"
+     },
+     "why": {
+      "en": "重たい is an adjective. A noun is needed here.",
+      "ms": "重たい ialah kata adjektif. Kata nama diperlukan di sini."
+     }
+    },
+    {
+     "text": "重化",
+     "meaning": {
+      "en": "重化 = a word nobody uses here",
+      "ms": "重化 = perkataan yang tidak digunakan di sini"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "corrected": "この 箱の 重さ を 量って ください。",
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-16",
+   "type": "fix",
+   "band": 3,
+   "topic": "nouns",
+   "context": "Talking about a holiday",
+   "sentence": "来月の 旅行が 今から [楽しい] です。 まだ 先ですが。",
+   "options": [
+    {
+     "text": "楽しみ",
+     "meaning": {
+      "en": "楽しみ = something to look forward to",
+      "ms": "楽しみ = sesuatu yang dinantikan"
+     },
+     "why": {
+      "en": "楽しみ is the noun that fits here.",
+      "ms": "楽しみ ialah kata nama yang sesuai di sini."
+     }
+    },
+    {
+     "text": "楽しさ",
+     "meaning": {
+      "en": "楽しさ = how enjoyable it is",
+      "ms": "楽しさ = keseronokan"
+     },
+     "why": {
+      "en": "楽しさ is a real word, but it means something else.",
+      "ms": "楽しさ memang perkataan, tetapi maknanya lain."
+     }
+    },
+    {
+     "text": "楽しく",
+     "meaning": {
+      "en": "楽しく = happily, before a verb",
+      "ms": "楽しく = dengan seronok, sebelum kata kerja"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "corrected": "来月の 旅行が 今から 楽しみ です。 まだ 先ですが。",
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-17",
+   "type": "build",
+   "band": 3,
+   "topic": "nouns",
+   "context": "Praising a colleague",
+   "target": "みんなが 彼女の 優しさに 助けられて います。",
+   "distractors": [
+    "優しいに"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-18",
+   "type": "build",
+   "band": 4,
+   "topic": "nouns",
+   "context": "A report on an industry",
+   "target": "少子化の 影響で学校の 数が 減って いる。",
+   "distractors": [
+    "少子性の"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-19",
+   "type": "choose",
+   "band": 2,
+   "topic": "not",
+   "context": "A flat far from the station",
+   "prompt": "駅から遠くて、ちょっと___です。",
+   "options": [
+    {
+     "text": "不便",
+     "meaning": {
+      "en": "不便 = inconvenient",
+      "ms": "不便 = menyusahkan"
+     },
+     "why": {
+      "en": "不便 has the right kind of \"not\".",
+      "ms": "不便 mempunyai jenis \"bukan\" yang betul."
+     }
+    },
+    {
+     "text": "無便",
+     "meaning": {
+      "en": "無便 = a word nobody uses",
+      "ms": "無便 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "便利",
+     "meaning": {
+      "en": "便利 = convenient",
+      "ms": "便利 = mudah"
+     },
+     "why": {
+      "en": "便利 says the opposite.",
+      "ms": "便利 bermaksud sebaliknya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い).",
+    "ms": "不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い)."
+   }
+  },
+  {
+   "id": "ja-word-building-20",
+   "type": "choose",
+   "band": 2,
+   "topic": "not",
+   "context": "A free class",
+   "prompt": "この教室は___ですから、お金は要りません。",
+   "options": [
+    {
+     "text": "無料",
+     "meaning": {
+      "en": "無料 = free of charge",
+      "ms": "無料 = percuma"
+     },
+     "why": {
+      "en": "無料 has the right kind of \"not\".",
+      "ms": "無料 mempunyai jenis \"bukan\" yang betul."
+     }
+    },
+    {
+     "text": "不料",
+     "meaning": {
+      "en": "不料 = a word nobody uses",
+      "ms": "不料 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "有料",
+     "meaning": {
+      "en": "有料 = with a charge",
+      "ms": "有料 = berbayar"
+     },
+     "why": {
+      "en": "有料 says the opposite.",
+      "ms": "有料 bermaksud sebaliknya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い).",
+    "ms": "不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い)."
+   }
+  },
+  {
+   "id": "ja-word-building-21",
+   "type": "choose",
+   "band": 3,
+   "topic": "not",
+   "context": "The date isn't fixed yet",
+   "prompt": "次の会議の日にちは、まだ___です。",
+   "options": [
+    {
+     "text": "未定",
+     "meaning": {
+      "en": "未定 = not decided yet",
+      "ms": "未定 = belum ditetapkan"
+     },
+     "why": {
+      "en": "未定 has the right kind of \"not\".",
+      "ms": "未定 mempunyai jenis \"bukan\" yang betul."
+     }
+    },
+    {
+     "text": "無定",
+     "meaning": {
+      "en": "無定 = a word nobody uses here",
+      "ms": "無定 = perkataan yang tidak digunakan di sini"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "予定",
+     "meaning": {
+      "en": "予定 = a plan",
+      "ms": "予定 = rancangan"
+     },
+     "why": {
+      "en": "予定 is a real word, but it means something else.",
+      "ms": "予定 memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い).",
+    "ms": "不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い)."
+   }
+  },
+  {
+   "id": "ja-word-building-22",
+   "type": "choose",
+   "band": 4,
+   "topic": "not",
+   "context": "A meeting closed to the public",
+   "prompt": "役員会の議事録は___ですので、お見せできません。",
+   "options": [
+    {
+     "text": "非公開",
+     "meaning": {
+      "en": "非公開 = not open to the public",
+      "ms": "非公開 = tidak dibuka kepada umum"
+     },
+     "why": {
+      "en": "非公開 has the right kind of \"not\".",
+      "ms": "非公開 mempunyai jenis \"bukan\" yang betul."
+     }
+    },
+    {
+     "text": "不公開",
+     "meaning": {
+      "en": "不公開 = a word nobody uses",
+      "ms": "不公開 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "公開",
+     "meaning": {
+      "en": "公開 = open to the public",
+      "ms": "公開 = terbuka kepada umum"
+     },
+     "why": {
+      "en": "公開 says the opposite.",
+      "ms": "公開 bermaksud sebaliknya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い).",
+    "ms": "不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い)."
+   }
+  },
+  {
+   "id": "ja-word-building-23",
+   "type": "fix",
+   "band": 2,
+   "topic": "not",
+   "context": "Before an exam",
+   "sentence": "明日の 試験が とても [無安] です。",
+   "options": [
+    {
+     "text": "不安",
+     "meaning": {
+      "en": "不安 = anxious",
+      "ms": "不安 = bimbang"
+     },
+     "why": {
+      "en": "不安 has the right kind of \"not\".",
+      "ms": "不安 mempunyai jenis \"bukan\" yang betul."
+     }
+    },
+    {
+     "text": "安心",
+     "meaning": {
+      "en": "安心 = relieved, at ease",
+      "ms": "安心 = lega"
+     },
+     "why": {
+      "en": "安心 says the opposite.",
+      "ms": "安心 bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "非安",
+     "meaning": {
+      "en": "非安 = a word nobody uses",
+      "ms": "非安 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "corrected": "明日の 試験が とても 不安 です。",
+   "rule": {
+    "en": "不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い).",
+    "ms": "不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い)."
+   }
+  },
+  {
+   "id": "ja-word-building-24",
+   "type": "fix",
+   "band": 3,
+   "topic": "not",
+   "context": "Signs in a building",
+   "sentence": "火事の ときは、 [不常口] から 外へ 出て ください。",
+   "options": [
+    {
+     "text": "非常口",
+     "meaning": {
+      "en": "非常口 = an emergency exit",
+      "ms": "非常口 = pintu kecemasan"
+     },
+     "why": {
+      "en": "非常口 has the right kind of \"not\".",
+      "ms": "非常口 mempunyai jenis \"bukan\" yang betul."
+     }
+    },
+    {
+     "text": "入り口",
+     "meaning": {
+      "en": "入り口 = an entrance",
+      "ms": "入り口 = pintu masuk"
+     },
+     "why": {
+      "en": "入り口 is a real word, but it means something else.",
+      "ms": "入り口 memang perkataan, tetapi maknanya lain."
+     }
+    },
+    {
+     "text": "無常口",
+     "meaning": {
+      "en": "無常口 = a word nobody uses",
+      "ms": "無常口 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "corrected": "火事の ときは、 非常口 から 外へ 出て ください。",
+   "rule": {
+    "en": "不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い).",
+    "ms": "不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い)."
+   }
+  },
+  {
+   "id": "ja-word-building-25",
+   "type": "fix",
+   "band": 4,
+   "topic": "not",
+   "context": "A letter about an unpaid bill",
+   "sentence": "先月分の 料金が [無払い] と なって おります。",
+   "options": [
+    {
+     "text": "未払い",
+     "meaning": {
+      "en": "未払い = not yet paid",
+      "ms": "未払い = belum dibayar"
+     },
+     "why": {
+      "en": "未払い has the right kind of \"not\".",
+      "ms": "未払い mempunyai jenis \"bukan\" yang betul."
+     }
+    },
+    {
+     "text": "前払い",
+     "meaning": {
+      "en": "前払い = paid in advance",
+      "ms": "前払い = bayaran pendahuluan"
+     },
+     "why": {
+      "en": "前払い says the opposite.",
+      "ms": "前払い bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "不払う",
+     "meaning": {
+      "en": "不払う = a wrong form",
+      "ms": "不払う = bentuk salah"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "corrected": "先月分の 料金が 未払い と なって おります。",
+   "rule": {
+    "en": "不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い).",
+    "ms": "不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い)."
+   }
+  },
+  {
+   "id": "ja-word-building-26",
+   "type": "build",
+   "band": 2,
+   "topic": "not",
+   "context": "Talking about a plan",
+   "target": "一日で全部 見るのは 無理だと 思います。",
+   "distractors": [
+    "不理だと"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "不 = not (不便, 不安). 無 = without (無料, 無理). 非 = not a, outside of (非常口, 非公開). 未 = not yet (未定, 未払い).",
+    "ms": "不 = tidak (不便, 不安). 無 = tanpa (無料, 無理). 非 = bukan (非常口, 非公開). 未 = belum (未定, 未払い)."
+   }
+  },
+  {
+   "id": "ja-word-building-27",
+   "type": "choose",
+   "band": 2,
+   "topic": "verbs",
+   "context": "Praising a teacher's notes",
+   "prompt": "先生の字は大きくて、___です。",
+   "options": [
+    {
+     "text": "読みやすい",
+     "meaning": {
+      "en": "読みやすい = easy to read",
+      "ms": "読みやすい = mudah dibaca"
+     },
+     "why": {
+      "en": "読みやすい joins the two parts in the right form.",
+      "ms": "読みやすい menyambung dua bahagian dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "読むやすい",
+     "meaning": {
+      "en": "読むやすい = a wrong form",
+      "ms": "読むやすい = bentuk salah"
+     },
+     "why": {
+      "en": "Use the ます stem before this part: 読み, 食べ.",
+      "ms": "Guna kata dasar ます sebelum bahagian ini: 読み, 食べ."
+     }
+    },
+    {
+     "text": "読みにくい",
+     "meaning": {
+      "en": "読みにくい = hard to read",
+      "ms": "読みにくい = sukar dibaca"
+     },
+     "why": {
+      "en": "読みにくい says the opposite.",
+      "ms": "読みにくい bermaksud sebaliknya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  },
+  {
+   "id": "ja-word-building-28",
+   "type": "choose",
+   "band": 2,
+   "topic": "verbs",
+   "context": "Looking out of the window",
+   "prompt": "あ、雨が___よ。急ぎましょう。",
+   "options": [
+    {
+     "text": "降り始めました",
+     "meaning": {
+      "en": "降り始めました = started to rain",
+      "ms": "降り始めました = mula hujan"
+     },
+     "why": {
+      "en": "降り始めました joins the two parts in the right form.",
+      "ms": "降り始めました menyambung dua bahagian dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "降る始めました",
+     "meaning": {
+      "en": "降る始めました = a wrong form",
+      "ms": "降る始めました = bentuk salah"
+     },
+     "why": {
+      "en": "Use the ます stem before this part: 読み, 食べ.",
+      "ms": "Guna kata dasar ます sebelum bahagian ini: 読み, 食べ."
+     }
+    },
+    {
+     "text": "降り終わりました",
+     "meaning": {
+      "en": "降り終わりました = finished raining",
+      "ms": "降り終わりました = habis hujan"
+     },
+     "why": {
+      "en": "降り終わりました says the opposite.",
+      "ms": "降り終わりました bermaksud sebaliknya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  },
+  {
+   "id": "ja-word-building-29",
+   "type": "choose",
+   "band": 3,
+   "topic": "verbs",
+   "context": "A mistake in a letter",
+   "prompt": "日付が間違っているので、この手紙を___ください。",
+   "options": [
+    {
+     "text": "書き直して",
+     "meaning": {
+      "en": "書き直して = writing again",
+      "ms": "書き直して = menulis semula"
+     },
+     "why": {
+      "en": "書き直して joins the two parts in the right form.",
+      "ms": "書き直して menyambung dua bahagian dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "書いて直して",
+     "meaning": {
+      "en": "書いて直して = a wrong form",
+      "ms": "書いて直して = bentuk salah"
+     },
+     "why": {
+      "en": "Use the ます stem before this part: 読み, 食べ.",
+      "ms": "Guna kata dasar ます sebelum bahagian ini: 読み, 食べ."
+     }
+    },
+    {
+     "text": "書き終わって",
+     "meaning": {
+      "en": "書き終わって = finishing writing",
+      "ms": "書き終わって = habis menulis"
+     },
+     "why": {
+      "en": "書き終わって is a real word, but it means something else.",
+      "ms": "書き終わって memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  },
+  {
+   "id": "ja-word-building-30",
+   "type": "choose",
+   "band": 3,
+   "topic": "verbs",
+   "context": "Two teams with different ideas",
+   "prompt": "意見が違うときは、よく___ましょう。",
+   "options": [
+    {
+     "text": "話し合い",
+     "meaning": {
+      "en": "話し合い = talk with each other",
+      "ms": "話し合い = berbincang"
+     },
+     "why": {
+      "en": "話し合い joins the two parts in the right form.",
+      "ms": "話し合い menyambung dua bahagian dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "話して合い",
+     "meaning": {
+      "en": "話して合い = a wrong form",
+      "ms": "話して合い = bentuk salah"
+     },
+     "why": {
+      "en": "Use the ます stem before this part: 読み, 食べ.",
+      "ms": "Guna kata dasar ます sebelum bahagian ini: 読み, 食べ."
+     }
+    },
+    {
+     "text": "話しすぎ",
+     "meaning": {
+      "en": "話しすぎ = talk too much",
+      "ms": "話しすぎ = bercakap terlalu banyak"
+     },
+     "why": {
+      "en": "話しすぎ is a real word, but it means something else.",
+      "ms": "話しすぎ memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  },
+  {
+   "id": "ja-word-building-31",
+   "type": "choose",
+   "band": 4,
+   "topic": "verbs",
+   "context": "A review of an old machine",
+   "prompt": "この機械は、三十年前から今も___いる。",
+   "options": [
+    {
+     "text": "使い続けられて",
+     "meaning": {
+      "en": "使い続けられて = still being used",
+      "ms": "使い続けられて = terus digunakan"
+     },
+     "why": {
+      "en": "使い続けられて joins the two parts in the right form.",
+      "ms": "使い続けられて menyambung dua bahagian dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "使って続けられて",
+     "meaning": {
+      "en": "使って続けられて = a wrong form",
+      "ms": "使って続けられて = bentuk salah"
+     },
+     "why": {
+      "en": "Use the ます stem before this part: 読み, 食べ.",
+      "ms": "Guna kata dasar ます sebelum bahagian ini: 読み, 食べ."
+     }
+    },
+    {
+     "text": "使い始められて",
+     "meaning": {
+      "en": "使い始められて = starting to be used",
+      "ms": "使い始められて = mula digunakan"
+     },
+     "why": {
+      "en": "使い始められて is a real word, but it means something else.",
+      "ms": "使い始められて memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  },
+  {
+   "id": "ja-word-building-32",
+   "type": "fix",
+   "band": 2,
+   "topic": "verbs",
+   "context": "Talking about a hard word",
+   "sentence": "この 漢字は 複雑で、 [覚えるにくい] です。",
+   "options": [
+    {
+     "text": "覚えにくい",
+     "meaning": {
+      "en": "覚えにくい = hard to remember",
+      "ms": "覚えにくい = sukar diingat"
+     },
+     "why": {
+      "en": "覚えにくい joins the two parts in the right form.",
+      "ms": "覚えにくい menyambung dua bahagian dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "覚えやすい",
+     "meaning": {
+      "en": "覚えやすい = easy to remember",
+      "ms": "覚えやすい = mudah diingat"
+     },
+     "why": {
+      "en": "覚えやすい says the opposite.",
+      "ms": "覚えやすい bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "覚えてにくい",
+     "meaning": {
+      "en": "覚えてにくい = a wrong form",
+      "ms": "覚えてにくい = bentuk salah"
+     },
+     "why": {
+      "en": "Use the ます stem before this part: 読み, 食べ.",
+      "ms": "Guna kata dasar ます sebelum bahagian ini: 読み, 食べ."
+     }
+    }
+   ],
+   "corrected": "この 漢字は 複雑で、 覚えにくい です。",
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  },
+  {
+   "id": "ja-word-building-33",
+   "type": "fix",
+   "band": 4,
+   "topic": "verbs",
+   "context": "A rule for a report",
+   "sentence": "提出する 前に、 数字を もう一度 [見て直して] ください。",
+   "options": [
+    {
+     "text": "見直して",
+     "meaning": {
+      "en": "見直して = checking again",
+      "ms": "見直して = menyemak semula"
+     },
+     "why": {
+      "en": "見直して joins the two parts in the right form.",
+      "ms": "見直して menyambung dua bahagian dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "見慣れて",
+     "meaning": {
+      "en": "見慣れて = being used to seeing",
+      "ms": "見慣れて = sudah biasa melihat"
+     },
+     "why": {
+      "en": "見慣れて is a real word, but it means something else.",
+      "ms": "見慣れて memang perkataan, tetapi maknanya lain."
+     }
+    },
+    {
+     "text": "見る直して",
+     "meaning": {
+      "en": "見る直して = a wrong form",
+      "ms": "見る直して = bentuk salah"
+     },
+     "why": {
+      "en": "Use the ます stem before this part: 読み, 食べ.",
+      "ms": "Guna kata dasar ます sebelum bahagian ini: 読み, 食べ."
+     }
+    }
+   ],
+   "corrected": "提出する 前に、 数字を もう一度 見直して ください。",
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  },
+  {
+   "id": "ja-word-building-34",
+   "type": "build",
+   "band": 3,
+   "topic": "verbs",
+   "context": "Talking about a book",
+   "target": "借りて いた 本を やっと読み終わりました。",
+   "distractors": [
+    "やっと読んで終わりました。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  },
+  {
+   "id": "ja-word-building-35",
+   "type": "build",
+   "band": 4,
+   "topic": "verbs",
+   "context": "Advice on data",
+   "target": "個人の データは 慎重に 取り扱わなければ なりません。",
+   "distractors": [
+    "取って扱わなければ"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  },
+  {
+   "id": "ja-word-building-36",
+   "type": "choose",
+   "band": 2,
+   "topic": "shapes",
+   "context": "A colleague isn't at their desk",
+   "prompt": "田中は今、___です。三時に終わります。",
+   "options": [
+    {
+     "text": "会議中",
+     "meaning": {
+      "en": "会議中 = in a meeting",
+      "ms": "会議中 = sedang bermesyuarat"
+     },
+     "why": {
+      "en": "会議中 has the ending or beginning that fits.",
+      "ms": "会議中 mempunyai awalan atau akhiran yang sesuai."
+     }
+    },
+    {
+     "text": "会議用",
+     "meaning": {
+      "en": "会議用 = for meetings",
+      "ms": "会議用 = untuk mesyuarat"
+     },
+     "why": {
+      "en": "会議用 is a real word, but it means something else.",
+      "ms": "会議用 memang perkataan, tetapi maknanya lain."
+     }
+    },
+    {
+     "text": "会議的",
+     "meaning": {
+      "en": "会議的 = a word nobody uses",
+      "ms": "会議的 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新).",
+    "ms": "〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新)."
+   }
+  },
+  {
+   "id": "ja-word-building-37",
+   "type": "choose",
+   "band": 3,
+   "topic": "shapes",
+   "context": "Buying a chair for your son",
+   "prompt": "すみません、___のいすはありますか。",
+   "options": [
+    {
+     "text": "子ども用",
+     "meaning": {
+      "en": "子ども用 = for children's use",
+      "ms": "子ども用 = untuk kanak-kanak"
+     },
+     "why": {
+      "en": "子ども用 has the ending or beginning that fits.",
+      "ms": "子ども用 mempunyai awalan atau akhiran yang sesuai."
+     }
+    },
+    {
+     "text": "子ども中",
+     "meaning": {
+      "en": "子ども中 = a word nobody uses",
+      "ms": "子ども中 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "子ども的",
+     "meaning": {
+      "en": "子ども的 = a word nobody uses",
+      "ms": "子ども的 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新).",
+    "ms": "〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新)."
+   }
+  },
+  {
+   "id": "ja-word-building-38",
+   "type": "choose",
+   "band": 3,
+   "topic": "shapes",
+   "context": "Talking about rubbish",
+   "prompt": "この紙は___できますから、捨てないでください。",
+   "options": [
+    {
+     "text": "再利用",
+     "meaning": {
+      "en": "再利用 = reuse",
+      "ms": "再利用 = guna semula"
+     },
+     "why": {
+      "en": "再利用 has the ending or beginning that fits.",
+      "ms": "再利用 mempunyai awalan atau akhiran yang sesuai."
+     }
+    },
+    {
+     "text": "最利用",
+     "meaning": {
+      "en": "最利用 = a word nobody uses",
+      "ms": "最利用 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "利用者",
+     "meaning": {
+      "en": "利用者 = a user",
+      "ms": "利用者 = pengguna"
+     },
+     "why": {
+      "en": "利用者 is a real word, but it means something else.",
+      "ms": "利用者 memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新).",
+    "ms": "〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新)."
+   }
+  },
+  {
+   "id": "ja-word-building-39",
+   "type": "choose",
+   "band": 4,
+   "topic": "shapes",
+   "context": "A letter about a new catalogue",
+   "prompt": "___のカタログをお送りいたします。",
+   "options": [
+    {
+     "text": "最新",
+     "meaning": {
+      "en": "最新 = the newest",
+      "ms": "最新 = terkini"
+     },
+     "why": {
+      "en": "最新 has the ending or beginning that fits.",
+      "ms": "最新 mempunyai awalan atau akhiran yang sesuai."
+     }
+    },
+    {
+     "text": "再新",
+     "meaning": {
+      "en": "再新 = a word nobody uses",
+      "ms": "再新 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "新しさ",
+     "meaning": {
+      "en": "新しさ = newness",
+      "ms": "新しさ = kebaharuan"
+     },
+     "why": {
+      "en": "新しさ is a real word, but it means something else.",
+      "ms": "新しさ memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新).",
+    "ms": "〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新)."
+   }
+  },
+  {
+   "id": "ja-word-building-40",
+   "type": "fix",
+   "band": 2,
+   "topic": "shapes",
+   "context": "Talking about a printer that needs a new start",
+   "sentence": "プリンターを [最起動] して みて ください。",
+   "options": [
+    {
+     "text": "再起動",
+     "meaning": {
+      "en": "再起動 = a restart",
+      "ms": "再起動 = mula semula"
+     },
+     "why": {
+      "en": "再起動 has the ending or beginning that fits.",
+      "ms": "再起動 mempunyai awalan atau akhiran yang sesuai."
+     }
+    },
+    {
+     "text": "再利用",
+     "meaning": {
+      "en": "再利用 = reuse",
+      "ms": "再利用 = guna semula"
+     },
+     "why": {
+      "en": "再利用 is a real word, but it means something else.",
+      "ms": "再利用 memang perkataan, tetapi maknanya lain."
+     }
+    },
+    {
+     "text": "起動中",
+     "meaning": {
+      "en": "起動中 = starting up",
+      "ms": "起動中 = sedang dihidupkan"
+     },
+     "why": {
+      "en": "起動中 is a real word, but it means something else.",
+      "ms": "起動中 memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "corrected": "プリンターを 再起動 して みて ください。",
+   "rule": {
+    "en": "〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新).",
+    "ms": "〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新)."
+   }
+  },
+  {
+   "id": "ja-word-building-41",
+   "type": "fix",
+   "band": 3,
+   "topic": "shapes",
+   "context": "Talking about a small car",
+   "sentence": "小さい 車の ほうが ガソリン代が 安く、 [経済] です。",
+   "options": [
+    {
+     "text": "経済的",
+     "meaning": {
+      "en": "経済的 = economical",
+      "ms": "経済的 = jimat"
+     },
+     "why": {
+      "en": "経済的 has the ending or beginning that fits.",
+      "ms": "経済的 mempunyai awalan atau akhiran yang sesuai."
+     }
+    },
+    {
+     "text": "経済用",
+     "meaning": {
+      "en": "経済用 = a word nobody uses",
+      "ms": "経済用 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "経済中",
+     "meaning": {
+      "en": "経済中 = a word nobody uses",
+      "ms": "経済中 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "corrected": "小さい 車の ほうが ガソリン代が 安く、 経済的 です。",
+   "rule": {
+    "en": "〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新).",
+    "ms": "〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新)."
+   }
+  },
+  {
+   "id": "ja-word-building-42",
+   "type": "build",
+   "band": 2,
+   "topic": "shapes",
+   "context": "A sign on a door",
+   "target": "ただいま 工事中 ですから、 この階段は使えません。",
+   "distractors": [
+    "工事用"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新).",
+    "ms": "〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新)."
+   }
+  },
+  {
+   "id": "ja-word-building-43",
+   "type": "build",
+   "band": 4,
+   "topic": "shapes",
+   "context": "A report on a trial",
+   "target": "最終的な 判断は 来週の 会議で 行います。",
+   "distractors": [
+    "再終的な"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新).",
+    "ms": "〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新)."
+   }
+  },
+  {
+   "id": "ja-word-building-44",
+   "type": "choose",
+   "band": 4,
+   "topic": "nouns",
+   "context": "A newspaper article on society",
+   "prompt": "地方では___が進み、働き手が足りない。",
+   "options": [
+    {
+     "text": "高齢化",
+     "meaning": {
+      "en": "高齢化 = ageing (of a population)",
+      "ms": "高齢化 = penuaan penduduk"
+     },
+     "why": {
+      "en": "高齢化 is the noun that fits here.",
+      "ms": "高齢化 ialah kata nama yang sesuai di sini."
+     }
+    },
+    {
+     "text": "高齢者",
+     "meaning": {
+      "en": "高齢者 = an older person",
+      "ms": "高齢者 = warga emas"
+     },
+     "why": {
+      "en": "高齢者 is a real word, but it means something else.",
+      "ms": "高齢者 memang perkataan, tetapi maknanya lain."
+     }
+    },
+    {
+     "text": "高齢性",
+     "meaning": {
+      "en": "高齢性 = a word nobody uses",
+      "ms": "高齢性 = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い or な-adjective + さ = how much (高さ, 便利さ). 〜み = a feeling (痛み, 楽しみ). 〜性 = -ness (安全性). 〜化 = -isation (自動化).",
+    "ms": "Kata adjektif + さ = darjah (高さ, 便利さ). 〜み = perasaan (痛み, 楽しみ). 〜性 = sifat (安全性). 〜化 = proses menjadi (自動化)."
+   }
+  },
+  {
+   "id": "ja-word-building-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "shapes",
+   "context": "Praise in a report",
+   "prompt": "先方は今回の計画に対して、とても___姿勢を示している。",
+   "options": [
+    {
+     "text": "協力的な",
+     "meaning": {
+      "en": "協力的な = cooperative",
+      "ms": "協力的な = suka bekerjasama"
+     },
+     "why": {
+      "en": "協力的な has the ending or beginning that fits.",
+      "ms": "協力的な mempunyai awalan atau akhiran yang sesuai."
+     }
+    },
+    {
+     "text": "協力用な",
+     "meaning": {
+      "en": "協力用な = a word nobody uses",
+      "ms": "協力用な = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    },
+    {
+     "text": "協力さ",
+     "meaning": {
+      "en": "協力さ = a word nobody uses",
+      "ms": "協力さ = perkataan yang tidak digunakan"
+     },
+     "why": {
+      "en": "Japanese doesn't use this word. The ending or beginning is wrong.",
+      "ms": "Bahasa Jepun tidak menggunakan perkataan ini. Awalan atau akhirannya salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜的な = -al, -ic (経済的な). 〜用 = for the use of (子ども用). 〜中 = during, in the middle of (会議中). 再〜 = again (再利用). 最〜 = the most (最新).",
+    "ms": "〜的な = bersifat (経済的な). 〜用 = untuk kegunaan (子ども用). 〜中 = sedang, sepanjang (会議中). 再〜 = semula (再利用). 最〜 = paling (最新)."
+   }
+  },
+  {
+   "id": "ja-word-building-46",
+   "type": "choose",
+   "band": 3,
+   "topic": "verbs",
+   "context": "On a bad phone line",
+   "prompt": "電話の声がよく聞こえず、何度も___なければなりませんでした。",
+   "options": [
+    {
+     "text": "聞き返さ",
+     "meaning": {
+      "en": "聞き返さ = ask back; ask again",
+      "ms": "聞き返さ = bertanya semula"
+     },
+     "why": {
+      "en": "聞き返さ joins the two parts in the right form.",
+      "ms": "聞き返さ menyambung dua bahagian dengan bentuk yang betul."
+     }
+    },
+    {
+     "text": "聞いて返さ",
+     "meaning": {
+      "en": "聞いて返さ = a wrong form",
+      "ms": "聞いて返さ = bentuk salah"
+     },
+     "why": {
+      "en": "Use the ます stem before this part: 読み, 食べ.",
+      "ms": "Guna kata dasar ます sebelum bahagian ini: 読み, 食べ."
+     }
+    },
+    {
+     "text": "聞き流さ",
+     "meaning": {
+      "en": "聞き流さ = hear and ignore",
+      "ms": "聞き流さ = dengar tetapi tidak endahkan"
+     },
+     "why": {
+      "en": "聞き流さ is a real word, but it means something else.",
+      "ms": "聞き流さ memang perkataan, tetapi maknanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ます stem + 始める (start), 終わる (finish), 続ける (go on), すぎる (too much), やすい (easy to), にくい (hard to), 合う (each other), 直す (again).",
+    "ms": "Kata dasar ます + 始める (mula), 終わる (habis), 続ける (terus), すぎる (terlalu), やすい (mudah), にくい (sukar), 合う (saling), 直す (semula)."
+   }
+  }
+ ]
+}

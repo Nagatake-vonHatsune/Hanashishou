@@ -1,0 +1,2166 @@
+{
+ "id": "ja-joining",
+ "kind": "grammar",
+ "icon": "🔗",
+ "order": 9,
+ "group": "trouble",
+ "title": {
+  "en": "Joining ideas: から, のに, たら, まで",
+  "ja": "文をつなぐ：から・のに・たら・まで",
+  "ja_en": "Joining ideas: から, のに, たら, まで",
+  "ms": "Menyambung idea: から, のに, たら, まで"
+ },
+ "summary": {
+  "en": "Because, although, when, if, until. In Japanese the joining word goes at the end of the first part, not at the start as kerana, walaupun and kalau do.",
+  "ja": "理由・逆接・時・条件。日本語ではつなぐ言葉が前の文の終わりに来ます。マレー語の kerana, walaupun, kalau は始めに来ます。",
+  "ja_en": "Reason, contrast, time, condition. In Japanese the connector comes at the end of the first clause; Malay kerana, walaupun, kalau come first.",
+  "ms": "Sebab, walaupun, apabila, kalau, sehingga. Dalam bahasa Jepun kata hubung berada di hujung bahagian pertama, bukan di awal seperti kerana, walaupun dan kalau."
+ },
+ "topics": {
+  "reason": {
+   "en": "Because, so, thanks to",
+   "ja": "理由：から・ので・ために",
+   "ja_en": "Reason",
+   "ms": "Sebab: から, ので, ために"
+  },
+  "contrast": {
+   "en": "Although, but, even if",
+   "ja": "逆接：のに・けれど・ても",
+   "ja_en": "Contrast",
+   "ms": "Walaupun: のに, けれど, ても"
+  },
+  "time": {
+   "en": "When, before, while, until",
+   "ja": "時：とき・前に・ながら・まで",
+   "ja_en": "Time",
+   "ms": "Masa: とき, 前に, ながら, まで"
+  },
+  "condition": {
+   "en": "If and when: たら, ば, なら, と",
+   "ja": "条件：たら・ば・なら・と",
+   "ja_en": "Condition",
+   "ms": "Kalau: たら, ば, なら, と"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-joining-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "reason",
+   "context": "Explaining why you are late",
+   "prompt": "電車が遅れた___、遅刻しました。",
+   "options": [
+    {
+     "text": "ので",
+     "meaning": {
+      "en": "ので = because, softer",
+      "ms": "ので = kerana, lebih lembut"
+     },
+     "why": {
+      "en": "ので joins the reason to the result here.",
+      "ms": "ので menyambung sebab dengan hasilnya di sini."
+     }
+    },
+    {
+     "text": "のに",
+     "meaning": {
+      "en": "のに = although",
+      "ms": "のに = walaupun"
+     },
+     "why": {
+      "en": "のに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    },
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by, no later than",
+      "ms": "までに = selewat-lewatnya"
+     },
+     "why": {
+      "en": "までに has a different meaning here.",
+      "ms": "までに maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "reason",
+   "context": "Turning down coffee",
+   "prompt": "夜眠れなくなる___、コーヒーは飲みません。",
+   "options": [
+    {
+     "text": "から",
+     "meaning": {
+      "en": "から = because; after a verb or adjective",
+      "ms": "から = kerana; selepas kata kerja atau adjektif"
+     },
+     "why": {
+      "en": "から joins the reason to the result here.",
+      "ms": "から menyambung sebab dengan hasilnya di sini."
+     }
+    },
+    {
+     "text": "でも",
+     "meaning": {
+      "en": "でも = but, starting a new sentence; even",
+      "ms": "でも = tetapi, memulakan ayat baharu; walaupun"
+     },
+     "why": {
+      "en": "This word starts a new sentence. It can't join two parts.",
+      "ms": "Perkataan ini memulakan ayat baharu. Ia tidak boleh menyambung dua bahagian."
+     }
+    },
+    {
+     "text": "のに",
+     "meaning": {
+      "en": "のに = although",
+      "ms": "のに = walaupun"
+     },
+     "why": {
+      "en": "のに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    }
+   ],
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "reason",
+   "context": "Today is Sunday",
+   "prompt": "今日は日曜日___、銀行は休みです。",
+   "options": [
+    {
+     "text": "なので",
+     "meaning": {
+      "en": "なので = because, after a noun",
+      "ms": "なので = kerana, selepas kata nama"
+     },
+     "why": {
+      "en": "なので joins the reason to the result here.",
+      "ms": "なので menyambung sebab dengan hasilnya di sini."
+     }
+    },
+    {
+     "text": "だので",
+     "meaning": {
+      "en": "だので = a wrong form of なので",
+      "ms": "だので = bentuk salah bagi なので"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    },
+    {
+     "text": "なのに",
+     "meaning": {
+      "en": "なのに = although, after a noun",
+      "ms": "なのに = walaupun, selepas kata nama"
+     },
+     "why": {
+      "en": "なのに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "なのに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    }
+   ],
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "reason",
+   "context": "Thanking a colleague",
+   "prompt": "田中さん___、早く終わりました。ありがとうございます。",
+   "options": [
+    {
+     "text": "のおかげで",
+     "meaning": {
+      "en": "のおかげで = thanks to",
+      "ms": "のおかげで = berkat"
+     },
+     "why": {
+      "en": "のおかげで joins the reason to the result here.",
+      "ms": "のおかげで menyambung sebab dengan hasilnya di sini."
+     }
+    },
+    {
+     "text": "のせいで",
+     "meaning": {
+      "en": "のせいで = because of, for a bad result",
+      "ms": "のせいで = gara-gara, untuk hasil buruk"
+     },
+     "why": {
+      "en": "のせいで blames something for a bad result.",
+      "ms": "のせいで menyalahkan sesuatu atas hasil yang buruk."
+     }
+    },
+    {
+     "text": "のなのに",
+     "meaning": {
+      "en": "のなのに = a doubled form",
+      "ms": "のなのに = bentuk berganda"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "reason",
+   "context": "Why someone saves money",
+   "prompt": "車を買う___、毎月貯金しています。",
+   "options": [
+    {
+     "text": "ために",
+     "meaning": {
+      "en": "ために = in order to",
+      "ms": "ために = untuk, supaya"
+     },
+     "why": {
+      "en": "ために shows the aim.",
+      "ms": "ために menunjukkan tujuan."
+     }
+    },
+    {
+     "text": "けれど",
+     "meaning": {
+      "en": "けれど = but",
+      "ms": "けれど = tetapi"
+     },
+     "why": {
+      "en": "けれど says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "けれど bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    },
+    {
+     "text": "ながら",
+     "meaning": {
+      "en": "ながら = while doing, same person",
+      "ms": "ながら = sambil"
+     },
+     "why": {
+      "en": "ながら has a different meaning here.",
+      "ms": "ながら maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Verb + ために = in order to do it. Verb + ように = so that it becomes possible or happens.",
+    "ms": "Kata kerja + ために = untuk melakukannya. Kata kerja + ように = supaya menjadi boleh atau berlaku."
+   }
+  },
+  {
+   "id": "ja-joining-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "reason",
+   "context": "Writing large on a sign",
+   "prompt": "遠くからも見える___、大きく書いてください。",
+   "options": [
+    {
+     "text": "ように",
+     "meaning": {
+      "en": "ように = so that",
+      "ms": "ように = supaya"
+     },
+     "why": {
+      "en": "ように shows the aim.",
+      "ms": "ように menunjukkan tujuan."
+     }
+    },
+    {
+     "text": "けれど",
+     "meaning": {
+      "en": "けれど = but",
+      "ms": "けれど = tetapi"
+     },
+     "why": {
+      "en": "けれど says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "けれど bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    },
+    {
+     "text": "ので",
+     "meaning": {
+      "en": "ので = because, softer",
+      "ms": "ので = kerana, lebih lembut"
+     },
+     "why": {
+      "en": "ので gives a reason. Here it is the aim, so use ように.",
+      "ms": "ので memberi sebab. Di sini ia tujuan, jadi guna ように."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Verb + ために = in order to do it. Verb + ように = so that it becomes possible or happens.",
+    "ms": "Kata kerja + ために = untuk melakukannya. Kata kerja + ように = supaya menjadi boleh atau berlaku."
+   }
+  },
+  {
+   "id": "ja-joining-07",
+   "type": "choose",
+   "band": 4,
+   "topic": "reason",
+   "context": "A notice at a shop",
+   "prompt": "店内改装___、五日まで休業いたします。",
+   "options": [
+    {
+     "text": "につき",
+     "meaning": {
+      "en": "につき = on account of, on notices",
+      "ms": "につき = disebabkan, pada notis"
+     },
+     "why": {
+      "en": "につき joins the reason to the result here.",
+      "ms": "につき menyambung sebab dengan hasilnya di sini."
+     }
+    },
+    {
+     "text": "に対して",
+     "meaning": {
+      "en": "に対して = in contrast to; towards",
+      "ms": "に対して = berbanding; terhadap"
+     },
+     "why": {
+      "en": "に対して has a different meaning here.",
+      "ms": "に対して maknanya lain di sini."
+     }
+    },
+    {
+     "text": "のに",
+     "meaning": {
+      "en": "のに = although",
+      "ms": "のに = walaupun"
+     },
+     "why": {
+      "en": "のに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    }
+   ],
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "reason",
+   "context": "A letter to customers",
+   "prompt": "大雨の___、本日の配送を中止いたします。",
+   "options": [
+    {
+     "text": "ため",
+     "meaning": {
+      "en": "ため = because of, formal",
+      "ms": "ため = disebabkan, rasmi"
+     },
+     "why": {
+      "en": "ため joins the reason to the result here.",
+      "ms": "ため menyambung sebab dengan hasilnya di sini."
+     }
+    },
+    {
+     "text": "ものの",
+     "meaning": {
+      "en": "ものの = although, written style",
+      "ms": "ものの = walaupun, gaya bertulis"
+     },
+     "why": {
+      "en": "ものの says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "ものの bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    },
+    {
+     "text": "くせに",
+     "meaning": {
+      "en": "くせに = although, with blame",
+      "ms": "くせに = walaupun, dengan nada menyalahkan"
+     },
+     "why": {
+      "en": "くせに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "くせに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    }
+   ],
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-09",
+   "type": "fix",
+   "band": 2,
+   "topic": "reason",
+   "context": "Talking about a cold",
+   "sentence": "熱が ある [だから]、 今日は 休みます。",
+   "options": [
+    {
+     "text": "から",
+     "meaning": {
+      "en": "から = because; after a verb or adjective",
+      "ms": "から = kerana; selepas kata kerja atau adjektif"
+     },
+     "why": {
+      "en": "から joins the reason to the result here.",
+      "ms": "から menyambung sebab dengan hasilnya di sini."
+     }
+    },
+    {
+     "text": "でも",
+     "meaning": {
+      "en": "でも = but, starting a new sentence; even",
+      "ms": "でも = tetapi, memulakan ayat baharu; walaupun"
+     },
+     "why": {
+      "en": "This word starts a new sentence. It can't join two parts.",
+      "ms": "Perkataan ini memulakan ayat baharu. Ia tidak boleh menyambung dua bahagian."
+     }
+    },
+    {
+     "text": "のに",
+     "meaning": {
+      "en": "のに = although",
+      "ms": "のに = walaupun"
+     },
+     "why": {
+      "en": "のに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    }
+   ],
+   "corrected": "熱が ある から、 今日は 休みます。",
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-10",
+   "type": "fix",
+   "band": 3,
+   "topic": "reason",
+   "context": "Complaining about a noisy night",
+   "sentence": "隣の 工事の [おかげで]、 ゆうべは 眠れませんでした。",
+   "options": [
+    {
+     "text": "せいで",
+     "meaning": {
+      "en": "せいで = because of, for a bad result",
+      "ms": "せいで = gara-gara, untuk hasil buruk"
+     },
+     "why": {
+      "en": "せいで joins the reason to the result here.",
+      "ms": "せいで menyambung sebab dengan hasilnya di sini."
+     }
+    },
+    {
+     "text": "ように",
+     "meaning": {
+      "en": "ように = so that",
+      "ms": "ように = supaya"
+     },
+     "why": {
+      "en": "ように has a different meaning here.",
+      "ms": "ように maknanya lain di sini."
+     }
+    },
+    {
+     "text": "のに",
+     "meaning": {
+      "en": "のに = although",
+      "ms": "のに = walaupun"
+     },
+     "why": {
+      "en": "のに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    }
+   ],
+   "corrected": "隣の 工事の せいで、 ゆうべは 眠れませんでした。",
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-11",
+   "type": "fix",
+   "band": 4,
+   "topic": "reason",
+   "context": "A plan for training",
+   "sentence": "全員が 参加できる [ために]、 二回に 分けて 行います。",
+   "options": [
+    {
+     "text": "ように",
+     "meaning": {
+      "en": "ように = so that",
+      "ms": "ように = supaya"
+     },
+     "why": {
+      "en": "ように shows the aim.",
+      "ms": "ように menunjukkan tujuan."
+     }
+    },
+    {
+     "text": "ものの",
+     "meaning": {
+      "en": "ものの = although, written style",
+      "ms": "ものの = walaupun, gaya bertulis"
+     },
+     "why": {
+      "en": "ものの says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "ものの bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    },
+    {
+     "text": "くせに",
+     "meaning": {
+      "en": "くせに = although, with blame",
+      "ms": "くせに = walaupun, dengan nada menyalahkan"
+     },
+     "why": {
+      "en": "くせに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "くせに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    }
+   ],
+   "corrected": "全員が 参加できる ように、 二回に 分けて 行います。",
+   "rule": {
+    "en": "Verb + ために = in order to do it. Verb + ように = so that it becomes possible or happens.",
+    "ms": "Kata kerja + ために = untuk melakukannya. Kata kerja + ように = supaya menjadi boleh atau berlaku."
+   }
+  },
+  {
+   "id": "ja-joining-12",
+   "type": "build",
+   "band": 2,
+   "topic": "reason",
+   "context": "Explaining an absence",
+   "target": "頭が 痛いので、 今日は早く 帰ります。",
+   "distractors": [
+    "痛いのに、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-13",
+   "type": "build",
+   "band": 3,
+   "topic": "reason",
+   "context": "Talking about studying",
+   "target": "日本で 働く ために、 日本語を 勉強して います。",
+   "distractors": [
+    "働くから、",
+    "働くように、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Verb + ために = in order to do it. Verb + ように = so that it becomes possible or happens.",
+    "ms": "Kata kerja + ために = untuk melakukannya. Kata kerja + ように = supaya menjadi boleh atau berlaku."
+   }
+  },
+  {
+   "id": "ja-joining-14",
+   "type": "build",
+   "band": 4,
+   "topic": "reason",
+   "context": "A formal apology",
+   "target": "弊社の 確認が 足りなかった ため、 ご迷惑を おかけしました。",
+   "distractors": [
+    "足りないのに、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "から and ので follow the reason. ために after a noun + の is formal. おかげで is for a good result, せいで for a bad one.",
+    "ms": "から dan ので datang selepas sebabnya. Kata nama + のために ialah bentuk rasmi. おかげで untuk hasil baik, せいで untuk hasil buruk."
+   }
+  },
+  {
+   "id": "ja-joining-15",
+   "type": "choose",
+   "band": 2,
+   "topic": "contrast",
+   "context": "Disappointed with a restaurant",
+   "prompt": "あの店は___、あまりおいしくないです。",
+   "options": [
+    {
+     "text": "高いのに",
+     "meaning": {
+      "en": "高いのに = although it is expensive",
+      "ms": "高いのに = walaupun mahal"
+     },
+     "why": {
+      "en": "高いのに shows that the second part is not what you would expect.",
+      "ms": "高いのに menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "高いから",
+     "meaning": {
+      "en": "高いから = because it is expensive",
+      "ms": "高いから = kerana mahal"
+     },
+     "why": {
+      "en": "高いから says the result is natural. Here it is a surprise.",
+      "ms": "高いから bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan."
+     }
+    },
+    {
+     "text": "高いなら",
+     "meaning": {
+      "en": "高いなら = if it is expensive",
+      "ms": "高いなら = kalau mahal"
+     },
+     "why": {
+      "en": "高いなら has a different meaning here.",
+      "ms": "高いなら maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-16",
+   "type": "choose",
+   "band": 2,
+   "topic": "contrast",
+   "context": "Balanced opinion on a flat",
+   "prompt": "この部屋は狭い___、駅に近いです。",
+   "options": [
+    {
+     "text": "けれど",
+     "meaning": {
+      "en": "けれど = but",
+      "ms": "けれど = tetapi"
+     },
+     "why": {
+      "en": "けれど shows that the second part is not what you would expect.",
+      "ms": "けれど menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "ので",
+     "meaning": {
+      "en": "ので = because, softer",
+      "ms": "ので = kerana, lebih lembut"
+     },
+     "why": {
+      "en": "ので says the result is natural. Here it is a surprise.",
+      "ms": "ので bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan."
+     }
+    },
+    {
+     "text": "ために",
+     "meaning": {
+      "en": "ために = in order to",
+      "ms": "ために = untuk, supaya"
+     },
+     "why": {
+      "en": "ために says the result is natural. Here it is a surprise.",
+      "ms": "ために bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-17",
+   "type": "choose",
+   "band": 2,
+   "topic": "contrast",
+   "context": "A colleague works on Sunday",
+   "prompt": "日曜日___、リムさんは会社に行きました。",
+   "options": [
+    {
+     "text": "なのに",
+     "meaning": {
+      "en": "なのに = although, after a noun",
+      "ms": "なのに = walaupun, selepas kata nama"
+     },
+     "why": {
+      "en": "なのに shows that the second part is not what you would expect.",
+      "ms": "なのに menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "なので",
+     "meaning": {
+      "en": "なので = because, after a noun",
+      "ms": "なので = kerana, selepas kata nama"
+     },
+     "why": {
+      "en": "なので says the result is natural. Here it is a surprise.",
+      "ms": "なので bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan."
+     }
+    },
+    {
+     "text": "のおかげで",
+     "meaning": {
+      "en": "のおかげで = thanks to",
+      "ms": "のおかげで = berkat"
+     },
+     "why": {
+      "en": "のおかげで is for a good result.",
+      "ms": "のおかげで untuk hasil yang baik."
+     }
+    }
+   ],
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "contrast",
+   "context": "The match will go ahead in any weather",
+   "prompt": "雨が___、試合をします。",
+   "options": [
+    {
+     "text": "降っても",
+     "meaning": {
+      "en": "降っても = even if it rains",
+      "ms": "降っても = walaupun hujan"
+     },
+     "why": {
+      "en": "降っても shows that the second part is not what you would expect.",
+      "ms": "降っても menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "降ったら",
+     "meaning": {
+      "en": "降ったら = if it rains",
+      "ms": "降ったら = kalau hujan"
+     },
+     "why": {
+      "en": "降ったら would mean the match happens only if it rains.",
+      "ms": "降ったら bermaksud perlawanan diadakan hanya kalau hujan."
+     }
+    },
+    {
+     "text": "降るので",
+     "meaning": {
+      "en": "降るので = because it rains",
+      "ms": "降るので = kerana hujan"
+     },
+     "why": {
+      "en": "降るので says the result is natural. Here it is a surprise.",
+      "ms": "降るので bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-19",
+   "type": "choose",
+   "band": 3,
+   "topic": "contrast",
+   "context": "No reply yet",
+   "prompt": "三回もメールした___、返事が来ません。",
+   "options": [
+    {
+     "text": "のに",
+     "meaning": {
+      "en": "のに = although",
+      "ms": "のに = walaupun"
+     },
+     "why": {
+      "en": "のに shows that the second part is not what you would expect.",
+      "ms": "のに menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "から",
+     "meaning": {
+      "en": "から = because; after a verb or adjective",
+      "ms": "から = kerana; selepas kata kerja atau adjektif"
+     },
+     "why": {
+      "en": "から says the result is natural. Here it is a surprise.",
+      "ms": "から bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan."
+     }
+    },
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by, no later than",
+      "ms": "までに = selewat-lewatnya"
+     },
+     "why": {
+      "en": "までに has a different meaning here.",
+      "ms": "までに maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-20",
+   "type": "fix",
+   "band": 2,
+   "topic": "contrast",
+   "context": "Talking about a hard exam",
+   "sentence": "たくさん 勉強した [から]、 合格できませんでした。",
+   "options": [
+    {
+     "text": "のに",
+     "meaning": {
+      "en": "のに = although",
+      "ms": "のに = walaupun"
+     },
+     "why": {
+      "en": "のに shows that the second part is not what you would expect.",
+      "ms": "のに menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "ので",
+     "meaning": {
+      "en": "ので = because, softer",
+      "ms": "ので = kerana, lebih lembut"
+     },
+     "why": {
+      "en": "ので says the result is natural. Here it is a surprise.",
+      "ms": "ので bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan."
+     }
+    },
+    {
+     "text": "ように",
+     "meaning": {
+      "en": "ように = so that",
+      "ms": "ように = supaya"
+     },
+     "why": {
+      "en": "ように has a different meaning here.",
+      "ms": "ように maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "たくさん 勉強した のに、 合格できませんでした。",
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-21",
+   "type": "fix",
+   "band": 3,
+   "topic": "contrast",
+   "context": "Talking about a machine",
+   "sentence": "何回 [押すと]、 動きません。",
+   "options": [
+    {
+     "text": "押しても",
+     "meaning": {
+      "en": "押しても = even if you press it",
+      "ms": "押しても = walaupun ditekan"
+     },
+     "why": {
+      "en": "押しても shows that the second part is not what you would expect.",
+      "ms": "押しても menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "押すなら",
+     "meaning": {
+      "en": "押すなら = if you are going to press it",
+      "ms": "押すなら = kalau hendak menekan"
+     },
+     "why": {
+      "en": "押すなら has a different meaning here.",
+      "ms": "押すなら maknanya lain di sini."
+     }
+    },
+    {
+     "text": "押して",
+     "meaning": {
+      "en": "押して = press, and",
+      "ms": "押して = tekan, lalu"
+     },
+     "why": {
+      "en": "押して has a different meaning here.",
+      "ms": "押して maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "何回 押しても、 動きません。",
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-22",
+   "type": "choose",
+   "band": 4,
+   "topic": "contrast",
+   "context": "A written report",
+   "prompt": "売り上げは伸びた___、利益は減少した。",
+   "options": [
+    {
+     "text": "ものの",
+     "meaning": {
+      "en": "ものの = although, written style",
+      "ms": "ものの = walaupun, gaya bertulis"
+     },
+     "why": {
+      "en": "ものの shows that the second part is not what you would expect.",
+      "ms": "ものの menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "ため",
+     "meaning": {
+      "en": "ため = because of, formal",
+      "ms": "ため = disebabkan, rasmi"
+     },
+     "why": {
+      "en": "ため says the result is natural. Here it is a surprise.",
+      "ms": "ため bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan."
+     }
+    },
+    {
+     "text": "につき",
+     "meaning": {
+      "en": "につき = on account of, on notices",
+      "ms": "につき = disebabkan, pada notis"
+     },
+     "why": {
+      "en": "につき says the result is natural. Here it is a surprise.",
+      "ms": "につき bermaksud hasilnya biasa. Di sini hasilnya di luar jangkaan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-23",
+   "type": "choose",
+   "band": 4,
+   "topic": "contrast",
+   "context": "A formal thank-you speech",
+   "prompt": "お忙しい___、お越しくださりありがとうございます。",
+   "options": [
+    {
+     "text": "にもかかわらず",
+     "meaning": {
+      "en": "にもかかわらず = in spite of, formal",
+      "ms": "にもかかわらず = walaupun, rasmi"
+     },
+     "why": {
+      "en": "にもかかわらず shows that the second part is not what you would expect.",
+      "ms": "にもかかわらず menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "おかげで",
+     "meaning": {
+      "en": "おかげで = thanks to",
+      "ms": "おかげで = berkat"
+     },
+     "why": {
+      "en": "おかげで is for a good result.",
+      "ms": "おかげで untuk hasil yang baik."
+     }
+    },
+    {
+     "text": "せいで",
+     "meaning": {
+      "en": "せいで = because of, for a bad result",
+      "ms": "せいで = gara-gara, untuk hasil buruk"
+     },
+     "why": {
+      "en": "せいで blames something for a bad result.",
+      "ms": "せいで menyalahkan sesuatu atas hasil yang buruk."
+     }
+    }
+   ],
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-24",
+   "type": "fix",
+   "band": 4,
+   "topic": "contrast",
+   "context": "Comparing two branches in a report",
+   "sentence": "本店の 売り上げが 増えた [ために]、 支店は 横ばいだった。",
+   "options": [
+    {
+     "text": "のに対して",
+     "meaning": {
+      "en": "のに対して = in contrast to; whereas",
+      "ms": "のに対して = manakala; berbanding"
+     },
+     "why": {
+      "en": "のに対して shows that the second part is not what you would expect.",
+      "ms": "のに対して menunjukkan bahagian kedua tidak seperti yang dijangka."
+     }
+    },
+    {
+     "text": "おかげで",
+     "meaning": {
+      "en": "おかげで = thanks to",
+      "ms": "おかげで = berkat"
+     },
+     "why": {
+      "en": "おかげで is for a good result.",
+      "ms": "おかげで untuk hasil yang baik."
+     }
+    },
+    {
+     "text": "とたん",
+     "meaning": {
+      "en": "とたん = the very moment, by surprise",
+      "ms": "とたん = sebaik sahaja, secara mengejut"
+     },
+     "why": {
+      "en": "とたん has a different meaning here.",
+      "ms": "とたん maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "本店の 売り上げが 増えた のに対して、 支店は 横ばいだった。",
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-25",
+   "type": "build",
+   "band": 2,
+   "topic": "contrast",
+   "context": "Talking about food",
+   "target": "この カレーは 辛いけれど、 とてもおいしいです。",
+   "distractors": [
+    "辛いので、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-26",
+   "type": "build",
+   "band": 3,
+   "topic": "contrast",
+   "context": "Talking about a child",
+   "target": "熱が あるのに、 学校へ 行きたがって います。",
+   "distractors": [
+    "あるから、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-27",
+   "type": "build",
+   "band": 4,
+   "topic": "contrast",
+   "context": "Talking about a decision",
+   "target": "たとえ 全員に 反対されても、 この計画を進めます。",
+   "distractors": [
+    "反対されたら、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "のに = although, with surprise or disappointment. けれど, が = but. ても = even if. A noun or な-adjective takes なのに.",
+    "ms": "のに = walaupun, dengan rasa hairan atau kecewa. けれど, が = tetapi. ても = walaupun kalau. Kata nama dan kata adjektif な menjadi なのに."
+   }
+  },
+  {
+   "id": "ja-joining-28",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Good manners at the table",
+   "prompt": "___、「いただきます」と言います。",
+   "options": [
+    {
+     "text": "食べる前に",
+     "meaning": {
+      "en": "食べる前に = before eating",
+      "ms": "食べる前に = sebelum makan"
+     },
+     "why": {
+      "en": "食べる前に puts the two actions in the right order in time.",
+      "ms": "食べる前に meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "食べた前に",
+     "meaning": {
+      "en": "食べた前に = a wrong form: 前に takes the dictionary form",
+      "ms": "食べた前に = bentuk salah; 前に memerlukan bentuk kamus"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    },
+    {
+     "text": "食べて前に",
+     "meaning": {
+      "en": "食べて前に = a wrong form: 前に takes the dictionary form",
+      "ms": "食べて前に = bentuk salah; 前に memerlukan bentuk kamus"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-29",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "Plans after a meeting",
+   "prompt": "会議が___、みんなでご飯を食べましょう。",
+   "options": [
+    {
+     "text": "終わった後で",
+     "meaning": {
+      "en": "終わった後で = after it ends",
+      "ms": "終わった後で = selepas tamat"
+     },
+     "why": {
+      "en": "終わった後で puts the two actions in the right order in time.",
+      "ms": "終わった後で meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "終わる後で",
+     "meaning": {
+      "en": "終わる後で = a wrong form: 後で takes the た form",
+      "ms": "終わる後で = bentuk salah; 後で memerlukan bentuk た"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    },
+    {
+     "text": "終わって前に",
+     "meaning": {
+      "en": "終わって前に = a wrong form",
+      "ms": "終わって前に = bentuk salah"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-30",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "A habit on the train",
+   "prompt": "音楽を___、通勤しています。",
+   "options": [
+    {
+     "text": "聞きながら",
+     "meaning": {
+      "en": "聞きながら = while listening",
+      "ms": "聞きながら = sambil mendengar"
+     },
+     "why": {
+      "en": "聞きながら puts the two actions in the right order in time.",
+      "ms": "聞きながら meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "聞くながら",
+     "meaning": {
+      "en": "聞くながら = a wrong form: ながら takes the ます stem",
+      "ms": "聞くながら = bentuk salah; ながら memerlukan kata dasar ます"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    },
+    {
+     "text": "聞いてながら",
+     "meaning": {
+      "en": "聞いてながら = a wrong form: ながら takes the ます stem",
+      "ms": "聞いてながら = bentuk salah; ながら memerlukan kata dasar ます"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-31",
+   "type": "choose",
+   "band": 2,
+   "topic": "time",
+   "context": "A deadline",
+   "prompt": "金曜日___、この書類を出してください。",
+   "options": [
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by, no later than",
+      "ms": "までに = selewat-lewatnya"
+     },
+     "why": {
+      "en": "までに puts the two actions in the right order in time.",
+      "ms": "までに meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until",
+      "ms": "まで = sehingga"
+     },
+     "why": {
+      "en": "まで means it goes on all the time. Here it is a deadline.",
+      "ms": "まで bermaksud berterusan. Di sini ia tarikh akhir."
+     }
+    },
+    {
+     "text": "間",
+     "meaning": {
+      "en": "間 = while, all through",
+      "ms": "間 = sepanjang masa"
+     },
+     "why": {
+      "en": "間 has a different meaning here.",
+      "ms": "間 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-32",
+   "type": "choose",
+   "band": 3,
+   "topic": "time",
+   "context": "Waiting for a colleague",
+   "prompt": "山田さんが来る___、ここで待ちましょう。",
+   "options": [
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until",
+      "ms": "まで = sehingga"
+     },
+     "why": {
+      "en": "まで puts the two actions in the right order in time.",
+      "ms": "まで meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by, no later than",
+      "ms": "までに = selewat-lewatnya"
+     },
+     "why": {
+      "en": "までに is for a deadline. Here the action goes on all the time.",
+      "ms": "までに untuk tarikh akhir. Di sini perbuatan itu berterusan."
+     }
+    },
+    {
+     "text": "後で",
+     "meaning": {
+      "en": "後で = after",
+      "ms": "後で = selepas"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-33",
+   "type": "choose",
+   "band": 3,
+   "topic": "time",
+   "context": "A phone call during a holiday",
+   "prompt": "夏休みの___、一度国へ帰ります。",
+   "options": [
+    {
+     "text": "間に",
+     "meaning": {
+      "en": "間に = during, at some point in",
+      "ms": "間に = semasa, pada satu ketika"
+     },
+     "why": {
+      "en": "間に puts the two actions in the right order in time.",
+      "ms": "間に meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "ながら",
+     "meaning": {
+      "en": "ながら = while doing, same person",
+      "ms": "ながら = sambil"
+     },
+     "why": {
+      "en": "ながら has a different meaning here.",
+      "ms": "ながら maknanya lain di sini."
+     }
+    },
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by, no later than",
+      "ms": "までに = selewat-lewatnya"
+     },
+     "why": {
+      "en": "までに has a different meaning here.",
+      "ms": "までに maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-34",
+   "type": "fix",
+   "band": 2,
+   "topic": "time",
+   "context": "Asking for help at the station",
+   "sentence": "道が 分からない [前に]、 駅の 人に 聞きます。",
+   "options": [
+    {
+     "text": "とき",
+     "meaning": {
+      "en": "とき = when",
+      "ms": "とき = apabila, semasa"
+     },
+     "why": {
+      "en": "とき puts the two actions in the right order in time.",
+      "ms": "とき meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "ながら",
+     "meaning": {
+      "en": "ながら = while doing, same person",
+      "ms": "ながら = sambil"
+     },
+     "why": {
+      "en": "ながら has a different meaning here.",
+      "ms": "ながら maknanya lain di sini."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until",
+      "ms": "まで = sehingga"
+     },
+     "why": {
+      "en": "まで has a different meaning here.",
+      "ms": "まで maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "道が 分からない とき、 駅の 人に 聞きます。",
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-35",
+   "type": "fix",
+   "band": 3,
+   "topic": "time",
+   "context": "Drinking the tea",
+   "sentence": "お茶が 熱い [まで]、 どうぞ 飲んで ください。",
+   "options": [
+    {
+     "text": "うちに",
+     "meaning": {
+      "en": "うちに = while it is still",
+      "ms": "うちに = selagi masih"
+     },
+     "why": {
+      "en": "うちに puts the two actions in the right order in time.",
+      "ms": "うちに meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "ながら",
+     "meaning": {
+      "en": "ながら = while doing, same person",
+      "ms": "ながら = sambil"
+     },
+     "why": {
+      "en": "ながら has a different meaning here.",
+      "ms": "ながら maknanya lain di sini."
+     }
+    },
+    {
+     "text": "後で",
+     "meaning": {
+      "en": "後で = after",
+      "ms": "後で = selepas"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "corrected": "お茶が 熱い うちに、 どうぞ 飲んで ください。",
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-36",
+   "type": "choose",
+   "band": 4,
+   "topic": "time",
+   "context": "An email to a client",
+   "prompt": "詳細が決まり___、ご連絡いたします。",
+   "options": [
+    {
+     "text": "次第",
+     "meaning": {
+      "en": "次第 = as soon as",
+      "ms": "次第 = sebaik sahaja"
+     },
+     "why": {
+      "en": "次第 puts the two actions in the right order in time.",
+      "ms": "次第 meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "とたん",
+     "meaning": {
+      "en": "とたん = the very moment, by surprise",
+      "ms": "とたん = sebaik sahaja, secara mengejut"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    },
+    {
+     "text": "限り",
+     "meaning": {
+      "en": "限り = as long as",
+      "ms": "限り = selagi"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-37",
+   "type": "fix",
+   "band": 4,
+   "topic": "time",
+   "context": "A surprise at the station",
+   "sentence": "電車を 降りた [次第]、 雨が 降りだした。",
+   "options": [
+    {
+     "text": "とたん",
+     "meaning": {
+      "en": "とたん = the very moment, by surprise",
+      "ms": "とたん = sebaik sahaja, secara mengejut"
+     },
+     "why": {
+      "en": "とたん puts the two actions in the right order in time.",
+      "ms": "とたん meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "限り",
+     "meaning": {
+      "en": "限り = as long as",
+      "ms": "限り = selagi"
+     },
+     "why": {
+      "en": "限り has a different meaning here.",
+      "ms": "限り maknanya lain di sini."
+     }
+    },
+    {
+     "text": "までに",
+     "meaning": {
+      "en": "までに = by, no later than",
+      "ms": "までに = selewat-lewatnya"
+     },
+     "why": {
+      "en": "までに has a different meaning here.",
+      "ms": "までに maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "電車を 降りた とたん、 雨が 降りだした。",
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-38",
+   "type": "build",
+   "band": 2,
+   "topic": "time",
+   "context": "Before leaving home",
+   "target": "出かける 前に、 窓を 閉めて ください。",
+   "distractors": [
+    "後で、",
+    "出かけた"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-39",
+   "type": "build",
+   "band": 3,
+   "topic": "time",
+   "context": "Talking about lunch",
+   "target": "テレビを 見ながら ご飯を 食べないで ください。",
+   "distractors": [
+    "見る",
+    "見てながら"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-40",
+   "type": "build",
+   "band": 4,
+   "topic": "time",
+   "context": "Instructions for staff",
+   "target": "お客様が お帰りに なるまで、 照明を 消さないで ください。",
+   "distractors": [
+    "なるまでに、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  },
+  {
+   "id": "ja-joining-41",
+   "type": "choose",
+   "band": 2,
+   "topic": "condition",
+   "context": "Meeting a friend at the airport",
+   "prompt": "空港に___、電話してください。",
+   "options": [
+    {
+     "text": "着いたら",
+     "meaning": {
+      "en": "着いたら = when you arrive",
+      "ms": "着いたら = apabila sampai"
+     },
+     "why": {
+      "en": "着いたら fits this kind of \"if\".",
+      "ms": "着いたら sesuai dengan jenis \"kalau\" ini."
+     }
+    },
+    {
+     "text": "着くと",
+     "meaning": {
+      "en": "着くと = whenever you arrive",
+      "ms": "着くと = setiap kali sampai"
+     },
+     "why": {
+      "en": "着くと is for what always happens, so no request or plan can follow it.",
+      "ms": "着くと untuk perkara yang sentiasa berlaku, jadi permintaan atau rancangan tidak boleh mengikutinya."
+     }
+    },
+    {
+     "text": "着いて",
+     "meaning": {
+      "en": "着いて = arrive, and",
+      "ms": "着いて = sampai, lalu"
+     },
+     "why": {
+      "en": "着いて has a different meaning here.",
+      "ms": "着いて maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-42",
+   "type": "choose",
+   "band": 2,
+   "topic": "condition",
+   "context": "How a machine works",
+   "prompt": "このボタンを___、切符が出ます。",
+   "options": [
+    {
+     "text": "押すと",
+     "meaning": {
+      "en": "押すと = if you press it, always",
+      "ms": "押すと = kalau ditekan, sentiasa"
+     },
+     "why": {
+      "en": "押すと fits this kind of \"if\".",
+      "ms": "押すと sesuai dengan jenis \"kalau\" ini."
+     }
+    },
+    {
+     "text": "押しても",
+     "meaning": {
+      "en": "押しても = even if you press it",
+      "ms": "押しても = walaupun ditekan"
+     },
+     "why": {
+      "en": "押しても says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "押しても bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    },
+    {
+     "text": "押すなら",
+     "meaning": {
+      "en": "押すなら = if you are going to press it",
+      "ms": "押すなら = kalau hendak menekan"
+     },
+     "why": {
+      "en": "押すなら has a different meaning here.",
+      "ms": "押すなら maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-43",
+   "type": "choose",
+   "band": 2,
+   "topic": "condition",
+   "context": "Shopping",
+   "prompt": "___、二つ買います。",
+   "options": [
+    {
+     "text": "安ければ",
+     "meaning": {
+      "en": "安ければ = if it is cheap",
+      "ms": "安ければ = kalau murah"
+     },
+     "why": {
+      "en": "安ければ fits this kind of \"if\".",
+      "ms": "安ければ sesuai dengan jenis \"kalau\" ini."
+     }
+    },
+    {
+     "text": "安いければ",
+     "meaning": {
+      "en": "安いければ = a wrong form of 安ければ",
+      "ms": "安いければ = bentuk salah bagi 安ければ"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    },
+    {
+     "text": "安いれば",
+     "meaning": {
+      "en": "安いれば = a wrong form of 安ければ",
+      "ms": "安いれば = bentuk salah bagi 安ければ"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-44",
+   "type": "choose",
+   "band": 3,
+   "topic": "condition",
+   "context": "A friend says, \"I want to go to a hot spring.\"",
+   "prompt": "温泉___、箱根がいいですよ。",
+   "options": [
+    {
+     "text": "なら",
+     "meaning": {
+      "en": "なら = if it is as you say",
+      "ms": "なら = kalau begitu"
+     },
+     "why": {
+      "en": "なら fits this kind of \"if\".",
+      "ms": "なら sesuai dengan jenis \"kalau\" ini."
+     }
+    },
+    {
+     "text": "と",
+     "meaning": {
+      "en": "と = if, whenever it always happens",
+      "ms": "と = kalau, setiap kali"
+     },
+     "why": {
+      "en": "と has a different meaning here.",
+      "ms": "と maknanya lain di sini."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until",
+      "ms": "まで = sehingga"
+     },
+     "why": {
+      "en": "まで has a different meaning here.",
+      "ms": "まで maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-45",
+   "type": "choose",
+   "band": 3,
+   "topic": "condition",
+   "context": "Rules for a refund",
+   "prompt": "荷物が届かない___、こちらにお電話ください。",
+   "options": [
+    {
+     "text": "場合は",
+     "meaning": {
+      "en": "場合は = in case of",
+      "ms": "場合は = dalam keadaan"
+     },
+     "why": {
+      "en": "場合は fits this kind of \"if\".",
+      "ms": "場合は sesuai dengan jenis \"kalau\" ini."
+     }
+    },
+    {
+     "text": "とたん",
+     "meaning": {
+      "en": "とたん = the very moment, by surprise",
+      "ms": "とたん = sebaik sahaja, secara mengejut"
+     },
+     "why": {
+      "en": "とたん has a different meaning here.",
+      "ms": "とたん maknanya lain di sini."
+     }
+    },
+    {
+     "text": "のに",
+     "meaning": {
+      "en": "のに = although",
+      "ms": "のに = walaupun"
+     },
+     "why": {
+      "en": "のに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "のに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    }
+   ],
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-46",
+   "type": "fix",
+   "band": 2,
+   "topic": "condition",
+   "context": "Planning a weekend",
+   "sentence": "明日 天気が [いいたら]、 山に 行きましょう。",
+   "options": [
+    {
+     "text": "よかったら",
+     "meaning": {
+      "en": "よかったら = if it is good",
+      "ms": "よかったら = kalau baik"
+     },
+     "why": {
+      "en": "よかったら fits this kind of \"if\".",
+      "ms": "よかったら sesuai dengan jenis \"kalau\" ini."
+     }
+    },
+    {
+     "text": "いいだったら",
+     "meaning": {
+      "en": "いいだったら = a wrong form of よかったら",
+      "ms": "いいだったら = bentuk salah bagi よかったら"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    },
+    {
+     "text": "よくたら",
+     "meaning": {
+      "en": "よくたら = a wrong form of よかったら",
+      "ms": "よくたら = bentuk salah bagi よかったら"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "corrected": "明日 天気が よかったら、 山に 行きましょう。",
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-47",
+   "type": "fix",
+   "band": 3,
+   "topic": "condition",
+   "context": "Giving directions",
+   "sentence": "まっすぐ [行っても]、 右に 銀行が あります。",
+   "options": [
+    {
+     "text": "行くと",
+     "meaning": {
+      "en": "行くと = if you go, you will find",
+      "ms": "行くと = kalau pergi, nescaya jumpa"
+     },
+     "why": {
+      "en": "行くと fits this kind of \"if\".",
+      "ms": "行くと sesuai dengan jenis \"kalau\" ini."
+     }
+    },
+    {
+     "text": "行くのに",
+     "meaning": {
+      "en": "行くのに = although you go; for going",
+      "ms": "行くのに = walaupun pergi; untuk pergi"
+     },
+     "why": {
+      "en": "行くのに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "行くのに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    },
+    {
+     "text": "行きながら",
+     "meaning": {
+      "en": "行きながら = while going",
+      "ms": "行きながら = sambil pergi"
+     },
+     "why": {
+      "en": "行きながら has a different meaning here.",
+      "ms": "行きながら maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "まっすぐ 行くと、 右に 銀行が あります。",
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-48",
+   "type": "fix",
+   "band": 4,
+   "topic": "condition",
+   "context": "A rule for a service",
+   "sentence": "契約が 続く [とたん]、 無料で 修理いたします。",
+   "options": [
+    {
+     "text": "限り",
+     "meaning": {
+      "en": "限り = as long as",
+      "ms": "限り = selagi"
+     },
+     "why": {
+      "en": "限り fits this kind of \"if\".",
+      "ms": "限り sesuai dengan jenis \"kalau\" ini."
+     }
+    },
+    {
+     "text": "次第",
+     "meaning": {
+      "en": "次第 = as soon as",
+      "ms": "次第 = sebaik sahaja"
+     },
+     "why": {
+      "en": "次第 has a different meaning here.",
+      "ms": "次第 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "くせに",
+     "meaning": {
+      "en": "くせに = although, with blame",
+      "ms": "くせに = walaupun, dengan nada menyalahkan"
+     },
+     "why": {
+      "en": "くせに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "くせに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    }
+   ],
+   "corrected": "契約が 続く 限り、 無料で 修理いたします。",
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-49",
+   "type": "choose",
+   "band": 4,
+   "topic": "condition",
+   "context": "A speech on safety",
+   "prompt": "一人一人が注意し___、事故は防げません。",
+   "options": [
+    {
+     "text": "なければ",
+     "meaning": {
+      "en": "なければ = if not, unless",
+      "ms": "なければ = jika tidak"
+     },
+     "why": {
+      "en": "なければ fits this kind of \"if\".",
+      "ms": "なければ sesuai dengan jenis \"kalau\" ini."
+     }
+    },
+    {
+     "text": "ないのに",
+     "meaning": {
+      "en": "ないのに = although not",
+      "ms": "ないのに = walaupun tidak"
+     },
+     "why": {
+      "en": "ないのに says the opposite: a surprise. Here the result is what you expect.",
+      "ms": "ないのに bermaksud sebaliknya, iaitu di luar jangkaan. Di sini hasilnya memang dijangka."
+     }
+    },
+    {
+     "text": "なくて",
+     "meaning": {
+      "en": "なくて = not, and so",
+      "ms": "なくて = tidak, lalu"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-50",
+   "type": "build",
+   "band": 3,
+   "topic": "condition",
+   "context": "Asking about time",
+   "target": "時間が あれば、 この 資料も 見て ください。",
+   "distractors": [
+    "あっても、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-51",
+   "type": "build",
+   "band": 4,
+   "topic": "condition",
+   "context": "Advice on a purchase",
+   "target": "パソコンを 買うなら、 来月の ほうが 安いです。",
+   "distractors": [
+    "買うと、",
+    "買ったので、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "たら fits most cases. と is for what always happens. ば is for a condition. なら picks up what someone just said.",
+    "ms": "たら sesuai untuk kebanyakan keadaan. と untuk perkara yang sentiasa berlaku. ば untuk syarat. なら menyambut kata-kata orang tadi."
+   }
+  },
+  {
+   "id": "ja-joining-52",
+   "type": "choose",
+   "band": 4,
+   "topic": "time",
+   "context": "A letter about a rental",
+   "prompt": "契約書をご確認いただい___、ご署名をお願いいたします。",
+   "options": [
+    {
+     "text": "てから",
+     "meaning": {
+      "en": "てから = after doing",
+      "ms": "てから = selepas melakukan"
+     },
+     "why": {
+      "en": "てから puts the two actions in the right order in time.",
+      "ms": "てから meletakkan dua perbuatan itu pada masa yang betul."
+     }
+    },
+    {
+     "text": "ながら",
+     "meaning": {
+      "en": "ながら = while doing, same person",
+      "ms": "ながら = sambil"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    },
+    {
+     "text": "とたん",
+     "meaning": {
+      "en": "とたん = the very moment, by surprise",
+      "ms": "とたん = sebaik sahaja, secara mengejut"
+     },
+     "why": {
+      "en": "The form before the joining word is wrong.",
+      "ms": "Bentuk sebelum kata hubung ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Dictionary form + 前に, た form + 後で. ながら joins two actions by the same person. まで = until, までに = by.",
+    "ms": "Bentuk kamus + 前に, bentuk た + 後で. ながら untuk dua perbuatan orang yang sama. まで = sehingga, までに = selewat-lewatnya."
+   }
+  }
+ ]
+}

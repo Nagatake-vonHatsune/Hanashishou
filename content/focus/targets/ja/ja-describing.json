@@ -1,0 +1,2042 @@
+{
+ "id": "ja-describing",
+ "kind": "grammar",
+ "icon": "🖌️",
+ "order": 13,
+ "group": "trouble",
+ "title": {
+  "en": "Describing: 〜そう, 〜すぎる, 〜たことがある",
+  "ja": "様子・程度・気持ち・経験",
+  "ja_en": "How things look, degree, feelings, experience",
+  "ms": "Menghuraikan: 〜そう, 〜すぎる, 〜たことがある"
+ },
+ "summary": {
+  "en": "おいしそう or おいしいそう, 大きすぎる, うれしがる, and 行ったことがある. Say how things look, how much, how people feel, and what you have done before.",
+  "ja": "「おいしそう」と「おいしいそう」、「大きすぎる」、「うれしがる」、「行ったことがある」。様子・程度・気持ち・経験を言います。",
+  "ja_en": "oishisou vs oishii sou, ookisugiru, ureshigaru, itta koto ga aru. Appearance, degree, feelings, experience.",
+  "ms": "おいしそう atau おいしいそう, 大きすぎる, うれしがる dan 行ったことがある: rupa, darjah, perasaan dan pengalaman."
+ },
+ "topics": {
+  "looks": {
+   "en": "It looks, I hear, it's like",
+   "ja": "〜そう・〜みたい・〜らしい",
+   "ja_en": "Looks, hear, like",
+   "ms": "Nampaknya, dengarnya, macam"
+  },
+  "degree": {
+   "en": "Too, enough, so ... that",
+   "ja": "〜すぎる・十分・〜ほど",
+   "ja_en": "Too, enough, so...that",
+   "ms": "Terlalu, cukup, sehingga"
+  },
+  "manner": {
+   "en": "How it is done: 早く, きれいに",
+   "ja": "どうやって：早く・きれいに",
+   "ja_en": "How: hayaku, kirei ni",
+   "ms": "Cara: 早く, きれいに"
+  },
+  "feelings": {
+   "en": "Feelings: mine and other people's",
+   "ja": "気持ち：自分と人",
+   "ja_en": "Feelings: self and others",
+   "ms": "Perasaan: saya dan orang lain"
+  },
+  "done": {
+   "en": "Have you ever ...?",
+   "ja": "〜たことがありますか",
+   "ja_en": "Have you ever?",
+   "ms": "Pernahkah anda ...?"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-describing-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "looks",
+   "context": "Looking at a cake in a shop window",
+   "prompt": "わあ、このケーキ、___ですね。",
+   "options": [
+    {
+     "text": "おいしそう",
+     "meaning": {
+      "en": "おいしそう = looks delicious",
+      "ms": "おいしそう = nampak sedap"
+     },
+     "why": {
+      "en": "おいしそう fits what the speaker saw or heard.",
+      "ms": "おいしそう sesuai dengan apa yang penutur lihat atau dengar."
+     }
+    },
+    {
+     "text": "おいしいそう",
+     "meaning": {
+      "en": "おいしいそう = I hear it's delicious",
+      "ms": "おいしいそう = dengarnya sedap"
+     },
+     "why": {
+      "en": "おいしいそう is something you heard from others. Here you see it yourself.",
+      "ms": "おいしいそう ialah sesuatu yang didengar daripada orang. Di sini anda melihatnya sendiri."
+     }
+    },
+    {
+     "text": "おいしいみたく",
+     "meaning": {
+      "en": "おいしいみたく = a wrong form",
+      "ms": "おいしいみたく = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "looks",
+   "context": "Dark clouds",
+   "prompt": "空が暗いですね。雨が___です。",
+   "options": [
+    {
+     "text": "降りそう",
+     "meaning": {
+      "en": "降りそう = it looks as if it will rain",
+      "ms": "降りそう = macam nak hujan"
+     },
+     "why": {
+      "en": "降りそう fits what the speaker saw or heard.",
+      "ms": "降りそう sesuai dengan apa yang penutur lihat atau dengar."
+     }
+    },
+    {
+     "text": "降るそう",
+     "meaning": {
+      "en": "降るそう = I hear it will rain",
+      "ms": "降るそう = dengarnya akan hujan"
+     },
+     "why": {
+      "en": "降るそう is something you heard from others. Here you see it yourself.",
+      "ms": "降るそう ialah sesuatu yang didengar daripada orang. Di sini anda melihatnya sendiri."
+     }
+    },
+    {
+     "text": "降ってそう",
+     "meaning": {
+      "en": "降ってそう = a wrong form here",
+      "ms": "降ってそう = bentuk salah di sini"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "looks",
+   "context": "Your sister told you the news on the phone",
+   "prompt": "姉の話では、リサさんが来月___です。",
+   "options": [
+    {
+     "text": "結婚するそう",
+     "meaning": {
+      "en": "結婚するそう = I hear they will marry",
+      "ms": "結婚するそう = dengarnya akan berkahwin"
+     },
+     "why": {
+      "en": "結婚するそう fits what the speaker saw or heard.",
+      "ms": "結婚するそう sesuai dengan apa yang penutur lihat atau dengar."
+     }
+    },
+    {
+     "text": "結婚しそう",
+     "meaning": {
+      "en": "結婚しそう = looks about to marry",
+      "ms": "結婚しそう = nampak macam akan berkahwin"
+     },
+     "why": {
+      "en": "結婚しそう is from looking at it. Here you heard it from someone.",
+      "ms": "結婚しそう datang daripada melihat. Di sini anda mendengarnya daripada seseorang."
+     }
+    },
+    {
+     "text": "結婚そう",
+     "meaning": {
+      "en": "結婚そう = a wrong form",
+      "ms": "結婚そう = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "looks",
+   "context": "Looking at a hotel's photos",
+   "prompt": "このホテル、広くて___ですね。",
+   "options": [
+    {
+     "text": "よさそう",
+     "meaning": {
+      "en": "よさそう = looks good",
+      "ms": "よさそう = nampak bagus"
+     },
+     "why": {
+      "en": "よさそう fits what the speaker saw or heard.",
+      "ms": "よさそう sesuai dengan apa yang penutur lihat atau dengar."
+     }
+    },
+    {
+     "text": "いさそう",
+     "meaning": {
+      "en": "いさそう = a wrong form of よさそう",
+      "ms": "いさそう = bentuk salah bagi よさそう"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "いいそう",
+     "meaning": {
+      "en": "いいそう = I hear it's good",
+      "ms": "いいそう = dengarnya bagus"
+     },
+     "why": {
+      "en": "いいそう is something you heard from others. Here you see it yourself.",
+      "ms": "いいそう ialah sesuatu yang didengar daripada orang. Di sini anda melihatnya sendiri."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "looks",
+   "context": "A lamp shaped like the moon",
+   "prompt": "これは月___ランプです。",
+   "options": [
+    {
+     "text": "のような",
+     "meaning": {
+      "en": "のような = like a",
+      "ms": "のような = seperti"
+     },
+     "why": {
+      "en": "のような fits what the speaker saw or heard.",
+      "ms": "のような sesuai dengan apa yang penutur lihat atau dengar."
+     }
+    },
+    {
+     "text": "のように",
+     "meaning": {
+      "en": "のように = like, before a verb or adjective",
+      "ms": "のように = seperti, sebelum kata kerja atau adjektif"
+     },
+     "why": {
+      "en": "のように goes before a verb or adjective. Before a noun, use のような.",
+      "ms": "のように digunakan sebelum kata kerja atau adjektif. Sebelum kata nama, guna のような."
+     }
+    },
+    {
+     "text": "そうな",
+     "meaning": {
+      "en": "そうな = looking (like)",
+      "ms": "そうな = yang nampak"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "looks",
+   "context": "Talking about a child",
+   "sentence": "あの 子は お人形 [そう] に かわいいです。",
+   "options": [
+    {
+     "text": "のよう",
+     "meaning": {
+      "en": "のよう = like",
+      "ms": "のよう = seperti"
+     },
+     "why": {
+      "en": "のよう fits what the speaker saw or heard.",
+      "ms": "のよう sesuai dengan apa yang penutur lihat atau dengar."
+     }
+    },
+    {
+     "text": "らし",
+     "meaning": {
+      "en": "らし = a wrong form",
+      "ms": "らし = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "みたく",
+     "meaning": {
+      "en": "みたく = a wrong form here",
+      "ms": "みたく = bentuk salah di sini"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "corrected": "あの 子は お人形 のよう に かわいいです。",
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "looks",
+   "context": "Reading the news",
+   "sentence": "新聞に よると、 来年 新しい 駅が [できそうです]。",
+   "options": [
+    {
+     "text": "できるそうです",
+     "meaning": {
+      "en": "できるそうです = I hear it will be built",
+      "ms": "できるそうです = dengarnya akan dibina"
+     },
+     "why": {
+      "en": "できるそうです fits what the speaker saw or heard.",
+      "ms": "できるそうです sesuai dengan apa yang penutur lihat atau dengar."
+     }
+    },
+    {
+     "text": "できてそうです",
+     "meaning": {
+      "en": "できてそうです = a wrong form",
+      "ms": "できてそうです = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "できようです",
+     "meaning": {
+      "en": "できようです = a wrong form",
+      "ms": "できようです = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "corrected": "新聞に よると、 来年 新しい 駅が できるそうです。",
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "looks",
+   "context": "A careful comment on a client",
+   "prompt": "先方は今回の提案に前向きな___見受けられます。",
+   "options": [
+    {
+     "text": "ように",
+     "meaning": {
+      "en": "ように = as if, before a verb",
+      "ms": "ように = seolah-olah, sebelum kata kerja"
+     },
+     "why": {
+      "en": "ように fits what the speaker saw or heard.",
+      "ms": "ように sesuai dengan apa yang penutur lihat atau dengar."
+     }
+    },
+    {
+     "text": "ような",
+     "meaning": {
+      "en": "ような = like, before a noun",
+      "ms": "ような = seperti, sebelum kata nama"
+     },
+     "why": {
+      "en": "ような goes before a noun. A verb follows here.",
+      "ms": "ような digunakan sebelum kata nama. Di sini kata kerja mengikutinya."
+     }
+    },
+    {
+     "text": "そうな",
+     "meaning": {
+      "en": "そうな = looking (like)",
+      "ms": "そうな = yang nampak"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-09",
+   "type": "build",
+   "band": 3,
+   "topic": "looks",
+   "context": "Talking about a new colleague",
+   "target": "彼は 若く 見えますが、 もう 四十歳だ そうです。",
+   "distractors": [
+    "見ますが、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-10",
+   "type": "build",
+   "band": 4,
+   "topic": "looks",
+   "context": "Talking about a phone line",
+   "target": "電話が 混み合って いる ようで、 なかなか つながりません。",
+   "distractors": [
+    "そうで、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "degree",
+   "context": "Trying on a shirt",
+   "prompt": "このシャツは私には___。",
+   "options": [
+    {
+     "text": "大きすぎます",
+     "meaning": {
+      "en": "大きすぎます = too big",
+      "ms": "大きすぎます = terlalu besar"
+     },
+     "why": {
+      "en": "大きすぎます gives the right degree.",
+      "ms": "大きすぎます memberi darjah yang betul."
+     }
+    },
+    {
+     "text": "大きいすぎます",
+     "meaning": {
+      "en": "大きいすぎます = a wrong form",
+      "ms": "大きいすぎます = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "大きくすぎます",
+     "meaning": {
+      "en": "大きくすぎます = a wrong form",
+      "ms": "大きくすぎます = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "degree",
+   "context": "After a big dinner",
+   "prompt": "ああ、苦しい。___。",
+   "options": [
+    {
+     "text": "食べすぎました",
+     "meaning": {
+      "en": "食べすぎました = ate too much",
+      "ms": "食べすぎました = makan terlalu banyak"
+     },
+     "why": {
+      "en": "食べすぎました gives the right degree.",
+      "ms": "食べすぎました memberi darjah yang betul."
+     }
+    },
+    {
+     "text": "食べるすぎました",
+     "meaning": {
+      "en": "食べるすぎました = a wrong form",
+      "ms": "食べるすぎました = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "食べてすぎました",
+     "meaning": {
+      "en": "食べてすぎました = a wrong form",
+      "ms": "食べてすぎました = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "degree",
+   "context": "Comparing two years",
+   "prompt": "今年の夏は去年___暑くないです。",
+   "options": [
+    {
+     "text": "ほど",
+     "meaning": {
+      "en": "ほど = so much that; not as ... as",
+      "ms": "ほど = sehingga; tidak se..."
+     },
+     "why": {
+      "en": "ほど gives the right degree.",
+      "ms": "ほど memberi darjah yang betul."
+     }
+    },
+    {
+     "text": "より",
+     "meaning": {
+      "en": "より = than",
+      "ms": "より = daripada"
+     },
+     "why": {
+      "en": "With a negative ending, \"not as ... as\" is ほど.",
+      "ms": "Dengan akhiran negatif, \"tidak se...\" ialah ほど."
+     }
+    },
+    {
+     "text": "だけ",
+     "meaning": {
+      "en": "だけ = only",
+      "ms": "だけ = hanya"
+     },
+     "why": {
+      "en": "だけ has a different meaning here.",
+      "ms": "だけ maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "degree",
+   "context": "Talking about a busy day",
+   "prompt": "今日は水を飲む時間もない___忙しかったです。",
+   "options": [
+    {
+     "text": "ほど",
+     "meaning": {
+      "en": "ほど = so much that; not as ... as",
+      "ms": "ほど = sehingga; tidak se..."
+     },
+     "why": {
+      "en": "ほど gives the right degree.",
+      "ms": "ほど memberi darjah yang betul."
+     }
+    },
+    {
+     "text": "より",
+     "meaning": {
+      "en": "より = than",
+      "ms": "より = daripada"
+     },
+     "why": {
+      "en": "より has a different meaning here.",
+      "ms": "より maknanya lain di sini."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until; even",
+      "ms": "まで = sehingga; malah"
+     },
+     "why": {
+      "en": "まで has a different meaning here.",
+      "ms": "まで maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-15",
+   "type": "fix",
+   "band": 2,
+   "topic": "degree",
+   "context": "Checking a meeting room",
+   "sentence": "いすは 三十 あるので、 [足りて] です。",
+   "options": [
+    {
+     "text": "十分",
+     "meaning": {
+      "en": "十分 = enough",
+      "ms": "十分 = cukup"
+     },
+     "why": {
+      "en": "十分 gives the right degree.",
+      "ms": "十分 memberi darjah yang betul."
+     }
+    },
+    {
+     "text": "あまり",
+     "meaning": {
+      "en": "あまり = not very, with a negative verb",
+      "ms": "あまり = tidak begitu, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "あまり has a different meaning here.",
+      "ms": "あまり maknanya lain di sini."
+     }
+    },
+    {
+     "text": "ずいぶん",
+     "meaning": {
+      "en": "ずいぶん = quite, more than expected",
+      "ms": "ずいぶん = agak, lebih daripada jangkaan"
+     },
+     "why": {
+      "en": "ずいぶん has a different meaning here.",
+      "ms": "ずいぶん maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "いすは 三十 あるので、 十分 です。",
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-16",
+   "type": "fix",
+   "band": 3,
+   "topic": "degree",
+   "context": "Talking about a long email",
+   "sentence": "この メールは [長いすぎて]、 読む 気に なりません。",
+   "options": [
+    {
+     "text": "長すぎて",
+     "meaning": {
+      "en": "長すぎて = too long, and so",
+      "ms": "長すぎて = terlalu panjang, lalu"
+     },
+     "why": {
+      "en": "長すぎて gives the right degree.",
+      "ms": "長すぎて memberi darjah yang betul."
+     }
+    },
+    {
+     "text": "長くすぎて",
+     "meaning": {
+      "en": "長くすぎて = a wrong form",
+      "ms": "長くすぎて = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "長すぎ",
+     "meaning": {
+      "en": "長すぎ = too long (cut short)",
+      "ms": "長すぎ = terlalu panjang (tergantung)"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "corrected": "この メールは 長すぎて、 読む 気に なりません。",
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-17",
+   "type": "fix",
+   "band": 4,
+   "topic": "degree",
+   "context": "A market report",
+   "sentence": "高齢化に ともない、 介護サービスの 需要は [もっとも] 高まるだろう。",
+   "options": [
+    {
+     "text": "ますます",
+     "meaning": {
+      "en": "ますます = more and more",
+      "ms": "ますます = semakin"
+     },
+     "why": {
+      "en": "ますます gives the right degree.",
+      "ms": "ますます memberi darjah yang betul."
+     }
+    },
+    {
+     "text": "やや",
+     "meaning": {
+      "en": "やや = slightly (formal)",
+      "ms": "やや = sedikit (rasmi)"
+     },
+     "why": {
+      "en": "やや doesn't fit the facts here.",
+      "ms": "やや tidak sesuai dengan fakta di sini."
+     }
+    },
+    {
+     "text": "あまり",
+     "meaning": {
+      "en": "あまり = not very, with a negative verb",
+      "ms": "あまり = tidak begitu, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "あまり needs a negative verb.",
+      "ms": "あまり memerlukan kata kerja negatif."
+     }
+    }
+   ],
+   "corrected": "高齢化に ともない、 介護サービスの 需要は ますます 高まるだろう。",
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-18",
+   "type": "choose",
+   "band": 4,
+   "topic": "degree",
+   "context": "Careful feedback on a report",
+   "prompt": "内容は申し分ないのですが、前置きが___長いように感じました。",
+   "options": [
+    {
+     "text": "やや",
+     "meaning": {
+      "en": "やや = slightly (formal)",
+      "ms": "やや = sedikit (rasmi)"
+     },
+     "why": {
+      "en": "やや gives the right degree.",
+      "ms": "やや memberi darjah yang betul."
+     }
+    },
+    {
+     "text": "ますます",
+     "meaning": {
+      "en": "ますます = more and more",
+      "ms": "ますます = semakin"
+     },
+     "why": {
+      "en": "ますます has a different meaning here.",
+      "ms": "ますます maknanya lain di sini."
+     }
+    },
+    {
+     "text": "あまり",
+     "meaning": {
+      "en": "あまり = not very, with a negative verb",
+      "ms": "あまり = tidak begitu, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "あまり needs a negative verb.",
+      "ms": "あまり memerlukan kata kerja negatif."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-19",
+   "type": "build",
+   "band": 2,
+   "topic": "degree",
+   "context": "Talking about a drink",
+   "target": "この お茶は 熱すぎて、 まだ 飲めません。",
+   "distractors": [
+    "熱いすぎて、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-20",
+   "type": "build",
+   "band": 4,
+   "topic": "degree",
+   "context": "Talking about a result",
+   "target": "予想して いたほど 反対の 声は 多く ありませんでした。",
+   "distractors": [
+    "いたまで"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  },
+  {
+   "id": "ja-describing-21",
+   "type": "choose",
+   "band": 2,
+   "topic": "manner",
+   "context": "Talking about tomorrow",
+   "prompt": "明日は朝___起きてください。",
+   "options": [
+    {
+     "text": "早く",
+     "meaning": {
+      "en": "早く = early, quickly",
+      "ms": "早く = awal, cepat"
+     },
+     "why": {
+      "en": "早く is the right form before a verb.",
+      "ms": "早く ialah bentuk yang betul sebelum kata kerja."
+     }
+    },
+    {
+     "text": "早い",
+     "meaning": {
+      "en": "早い = early, quick (before a noun)",
+      "ms": "早い = awal, cepat (sebelum kata nama)"
+     },
+     "why": {
+      "en": "早い describes a noun. Before a verb, use 早く.",
+      "ms": "早い menerangkan kata nama. Sebelum kata kerja, guna 早く."
+     }
+    },
+    {
+     "text": "早いに",
+     "meaning": {
+      "en": "早いに = a wrong form",
+      "ms": "早いに = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく.",
+    "ms": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく."
+   }
+  },
+  {
+   "id": "ja-describing-22",
+   "type": "choose",
+   "band": 2,
+   "topic": "manner",
+   "context": "Cleaning up after class",
+   "prompt": "教室を___掃除しましょう。",
+   "options": [
+    {
+     "text": "きれいに",
+     "meaning": {
+      "en": "きれいに = neatly, cleanly",
+      "ms": "きれいに = dengan kemas, bersih"
+     },
+     "why": {
+      "en": "きれいに is the right form before a verb.",
+      "ms": "きれいに ialah bentuk yang betul sebelum kata kerja."
+     }
+    },
+    {
+     "text": "きれいな",
+     "meaning": {
+      "en": "きれいな = neat, clean (before a noun)",
+      "ms": "きれいな = kemas, bersih (sebelum kata nama)"
+     },
+     "why": {
+      "en": "きれいな describes a noun. Before a verb, use きれいに.",
+      "ms": "きれいな menerangkan kata nama. Sebelum kata kerja, guna きれいに."
+     }
+    },
+    {
+     "text": "きれいく",
+     "meaning": {
+      "en": "きれいく = a wrong form",
+      "ms": "きれいく = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく.",
+    "ms": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく."
+   }
+  },
+  {
+   "id": "ja-describing-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "manner",
+   "context": "Praising a speaker",
+   "prompt": "山本さんは英語をとても___話します。",
+   "options": [
+    {
+     "text": "上手に",
+     "meaning": {
+      "en": "上手に = well, with skill",
+      "ms": "上手に = dengan mahir"
+     },
+     "why": {
+      "en": "上手に is the right form before a verb.",
+      "ms": "上手に ialah bentuk yang betul sebelum kata kerja."
+     }
+    },
+    {
+     "text": "上手な",
+     "meaning": {
+      "en": "上手な = skilled (before a noun)",
+      "ms": "上手な = mahir (sebelum kata nama)"
+     },
+     "why": {
+      "en": "上手な describes a noun. Before a verb, use 上手に.",
+      "ms": "上手な menerangkan kata nama. Sebelum kata kerja, guna 上手に."
+     }
+    },
+    {
+     "text": "上手だ",
+     "meaning": {
+      "en": "上手だ = is skilled",
+      "ms": "上手だ = mahir"
+     },
+     "why": {
+      "en": "上手だ describes a noun. Before a verb, use 上手に.",
+      "ms": "上手だ menerangkan kata nama. Sebelum kata kerja, guna 上手に."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく.",
+    "ms": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく."
+   }
+  },
+  {
+   "id": "ja-describing-24",
+   "type": "choose",
+   "band": 4,
+   "topic": "manner",
+   "context": "Minutes of a meeting",
+   "prompt": "導入の時期については、___検討する必要がある。",
+   "options": [
+    {
+     "text": "慎重に",
+     "meaning": {
+      "en": "慎重に = with care",
+      "ms": "慎重に = dengan cermat"
+     },
+     "why": {
+      "en": "慎重に is the right form before a verb.",
+      "ms": "慎重に ialah bentuk yang betul sebelum kata kerja."
+     }
+    },
+    {
+     "text": "慎重な",
+     "meaning": {
+      "en": "慎重な = careful (before a noun)",
+      "ms": "慎重な = cermat (sebelum kata nama)"
+     },
+     "why": {
+      "en": "慎重な describes a noun. Before a verb, use 慎重に.",
+      "ms": "慎重な menerangkan kata nama. Sebelum kata kerja, guna 慎重に."
+     }
+    },
+    {
+     "text": "慎重く",
+     "meaning": {
+      "en": "慎重く = a wrong form",
+      "ms": "慎重く = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく.",
+    "ms": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく."
+   }
+  },
+  {
+   "id": "ja-describing-25",
+   "type": "fix",
+   "band": 2,
+   "topic": "manner",
+   "context": "Asking children in a library",
+   "sentence": "ここでは [静かな] 話して ください。",
+   "options": [
+    {
+     "text": "静かに",
+     "meaning": {
+      "en": "静かに = quietly",
+      "ms": "静かに = dengan senyap"
+     },
+     "why": {
+      "en": "静かに is the right form before a verb.",
+      "ms": "静かに ialah bentuk yang betul sebelum kata kerja."
+     }
+    },
+    {
+     "text": "静かく",
+     "meaning": {
+      "en": "静かく = a wrong form",
+      "ms": "静かく = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "静かで",
+     "meaning": {
+      "en": "静かで = quiet, and",
+      "ms": "静かで = senyap, dan"
+     },
+     "why": {
+      "en": "静かで has a different meaning here.",
+      "ms": "静かで maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "ここでは 静かに 話して ください。",
+   "rule": {
+    "en": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく.",
+    "ms": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく."
+   }
+  },
+  {
+   "id": "ja-describing-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "manner",
+   "context": "Talking about sleep",
+   "sentence": "昨日は 疲れて いたので、 [いいに] 眠れました。",
+   "options": [
+    {
+     "text": "よく",
+     "meaning": {
+      "en": "よく = well; often",
+      "ms": "よく = dengan baik; kerap"
+     },
+     "why": {
+      "en": "よく is the right form before a verb.",
+      "ms": "よく ialah bentuk yang betul sebelum kata kerja."
+     }
+    },
+    {
+     "text": "いく",
+     "meaning": {
+      "en": "いく = a wrong form of よく",
+      "ms": "いく = bentuk salah bagi よく"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "よくて",
+     "meaning": {
+      "en": "よくて = good, and",
+      "ms": "よくて = bagus, dan"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "corrected": "昨日は 疲れて いたので、 よく 眠れました。",
+   "rule": {
+    "en": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく.",
+    "ms": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく."
+   }
+  },
+  {
+   "id": "ja-describing-27",
+   "type": "build",
+   "band": 3,
+   "topic": "manner",
+   "context": "Talking about a document",
+   "target": "大事な ところは 赤く 書いて おきました。",
+   "distractors": [
+    "赤いに"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく.",
+    "ms": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく."
+   }
+  },
+  {
+   "id": "ja-describing-28",
+   "type": "build",
+   "band": 4,
+   "topic": "manner",
+   "context": "A plan for a new service",
+   "target": "お客様がより 簡単に 予約できる 仕組みを 作ります。",
+   "distractors": [
+    "簡単な"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく.",
+    "ms": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく."
+   }
+  },
+  {
+   "id": "ja-describing-29",
+   "type": "choose",
+   "band": 2,
+   "topic": "feelings",
+   "context": "Talking about your own trip",
+   "prompt": "私は来年、日本へ___。",
+   "options": [
+    {
+     "text": "行きたいです",
+     "meaning": {
+      "en": "行きたいです = I want to go",
+      "ms": "行きたいです = saya ingin pergi"
+     },
+     "why": {
+      "en": "行きたいです fits whose feeling it is.",
+      "ms": "行きたいです sesuai dengan perasaan siapa."
+     }
+    },
+    {
+     "text": "行きたがっています",
+     "meaning": {
+      "en": "行きたがっています = someone wants to go",
+      "ms": "行きたがっています = seseorang ingin pergi"
+     },
+     "why": {
+      "en": "行きたがっています is for another person's feeling. Here it is mine.",
+      "ms": "行きたがっています untuk perasaan orang lain. Di sini perasaan sendiri."
+     }
+    },
+    {
+     "text": "行きたいがります",
+     "meaning": {
+      "en": "行きたいがります = a wrong form",
+      "ms": "行きたいがります = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change.",
+    "ms": "うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. \"Suka\" dan \"mahu\" dalam bahasa Melayu tidak berubah."
+   }
+  },
+  {
+   "id": "ja-describing-30",
+   "type": "choose",
+   "band": 3,
+   "topic": "feelings",
+   "context": "Talking about your son",
+   "prompt": "息子は遊園地に___います。",
+   "options": [
+    {
+     "text": "行きたがって",
+     "meaning": {
+      "en": "行きたがって = wanting to go (another person)",
+      "ms": "行きたがって = ingin pergi (orang lain)"
+     },
+     "why": {
+      "en": "行きたがって fits whose feeling it is.",
+      "ms": "行きたがって sesuai dengan perasaan siapa."
+     }
+    },
+    {
+     "text": "行きたくて",
+     "meaning": {
+      "en": "行きたくて = wanting to go (me)",
+      "ms": "行きたくて = ingin pergi (saya)"
+     },
+     "why": {
+      "en": "行きたくて is for my own feeling. Here it is another person's.",
+      "ms": "行きたくて untuk perasaan sendiri. Di sini perasaan orang lain."
+     }
+    },
+    {
+     "text": "行きたいで",
+     "meaning": {
+      "en": "行きたいで = a wrong form",
+      "ms": "行きたいで = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change.",
+    "ms": "うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. \"Suka\" dan \"mahu\" dalam bahasa Melayu tidak berubah."
+   }
+  },
+  {
+   "id": "ja-describing-31",
+   "type": "choose",
+   "band": 3,
+   "topic": "feelings",
+   "context": "The dog hurt its leg",
+   "prompt": "犬が足を___います。病院へ連れて行きます。",
+   "options": [
+    {
+     "text": "痛がって",
+     "meaning": {
+      "en": "痛がって = showing that it hurts",
+      "ms": "痛がって = menunjukkan rasa sakit"
+     },
+     "why": {
+      "en": "痛がって fits whose feeling it is.",
+      "ms": "痛がって sesuai dengan perasaan siapa."
+     }
+    },
+    {
+     "text": "痛くて",
+     "meaning": {
+      "en": "痛くて = it hurts (me), and",
+      "ms": "痛くて = (saya) sakit, lalu"
+     },
+     "why": {
+      "en": "痛くて is for my own feeling. Here it is another person's.",
+      "ms": "痛くて untuk perasaan sendiri. Di sini perasaan orang lain."
+     }
+    },
+    {
+     "text": "痛んで",
+     "meaning": {
+      "en": "痛んで = aching; going bad",
+      "ms": "痛んで = berdenyut; rosak"
+     },
+     "why": {
+      "en": "痛んで has a different meaning here.",
+      "ms": "痛んで maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change.",
+    "ms": "うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. \"Suka\" dan \"mahu\" dalam bahasa Melayu tidak berubah."
+   }
+  },
+  {
+   "id": "ja-describing-32",
+   "type": "choose",
+   "band": 2,
+   "topic": "feelings",
+   "context": "Talking about a hobby",
+   "prompt": "私は日本の歴史に___。",
+   "options": [
+    {
+     "text": "興味があります",
+     "meaning": {
+      "en": "興味があります = I'm interested",
+      "ms": "興味があります = saya berminat"
+     },
+     "why": {
+      "en": "興味があります fits whose feeling it is.",
+      "ms": "興味があります sesuai dengan perasaan siapa."
+     }
+    },
+    {
+     "text": "おもしろいです",
+     "meaning": {
+      "en": "おもしろいです = it's interesting",
+      "ms": "おもしろいです = menarik"
+     },
+     "why": {
+      "en": "おもしろいです has a different meaning here.",
+      "ms": "おもしろいです maknanya lain di sini."
+     }
+    },
+    {
+     "text": "興味です",
+     "meaning": {
+      "en": "興味です = it is an interest (not said)",
+      "ms": "興味です = \"ialah minat\" (tidak disebut begitu)"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change.",
+    "ms": "うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. \"Suka\" dan \"mahu\" dalam bahasa Melayu tidak berubah."
+   }
+  },
+  {
+   "id": "ja-describing-33",
+   "type": "fix",
+   "band": 2,
+   "topic": "feelings",
+   "context": "Talking about a long talk",
+   "sentence": "話が 長くて、 とても [退屈の] 時間でした。",
+   "options": [
+    {
+     "text": "退屈な",
+     "meaning": {
+      "en": "退屈な = boring",
+      "ms": "退屈な = membosankan"
+     },
+     "why": {
+      "en": "退屈な fits whose feeling it is.",
+      "ms": "退屈な sesuai dengan perasaan siapa."
+     }
+    },
+    {
+     "text": "退屈だ",
+     "meaning": {
+      "en": "退屈だ = is boring",
+      "ms": "退屈だ = membosankan"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "退屈く",
+     "meaning": {
+      "en": "退屈く = a wrong form",
+      "ms": "退屈く = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "corrected": "話が 長くて、 とても 退屈な 時間でした。",
+   "rule": {
+    "en": "うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change.",
+    "ms": "うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. \"Suka\" dan \"mahu\" dalam bahasa Melayu tidak berubah."
+   }
+  },
+  {
+   "id": "ja-describing-34",
+   "type": "fix",
+   "band": 3,
+   "topic": "feelings",
+   "context": "Talking about a present",
+   "sentence": "母は プレゼントを もらって、 とても [うれしくて] いました。",
+   "options": [
+    {
+     "text": "うれしがって",
+     "meaning": {
+      "en": "うれしがって = showing that they're happy",
+      "ms": "うれしがって = menunjukkan rasa gembira"
+     },
+     "why": {
+      "en": "うれしがって fits whose feeling it is.",
+      "ms": "うれしがって sesuai dengan perasaan siapa."
+     }
+    },
+    {
+     "text": "うれしいで",
+     "meaning": {
+      "en": "うれしいで = a wrong form",
+      "ms": "うれしいで = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "うれしさ",
+     "meaning": {
+      "en": "うれしさ = happiness",
+      "ms": "うれしさ = kegembiraan"
+     },
+     "why": {
+      "en": "うれしさ has a different meaning here.",
+      "ms": "うれしさ maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "母は プレゼントを もらって、 とても うれしがって いました。",
+   "rule": {
+    "en": "うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change.",
+    "ms": "うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. \"Suka\" dan \"mahu\" dalam bahasa Melayu tidak berubah."
+   }
+  },
+  {
+   "id": "ja-describing-35",
+   "type": "fix",
+   "band": 4,
+   "topic": "feelings",
+   "context": "A client's reaction in a report",
+   "sentence": "お客様は 納期の 遅れを 大変 [心配で] いらっしゃいました。",
+   "options": [
+    {
+     "text": "心配して",
+     "meaning": {
+      "en": "心配して = worrying",
+      "ms": "心配して = risau"
+     },
+     "why": {
+      "en": "心配して fits whose feeling it is.",
+      "ms": "心配して sesuai dengan perasaan siapa."
+     }
+    },
+    {
+     "text": "心配な",
+     "meaning": {
+      "en": "心配な = worrying (before a noun)",
+      "ms": "心配な = merisaukan (sebelum kata nama)"
+     },
+     "why": {
+      "en": "心配な describes a noun. Before a verb, use 心配して.",
+      "ms": "心配な menerangkan kata nama. Sebelum kata kerja, guna 心配して."
+     }
+    },
+    {
+     "text": "心配に",
+     "meaning": {
+      "en": "心配に = into worry",
+      "ms": "心配に = menjadi risau"
+     },
+     "why": {
+      "en": "心配に has a different meaning here.",
+      "ms": "心配に maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "お客様は 納期の 遅れを 大変 心配して いらっしゃいました。",
+   "rule": {
+    "en": "うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change.",
+    "ms": "うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. \"Suka\" dan \"mahu\" dalam bahasa Melayu tidak berubah."
+   }
+  },
+  {
+   "id": "ja-describing-36",
+   "type": "choose",
+   "band": 4,
+   "topic": "feelings",
+   "context": "A formal reply to good news",
+   "prompt": "このたびのご受賞を、心より___。",
+   "options": [
+    {
+     "text": "お喜び申し上げます",
+     "meaning": {
+      "en": "お喜び申し上げます = I offer my congratulations",
+      "ms": "お喜び申し上げます = saya mengucapkan tahniah"
+     },
+     "why": {
+      "en": "お喜び申し上げます fits whose feeling it is.",
+      "ms": "お喜び申し上げます sesuai dengan perasaan siapa."
+     }
+    },
+    {
+     "text": "お喜びになります",
+     "meaning": {
+      "en": "お喜びになります = the other person is pleased",
+      "ms": "お喜びになります = orang itu gembira"
+     },
+     "why": {
+      "en": "お喜びになります says that the other person is pleased. Here I send my own good wishes.",
+      "ms": "お喜びになります bermaksud orang itu gembira. Di sini saya menyampaikan ucapan saya."
+     }
+    },
+    {
+     "text": "喜ばせていただきます",
+     "meaning": {
+      "en": "喜ばせていただきます = I'll make someone happy",
+      "ms": "喜ばせていただきます = saya akan menggembirakan orang"
+     },
+     "why": {
+      "en": "喜ばせていただきます has a different meaning here.",
+      "ms": "喜ばせていただきます maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change.",
+    "ms": "うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. \"Suka\" dan \"mahu\" dalam bahasa Melayu tidak berubah."
+   }
+  },
+  {
+   "id": "ja-describing-37",
+   "type": "build",
+   "band": 4,
+   "topic": "feelings",
+   "context": "Talking about a colleague's worry",
+   "target": "新人の 田中さんは 失敗を 怖がって いる ようです。",
+   "distractors": [
+    "怖くて"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "うれしい, 痛い, 〜たい are for my own feelings. For another person, use がる or そう, or say と言っています. Malay suka and mahu don't change.",
+    "ms": "うれしい, 痛い, 〜たい untuk perasaan sendiri. Untuk orang lain guna がる atau そう, atau と言っています. \"Suka\" dan \"mahu\" dalam bahasa Melayu tidak berubah."
+   }
+  },
+  {
+   "id": "ja-describing-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "done",
+   "context": "Talking about your travels",
+   "prompt": "京都に三回___。",
+   "options": [
+    {
+     "text": "行ったことがあります",
+     "meaning": {
+      "en": "行ったことがあります = I have been",
+      "ms": "行ったことがあります = saya pernah pergi"
+     },
+     "why": {
+      "en": "行ったことがあります fits an experience or a time.",
+      "ms": "行ったことがあります sesuai dengan pengalaman atau masa."
+     }
+    },
+    {
+     "text": "行くことがあります",
+     "meaning": {
+      "en": "行くことがあります = I sometimes go",
+      "ms": "行くことがあります = saya kadang-kadang pergi"
+     },
+     "why": {
+      "en": "行くことがあります means it sometimes happens.",
+      "ms": "行くことがあります bermaksud kadang-kadang berlaku."
+     }
+    },
+    {
+     "text": "行ってことがあります",
+     "meaning": {
+      "en": "行ってことがあります = a wrong form",
+      "ms": "行ってことがあります = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens.",
+    "ms": "Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku."
+   }
+  },
+  {
+   "id": "ja-describing-39",
+   "type": "choose",
+   "band": 2,
+   "topic": "done",
+   "context": "A colleague asks about yesterday",
+   "prompt": "昨日、カレーを___。",
+   "options": [
+    {
+     "text": "食べました",
+     "meaning": {
+      "en": "食べました = ate",
+      "ms": "食べました = sudah makan"
+     },
+     "why": {
+      "en": "食べました fits an experience or a time.",
+      "ms": "食べました sesuai dengan pengalaman atau masa."
+     }
+    },
+    {
+     "text": "食べたことがあります",
+     "meaning": {
+      "en": "食べたことがあります = have eaten before",
+      "ms": "食べたことがあります = pernah makan"
+     },
+     "why": {
+      "en": "The sentence has a clear time, so use the plain past.",
+      "ms": "Ayat ini ada masa yang jelas, jadi guna bentuk lampau biasa."
+     }
+    },
+    {
+     "text": "食べることがあります",
+     "meaning": {
+      "en": "食べることがあります = sometimes eat",
+      "ms": "食べることがあります = kadang-kadang makan"
+     },
+     "why": {
+      "en": "食べることがあります means it sometimes happens.",
+      "ms": "食べることがあります bermaksud kadang-kadang berlaku."
+     }
+    }
+   ],
+   "rule": {
+    "en": "た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens.",
+    "ms": "Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku."
+   }
+  },
+  {
+   "id": "ja-describing-40",
+   "type": "choose",
+   "band": 3,
+   "topic": "done",
+   "context": "Asking about a food",
+   "prompt": "ドリアンを___ことがありますか。",
+   "options": [
+    {
+     "text": "食べた",
+     "meaning": {
+      "en": "食べた = have eaten",
+      "ms": "食べた = pernah makan"
+     },
+     "why": {
+      "en": "食べた fits an experience or a time.",
+      "ms": "食べた sesuai dengan pengalaman atau masa."
+     }
+    },
+    {
+     "text": "食べて",
+     "meaning": {
+      "en": "食べて = eating, and",
+      "ms": "食べて = makan, lalu"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "食べる",
+     "meaning": {
+      "en": "食べる = eat",
+      "ms": "食べる = makan"
+     },
+     "why": {
+      "en": "食べることがありますか asks whether you sometimes eat it.",
+      "ms": "食べることがありますか bertanya sama ada anda kadang-kadang memakannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens.",
+    "ms": "Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku."
+   }
+  },
+  {
+   "id": "ja-describing-41",
+   "type": "fix",
+   "band": 2,
+   "topic": "done",
+   "context": "Talking about sport",
+   "sentence": "スキーは 一度も [する] ことが ありません。",
+   "options": [
+    {
+     "text": "した",
+     "meaning": {
+      "en": "した = have done",
+      "ms": "した = pernah buat"
+     },
+     "why": {
+      "en": "した fits an experience or a time.",
+      "ms": "した sesuai dengan pengalaman atau masa."
+     }
+    },
+    {
+     "text": "して",
+     "meaning": {
+      "en": "して = doing, and",
+      "ms": "して = buat, lalu"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "しない",
+     "meaning": {
+      "en": "しない = not do",
+      "ms": "しない = tidak buat"
+     },
+     "why": {
+      "en": "しない has a different meaning here.",
+      "ms": "しない maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "スキーは 一度も した ことが ありません。",
+   "rule": {
+    "en": "た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens.",
+    "ms": "Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku."
+   }
+  },
+  {
+   "id": "ja-describing-42",
+   "type": "fix",
+   "band": 3,
+   "topic": "done",
+   "context": "Talking about a train line",
+   "sentence": "この 電車は ときどき [遅れた] ことが あります。",
+   "options": [
+    {
+     "text": "遅れる",
+     "meaning": {
+      "en": "遅れる = be late (sometimes)",
+      "ms": "遅れる = lewat (kadang-kadang)"
+     },
+     "why": {
+      "en": "遅れる fits an experience or a time.",
+      "ms": "遅れる sesuai dengan pengalaman atau masa."
+     }
+    },
+    {
+     "text": "遅れて",
+     "meaning": {
+      "en": "遅れて = late, and",
+      "ms": "遅れて = lewat, lalu"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "遅れ",
+     "meaning": {
+      "en": "遅れ = a delay",
+      "ms": "遅れ = kelewatan"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "corrected": "この 電車は ときどき 遅れる ことが あります。",
+   "rule": {
+    "en": "た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens.",
+    "ms": "Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku."
+   }
+  },
+  {
+   "id": "ja-describing-43",
+   "type": "choose",
+   "band": 4,
+   "topic": "done",
+   "context": "A job interview",
+   "prompt": "海外の取引先と価格交渉を___経験があります。",
+   "options": [
+    {
+     "text": "担当した",
+     "meaning": {
+      "en": "担当した = was in charge of",
+      "ms": "担当した = bertanggungjawab atas"
+     },
+     "why": {
+      "en": "担当した fits an experience or a time.",
+      "ms": "担当した sesuai dengan pengalaman atau masa."
+     }
+    },
+    {
+     "text": "担当して",
+     "meaning": {
+      "en": "担当して = being in charge, and",
+      "ms": "担当して = bertanggungjawab, lalu"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "担当し",
+     "meaning": {
+      "en": "担当し = being in charge (written)",
+      "ms": "担当し = bertanggungjawab (bertulis)"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens.",
+    "ms": "Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku."
+   }
+  },
+  {
+   "id": "ja-describing-44",
+   "type": "build",
+   "band": 2,
+   "topic": "done",
+   "context": "Talking about one meeting years ago",
+   "target": "有名な 歌手に 会った ことが あります。",
+   "distractors": [
+    "会う"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens.",
+    "ms": "Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku."
+   }
+  },
+  {
+   "id": "ja-describing-45",
+   "type": "build",
+   "band": 4,
+   "topic": "done",
+   "context": "Asking an expert",
+   "target": "これまでに 同じような 事例を 扱われた ことは ございますか。",
+   "distractors": [
+    "扱う"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "た form + ことがある = have done before. With a time such as 昨日, use plain past. Dictionary form + ことがある = it sometimes happens.",
+    "ms": "Bentuk た + ことがある = pernah. Dengan masa seperti 昨日, guna bentuk lampau biasa. Bentuk kamus + ことがある = kadang-kadang berlaku."
+   }
+  },
+  {
+   "id": "ja-describing-46",
+   "type": "choose",
+   "band": 4,
+   "topic": "looks",
+   "context": "Looking at the figures yourself",
+   "prompt": "在庫表を見るかぎり、来月分は足りそうで、問題は___です。",
+   "options": [
+    {
+     "text": "なさそう",
+     "meaning": {
+      "en": "なさそう = it doesn't look as if there is any",
+      "ms": "なさそう = nampaknya tiada"
+     },
+     "why": {
+      "en": "なさそう fits what the speaker saw or heard.",
+      "ms": "なさそう sesuai dengan apa yang penutur lihat atau dengar."
+     }
+    },
+    {
+     "text": "ないそう",
+     "meaning": {
+      "en": "ないそう = I hear there is none",
+      "ms": "ないそう = dengarnya tiada"
+     },
+     "why": {
+      "en": "ないそう is something you heard from others. Here you see it yourself.",
+      "ms": "ないそう ialah sesuatu yang didengar daripada orang. Di sini anda melihatnya sendiri."
+     }
+    },
+    {
+     "text": "なくそう",
+     "meaning": {
+      "en": "なくそう = a wrong form here",
+      "ms": "なくそう = bentuk salah di sini"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or な + そう = it looks (おいしそう). Full form + そう = I hear (おいしいそう). いい → よさそう. みたい, よう = like; seems.",
+    "ms": "Buang い atau な + そう = nampaknya (おいしそう). Bentuk penuh + そう = dengarnya (おいしいそう). いい → よさそう. みたい, よう = macam; nampaknya."
+   }
+  },
+  {
+   "id": "ja-describing-47",
+   "type": "choose",
+   "band": 4,
+   "topic": "manner",
+   "context": "A comment in a budget meeting",
+   "prompt": "来期の売り上げは、___見積もるべきだと思います。",
+   "options": [
+    {
+     "text": "控えめに",
+     "meaning": {
+      "en": "控えめに = modestly, in small amounts",
+      "ms": "控えめに = secara sederhana"
+     },
+     "why": {
+      "en": "控えめに is the right form before a verb.",
+      "ms": "控えめに ialah bentuk yang betul sebelum kata kerja."
+     }
+    },
+    {
+     "text": "控えめな",
+     "meaning": {
+      "en": "控えめな = modest (before a noun)",
+      "ms": "控えめな = sederhana (sebelum kata nama)"
+     },
+     "why": {
+      "en": "控えめな describes a noun. Before a verb, use 控えめに.",
+      "ms": "控えめな menerangkan kata nama. Sebelum kata kerja, guna 控えめに."
+     }
+    },
+    {
+     "text": "控えめく",
+     "meaning": {
+      "en": "控えめく = a wrong form",
+      "ms": "控えめく = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく.",
+    "ms": "い → く (早い → 早く), な → に (きれいな → きれいに). いい → よく."
+   }
+  },
+  {
+   "id": "ja-describing-48",
+   "type": "choose",
+   "band": 4,
+   "topic": "degree",
+   "context": "A news report on a sale",
+   "prompt": "初日は会場に人が___ほど集まった。",
+   "options": [
+    {
+     "text": "あふれる",
+     "meaning": {
+      "en": "あふれる = to overflow",
+      "ms": "あふれる = melimpah"
+     },
+     "why": {
+      "en": "あふれる gives the right degree.",
+      "ms": "あふれる memberi darjah yang betul."
+     }
+    },
+    {
+     "text": "あふれて",
+     "meaning": {
+      "en": "あふれて = overflowing, and",
+      "ms": "あふれて = melimpah, lalu"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "あふれた",
+     "meaning": {
+      "en": "あふれた = overflowed",
+      "ms": "あふれた = telah melimpah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Drop い or ます + すぎる = too much. 十分 = enough. あまり + negative = not very. ほど = so much that; not as ... as.",
+    "ms": "Buang い atau ます + すぎる = terlalu. 十分 = cukup. あまり + negatif = tidak begitu. ほど = sehingga; tidak se..."
+   }
+  }
+ ]
+}

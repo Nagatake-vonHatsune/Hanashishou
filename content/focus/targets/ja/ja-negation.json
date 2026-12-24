@@ -1,0 +1,1976 @@
+{
+ "id": "ja-negation",
+ "kind": "grammar",
+ "icon": "🚫",
+ "order": 11,
+ "group": "trouble",
+ "title": {
+  "en": "No, not all, without, only",
+  "ja": "「いいえ」「全部ではない」「〜ないで」「しか」",
+  "ja_en": "No, not all, without, only",
+  "ms": "Tidak, bukan semua, tanpa, hanya"
+ },
+ "summary": {
+  "en": "Answering 〜ませんか, ないで or なくて, 全員が〜わけではない, and しか with a negative verb. In Japanese はい can mean \"you're right, I don't\".",
+  "ja": "「〜ないんですか」への答え、「ないで」と「なくて」、「〜わけではない」、「しか〜ない」。日本語の「はい」は「その通り、しません」の意味にもなります。",
+  "ja_en": "Answers to negative questions, naide vs nakute, wake de wa nai, shika. \"Hai\" can also mean \"right, I don't\".",
+  "ms": "Menjawab soalan negatif, ないで atau なくて, \"bukan semua\", dan しか. Dalam bahasa Jepun, はい boleh bermaksud \"betul, saya tidak\"."
+ },
+ "topics": {
+  "answers": {
+   "en": "Answering \"don't you ...?\"",
+   "ja": "「〜ないんですか」への答え",
+   "ja_en": "Answering \"don't you?\"",
+   "ms": "Menjawab soalan negatif"
+  },
+  "naide": {
+   "en": "ないで, なくて or ずに?",
+   "ja": "ないで・なくて・ずに",
+   "ja_en": "naide, nakute, zu ni",
+   "ms": "ないで, なくて atau ずに?"
+  },
+  "partial": {
+   "en": "Not all, not always, hardly",
+   "ja": "全部ではない・いつもではない・ほとんど〜ない",
+   "ja_en": "Not all, not always, hardly",
+   "ms": "Bukan semua, tidak selalu, hampir tidak"
+  },
+  "shika": {
+   "en": "Only: しか, だけ",
+   "ja": "「しか」と「だけ」",
+   "ja_en": "Only",
+   "ms": "Hanya: しか, だけ"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-negation-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"コーヒー、飲まないんですか。\" You never drink coffee.",
+   "prompt": "___。お茶が好きなんです。",
+   "options": [
+    {
+     "text": "はい、飲みません",
+     "meaning": {
+      "en": "はい、飲みません = right, I don't drink it",
+      "ms": "はい、飲みません = betul, saya tak minum"
+     },
+     "why": {
+      "en": "The answer agrees or disagrees with what was asked.",
+      "ms": "Jawapan ini bersetuju atau tidak bersetuju dengan soalan."
+     }
+    },
+    {
+     "text": "いいえ、飲みません",
+     "meaning": {
+      "en": "いいえ、飲みません = a mixed answer: いいえ would mean \"I do\"",
+      "ms": "いいえ、飲みません = jawapan bercampur; いいえ bermaksud \"saya minum\""
+     },
+     "why": {
+      "en": "いいえ and what follows don't agree with the question that was asked.",
+      "ms": "いいえ dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    },
+    {
+     "text": "はい、飲みます",
+     "meaning": {
+      "en": "はい、飲みます = a mixed answer: はい would mean \"I don't\"",
+      "ms": "はい、飲みます = jawapan bercampur; はい bermaksud \"saya tak minum\""
+     },
+     "why": {
+      "en": "はい and what follows don't agree with the question that was asked.",
+      "ms": "はい dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do).",
+    "ms": "はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum)."
+   }
+  },
+  {
+   "id": "ja-negation-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"明日のパーティー、行かないんですか。\" You are going.",
+   "prompt": "___よ。楽しみです。",
+   "options": [
+    {
+     "text": "いいえ、行きます",
+     "meaning": {
+      "en": "いいえ、行きます = no, I am going",
+      "ms": "いいえ、行きます = bukan, saya pergi"
+     },
+     "why": {
+      "en": "The answer agrees or disagrees with what was asked.",
+      "ms": "Jawapan ini bersetuju atau tidak bersetuju dengan soalan."
+     }
+    },
+    {
+     "text": "はい、行きます",
+     "meaning": {
+      "en": "はい、行きます = a mixed answer to 行かないんですか",
+      "ms": "はい、行きます = jawapan bercampur bagi 行かないんですか"
+     },
+     "why": {
+      "en": "はい and what follows don't agree with the question that was asked.",
+      "ms": "はい dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    },
+    {
+     "text": "いいえ、行きません",
+     "meaning": {
+      "en": "いいえ、行きません = a mixed answer to 行かないんですか",
+      "ms": "いいえ、行きません = jawapan bercampur bagi 行かないんですか"
+     },
+     "why": {
+      "en": "いいえ and what follows don't agree with the question that was asked.",
+      "ms": "いいえ dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do).",
+    "ms": "はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum)."
+   }
+  },
+  {
+   "id": "ja-negation-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"お昼、一緒に食べませんか。\" You want to join.",
+   "prompt": "___。どこに行きましょうか。",
+   "options": [
+    {
+     "text": "ええ、ぜひ",
+     "meaning": {
+      "en": "ええ、ぜひ = yes, I'd love to",
+      "ms": "ええ、ぜひ = ya, tentu"
+     },
+     "why": {
+      "en": "This answers the invitation, not only the words.",
+      "ms": "Ini menjawab pelawaan, bukan sekadar perkataannya."
+     }
+    },
+    {
+     "text": "はい、食べません",
+     "meaning": {
+      "en": "はい、食べません = right, I don't eat",
+      "ms": "はい、食べません = betul, saya tak makan"
+     },
+     "why": {
+      "en": "This doesn't fit the facts in the situation.",
+      "ms": "Ini tidak sesuai dengan fakta dalam situasi itu."
+     }
+    },
+    {
+     "text": "いいえ、食べます",
+     "meaning": {
+      "en": "いいえ、食べます = no, I do eat",
+      "ms": "いいえ、食べます = tak, saya makan"
+     },
+     "why": {
+      "en": "This sounds cold as an answer to an invitation.",
+      "ms": "Ini kedengaran dingin sebagai jawapan kepada pelawaan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜ませんか is often an invitation, not a question about facts. Say ええ、ぜひ to accept, or すみません、ちょっと… to refuse.",
+    "ms": "〜ませんか selalunya pelawaan, bukan soalan. Sebut ええ、ぜひ untuk terima, atau すみません、ちょっと… untuk menolak."
+   }
+  },
+  {
+   "id": "ja-negation-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"今晩、カラオケに行きませんか。\" You can't tonight.",
+   "prompt": "___。また誘ってください。",
+   "options": [
+    {
+     "text": "すみません、今日はちょっと…",
+     "meaning": {
+      "en": "すみません、今日はちょっと… = sorry, today is a little difficult",
+      "ms": "すみません、今日はちょっと… = maaf, hari ini susah sikit"
+     },
+     "why": {
+      "en": "This answers the invitation, not only the words.",
+      "ms": "Ini menjawab pelawaan, bukan sekadar perkataannya."
+     }
+    },
+    {
+     "text": "いいえ、しません",
+     "meaning": {
+      "en": "いいえ、しません = no, I won't",
+      "ms": "いいえ、しません = tak, saya tak buat"
+     },
+     "why": {
+      "en": "This sounds cold as an answer to an invitation.",
+      "ms": "Ini kedengaran dingin sebagai jawapan kepada pelawaan."
+     }
+    },
+    {
+     "text": "はい、しません",
+     "meaning": {
+      "en": "はい、しません = right, I don't do it",
+      "ms": "はい、しません = betul, saya tak buat"
+     },
+     "why": {
+      "en": "This sounds cold as an answer to an invitation.",
+      "ms": "Ini kedengaran dingin sebagai jawapan kepada pelawaan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "〜ませんか is often an invitation, not a question about facts. Say ええ、ぜひ to accept, or すみません、ちょっと… to refuse.",
+    "ms": "〜ませんか selalunya pelawaan, bukan soalan. Sebut ええ、ぜひ untuk terima, atau すみません、ちょっと… untuk menolak."
+   }
+  },
+  {
+   "id": "ja-negation-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"辛い料理はあまり好きじゃないんです。\" You feel the same.",
+   "prompt": "___。すぐ汗が出ます。",
+   "options": [
+    {
+     "text": "私も好きじゃないです",
+     "meaning": {
+      "en": "私も好きじゃないです = I don't like it either",
+      "ms": "私も好きじゃないです = saya pun tak suka"
+     },
+     "why": {
+      "en": "The answer agrees or disagrees with what was asked.",
+      "ms": "Jawapan ini bersetuju atau tidak bersetuju dengan soalan."
+     }
+    },
+    {
+     "text": "私も好きです",
+     "meaning": {
+      "en": "私も好きです = I like it too",
+      "ms": "私も好きです = saya pun suka"
+     },
+     "why": {
+      "en": "This doesn't fit the facts in the situation.",
+      "ms": "Ini tidak sesuai dengan fakta dalam situasi itu."
+     }
+    },
+    {
+     "text": "私は好きです",
+     "meaning": {
+      "en": "私は好きです = I like it, though",
+      "ms": "私は好きです = saya pula suka"
+     },
+     "why": {
+      "en": "This doesn't fit the facts in the situation.",
+      "ms": "Ini tidak sesuai dengan fakta dalam situasi itu."
+     }
+    }
+   ],
+   "rule": {
+    "en": "はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do).",
+    "ms": "はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum)."
+   }
+  },
+  {
+   "id": "ja-negation-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"資料はまだですか。\" The file isn't ready.",
+   "prompt": "___。あと十分だけください。",
+   "options": [
+    {
+     "text": "ええ、まだです",
+     "meaning": {
+      "en": "ええ、まだです = right, not yet",
+      "ms": "ええ、まだです = ya, belum lagi"
+     },
+     "why": {
+      "en": "The answer agrees or disagrees with what was asked.",
+      "ms": "Jawapan ini bersetuju atau tidak bersetuju dengan soalan."
+     }
+    },
+    {
+     "text": "いいえ、まだです",
+     "meaning": {
+      "en": "いいえ、まだです = a mixed answer to まだですか",
+      "ms": "いいえ、まだです = jawapan bercampur bagi まだですか"
+     },
+     "why": {
+      "en": "いいえ and what follows don't agree with the question that was asked.",
+      "ms": "いいえ dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    },
+    {
+     "text": "ええ、もうです",
+     "meaning": {
+      "en": "ええ、もうです = a phrase nobody says",
+      "ms": "ええ、もうです = ungkapan yang tidak digunakan"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do).",
+    "ms": "はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum)."
+   }
+  },
+  {
+   "id": "ja-negation-07",
+   "type": "fix",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"田中さんは来ないんですか。\" Tanaka is on holiday.",
+   "sentence": "[いいえ]、 来ません。 今日は 休みです。",
+   "options": [
+    {
+     "text": "はい",
+     "meaning": {
+      "en": "はい = yes; right, as you say",
+      "ms": "はい = ya; betul seperti kata awak"
+     },
+     "why": {
+      "en": "The answer agrees or disagrees with what was asked.",
+      "ms": "Jawapan ini bersetuju atau tidak bersetuju dengan soalan."
+     }
+    },
+    {
+     "text": "でも",
+     "meaning": {
+      "en": "でも = but",
+      "ms": "でも = tetapi"
+     },
+     "why": {
+      "en": "でも has a different meaning here.",
+      "ms": "でも maknanya lain di sini."
+     }
+    },
+    {
+     "text": "では",
+     "meaning": {
+      "en": "では = well then",
+      "ms": "では = kalau begitu"
+     },
+     "why": {
+      "en": "では has a different meaning here.",
+      "ms": "では maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "はい、 来ません。 今日は 休みです。",
+   "rule": {
+    "en": "はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do).",
+    "ms": "はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum)."
+   }
+  },
+  {
+   "id": "ja-negation-08",
+   "type": "fix",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"もう資料は要らないんですか。\" You still need it.",
+   "sentence": "[はい]、 まだ 要ります。 そこに 置いて おいて ください。",
+   "options": [
+    {
+     "text": "いいえ",
+     "meaning": {
+      "en": "いいえ = no; that's not so",
+      "ms": "いいえ = tidak; bukan begitu"
+     },
+     "why": {
+      "en": "The answer agrees or disagrees with what was asked.",
+      "ms": "Jawapan ini bersetuju atau tidak bersetuju dengan soalan."
+     }
+    },
+    {
+     "text": "ええ",
+     "meaning": {
+      "en": "ええ = yes, softer",
+      "ms": "ええ = ya, lebih lembut"
+     },
+     "why": {
+      "en": "はい and what follows don't agree with the question that was asked.",
+      "ms": "はい dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    },
+    {
+     "text": "では",
+     "meaning": {
+      "en": "では = well then",
+      "ms": "では = kalau begitu"
+     },
+     "why": {
+      "en": "では has a different meaning here.",
+      "ms": "では maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "いいえ、 まだ 要ります。 そこに 置いて おいて ください。",
+   "rule": {
+    "en": "はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do).",
+    "ms": "はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum)."
+   }
+  },
+  {
+   "id": "ja-negation-09",
+   "type": "choose",
+   "band": 4,
+   "topic": "answers",
+   "context": "\"ご注文の変更はございませんか。\" There is no change.",
+   "prompt": "___。このままでお願いいたします。",
+   "options": [
+    {
+     "text": "はい、ございません",
+     "meaning": {
+      "en": "はい、ございません = right, there is none (polite)",
+      "ms": "はい、ございません = betul, tiada (sopan)"
+     },
+     "why": {
+      "en": "The answer agrees or disagrees with what was asked.",
+      "ms": "Jawapan ini bersetuju atau tidak bersetuju dengan soalan."
+     }
+    },
+    {
+     "text": "いいえ、ございません",
+     "meaning": {
+      "en": "いいえ、ございません = a mixed answer: いいえ would mean \"there is\"",
+      "ms": "いいえ、ございません = jawapan bercampur; いいえ bermaksud \"ada\""
+     },
+     "why": {
+      "en": "いいえ and what follows don't agree with the question that was asked.",
+      "ms": "いいえ dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    },
+    {
+     "text": "はい、ございます",
+     "meaning": {
+      "en": "はい、ございます = a mixed answer: はい would mean \"there is none\"",
+      "ms": "はい、ございます = jawapan bercampur; はい bermaksud \"tiada\""
+     },
+     "why": {
+      "en": "はい and what follows don't agree with the question that was asked.",
+      "ms": "はい dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do).",
+    "ms": "はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum)."
+   }
+  },
+  {
+   "id": "ja-negation-10",
+   "type": "choose",
+   "band": 4,
+   "topic": "answers",
+   "context": "\"先方からご連絡はなかったのですか。\" They did call you.",
+   "prompt": "___。昨日の夕方、お電話をいただきました。",
+   "options": [
+    {
+     "text": "いいえ、ございました",
+     "meaning": {
+      "en": "いいえ、ございました = no, there was one (polite)",
+      "ms": "いいえ、ございました = bukan, ada (sopan)"
+     },
+     "why": {
+      "en": "The answer agrees or disagrees with what was asked.",
+      "ms": "Jawapan ini bersetuju atau tidak bersetuju dengan soalan."
+     }
+    },
+    {
+     "text": "はい、ございました",
+     "meaning": {
+      "en": "はい、ございました = a mixed answer to なかったのですか",
+      "ms": "はい、ございました = jawapan bercampur bagi なかったのですか"
+     },
+     "why": {
+      "en": "はい and what follows don't agree with the question that was asked.",
+      "ms": "はい dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    },
+    {
+     "text": "いいえ、ございませんでした",
+     "meaning": {
+      "en": "いいえ、ございませんでした = a mixed answer to なかったのですか",
+      "ms": "いいえ、ございませんでした = jawapan bercampur bagi なかったのですか"
+     },
+     "why": {
+      "en": "いいえ and what follows don't agree with the question that was asked.",
+      "ms": "いいえ dan ayat selepasnya tidak sepadan dengan soalan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do).",
+    "ms": "はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum)."
+   }
+  },
+  {
+   "id": "ja-negation-11",
+   "type": "build",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"お茶は飲まないんですか。\" You do drink it.",
+   "target": "いいえ、 食事の 後に 飲みます。",
+   "distractors": [
+    "はい、",
+    "飲みません。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "はい agrees with the question, いいえ disagrees. 飲まないんですか — はい、飲みません (right, I don't) / いいえ、飲みます (yes, I do).",
+    "ms": "はい bersetuju dengan soalan, いいえ tidak bersetuju. 飲まないんですか — はい、飲みません (betul, saya tidak minum) / いいえ、飲みます (saya minum)."
+   }
+  },
+  {
+   "id": "ja-negation-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "naide",
+   "context": "Rushing out in the morning",
+   "prompt": "朝ご飯を___、会社に行きました。",
+   "options": [
+    {
+     "text": "食べないで",
+     "meaning": {
+      "en": "食べないで = without eating",
+      "ms": "食べないで = tanpa makan"
+     },
+     "why": {
+      "en": "食べないで joins the negative part to the rest in the right way.",
+      "ms": "食べないで menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "食べなくて",
+     "meaning": {
+      "en": "食べなくて = not eating, and so",
+      "ms": "食べなくて = tidak makan, lalu"
+     },
+     "why": {
+      "en": "食べなくて gives a cause. Here it means \"without doing\".",
+      "ms": "食べなくて memberi sebab. Di sini maksudnya \"tanpa melakukan\"."
+     }
+    },
+    {
+     "text": "食べないに",
+     "meaning": {
+      "en": "食べないに = a wrong form",
+      "ms": "食べないに = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-13",
+   "type": "choose",
+   "band": 2,
+   "topic": "naide",
+   "context": "Sad about a party",
+   "prompt": "友だちが___、残念でした。",
+   "options": [
+    {
+     "text": "来なくて",
+     "meaning": {
+      "en": "来なくて = not coming, and so",
+      "ms": "来なくて = tidak datang, lalu"
+     },
+     "why": {
+      "en": "来なくて joins the negative part to the rest in the right way.",
+      "ms": "来なくて menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "来ないで",
+     "meaning": {
+      "en": "来ないで = without coming",
+      "ms": "来ないで = tanpa datang"
+     },
+     "why": {
+      "en": "来ないで means \"without doing\". Here the negative part is the cause.",
+      "ms": "来ないで bermaksud \"tanpa melakukan\". Di sini bahagian negatif ialah sebabnya."
+     }
+    },
+    {
+     "text": "来ないと",
+     "meaning": {
+      "en": "来ないと = if they don't come",
+      "ms": "来ないと = kalau tidak datang"
+     },
+     "why": {
+      "en": "来ないと has a different meaning here.",
+      "ms": "来ないと maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "naide",
+   "context": "Someone left without a word",
+   "prompt": "リーさんは何も___帰ってしまいました。",
+   "options": [
+    {
+     "text": "言わずに",
+     "meaning": {
+      "en": "言わずに = without saying",
+      "ms": "言わずに = tanpa berkata"
+     },
+     "why": {
+      "en": "言わずに joins the negative part to the rest in the right way.",
+      "ms": "言わずに menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "言わなくて",
+     "meaning": {
+      "en": "言わなくて = not saying, and so",
+      "ms": "言わなくて = tidak berkata, lalu"
+     },
+     "why": {
+      "en": "言わなくて gives a cause. Here it means \"without doing\".",
+      "ms": "言わなくて memberi sebab. Di sini maksudnya \"tanpa melakukan\"."
+     }
+    },
+    {
+     "text": "言わないに",
+     "meaning": {
+      "en": "言わないに = a wrong form",
+      "ms": "言わないに = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "naide",
+   "context": "In a difficult lesson",
+   "prompt": "説明が___、もう一度聞きました。",
+   "options": [
+    {
+     "text": "分からなくて",
+     "meaning": {
+      "en": "分からなくて = not understanding, and so",
+      "ms": "分からなくて = tidak faham, lalu"
+     },
+     "why": {
+      "en": "分からなくて joins the negative part to the rest in the right way.",
+      "ms": "分からなくて menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "分からずと",
+     "meaning": {
+      "en": "分からずと = a wrong form",
+      "ms": "分からずと = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "分からないに",
+     "meaning": {
+      "en": "分からないに = a wrong form",
+      "ms": "分からないに = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "naide",
+   "context": "Choosing the stairs",
+   "prompt": "エレベーターを___、階段で行きましょう。",
+   "options": [
+    {
+     "text": "使わないで",
+     "meaning": {
+      "en": "使わないで = instead of using, without using",
+      "ms": "使わないで = tanpa menggunakan"
+     },
+     "why": {
+      "en": "使わないで joins the negative part to the rest in the right way.",
+      "ms": "使わないで menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "使わなくて",
+     "meaning": {
+      "en": "使わなくて = not using, and so",
+      "ms": "使わなくて = tidak menggunakan, lalu"
+     },
+     "why": {
+      "en": "使わなくて gives a cause. Here it means \"without doing\".",
+      "ms": "使わなくて memberi sebab. Di sini maksudnya \"tanpa melakukan\"."
+     }
+    },
+    {
+     "text": "使わないし",
+     "meaning": {
+      "en": "使わないし = don't use, and besides",
+      "ms": "使わないし = tidak guna, lagi pun"
+     },
+     "why": {
+      "en": "使わないし has a different meaning here.",
+      "ms": "使わないし maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-17",
+   "type": "fix",
+   "band": 2,
+   "topic": "naide",
+   "context": "Talking about a hot day",
+   "sentence": "帽子を [かぶらなくて] 出かけて、 頭が 痛く なりました。",
+   "options": [
+    {
+     "text": "かぶらないで",
+     "meaning": {
+      "en": "かぶらないで = without wearing",
+      "ms": "かぶらないで = tanpa memakai"
+     },
+     "why": {
+      "en": "かぶらないで joins the negative part to the rest in the right way.",
+      "ms": "かぶらないで menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "かぶらないに",
+     "meaning": {
+      "en": "かぶらないに = a wrong form",
+      "ms": "かぶらないに = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "かぶって",
+     "meaning": {
+      "en": "かぶって = wearing",
+      "ms": "かぶって = memakai"
+     },
+     "why": {
+      "en": "This doesn't fit the facts in the situation.",
+      "ms": "Ini tidak sesuai dengan fakta dalam situasi itu."
+     }
+    }
+   ],
+   "corrected": "帽子を かぶらないで 出かけて、 頭が 痛く なりました。",
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "naide",
+   "context": "Saying sorry for a late reply",
+   "sentence": "すぐに 返事が [できないで]、 すみませんでした。",
+   "options": [
+    {
+     "text": "できなくて",
+     "meaning": {
+      "en": "できなくて = not able to, and so",
+      "ms": "できなくて = tidak dapat, lalu"
+     },
+     "why": {
+      "en": "できなくて joins the negative part to the rest in the right way.",
+      "ms": "できなくて menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "できずと",
+     "meaning": {
+      "en": "できずと = a wrong form",
+      "ms": "できずと = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "できないに",
+     "meaning": {
+      "en": "できないに = a wrong form",
+      "ms": "できないに = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "corrected": "すぐに 返事が できなくて、 すみませんでした。",
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-19",
+   "type": "choose",
+   "band": 4,
+   "topic": "naide",
+   "context": "A rule in a handbook",
+   "prompt": "許可を得___撮影することは禁止されています。",
+   "options": [
+    {
+     "text": "ずに",
+     "meaning": {
+      "en": "ずに = without doing, written style",
+      "ms": "ずに = tanpa melakukan, gaya bertulis"
+     },
+     "why": {
+      "en": "ずに joins the negative part to the rest in the right way.",
+      "ms": "ずに menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "なくて",
+     "meaning": {
+      "en": "なくて = not, and so",
+      "ms": "なくて = tidak, lalu"
+     },
+     "why": {
+      "en": "なくて gives a cause. Here it means \"without doing\".",
+      "ms": "なくて memberi sebab. Di sini maksudnya \"tanpa melakukan\"."
+     }
+    },
+    {
+     "text": "ないと",
+     "meaning": {
+      "en": "ないと = if not",
+      "ms": "ないと = kalau tidak"
+     },
+     "why": {
+      "en": "ないと has a different meaning here.",
+      "ms": "ないと maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-20",
+   "type": "fix",
+   "band": 4,
+   "topic": "naide",
+   "context": "An email about a contract",
+   "sentence": "内容を 確認 [しずに] 署名しないで ください。",
+   "options": [
+    {
+     "text": "せずに",
+     "meaning": {
+      "en": "せずに = without doing, written style",
+      "ms": "せずに = tanpa melakukan, gaya bertulis"
+     },
+     "why": {
+      "en": "せずに joins the negative part to the rest in the right way.",
+      "ms": "せずに menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "しないに",
+     "meaning": {
+      "en": "しないに = a wrong form",
+      "ms": "しないに = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    },
+    {
+     "text": "しなくて",
+     "meaning": {
+      "en": "しなくて = not doing, and so",
+      "ms": "しなくて = tidak melakukan, lalu"
+     },
+     "why": {
+      "en": "しなくて gives a cause. Here it means \"without doing\".",
+      "ms": "しなくて memberi sebab. Di sini maksudnya \"tanpa melakukan\"."
+     }
+    }
+   ],
+   "corrected": "内容を 確認 せずに 署名しないで ください。",
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-21",
+   "type": "build",
+   "band": 2,
+   "topic": "naide",
+   "context": "Talking about a habit",
+   "target": "私は 砂糖を 入れないで コーヒーを飲みます。",
+   "distractors": [
+    "入れなくて"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-22",
+   "type": "build",
+   "band": 3,
+   "topic": "naide",
+   "context": "Talking about an exam",
+   "target": "辞書を 使わずに この文を読んで みて ください。",
+   "distractors": [
+    "使わなくて"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-23",
+   "type": "build",
+   "band": 4,
+   "topic": "naide",
+   "context": "Talking about a trip that was called off",
+   "target": "予算が 足りなくて、 出張を 取りやめました。",
+   "distractors": [
+    "足りないで、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-24",
+   "type": "choose",
+   "band": 2,
+   "topic": "partial",
+   "context": "Some Japanese people don't like sushi",
+   "prompt": "日本人がみんなすしが好きな___。",
+   "options": [
+    {
+     "text": "わけではありません",
+     "meaning": {
+      "en": "わけではありません = it doesn't mean that",
+      "ms": "わけではありません = tidak bermakna begitu"
+     },
+     "why": {
+      "en": "わけではありません leaves room for exceptions, as the facts do.",
+      "ms": "わけではありません memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "わけです",
+     "meaning": {
+      "en": "わけです = that is why it is so",
+      "ms": "わけです = itulah sebabnya begitu"
+     },
+     "why": {
+      "en": "わけです says it is always so. The facts say otherwise.",
+      "ms": "わけです bermaksud sentiasa begitu. Faktanya lain."
+     }
+    },
+    {
+     "text": "はずです",
+     "meaning": {
+      "en": "はずです = it should be so",
+      "ms": "はずです = sepatutnya begitu"
+     },
+     "why": {
+      "en": "はずです says it is always so. The facts say otherwise.",
+      "ms": "はずです bermaksud sentiasa begitu. Faktanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-25",
+   "type": "choose",
+   "band": 2,
+   "topic": "partial",
+   "context": "You eat out once a year",
+   "prompt": "外では___食べません。",
+   "options": [
+    {
+     "text": "めったに",
+     "meaning": {
+      "en": "めったに = hardly ever, with a negative verb",
+      "ms": "めったに = jarang sekali, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "めったに leaves room for exceptions, as the facts do.",
+      "ms": "めったに memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "よく",
+     "meaning": {
+      "en": "よく = often",
+      "ms": "よく = selalu, kerap"
+     },
+     "why": {
+      "en": "よく says it is always so. The facts say otherwise.",
+      "ms": "よく bermaksud sentiasa begitu. Faktanya lain."
+     }
+    },
+    {
+     "text": "たいてい",
+     "meaning": {
+      "en": "たいてい = usually",
+      "ms": "たいてい = biasanya"
+     },
+     "why": {
+      "en": "たいてい says it happens often. The verb here is negative, so the sense breaks.",
+      "ms": "たいてい bermaksud kerap. Kata kerja di sini negatif, jadi maknanya tidak kena."
+     }
+    }
+   ],
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-26",
+   "type": "choose",
+   "band": 3,
+   "topic": "partial",
+   "context": "Some expensive things break quickly",
+   "prompt": "高いものがいつもいい___。",
+   "options": [
+    {
+     "text": "とは限りません",
+     "meaning": {
+      "en": "とは限りません = not necessarily",
+      "ms": "とは限りません = tidak semestinya"
+     },
+     "why": {
+      "en": "とは限りません leaves room for exceptions, as the facts do.",
+      "ms": "とは限りません memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "に決まっています",
+     "meaning": {
+      "en": "に決まっています = it is certainly so",
+      "ms": "に決まっています = sudah tentu begitu"
+     },
+     "why": {
+      "en": "に決まっています says it is always so. The facts say otherwise.",
+      "ms": "に決まっています bermaksud sentiasa begitu. Faktanya lain."
+     }
+    },
+    {
+     "text": "ことにします",
+     "meaning": {
+      "en": "ことにします = I'll decide to",
+      "ms": "ことにします = saya membuat keputusan untuk"
+     },
+     "why": {
+      "en": "ことにします has a different meaning here.",
+      "ms": "ことにします maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-27",
+   "type": "choose",
+   "band": 3,
+   "topic": "partial",
+   "context": "Two people out of fifty knew it",
+   "prompt": "この店を知っている人は___いませんでした。",
+   "options": [
+    {
+     "text": "ほとんど",
+     "meaning": {
+      "en": "ほとんど = hardly, with a negative verb; almost all",
+      "ms": "ほとんど = hampir tidak; hampir semua"
+     },
+     "why": {
+      "en": "ほとんど leaves room for exceptions, as the facts do.",
+      "ms": "ほとんど memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "全員",
+     "meaning": {
+      "en": "全員 = everybody",
+      "ms": "全員 = semua orang"
+     },
+     "why": {
+      "en": "全員 has a different meaning here.",
+      "ms": "全員 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "いつも",
+     "meaning": {
+      "en": "いつも = always",
+      "ms": "いつも = selalu"
+     },
+     "why": {
+      "en": "いつも has a different meaning here.",
+      "ms": "いつも maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-28",
+   "type": "fix",
+   "band": 2,
+   "topic": "partial",
+   "context": "Talking about a film",
+   "sentence": "あの 映画は [とても] おもしろく なかったです。",
+   "options": [
+    {
+     "text": "あまり",
+     "meaning": {
+      "en": "あまり = not very, with a negative verb",
+      "ms": "あまり = tidak begitu, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "あまり leaves room for exceptions, as the facts do.",
+      "ms": "あまり memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "たいてい",
+     "meaning": {
+      "en": "たいてい = usually",
+      "ms": "たいてい = biasanya"
+     },
+     "why": {
+      "en": "たいてい says it happens often. The verb here is negative, so the sense breaks.",
+      "ms": "たいてい bermaksud kerap. Kata kerja di sini negatif, jadi maknanya tidak kena."
+     }
+    },
+    {
+     "text": "きっと",
+     "meaning": {
+      "en": "きっと = surely",
+      "ms": "きっと = tentu"
+     },
+     "why": {
+      "en": "きっと has a different meaning here.",
+      "ms": "きっと maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "あの 映画は あまり おもしろく なかったです。",
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-29",
+   "type": "fix",
+   "band": 3,
+   "topic": "partial",
+   "context": "Talking about meetings",
+   "sentence": "会議は 毎週 [必ずしも] あるので、 予定を 空けて おいて ください。",
+   "options": [
+    {
+     "text": "必ず",
+     "meaning": {
+      "en": "必ず = without fail",
+      "ms": "必ず = pasti"
+     },
+     "why": {
+      "en": "必ず leaves room for exceptions, as the facts do.",
+      "ms": "必ず memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "めったに",
+     "meaning": {
+      "en": "めったに = hardly ever, with a negative verb",
+      "ms": "めったに = jarang sekali, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "めったに needs a negative verb, but the verb here is positive.",
+      "ms": "めったに memerlukan kata kerja negatif, tetapi kata kerja di sini positif."
+     }
+    },
+    {
+     "text": "あまり",
+     "meaning": {
+      "en": "あまり = not very, with a negative verb",
+      "ms": "あまり = tidak begitu, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "あまり needs a negative verb, but the verb here is positive.",
+      "ms": "あまり memerlukan kata kerja negatif, tetapi kata kerja di sini positif."
+     }
+    }
+   ],
+   "corrected": "会議は 毎週 必ず あるので、 予定を 空けて おいて ください。",
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-30",
+   "type": "choose",
+   "band": 4,
+   "topic": "partial",
+   "context": "A careful sentence in a report",
+   "prompt": "広告費を増やせば、___売り上げが伸びるとは限らない。",
+   "options": [
+    {
+     "text": "必ずしも",
+     "meaning": {
+      "en": "必ずしも = not necessarily, with a negative ending",
+      "ms": "必ずしも = tidak semestinya"
+     },
+     "why": {
+      "en": "必ずしも leaves room for exceptions, as the facts do.",
+      "ms": "必ずしも memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "必ず",
+     "meaning": {
+      "en": "必ず = without fail",
+      "ms": "必ず = pasti"
+     },
+     "why": {
+      "en": "必ず doesn't pair with とは限らない.",
+      "ms": "必ず tidak berpasangan dengan とは限らない."
+     }
+    },
+    {
+     "text": "きっと",
+     "meaning": {
+      "en": "きっと = surely",
+      "ms": "きっと = tentu"
+     },
+     "why": {
+      "en": "きっと doesn't pair with とは限らない.",
+      "ms": "きっと tidak berpasangan dengan とは限らない."
+     }
+    }
+   ],
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-31",
+   "type": "fix",
+   "band": 4,
+   "topic": "partial",
+   "context": "Commenting on a plan",
+   "sentence": "この 案に 反対して いる [はずです]。 ただ、 時期が 気に なります。",
+   "options": [
+    {
+     "text": "わけではありません",
+     "meaning": {
+      "en": "わけではありません = it doesn't mean that",
+      "ms": "わけではありません = tidak bermakna begitu"
+     },
+     "why": {
+      "en": "わけではありません leaves room for exceptions, as the facts do.",
+      "ms": "わけではありません memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "に決まっています",
+     "meaning": {
+      "en": "に決まっています = it is certainly so",
+      "ms": "に決まっています = sudah tentu begitu"
+     },
+     "why": {
+      "en": "This doesn't fit the facts in the situation.",
+      "ms": "Ini tidak sesuai dengan fakta dalam situasi itu."
+     }
+    },
+    {
+     "text": "わけです",
+     "meaning": {
+      "en": "わけです = that is why it is so",
+      "ms": "わけです = itulah sebabnya begitu"
+     },
+     "why": {
+      "en": "This doesn't fit the facts in the situation.",
+      "ms": "Ini tidak sesuai dengan fakta dalam situasi itu."
+     }
+    }
+   ],
+   "corrected": "この 案に 反対して いる わけではありません。 ただ、 時期が 気に なります。",
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-32",
+   "type": "build",
+   "band": 2,
+   "topic": "partial",
+   "context": "Talking about work",
+   "target": "毎日残業が ある わけでは ありません。",
+   "distractors": [
+    "わけに"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-33",
+   "type": "build",
+   "band": 3,
+   "topic": "partial",
+   "context": "Talking about a quiet town",
+   "target": "この町の夜は ほとんど人が 歩いて いません。",
+   "distractors": [
+    "います。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-34",
+   "type": "build",
+   "band": 4,
+   "topic": "partial",
+   "context": "Advice on data",
+   "target": "新しい 方法が必ずしも 正しいとは 限りません。",
+   "distractors": [
+    "方法が必ず",
+    "決まって います。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-35",
+   "type": "choose",
+   "band": 2,
+   "topic": "shika",
+   "context": "You have too little money",
+   "prompt": "財布に五リンギット___ありません。",
+   "options": [
+    {
+     "text": "しか",
+     "meaning": {
+      "en": "しか = only, with a negative verb",
+      "ms": "しか = hanya, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "しか fits the verb at the end of the sentence.",
+      "ms": "しか sesuai dengan kata kerja di hujung ayat."
+     }
+    },
+    {
+     "text": "だけ",
+     "meaning": {
+      "en": "だけ = only, with a positive verb",
+      "ms": "だけ = hanya, dengan kata kerja positif"
+     },
+     "why": {
+      "en": "だけ goes with a positive verb. The verb here is negative.",
+      "ms": "だけ digunakan dengan kata kerja positif. Kata kerja di sini negatif."
+     }
+    },
+    {
+     "text": "ぐらい",
+     "meaning": {
+      "en": "ぐらい = about",
+      "ms": "ぐらい = lebih kurang"
+     },
+     "why": {
+      "en": "ぐらい has a different meaning here.",
+      "ms": "ぐらい maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  },
+  {
+   "id": "ja-negation-36",
+   "type": "choose",
+   "band": 2,
+   "topic": "shika",
+   "context": "Ordering",
+   "prompt": "コーヒー___お願いします。食べ物は要りません。",
+   "options": [
+    {
+     "text": "だけ",
+     "meaning": {
+      "en": "だけ = only, with a positive verb",
+      "ms": "だけ = hanya, dengan kata kerja positif"
+     },
+     "why": {
+      "en": "だけ fits the verb at the end of the sentence.",
+      "ms": "だけ sesuai dengan kata kerja di hujung ayat."
+     }
+    },
+    {
+     "text": "しか",
+     "meaning": {
+      "en": "しか = only, with a negative verb",
+      "ms": "しか = hanya, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "しか needs a negative verb, but the verb here is positive.",
+      "ms": "しか memerlukan kata kerja negatif, tetapi kata kerja di sini positif."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until; even",
+      "ms": "まで = sehingga; malah"
+     },
+     "why": {
+      "en": "まで has a different meaning here.",
+      "ms": "まで maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  },
+  {
+   "id": "ja-negation-37",
+   "type": "choose",
+   "band": 3,
+   "topic": "shika",
+   "context": "Hurrying before a train",
+   "prompt": "電車が出るまで、あと三分しか___。",
+   "options": [
+    {
+     "text": "ありません",
+     "meaning": {
+      "en": "ありません = there is not",
+      "ms": "ありません = tidak ada"
+     },
+     "why": {
+      "en": "ありません fits the verb at the end of the sentence.",
+      "ms": "ありません sesuai dengan kata kerja di hujung ayat."
+     }
+    },
+    {
+     "text": "あります",
+     "meaning": {
+      "en": "あります = there is",
+      "ms": "あります = ada"
+     },
+     "why": {
+      "en": "しか needs a negative verb after it.",
+      "ms": "しか memerlukan kata kerja negatif selepasnya."
+     }
+    },
+    {
+     "text": "ございます",
+     "meaning": {
+      "en": "ございます = there is (polite)",
+      "ms": "ございます = ada (sopan)"
+     },
+     "why": {
+      "en": "しか needs a negative verb after it.",
+      "ms": "しか memerlukan kata kerja negatif selepasnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  },
+  {
+   "id": "ja-negation-38",
+   "type": "fix",
+   "band": 2,
+   "topic": "shika",
+   "context": "Hurrying for a bus",
+   "sentence": "時間が 十分 [だけ] ないので、 急いで ください。",
+   "options": [
+    {
+     "text": "しか",
+     "meaning": {
+      "en": "しか = only, with a negative verb",
+      "ms": "しか = hanya, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "しか fits the verb at the end of the sentence.",
+      "ms": "しか sesuai dengan kata kerja di hujung ayat."
+     }
+    },
+    {
+     "text": "も",
+     "meaning": {
+      "en": "も = as many as; too",
+      "ms": "も = sampai; juga"
+     },
+     "why": {
+      "en": "も has a different meaning here.",
+      "ms": "も maknanya lain di sini."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until; even",
+      "ms": "まで = sehingga; malah"
+     },
+     "why": {
+      "en": "まで has a different meaning here.",
+      "ms": "まで maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "時間が 十分 しか ないので、 急いで ください。",
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  },
+  {
+   "id": "ja-negation-39",
+   "type": "fix",
+   "band": 3,
+   "topic": "shika",
+   "context": "Asking for one thing",
+   "sentence": "一つ [しか] 質問が あります。",
+   "options": [
+    {
+     "text": "だけ",
+     "meaning": {
+      "en": "だけ = only, with a positive verb",
+      "ms": "だけ = hanya, dengan kata kerja positif"
+     },
+     "why": {
+      "en": "だけ fits the verb at the end of the sentence.",
+      "ms": "だけ sesuai dengan kata kerja di hujung ayat."
+     }
+    },
+    {
+     "text": "ばかり",
+     "meaning": {
+      "en": "ばかり = nothing but, too much of",
+      "ms": "ばかり = asyik, terlalu banyak"
+     },
+     "why": {
+      "en": "ばかり has a different meaning here.",
+      "ms": "ばかり maknanya lain di sini."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until; even",
+      "ms": "まで = sehingga; malah"
+     },
+     "why": {
+      "en": "まで has a different meaning here.",
+      "ms": "まで maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "一つ だけ 質問が あります。",
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  },
+  {
+   "id": "ja-negation-40",
+   "type": "choose",
+   "band": 4,
+   "topic": "shika",
+   "context": "A report on a tender",
+   "prompt": "条件を満たした会社は一社___なかった。",
+   "options": [
+    {
+     "text": "しか",
+     "meaning": {
+      "en": "しか = only, with a negative verb",
+      "ms": "しか = hanya, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "しか fits the verb at the end of the sentence.",
+      "ms": "しか sesuai dengan kata kerja di hujung ayat."
+     }
+    },
+    {
+     "text": "だけ",
+     "meaning": {
+      "en": "だけ = only, with a positive verb",
+      "ms": "だけ = hanya, dengan kata kerja positif"
+     },
+     "why": {
+      "en": "だけ goes with a positive verb. The verb here is negative.",
+      "ms": "だけ digunakan dengan kata kerja positif. Kata kerja di sini negatif."
+     }
+    },
+    {
+     "text": "ばかり",
+     "meaning": {
+      "en": "ばかり = nothing but, too much of",
+      "ms": "ばかり = asyik, terlalu banyak"
+     },
+     "why": {
+      "en": "ばかり has a different meaning here.",
+      "ms": "ばかり maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  },
+  {
+   "id": "ja-negation-41",
+   "type": "choose",
+   "band": 4,
+   "topic": "shika",
+   "context": "Apologising to a client",
+   "prompt": "ご希望の日は、午前の便___空きがございません。",
+   "options": [
+    {
+     "text": "しか",
+     "meaning": {
+      "en": "しか = only, with a negative verb",
+      "ms": "しか = hanya, dengan kata kerja negatif"
+     },
+     "why": {
+      "en": "しか fits the verb at the end of the sentence.",
+      "ms": "しか sesuai dengan kata kerja di hujung ayat."
+     }
+    },
+    {
+     "text": "だけ",
+     "meaning": {
+      "en": "だけ = only, with a positive verb",
+      "ms": "だけ = hanya, dengan kata kerja positif"
+     },
+     "why": {
+      "en": "だけ goes with a positive verb. The verb here is negative.",
+      "ms": "だけ digunakan dengan kata kerja positif. Kata kerja di sini negatif."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until; even",
+      "ms": "まで = sehingga; malah"
+     },
+     "why": {
+      "en": "まで has a different meaning here.",
+      "ms": "まで maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  },
+  {
+   "id": "ja-negation-42",
+   "type": "build",
+   "band": 3,
+   "topic": "shika",
+   "context": "Talking about sleep",
+   "target": "ゆうべは 四時間しか 寝て いません。",
+   "distractors": [
+    "います。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  },
+  {
+   "id": "ja-negation-43",
+   "type": "build",
+   "band": 4,
+   "topic": "shika",
+   "context": "Talking about a decision",
+   "target": "ここまで 来たら、 最後まで やる しか ありません。",
+   "distractors": [
+    "だけ",
+    "あります。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  },
+  {
+   "id": "ja-negation-44",
+   "type": "choose",
+   "band": 4,
+   "topic": "naide",
+   "context": "A news report on a rescue",
+   "prompt": "救助隊は三日間___捜索を続けた。",
+   "options": [
+    {
+     "text": "休まずに",
+     "meaning": {
+      "en": "休まずに = without resting",
+      "ms": "休まずに = tanpa berehat"
+     },
+     "why": {
+      "en": "休まずに joins the negative part to the rest in the right way.",
+      "ms": "休まずに menyambung bahagian negatif dengan betul."
+     }
+    },
+    {
+     "text": "休まなくて",
+     "meaning": {
+      "en": "休まなくて = not resting, and so",
+      "ms": "休まなくて = tidak berehat, lalu"
+     },
+     "why": {
+      "en": "休まなくて gives a cause. Here it means \"without doing\".",
+      "ms": "休まなくて memberi sebab. Di sini maksudnya \"tanpa melakukan\"."
+     }
+    },
+    {
+     "text": "休まないに",
+     "meaning": {
+      "en": "休まないに = a wrong form",
+      "ms": "休まないに = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist in Japanese.",
+      "ms": "Bentuk ini tidak wujud dalam bahasa Jepun."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "partial",
+   "context": "Thanking someone for a chance",
+   "prompt": "このような___機会をいただき、感謝しております。",
+   "options": [
+    {
+     "text": "めったにない",
+     "meaning": {
+      "en": "めったにない = that hardly ever comes",
+      "ms": "めったにない = yang jarang datang"
+     },
+     "why": {
+      "en": "めったにない leaves room for exceptions, as the facts do.",
+      "ms": "めったにない memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "めったにある",
+     "meaning": {
+      "en": "めったにある = a wrong pair: めったに needs a negative",
+      "ms": "めったにある = pasangan salah; めったに memerlukan bentuk negatif"
+     },
+     "why": {
+      "en": "めったにある needs a negative verb, but the verb here is positive.",
+      "ms": "めったにある memerlukan kata kerja negatif, tetapi kata kerja di sini positif."
+     }
+    },
+    {
+     "text": "よくない",
+     "meaning": {
+      "en": "よくない = not good",
+      "ms": "よくない = tidak baik"
+     },
+     "why": {
+      "en": "よくない has a different meaning here.",
+      "ms": "よくない maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-46",
+   "type": "choose",
+   "band": 4,
+   "topic": "partial",
+   "context": "A report on a survey",
+   "prompt": "回答者の全員が新制度に満足している___。約二割は不満と答えた。",
+   "options": [
+    {
+     "text": "わけではない",
+     "meaning": {
+      "en": "わけではない = it doesn't mean that",
+      "ms": "わけではない = tidak bermakna begitu"
+     },
+     "why": {
+      "en": "わけではない leaves room for exceptions, as the facts do.",
+      "ms": "わけではない memberi ruang untuk pengecualian, seperti faktanya."
+     }
+    },
+    {
+     "text": "はずだ",
+     "meaning": {
+      "en": "はずだ = it should be so",
+      "ms": "はずだ = sepatutnya begitu"
+     },
+     "why": {
+      "en": "はずだ says it is always so. The facts say otherwise.",
+      "ms": "はずだ bermaksud sentiasa begitu. Faktanya lain."
+     }
+    },
+    {
+     "text": "に決まっている",
+     "meaning": {
+      "en": "に決まっている = it is certainly so",
+      "ms": "に決まっている = sudah tentu begitu"
+     },
+     "why": {
+      "en": "に決まっている says it is always so. The facts say otherwise.",
+      "ms": "に決まっている bermaksud sentiasa begitu. Faktanya lain."
+     }
+    }
+   ],
+   "rule": {
+    "en": "わけではない and とは限らない = it isn't always or completely so. あまり, めったに, ほとんど need a negative verb.",
+    "ms": "わけではない dan とは限らない = tidak selalu atau tidak sepenuhnya begitu. あまり, めったに, ほとんど memerlukan kata kerja negatif."
+   }
+  },
+  {
+   "id": "ja-negation-47",
+   "type": "build",
+   "band": 4,
+   "topic": "naide",
+   "context": "A note on a project",
+   "target": "社長に 相談せずに この件を決める ことは できません。",
+   "distractors": [
+    "相談しなくて",
+    "できます。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ないで (or ずに) = without doing, or instead of doing. なくて = because it is not so, and it leads to a result or feeling.",
+    "ms": "ないで (atau ずに) = tanpa melakukan, atau sebaliknya. なくて = kerana tidak begitu, lalu membawa hasil atau perasaan."
+   }
+  },
+  {
+   "id": "ja-negation-48",
+   "type": "build",
+   "band": 3,
+   "topic": "shika",
+   "context": "Talking about a small shop",
+   "target": "この 店は 現金しか 使えません。",
+   "distractors": [
+    "使えます。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "しか goes with a negative verb and sounds like \"too few\". だけ goes with a positive verb and only states the number.",
+    "ms": "しか memerlukan kata kerja negatif dan membawa rasa \"terlalu sedikit\". だけ memakai kata kerja positif dan hanya menyatakan jumlah."
+   }
+  }
+ ]
+}

@@ -165,7 +165,7 @@ try {
   // ---------- Japanese: the trouble-spot shelf, and a sounds round (hear and pick, say it)
   await go('#/focus');
   await page.getByTestId('pack-group-trouble').waitFor();
-  check((await page.locator('[data-testid=pack-group-trouble] [data-testid=focus-pack]').count()) === 5, 'Focus lists five Japanese trouble spots');
+  check((await page.locator('[data-testid=pack-group-trouble] [data-testid=focus-pack]').count()) === 15, 'Focus lists fifteen Japanese trouble spots');
   check(!(await vis(page.getByTestId('focus-silap'))), 'without the links meant for Malay learners');
   await shot('fs-ja-focus');
   for (const [id, want] of [['ja-pairs', ['choose', 'fix', 'build']], ['ja-sounds', ['listen', 'say']]]) {

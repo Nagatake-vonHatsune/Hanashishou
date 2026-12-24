@@ -1,0 +1,1863 @@
+{
+ "id": "ja-names",
+ "kind": "grammar",
+ "icon": "🤝",
+ "order": 16,
+ "group": "trouble",
+ "title": {
+  "en": "Names, titles, and spoken or written style",
+  "ja": "呼び方と、話し言葉・書き言葉",
+  "ja_en": "Names, titles, spoken/written style",
+  "ms": "Nama, gelaran, dan gaya lisan atau bertulis"
+ },
+ "summary": {
+  "en": "さん for others, never for yourself; 母 or お母さん; 弊社 or 御社; and すごく in a chat against 大変 in a letter. Encik, Puan and Cik go before a name; さん and 様 go after it.",
+  "ja": "「さん」は自分につけません。「母」と「お母さん」、「弊社」と「御社」、会話の「すごく」と手紙の「大変」。Encik, Puan は名前の前、「さん」「様」は後です。",
+  "ja_en": "san not for oneself; haha vs okaasan; heisha vs onsha; sugoku vs taihen. Encik/Puan before the name, san/sama after.",
+  "ms": "さん untuk orang lain, bukan diri sendiri; 母 atau お母さん; 弊社 atau 御社; dan すごく dalam perbualan berbanding 大変 dalam surat. Encik, Puan dan Cik di depan nama; さん dan 様 di belakang nama."
+ },
+ "topics": {
+  "titles": {
+   "en": "さん, 様, 先生, 部長",
+   "ja": "さん・様・先生・部長",
+   "ja_en": "san, sama, sensei, buchou",
+   "ms": "さん, 様, 先生, 部長"
+  },
+  "inout": {
+   "en": "Inside or outside: 母, 弊社",
+   "ja": "うちとそと：母・弊社",
+   "ja_en": "Inside and outside",
+   "ms": "Dalam dan luar: 母, 弊社"
+  },
+  "person": {
+   "en": "Who is it? Leaving out 私 and あなた",
+   "ja": "だれのこと？ 「私」「あなた」を言わない",
+   "ja_en": "Who is it? Omitting watashi/anata",
+   "ms": "Siapa? Menggugurkan 私 dan あなた"
+  },
+  "style": {
+   "en": "Spoken word or written word?",
+   "ja": "話し言葉か書き言葉か",
+   "ja_en": "Spoken or written?",
+   "ms": "Perkataan lisan atau bertulis?"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-names-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "titles",
+   "context": "Meeting a client",
+   "prompt": "はじめまして。青空電機の___と申します。",
+   "options": [
+    {
+     "text": "佐藤",
+     "meaning": {
+      "en": "佐藤 = Sato, with no title",
+      "ms": "佐藤 = Sato, tanpa gelaran"
+     },
+     "why": {
+      "en": "佐藤 is the right way to call this person here.",
+      "ms": "佐藤 ialah cara yang betul untuk memanggil orang ini di sini."
+     }
+    },
+    {
+     "text": "佐藤さん",
+     "meaning": {
+      "en": "佐藤さん = Sato, with さん",
+      "ms": "佐藤さん = Sato, dengan さん"
+     },
+     "why": {
+      "en": "さん, 様 and other titles are never for yourself or your own side.",
+      "ms": "さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri."
+     }
+    },
+    {
+     "text": "佐藤様",
+     "meaning": {
+      "en": "佐藤様 = Sato, with 様",
+      "ms": "佐藤様 = Sato, dengan 様"
+     },
+     "why": {
+      "en": "さん, 様 and other titles are never for yourself or your own side.",
+      "ms": "さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "titles",
+   "context": "Calling a colleague called Tan",
+   "prompt": "タン___、ちょっといいですか。",
+   "options": [
+    {
+     "text": "さん",
+     "meaning": {
+      "en": "さん = Mr, Ms; polite, after a name",
+      "ms": "さん = Encik, Cik, Puan; selepas nama"
+     },
+     "why": {
+      "en": "さん is the right way to call this person here.",
+      "ms": "さん ialah cara yang betul untuk memanggil orang ini di sini."
+     }
+    },
+    {
+     "text": "各位",
+     "meaning": {
+      "en": "各位 = to all concerned",
+      "ms": "各位 = kepada semua yang berkenaan"
+     },
+     "why": {
+      "en": "各位 has a different meaning here.",
+      "ms": "各位 maknanya lain di sini."
+     }
+    },
+    {
+     "text": "御中",
+     "meaning": {
+      "en": "御中 = to a company or department, on an envelope",
+      "ms": "御中 = kepada syarikat atau jabatan, pada sampul surat"
+     },
+     "why": {
+      "en": "御中 has a different meaning here.",
+      "ms": "御中 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "titles",
+   "context": "Speaking to your manager, Mr Lim",
+   "prompt": "___、今、お時間よろしいでしょうか。",
+   "options": [
+    {
+     "text": "リム部長",
+     "meaning": {
+      "en": "リム部長 = Manager Lim",
+      "ms": "リム部長 = Pengurus Lim"
+     },
+     "why": {
+      "en": "リム部長 is the right way to call this person here.",
+      "ms": "リム部長 ialah cara yang betul untuk memanggil orang ini di sini."
+     }
+    },
+    {
+     "text": "リム部長さん",
+     "meaning": {
+      "en": "リム部長さん = two titles together",
+      "ms": "リム部長さん = dua gelaran bersama"
+     },
+     "why": {
+      "en": "リム部長さん has two titles. The job title is already polite.",
+      "ms": "リム部長さん ada dua gelaran. Jawatan itu sudah sopan."
+     }
+    },
+    {
+     "text": "部長リム",
+     "meaning": {
+      "en": "部長リム = the Malay order",
+      "ms": "部長リム = susunan bahasa Melayu"
+     },
+     "why": {
+      "en": "The title goes after the name, not before it as Encik does.",
+      "ms": "Gelaran datang selepas nama, bukan sebelumnya seperti Encik."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "titles",
+   "context": "Talking about a doctor",
+   "prompt": "昨日、病院で___に診てもらいました。",
+   "options": [
+    {
+     "text": "田中先生",
+     "meaning": {
+      "en": "田中先生 = Dr or Teacher Tanaka",
+      "ms": "田中先生 = Dr atau Cikgu Tanaka"
+     },
+     "why": {
+      "en": "田中先生 is the right way to call this person here.",
+      "ms": "田中先生 ialah cara yang betul untuk memanggil orang ini di sini."
+     }
+    },
+    {
+     "text": "先生田中",
+     "meaning": {
+      "en": "先生田中 = the Malay order",
+      "ms": "先生田中 = susunan bahasa Melayu"
+     },
+     "why": {
+      "en": "The title goes after the name, not before it as Encik does.",
+      "ms": "Gelaran datang selepas nama, bukan sebelumnya seperti Encik."
+     }
+    },
+    {
+     "text": "田中先生さん",
+     "meaning": {
+      "en": "田中先生さん = two titles together",
+      "ms": "田中先生さん = dua gelaran bersama"
+     },
+     "why": {
+      "en": "田中先生さん has two titles. The job title is already polite.",
+      "ms": "田中先生さん ada dua gelaran. Jawatan itu sudah sopan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "titles",
+   "context": "The first line of an email to a client",
+   "prompt": "株式会社みどり 営業部 木村___",
+   "options": [
+    {
+     "text": "様",
+     "meaning": {
+      "en": "様 = Mr, Ms; for clients and letters",
+      "ms": "様 = Tuan, Puan; untuk pelanggan dan surat"
+     },
+     "why": {
+      "en": "様 is the right way to call this person here.",
+      "ms": "様 ialah cara yang betul untuk memanggil orang ini di sini."
+     }
+    },
+    {
+     "text": "ちゃん",
+     "meaning": {
+      "en": "ちゃん = for small children and close friends",
+      "ms": "ちゃん = untuk kanak-kanak dan kawan rapat"
+     },
+     "why": {
+      "en": "ちゃん is for small children or close friends.",
+      "ms": "ちゃん untuk kanak-kanak atau kawan rapat."
+     }
+    },
+    {
+     "text": "御中",
+     "meaning": {
+      "en": "御中 = to a company or department, on an envelope",
+      "ms": "御中 = kepada syarikat atau jabatan, pada sampul surat"
+     },
+     "why": {
+      "en": "御中 is for a company or department. This line has a person's name.",
+      "ms": "御中 untuk syarikat atau jabatan. Baris ini ada nama orang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "titles",
+   "context": "A receptionist speaks to a guest",
+   "sentence": "お客様、 [様 田中] で いらっしゃいますか。",
+   "options": [
+    {
+     "text": "田中様",
+     "meaning": {
+      "en": "田中様 = Mr or Ms Tanaka (to a guest)",
+      "ms": "田中様 = Tuan atau Puan Tanaka (kepada tetamu)"
+     },
+     "why": {
+      "en": "田中様 is the right way to call this person here.",
+      "ms": "田中様 ialah cara yang betul untuk memanggil orang ini di sini."
+     }
+    },
+    {
+     "text": "田中",
+     "meaning": {
+      "en": "田中 = Tanaka, with no title",
+      "ms": "田中 = Tanaka, tanpa gelaran"
+     },
+     "why": {
+      "en": "Using the bare name sounds rude here.",
+      "ms": "Menyebut nama sahaja kedengaran biadab di sini."
+     }
+    },
+    {
+     "text": "田中ちゃん",
+     "meaning": {
+      "en": "田中ちゃん = Tanaka, as to a small child",
+      "ms": "田中ちゃん = Tanaka, seperti kepada kanak-kanak"
+     },
+     "why": {
+      "en": "田中ちゃん is for small children or close friends.",
+      "ms": "田中ちゃん untuk kanak-kanak atau kawan rapat."
+     }
+    }
+   ],
+   "corrected": "お客様、 田中様 で いらっしゃいますか。",
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "titles",
+   "context": "Introducing yourself on the phone",
+   "sentence": "お世話に なって おります。 青空電機の [佐藤さん] です。",
+   "options": [
+    {
+     "text": "佐藤",
+     "meaning": {
+      "en": "佐藤 = Sato, with no title",
+      "ms": "佐藤 = Sato, tanpa gelaran"
+     },
+     "why": {
+      "en": "佐藤 is the right way to call this person here.",
+      "ms": "佐藤 ialah cara yang betul untuk memanggil orang ini di sini."
+     }
+    },
+    {
+     "text": "佐藤様",
+     "meaning": {
+      "en": "佐藤様 = Sato, with 様",
+      "ms": "佐藤様 = Sato, dengan 様"
+     },
+     "why": {
+      "en": "さん, 様 and other titles are never for yourself or your own side.",
+      "ms": "さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri."
+     }
+    },
+    {
+     "text": "佐藤先生",
+     "meaning": {
+      "en": "佐藤先生 = Sato as a teacher or doctor",
+      "ms": "佐藤先生 = Sato sebagai guru atau doktor"
+     },
+     "why": {
+      "en": "さん, 様 and other titles are never for yourself or your own side.",
+      "ms": "さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri."
+     }
+    }
+   ],
+   "corrected": "お世話に なって おります。 青空電機の 佐藤 です。",
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "titles",
+   "context": "An envelope to a department, with no person's name",
+   "prompt": "株式会社みどり 人事部___",
+   "options": [
+    {
+     "text": "御中",
+     "meaning": {
+      "en": "御中 = to a company or department, on an envelope",
+      "ms": "御中 = kepada syarikat atau jabatan, pada sampul surat"
+     },
+     "why": {
+      "en": "御中 is the right way to call this person here.",
+      "ms": "御中 ialah cara yang betul untuk memanggil orang ini di sini."
+     }
+    },
+    {
+     "text": "さん",
+     "meaning": {
+      "en": "さん = Mr, Ms; polite, after a name",
+      "ms": "さん = Encik, Cik, Puan; selepas nama"
+     },
+     "why": {
+      "en": "さん is for a chat. This is a letter, a notice or a report.",
+      "ms": "さん untuk perbualan. Ini surat, notis atau laporan."
+     }
+    },
+    {
+     "text": "様方",
+     "meaning": {
+      "en": "様方 = care of (another person's house)",
+      "ms": "様方 = di alamat (rumah orang lain)"
+     },
+     "why": {
+      "en": "様方 has a different meaning here.",
+      "ms": "様方 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-09",
+   "type": "build",
+   "band": 2,
+   "topic": "titles",
+   "context": "Asking about a colleague",
+   "target": "営業の 山田さんは 今どこに いますか。",
+   "distractors": [
+    "山田は"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-10",
+   "type": "build",
+   "band": 4,
+   "topic": "titles",
+   "context": "Opening a formal notice",
+   "target": "お客様 各位、 平素より ご利用いただき ありがとうございます。",
+   "distractors": [
+    "さんたち、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Name + さん in speech, name + 様 in letters. Job titles follow the name with no さん: リム部長. Never add さん to your own name.",
+    "ms": "Nama + さん semasa bercakap, nama + 様 dalam surat. Jawatan mengikut nama tanpa さん: リム部長. Jangan tambah さん pada nama sendiri."
+   }
+  },
+  {
+   "id": "ja-names-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "inout",
+   "context": "Telling a colleague about your own mother",
+   "prompt": "___は来月、六十歳になります。",
+   "options": [
+    {
+     "text": "母",
+     "meaning": {
+      "en": "母 = my mother",
+      "ms": "母 = emak saya"
+     },
+     "why": {
+      "en": "母 fits whose family or company it is.",
+      "ms": "母 sesuai dengan keluarga atau syarikat siapa."
+     }
+    },
+    {
+     "text": "お母様",
+     "meaning": {
+      "en": "お母様 = your mother (very polite)",
+      "ms": "お母様 = emak tuan (sangat sopan)"
+     },
+     "why": {
+      "en": "お母様 honours the other side. Here it is your own.",
+      "ms": "お母様 menghormati pihak lain. Di sini milik sendiri."
+     }
+    },
+    {
+     "text": "ご両親",
+     "meaning": {
+      "en": "ご両親 = your parents",
+      "ms": "ご両親 = ibu bapa awak"
+     },
+     "why": {
+      "en": "ご両親 honours the other side. Here it is your own.",
+      "ms": "ご両親 menghormati pihak lain. Di sini milik sendiri."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "inout",
+   "context": "Asking a colleague about their mother",
+   "prompt": "___はお元気ですか。",
+   "options": [
+    {
+     "text": "お母さん",
+     "meaning": {
+      "en": "お母さん = someone's mother; Mum",
+      "ms": "お母さん = emak orang lain; Emak"
+     },
+     "why": {
+      "en": "お母さん fits whose family or company it is.",
+      "ms": "お母さん sesuai dengan keluarga atau syarikat siapa."
+     }
+    },
+    {
+     "text": "母",
+     "meaning": {
+      "en": "母 = my mother",
+      "ms": "母 = emak saya"
+     },
+     "why": {
+      "en": "母 is for your own side. Here it is theirs.",
+      "ms": "母 untuk pihak sendiri. Di sini milik mereka."
+     }
+    },
+    {
+     "text": "両親",
+     "meaning": {
+      "en": "両親 = my parents",
+      "ms": "両親 = ibu bapa saya"
+     },
+     "why": {
+      "en": "両親 is for your own side. Here it is theirs.",
+      "ms": "両親 untuk pihak sendiri. Di sini milik mereka."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "inout",
+   "context": "Talking to a client about your own company",
+   "prompt": "___の製品をご紹介いたします。",
+   "options": [
+    {
+     "text": "弊社",
+     "meaning": {
+      "en": "弊社 = our company (humble)",
+      "ms": "弊社 = syarikat kami (merendah diri)"
+     },
+     "why": {
+      "en": "弊社 fits whose family or company it is.",
+      "ms": "弊社 sesuai dengan keluarga atau syarikat siapa."
+     }
+    },
+    {
+     "text": "御社",
+     "meaning": {
+      "en": "御社 = your company (in speech)",
+      "ms": "御社 = syarikat tuan (lisan)"
+     },
+     "why": {
+      "en": "御社 honours the other side. Here it is your own.",
+      "ms": "御社 menghormati pihak lain. Di sini milik sendiri."
+     }
+    },
+    {
+     "text": "貴社",
+     "meaning": {
+      "en": "貴社 = your company (in writing)",
+      "ms": "貴社 = syarikat tuan (bertulis)"
+     },
+     "why": {
+      "en": "貴社 honours the other side. Here it is your own.",
+      "ms": "貴社 menghormati pihak lain. Di sini milik sendiri."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "inout",
+   "context": "A client on the phone asks for your manager, Mr Sato",
+   "prompt": "申し訳ございません。___は本日休んでおります。",
+   "options": [
+    {
+     "text": "部長の佐藤",
+     "meaning": {
+      "en": "部長の佐藤 = Sato, our manager (to outsiders)",
+      "ms": "部長の佐藤 = Sato, pengurus kami (kepada orang luar)"
+     },
+     "why": {
+      "en": "部長の佐藤 fits whose family or company it is.",
+      "ms": "部長の佐藤 sesuai dengan keluarga atau syarikat siapa."
+     }
+    },
+    {
+     "text": "佐藤部長様",
+     "meaning": {
+      "en": "佐藤部長様 = two titles for your own side",
+      "ms": "佐藤部長様 = dua gelaran untuk pihak sendiri"
+     },
+     "why": {
+      "en": "さん, 様 and other titles are never for yourself or your own side.",
+      "ms": "さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri."
+     }
+    },
+    {
+     "text": "佐藤さん",
+     "meaning": {
+      "en": "佐藤さん = Sato, with さん",
+      "ms": "佐藤さん = Sato, dengan さん"
+     },
+     "why": {
+      "en": "さん, 様 and other titles are never for yourself or your own side.",
+      "ms": "さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-15",
+   "type": "fix",
+   "band": 2,
+   "topic": "inout",
+   "context": "Asking a client about their children",
+   "sentence": "[私の 子ども] は おいくつですか。",
+   "options": [
+    {
+     "text": "お子さん",
+     "meaning": {
+      "en": "お子さん = your child",
+      "ms": "お子さん = anak awak"
+     },
+     "why": {
+      "en": "お子さん fits whose family or company it is.",
+      "ms": "お子さん sesuai dengan keluarga atau syarikat siapa."
+     }
+    },
+    {
+     "text": "子どもめ",
+     "meaning": {
+      "en": "子どもめ = a wrong form here",
+      "ms": "子どもめ = bentuk salah di sini"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "うちの子",
+     "meaning": {
+      "en": "うちの子 = my child",
+      "ms": "うちの子 = anak saya"
+     },
+     "why": {
+      "en": "うちの子 is for your own side. Here it is theirs.",
+      "ms": "うちの子 untuk pihak sendiri. Di sini milik mereka."
+     }
+    }
+   ],
+   "corrected": "お子さん は おいくつですか。",
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-16",
+   "type": "fix",
+   "band": 3,
+   "topic": "inout",
+   "context": "Telling a client about your own husband",
+   "sentence": "[ご主人] も 同じ 業界で 働いて おります。",
+   "options": [
+    {
+     "text": "主人",
+     "meaning": {
+      "en": "主人 = my husband",
+      "ms": "主人 = suami saya"
+     },
+     "why": {
+      "en": "主人 fits whose family or company it is.",
+      "ms": "主人 sesuai dengan keluarga atau syarikat siapa."
+     }
+    },
+    {
+     "text": "旦那様",
+     "meaning": {
+      "en": "旦那様 = your husband (polite)",
+      "ms": "旦那様 = suami puan (sopan)"
+     },
+     "why": {
+      "en": "旦那様 honours the other side. Here it is your own.",
+      "ms": "旦那様 menghormati pihak lain. Di sini milik sendiri."
+     }
+    },
+    {
+     "text": "ご亭主",
+     "meaning": {
+      "en": "ご亭主 = your husband (old-fashioned)",
+      "ms": "ご亭主 = suami puan (gaya lama)"
+     },
+     "why": {
+      "en": "ご亭主 honours the other side. Here it is your own.",
+      "ms": "ご亭主 menghormati pihak lain. Di sini milik sendiri."
+     }
+    }
+   ],
+   "corrected": "主人 も 同じ 業界で 働いて おります。",
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-17",
+   "type": "choose",
+   "band": 4,
+   "topic": "inout",
+   "context": "Writing to a client about their company",
+   "prompt": "___ますますご清栄のこととお喜び申し上げます。",
+   "options": [
+    {
+     "text": "貴社",
+     "meaning": {
+      "en": "貴社 = your company (in writing)",
+      "ms": "貴社 = syarikat tuan (bertulis)"
+     },
+     "why": {
+      "en": "貴社 fits whose family or company it is.",
+      "ms": "貴社 sesuai dengan keluarga atau syarikat siapa."
+     }
+    },
+    {
+     "text": "弊社",
+     "meaning": {
+      "en": "弊社 = our company (humble)",
+      "ms": "弊社 = syarikat kami (merendah diri)"
+     },
+     "why": {
+      "en": "弊社 is for your own side. Here it is theirs.",
+      "ms": "弊社 untuk pihak sendiri. Di sini milik mereka."
+     }
+    },
+    {
+     "text": "当社",
+     "meaning": {
+      "en": "当社 = this company of ours",
+      "ms": "当社 = syarikat kami ini"
+     },
+     "why": {
+      "en": "当社 is for your own side. Here it is theirs.",
+      "ms": "当社 untuk pihak sendiri. Di sini milik mereka."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-18",
+   "type": "fix",
+   "band": 4,
+   "topic": "inout",
+   "context": "An interview: talking to the company you want to join",
+   "sentence": "[弊社] の 海外事業に 興味を 持ち、 応募いたしました。",
+   "options": [
+    {
+     "text": "御社",
+     "meaning": {
+      "en": "御社 = your company (in speech)",
+      "ms": "御社 = syarikat tuan (lisan)"
+     },
+     "why": {
+      "en": "御社 fits whose family or company it is.",
+      "ms": "御社 sesuai dengan keluarga atau syarikat siapa."
+     }
+    },
+    {
+     "text": "当社",
+     "meaning": {
+      "en": "当社 = this company of ours",
+      "ms": "当社 = syarikat kami ini"
+     },
+     "why": {
+      "en": "当社 is for your own side. Here it is theirs.",
+      "ms": "当社 untuk pihak sendiri. Di sini milik mereka."
+     }
+    },
+    {
+     "text": "本社",
+     "meaning": {
+      "en": "本社 = the head office",
+      "ms": "本社 = ibu pejabat"
+     },
+     "why": {
+      "en": "本社 has a different meaning here.",
+      "ms": "本社 maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "御社 の 海外事業に 興味を 持ち、 応募いたしました。",
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-19",
+   "type": "build",
+   "band": 3,
+   "topic": "inout",
+   "context": "Talking about your family",
+   "target": "両親は ペナンに 住んで います。",
+   "distractors": [
+    "ご両親は"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-20",
+   "type": "build",
+   "band": 4,
+   "topic": "inout",
+   "context": "Talking to a client about your manager",
+   "target": "後ほど、 部長の 佐藤から ご連絡いたします。",
+   "distractors": [
+    "佐藤さんから"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-21",
+   "type": "choose",
+   "band": 2,
+   "topic": "person",
+   "context": "Speaking to Ms Lee, whom you know well",
+   "prompt": "___は週末、何をしますか。",
+   "options": [
+    {
+     "text": "リーさん",
+     "meaning": {
+      "en": "リーさん = Lee, used in place of \"you\"",
+      "ms": "リーさん = Lee, sebagai ganti \"awak\""
+     },
+     "why": {
+      "en": "リーさん makes clear who it is, in a natural way.",
+      "ms": "リーさん menjelaskan siapa orangnya dengan cara yang biasa."
+     }
+    },
+    {
+     "text": "あなた",
+     "meaning": {
+      "en": "あなた = you; cold to someone you know",
+      "ms": "あなた = awak; dingin kepada orang yang dikenali"
+     },
+     "why": {
+      "en": "あなた sounds cold or rude to someone whose name you know.",
+      "ms": "あなた kedengaran dingin atau biadab kepada orang yang anda tahu namanya."
+     }
+    },
+    {
+     "text": "あの人",
+     "meaning": {
+      "en": "あの人 = that person over there",
+      "ms": "あの人 = orang itu"
+     },
+     "why": {
+      "en": "あの人 has a different meaning here.",
+      "ms": "あの人 maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-22",
+   "type": "choose",
+   "band": 2,
+   "topic": "person",
+   "context": "Introducing a client politely",
+   "prompt": "___は、みどり銀行の木村様です。",
+   "options": [
+    {
+     "text": "こちら",
+     "meaning": {
+      "en": "こちら = this person (polite); this way",
+      "ms": "こちら = orang ini (sopan); arah ini"
+     },
+     "why": {
+      "en": "こちら makes clear who it is, in a natural way.",
+      "ms": "こちら menjelaskan siapa orangnya dengan cara yang biasa."
+     }
+    },
+    {
+     "text": "これ",
+     "meaning": {
+      "en": "これ = this thing",
+      "ms": "これ = benda ini"
+     },
+     "why": {
+      "en": "これ has a different meaning here.",
+      "ms": "これ maknanya lain di sini."
+     }
+    },
+    {
+     "text": "こいつ",
+     "meaning": {
+      "en": "こいつ = this guy (rude)",
+      "ms": "こいつ = si ini (kasar)"
+     },
+     "why": {
+      "en": "こいつ is rude here.",
+      "ms": "こいつ kasar di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "person",
+   "context": "Two people who help one another",
+   "prompt": "困ったときは、___助け合いましょう。",
+   "options": [
+    {
+     "text": "お互いに",
+     "meaning": {
+      "en": "お互いに = each other",
+      "ms": "お互いに = satu sama lain"
+     },
+     "why": {
+      "en": "お互いに makes clear who it is, in a natural way.",
+      "ms": "お互いに menjelaskan siapa orangnya dengan cara yang biasa."
+     }
+    },
+    {
+     "text": "自分に",
+     "meaning": {
+      "en": "自分に = to oneself",
+      "ms": "自分に = kepada diri sendiri"
+     },
+     "why": {
+      "en": "自分に has a different meaning here.",
+      "ms": "自分に maknanya lain di sini."
+     }
+    },
+    {
+     "text": "一人で",
+     "meaning": {
+      "en": "一人で = alone",
+      "ms": "一人で = seorang diri"
+     },
+     "why": {
+      "en": "一人で has a different meaning here.",
+      "ms": "一人で maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "person",
+   "context": "Nobody helped the child",
+   "prompt": "娘は、だれにも手伝ってもらわずに、___靴をはきました。",
+   "options": [
+    {
+     "text": "自分で",
+     "meaning": {
+      "en": "自分で = by oneself",
+      "ms": "自分で = sendiri"
+     },
+     "why": {
+      "en": "自分で makes clear who it is, in a natural way.",
+      "ms": "自分で menjelaskan siapa orangnya dengan cara yang biasa."
+     }
+    },
+    {
+     "text": "お互いに",
+     "meaning": {
+      "en": "お互いに = each other",
+      "ms": "お互いに = satu sama lain"
+     },
+     "why": {
+      "en": "お互いに has a different meaning here.",
+      "ms": "お互いに maknanya lain di sini."
+     }
+    },
+    {
+     "text": "みんなで",
+     "meaning": {
+      "en": "みんなで = all together",
+      "ms": "みんなで = bersama-sama"
+     },
+     "why": {
+      "en": "みんなで says the opposite.",
+      "ms": "みんなで bermaksud sebaliknya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-25",
+   "type": "choose",
+   "band": 4,
+   "topic": "person",
+   "context": "Asking politely about an important guest",
+   "prompt": "あちらにいらっしゃる___は、どなたですか。",
+   "options": [
+    {
+     "text": "方",
+     "meaning": {
+      "en": "方 = a person (polite)",
+      "ms": "方 = orang (sopan)"
+     },
+     "why": {
+      "en": "方 makes clear who it is, in a natural way.",
+      "ms": "方 menjelaskan siapa orangnya dengan cara yang biasa."
+     }
+    },
+    {
+     "text": "者",
+     "meaning": {
+      "en": "者 = a person (humble)",
+      "ms": "者 = orang (merendah diri)"
+     },
+     "why": {
+      "en": "者 is humble, for your own side. A guest is 方.",
+      "ms": "者 merendah diri, untuk pihak sendiri. Tetamu ialah 方."
+     }
+    },
+    {
+     "text": "やつ",
+     "meaning": {
+      "en": "やつ = a guy (rude)",
+      "ms": "やつ = si dia (kasar)"
+     },
+     "why": {
+      "en": "やつ is rude here.",
+      "ms": "やつ kasar di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-26",
+   "type": "fix",
+   "band": 2,
+   "topic": "person",
+   "context": "Speaking to your teacher, Ms Mori",
+   "sentence": "[あなた] は、 コーヒーと お茶と どちらが いいですか。",
+   "options": [
+    {
+     "text": "先生",
+     "meaning": {
+      "en": "先生 = teacher, used in place of \"you\"",
+      "ms": "先生 = guru, sebagai ganti \"awak\""
+     },
+     "why": {
+      "en": "先生 makes clear who it is, in a natural way.",
+      "ms": "先生 menjelaskan siapa orangnya dengan cara yang biasa."
+     }
+    },
+    {
+     "text": "君",
+     "meaning": {
+      "en": "君 = for boys or juniors",
+      "ms": "君 = untuk budak lelaki atau orang bawahan"
+     },
+     "why": {
+      "en": "君 is rude here.",
+      "ms": "君 kasar di sini."
+     }
+    },
+    {
+     "text": "おまえ",
+     "meaning": {
+      "en": "おまえ = you (rude)",
+      "ms": "おまえ = engkau (kasar)"
+     },
+     "why": {
+      "en": "おまえ is rude here.",
+      "ms": "おまえ kasar di sini."
+     }
+    }
+   ],
+   "corrected": "先生 は、 コーヒーと お茶と どちらが いいですか。",
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-27",
+   "type": "fix",
+   "band": 3,
+   "topic": "person",
+   "context": "Asking about a guest politely",
+   "sentence": "[あいつ] は どちら様ですか。",
+   "options": [
+    {
+     "text": "あの方",
+     "meaning": {
+      "en": "あの方 = that person (polite)",
+      "ms": "あの方 = orang itu (sopan)"
+     },
+     "why": {
+      "en": "あの方 makes clear who it is, in a natural way.",
+      "ms": "あの方 menjelaskan siapa orangnya dengan cara yang biasa."
+     }
+    },
+    {
+     "text": "あれ",
+     "meaning": {
+      "en": "あれ = that thing",
+      "ms": "あれ = benda itu"
+     },
+     "why": {
+      "en": "あれ has a different meaning here.",
+      "ms": "あれ maknanya lain di sini."
+     }
+    },
+    {
+     "text": "あそこ",
+     "meaning": {
+      "en": "あそこ = over there",
+      "ms": "あそこ = di sana"
+     },
+     "why": {
+      "en": "あそこ has a different meaning here.",
+      "ms": "あそこ maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "あの方 は どちら様ですか。",
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-28",
+   "type": "fix",
+   "band": 4,
+   "topic": "person",
+   "context": "A rule for visitors in a notice",
+   "sentence": "お荷物は、 [あなたたち] で 管理して ください。",
+   "options": [
+    {
+     "text": "各自",
+     "meaning": {
+      "en": "各自 = each person for themselves",
+      "ms": "各自 = masing-masing"
+     },
+     "why": {
+      "en": "各自 makes clear who it is, in a natural way.",
+      "ms": "各自 menjelaskan siapa orangnya dengan cara yang biasa."
+     }
+    },
+    {
+     "text": "お前ら",
+     "meaning": {
+      "en": "お前ら = you lot (rude)",
+      "ms": "お前ら = kamu semua (kasar)"
+     },
+     "why": {
+      "en": "お前ら is rude here.",
+      "ms": "お前ら kasar di sini."
+     }
+    },
+    {
+     "text": "相手",
+     "meaning": {
+      "en": "相手 = the other party",
+      "ms": "相手 = pihak yang satu lagi"
+     },
+     "why": {
+      "en": "相手 has a different meaning here.",
+      "ms": "相手 maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "お荷物は、 各自 で 管理して ください。",
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-29",
+   "type": "build",
+   "band": 2,
+   "topic": "person",
+   "context": "Talking about two friends",
+   "target": "二人は お互いの ことを よく知って います。",
+   "distractors": [
+    "お互いが"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-30",
+   "type": "build",
+   "band": 3,
+   "topic": "person",
+   "context": "Asking a client politely",
+   "target": "どなたか 日本語が 分かる 方は いらっしゃいますか。",
+   "distractors": [
+    "こいつは"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-31",
+   "type": "build",
+   "band": 4,
+   "topic": "person",
+   "context": "A sentence in a survey report",
+   "target": "回答者 自身の 経験に 基づいて 答えて もらった。",
+   "distractors": [
+    "お互いが"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  },
+  {
+   "id": "ja-names-32",
+   "type": "choose",
+   "band": 2,
+   "topic": "style",
+   "context": "Chatting with a friend",
+   "prompt": "この映画、___おもしろかったよ。",
+   "options": [
+    {
+     "text": "すごく",
+     "meaning": {
+      "en": "すごく = very (casual)",
+      "ms": "すごく = sangat (santai)"
+     },
+     "why": {
+      "en": "すごく fits the style of the whole text.",
+      "ms": "すごく sesuai dengan gaya seluruh teks."
+     }
+    },
+    {
+     "text": "誠に",
+     "meaning": {
+      "en": "誠に = truly (very formal)",
+      "ms": "誠に = sesungguhnya (sangat rasmi)"
+     },
+     "why": {
+      "en": "誠に is too stiff for a chat with a friend.",
+      "ms": "誠に terlalu kaku untuk berbual dengan kawan."
+     }
+    },
+    {
+     "text": "極めて",
+     "meaning": {
+      "en": "極めて = extremely (written)",
+      "ms": "極めて = teramat (bertulis)"
+     },
+     "why": {
+      "en": "極めて is too stiff for a chat with a friend.",
+      "ms": "極めて terlalu kaku untuk berbual dengan kawan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-33",
+   "type": "choose",
+   "band": 3,
+   "topic": "style",
+   "context": "A letter to a client",
+   "prompt": "お返事が遅くなり、___申し訳ございません。",
+   "options": [
+    {
+     "text": "大変",
+     "meaning": {
+      "en": "大変 = very (formal)",
+      "ms": "大変 = amat (rasmi)"
+     },
+     "why": {
+      "en": "大変 fits the style of the whole text.",
+      "ms": "大変 sesuai dengan gaya seluruh teks."
+     }
+    },
+    {
+     "text": "すごく",
+     "meaning": {
+      "en": "すごく = very (casual)",
+      "ms": "すごく = sangat (santai)"
+     },
+     "why": {
+      "en": "すごく is for a chat. This is a letter, a notice or a report.",
+      "ms": "すごく untuk perbualan. Ini surat, notis atau laporan."
+     }
+    },
+    {
+     "text": "めっちゃ",
+     "meaning": {
+      "en": "めっちゃ = super (slang)",
+      "ms": "めっちゃ = gila-gila (slanga)"
+     },
+     "why": {
+      "en": "めっちゃ is for a chat. This is a letter, a notice or a report.",
+      "ms": "めっちゃ untuk perbualan. Ini surat, notis atau laporan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-34",
+   "type": "choose",
+   "band": 3,
+   "topic": "style",
+   "context": "At a hotel counter: staff speak to a guest",
+   "prompt": "___お待ちください。",
+   "options": [
+    {
+     "text": "少々",
+     "meaning": {
+      "en": "少々 = a little (formal)",
+      "ms": "少々 = sedikit (rasmi)"
+     },
+     "why": {
+      "en": "少々 fits the style of the whole text.",
+      "ms": "少々 sesuai dengan gaya seluruh teks."
+     }
+    },
+    {
+     "text": "ちょっぴり",
+     "meaning": {
+      "en": "ちょっぴり = a tiny bit (casual)",
+      "ms": "ちょっぴり = sikit je (santai)"
+     },
+     "why": {
+      "en": "ちょっぴり is for a chat. This is a letter, a notice or a report.",
+      "ms": "ちょっぴり untuk perbualan. Ini surat, notis atau laporan."
+     }
+    },
+    {
+     "text": "ちょいと",
+     "meaning": {
+      "en": "ちょいと = a bit (old, casual)",
+      "ms": "ちょいと = sikit (gaya lama, santai)"
+     },
+     "why": {
+      "en": "ちょいと is for a chat. This is a letter, a notice or a report.",
+      "ms": "ちょいと untuk perbualan. Ini surat, notis atau laporan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "style",
+   "context": "A written report",
+   "prompt": "売り上げは増加した。___、利益は減少している。",
+   "options": [
+    {
+     "text": "しかし",
+     "meaning": {
+      "en": "しかし = however (written)",
+      "ms": "しかし = namun (bertulis)"
+     },
+     "why": {
+      "en": "しかし fits the style of the whole text.",
+      "ms": "しかし sesuai dengan gaya seluruh teks."
+     }
+    },
+    {
+     "text": "だけど",
+     "meaning": {
+      "en": "だけど = but (casual)",
+      "ms": "だけど = tapi (santai)"
+     },
+     "why": {
+      "en": "だけど is for a chat. This is a letter, a notice or a report.",
+      "ms": "だけど untuk perbualan. Ini surat, notis atau laporan."
+     }
+    },
+    {
+     "text": "でもさ",
+     "meaning": {
+      "en": "でもさ = but, you know (casual)",
+      "ms": "でもさ = tapi kan (santai)"
+     },
+     "why": {
+      "en": "でもさ is for a chat. This is a letter, a notice or a report.",
+      "ms": "でもさ untuk perbualan. Ini surat, notis atau laporan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-36",
+   "type": "choose",
+   "band": 4,
+   "topic": "style",
+   "context": "The last line of a report",
+   "prompt": "今後も調査を続ける必要が___。",
+   "options": [
+    {
+     "text": "ある",
+     "meaning": {
+      "en": "ある = there is (written plain style)",
+      "ms": "ある = ada (gaya bertulis)"
+     },
+     "why": {
+      "en": "ある fits the style of the whole text.",
+      "ms": "ある sesuai dengan gaya seluruh teks."
+     }
+    },
+    {
+     "text": "あるよね",
+     "meaning": {
+      "en": "あるよね = there is, right? (casual)",
+      "ms": "あるよね = ada kan (santai)"
+     },
+     "why": {
+      "en": "あるよね is for a chat. This is a letter, a notice or a report.",
+      "ms": "あるよね untuk perbualan. Ini surat, notis atau laporan."
+     }
+    },
+    {
+     "text": "あるんだって",
+     "meaning": {
+      "en": "あるんだって = they say there is (casual)",
+      "ms": "あるんだって = ada katanya (santai)"
+     },
+     "why": {
+      "en": "あるんだって is for a chat. This is a letter, a notice or a report.",
+      "ms": "あるんだって untuk perbualan. Ini surat, notis atau laporan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-37",
+   "type": "fix",
+   "band": 2,
+   "topic": "style",
+   "context": "Texting a close friend",
+   "sentence": "明日、 いっしょに ご飯 [召し上がりませんか]",
+   "options": [
+    {
+     "text": "食べない？",
+     "meaning": {
+      "en": "食べない？ = shall we eat? (casual)",
+      "ms": "食べない？ = nak makan tak? (santai)"
+     },
+     "why": {
+      "en": "食べない？ fits the style of the whole text.",
+      "ms": "食べない？ sesuai dengan gaya seluruh teks."
+     }
+    },
+    {
+     "text": "いただきますか",
+     "meaning": {
+      "en": "いただきますか = humble \"eat\", odd as an invitation",
+      "ms": "いただきますか = \"makan\" merendah diri, janggal sebagai pelawaan"
+     },
+     "why": {
+      "en": "いただきますか is too stiff for a chat with a friend.",
+      "ms": "いただきますか terlalu kaku untuk berbual dengan kawan."
+     }
+    },
+    {
+     "text": "お食事なさいますか",
+     "meaning": {
+      "en": "お食事なさいますか = will you dine? (very polite)",
+      "ms": "お食事なさいますか = adakah tuan hendak bersantap? (sangat sopan)"
+     },
+     "why": {
+      "en": "お食事なさいますか is too stiff for a chat with a friend.",
+      "ms": "お食事なさいますか terlalu kaku untuk berbual dengan kawan."
+     }
+    }
+   ],
+   "corrected": "明日、 いっしょに ご飯 食べない？",
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-38",
+   "type": "fix",
+   "band": 3,
+   "topic": "style",
+   "context": "A notice in a lift",
+   "sentence": "点検中の ため、 使用 [できないよ]。",
+   "options": [
+    {
+     "text": "できません",
+     "meaning": {
+      "en": "できません = cannot (polite)",
+      "ms": "できません = tidak boleh (sopan)"
+     },
+     "why": {
+      "en": "できません fits the style of the whole text.",
+      "ms": "できません sesuai dengan gaya seluruh teks."
+     }
+    },
+    {
+     "text": "できないね",
+     "meaning": {
+      "en": "できないね = can't, eh (casual)",
+      "ms": "できないね = tak boleh kan (santai)"
+     },
+     "why": {
+      "en": "できないね is for a chat. This is a letter, a notice or a report.",
+      "ms": "できないね untuk perbualan. Ini surat, notis atau laporan."
+     }
+    },
+    {
+     "text": "できないさ",
+     "meaning": {
+      "en": "できないさ = can't, of course (casual)",
+      "ms": "できないさ = memang tak boleh (santai)"
+     },
+     "why": {
+      "en": "できないさ is for a chat. This is a letter, a notice or a report.",
+      "ms": "できないさ untuk perbualan. Ini surat, notis atau laporan."
+     }
+    }
+   ],
+   "corrected": "点検中の ため、 使用 できません。",
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-39",
+   "type": "fix",
+   "band": 4,
+   "topic": "style",
+   "context": "An email to a client",
+   "sentence": "資料を 送りますので、 [見てね]。",
+   "options": [
+    {
+     "text": "ご確認ください",
+     "meaning": {
+      "en": "ご確認ください = please check (polite)",
+      "ms": "ご確認ください = sila semak (sopan)"
+     },
+     "why": {
+      "en": "ご確認ください fits the style of the whole text.",
+      "ms": "ご確認ください sesuai dengan gaya seluruh teks."
+     }
+    },
+    {
+     "text": "見といて",
+     "meaning": {
+      "en": "見といて = have a look (casual)",
+      "ms": "見といて = tengoklah nanti (santai)"
+     },
+     "why": {
+      "en": "見といて is for a chat. This is a letter, a notice or a report.",
+      "ms": "見といて untuk perbualan. Ini surat, notis atau laporan."
+     }
+    },
+    {
+     "text": "チェックよろしく",
+     "meaning": {
+      "en": "チェックよろしく = check it, thanks (casual)",
+      "ms": "チェックよろしく = semak ya (santai)"
+     },
+     "why": {
+      "en": "チェックよろしく is for a chat. This is a letter, a notice or a report.",
+      "ms": "チェックよろしく untuk perbualan. Ini surat, notis atau laporan."
+     }
+    }
+   ],
+   "corrected": "資料を 送りますので、 ご確認ください。",
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-40",
+   "type": "build",
+   "band": 2,
+   "topic": "style",
+   "context": "Chatting with a colleague",
+   "target": "でも、 あの 店は ちょっと 高いよね。",
+   "distractors": [
+    "しかしながら、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-41",
+   "type": "build",
+   "band": 3,
+   "topic": "style",
+   "context": "A letter of thanks",
+   "target": "先日は お忙しい 中、 誠に ありがとうございました。",
+   "distractors": [
+    "マジで"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-42",
+   "type": "build",
+   "band": 4,
+   "topic": "style",
+   "context": "A written report",
+   "target": "原因は 部品の 不良で あると 考えられる。",
+   "distractors": [
+    "だよと"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-43",
+   "type": "choose",
+   "band": 4,
+   "topic": "inout",
+   "context": "Telling a client who will visit them",
+   "prompt": "明日は、___御社へ伺います。",
+   "options": [
+    {
+     "text": "部長の佐藤が",
+     "meaning": {
+      "en": "部長の佐藤が = our manager Sato (to outsiders)",
+      "ms": "部長の佐藤が = pengurus kami, Sato (kepada orang luar)"
+     },
+     "why": {
+      "en": "部長の佐藤が fits whose family or company it is.",
+      "ms": "部長の佐藤が sesuai dengan keluarga atau syarikat siapa."
+     }
+    },
+    {
+     "text": "佐藤部長さんが",
+     "meaning": {
+      "en": "佐藤部長さんが = two titles for your own side",
+      "ms": "佐藤部長さんが = dua gelaran untuk pihak sendiri"
+     },
+     "why": {
+      "en": "さん, 様 and other titles are never for yourself or your own side.",
+      "ms": "さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri."
+     }
+    },
+    {
+     "text": "佐藤様が",
+     "meaning": {
+      "en": "佐藤様が = Sato, with 様",
+      "ms": "佐藤様が = Sato, dengan 様"
+     },
+     "why": {
+      "en": "さん, 様 and other titles are never for yourself or your own side.",
+      "ms": "さん, 様 dan gelaran lain bukan untuk diri sendiri atau pihak sendiri."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To outsiders, your own family and company are plain: 母, 父, 弊社, 部長の佐藤. Theirs are honoured: お母さん, お父様, 御社, 貴社.",
+    "ms": "Kepada orang luar, keluarga dan syarikat sendiri disebut biasa: 母, 父, 弊社, 部長の佐藤. Milik mereka dihormati: お母さん, お父様, 御社, 貴社."
+   }
+  },
+  {
+   "id": "ja-names-44",
+   "type": "choose",
+   "band": 4,
+   "topic": "style",
+   "context": "The end of a written plan",
+   "prompt": "二回目の調査は、来年三月に___。",
+   "options": [
+    {
+     "text": "行う予定である",
+     "meaning": {
+      "en": "行う予定である = is planned (written)",
+      "ms": "行う予定である = dirancang (bertulis)"
+     },
+     "why": {
+      "en": "行う予定である fits the style of the whole text.",
+      "ms": "行う予定である sesuai dengan gaya seluruh teks."
+     }
+    },
+    {
+     "text": "行う予定だよ",
+     "meaning": {
+      "en": "行う予定だよ = is planned (casual)",
+      "ms": "行う予定だよ = dirancang (santai)"
+     },
+     "why": {
+      "en": "行う予定だよ is for a chat. This is a letter, a notice or a report.",
+      "ms": "行う予定だよ untuk perbualan. Ini surat, notis atau laporan."
+     }
+    },
+    {
+     "text": "行う予定なんだ",
+     "meaning": {
+      "en": "行う予定なんだ = is planned, you see (casual)",
+      "ms": "行う予定なんだ = dirancanglah (santai)"
+     },
+     "why": {
+      "en": "行う予定なんだ is for a chat. This is a letter, a notice or a report.",
+      "ms": "行う予定なんだ untuk perbualan. Ini surat, notis atau laporan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Reports and letters use しかし, 大変, 少々, 〜である. Chats use でも, すごく, ちょっと, 〜だよ. Don't mix them.",
+    "ms": "Laporan dan surat guna しかし, 大変, 少々, 〜である. Perbualan guna でも, すごく, ちょっと, 〜だよ. Jangan campurkan."
+   }
+  },
+  {
+   "id": "ja-names-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "person",
+   "context": "A notice about passwords",
+   "prompt": "パスワードは、___で設定してください。",
+   "options": [
+    {
+     "text": "お客様ご自身",
+     "meaning": {
+      "en": "お客様ご自身 = you yourself (polite, to a client)",
+      "ms": "お客様ご自身 = tuan sendiri (sopan, kepada pelanggan)"
+     },
+     "why": {
+      "en": "お客様ご自身 makes clear who it is, in a natural way.",
+      "ms": "お客様ご自身 menjelaskan siapa orangnya dengan cara yang biasa."
+     }
+    },
+    {
+     "text": "お客様自分",
+     "meaning": {
+      "en": "お客様自分 = a wrong form",
+      "ms": "お客様自分 = bentuk salah"
+     },
+     "why": {
+      "en": "This form is wrong here.",
+      "ms": "Bentuk ini salah di sini."
+     }
+    },
+    {
+     "text": "お前自身",
+     "meaning": {
+      "en": "お前自身 = you yourself (rude)",
+      "ms": "お前自身 = engkau sendiri (kasar)"
+     },
+     "why": {
+      "en": "お前自身 is rude here.",
+      "ms": "お前自身 kasar di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese leaves out 私 and あなた when it is clear. Use the person's name + さん, not あなた. 自分で = by oneself. お互いに = each other.",
+    "ms": "Bahasa Jepun menggugurkan 私 dan あなた apabila jelas. Guna nama orang + さん, bukan あなた. 自分で = sendiri. お互いに = satu sama lain."
+   }
+  }
+ ]
+}

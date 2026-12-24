@@ -1,0 +1,1929 @@
+{
+ "id": "ja-must-might",
+ "kind": "grammar",
+ "icon": "⚖️",
+ "order": 12,
+ "group": "trouble",
+ "title": {
+  "en": "Must, may, should, might",
+  "ja": "しなければ・してもいい・したほうがいい・かもしれない",
+  "ja_en": "Must, may, should, might",
+  "ms": "Mesti, boleh, patut, mungkin"
+ },
+ "summary": {
+  "en": "なければならない, なくてもいい, てはいけない, たほうがいい, かもしれない, はず. Malay has one short word for each; Japanese puts it at the end of the verb.",
+  "ja": "義務・許可・助言・推量。マレー語では mesti, boleh, patut, mungkin と一語ですが、日本語では動詞の終わりにつけます。",
+  "ja_en": "Obligation, permission, advice, conjecture. One word each in Malay; attached to the verb ending in Japanese.",
+  "ms": "なければならない, なくてもいい, てはいけない, たほうがいい, かもしれない, はず. Bahasa Melayu ada satu perkataan pendek; bahasa Jepun meletakkannya di hujung kata kerja."
+ },
+ "topics": {
+  "must": {
+   "en": "Must, needn't, mustn't",
+   "ja": "しなければならない・しなくてもいい・してはいけない",
+   "ja_en": "Must, needn't, mustn't",
+   "ms": "Mesti, tidak perlu, tidak boleh"
+  },
+  "may": {
+   "en": "May I? You may",
+   "ja": "〜てもいいですか",
+   "ja_en": "May I?",
+   "ms": "Boleh saya? Boleh"
+  },
+  "advice": {
+   "en": "Advice: should, had better",
+   "ja": "助言：〜たほうがいい・〜べき",
+   "ja_en": "Advice",
+   "ms": "Nasihat: patut, lebih baik"
+  },
+  "sure": {
+   "en": "How sure are you?",
+   "ja": "どのくらい確か？",
+   "ja_en": "How certain?",
+   "ms": "Sejauh mana anda pasti?"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-must-might-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "must",
+   "context": "Rent is due tomorrow",
+   "prompt": "明日までに家賃を___。",
+   "options": [
+    {
+     "text": "払わなければなりません",
+     "meaning": {
+      "en": "払わなければなりません = must pay",
+      "ms": "払わなければなりません = mesti bayar"
+     },
+     "why": {
+      "en": "払わなければなりません has the right force: a must, a choice or a ban.",
+      "ms": "払わなければなりません membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "払わなくてもいいです",
+     "meaning": {
+      "en": "払わなくてもいいです = needn't pay",
+      "ms": "払わなくてもいいです = tidak perlu bayar"
+     },
+     "why": {
+      "en": "払わなくてもいいです means there is a choice. Here there is none.",
+      "ms": "払わなくてもいいです bermaksud ada pilihan. Di sini tiada pilihan."
+     }
+    },
+    {
+     "text": "払ってはいけません",
+     "meaning": {
+      "en": "払ってはいけません = mustn't pay",
+      "ms": "払ってはいけません = tidak boleh bayar"
+     },
+     "why": {
+      "en": "払ってはいけません forbids it. That doesn't fit here.",
+      "ms": "払ってはいけません melarangnya. Itu tidak sesuai di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "must",
+   "context": "The office dress code changed. It's your choice now.",
+   "prompt": "来月からネクタイを___。",
+   "options": [
+    {
+     "text": "しなくてもいいです",
+     "meaning": {
+      "en": "しなくてもいいです = needn't wear or do",
+      "ms": "しなくてもいいです = tidak perlu pakai atau buat"
+     },
+     "why": {
+      "en": "しなくてもいいです has the right force: a must, a choice or a ban.",
+      "ms": "しなくてもいいです membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "しなければなりません",
+     "meaning": {
+      "en": "しなければなりません = must wear or do",
+      "ms": "しなければなりません = mesti pakai atau buat"
+     },
+     "why": {
+      "en": "しなければなりません says it must be done. Here it isn't needed.",
+      "ms": "しなければなりません bermaksud mesti dilakukan. Di sini tidak perlu."
+     }
+    },
+    {
+     "text": "してはいけません",
+     "meaning": {
+      "en": "してはいけません = mustn't wear or do",
+      "ms": "してはいけません = tidak boleh pakai atau buat"
+     },
+     "why": {
+      "en": "してはいけません forbids it. That doesn't fit here.",
+      "ms": "してはいけません melarangnya. Itu tidak sesuai di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "must",
+   "context": "A sign in a museum",
+   "prompt": "展示品に___。",
+   "options": [
+    {
+     "text": "触ってはいけません",
+     "meaning": {
+      "en": "触ってはいけません = mustn't touch",
+      "ms": "触ってはいけません = tidak boleh sentuh"
+     },
+     "why": {
+      "en": "触ってはいけません has the right force: a must, a choice or a ban.",
+      "ms": "触ってはいけません membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "触らなくてもいいです",
+     "meaning": {
+      "en": "触らなくてもいいです = needn't touch",
+      "ms": "触らなくてもいいです = tidak perlu sentuh"
+     },
+     "why": {
+      "en": "触らなくてもいいです means there is a choice. Here there is none.",
+      "ms": "触らなくてもいいです bermaksud ada pilihan. Di sini tiada pilihan."
+     }
+    },
+    {
+     "text": "触ってもいいです",
+     "meaning": {
+      "en": "触ってもいいです = may touch",
+      "ms": "触ってもいいです = boleh sentuh"
+     },
+     "why": {
+      "en": "触ってもいいです says the opposite.",
+      "ms": "触ってもいいです bermaksud sebaliknya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-04",
+   "type": "choose",
+   "band": 2,
+   "topic": "must",
+   "context": "Leaving a friend's house at night",
+   "prompt": "もうこんな時間！そろそろ___。",
+   "options": [
+    {
+     "text": "行かなきゃ",
+     "meaning": {
+      "en": "行かなきゃ = have to go (casual)",
+      "ms": "行かなきゃ = kena pergi (santai)"
+     },
+     "why": {
+      "en": "行かなきゃ has the right force: a must, a choice or a ban.",
+      "ms": "行かなきゃ membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "行かなくて",
+     "meaning": {
+      "en": "行かなくて = not going, and so",
+      "ms": "行かなくて = tidak pergi, lalu"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "行ってもいい",
+     "meaning": {
+      "en": "行ってもいい = may go",
+      "ms": "行ってもいい = boleh pergi"
+     },
+     "why": {
+      "en": "行ってもいい has a different meaning here.",
+      "ms": "行ってもいい maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "must",
+   "context": "A restaurant with many free tables",
+   "prompt": "今日はすいているので、___大丈夫です。",
+   "options": [
+    {
+     "text": "予約しなくても",
+     "meaning": {
+      "en": "予約しなくても = even without booking",
+      "ms": "予約しなくても = walaupun tanpa tempahan"
+     },
+     "why": {
+      "en": "予約しなくても has the right force: a must, a choice or a ban.",
+      "ms": "予約しなくても membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "予約しなければ",
+     "meaning": {
+      "en": "予約しなければ = if you don't book",
+      "ms": "予約しなければ = kalau tidak menempah"
+     },
+     "why": {
+      "en": "予約しなければ says the opposite.",
+      "ms": "予約しなければ bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "予約しては",
+     "meaning": {
+      "en": "予約しては = if you book (and it's not allowed)",
+      "ms": "予約しては = kalau menempah (dilarang)"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "must",
+   "context": "Talking about a form",
+   "prompt": "印鑑は要りません。押す___。",
+   "options": [
+    {
+     "text": "必要はありません",
+     "meaning": {
+      "en": "必要はありません = there is no need",
+      "ms": "必要はありません = tidak perlu"
+     },
+     "why": {
+      "en": "必要はありません has the right force: a must, a choice or a ban.",
+      "ms": "必要はありません membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "必要があります",
+     "meaning": {
+      "en": "必要があります = there is a need",
+      "ms": "必要があります = perlu"
+     },
+     "why": {
+      "en": "必要があります says the opposite.",
+      "ms": "必要があります bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "はずです",
+     "meaning": {
+      "en": "はずです = it should be so",
+      "ms": "はずです = sepatutnya begitu"
+     },
+     "why": {
+      "en": "はずです has a different meaning here.",
+      "ms": "はずです maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-07",
+   "type": "fix",
+   "band": 2,
+   "topic": "must",
+   "context": "A rule for the pool",
+   "sentence": "ここでは 靴を [脱がなくて] いけません。",
+   "options": [
+    {
+     "text": "脱がなければ",
+     "meaning": {
+      "en": "脱がなければ = if you don't take off (then: must)",
+      "ms": "脱がなければ = kalau tidak menanggalkan (= mesti)"
+     },
+     "why": {
+      "en": "脱がなければ has the right force: a must, a choice or a ban.",
+      "ms": "脱がなければ membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "脱いでも",
+     "meaning": {
+      "en": "脱いでも = even if you take off",
+      "ms": "脱いでも = walaupun menanggalkan"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "脱ぐと",
+     "meaning": {
+      "en": "脱ぐと = if you take off",
+      "ms": "脱ぐと = kalau menanggalkan"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "ここでは 靴を 脱がなければ いけません。",
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-08",
+   "type": "fix",
+   "band": 3,
+   "topic": "must",
+   "context": "Explaining a rule to a new colleague",
+   "sentence": "工場の 中では 写真を [撮らなくては] いけません。 規則で 禁止されて います。",
+   "options": [
+    {
+     "text": "撮っては",
+     "meaning": {
+      "en": "撮っては = if you take a photo (then: mustn't)",
+      "ms": "撮っては = kalau mengambil gambar (= tidak boleh)"
+     },
+     "why": {
+      "en": "撮っては has the right force: a must, a choice or a ban.",
+      "ms": "撮っては membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "撮らないと",
+     "meaning": {
+      "en": "撮らないと = if you don't take a photo (then: must)",
+      "ms": "撮らないと = kalau tidak mengambil gambar (= mesti)"
+     },
+     "why": {
+      "en": "撮らないと says the opposite.",
+      "ms": "撮らないと bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "撮れば",
+     "meaning": {
+      "en": "撮れば = if you take a photo",
+      "ms": "撮れば = kalau mengambil gambar"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "工場の 中では 写真を 撮っては いけません。 規則で 禁止されて います。",
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-09",
+   "type": "choose",
+   "band": 4,
+   "topic": "must",
+   "context": "The client is waiting, so you can't go home",
+   "prompt": "大事なお客様が待っているので、先に帰る___。",
+   "options": [
+    {
+     "text": "わけにはいきません",
+     "meaning": {
+      "en": "わけにはいきません = can't, because it wouldn't be right",
+      "ms": "わけにはいきません = tidak boleh, kerana tidak wajar"
+     },
+     "why": {
+      "en": "わけにはいきません has the right force: a must, a choice or a ban.",
+      "ms": "わけにはいきません membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "はずです",
+     "meaning": {
+      "en": "はずです = it should be so",
+      "ms": "はずです = sepatutnya begitu"
+     },
+     "why": {
+      "en": "はずです has a different meaning here.",
+      "ms": "はずです maknanya lain di sini."
+     }
+    },
+    {
+     "text": "ことにします",
+     "meaning": {
+      "en": "ことにします = I'll decide to",
+      "ms": "ことにします = saya membuat keputusan untuk"
+     },
+     "why": {
+      "en": "ことにします has a different meaning here.",
+      "ms": "ことにします maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-10",
+   "type": "fix",
+   "band": 4,
+   "topic": "must",
+   "context": "A tender document",
+   "sentence": "応募書類は 三十日までに [提出しなくても] なりません。",
+   "options": [
+    {
+     "text": "提出しなければ",
+     "meaning": {
+      "en": "提出しなければ = if not handed in (then: must)",
+      "ms": "提出しなければ = kalau tidak dihantar (= mesti)"
+     },
+     "why": {
+      "en": "提出しなければ has the right force: a must, a choice or a ban.",
+      "ms": "提出しなければ membawa makna yang betul: wajib, pilihan atau larangan."
+     }
+    },
+    {
+     "text": "提出しては",
+     "meaning": {
+      "en": "提出しては = if handed in (then: mustn't)",
+      "ms": "提出しては = kalau dihantar (= tidak boleh)"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "提出すると",
+     "meaning": {
+      "en": "提出すると = if handed in",
+      "ms": "提出すると = kalau dihantar"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "応募書類は 三十日までに 提出しなければ なりません。",
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-11",
+   "type": "build",
+   "band": 2,
+   "topic": "must",
+   "context": "Talking about tomorrow",
+   "target": "明日は 六時に 起きなければ なりません。",
+   "distractors": [
+    "起きなくても"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-12",
+   "type": "build",
+   "band": 3,
+   "topic": "must",
+   "context": "Telling a guest",
+   "target": "お皿は そのままで、 洗わなくても いいですよ。",
+   "distractors": [
+    "洗わなければ"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-13",
+   "type": "build",
+   "band": 4,
+   "topic": "must",
+   "context": "A rule on staff cards",
+   "target": "退職する 際は、 社員証を 返却しなければ なりません。",
+   "distractors": [
+    "返却しなくても"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "なければならない, なければなりません = must. なくてもいい = needn't. てはいけない = mustn't. Friends say なきゃ, なくちゃ.",
+    "ms": "なければならない, なければなりません = mesti. なくてもいい = tidak perlu. てはいけない = tidak boleh. Sesama kawan: なきゃ, なくちゃ."
+   }
+  },
+  {
+   "id": "ja-must-might-14",
+   "type": "choose",
+   "band": 2,
+   "topic": "may",
+   "context": "Borrowing a pen",
+   "prompt": "すみません、このペンを___。",
+   "options": [
+    {
+     "text": "使ってもいいですか",
+     "meaning": {
+      "en": "使ってもいいですか = may I use it?",
+      "ms": "使ってもいいですか = boleh saya guna?"
+     },
+     "why": {
+      "en": "使ってもいいですか asks for or gives permission politely enough here.",
+      "ms": "使ってもいいですか meminta atau memberi izin dengan cukup sopan di sini."
+     }
+    },
+    {
+     "text": "使わなくてもいいですか",
+     "meaning": {
+      "en": "使わなくてもいいですか = is it all right not to use it?",
+      "ms": "使わなくてもいいですか = boleh saya tak guna?"
+     },
+     "why": {
+      "en": "使わなくてもいいですか says the opposite.",
+      "ms": "使わなくてもいいですか bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "使ったほうがいいですか",
+     "meaning": {
+      "en": "使ったほうがいいですか = should I use it?",
+      "ms": "使ったほうがいいですか = patutkah saya guna?"
+     },
+     "why": {
+      "en": "使ったほうがいいですか has a different meaning here.",
+      "ms": "使ったほうがいいですか maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-15",
+   "type": "choose",
+   "band": 2,
+   "topic": "may",
+   "context": "A classmate asks, \"ここに座ってもいいですか。\" The seat is free.",
+   "prompt": "はい、___。",
+   "options": [
+    {
+     "text": "いいですよ",
+     "meaning": {
+      "en": "いいですよ = sure, go ahead",
+      "ms": "いいですよ = boleh, silakan"
+     },
+     "why": {
+      "en": "いいですよ asks for or gives permission politely enough here.",
+      "ms": "いいですよ meminta atau memberi izin dengan cukup sopan di sini."
+     }
+    },
+    {
+     "text": "いけませんよ",
+     "meaning": {
+      "en": "いけませんよ = no, you mustn't",
+      "ms": "いけませんよ = tidak boleh"
+     },
+     "why": {
+      "en": "いけませんよ says the opposite.",
+      "ms": "いけませんよ bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "いいでしたよ",
+     "meaning": {
+      "en": "いいでしたよ = a wrong form",
+      "ms": "いいでしたよ = bentuk salah"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "may",
+   "context": "A colleague asks to use your car. You don't want that.",
+   "prompt": "すみません、___。",
+   "options": [
+    {
+     "text": "それはちょっと…",
+     "meaning": {
+      "en": "それはちょっと… = that's a bit difficult...",
+      "ms": "それはちょっと… = itu susah sikit…"
+     },
+     "why": {
+      "en": "それはちょっと… asks for or gives permission politely enough here.",
+      "ms": "それはちょっと… meminta atau memberi izin dengan cukup sopan di sini."
+     }
+    },
+    {
+     "text": "それはちょっとです",
+     "meaning": {
+      "en": "それはちょっとです = a phrase nobody says",
+      "ms": "それはちょっとです = ungkapan yang tidak digunakan"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "それはいけません",
+     "meaning": {
+      "en": "それはいけません = that is wrong",
+      "ms": "それはいけません = itu tidak boleh"
+     },
+     "why": {
+      "en": "それはいけません is too strong for this person.",
+      "ms": "それはいけません terlalu keras untuk orang ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "may",
+   "context": "Asking your manager",
+   "prompt": "明日、早退し___。",
+   "options": [
+    {
+     "text": "てもよろしいでしょうか",
+     "meaning": {
+      "en": "てもよろしいでしょうか = would it be all right if I...?",
+      "ms": "てもよろしいでしょうか = bolehkah sekiranya saya...?"
+     },
+     "why": {
+      "en": "てもよろしいでしょうか asks for or gives permission politely enough here.",
+      "ms": "てもよろしいでしょうか meminta atau memberi izin dengan cukup sopan di sini."
+     }
+    },
+    {
+     "text": "てもいい？",
+     "meaning": {
+      "en": "てもいい？ = is it OK if I...?",
+      "ms": "てもいい？ = boleh tak kalau saya...?"
+     },
+     "why": {
+      "en": "てもいい？ is too casual for this person.",
+      "ms": "てもいい？ terlalu santai untuk orang ini."
+     }
+    },
+    {
+     "text": "なければいけませんか",
+     "meaning": {
+      "en": "なければいけませんか = must I...?",
+      "ms": "なければいけませんか = mestikah saya...?"
+     },
+     "why": {
+      "en": "なければいけませんか has a different meaning here.",
+      "ms": "なければいけませんか maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-18",
+   "type": "fix",
+   "band": 2,
+   "topic": "may",
+   "context": "Asking at a clinic",
+   "sentence": "ここで 電話を [かけるも] いいですか。",
+   "options": [
+    {
+     "text": "かけても",
+     "meaning": {
+      "en": "かけても = even if I call (then: may)",
+      "ms": "かけても = walaupun menelefon (= boleh)"
+     },
+     "why": {
+      "en": "かけても asks for or gives permission politely enough here.",
+      "ms": "かけても meminta atau memberi izin dengan cukup sopan di sini."
+     }
+    },
+    {
+     "text": "かけたも",
+     "meaning": {
+      "en": "かけたも = a wrong form",
+      "ms": "かけたも = bentuk salah"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "かけては",
+     "meaning": {
+      "en": "かけては = if I call (then: mustn't)",
+      "ms": "かけては = kalau menelefon (= tidak boleh)"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "ここで 電話を かけても いいですか。",
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-19",
+   "type": "fix",
+   "band": 3,
+   "topic": "may",
+   "context": "A rule for visitors",
+   "sentence": "館内では、 水だけ [飲むも] いいです。",
+   "options": [
+    {
+     "text": "飲んでも",
+     "meaning": {
+      "en": "飲んでも = even if you drink (then: may)",
+      "ms": "飲んでも = walaupun minum (= boleh)"
+     },
+     "why": {
+      "en": "飲んでも asks for or gives permission politely enough here.",
+      "ms": "飲んでも meminta atau memberi izin dengan cukup sopan di sini."
+     }
+    },
+    {
+     "text": "飲んでは",
+     "meaning": {
+      "en": "飲んでは = if you drink (then: mustn't)",
+      "ms": "飲んでは = kalau minum (= tidak boleh)"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "飲みも",
+     "meaning": {
+      "en": "飲みも = a wrong form",
+      "ms": "飲みも = bentuk salah"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "館内では、 水だけ 飲んでも いいです。",
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-20",
+   "type": "fix",
+   "band": 4,
+   "topic": "may",
+   "context": "Writing to a client",
+   "sentence": "御社の ロゴを [使用しても いいか] よろしいでしょうか。",
+   "options": [
+    {
+     "text": "使用しても",
+     "meaning": {
+      "en": "使用しても = even if we use (then: may)",
+      "ms": "使用しても = walaupun menggunakan (= boleh)"
+     },
+     "why": {
+      "en": "使用しても asks for or gives permission politely enough here.",
+      "ms": "使用しても meminta atau memberi izin dengan cukup sopan di sini."
+     }
+    },
+    {
+     "text": "使用しては",
+     "meaning": {
+      "en": "使用しては = if we use (then: mustn't)",
+      "ms": "使用しては = kalau menggunakan (= tidak boleh)"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "使用すれば",
+     "meaning": {
+      "en": "使用すれば = if we use",
+      "ms": "使用すれば = kalau menggunakan"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "御社の ロゴを 使用しても よろしいでしょうか。",
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "may",
+   "context": "Asking a speaker for permission",
+   "prompt": "本日のご講演を録音させて___でしょうか。",
+   "options": [
+    {
+     "text": "いただいてもよろしい",
+     "meaning": {
+      "en": "いただいてもよろしい = would it be all right to have you let me",
+      "ms": "いただいてもよろしい = bolehkah saya dibenarkan (sopan)"
+     },
+     "why": {
+      "en": "いただいてもよろしい asks for or gives permission politely enough here.",
+      "ms": "いただいてもよろしい meminta atau memberi izin dengan cukup sopan di sini."
+     }
+    },
+    {
+     "text": "くれてもいい",
+     "meaning": {
+      "en": "くれてもいい = you may do it for me (casual)",
+      "ms": "くれてもいい = boleh buat untuk saya (santai)"
+     },
+     "why": {
+      "en": "くれてもいい is too casual for this person.",
+      "ms": "くれてもいい terlalu santai untuk orang ini."
+     }
+    },
+    {
+     "text": "もらわなければいけない",
+     "meaning": {
+      "en": "もらわなければいけない = must have it done",
+      "ms": "もらわなければいけない = mesti minta dibuat"
+     },
+     "why": {
+      "en": "もらわなければいけない has a different meaning here.",
+      "ms": "もらわなければいけない maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-22",
+   "type": "build",
+   "band": 2,
+   "topic": "may",
+   "context": "At a friend's house",
+   "target": "すみません、 この 窓を 開けても いいですか。",
+   "distractors": [
+    "開けるも"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-23",
+   "type": "build",
+   "band": 3,
+   "topic": "may",
+   "context": "Answering a new colleague",
+   "target": "分からない ときは、 いつでも聞いて いいですよ。",
+   "distractors": [
+    "いつでも聞くて"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-24",
+   "type": "build",
+   "band": 4,
+   "topic": "may",
+   "context": "Calling a client",
+   "target": "すみません、 少々お時間を いただいても よろしいでしょうか。",
+   "distractors": [
+    "いただいたも",
+    "くれても"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-25",
+   "type": "choose",
+   "band": 2,
+   "topic": "advice",
+   "context": "A colleague has a fever",
+   "prompt": "顔色が悪いですね。今日は___よ。",
+   "options": [
+    {
+     "text": "休んだほうがいいです",
+     "meaning": {
+      "en": "休んだほうがいいです = you should rest",
+      "ms": "休んだほうがいいです = patut berehat"
+     },
+     "why": {
+      "en": "休んだほうがいいです gives advice in the right form and strength.",
+      "ms": "休んだほうがいいです memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "休むのほうがいいです",
+     "meaning": {
+      "en": "休むのほうがいいです = a wrong form",
+      "ms": "休むのほうがいいです = bentuk salah"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "休みほうがいいです",
+     "meaning": {
+      "en": "休みほうがいいです = a wrong form",
+      "ms": "休みほうがいいです = bentuk salah"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-26",
+   "type": "choose",
+   "band": 2,
+   "topic": "advice",
+   "context": "A friend can't sleep at night",
+   "prompt": "夜はコーヒーを___よ。",
+   "options": [
+    {
+     "text": "飲まないほうがいいです",
+     "meaning": {
+      "en": "飲まないほうがいいです = you shouldn't drink",
+      "ms": "飲まないほうがいいです = tidak patut minum"
+     },
+     "why": {
+      "en": "飲まないほうがいいです gives advice in the right form and strength.",
+      "ms": "飲まないほうがいいです memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "飲んだほうがいいです",
+     "meaning": {
+      "en": "飲んだほうがいいです = you should drink",
+      "ms": "飲んだほうがいいです = patut minum"
+     },
+     "why": {
+      "en": "飲んだほうがいいです says the opposite.",
+      "ms": "飲んだほうがいいです bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "飲まなかったほうがいいです",
+     "meaning": {
+      "en": "飲まなかったほうがいいです = a wrong form",
+      "ms": "飲まなかったほうがいいです = bentuk salah"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-27",
+   "type": "choose",
+   "band": 3,
+   "topic": "advice",
+   "context": "Looking back at a mistake",
+   "prompt": "もっと早く上司に___。",
+   "options": [
+    {
+     "text": "言うべきでした",
+     "meaning": {
+      "en": "言うべきでした = should have said",
+      "ms": "言うべきでした = sepatutnya berkata"
+     },
+     "why": {
+      "en": "言うべきでした gives advice in the right form and strength.",
+      "ms": "言うべきでした memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "言ったべきでした",
+     "meaning": {
+      "en": "言ったべきでした = a wrong form",
+      "ms": "言ったべきでした = bentuk salah"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "言うべきです",
+     "meaning": {
+      "en": "言うべきです = should say",
+      "ms": "言うべきです = patut berkata"
+     },
+     "why": {
+      "en": "言うべきです is about now. The chance has gone, so the past is needed.",
+      "ms": "言うべきです tentang sekarang. Peluang sudah berlalu, jadi bentuk lampau diperlukan."
+     }
+    }
+   ],
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-28",
+   "type": "choose",
+   "band": 4,
+   "topic": "advice",
+   "context": "Advice to an important client",
+   "prompt": "会場を早めに___。",
+   "options": [
+    {
+     "text": "予約なさってはいかがでしょうか",
+     "meaning": {
+      "en": "予約なさってはいかがでしょうか = how about booking? (polite)",
+      "ms": "予約なさってはいかがでしょうか = bagaimana kalau tuan menempah? (sopan)"
+     },
+     "why": {
+      "en": "予約なさってはいかがでしょうか gives advice in the right form and strength.",
+      "ms": "予約なさってはいかがでしょうか memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "予約するべきです",
+     "meaning": {
+      "en": "予約するべきです = you should book (strong)",
+      "ms": "予約するべきです = patut menempah (keras)"
+     },
+     "why": {
+      "en": "予約するべきです is too strong for this person.",
+      "ms": "予約するべきです terlalu keras untuk orang ini."
+     }
+    },
+    {
+     "text": "予約したほうがいいよ",
+     "meaning": {
+      "en": "予約したほうがいいよ = you'd better book (casual)",
+      "ms": "予約したほうがいいよ = lebih baik tempah (santai)"
+     },
+     "why": {
+      "en": "予約したほうがいいよ is too casual for this person.",
+      "ms": "予約したほうがいいよ terlalu santai untuk orang ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-29",
+   "type": "fix",
+   "band": 2,
+   "topic": "advice",
+   "context": "Advice to a visitor",
+   "sentence": "雨が 降りそうです。 傘を [持って行くの] ほうが いいですよ。",
+   "options": [
+    {
+     "text": "持って行った",
+     "meaning": {
+      "en": "持って行った = took along; the right form before ほうがいい",
+      "ms": "持って行った = membawa; bentuk betul sebelum ほうがいい"
+     },
+     "why": {
+      "en": "持って行った gives advice in the right form and strength.",
+      "ms": "持って行った memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "持って行き",
+     "meaning": {
+      "en": "持って行き = a wrong form here",
+      "ms": "持って行き = bentuk salah di sini"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "持って行って",
+     "meaning": {
+      "en": "持って行って = take along, and",
+      "ms": "持って行って = membawa, lalu"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "雨が 降りそうです。 傘を 持って行った ほうが いいですよ。",
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-30",
+   "type": "fix",
+   "band": 3,
+   "topic": "advice",
+   "context": "Talking about a busy road",
+   "sentence": "この 道は 危ないですから、 夜は [通らなかった] ほうが いいです。",
+   "options": [
+    {
+     "text": "通らない",
+     "meaning": {
+      "en": "通らない = not go along; the right form before ほうがいい",
+      "ms": "通らない = tidak lalu; bentuk betul sebelum ほうがいい"
+     },
+     "why": {
+      "en": "通らない gives advice in the right form and strength.",
+      "ms": "通らない memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "通って",
+     "meaning": {
+      "en": "通って = going along",
+      "ms": "通って = melalui"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "通り",
+     "meaning": {
+      "en": "通り = a street; a wrong form here",
+      "ms": "通り = jalan; bentuk salah di sini"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "この 道は 危ないですから、 夜は 通らない ほうが いいです。",
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-31",
+   "type": "fix",
+   "band": 4,
+   "topic": "advice",
+   "context": "A suggestion in a report",
+   "sentence": "安全規則は 定期的に [見直した] べきである。",
+   "options": [
+    {
+     "text": "見直す",
+     "meaning": {
+      "en": "見直す = to review; the right form before べき",
+      "ms": "見直す = menyemak semula; bentuk betul sebelum べき"
+     },
+     "why": {
+      "en": "見直す gives advice in the right form and strength.",
+      "ms": "見直す memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "見直し",
+     "meaning": {
+      "en": "見直し = a review",
+      "ms": "見直し = semakan semula"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "見直して",
+     "meaning": {
+      "en": "見直して = reviewing",
+      "ms": "見直して = menyemak semula"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "安全規則は 定期的に 見直す べきである。",
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-32",
+   "type": "build",
+   "band": 2,
+   "topic": "advice",
+   "context": "Talking about a cold",
+   "target": "早く病院に 行った ほうが いいですよ。",
+   "distractors": [
+    "行くの"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-33",
+   "type": "build",
+   "band": 3,
+   "topic": "advice",
+   "context": "Talking about health",
+   "target": "甘い ものを 食べすぎない ほうが いいですよ。",
+   "distractors": [
+    "食べすぎなかった"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-34",
+   "type": "build",
+   "band": 4,
+   "topic": "advice",
+   "context": "Commenting on a plan",
+   "target": "結論を 急ぐべきでは ないと 思います。",
+   "distractors": [
+    "急いだべき"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  },
+  {
+   "id": "ja-must-might-35",
+   "type": "choose",
+   "band": 2,
+   "topic": "sure",
+   "context": "You don't know where Aiman is",
+   "prompt": "アイマンさんは会議室にいる___。でも、よく分かりません。",
+   "options": [
+    {
+     "text": "かもしれません",
+     "meaning": {
+      "en": "かもしれません = maybe",
+      "ms": "かもしれません = mungkin"
+     },
+     "why": {
+      "en": "かもしれません fits how sure the speaker can be.",
+      "ms": "かもしれません sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "に違いありません",
+     "meaning": {
+      "en": "に違いありません = it must be so",
+      "ms": "に違いありません = sudah tentu"
+     },
+     "why": {
+      "en": "に違いありません is too sure. The speaker doesn't know.",
+      "ms": "に違いありません terlalu pasti. Penutur tidak tahu."
+     }
+    },
+    {
+     "text": "はずがありません",
+     "meaning": {
+      "en": "はずがありません = it can't be",
+      "ms": "はずがありません = mustahil"
+     },
+     "why": {
+      "en": "はずがありません says the opposite.",
+      "ms": "はずがありません bermaksud sebaliknya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-36",
+   "type": "choose",
+   "band": 2,
+   "topic": "sure",
+   "context": "Today is a public holiday",
+   "prompt": "銀行は今日___。",
+   "options": [
+    {
+     "text": "休みのはずです",
+     "meaning": {
+      "en": "休みのはずです = it should be a holiday",
+      "ms": "休みのはずです = sepatutnya cuti"
+     },
+     "why": {
+      "en": "休みのはずです fits how sure the speaker can be.",
+      "ms": "休みのはずです sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "休みはずです",
+     "meaning": {
+      "en": "休みはずです = a wrong form: a noun takes のはず",
+      "ms": "休みはずです = bentuk salah; kata nama memerlukan のはず"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "休みだはずです",
+     "meaning": {
+      "en": "休みだはずです = a wrong form: a noun takes のはず",
+      "ms": "休みだはずです = bentuk salah; kata nama memerlukan のはず"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-37",
+   "type": "choose",
+   "band": 3,
+   "topic": "sure",
+   "context": "He is in Osaka this week",
+   "prompt": "田中さんは大阪に出張中だから、ここにいる___。",
+   "options": [
+    {
+     "text": "はずがありません",
+     "meaning": {
+      "en": "はずがありません = it can't be",
+      "ms": "はずがありません = mustahil"
+     },
+     "why": {
+      "en": "はずがありません fits how sure the speaker can be.",
+      "ms": "はずがありません sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "に違いありません",
+     "meaning": {
+      "en": "に違いありません = it must be so",
+      "ms": "に違いありません = sudah tentu"
+     },
+     "why": {
+      "en": "に違いありません says the opposite.",
+      "ms": "に違いありません bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "かもしれません",
+     "meaning": {
+      "en": "かもしれません = maybe",
+      "ms": "かもしれません = mungkin"
+     },
+     "why": {
+      "en": "かもしれません is not sure enough for these facts.",
+      "ms": "かもしれません kurang pasti untuk fakta ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-38",
+   "type": "choose",
+   "band": 3,
+   "topic": "sure",
+   "context": "The lights are on and you hear music",
+   "prompt": "音楽が聞こえるから、隣の人は家にいる___。",
+   "options": [
+    {
+     "text": "に違いありません",
+     "meaning": {
+      "en": "に違いありません = it must be so",
+      "ms": "に違いありません = sudah tentu"
+     },
+     "why": {
+      "en": "に違いありません fits how sure the speaker can be.",
+      "ms": "に違いありません sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "はずがありません",
+     "meaning": {
+      "en": "はずがありません = it can't be",
+      "ms": "はずがありません = mustahil"
+     },
+     "why": {
+      "en": "はずがありません says the opposite.",
+      "ms": "はずがありません bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "つもりです",
+     "meaning": {
+      "en": "つもりです = I intend to",
+      "ms": "つもりです = saya bercadang untuk"
+     },
+     "why": {
+      "en": "つもりです has a different meaning here.",
+      "ms": "つもりです maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-39",
+   "type": "fix",
+   "band": 2,
+   "topic": "sure",
+   "context": "Looking at the sky",
+   "sentence": "午後は 雨が [降って] かもしれません。",
+   "options": [
+    {
+     "text": "降る",
+     "meaning": {
+      "en": "降る = to rain; the right form here",
+      "ms": "降る = hujan; bentuk betul di sini"
+     },
+     "why": {
+      "en": "降る fits how sure the speaker can be.",
+      "ms": "降る sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "降り",
+     "meaning": {
+      "en": "降り = a wrong form here",
+      "ms": "降り = bentuk salah di sini"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "降ろう",
+     "meaning": {
+      "en": "降ろう = a wrong form here",
+      "ms": "降ろう = bentuk salah di sini"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "corrected": "午後は 雨が 降る かもしれません。",
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-40",
+   "type": "fix",
+   "band": 3,
+   "topic": "sure",
+   "context": "You sent the parcel three days ago by a two-day service",
+   "sentence": "荷物は もう 届いて いる [つもり] です。",
+   "options": [
+    {
+     "text": "はず",
+     "meaning": {
+      "en": "はず = it should be so, for a reason",
+      "ms": "はず = sepatutnya begitu"
+     },
+     "why": {
+      "en": "はず fits how sure the speaker can be.",
+      "ms": "はず sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "ところ",
+     "meaning": {
+      "en": "ところ = about to; just now",
+      "ms": "ところ = baru hendak; sedang"
+     },
+     "why": {
+      "en": "ところ has a different meaning here.",
+      "ms": "ところ maknanya lain di sini."
+     }
+    },
+    {
+     "text": "ため",
+     "meaning": {
+      "en": "ため = because; for",
+      "ms": "ため = kerana; untuk"
+     },
+     "why": {
+      "en": "ため has a different meaning here.",
+      "ms": "ため maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "荷物は もう 届いて いる はず です。",
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-41",
+   "type": "choose",
+   "band": 4,
+   "topic": "sure",
+   "context": "A careful sentence in a report",
+   "prompt": "円安の影響で、輸入品の価格がさらに上がる___。",
+   "options": [
+    {
+     "text": "恐れがある",
+     "meaning": {
+      "en": "恐れがある = there is a risk that",
+      "ms": "恐れがある = dikhuatiri"
+     },
+     "why": {
+      "en": "恐れがある fits how sure the speaker can be.",
+      "ms": "恐れがある sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "べきである",
+     "meaning": {
+      "en": "べきである = ought to",
+      "ms": "べきである = sepatutnya, patut"
+     },
+     "why": {
+      "en": "べきである has a different meaning here.",
+      "ms": "べきである maknanya lain di sini."
+     }
+    },
+    {
+     "text": "つもりである",
+     "meaning": {
+      "en": "つもりである = intends to",
+      "ms": "つもりである = bercadang untuk"
+     },
+     "why": {
+      "en": "つもりである has a different meaning here.",
+      "ms": "つもりである maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-42",
+   "type": "choose",
+   "band": 4,
+   "topic": "sure",
+   "context": "Commenting on a wrong invoice",
+   "prompt": "金額が違っています。担当者が入力を間違えた___。",
+   "options": [
+    {
+     "text": "ものと思われます",
+     "meaning": {
+      "en": "ものと思われます = it is thought that",
+      "ms": "ものと思われます = dipercayai bahawa"
+     },
+     "why": {
+      "en": "ものと思われます fits how sure the speaker can be.",
+      "ms": "ものと思われます sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "つもりだと思います",
+     "meaning": {
+      "en": "つもりだと思います = I think they intend to",
+      "ms": "つもりだと思います = saya fikir mereka bercadang untuk"
+     },
+     "why": {
+      "en": "つもりだと思います has a different meaning here.",
+      "ms": "つもりだと思います maknanya lain di sini."
+     }
+    },
+    {
+     "text": "ところと思われます",
+     "meaning": {
+      "en": "ところと思われます = a phrase that isn't used",
+      "ms": "ところと思われます = ungkapan yang tidak digunakan"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-43",
+   "type": "build",
+   "band": 3,
+   "topic": "sure",
+   "context": "Guessing about a colleague",
+   "target": "電話に 出ないから、 もう帰ったのかも しれません。",
+   "distractors": [
+    "もう帰ってのかも",
+    "いけません。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-44",
+   "type": "build",
+   "band": 4,
+   "topic": "sure",
+   "context": "Talking about a deadline",
+   "target": "これだけ 準備したのだから、 うまく いく はずです。",
+   "distractors": [
+    "つもりです。",
+    "べきです。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "may",
+   "context": "A notice in a hotel",
+   "prompt": "お部屋での喫煙は___おります。",
+   "options": [
+    {
+     "text": "ご遠慮いただいて",
+     "meaning": {
+      "en": "ご遠慮いただいて = asking you kindly not to",
+      "ms": "ご遠慮いただいて = meminta tuan supaya tidak berbuat demikian"
+     },
+     "why": {
+      "en": "ご遠慮いただいて asks for or gives permission politely enough here.",
+      "ms": "ご遠慮いただいて meminta atau memberi izin dengan cukup sopan di sini."
+     }
+    },
+    {
+     "text": "お許しして",
+     "meaning": {
+      "en": "お許しして = allowing",
+      "ms": "お許しして = membenarkan"
+     },
+     "why": {
+      "en": "お許しして says the opposite.",
+      "ms": "お許しして bermaksud sebaliknya."
+     }
+    },
+    {
+     "text": "お勧めして",
+     "meaning": {
+      "en": "お勧めして = recommending",
+      "ms": "お勧めして = mengesyorkan"
+     },
+     "why": {
+      "en": "お勧めして says the opposite.",
+      "ms": "お勧めして bermaksud sebaliknya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "てもいいですか asks for permission. てもよろしいでしょうか is more polite. To refuse gently, say すみません、それはちょっと….",
+    "ms": "てもいいですか meminta izin. てもよろしいでしょうか lebih sopan. Untuk menolak dengan lembut: すみません、それはちょっと…."
+   }
+  },
+  {
+   "id": "ja-must-might-46",
+   "type": "choose",
+   "band": 4,
+   "topic": "sure",
+   "context": "A report on a delay",
+   "prompt": "船の到着は、早くても来週になる___です。",
+   "options": [
+    {
+     "text": "見込み",
+     "meaning": {
+      "en": "見込み = expected, forecast",
+      "ms": "見込み = dijangka"
+     },
+     "why": {
+      "en": "見込み fits how sure the speaker can be.",
+      "ms": "見込み sesuai dengan sejauh mana penutur pasti."
+     }
+    },
+    {
+     "text": "つもり",
+     "meaning": {
+      "en": "つもり = intention",
+      "ms": "つもり = niat"
+     },
+     "why": {
+      "en": "つもり has a different meaning here.",
+      "ms": "つもり maknanya lain di sini."
+     }
+    },
+    {
+     "text": "べき",
+     "meaning": {
+      "en": "べき = ought to",
+      "ms": "べき = sepatutnya"
+     },
+     "why": {
+      "en": "べき has a different meaning here.",
+      "ms": "べき maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "かもしれない = maybe. でしょう = probably. はず = it should be, for a reason. に違いない = must be. はずがない = can't be.",
+    "ms": "かもしれない = mungkin. でしょう = agaknya. はず = sepatutnya, ada sebabnya. に違いない = tentu. はずがない = mustahil."
+   }
+  },
+  {
+   "id": "ja-must-might-47",
+   "type": "choose",
+   "band": 4,
+   "topic": "advice",
+   "context": "Looking back at a failed launch",
+   "prompt": "発売前に、もう一度検査をして___べきでした。",
+   "options": [
+    {
+     "text": "おく",
+     "meaning": {
+      "en": "おく = do in advance; the right form before べき",
+      "ms": "おく = buat lebih awal; bentuk betul sebelum べき"
+     },
+     "why": {
+      "en": "おく gives advice in the right form and strength.",
+      "ms": "おく memberi nasihat dengan bentuk dan kekuatan yang betul."
+     }
+    },
+    {
+     "text": "おいた",
+     "meaning": {
+      "en": "おいた = a wrong form here",
+      "ms": "おいた = bentuk salah di sini"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    },
+    {
+     "text": "おき",
+     "meaning": {
+      "en": "おき = a wrong form here",
+      "ms": "おき = bentuk salah di sini"
+     },
+     "why": {
+      "en": "The form before the ending is wrong.",
+      "ms": "Bentuk sebelum akhiran ini salah."
+     }
+    }
+   ],
+   "rule": {
+    "en": "た form + ほうがいい = you should. ない form + ほうがいい = you shouldn't. べき is strong; to a client, say いかがでしょうか.",
+    "ms": "Bentuk た + ほうがいい = patut. Bentuk ない + ほうがいい = tidak patut. べき kuat; kepada pelanggan, sebut いかがでしょうか."
+   }
+  }
+ ]
+}

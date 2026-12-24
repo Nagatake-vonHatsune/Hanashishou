@@ -1,0 +1,2026 @@
+{
+ "id": "ja-passive",
+ "kind": "grammar",
+ "icon": "🔄",
+ "order": 10,
+ "group": "trouble",
+ "title": {
+  "en": "The passive: 褒められた, 盗まれた",
+  "ja": "受身：褒められた・盗まれた",
+  "ja_en": "The passive",
+  "ms": "Ayat pasif: 褒められた, 盗まれた"
+ },
+ "summary": {
+  "en": "られる for things done to you, also when you are troubled by them: 雨に降られた. Malay puts the thing first (dompet saya dicuri); Japanese puts the person first (財布を盗まれた).",
+  "ja": "「〜られる」は、自分がされたこと、迷惑に思うことを言います：雨に降られた。マレー語は物が主語（dompet saya dicuri）、日本語は人が主語（財布を盗まれた）です。",
+  "ja_en": "\"-rareru\" for things done to you, including nuisance. Malay makes the thing the subject; Japanese the person.",
+  "ms": "られる untuk perkara yang dilakukan kepada kita, termasuk yang menyusahkan: 雨に降られた. Bahasa Melayu mendahulukan benda (dompet saya dicuri); bahasa Jepun mendahulukan orangnya (財布を盗まれた)."
+ },
+ "topics": {
+  "form": {
+   "en": "Making the form",
+   "ja": "形の作り方",
+   "ja_en": "Making the form",
+   "ms": "Membentuk kata kerja pasif"
+  },
+  "person": {
+   "en": "Something is done to me",
+   "ja": "私が〜される",
+   "ja_en": "Done to me",
+   "ms": "Sesuatu dilakukan kepada saya"
+  },
+  "trouble": {
+   "en": "Something troubles me",
+   "ja": "迷惑の受身",
+   "ja_en": "Nuisance passive",
+   "ms": "Sesuatu yang menyusahkan saya"
+  },
+  "doer": {
+   "en": "Who did it: に, から, によって",
+   "ja": "だれに：に・から・によって",
+   "ja_en": "By whom",
+   "ms": "Siapa pelakunya: に, から, によって"
+  },
+  "notices": {
+   "en": "In news and notices",
+   "ja": "ニュース・お知らせで",
+   "ja_en": "In news and notices",
+   "ms": "Dalam berita dan notis"
+  }
+ },
+ "items": [
+  {
+   "id": "ja-passive-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "form",
+   "context": "Reading a label",
+   "prompt": "ここに名前が___いますね。",
+   "options": [
+    {
+     "text": "書かれて",
+     "meaning": {
+      "en": "書かれて = written",
+      "ms": "書かれて = ditulis"
+     },
+     "why": {
+      "en": "書かれて is the right passive form.",
+      "ms": "書かれて ialah bentuk pasif yang betul."
+     }
+    },
+    {
+     "text": "書かられて",
+     "meaning": {
+      "en": "書かられて = a wrong form of 書かれて",
+      "ms": "書かられて = bentuk salah bagi 書かれて"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    },
+    {
+     "text": "書けて",
+     "meaning": {
+      "en": "書けて = able to write",
+      "ms": "書けて = boleh menulis"
+     },
+     "why": {
+      "en": "書けて has a different meaning here.",
+      "ms": "書けて maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "form",
+   "context": "At a clinic",
+   "prompt": "名前を___ので、中に入りました。",
+   "options": [
+    {
+     "text": "呼ばれました",
+     "meaning": {
+      "en": "呼ばれました = was called",
+      "ms": "呼ばれました = dipanggil"
+     },
+     "why": {
+      "en": "呼ばれました is the right passive form.",
+      "ms": "呼ばれました ialah bentuk pasif yang betul."
+     }
+    },
+    {
+     "text": "呼べました",
+     "meaning": {
+      "en": "呼べました = was able to call",
+      "ms": "呼べました = dapat memanggil"
+     },
+     "why": {
+      "en": "呼べました has a different meaning here.",
+      "ms": "呼べました maknanya lain di sini."
+     }
+    },
+    {
+     "text": "呼ばせました",
+     "meaning": {
+      "en": "呼ばせました = made someone call",
+      "ms": "呼ばせました = menyuruh orang memanggil"
+     },
+     "why": {
+      "en": "呼ばせました means to make or let someone do it.",
+      "ms": "呼ばせました bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "form",
+   "context": "Your lunch is gone",
+   "prompt": "冷蔵庫のケーキを弟に___。",
+   "options": [
+    {
+     "text": "食べられました",
+     "meaning": {
+      "en": "食べられました = was eaten",
+      "ms": "食べられました = dimakan"
+     },
+     "why": {
+      "en": "食べられました is the right passive form.",
+      "ms": "食べられました ialah bentuk pasif yang betul."
+     }
+    },
+    {
+     "text": "食べれました",
+     "meaning": {
+      "en": "食べれました = a casual form of \"could eat\"",
+      "ms": "食べれました = bentuk santai \"dapat makan\""
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    },
+    {
+     "text": "食べされました",
+     "meaning": {
+      "en": "食べされました = a wrong form",
+      "ms": "食べされました = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "form",
+   "context": "Talking about a loud meeting",
+   "prompt": "会議中に私の電話が鳴って、部長に___。",
+   "options": [
+    {
+     "text": "注意されました",
+     "meaning": {
+      "en": "注意されました = was warned",
+      "ms": "注意されました = ditegur"
+     },
+     "why": {
+      "en": "注意されました is the right passive form.",
+      "ms": "注意されました ialah bentuk pasif yang betul."
+     }
+    },
+    {
+     "text": "注意しられました",
+     "meaning": {
+      "en": "注意しられました = a wrong form of 注意されました",
+      "ms": "注意しられました = bentuk salah bagi 注意されました"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    },
+    {
+     "text": "注意しました",
+     "meaning": {
+      "en": "注意しました = warned someone",
+      "ms": "注意しました = menegur"
+     },
+     "why": {
+      "en": "注意しました is active: the subject would be the one who does it.",
+      "ms": "注意しました ialah bentuk aktif: subjeknya menjadi pelaku."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "form",
+   "context": "Showing guests an old building",
+   "prompt": "この教会は百年前に___。",
+   "options": [
+    {
+     "text": "建てられました",
+     "meaning": {
+      "en": "建てられました = was built",
+      "ms": "建てられました = dibina"
+     },
+     "why": {
+      "en": "建てられました is the right passive form.",
+      "ms": "建てられました ialah bentuk pasif yang betul."
+     }
+    },
+    {
+     "text": "建たれました",
+     "meaning": {
+      "en": "建たれました = a wrong form",
+      "ms": "建たれました = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    },
+    {
+     "text": "建てれました",
+     "meaning": {
+      "en": "建てれました = a wrong form",
+      "ms": "建てれました = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "form",
+   "context": "Talking about a language",
+   "sentence": "英語は 世界中で [使られて] います。",
+   "options": [
+    {
+     "text": "使われて",
+     "meaning": {
+      "en": "使われて = used",
+      "ms": "使われて = digunakan"
+     },
+     "why": {
+      "en": "使われて is the right passive form.",
+      "ms": "使われて ialah bentuk pasif yang betul."
+     }
+    },
+    {
+     "text": "使って",
+     "meaning": {
+      "en": "使って = using",
+      "ms": "使って = menggunakan"
+     },
+     "why": {
+      "en": "使って is active: the subject would be the one who does it.",
+      "ms": "使って ialah bentuk aktif: subjeknya menjadi pelaku."
+     }
+    },
+    {
+     "text": "使わせて",
+     "meaning": {
+      "en": "使わせて = letting someone use",
+      "ms": "使わせて = membenarkan orang guna"
+     },
+     "why": {
+      "en": "使わせて means to make or let someone do it.",
+      "ms": "使わせて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "corrected": "英語は 世界中で 使われて います。",
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "form",
+   "context": "Talking about a meeting",
+   "sentence": "急に 意見を [聞けられて]、 困りました。",
+   "options": [
+    {
+     "text": "聞かれて",
+     "meaning": {
+      "en": "聞かれて = being asked",
+      "ms": "聞かれて = ditanya"
+     },
+     "why": {
+      "en": "聞かれて is the right passive form.",
+      "ms": "聞かれて ialah bentuk pasif yang betul."
+     }
+    },
+    {
+     "text": "聞いて",
+     "meaning": {
+      "en": "聞いて = asking; hearing",
+      "ms": "聞いて = bertanya; mendengar"
+     },
+     "why": {
+      "en": "聞いて is active: the subject would be the one who does it.",
+      "ms": "聞いて ialah bentuk aktif: subjeknya menjadi pelaku."
+     }
+    },
+    {
+     "text": "聞かせて",
+     "meaning": {
+      "en": "聞かせて = letting someone hear",
+      "ms": "聞かせて = memperdengarkan"
+     },
+     "why": {
+      "en": "聞かせて means to make or let someone do it.",
+      "ms": "聞かせて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "corrected": "急に 意見を 聞かれて、 困りました。",
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-08",
+   "type": "fix",
+   "band": 4,
+   "topic": "form",
+   "context": "A report on a project",
+   "sentence": "新しい 案は 会議で 詳しく [検討しられました]。",
+   "options": [
+    {
+     "text": "検討されました",
+     "meaning": {
+      "en": "検討されました = was looked into",
+      "ms": "検討されました = dipertimbangkan"
+     },
+     "why": {
+      "en": "検討されました is the right passive form.",
+      "ms": "検討されました ialah bentuk pasif yang betul."
+     }
+    },
+    {
+     "text": "検討させました",
+     "meaning": {
+      "en": "検討させました = made someone look into it",
+      "ms": "検討させました = menyuruh orang mempertimbangkan"
+     },
+     "why": {
+      "en": "検討させました means to make or let someone do it.",
+      "ms": "検討させました bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    },
+    {
+     "text": "検討しれました",
+     "meaning": {
+      "en": "検討しれました = a wrong form",
+      "ms": "検討しれました = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    }
+   ],
+   "corrected": "新しい 案は 会議で 詳しく 検討されました。",
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-09",
+   "type": "build",
+   "band": 2,
+   "topic": "form",
+   "context": "Talking about a book",
+   "target": "この本は 若い 人によく 読まれて います。",
+   "distractors": [
+    "読んで"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-10",
+   "type": "build",
+   "band": 4,
+   "topic": "form",
+   "context": "A report on a system",
+   "target": "個人の データは 厳重に 管理されて います。",
+   "distractors": [
+    "管理して"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Group 1: a-row + れる (書く → 書かれる). Group 2: られる (食べる → 食べられる). する → される, 来る → 来られる.",
+    "ms": "Kumpulan 1: baris a + れる (書く → 書かれる). Kumpulan 2: られる (食べる → 食べられる). する → される, 来る → 来られる."
+   }
+  },
+  {
+   "id": "ja-passive-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "person",
+   "context": "Good news from class",
+   "prompt": "今日、先生に___。うれしいです。",
+   "options": [
+    {
+     "text": "褒められました",
+     "meaning": {
+      "en": "褒められました = was praised",
+      "ms": "褒められました = dipuji"
+     },
+     "why": {
+      "en": "褒められました shows that it was done to the person in the sentence.",
+      "ms": "褒められました menunjukkan perkara itu dilakukan kepada orang dalam ayat."
+     }
+    },
+    {
+     "text": "褒めました",
+     "meaning": {
+      "en": "褒めました = praised someone",
+      "ms": "褒めました = memuji"
+     },
+     "why": {
+      "en": "褒めました is active: the subject would be the one who does it.",
+      "ms": "褒めました ialah bentuk aktif: subjeknya menjadi pelaku."
+     }
+    },
+    {
+     "text": "褒めさせました",
+     "meaning": {
+      "en": "褒めさせました = made someone praise",
+      "ms": "褒めさせました = menyuruh orang memuji"
+     },
+     "why": {
+      "en": "褒めさせました means to make or let someone do it.",
+      "ms": "褒めさせました bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "person",
+   "context": "Someone asked you to help on Saturday",
+   "prompt": "先輩に土曜日の手伝いを___。",
+   "options": [
+    {
+     "text": "頼まれました",
+     "meaning": {
+      "en": "頼まれました = was asked to do it",
+      "ms": "頼まれました = diminta"
+     },
+     "why": {
+      "en": "頼まれました shows that it was done to the person in the sentence.",
+      "ms": "頼まれました menunjukkan perkara itu dilakukan kepada orang dalam ayat."
+     }
+    },
+    {
+     "text": "頼みました",
+     "meaning": {
+      "en": "頼みました = asked someone",
+      "ms": "頼みました = meminta"
+     },
+     "why": {
+      "en": "頼みました would mean that I asked them. Here they asked me.",
+      "ms": "頼みました bermaksud saya yang meminta. Di sini mereka yang meminta saya."
+     }
+    },
+    {
+     "text": "頼ませました",
+     "meaning": {
+      "en": "頼ませました = made someone ask",
+      "ms": "頼ませました = menyuruh orang meminta"
+     },
+     "why": {
+      "en": "頼ませました means to make or let someone do it.",
+      "ms": "頼ませました bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "person",
+   "context": "A friend asked you to come to a party",
+   "prompt": "山田さんにパーティーに___が、行けません。",
+   "options": [
+    {
+     "text": "誘われました",
+     "meaning": {
+      "en": "誘われました = was invited",
+      "ms": "誘われました = diajak"
+     },
+     "why": {
+      "en": "誘われました shows that it was done to the person in the sentence.",
+      "ms": "誘われました menunjukkan perkara itu dilakukan kepada orang dalam ayat."
+     }
+    },
+    {
+     "text": "誘いました",
+     "meaning": {
+      "en": "誘いました = invited someone",
+      "ms": "誘いました = mengajak"
+     },
+     "why": {
+      "en": "誘いました would mean that I asked them. Here they asked me.",
+      "ms": "誘いました bermaksud saya yang meminta. Di sini mereka yang meminta saya."
+     }
+    },
+    {
+     "text": "誘わせました",
+     "meaning": {
+      "en": "誘わせました = made someone invite",
+      "ms": "誘わせました = menyuruh orang mengajak"
+     },
+     "why": {
+      "en": "誘わせました means to make or let someone do it.",
+      "ms": "誘わせました bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-14",
+   "type": "fix",
+   "band": 2,
+   "topic": "person",
+   "context": "Talking about being corrected",
+   "sentence": "私は 部長 [を] 名前を 間違えられました。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = by (a person)",
+      "ms": "に = oleh (orang)"
+     },
+     "why": {
+      "en": "に shows that it was done to the person in the sentence.",
+      "ms": "に menunjukkan perkara itu dilakukan kepada orang dalam ayat."
+     }
+    },
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = marks the subject",
+      "ms": "が = menanda subjek"
+     },
+     "why": {
+      "en": "が doesn't mark the doer in this sentence.",
+      "ms": "が tidak menandakan pelaku dalam ayat ini."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = at; with",
+      "ms": "で = di; dengan"
+     },
+     "why": {
+      "en": "で doesn't mark the doer in this sentence.",
+      "ms": "で tidak menandakan pelaku dalam ayat ini."
+     }
+    }
+   ],
+   "corrected": "私は 部長 に 名前を 間違えられました。",
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-15",
+   "type": "fix",
+   "band": 3,
+   "topic": "person",
+   "context": "Talking about a client",
+   "sentence": "お客様に 急に 見積もりを [頼んで]、 残業しました。",
+   "options": [
+    {
+     "text": "頼まれて",
+     "meaning": {
+      "en": "頼まれて = being asked",
+      "ms": "頼まれて = diminta"
+     },
+     "why": {
+      "en": "頼まれて shows that it was done to the person in the sentence.",
+      "ms": "頼まれて menunjukkan perkara itu dilakukan kepada orang dalam ayat."
+     }
+    },
+    {
+     "text": "頼ませて",
+     "meaning": {
+      "en": "頼ませて = making someone ask",
+      "ms": "頼ませて = menyuruh orang meminta"
+     },
+     "why": {
+      "en": "頼ませて means to make or let someone do it.",
+      "ms": "頼ませて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    },
+    {
+     "text": "頼めて",
+     "meaning": {
+      "en": "頼めて = able to ask",
+      "ms": "頼めて = dapat meminta"
+     },
+     "why": {
+      "en": "頼めて has a different meaning here.",
+      "ms": "頼めて maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "お客様に 急に 見積もりを 頼まれて、 残業しました。",
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-16",
+   "type": "choose",
+   "band": 4,
+   "topic": "person",
+   "context": "Talking about a new role",
+   "prompt": "このたび、支店長に___ことになりました。",
+   "options": [
+    {
+     "text": "任命される",
+     "meaning": {
+      "en": "任命される = to be appointed",
+      "ms": "任命される = dilantik"
+     },
+     "why": {
+      "en": "任命される shows that it was done to the person in the sentence.",
+      "ms": "任命される menunjukkan perkara itu dilakukan kepada orang dalam ayat."
+     }
+    },
+    {
+     "text": "任命する",
+     "meaning": {
+      "en": "任命する = to appoint",
+      "ms": "任命する = melantik"
+     },
+     "why": {
+      "en": "任命する is active: the subject would be the one who does it.",
+      "ms": "任命する ialah bentuk aktif: subjeknya menjadi pelaku."
+     }
+    },
+    {
+     "text": "任命させる",
+     "meaning": {
+      "en": "任命させる = to make someone appoint",
+      "ms": "任命させる = menyuruh orang melantik"
+     },
+     "why": {
+      "en": "任命させる means to make or let someone do it.",
+      "ms": "任命させる bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-17",
+   "type": "build",
+   "band": 2,
+   "topic": "person",
+   "context": "A stranger spoke to you",
+   "target": "昨日、 知らない 人に 道を聞かれました。",
+   "distractors": [
+    "人を"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-18",
+   "type": "build",
+   "band": 3,
+   "topic": "person",
+   "context": "Talking about a review",
+   "target": "お客様に 丁寧な 対応だと 言われて、 うれしかったです。",
+   "distractors": [
+    "言って、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-19",
+   "type": "build",
+   "band": 4,
+   "topic": "person",
+   "context": "Talking about a big job",
+   "target": "私は 海外事業の 責任者に 選ばれました。",
+   "distractors": [
+    "選びました。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-20",
+   "type": "choose",
+   "band": 2,
+   "topic": "trouble",
+   "context": "Reporting a theft",
+   "prompt": "電車の中で___盗まれました。",
+   "options": [
+    {
+     "text": "財布を",
+     "meaning": {
+      "en": "財布を = the wallet, as the thing taken",
+      "ms": "財布を = dompet, sebagai barang yang diambil"
+     },
+     "why": {
+      "en": "財布を shows that it happened to me and troubled me.",
+      "ms": "財布を menunjukkan perkara itu menimpa saya dan menyusahkan saya."
+     }
+    },
+    {
+     "text": "財布に",
+     "meaning": {
+      "en": "財布に = to the wallet",
+      "ms": "財布に = kepada dompet"
+     },
+     "why": {
+      "en": "The thing that was taken keeps を.",
+      "ms": "Barang yang diambil kekal dengan を."
+     }
+    },
+    {
+     "text": "私が",
+     "meaning": {
+      "en": "私が = I, as the subject",
+      "ms": "私が = saya, sebagai subjek"
+     },
+     "why": {
+      "en": "私が would make \"I\" the thing that was stolen, as there is no を.",
+      "ms": "私が menjadikan \"saya\" benda yang dicuri kerana tiada を."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-21",
+   "type": "choose",
+   "band": 2,
+   "topic": "trouble",
+   "context": "Coming in wet",
+   "prompt": "帰りに雨に___、大変でした。",
+   "options": [
+    {
+     "text": "降られて",
+     "meaning": {
+      "en": "降られて = rained on, to my trouble",
+      "ms": "降られて = ditimpa hujan"
+     },
+     "why": {
+      "en": "降られて shows that it happened to me and troubled me.",
+      "ms": "降られて menunjukkan perkara itu menimpa saya dan menyusahkan saya."
+     }
+    },
+    {
+     "text": "降って",
+     "meaning": {
+      "en": "降って = raining",
+      "ms": "降って = turun (hujan)"
+     },
+     "why": {
+      "en": "The rain is marked by に, so the passive is needed.",
+      "ms": "Hujan ditandai に, jadi bentuk pasif diperlukan."
+     }
+    },
+    {
+     "text": "降らせて",
+     "meaning": {
+      "en": "降らせて = making it rain",
+      "ms": "降らせて = menurunkan hujan"
+     },
+     "why": {
+      "en": "降らせて means to make or let someone do it.",
+      "ms": "降らせて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-22",
+   "type": "choose",
+   "band": 2,
+   "topic": "trouble",
+   "context": "On a crowded train",
+   "prompt": "朝の電車で足を___。痛かったです。",
+   "options": [
+    {
+     "text": "踏まれました",
+     "meaning": {
+      "en": "踏まれました = was stepped on",
+      "ms": "踏まれました = dipijak"
+     },
+     "why": {
+      "en": "踏まれました shows that it happened to me and troubled me.",
+      "ms": "踏まれました menunjukkan perkara itu menimpa saya dan menyusahkan saya."
+     }
+    },
+    {
+     "text": "踏みました",
+     "meaning": {
+      "en": "踏みました = stepped on something",
+      "ms": "踏みました = memijak"
+     },
+     "why": {
+      "en": "踏みました is active: the subject would be the one who does it.",
+      "ms": "踏みました ialah bentuk aktif: subjeknya menjadi pelaku."
+     }
+    },
+    {
+     "text": "踏んでもらいました",
+     "meaning": {
+      "en": "踏んでもらいました = had someone step on it, gladly",
+      "ms": "踏んでもらいました = minta orang pijak, dengan senang hati"
+     },
+     "why": {
+      "en": "踏んでもらいました sounds as if I was glad about it.",
+      "ms": "踏んでもらいました kedengaran seolah-olah saya gembira dengannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "trouble",
+   "context": "A tired parent",
+   "prompt": "夜中に赤ちゃんに___、寝られませんでした。",
+   "options": [
+    {
+     "text": "泣かれて",
+     "meaning": {
+      "en": "泣かれて = troubled by someone's crying",
+      "ms": "泣かれて = terganggu oleh tangisan"
+     },
+     "why": {
+      "en": "泣かれて shows that it happened to me and troubled me.",
+      "ms": "泣かれて menunjukkan perkara itu menimpa saya dan menyusahkan saya."
+     }
+    },
+    {
+     "text": "泣いてもらって",
+     "meaning": {
+      "en": "泣いてもらって = having someone cry for me",
+      "ms": "泣いてもらって = minta orang menangis untuk saya"
+     },
+     "why": {
+      "en": "泣いてもらって sounds as if I was glad about it.",
+      "ms": "泣いてもらって kedengaran seolah-olah saya gembira dengannya."
+     }
+    },
+    {
+     "text": "泣かせて",
+     "meaning": {
+      "en": "泣かせて = making someone cry",
+      "ms": "泣かせて = membuat orang menangis"
+     },
+     "why": {
+      "en": "泣かせて means to make or let someone do it.",
+      "ms": "泣かせて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "trouble",
+   "context": "A busy day in the shop",
+   "prompt": "急に二人に___、とても忙しかったです。",
+   "options": [
+    {
+     "text": "休まれて",
+     "meaning": {
+      "en": "休まれて = troubled by someone's absence",
+      "ms": "休まれて = susah kerana orang tidak hadir"
+     },
+     "why": {
+      "en": "休まれて shows that it happened to me and troubled me.",
+      "ms": "休まれて menunjukkan perkara itu menimpa saya dan menyusahkan saya."
+     }
+    },
+    {
+     "text": "休んでもらって",
+     "meaning": {
+      "en": "休んでもらって = having someone take a day off, as I wished",
+      "ms": "休んでもらって = minta orang bercuti"
+     },
+     "why": {
+      "en": "休んでもらって sounds as if I was glad about it.",
+      "ms": "休んでもらって kedengaran seolah-olah saya gembira dengannya."
+     }
+    },
+    {
+     "text": "休ませて",
+     "meaning": {
+      "en": "休ませて = letting someone take a day off",
+      "ms": "休ませて = membenarkan orang bercuti"
+     },
+     "why": {
+      "en": "休ませて means to make or let someone do it.",
+      "ms": "休ませて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-25",
+   "type": "fix",
+   "band": 3,
+   "topic": "trouble",
+   "context": "Telling a colleague about a theft",
+   "sentence": "[私の 自転車は] 盗まれて、 歩いて 来ました。",
+   "options": [
+    {
+     "text": "自転車を",
+     "meaning": {
+      "en": "自転車を = the bicycle, as the thing taken",
+      "ms": "自転車を = basikal, sebagai barang yang diambil"
+     },
+     "why": {
+      "en": "自転車を shows that it happened to me and troubled me.",
+      "ms": "自転車を menunjukkan perkara itu menimpa saya dan menyusahkan saya."
+     }
+    },
+    {
+     "text": "自転車に",
+     "meaning": {
+      "en": "自転車に = to or on the bicycle",
+      "ms": "自転車に = kepada basikal"
+     },
+     "why": {
+      "en": "The thing that was taken keeps を.",
+      "ms": "Barang yang diambil kekal dengan を."
+     }
+    },
+    {
+     "text": "自転車で",
+     "meaning": {
+      "en": "自転車で = by bicycle",
+      "ms": "自転車で = dengan basikal"
+     },
+     "why": {
+      "en": "The thing that was taken keeps を.",
+      "ms": "Barang yang diambil kekal dengan を."
+     }
+    }
+   ],
+   "corrected": "自転車を 盗まれて、 歩いて 来ました。",
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-26",
+   "type": "fix",
+   "band": 2,
+   "topic": "trouble",
+   "context": "Someone read your messages",
+   "sentence": "弟に メールを [読んで]、 嫌でした。",
+   "options": [
+    {
+     "text": "読まれて",
+     "meaning": {
+      "en": "読まれて = read by someone, to my trouble",
+      "ms": "読まれて = dibaca orang, saya tidak suka"
+     },
+     "why": {
+      "en": "読まれて shows that it happened to me and troubled me.",
+      "ms": "読まれて menunjukkan perkara itu menimpa saya dan menyusahkan saya."
+     }
+    },
+    {
+     "text": "読ませて",
+     "meaning": {
+      "en": "読ませて = letting someone read",
+      "ms": "読ませて = membenarkan orang membaca"
+     },
+     "why": {
+      "en": "読ませて means to make or let someone do it.",
+      "ms": "読ませて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    },
+    {
+     "text": "読んでもらって",
+     "meaning": {
+      "en": "読んでもらって = having someone read it, gladly",
+      "ms": "読んでもらって = minta orang membacanya, dengan senang hati"
+     },
+     "why": {
+      "en": "読んでもらって sounds as if I was glad about it.",
+      "ms": "読んでもらって kedengaran seolah-olah saya gembira dengannya."
+     }
+    }
+   ],
+   "corrected": "弟に メールを 読まれて、 嫌でした。",
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-27",
+   "type": "choose",
+   "band": 4,
+   "topic": "trouble",
+   "context": "Talking about a competitor",
+   "prompt": "他社に先に新製品を___、計画を見直しました。",
+   "options": [
+    {
+     "text": "出されて",
+     "meaning": {
+      "en": "出されて = put out by someone, to our trouble",
+      "ms": "出されて = dikeluarkan orang, menyusahkan kami"
+     },
+     "why": {
+      "en": "出されて shows that it happened to me and troubled me.",
+      "ms": "出されて menunjukkan perkara itu menimpa saya dan menyusahkan saya."
+     }
+    },
+    {
+     "text": "出してもらって",
+     "meaning": {
+      "en": "出してもらって = having someone put it out for us",
+      "ms": "出してもらって = minta orang mengeluarkannya"
+     },
+     "why": {
+      "en": "出してもらって sounds as if I was glad about it.",
+      "ms": "出してもらって kedengaran seolah-olah saya gembira dengannya."
+     }
+    },
+    {
+     "text": "出させて",
+     "meaning": {
+      "en": "出させて = making someone put it out",
+      "ms": "出させて = menyuruh orang mengeluarkannya"
+     },
+     "why": {
+      "en": "出させて means to make or let someone do it.",
+      "ms": "出させて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-28",
+   "type": "build",
+   "band": 2,
+   "topic": "trouble",
+   "context": "Talking about a bad morning",
+   "target": "隣に 座った 人に コーヒーをこぼされました。",
+   "distractors": [
+    "人を"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-29",
+   "type": "build",
+   "band": 4,
+   "topic": "trouble",
+   "context": "Talking about a loud office",
+   "target": "隣で大声で 話されると、 仕事に 集中できません。",
+   "distractors": [
+    "話しられると、"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "When something of yours is taken or damaged, you are the subject and the thing keeps を: 私は財布を盗まれた. Even 雨に降られた works.",
+    "ms": "Apabila barang kita diambil atau dirosakkan, kita menjadi subjek dan barang itu kekal dengan を: 私は財布を盗まれた. Malah 雨に降られた juga betul."
+   }
+  },
+  {
+   "id": "ja-passive-30",
+   "type": "choose",
+   "band": 2,
+   "topic": "doer",
+   "context": "Talking about a mosquito",
+   "prompt": "蚊___刺されて、かゆいです。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = by (a person)",
+      "ms": "に = oleh (orang)"
+     },
+     "why": {
+      "en": "に marks the doer or the cause in the right way.",
+      "ms": "に menandakan pelaku atau punca dengan betul."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the thing",
+      "ms": "を = menanda benda"
+     },
+     "why": {
+      "en": "を doesn't mark the doer in this sentence.",
+      "ms": "を tidak menandakan pelaku dalam ayat ini."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = at; with",
+      "ms": "で = di; dengan"
+     },
+     "why": {
+      "en": "で doesn't mark the doer in this sentence.",
+      "ms": "で tidak menandakan pelaku dalam ayat ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone.",
+    "ms": "に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang."
+   }
+  },
+  {
+   "id": "ja-passive-31",
+   "type": "choose",
+   "band": 3,
+   "topic": "doer",
+   "context": "At a museum",
+   "prompt": "この絵は有名な画家___かかれました。",
+   "options": [
+    {
+     "text": "によって",
+     "meaning": {
+      "en": "によって = by (a maker or cause)",
+      "ms": "によって = oleh (pencipta atau punca)"
+     },
+     "why": {
+      "en": "によって marks the doer or the cause in the right way.",
+      "ms": "によって menandakan pelaku atau punca dengan betul."
+     }
+    },
+    {
+     "text": "にとって",
+     "meaning": {
+      "en": "にとって = for, from the point of view of",
+      "ms": "にとって = bagi, dari sudut pandangan"
+     },
+     "why": {
+      "en": "にとって has a different meaning here.",
+      "ms": "にとって maknanya lain di sini."
+     }
+    },
+    {
+     "text": "について",
+     "meaning": {
+      "en": "について = about",
+      "ms": "について = tentang"
+     },
+     "why": {
+      "en": "について has a different meaning here.",
+      "ms": "について maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone.",
+    "ms": "に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang."
+   }
+  },
+  {
+   "id": "ja-passive-32",
+   "type": "choose",
+   "band": 3,
+   "topic": "doer",
+   "context": "A report on a storm",
+   "prompt": "台風___、多くの木が倒されました。",
+   "options": [
+    {
+     "text": "によって",
+     "meaning": {
+      "en": "によって = by (a maker or cause)",
+      "ms": "によって = oleh (pencipta atau punca)"
+     },
+     "why": {
+      "en": "によって marks the doer or the cause in the right way.",
+      "ms": "によって menandakan pelaku atau punca dengan betul."
+     }
+    },
+    {
+     "text": "に対して",
+     "meaning": {
+      "en": "に対して = towards",
+      "ms": "に対して = terhadap"
+     },
+     "why": {
+      "en": "に対して has a different meaning here.",
+      "ms": "に対して maknanya lain di sini."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until",
+      "ms": "まで = sehingga"
+     },
+     "why": {
+      "en": "まで has a different meaning here.",
+      "ms": "まで maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone.",
+    "ms": "に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang."
+   }
+  },
+  {
+   "id": "ja-passive-33",
+   "type": "fix",
+   "band": 2,
+   "topic": "doer",
+   "context": "Talking about a dog",
+   "sentence": "子どもの とき、 犬 [を] かまれました。",
+   "options": [
+    {
+     "text": "に",
+     "meaning": {
+      "en": "に = by (a person)",
+      "ms": "に = oleh (orang)"
+     },
+     "why": {
+      "en": "に marks the doer or the cause in the right way.",
+      "ms": "に menandakan pelaku atau punca dengan betul."
+     }
+    },
+    {
+     "text": "で",
+     "meaning": {
+      "en": "で = at; with",
+      "ms": "で = di; dengan"
+     },
+     "why": {
+      "en": "で doesn't mark the doer in this sentence.",
+      "ms": "で tidak menandakan pelaku dalam ayat ini."
+     }
+    },
+    {
+     "text": "が",
+     "meaning": {
+      "en": "が = marks the subject",
+      "ms": "が = menanda subjek"
+     },
+     "why": {
+      "en": "が doesn't mark the doer in this sentence.",
+      "ms": "が tidak menandakan pelaku dalam ayat ini."
+     }
+    }
+   ],
+   "corrected": "子どもの とき、 犬 に かまれました。",
+   "rule": {
+    "en": "に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone.",
+    "ms": "に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang."
+   }
+  },
+  {
+   "id": "ja-passive-34",
+   "type": "fix",
+   "band": 4,
+   "topic": "doer",
+   "context": "A company history",
+   "sentence": "当社は 1985年に 現会長 [について] 設立されました。",
+   "options": [
+    {
+     "text": "によって",
+     "meaning": {
+      "en": "によって = by (a maker or cause)",
+      "ms": "によって = oleh (pencipta atau punca)"
+     },
+     "why": {
+      "en": "によって marks the doer or the cause in the right way.",
+      "ms": "によって menandakan pelaku atau punca dengan betul."
+     }
+    },
+    {
+     "text": "にとって",
+     "meaning": {
+      "en": "にとって = for, from the point of view of",
+      "ms": "にとって = bagi, dari sudut pandangan"
+     },
+     "why": {
+      "en": "にとって has a different meaning here.",
+      "ms": "にとって maknanya lain di sini."
+     }
+    },
+    {
+     "text": "に対して",
+     "meaning": {
+      "en": "に対して = towards",
+      "ms": "に対して = terhadap"
+     },
+     "why": {
+      "en": "に対して has a different meaning here.",
+      "ms": "に対して maknanya lain di sini."
+     }
+    }
+   ],
+   "corrected": "当社は 1985年に 現会長 によって 設立されました。",
+   "rule": {
+    "en": "に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone.",
+    "ms": "に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang."
+   }
+  },
+  {
+   "id": "ja-passive-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "doer",
+   "context": "The invitation came by letter",
+   "prompt": "主催者___正式な招待状が送られてきました。",
+   "options": [
+    {
+     "text": "から",
+     "meaning": {
+      "en": "から = from",
+      "ms": "から = daripada"
+     },
+     "why": {
+      "en": "から marks the doer or the cause in the right way.",
+      "ms": "から menandakan pelaku atau punca dengan betul."
+     }
+    },
+    {
+     "text": "を",
+     "meaning": {
+      "en": "を = marks the thing",
+      "ms": "を = menanda benda"
+     },
+     "why": {
+      "en": "を doesn't mark the doer in this sentence.",
+      "ms": "を tidak menandakan pelaku dalam ayat ini."
+     }
+    },
+    {
+     "text": "まで",
+     "meaning": {
+      "en": "まで = until",
+      "ms": "まで = sehingga"
+     },
+     "why": {
+      "en": "まで has a different meaning here.",
+      "ms": "まで maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone.",
+    "ms": "に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang."
+   }
+  },
+  {
+   "id": "ja-passive-36",
+   "type": "build",
+   "band": 3,
+   "topic": "doer",
+   "context": "Talking about a temple",
+   "target": "このお寺は 地元の 人たちに大切に されて います。",
+   "distractors": [
+    "して"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone.",
+    "ms": "に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang."
+   }
+  },
+  {
+   "id": "ja-passive-37",
+   "type": "build",
+   "band": 4,
+   "topic": "doer",
+   "context": "A news report",
+   "target": "工場の火災は 電気系統の 故障に よって 引き起こされました。",
+   "distractors": [
+    "とって"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone.",
+    "ms": "に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang."
+   }
+  },
+  {
+   "id": "ja-passive-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "notices",
+   "context": "Announcing an event",
+   "prompt": "来週、二階で説明会が___。",
+   "options": [
+    {
+     "text": "開かれます",
+     "meaning": {
+      "en": "開かれます = will be held",
+      "ms": "開かれます = akan diadakan"
+     },
+     "why": {
+      "en": "開かれます tells the news without saying who does it.",
+      "ms": "開かれます menyampaikan berita tanpa menyebut pelakunya."
+     }
+    },
+    {
+     "text": "開かせます",
+     "meaning": {
+      "en": "開かせます = makes someone open it",
+      "ms": "開かせます = menyuruh orang membuka"
+     },
+     "why": {
+      "en": "開かせます means to make or let someone do it.",
+      "ms": "開かせます bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    },
+    {
+     "text": "開けます",
+     "meaning": {
+      "en": "開けます = opens (a door)",
+      "ms": "開けます = membuka (pintu)"
+     },
+     "why": {
+      "en": "開けます has a different meaning here.",
+      "ms": "開けます maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-39",
+   "type": "choose",
+   "band": 3,
+   "topic": "notices",
+   "context": "News about a phone",
+   "prompt": "新しいスマートフォンが昨日___。",
+   "options": [
+    {
+     "text": "発売されました",
+     "meaning": {
+      "en": "発売されました = was put on sale",
+      "ms": "発売されました = dilancarkan untuk jualan"
+     },
+     "why": {
+      "en": "発売されました tells the news without saying who does it.",
+      "ms": "発売されました menyampaikan berita tanpa menyebut pelakunya."
+     }
+    },
+    {
+     "text": "発売しました",
+     "meaning": {
+      "en": "発売しました = put it on sale",
+      "ms": "発売しました = melancarkan jualan"
+     },
+     "why": {
+      "en": "発売しました is active: the subject would be the one who does it.",
+      "ms": "発売しました ialah bentuk aktif: subjeknya menjadi pelaku."
+     }
+    },
+    {
+     "text": "発売させました",
+     "meaning": {
+      "en": "発売させました = made someone sell it",
+      "ms": "発売させました = menyuruh orang melancarkan"
+     },
+     "why": {
+      "en": "発売させました means to make or let someone do it.",
+      "ms": "発売させました bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-40",
+   "type": "choose",
+   "band": 3,
+   "topic": "notices",
+   "context": "Talking about food and health",
+   "prompt": "緑茶は体にいいと___。",
+   "options": [
+    {
+     "text": "言われています",
+     "meaning": {
+      "en": "言われています = it is said",
+      "ms": "言われています = dikatakan"
+     },
+     "why": {
+      "en": "言われています tells the news without saying who does it.",
+      "ms": "言われています menyampaikan berita tanpa menyebut pelakunya."
+     }
+    },
+    {
+     "text": "言わせています",
+     "meaning": {
+      "en": "言わせています = making someone say",
+      "ms": "言わせています = menyuruh orang berkata"
+     },
+     "why": {
+      "en": "言わせています means to make or let someone do it.",
+      "ms": "言わせています bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    },
+    {
+     "text": "言えています",
+     "meaning": {
+      "en": "言えています = it is well said",
+      "ms": "言えています = memang tepat katanya"
+     },
+     "why": {
+      "en": "言えています has a different meaning here.",
+      "ms": "言えています maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-41",
+   "type": "fix",
+   "band": 3,
+   "topic": "notices",
+   "context": "A rule in a museum",
+   "sentence": "館内での 撮影が [禁じて] います。",
+   "options": [
+    {
+     "text": "禁じられて",
+     "meaning": {
+      "en": "禁じられて = forbidden",
+      "ms": "禁じられて = dilarang"
+     },
+     "why": {
+      "en": "禁じられて tells the news without saying who does it.",
+      "ms": "禁じられて menyampaikan berita tanpa menyebut pelakunya."
+     }
+    },
+    {
+     "text": "禁じさせて",
+     "meaning": {
+      "en": "禁じさせて = making someone forbid",
+      "ms": "禁じさせて = menyuruh orang melarang"
+     },
+     "why": {
+      "en": "禁じさせて means to make or let someone do it.",
+      "ms": "禁じさせて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    },
+    {
+     "text": "禁じれて",
+     "meaning": {
+      "en": "禁じれて = a wrong form",
+      "ms": "禁じれて = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    }
+   ],
+   "corrected": "館内での 撮影が 禁じられて います。",
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-42",
+   "type": "choose",
+   "band": 4,
+   "topic": "notices",
+   "context": "A notice about construction",
+   "prompt": "工事は三月末まで続くと___。",
+   "options": [
+    {
+     "text": "見られています",
+     "meaning": {
+      "en": "見られています = it is thought",
+      "ms": "見られています = dijangka"
+     },
+     "why": {
+      "en": "見られています tells the news without saying who does it.",
+      "ms": "見られています menyampaikan berita tanpa menyebut pelakunya."
+     }
+    },
+    {
+     "text": "見せています",
+     "meaning": {
+      "en": "見せています = is showing it",
+      "ms": "見せています = sedang menunjukkan"
+     },
+     "why": {
+      "en": "見せています has a different meaning here.",
+      "ms": "見せています maknanya lain di sini."
+     }
+    },
+    {
+     "text": "見えられています",
+     "meaning": {
+      "en": "見えられています = a wrong form",
+      "ms": "見えられています = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-43",
+   "type": "choose",
+   "band": 4,
+   "topic": "notices",
+   "context": "An article about business",
+   "prompt": "企業には環境への配慮が___います。",
+   "options": [
+    {
+     "text": "求められて",
+     "meaning": {
+      "en": "求められて = required, asked for",
+      "ms": "求められて = dituntut, diminta"
+     },
+     "why": {
+      "en": "求められて tells the news without saying who does it.",
+      "ms": "求められて menyampaikan berita tanpa menyebut pelakunya."
+     }
+    },
+    {
+     "text": "求めて",
+     "meaning": {
+      "en": "求めて = seeking",
+      "ms": "求めて = mencari"
+     },
+     "why": {
+      "en": "求めて is active: the subject would be the one who does it.",
+      "ms": "求めて ialah bentuk aktif: subjeknya menjadi pelaku."
+     }
+    },
+    {
+     "text": "求めさせて",
+     "meaning": {
+      "en": "求めさせて = making someone seek",
+      "ms": "求めさせて = menyuruh orang mencari"
+     },
+     "why": {
+      "en": "求めさせて means to make or let someone do it.",
+      "ms": "求めさせて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-44",
+   "type": "fix",
+   "band": 4,
+   "topic": "notices",
+   "context": "A report on a scheme",
+   "sentence": "この 制度は 多くの 国に [採用して] います。",
+   "options": [
+    {
+     "text": "採用されて",
+     "meaning": {
+      "en": "採用されて = adopted",
+      "ms": "採用されて = digunakan, diterima pakai"
+     },
+     "why": {
+      "en": "採用されて tells the news without saying who does it.",
+      "ms": "採用されて menyampaikan berita tanpa menyebut pelakunya."
+     }
+    },
+    {
+     "text": "採用させて",
+     "meaning": {
+      "en": "採用させて = making someone adopt",
+      "ms": "採用させて = menyuruh orang menggunakannya"
+     },
+     "why": {
+      "en": "採用させて means to make or let someone do it.",
+      "ms": "採用させて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    },
+    {
+     "text": "採用しられて",
+     "meaning": {
+      "en": "採用しられて = a wrong form",
+      "ms": "採用しられて = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    }
+   ],
+   "corrected": "この 制度は 多くの 国に 採用されて います。",
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-45",
+   "type": "build",
+   "band": 2,
+   "topic": "notices",
+   "context": "A sign at a station",
+   "target": "切符は 一階の 窓口で 売られて います。",
+   "distractors": [
+    "売りられて"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-46",
+   "type": "build",
+   "band": 3,
+   "topic": "notices",
+   "context": "News about a festival",
+   "target": "この町の お祭りは 毎年七月に 行われます。",
+   "distractors": [
+    "行れます。"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-47",
+   "type": "choose",
+   "band": 4,
+   "topic": "notices",
+   "context": "An article on food prices",
+   "prompt": "四月から多くの食品が___見通しです。",
+   "options": [
+    {
+     "text": "値上げされる",
+     "meaning": {
+      "en": "値上げされる = to be put up in price",
+      "ms": "値上げされる = dinaikkan harganya"
+     },
+     "why": {
+      "en": "値上げされる tells the news without saying who does it.",
+      "ms": "値上げされる menyampaikan berita tanpa menyebut pelakunya."
+     }
+    },
+    {
+     "text": "値上げさせる",
+     "meaning": {
+      "en": "値上げさせる = to make someone put the price up",
+      "ms": "値上げさせる = menyuruh orang menaikkan harga"
+     },
+     "why": {
+      "en": "値上げさせる means to make or let someone do it.",
+      "ms": "値上げさせる bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    },
+    {
+     "text": "値上げしられる",
+     "meaning": {
+      "en": "値上げしられる = a wrong form",
+      "ms": "値上げしられる = bentuk salah"
+     },
+     "why": {
+      "en": "This form doesn't exist. Check the verb group.",
+      "ms": "Bentuk ini tidak wujud. Semak kumpulan kata kerjanya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "News and notices leave out the doer: 会議が開かれます, 予定されています, 〜と言われています.",
+    "ms": "Berita dan notis tidak menyebut pelakunya: 会議が開かれます, 予定されています, 〜と言われています."
+   }
+  },
+  {
+   "id": "ja-passive-48",
+   "type": "choose",
+   "band": 4,
+   "topic": "person",
+   "context": "A letter of recommendation",
+   "prompt": "佐藤さんの仕事は、多くの同僚から___います。",
+   "options": [
+    {
+     "text": "高く評価されて",
+     "meaning": {
+      "en": "高く評価されて = highly rated",
+      "ms": "高く評価されて = dinilai tinggi"
+     },
+     "why": {
+      "en": "高く評価されて shows that it was done to the person in the sentence.",
+      "ms": "高く評価されて menunjukkan perkara itu dilakukan kepada orang dalam ayat."
+     }
+    },
+    {
+     "text": "高く評価して",
+     "meaning": {
+      "en": "高く評価して = rating highly",
+      "ms": "高く評価して = menilai tinggi"
+     },
+     "why": {
+      "en": "高く評価して is active: the subject would be the one who does it.",
+      "ms": "高く評価して ialah bentuk aktif: subjeknya menjadi pelaku."
+     }
+    },
+    {
+     "text": "高く評価させて",
+     "meaning": {
+      "en": "高く評価させて = making someone rate highly",
+      "ms": "高く評価させて = menyuruh orang menilai tinggi"
+     },
+     "why": {
+      "en": "高く評価させて means to make or let someone do it.",
+      "ms": "高く評価させて bermaksud menyuruh atau membenarkan orang melakukannya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person it happens to takes は or が, and the doer takes に: 私は先生に褒められました.",
+    "ms": "Orang yang mengalaminya memakai は atau が, dan pelakunya memakai に: 私は先生に褒められました."
+   }
+  },
+  {
+   "id": "ja-passive-49",
+   "type": "choose",
+   "band": 4,
+   "topic": "doer",
+   "context": "A rule in a contract",
+   "prompt": "本契約は、両社の合意___変更することができる。",
+   "options": [
+    {
+     "text": "によって",
+     "meaning": {
+      "en": "によって = by (a maker or cause)",
+      "ms": "によって = oleh (pencipta atau punca)"
+     },
+     "why": {
+      "en": "によって marks the doer or the cause in the right way.",
+      "ms": "によって menandakan pelaku atau punca dengan betul."
+     }
+    },
+    {
+     "text": "にとって",
+     "meaning": {
+      "en": "にとって = for, from the point of view of",
+      "ms": "にとって = bagi, dari sudut pandangan"
+     },
+     "why": {
+      "en": "にとって has a different meaning here.",
+      "ms": "にとって maknanya lain di sini."
+     }
+    },
+    {
+     "text": "について",
+     "meaning": {
+      "en": "について = about",
+      "ms": "について = tentang"
+     },
+     "why": {
+      "en": "について has a different meaning here.",
+      "ms": "について maknanya lain di sini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "に marks the person. によって is for a maker, a cause or a formal text. から is for words, letters and requests that come from someone.",
+    "ms": "に menandakan orangnya. によって untuk pencipta, punca atau teks rasmi. から untuk kata-kata, surat dan permintaan daripada seseorang."
+   }
+  }
+ ]
+}
