@@ -28,7 +28,7 @@ Exam practice gives learners of English, Malay and Japanese reading and listenin
 
 - `band` 2 to 4 (about B1 to C1), as elsewhere in the app.
 - `docs[].kind`: email, notice, ad, article, chat, schedule, form, letter, memo, review, invoice, web. Paragraphs are split by a blank line.
-- `skill`: see `EXAM_SKILLS` in `src/exam/types.ts`. Shared: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference. Malay: affix, passive, classifier. Japanese: particle, verb-form, pattern, keigo. Listening: photo-people, photo-things, respond, listen-main, listen-detail, listen-inference, listen-next. The skill is the question's concept (`exam:<skill>`, or `exam:<language>:<skill>` for Malay and Japanese, src/concepts): a wrong answer goes to Redo my mistakes, which asks another question of the same skill, so keep at least 6 questions per skill in each language (`tests/unit/variety.test.ts`, `docs/variety.md`). An optional `concept` on a question overrides it.
+- `skill`: see `EXAM_SKILLS` in `src/exam/types.ts`. Shared: word-form, tense, agreement, preposition, conjunction, pronoun, vocabulary, comparison, passive, quantity, negation, insert, main-idea, detail, inference, not-true, synonym, purpose, cross-reference. Malay: affix, aspect. Malay and Japanese: classifier. Japanese: particle, verb-form, pattern, keigo. Listening: photo-people, photo-things, respond, listen-main, listen-detail, listen-inference, listen-next. The skill is the question's concept (`exam:<skill>`, or `exam:<language>:<skill>` for Malay and Japanese, src/concepts): a wrong answer goes to Redo my mistakes, which asks another question of the same skill, so keep at least 6 questions per skill in each language (`tests/unit/variety.test.ts`, `docs/variety.md`). An optional `concept` on a question overrides it.
 - `why`: the English bank has English, Japanese and Malay; the Malay bank has English and Japanese; the Japanese bank has English and Malay (`WHY_LANGS`; a unit test checks them; Japanese and Malay are drafts for native review).
 - Listening sets have `script` (lines with `text`, and `who` in a conversation) and, for Parts 3 and 4, `scene`: who is talking and where, in the support languages. Write for the ear: short sentences, one idea a line, names that are easy to tell apart. No recordings; the device's voice reads it.
 - In a Malay reason, keep quoted English in English, with its meaning in brackets where it is long. Explain the rule or point to the line in the text, in a sentence or two.
@@ -66,13 +66,15 @@ So that every concept stays usable here, keep each exam skill at 6 or more quest
 
 ## Size of the bank (24 Dec 2026)
 
-1,111 questions in all, the same number in each part for the three languages (Japanese has one more in Part 7).
+1,183 questions in all, the same number in each part for the three languages (Japanese has one more in Part 7).
 
 | Questions | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 | Part 7 | All |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| English | 24 | 44 | 48 | 48 | 80 | 52 | 74 | 370 |
-| Malay | 24 | 44 | 48 | 48 | 80 | 52 | 74 | 370 |
-| Japanese | 24 | 44 | 48 | 48 | 80 | 52 | 75 | 371 |
+| English | 24 | 44 | 48 | 48 | 104 | 52 | 74 | 394 |
+| Malay | 24 | 44 | 48 | 48 | 104 | 52 | 74 | 394 |
+| Japanese | 24 | 44 | 48 | 48 | 104 | 52 | 75 | 395 |
+
+Part 5 sets 81 to 104 (24 Dec 2026) carry ideas that only another language's Part 5 tested: English the passive, quantity and negation; Malay aspect, negation and quantity; Japanese comparison, the passive, counting words and this/that. When a new skill is added in one language, ask whether the other two need it.
 
 Set ids never change or move: new sets go at the end of each file with the next number, because saved runs and Redo my mistakes point to them.
 

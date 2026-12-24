@@ -1839,6 +1839,558 @@
           }
         }
       ]
+    },
+    {
+      "id": "ja-p5-081",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-081-q1",
+          "prompt": "新幹線とバスと、___が速いですか。",
+          "options": [
+            "だれ",
+            "どこ",
+            "どちら",
+            "どれ"
+          ],
+          "answer": 2,
+          "skill": "comparison",
+          "why": {
+            "en": "For two things, ask with どちら. どれ is for three or more.",
+            "ms": "Untuk dua benda, tanya dengan どちら. どれ untuk tiga atau lebih."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-082",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-082-q1",
+          "prompt": "クラスの中で、アリさんが___背が高いです。",
+          "options": [
+            "より",
+            "いちばん",
+            "ほど",
+            "もっと"
+          ],
+          "answer": 1,
+          "skill": "comparison",
+          "why": {
+            "en": "In a group, the most is いちばん.",
+            "ms": "Dalam satu kumpulan, yang paling tinggi ialah いちばん."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-083",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-083-q1",
+          "prompt": "この店のカレーは、前の店のと同じ___辛いです。",
+          "options": [
+            "しか",
+            "くらい",
+            "まで",
+            "より"
+          ],
+          "answer": 1,
+          "skill": "comparison",
+          "why": {
+            "en": "同じくらい is «as … as».",
+            "ms": "同じくらい bermaksud «sama … dengan»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-084",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-084-q1",
+          "prompt": "電車で行くより、歩いた___が早く着きますよ。",
+          "options": [
+            "もの",
+            "ほう",
+            "とき",
+            "こと"
+          ],
+          "answer": 1,
+          "skill": "comparison",
+          "why": {
+            "en": "A より B のほうが says that B is more so. After a verb it is 〜たほうが.",
+            "ms": "A より B のほうが menyatakan bahawa B lebih. Selepas kata kerja, bentuknya 〜たほうが."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-085",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-085-q1",
+          "prompt": "練習すれば___ほど、上手になります。",
+          "options": [
+            "しない",
+            "して",
+            "する",
+            "した"
+          ],
+          "answer": 2,
+          "skill": "comparison",
+          "why": {
+            "en": "〜ば〜ほど repeats the verb in its plain form: the more, the more.",
+            "ms": "〜ば〜ほど mengulang kata kerja dalam bentuk kamus: semakin … semakin …"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-086",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-086-q1",
+          "prompt": "駅前の店は便利だが、味は家庭料理に___。",
+          "options": [
+            "届けない",
+            "比べない",
+            "及ばない",
+            "足りない"
+          ],
+          "answer": 2,
+          "skill": "comparison",
+          "why": {
+            "en": "〜に及ばない is «isn't as good as».",
+            "ms": "〜に及ばない bermaksud «tidak setanding dengan»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-087",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-087-q1",
+          "prompt": "部屋が汚かったので、昨日、母に___。",
+          "options": [
+            "しかられました",
+            "しからせました",
+            "しかれました",
+            "しかりました"
+          ],
+          "answer": 0,
+          "skill": "passive",
+          "why": {
+            "en": "My mother scolded me, so the verb is passive and she takes に.",
+            "ms": "Ibu yang memarahi saya, jadi kata kerjanya pasif dan ibu memakai に."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-088",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-088-q1",
+          "prompt": "この歌は、世界中の人に___います。",
+          "options": [
+            "歌われて",
+            "歌って",
+            "歌いたくて",
+            "歌えて"
+          ],
+          "answer": 0,
+          "skill": "passive",
+          "why": {
+            "en": "The song is sung by people: 歌われる with に for the singers.",
+            "ms": "Lagu itu dinyanyikan orang: 歌われる, dan penyanyinya memakai に."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-089",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-089-q1",
+          "prompt": "この寺は、約八百年前に___と言われている。",
+          "options": [
+            "建てさせた",
+            "建てている",
+            "建てられた",
+            "建てられる"
+          ],
+          "answer": 2,
+          "skill": "passive",
+          "why": {
+            "en": "The temple was built, long ago: past passive.",
+            "ms": "Kuil itu dibina dahulu, jadi pasif dalam bentuk lampau."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-090",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-090-q1",
+          "prompt": "帰る途中で急に雨に___、かぜをひいてしまった。",
+          "options": [
+            "降らせて",
+            "降りて",
+            "降って",
+            "降られて"
+          ],
+          "answer": 3,
+          "skill": "passive",
+          "why": {
+            "en": "雨に降られる says that the rain gave me trouble. Malay has no passive for this.",
+            "ms": "雨に降られる bermaksud hujan menyusahkan saya. Bahasa Melayu tiada bentuk pasif seperti ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-091",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-091-q1",
+          "prompt": "この小説は、有名な作家___書かれたものだ。",
+          "options": [
+            "にとって",
+            "にしたがって",
+            "において",
+            "によって"
+          ],
+          "answer": 3,
+          "skill": "passive",
+          "why": {
+            "en": "For the maker of a work, the passive takes によって.",
+            "ms": "Untuk pencipta sesuatu karya, ayat pasif memakai によって."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-092",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-092-q1",
+          "prompt": "今後、外国人観光客はさらに増えると___。",
+          "options": [
+            "見込みたい",
+            "見込まれている",
+            "見込まされている",
+            "見込めている"
+          ],
+          "answer": 1,
+          "skill": "passive",
+          "why": {
+            "en": "Reports use the passive 見込まれている: it is expected, by nobody in particular.",
+            "ms": "Laporan memakai pasif 見込まれている: dijangka, tanpa menyebut siapa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-093",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-093-q1",
+          "prompt": "すみません、八十円の切手を五___ください。",
+          "options": [
+            "台",
+            "本",
+            "冊",
+            "枚"
+          ],
+          "answer": 3,
+          "skill": "classifier",
+          "why": {
+            "en": "Flat things such as stamps take 枚.",
+            "ms": "Benda nipis seperti setem memakai 枚."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-094",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-094-q1",
+          "prompt": "冷蔵庫に牛乳が二___あります。",
+          "options": [
+            "匹",
+            "冊",
+            "本",
+            "枚"
+          ],
+          "answer": 2,
+          "skill": "classifier",
+          "why": {
+            "en": "Bottles and cartons take 本, as long things do.",
+            "ms": "Botol dan kotak minuman memakai 本, seperti benda panjang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-095",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-095-q1",
+          "prompt": "図書館で小説を四___借りました。",
+          "options": [
+            "台",
+            "冊",
+            "個",
+            "枚"
+          ],
+          "answer": 1,
+          "skill": "classifier",
+          "why": {
+            "en": "Books take 冊. 枚 is for single sheets.",
+            "ms": "Buku memakai 冊. 枚 untuk helaian kertas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-096",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-096-q1",
+          "prompt": "この事務所には、コピー機が二___しかない。",
+          "options": [
+            "匹",
+            "台",
+            "本",
+            "冊"
+          ],
+          "answer": 1,
+          "skill": "classifier",
+          "why": {
+            "en": "Machines and vehicles take 台.",
+            "ms": "Mesin dan kenderaan memakai 台."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-097",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-097-q1",
+          "prompt": "駅前に新しいマンションが二___建つ予定だ。",
+          "options": [
+            "枚",
+            "個",
+            "台",
+            "棟"
+          ],
+          "answer": 3,
+          "skill": "classifier",
+          "why": {
+            "en": "Whole buildings take 棟. 台 is for machines and vehicles.",
+            "ms": "Bangunan memakai 棟. 台 untuk mesin dan kenderaan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-098",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-098-q1",
+          "prompt": "昨日、お客様からの問い合わせが三___あった。",
+          "options": [
+            "軒",
+            "台",
+            "件",
+            "冊"
+          ],
+          "answer": 2,
+          "skill": "classifier",
+          "why": {
+            "en": "Enquiries and cases take 件. 軒 sounds the same, but it counts houses and shops.",
+            "ms": "Pertanyaan dan kes memakai 件. 軒 sama bunyinya, tetapi untuk rumah dan kedai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-099",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-099-q1",
+          "prompt": "もしもし、___は青空商事の田中です。",
+          "options": [
+            "こちら",
+            "そちら",
+            "どちら",
+            "あちら"
+          ],
+          "answer": 0,
+          "skill": "pronoun",
+          "why": {
+            "en": "On the phone, こちら is my side and そちら is yours.",
+            "ms": "Dalam telefon, こちら ialah pihak saya dan そちら pihak anda."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-100",
+      "part": 5,
+      "band": 2,
+      "questions": [
+        {
+          "id": "ja-p5-100-q1",
+          "prompt": "私が今読んでいる___本は、とてもおもしろいですよ。",
+          "options": [
+            "この",
+            "その",
+            "どの",
+            "あの"
+          ],
+          "answer": 0,
+          "skill": "pronoun",
+          "why": {
+            "en": "What I have in my own hands is この.",
+            "ms": "Benda yang ada pada saya sendiri memakai この."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-101",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-101-q1",
+          "prompt": "「昨日二人で行った店、よかったね。」「うん、___店、また行きたいね。」",
+          "options": [
+            "あの",
+            "どんな",
+            "どの",
+            "この"
+          ],
+          "answer": 0,
+          "skill": "pronoun",
+          "why": {
+            "en": "あの is for something both people know.",
+            "ms": "あの untuk perkara yang kedua-dua orang sudah tahu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-102",
+      "part": 5,
+      "band": 3,
+      "questions": [
+        {
+          "id": "ja-p5-102-q1",
+          "prompt": "来週、大阪へ出張する。___前に、資料を作らなければならない。",
+          "options": [
+            "どんな",
+            "あの",
+            "どの",
+            "その"
+          ],
+          "answer": 3,
+          "skill": "pronoun",
+          "why": {
+            "en": "その points back to what was just said: before that trip.",
+            "ms": "その merujuk kepada perkara yang baru disebut: sebelum perjalanan itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-103",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-103-q1",
+          "prompt": "売り上げが落ちた。___原因は、値上げにあると考えられる。",
+          "options": [
+            "その",
+            "あんな",
+            "どの",
+            "あの"
+          ],
+          "answer": 0,
+          "skill": "pronoun",
+          "why": {
+            "en": "In writing, その refers to the sentence before. あの isn't used for this.",
+            "ms": "Dalam tulisan, その merujuk kepada ayat sebelumnya. あの tidak dipakai untuk ini."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p5-104",
+      "part": 5,
+      "band": 4,
+      "questions": [
+        {
+          "id": "ja-p5-104-q1",
+          "prompt": "環境にやさしい製品が増えている。___動きは、今後も広がるだろう。",
+          "options": [
+            "どんな",
+            "ああした",
+            "どうした",
+            "こうした"
+          ],
+          "answer": 3,
+          "skill": "pronoun",
+          "why": {
+            "en": "こうした takes up what was just described: a trend like this.",
+            "ms": "こうした merujuk kepada perkara yang baru diterangkan: perkembangan seperti ini."
+          }
+        }
+      ]
     }
   ]
 }
