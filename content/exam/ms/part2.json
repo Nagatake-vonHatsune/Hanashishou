@@ -1143,6 +1143,162 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p2-045",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Kedai ini buka sampai pukul berapa?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-045-q1",
+          "options": [
+            "Sudah tiga tahun.",
+            "Dekat sebelah bank.",
+            "Sampai sepuluh malam."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Sampai pukul berapa» asks for a closing time.",
+            "ja": "«sampai pukul berapa» は「何時まで」なので、時刻で答えます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-046",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Boleh tolong tangkap gambar kami?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-046-q1",
+          "options": [
+            "Boleh, senyum ya.",
+            "Kami dari Melaka.",
+            "Gambar itu cantik."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "It is a request, so «boleh» and getting ready to take the photo fits.",
+            "ja": "お願いなので、引き受ける返事が合います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-047",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Hujan lebatnya. Macam mana nak balik ni?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-047-q1",
+          "options": [
+            "Balik kampung seronok, kan?",
+            "Semalam pun panas terik.",
+            "Jom saya hantarkan."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "She is worried about getting home in the rain, so an offer of a lift fits. «Balik kampung» only repeats «balik».",
+            "ja": "雨で帰れずに困っているので、送ると申し出る返事が合います。«balik kampung» は語を繰り返しているだけです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-048",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Awak nak yang pedas atau yang biasa?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-048-q1",
+          "options": [
+            "Ya, saya memang suka makan.",
+            "Biasa sajalah, perut saya meragam.",
+            "Pedasnya masakan awak semalam."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It is a choice, and the reply picks one with a reason. «Ya» cannot answer it.",
+            "ja": "二択なので、一つを選んで理由を言う返事が合います。«ya» では答えになりません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-049",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Bukankah mesyuarat itu sudah ditangguhkan?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-049-q1",
+          "options": [
+            "Tangga itu dekat dengan lif.",
+            "Ya, sudah lama saya bertugas di sini.",
+            "Memang, tapi bos ubah fikiran pagi tadi."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "It had been postponed, but the plan changed again. «Tangga» and «bertugas» only sound like «ditangguhkan».",
+            "ja": "一度は延期になったが、また変わったという答えです。«tangga» や «bertugas» は音が似ているだけです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-050",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Kalau saya jadi awak, saya minta tempoh lagi seminggu."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-050-q1",
+          "options": [
+            "Tempoh hari kita jumpa di sana.",
+            "Saya dah minta, tapi tak dilayan.",
+            "Saya pun baru sampai minggu lepas."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "The advice is to ask for more time; the reply says that has been tried. «Tempoh hari» means the other day.",
+            "ja": "「期限をもう一週間延ばしてもらえば」という助言に、もう頼んだが聞いてもらえなかったと答えています。«tempoh hari» は「先日」です。"
+          }
+        }
+      ]
     }
   ]
 }

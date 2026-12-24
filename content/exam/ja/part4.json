@@ -1023,6 +1023,262 @@
           }
         }
       ]
+    },
+    {
+      "id": "ja-p4-017",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A teacher speaks at the end of a swimming lesson",
+        "ms": "Seorang guru bercakap pada akhir kelas renang"
+      },
+      "script": [
+        {
+          "text": "はい、今日はここまでです。みんな、水の中で目を開けられるようになりましたね。来週は、足のつかない深いプールを使います。怖い人は、浅いほうで練習してもかまいません。それから、先週も言いましたが、髪の長い人は、帽子をかぶる前に髪を結んでください。では、温かいシャワーを浴びて、風邪をひかないように帰りましょう。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-017-q1",
+          "prompt": "来週の授業は、どこが違いますか。",
+          "options": [
+            "帽子がいらなくなる。",
+            "先生が変わる。",
+            "外で練習する。",
+            "深いプールを使う。"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "足のつかない深いプール: a pool too deep to stand in.",
+            "ms": "足のつかない深いプール: kolam yang terlalu dalam untuk berdiri."
+          }
+        },
+        {
+          "id": "ja-p4-017-q2",
+          "prompt": "髪の長い人は、どうしなければなりませんか。",
+          "options": [
+            "髪を切る",
+            "髪を結ぶ",
+            "シャワーを先に浴びる",
+            "帽子を二つ持ってくる"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Tie it up before putting the cap on.",
+            "ms": "Ikat rambut sebelum memakai topi."
+          }
+        },
+        {
+          "id": "ja-p4-017-q3",
+          "prompt": "先生が一番してほしいことは、どれですか。",
+          "options": [
+            "体を冷やさないで帰ること",
+            "毎日練習すること",
+            "怖くても深いほうで泳ぐこと",
+            "早くプールを出ること"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Take a warm shower, so as not to catch cold. Nobody has to use the deep end.",
+            "ms": "Mandi air panas supaya tidak selesema. Tiada sesiapa dipaksa ke bahagian dalam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-018",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A coach speaks before a match",
+        "ms": "Seorang jurulatih bercakap sebelum perlawanan"
+      },
+      "script": [
+        {
+          "text": "いよいよ決勝だな。相手は去年の優勝校だ。正直に言うと、力は向こうが上だ。だから、一つだけ頼む。ミスをした仲間に、「大丈夫」と言うな。「次、来るぞ」と言え。慰めている間に、球は来る。反省は、終わってから、うちの店でラーメンを食べながらやろう。負けても、勝っても、おごりだ。さあ、行ってこい。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-018-q1",
+          "prompt": "監督は、相手についてどう思っていますか。",
+          "options": [
+            "去年より弱くなった。",
+            "知らない学校だ。",
+            "自分たちより強い。",
+            "ミスが多い。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "力は向こうが上だ: they are the stronger side.",
+            "ms": "力は向こうが上だ: pihak lawan lebih kuat."
+          }
+        },
+        {
+          "id": "ja-p4-018-q2",
+          "prompt": "仲間がミスをしたら、どうしますか。",
+          "options": [
+            "次の球に気持ちを向けさせる",
+            "選手を交代させる",
+            "やさしく慰める",
+            "すぐに反省させる"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "Say 「次、来るぞ」 (the next one is coming), not 「大丈夫」.",
+            "ms": "Kata 「次、来るぞ」 (bola seterusnya akan datang), bukan 「大丈夫」."
+          }
+        },
+        {
+          "id": "ja-p4-018-q3",
+          "prompt": "試合のあと、何をしますか。",
+          "options": [
+            "相手の選手と話す",
+            "監督の店で食事をする",
+            "すぐに家に帰る",
+            "学校で練習をする"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "They will eat ramen at his shop, and he pays, win or lose.",
+            "ms": "Mereka akan makan ramen di kedainya, dan dia belanja, menang atau kalah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-019",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A tour guide on a bus",
+        "ms": "Pemandu pelancong di dalam bas"
+      },
+      "script": [
+        {
+          "text": "皆様、右手をご覧ください。あの赤い屋根が、これから参ります酒蔵でございます。見学は四十分ほどです。そのあと、お酒の試飲がございますが、運転なさる方と二十歳未満の方には、甘酒をご用意しております。中は一年中十五度ですので、上着をお持ちください。写真はご自由にどうぞ。ただ、タンクのそばでは、香水のにおいがお酒に移るため、線の内側にお入りにならないようお願いいたします。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-019-q1",
+          "prompt": "なぜ上着が必要ですか。",
+          "options": [
+            "写真を撮るから",
+            "外で雨が降っているから",
+            "においがつくから",
+            "中が涼しいから"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "It is fifteen degrees inside all year.",
+            "ms": "Suhu di dalam 15 darjah sepanjang tahun."
+          }
+        },
+        {
+          "id": "ja-p4-019-q2",
+          "prompt": "お酒を飲めない人は、どうなりますか。",
+          "options": [
+            "バスで待つ。",
+            "見学できない。",
+            "別の飲み物がもらえる。",
+            "お金を返してもらえる。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "甘酒をご用意しております: they are given another drink, amazake.",
+            "ms": "甘酒をご用意しております: mereka diberi minuman lain, iaitu amazake."
+          }
+        },
+        {
+          "id": "ja-p4-019-q3",
+          "prompt": "線の内側に入ってはいけないのは、なぜですか。",
+          "options": [
+            "写真に写ってしまうから",
+            "お酒の味に影響するから",
+            "タンクが熱いから",
+            "床が滑りやすいから"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The smell of perfume can get into the sake.",
+            "ms": "Bau minyak wangi boleh meresap ke dalam sake."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-020",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A writer gives a talk",
+        "ms": "Seorang penulis memberi ceramah"
+      },
+      "script": [
+        {
+          "text": "編集者に、よく「読者の顔を思い浮かべて書いてください」と言われます。私には、それができません。知らない人の顔ですから。代わりに、二十三歳の自分に向けて書きます。仕事を辞めて、だれにも言えずに、毎日公園でパンを食べていた自分です。不思議なことに、そうやって書いた本ほど、「私のことが書いてある」という手紙が届く。広く届けようとした本は、だれの机にも残りませんでした。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-020-q1",
+          "prompt": "作家が一番言いたいことは何ですか。",
+          "options": [
+            "編集者の意見は、いつも正しい。",
+            "読者の顔を知ることが大切だ。",
+            "一人に向けて書いた文章のほうが、人に届く。",
+            "若いときに本をたくさん読むべきだ。"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "The books he wrote for one person, his younger self, reached the most readers.",
+            "ms": "Buku yang ditulis untuk seorang sahaja, iaitu dirinya yang muda, paling menyentuh pembaca."
+          }
+        },
+        {
+          "id": "ja-p4-020-q2",
+          "prompt": "作家は、だれに向けて書いていますか。",
+          "options": [
+            "編集者",
+            "公園で会った人",
+            "手紙をくれた人",
+            "若いころの自分"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "二十三歳の自分: himself at twenty-three.",
+            "ms": "二十三歳の自分: dirinya sendiri pada umur dua puluh tiga."
+          }
+        },
+        {
+          "id": "ja-p4-020-q3",
+          "prompt": "「だれの机にも残りませんでした」は、どういう意味ですか。",
+          "options": [
+            "だれにも大切にされなかった。",
+            "本屋に並ばなかった。",
+            "全部売り切れた。",
+            "机が足りなかった。"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Nobody kept those books close: they moved no one.",
+            "ms": "Tiada sesiapa menyimpan buku itu: buku itu tidak menyentuh hati sesiapa."
+          }
+        }
+      ]
     }
   ]
 }

@@ -1202,6 +1202,39 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `exam.tryTimed` | When you feel ready, try timed mode. | 慣れてきたら、時間制限モードに挑戦しましょう。 |  | Apabila sudah bersedia, cuba mod bermasa. |
 | `exam.kind.mock` | Full mock test | 模擬テスト（全200問） |  | Ujian percubaan penuh |
 | `exam.kind.mixed` | Mixed test | ミックステスト |  | Ujian campuran |
+| `exam.mock.card` | 200 questions in one sitting, or pause and finish another day. | 200問をまとめて解きます。途中で止めて、別の日に続けることもできます。 |  | 200 soalan sekali duduk, atau jeda dan sambung pada hari lain. |
+| `exam.mock.size` | 200 questions, 2 hours | 200問・2時間 |  | 200 soalan, 2 jam |
+| `exam.mock.open` | Open the mock test | 模擬テストを開く |  | Buka ujian percubaan |
+| `exam.mock.continue` | Continue your mock test | 模擬テストの続きをする |  | Sambung ujian percubaan anda |
+| `exam.mock.last` | Last result, or a new mock | 前回の結果・新しい模擬テスト |  | Keputusan terakhir, atau ujian baharu |
+| `exam.mock.intro` | A full practice test in the shape of the TOEIC Listening & Reading test: 200 original questions, listening first, then reading. | TOEIC Listening & Readingテストと同じ構成の模擬テストです。オリジナル問題200問を、リスニング、リーディングの順に解きます。 |  | Ujian latihan penuh mengikut bentuk ujian TOEIC Listening & Reading: 200 soalan asli, pendengaran dahulu, kemudian bacaan. |
+| `exam.mock.intro.general` | A full practice test in {language}: 200 original questions, listening first, then reading. | {language}の模擬テストです。オリジナル問題200問を、聴解、読解の順に解きます。 |  | Ujian latihan penuh dalam {language}: 200 soalan asli, pendengaran dahulu, kemudian bacaan. |
+| `exam.mock.rule.listen` | Listening: 100 questions in 45 minutes. Each recording plays once. | 聞く：100問・45分。音声は1回ずつ流れます。 |  | Mendengar: 100 soalan dalam 45 minit. Setiap rakaman dimainkan sekali sahaja. |
+| `exam.mock.rule.read` | Reading: 100 questions in 75 minutes. You can't go back to listening. | 読む：100問・75分。聞く問題には戻れません。 |  | Membaca: 100 soalan dalam 75 minit. Anda tidak boleh kembali ke bahagian mendengar. |
+| `exam.mock.rule.pause` | Pause whenever you need to. Your answers and the time left stay on this device. | いつでも一時停止できます。答えと残り時間は、この端末に保存されます。 |  | Jeda bila-bila masa. Jawapan dan baki masa anda disimpan pada peranti ini. |
+| `exam.mock.rule.end` | The answers and the reasons come at the end. | 答えと解説は最後に出ます。 |  | Jawapan dan sebabnya diberi pada akhir. |
+| `exam.mock.start` | Start the test | テストを始める |  | Mulakan ujian |
+| `exam.mock.pause` | Pause | 一時停止 |  | Jeda |
+| `exam.mock.paused` | Paused | 一時停止中 |  | Dijeda |
+| `exam.mock.left` | {time} left | 残り {time} |  | baki {time} |
+| `exam.mock.resume` | Carry on | 続ける |  | Sambung |
+| `exam.mock.end` | Finish now | ここで終える |  | Tamatkan sekarang |
+| `exam.mock.end.sure` | Finish now and see your results? {n} questions are still blank, and blank questions count as not right. | ここで終えて結果を見ますか。未回答が{n}問あり、不正解になります。 |  | Tamatkan sekarang dan lihat keputusan? {n} soalan masih kosong, dan soalan kosong dikira tidak betul. |
+| `exam.mock.end.yes` | Yes, finish | はい、終えます |  | Ya, tamatkan |
+| `exam.mock.drop` | Throw this test away | このテストをやめる |  | Buang ujian ini |
+| `exam.mock.drop.sure` | Throw this test away? Your answers in it will be lost, and there will be no result. | このテストをやめますか。答えは消え、結果も出ません。 |  | Buang ujian ini? Jawapan anda akan hilang dan tiada keputusan diberi. |
+| `exam.mock.drop.yes` | Yes, throw it away | はい、やめます |  | Ya, buang |
+| `exam.mock.toReading` | Finish listening | 聞く問題を終える |  | Tamatkan bahagian mendengar |
+| `exam.mock.rest.title` | Listening is done | 聞く問題は終わりです |  | Bahagian mendengar selesai |
+| `exam.mock.rest.timeUp` | Time is up for listening. | 聞く問題の時間が終わりました。 |  | Masa untuk bahagian mendengar sudah tamat. |
+| `exam.mock.rest.text` | Take a break if you like: the clock is stopped. Next is reading, {n} questions in {min} minutes. | 時計は止まっています。休んでもかまいません。次は読む問題で、{min}分で{n}問です。 |  | Berehatlah jika mahu: masa dihentikan. Seterusnya bacaan, {n} soalan dalam {min} minit. |
+| `exam.mock.startReading` | Start reading | 読む問題を始める |  | Mulakan bacaan |
+| `exam.mock.blankWarn` | {n} questions here are still blank. Open the list below to find them. | まだ{n}問が未回答です。下の一覧から探せます。 |  | {n} soalan di bahagian ini masih kosong. Buka senarai di bawah untuk mencarinya. |
+| `exam.mock.map` | Go to a question | 問題の一覧 |  | Pergi ke soalan |
+| `exam.mock.map.done` | answered | 回答済み |  | sudah dijawab |
+| `exam.mock.byPart` | By part | パート別 |  | Mengikut bahagian |
+| `exam.mock.variety` | Your next mock takes questions you have not seen first, then the ones you saw longest ago. | 次の模擬テストには、まだ見ていない問題が先に出ます。なくなると、いちばん前に見た問題から出ます。 |  | Ujian seterusnya mengambil soalan yang belum anda lihat dahulu, kemudian soalan yang paling lama anda lihat. |
+| `exam.mock.again` | Take another mock test | 別の模擬テストを受ける |  | Ambil ujian percubaan lain |
 | `exam.mixed.heading` | Mixed test: find your weak spots | ミックステスト：苦手を見つける |  | Ujian campuran: cari titik lemah anda |
 | `exam.mixed.intro` | Grammar and reading questions on every idea, timed like a real test, with no answers until the end. Your results show which ideas to work on next. | 文法と読解の問題をすべての項目から出題します。本番と同じように時間を計り、答えは最後に表示します。結果で、次に練習すべき項目が分かります。 |  | Soalan tatabahasa dan bacaan tentang setiap idea, bermasa seperti ujian sebenar, tanpa jawapan sehingga tamat. Keputusan menunjukkan idea yang perlu anda latih seterusnya. |
 | `exam.mixed.size` | {n} questions | {n}問 |  | {n} soalan |

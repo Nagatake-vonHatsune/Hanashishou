@@ -1087,6 +1087,278 @@
           }
         }
       ]
+    },
+    {
+      "id": "p4-017",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement on a ferry",
+        "ja": "フェリーの船内放送",
+        "ms": "Pengumuman di atas feri"
+      },
+      "script": [
+        {
+          "text": "Good afternoon, and welcome aboard the two o'clock ferry to Pangkor. The trip takes about forty minutes. The sea is a little rough today, so please stay in your seat until we arrive. Drinks and snacks are on sale at the back, but hot drinks are not available on this trip. When we reach the island, passengers with bicycles will get off first. Thank you."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-017-q1",
+          "prompt": "How long is the trip?",
+          "options": [
+            "Two hours",
+            "Fourteen minutes",
+            "Forty minutes",
+            "An hour"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"About forty minutes.\" Two o'clock is the time it leaves.",
+            "ja": "約 40 分です。2 時は出発時刻です。",
+            "ms": "Kira-kira empat puluh minit. Pukul dua ialah masa bertolak."
+          }
+        },
+        {
+          "id": "p4-017-q2",
+          "prompt": "Why are hot drinks probably not sold today?",
+          "options": [
+            "The trip is too short.",
+            "The weather is too hot.",
+            "The kitchen is being cleaned.",
+            "The boat may move a lot."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The sea is rough, so hot drinks could spill.",
+            "ja": "海が荒れているので、こぼれると危ないからです。",
+            "ms": "Laut bergelora, jadi minuman panas mungkin tumpah."
+          }
+        },
+        {
+          "id": "p4-017-q3",
+          "prompt": "Who will leave the ferry first?",
+          "options": [
+            "People who bought snacks",
+            "People with bicycles",
+            "Families with children",
+            "People at the back"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"Passengers with bicycles will get off first.\"",
+            "ja": "自転車の人が最初に降ります。",
+            "ms": "Penumpang yang membawa basikal turun dahulu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-018",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A message from a dentist's office",
+        "ja": "歯科医院からの留守番電話",
+        "ms": "Mesej daripada klinik gigi"
+      },
+      "script": [
+        {
+          "text": "Hello, this is Aina from Dr. Kumar's dental office with a message for Mr. Tanaka. You have an appointment on Thursday at three. I'm afraid Dr. Kumar has to be at the hospital that afternoon. We can offer you Thursday morning at nine with him, or three o'clock as planned with Dr. Siew, who joined us last month. If we don't hear from you by Wednesday noon, we'll keep the three o'clock time for you with Dr. Siew."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-018-q1",
+          "prompt": "Why is Aina calling?",
+          "options": [
+            "A dentist will be away.",
+            "The office is moving.",
+            "Mr. Tanaka missed a visit.",
+            "A bill hasn't been paid."
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "Dr. Kumar has to be at the hospital on Thursday afternoon.",
+            "ja": "木曜の午後、クマール先生が不在になるからです。",
+            "ms": "Dr. Kumar perlu berada di hospital pada petang Khamis."
+          }
+        },
+        {
+          "id": "p4-018-q2",
+          "prompt": "What do we learn about Dr. Siew?",
+          "options": [
+            "She works at the hospital.",
+            "She is new at the office.",
+            "She works only in the mornings.",
+            "She is Mr. Tanaka's usual dentist."
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Dr. Siew \"joined us last month\".",
+            "ja": "先月入ったばかりの先生です。",
+            "ms": "Dr. Siew baru menyertai klinik itu bulan lepas."
+          }
+        },
+        {
+          "id": "p4-018-q3",
+          "prompt": "What happens if Mr. Tanaka doesn't call back?",
+          "options": [
+            "He will have to pay a fee.",
+            "He will be seen at nine.",
+            "He will see a different dentist.",
+            "He will lose his appointment."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "They will keep three o'clock for him with Dr. Siew.",
+            "ja": "返事がなければ、3 時にシュー先生が診ます。",
+            "ms": "Temu janjinya tetap pukul tiga, tetapi dengan Dr. Siew."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-019",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A manager speaks to shop staff",
+        "ja": "店のスタッフに話す店長",
+        "ms": "Pengurus bercakap dengan pekerja kedai"
+      },
+      "script": [
+        {
+          "text": "Before we open, one quick thing. From today, customers can bring back clothes without a receipt, as long as the label is still on. I know some of you are worried about this. Head office tried it in two shops, and people returned slightly more, but they also bought much more. So please don't ask why they're returning something. Just smile, check the label, and offer them another size. If the label is missing, call me. Don't argue with anyone."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-019-q1",
+          "prompt": "What is the talk about?",
+          "options": [
+            "A new rule for returned clothes",
+            "A sale that starts today",
+            "A problem with labels",
+            "A visit from head office"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "Customers no longer need a receipt.",
+            "ja": "レシートなしで返品できるという新しい決まりの話です。",
+            "ms": "Peraturan baharu: pakaian boleh dipulangkan tanpa resit."
+          }
+        },
+        {
+          "id": "p4-019-q2",
+          "prompt": "Why does the manager mention two other shops?",
+          "options": [
+            "To say where to send clothes",
+            "To ask staff to move there",
+            "To explain who made a mistake",
+            "To show that the rule works"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Sales rose in the two shops that tried it.",
+            "ja": "試した店で売り上げが伸びたと伝え、不安を減らそうとしています。",
+            "ms": "Jualan meningkat di dua kedai yang mencubanya."
+          }
+        },
+        {
+          "id": "p4-019-q3",
+          "prompt": "What should staff do if the label is missing?",
+          "options": [
+            "Call the manager",
+            "Refuse politely",
+            "Ask for the receipt",
+            "Offer another size"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"If the label is missing, call me.\"",
+            "ja": "ラベルがない場合は店長を呼びます。",
+            "ms": "Jika label tiada, mereka perlu memanggil pengurus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-020",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speaker talks to small business owners",
+        "ja": "小さな会社の経営者向けの話",
+        "ms": "Penceramah bercakap kepada pemilik perniagaan kecil"
+      },
+      "script": [
+        {
+          "text": "Last year I asked two hundred café owners which customers they worry about most. Almost all of them said the angry ones. Then I looked at their numbers. An angry customer who gets a quick, honest answer comes back more often than one who was never angry at all. The people who cost you money are the polite ones. They say everything was fine, they leave a tip, and you never see them again. So tonight, don't ask 'Was everything all right?' Ask 'What's one thing we could do better?', and then be quiet."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-020-q1",
+          "prompt": "What is the speaker's main point?",
+          "options": [
+            "Owners should count their customers.",
+            "Silent customers are the ones to worry about.",
+            "Angry customers should be asked to leave.",
+            "Cafés should stop accepting tips."
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "The polite people who say nothing are the ones who don't return.",
+            "ja": "何も言わずに去る客こそ注意すべきだ、というのが主旨です。",
+            "ms": "Pelanggan yang diam dan sopan itulah yang tidak kembali."
+          }
+        },
+        {
+          "id": "p4-020-q2",
+          "prompt": "Why does the speaker advise owners to \"be quiet\"?",
+          "options": [
+            "To make the café calmer",
+            "To hide a mistake",
+            "To give customers time to answer",
+            "To avoid an argument"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "After a real question, the customer needs space to speak.",
+            "ja": "質問のあと、客が話せるように待つためです。",
+            "ms": "Selepas bertanya, pelanggan perlu diberi ruang untuk menjawab."
+          }
+        },
+        {
+          "id": "p4-020-q3",
+          "prompt": "What does the speaker say about angry customers?",
+          "options": [
+            "They usually visit at night.",
+            "They leave bigger tips.",
+            "They were two hundred in number.",
+            "They often return after a good answer."
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "With a quick, honest answer they come back more often than the others.",
+            "ja": "すぐに誠実に対応すれば、ほかの客よりよく戻ってきます。",
+            "ms": "Jika dijawab dengan cepat dan jujur, mereka lebih kerap kembali."
+          }
+        }
+      ]
     }
   ]
 }
