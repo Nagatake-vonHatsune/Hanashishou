@@ -50,6 +50,8 @@ const SCREENS = [
   ['exam-photo', '#/exam/1?mode=practice'],
   ['exam-timed', '#/exam/6?mode=timed'],
   ['exam-mixed', '#/exam/mixed-20'],
+  ['exam-mock', '#/exam/mock'],
+  ['exam-mock-run', '#/exam/mock', 'mock'],
   ['primer', '#/primer'],
   ['primer-chapter', '#/primer/hello'],
   ['roleplay', '#/roleplay'],
@@ -141,6 +143,12 @@ async function reach(page, hash, how) {
   if (how === 'roleplay') {
     await page.getByTestId('rp-start').click();
     await page.getByTestId('rp-turn').waitFor();
+    return;
+  }
+  if (how === 'mock') {
+    await page.locator('[data-testid=mock-start], [data-testid=mock-resume]').first().click();
+    await page.getByTestId('mock-run').waitFor();
+    await page.getByTestId('mock-map').locator('summary').click();
     return;
   }
   if (how === 'arena') {

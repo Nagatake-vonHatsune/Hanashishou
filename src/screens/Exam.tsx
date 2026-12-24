@@ -15,19 +15,21 @@ import { tx, txIn } from '../focus/logic';
 import { BilingualText } from '../nodes/BilingualText';
 import { ActionLine } from '../nudge/ActionLine';
 import { clock, guideFor, LETTERS, percent, pickSession, questionsOf, shuffleSessionOptions, scoreSession, splitBlanks, timeLimit, type ExamScore } from '../exam/logic';
-import { examRuns, examSeen, recordExamAnswers, saveRun } from '../exam/record';
+import { examRuns, examSeen, recordExamAnswers, savedMock, saveRun } from '../exam/record';
 import { MIXED_SIZE_LIST, MIXED_SIZES, mixedKind, parseMixedKind } from '../exam/mixed';
+import { mockReady, mockSets } from '../exam/mock';
 import { MixedTest } from './MixedTest';
+import { MockTest } from './MockTest';
 import { EXAM_PARTS, isListening, LISTENING_KINDS, optionCount, pictureSrc, PICTURE_SIZE, READING_KINDS, spokenOptions, type ExamBank, type ExamDoc, type ExamKind, type ExamMode, type ExamPicture, type ExamQuestion, type ExamSet } from '../exam/types';
 
 const parseKind = (k?: string): ExamKind | undefined => (k === 'mini' || k === 'listen' ? k : EXAM_PARTS.find((p) => String(p) === k));
 /** A string that names the English test, or its general version for a language whose practice follows no test. */
-export const examText = (key: string, vars?: Record<string, string | number>, target: string = currentTarget()) => t(target === 'en' ? key : `${key}.general`, vars);
+export const examText = (key: string, vars?: Record<string, string | number>, target: string = currentTarget()) => t(target === 'en' ? key : `${key}.general`, { language: t(`lang.name.${target}`), ...vars });
 /** "Part 5: Sentences" for English, "Sentences" for the others. */
 export const kindName = (kind: ExamKind | 'mixed' | 'mock', target: string = currentTarget()) => (typeof kind === 'number' ? examText(`exam.kind.${kind}`, undefined, target) : t(`exam.kind.${kind}`));
 const parseMode = (m?: string): ExamMode => (m === 'timed' ? 'timed' : 'practice');
 
-function Head({ title, back }: { title: string; back: string }) {
+export function Head({ title, back }: { title: string; back: string }) {
   return (
     <header class="screen-head">
       <a class="icon-btn" href={back} aria-label={t('common.back')}>←</a>
@@ -47,6 +49,7 @@ export function Exam({ kind, mode }: { kind?: string; mode?: string }) {
   }, [target]);
   if (error) return <div class="screen center"><p>{t('error.load')}</p></div>;
   if (!bank) return <div class="screen center">{t('common.loading')}</div>;
+  if (kind === 'mock' && mockReady(bank)) return <MockTest key={target} bank={bank} />;
   const mixed = parseMixedKind(kind);
   if (mixed) return <MixedTest key={`${mixed}/${run}`} bank={bank} size={mixed} onAgain={() => setRun((n) => n + 1)} />;
   const k = parseKind(kind);
@@ -97,13 +100,14 @@ function ExamHome({ bank }: { bank: ExamBank }) {
           ))}
         </div>
       </section>
+      {mockReady(bank) && <MockCard bank={bank} />}
       {runs.length > 0 && (
         <section class="card" aria-labelledby="exam-history">
           <h2 id="exam-history" class="card-kicker">{t('exam.history')}</h2>
           <ul class="exam-history">
             {runs.map((r) => (
               <li key={r.at}>
-                {r.kind === 'mixed' ? t('exam.mixed.history', { n: r.size ?? r.total }) : `${kindName(r.kind)} · ${t(`exam.mode.${r.mode}`)}`} · {r.right}/{r.total} ({percent(r)}%) · <span class="muted">{new Date(r.at).toLocaleDateString()}</span>
+                {r.kind === 'mixed' ? t('exam.mixed.history', { n: r.size ?? r.total }) : r.kind === 'mock' ? kindName('mock') : `${kindName(r.kind)} · ${t(`exam.mode.${r.mode}`)}`} · {r.right}/{r.total} ({percent(r)}%) · <span class="muted">{new Date(r.at).toLocaleDateString()}</span>
               </li>
             ))}
           </ul>
@@ -111,6 +115,22 @@ function ExamHome({ bank }: { bank: ExamBank }) {
       )}
       <p class="muted small" data-testid="exam-disclaimer">{examText('exam.disclaimer')}</p>
     </div>
+  );
+}
+
+/** The way into the full mock: a new one, the one under way, or the last result. */
+function MockCard({ bank }: { bank: ExamBank }) {
+  const m = savedMock(currentTarget());
+  const total = m ? questionsOf(mockSets(bank, m)).length : 0;
+  return (
+    <section class="card" aria-labelledby="exam-mock" data-testid="exam-mock">
+      <h2 id="exam-mock" class="card-kicker">{kindName('mock')}</h2>
+      <p class="muted small">{t('exam.mock.card')}</p>
+      <a class="btn tile" href={href.exam('mock')} data-testid="exam-mock-open">
+        {t(m && !m.finishedAt ? 'exam.mock.continue' : m ? 'exam.mock.last' : 'exam.mock.open')}
+        <span class="sub">{m && !m.finishedAt ? t('exam.mixed.answered', { n: Object.keys(m.answers).length, total }) : t('exam.mock.size')}</span>
+      </a>
+    </section>
   );
 }
 
@@ -250,7 +270,7 @@ export function Transcript({ set }: { set: ExamSet }) {
 
 /** Plays a listening set. Practice: as often as wanted, slowly too, with the words a tap away. Timed: once, no words. With no
  *  voice for the language (or listening switched off) the words show instead, so the questions can still be answered. */
-function ListenCard({ set, mode, done, played }: { set: ExamSet; mode: ExamMode; done: boolean; played?: Set<string> }) {
+function ListenCard({ set, mode, done, played, onPlay, onPlayed }: { set: ExamSet; mode: ExamMode; done: boolean; played?: Set<string>; onPlay?: (setId: string) => void; onPlayed?: (setId: string) => void }) {
   useVoices();
   const { settings } = useProfile();
   const [plays, setPlays] = useState(played?.has(set.id) ? 1 : 0);
@@ -259,8 +279,9 @@ function ListenCard({ set, mode, done, played }: { set: ExamSet; mode: ExamMode;
   const once = mode === 'timed';
   const play = (slow = false) => {
     if (once && plays) return;
-    if (sayTurns(spokenLines(set), { slow })) {
+    if (sayTurns(spokenLines(set), { slow, onEnd: () => onPlayed?.(set.id) })) {
       played?.add(set.id);
+      onPlay?.(set.id);
       setPlays((n) => n + 1);
     }
   };
@@ -286,7 +307,7 @@ function ListenCard({ set, mode, done, played }: { set: ExamSet; mode: ExamMode;
   );
 }
 
-export function SetView({ set, first, answers, mode, onPick, played }: { set: ExamSet; first: number; answers: Record<string, number>; mode: ExamMode; onPick: (q: ExamQuestion, i: number) => void; played?: Set<string> }) {
+export function SetView({ set, first, answers, mode, onPick, played, onPlay, onPlayed }: { set: ExamSet; first: number; answers: Record<string, number>; mode: ExamMode; onPick: (q: ExamQuestion, i: number) => void; played?: Set<string>; onPlay?: (setId: string) => void; onPlayed?: (setId: string) => void }) {
   const { settings } = useProfile();
   useVoices();
   const target = currentTarget();
@@ -297,7 +318,7 @@ export function SetView({ set, first, answers, mode, onPick, played }: { set: Ex
     <div class="exam-set" data-testid="exam-set" data-part={set.part}>
       <ActionLine kind={listening ? 'listen' : 'exam'} text={listening ? t(set.part === 1 ? 'exam.listen.do1' : set.part === 2 ? 'exam.listen.do2' : 'exam.listen.do') : set.docs?.length ? undefined : t('exam.mixed.choose')} />
       {set.picture && <ExamPhoto picture={set.picture} />}
-      {listening && <ListenCard set={set} mode={mode} done={set.questions.every((q) => answers[q.id] !== undefined)} played={played} />}
+      {listening && <ListenCard set={set} mode={mode} done={set.questions.every((q) => answers[q.id] !== undefined)} played={played} onPlay={onPlay} onPlayed={onPlayed} />}
       {(set.docs ?? []).map((d, i) => <DocView key={i} doc={d} set={set} first={first} answers={answers} reveal={mode === 'practice'} />)}
       {set.questions.map((q, qi) => {
         const n = first + qi;
@@ -342,8 +363,24 @@ export function SetView({ set, first, answers, mode, onPick, played }: { set: Ex
 export const questionText = (set: ExamSet, q: ExamQuestion, n: number) =>
   set.part === 6 ? t('exam.blank', { n }) : set.part === 1 ? t('exam.listen.ask1', { last: LETTERS[optionCount(1) - 1] }) : set.part === 2 ? t('exam.listen.ask2', { last: LETTERS[optionCount(2) - 1] }) : (q.prompt ?? '').replace('___', '_______');
 
-function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { sets: ExamSet[]; answers: Record<string, number>; score: ExamScore; seconds: number; kind: ExamKind; mode: ExamMode; onAgain: () => void }) {
+/** One miss in a review: what was heard or seen, the question, the learner's answer, the right one and why. */
+export function Miss({ n, set, q, answers }: { n: number; set: ExamSet; q: ExamQuestion; answers: Record<string, number> }) {
   const { settings } = useProfile();
+  return (
+    <div class="exam-miss" data-testid="exam-miss">
+      {set.picture ? <ExamPhoto picture={set.picture} /> : isListening(set.part) && <Transcript set={set} />}
+      <p lang={q.prompt ? currentTarget() : undefined}><strong>{n}.</strong> <span>{questionText(set, q, n)}</span></p>
+      <p class="small">
+        {answers[q.id] === undefined ? t('exam.noAnswer') : t('exam.yours', { letter: LETTERS[answers[q.id]], text: q.options[answers[q.id]] })}
+        {' · '}
+        <strong>{t('exam.answer', { letter: LETTERS[q.answer], text: q.options[q.answer] })}</strong>
+      </p>
+      <BilingualText value={tx(q.why, settings.supportLang)} />
+    </div>
+  );
+}
+
+function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { sets: ExamSet[]; answers: Record<string, number>; score: ExamScore; seconds: number; kind: ExamKind; mode: ExamMode; onAgain: () => void }) {
   const pct = percent(score);
   const misses: { n: number; set: ExamSet; q: ExamQuestion }[] = [];
   let n = 0;
@@ -371,18 +408,7 @@ function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { s
       {misses.length > 0 && (
         <section class="card" aria-labelledby="exam-review">
           <h2 id="exam-review" class="card-kicker">{t('exam.review')}</h2>
-          {misses.map(({ n: num, set, q }) => (
-            <div key={q.id} class="exam-miss" data-testid="exam-miss">
-              {set.picture ? <ExamPhoto picture={set.picture} /> : isListening(set.part) && <Transcript set={set} />}
-              <p lang={q.prompt ? currentTarget() : undefined}><strong>{num}.</strong> <span>{questionText(set, q, num)}</span></p>
-              <p class="small">
-                {answers[q.id] === undefined ? t('exam.noAnswer') : t('exam.yours', { letter: LETTERS[answers[q.id]], text: q.options[answers[q.id]] })}
-                {' · '}
-                <strong>{t('exam.answer', { letter: LETTERS[q.answer], text: q.options[q.answer] })}</strong>
-              </p>
-              <BilingualText value={tx(q.why, settings.supportLang)} />
-            </div>
-          ))}
+          {misses.map((m) => <Miss key={m.q.id} {...m} answers={answers} />)}
         </section>
       )}
       <div class="row">
