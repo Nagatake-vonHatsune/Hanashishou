@@ -1,0 +1,2308 @@
+{
+ "id": "ms-change",
+ "kind": "grammar",
+ "icon": "🔁",
+ "order": 10,
+ "group": "trouble",
+ "title": {
+  "en": "Did it happen, or did someone do it?",
+  "ja": "「開く」か「開ける」か",
+  "ja_en": "\"Opens\" or \"someone opens it\"",
+  "ms": "Berlaku sendiri atau dilakukan orang?"
+ },
+ "summary": {
+  "en": "terbuka, dibuka, membuka; naik, menaikkan; jatuh, menjatuhkan. Japanese has pairs such as 開く and 開ける. Malay changes the affix instead.",
+  "ja": "terbuka・dibuka・membuka、naik・menaikkan、jatuh・menjatuhkan。日本語の「開く・開ける」のような組を、マレー語は接辞で作ります。",
+  "ja_en": "terbuka, dibuka, membuka; naik, menaikkan; jatuh, menjatuhkan. Malay makes pairs like \"aku/akeru\" with affixes.",
+  "ms": "terbuka, dibuka, membuka; naik, menaikkan; jatuh, menjatuhkan: siapa yang melakukannya, dan apakah hasilnya."
+ },
+ "topics": {
+  "pairs": {
+   "en": "It changes, or someone changes it?",
+   "ja": "変わる？ 変える？",
+   "ja_en": "It changes, or someone changes it?",
+   "ms": "Berubah sendiri atau diubah orang?"
+  },
+  "cause": {
+   "en": "Making something happen: -kan",
+   "ja": "何かを起こす：-kan",
+   "ja_en": "Making something happen: -kan",
+   "ms": "Menyebabkan sesuatu: -kan"
+  },
+  "state": {
+   "en": "How is it now?",
+   "ja": "今の状態は？",
+   "ja_en": "What is the state now?",
+   "ms": "Bagaimana keadaannya sekarang?"
+  },
+  "blame": {
+   "en": "By accident, or owning up",
+   "ja": "うっかり？ 自分の責任？",
+   "ja_en": "By accident, or one's own responsibility?",
+   "ms": "Tidak sengaja atau mengaku salah"
+  }
+ },
+ "items": [
+  {
+   "id": "ms-change-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "pairs",
+   "context": "A shop on a Monday morning",
+   "prompt": "Kedai itu ___ pada pukul sembilan setiap hari.",
+   "options": [
+    {
+     "text": "dibuka",
+     "meaning": {
+      "en": "dibuka = opened by someone",
+      "ja": "dibuka ＝ （だれかに）開けられた",
+      "ja_en": "dibuka = opened (by someone)"
+     },
+     "why": {
+      "en": "dibuka fits: it matches who or what the sentence is about.",
+      "ja": "dibuka が合います。だれが、何がという主語に合っています。",
+      "ja_en": "dibuka fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "membuka",
+     "meaning": {
+      "en": "membuka = to open something",
+      "ja": "membuka ＝ 〜を開ける",
+      "ja_en": "membuka = to open something"
+     },
+     "why": {
+      "en": "membuka needs a thing after it. Here nobody is said to do it.",
+      "ja": "membuka の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "membuka needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "berbuka",
+     "meaning": {
+      "en": "berbuka = to break a fast",
+      "ja": "berbuka ＝ 断食を終えて食べる",
+      "ja_en": "berbuka = to break the fast"
+     },
+     "why": {
+      "en": "berbuka is a real word, but it means something else.",
+      "ja": "berbuka は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "berbuka is a real word but differs in meaning."
+     }
+    }
+   ],
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "pairs",
+   "context": "Asking about a class",
+   "prompt": "Kelas bahasa Jepun ___ pukul berapa?",
+   "options": [
+    {
+     "text": "bermula",
+     "meaning": {
+      "en": "bermula = to begin, with no doer",
+      "ja": "bermula ＝ 始まる",
+      "ja_en": "bermula = to begin (intransitive)"
+     },
+     "why": {
+      "en": "bermula fits: it matches who or what the sentence is about.",
+      "ja": "bermula が合います。だれが、何がという主語に合っています。",
+      "ja_en": "bermula fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "memulakan",
+     "meaning": {
+      "en": "memulakan = to start something",
+      "ja": "memulakan ＝ 〜を始める",
+      "ja_en": "memulakan = to start something"
+     },
+     "why": {
+      "en": "memulakan needs a thing after it. Here nobody is said to do it.",
+      "ja": "memulakan の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "memulakan needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "pemula",
+     "meaning": {
+      "en": "pemula = a beginner",
+      "ja": "pemula ＝ 初心者",
+      "ja_en": "pemula = a beginner"
+     },
+     "why": {
+      "en": "pemula is a noun. A verb is needed here.",
+      "ja": "pemula は名詞です。ここには動詞が必要です。",
+      "ja_en": "pemula is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "pairs",
+   "context": "Talking about the weather",
+   "prompt": "Cuaca di sini cepat ___.",
+   "options": [
+    {
+     "text": "berubah",
+     "meaning": {
+      "en": "berubah = to change by itself",
+      "ja": "berubah ＝ 変わる",
+      "ja_en": "berubah = to change (intransitive)"
+     },
+     "why": {
+      "en": "berubah fits: it matches who or what the sentence is about.",
+      "ja": "berubah が合います。だれが、何がという主語に合っています。",
+      "ja_en": "berubah fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "mengubah",
+     "meaning": {
+      "en": "mengubah = to change something",
+      "ja": "mengubah ＝ 〜を変える",
+      "ja_en": "mengubah = to change something"
+     },
+     "why": {
+      "en": "mengubah needs a thing after it. Here nobody is said to do it.",
+      "ja": "mengubah の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "mengubah needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "perubahan",
+     "meaning": {
+      "en": "perubahan = a change",
+      "ja": "perubahan ＝ 変化",
+      "ja_en": "perubahan = a change"
+     },
+     "why": {
+      "en": "perubahan is a noun. A verb is needed here.",
+      "ja": "perubahan は名詞です。ここには動詞が必要です。",
+      "ja_en": "perubahan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "pairs",
+   "context": "A report on visitors",
+   "prompt": "Bilangan pelancong ___ sejak bulan Jun.",
+   "options": [
+    {
+     "text": "bertambah",
+     "meaning": {
+      "en": "bertambah = to increase by itself",
+      "ja": "bertambah ＝ 増える",
+      "ja_en": "bertambah = to increase (intransitive)"
+     },
+     "why": {
+      "en": "bertambah fits: it matches who or what the sentence is about.",
+      "ja": "bertambah が合います。だれが、何がという主語に合っています。",
+      "ja_en": "bertambah fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "menambah",
+     "meaning": {
+      "en": "menambah = to add something",
+      "ja": "menambah ＝ 〜を足す、増やす",
+      "ja_en": "menambah = to add something"
+     },
+     "why": {
+      "en": "menambah needs a thing after it. Here nobody is said to do it.",
+      "ja": "menambah の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "menambah needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "tambahan",
+     "meaning": {
+      "en": "tambahan = an extra",
+      "ja": "tambahan ＝ 追加",
+      "ja_en": "tambahan = an addition"
+     },
+     "why": {
+      "en": "tambahan is a noun. A verb is needed here.",
+      "ja": "tambahan は名詞です。ここには動詞が必要です。",
+      "ja_en": "tambahan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "pairs",
+   "context": "Asking for a new date",
+   "prompt": "Boleh kami ___ tarikh mesyuarat itu?",
+   "options": [
+    {
+     "text": "mengubah",
+     "meaning": {
+      "en": "mengubah = to change something",
+      "ja": "mengubah ＝ 〜を変える",
+      "ja_en": "mengubah = to change something"
+     },
+     "why": {
+      "en": "mengubah fits: it matches who or what the sentence is about.",
+      "ja": "mengubah が合います。だれが、何がという主語に合っています。",
+      "ja_en": "mengubah fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "berubah",
+     "meaning": {
+      "en": "berubah = to change by itself",
+      "ja": "berubah ＝ 変わる",
+      "ja_en": "berubah = to change (intransitive)"
+     },
+     "why": {
+      "en": "berubah can't take a thing after it. Someone does it here, so use mengubah.",
+      "ja": "berubah の後に「何を」は置けません。だれかがするので mengubah です。",
+      "ja_en": "berubah can't be followed by an object. Someone does it, so mengubah."
+     }
+    },
+    {
+     "text": "diubah",
+     "meaning": {
+      "en": "diubah = changed by someone",
+      "ja": "diubah ＝ 変えられた",
+      "ja_en": "diubah = changed (by someone)"
+     },
+     "why": {
+      "en": "diubah hides the doer, but the sentence has a doer as its subject.",
+      "ja": "diubah は「される」形です。この文の主語は、する人です。",
+      "ja_en": "diubah is the passive form. The subject here is the doer."
+     }
+    }
+   ],
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "pairs",
+   "context": "Before a talk",
+   "sentence": "Puan Aini akan [bermula] mesyuarat ini dengan ucapan pendek.",
+   "options": [
+    {
+     "text": "memulakan",
+     "meaning": {
+      "en": "memulakan = to start something",
+      "ja": "memulakan ＝ 〜を始める",
+      "ja_en": "memulakan = to start something"
+     },
+     "why": {
+      "en": "memulakan fits: it matches who or what the sentence is about.",
+      "ja": "memulakan が合います。だれが、何がという主語に合っています。",
+      "ja_en": "memulakan fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "dimulakan",
+     "meaning": {
+      "en": "dimulakan = started by someone",
+      "ja": "dimulakan ＝ （だれかに）始められた",
+      "ja_en": "dimulakan = started (by someone)"
+     },
+     "why": {
+      "en": "dimulakan hides the doer, but the sentence has a doer as its subject.",
+      "ja": "dimulakan は「される」形です。この文の主語は、する人です。",
+      "ja_en": "dimulakan is the passive form. The subject here is the doer."
+     }
+    },
+    {
+     "text": "permulaan",
+     "meaning": {
+      "en": "permulaan = the beginning",
+      "ja": "permulaan ＝ 始まり",
+      "ja_en": "permulaan = the beginning"
+     },
+     "why": {
+      "en": "permulaan is a noun. A verb is needed here.",
+      "ja": "permulaan は名詞です。ここには動詞が必要です。",
+      "ja_en": "permulaan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "corrected": "Puan Aini akan memulakan mesyuarat ini dengan ucapan pendek.",
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "pairs",
+   "context": "Talking about a plan to use less water",
+   "sentence": "Kami mahu [berkurang] penggunaan air di pejabat.",
+   "options": [
+    {
+     "text": "mengurangkan",
+     "meaning": {
+      "en": "mengurangkan = to make something less",
+      "ja": "mengurangkan ＝ 〜を減らす",
+      "ja_en": "mengurangkan = to reduce something"
+     },
+     "why": {
+      "en": "mengurangkan fits: it matches who or what the sentence is about.",
+      "ja": "mengurangkan が合います。だれが、何がという主語に合っています。",
+      "ja_en": "mengurangkan fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "kekurangan",
+     "meaning": {
+      "en": "kekurangan = a shortage; to be short of",
+      "ja": "kekurangan ＝ 不足、〜が足りない",
+      "ja_en": "kekurangan = a shortage"
+     },
+     "why": {
+      "en": "kekurangan is a real word, but it means something else.",
+      "ja": "kekurangan は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "kekurangan is a real word but differs in meaning."
+     }
+    },
+    {
+     "text": "dikurangkan",
+     "meaning": {
+      "en": "dikurangkan = reduced by someone",
+      "ja": "dikurangkan ＝ 減らされた",
+      "ja_en": "dikurangkan = reduced (by someone)"
+     },
+     "why": {
+      "en": "dikurangkan hides the doer, but the sentence has a doer as its subject.",
+      "ja": "dikurangkan は「される」形です。この文の主語は、する人です。",
+      "ja_en": "dikurangkan is the passive form. The subject here is the doer."
+     }
+    }
+   ],
+   "corrected": "Kami mahu mengurangkan penggunaan air di pejabat.",
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "pairs",
+   "context": "A report on costs",
+   "prompt": "Kos penghantaran ___ sebanyak 5 peratus pada tahun ini.",
+   "options": [
+    {
+     "text": "berkurang",
+     "meaning": {
+      "en": "berkurang = to become less",
+      "ja": "berkurang ＝ 減る",
+      "ja_en": "berkurang = to decrease (intransitive)"
+     },
+     "why": {
+      "en": "berkurang fits: it matches who or what the sentence is about.",
+      "ja": "berkurang が合います。だれが、何がという主語に合っています。",
+      "ja_en": "berkurang fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "mengurangkan",
+     "meaning": {
+      "en": "mengurangkan = to make something less",
+      "ja": "mengurangkan ＝ 〜を減らす",
+      "ja_en": "mengurangkan = to reduce something"
+     },
+     "why": {
+      "en": "mengurangkan needs a thing after it. Here nobody is said to do it.",
+      "ja": "mengurangkan の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "mengurangkan needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "kekurangan",
+     "meaning": {
+      "en": "kekurangan = a shortage; to be short of",
+      "ja": "kekurangan ＝ 不足、〜が足りない",
+      "ja_en": "kekurangan = a shortage"
+     },
+     "why": {
+      "en": "kekurangan is a real word, but it means something else.",
+      "ja": "kekurangan は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "kekurangan is a real word but differs in meaning."
+     }
+    }
+   ],
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-09",
+   "type": "fix",
+   "band": 4,
+   "topic": "pairs",
+   "context": "An official opening",
+   "sentence": "Majlis itu [membuka] dengan rasminya oleh Menteri Pelancongan.",
+   "options": [
+    {
+     "text": "dibuka",
+     "meaning": {
+      "en": "dibuka = opened by someone",
+      "ja": "dibuka ＝ （だれかに）開けられた",
+      "ja_en": "dibuka = opened (by someone)"
+     },
+     "why": {
+      "en": "dibuka fits: it matches who or what the sentence is about.",
+      "ja": "dibuka が合います。だれが、何がという主語に合っています。",
+      "ja_en": "dibuka fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "berbuka",
+     "meaning": {
+      "en": "berbuka = to break a fast",
+      "ja": "berbuka ＝ 断食を終えて食べる",
+      "ja_en": "berbuka = to break the fast"
+     },
+     "why": {
+      "en": "berbuka is a real word, but it means something else.",
+      "ja": "berbuka は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "berbuka is a real word but differs in meaning."
+     }
+    },
+    {
+     "text": "terbuka",
+     "meaning": {
+      "en": "terbuka = open; opened by itself",
+      "ja": "terbuka ＝ 開いている、ひとりでに開いた",
+      "ja_en": "terbuka = open; opened on its own"
+     },
+     "why": {
+      "en": "terbuka only says it is open. dibuka ... oleh says who opened it.",
+      "ja": "terbuka は「開いている」だけです。oleh で「だれが」と言うので dibuka です。",
+      "ja_en": "terbuka is only \"is open\". With oleh showing who, it's dibuka."
+     }
+    }
+   ],
+   "corrected": "Majlis itu dibuka dengan rasminya oleh Menteri Pelancongan.",
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-10",
+   "type": "build",
+   "band": 2,
+   "topic": "pairs",
+   "context": "Talking about a film",
+   "target": "Filem itu bermula pada pukul lapan malam.",
+   "distractors": [
+    "memulakan",
+    "mengubah"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-11",
+   "type": "build",
+   "band": 3,
+   "topic": "pairs",
+   "context": "Asking why the office is noisy",
+   "target": "Mereka sedang mengubah susunan meja di pejabat.",
+   "distractors": [
+    "berubah",
+    "diubah"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-12",
+   "type": "build",
+   "band": 4,
+   "topic": "pairs",
+   "context": "A summary of a survey",
+   "target": "Cita rasa pelanggan sudah banyak berubah sejak lima tahun lalu.",
+   "distractors": [
+    "mengubah",
+    "diubah"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  },
+  {
+   "id": "ms-change-13",
+   "type": "choose",
+   "band": 2,
+   "topic": "cause",
+   "context": "Talking about prices",
+   "prompt": "Harga ayam ___ lagi bulan ini.",
+   "options": [
+    {
+     "text": "naik",
+     "meaning": {
+      "en": "naik = to go up",
+      "ja": "naik ＝ 上がる",
+      "ja_en": "naik = to go up"
+     },
+     "why": {
+      "en": "naik fits: someone makes the change happen.",
+      "ja": "naik が合います。だれかがその変化を起こしています。",
+      "ja_en": "naik fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "menaikkan",
+     "meaning": {
+      "en": "menaikkan = to raise something",
+      "ja": "menaikkan ＝ 〜を上げる",
+      "ja_en": "menaikkan = to raise something"
+     },
+     "why": {
+      "en": "menaikkan needs a thing after it. Here nobody is said to do it.",
+      "ja": "menaikkan の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "menaikkan needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "menaiki",
+     "meaning": {
+      "en": "menaiki = to ride, to climb",
+      "ja": "menaiki ＝ 〜に乗る、登る",
+      "ja_en": "menaiki = to ride, climb"
+     },
+     "why": {
+      "en": "menaiki is a real word, but it means something else.",
+      "ja": "menaiki は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "menaiki is a real word but differs in meaning."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-14",
+   "type": "choose",
+   "band": 2,
+   "topic": "cause",
+   "context": "Putting shopping away",
+   "prompt": "Tolong ___ susu ini ke dalam peti sejuk.",
+   "options": [
+    {
+     "text": "masukkan",
+     "meaning": {
+      "en": "masukkan = to put something in",
+      "ja": "masukkan ＝ 〜を入れる",
+      "ja_en": "masukkan = to put something in"
+     },
+     "why": {
+      "en": "masukkan fits: someone makes the change happen.",
+      "ja": "masukkan が合います。だれかがその変化を起こしています。",
+      "ja_en": "masukkan fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "masuk",
+     "meaning": {
+      "en": "masuk = to go in",
+      "ja": "masuk ＝ 入る",
+      "ja_en": "masuk = to go in"
+     },
+     "why": {
+      "en": "masuk can't take a thing after it. Someone does it here, so use masukkan.",
+      "ja": "masuk の後に「何を」は置けません。だれかがするので masukkan です。",
+      "ja_en": "masuk can't be followed by an object. Someone does it, so masukkan."
+     }
+    },
+    {
+     "text": "memasuki",
+     "meaning": {
+      "en": "memasuki = to enter a place, formal",
+      "ja": "memasuki ＝ （場所に）入る（改まって）",
+      "ja_en": "memasuki = to enter a place (formal)"
+     },
+     "why": {
+      "en": "memasuki is a real word, but it means something else.",
+      "ja": "memasuki は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "memasuki is a real word but differs in meaning."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-15",
+   "type": "choose",
+   "band": 2,
+   "topic": "cause",
+   "context": "Early in the morning",
+   "prompt": "Emak ___ saya pada pukul enam pagi.",
+   "options": [
+    {
+     "text": "membangunkan",
+     "meaning": {
+      "en": "membangunkan = to wake someone; to develop",
+      "ja": "membangunkan ＝ 〜を起こす、開発する",
+      "ja_en": "membangunkan = to wake someone; to develop"
+     },
+     "why": {
+      "en": "membangunkan fits: someone makes the change happen.",
+      "ja": "membangunkan が合います。だれかがその変化を起こしています。",
+      "ja_en": "membangunkan fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "bangun",
+     "meaning": {
+      "en": "bangun = to wake up, to get up",
+      "ja": "bangun ＝ 起きる",
+      "ja_en": "bangun = to wake up"
+     },
+     "why": {
+      "en": "bangun can't take a thing after it. Someone does it here, so use membangunkan.",
+      "ja": "bangun の後に「何を」は置けません。だれかがするので membangunkan です。",
+      "ja_en": "bangun can't be followed by an object. Someone does it, so membangunkan."
+     }
+    },
+    {
+     "text": "bangunan",
+     "meaning": {
+      "en": "bangunan = a building",
+      "ja": "bangunan ＝ 建物",
+      "ja_en": "bangunan = a building"
+     },
+     "why": {
+      "en": "bangunan is a noun. A verb is needed here.",
+      "ja": "bangunan は名詞です。ここには動詞が必要です。",
+      "ja_en": "bangunan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "cause",
+   "context": "Moving office",
+   "prompt": "Kita perlu ___ semua fail ini ke tingkat dua.",
+   "options": [
+    {
+     "text": "memindahkan",
+     "meaning": {
+      "en": "memindahkan = to move something",
+      "ja": "memindahkan ＝ 〜を移す",
+      "ja_en": "memindahkan = to move something"
+     },
+     "why": {
+      "en": "memindahkan fits: someone makes the change happen.",
+      "ja": "memindahkan が合います。だれかがその変化を起こしています。",
+      "ja_en": "memindahkan fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "pindah",
+     "meaning": {
+      "en": "pindah = to move to another place",
+      "ja": "pindah ＝ 引っ越す、移る",
+      "ja_en": "pindah = to move (oneself)"
+     },
+     "why": {
+      "en": "pindah can't take a thing after it. Someone does it here, so use memindahkan.",
+      "ja": "pindah の後に「何を」は置けません。だれかがするので memindahkan です。",
+      "ja_en": "pindah can't be followed by an object. Someone does it, so memindahkan."
+     }
+    },
+    {
+     "text": "berpindah-randah",
+     "meaning": {
+      "en": "berpindah-randah = to keep moving from place to place",
+      "ja": "berpindah-randah ＝ 転々とする",
+      "ja_en": "berpindah-randah = to move around a lot"
+     },
+     "why": {
+      "en": "berpindah-randah is a real word, but it means something else.",
+      "ja": "berpindah-randah は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "berpindah-randah is a real word but differs in meaning."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "cause",
+   "context": "A hot room",
+   "prompt": "Boleh tolong ___ kipas itu? Panaslah.",
+   "options": [
+    {
+     "text": "hidupkan",
+     "meaning": {
+      "en": "hidupkan = to switch something on",
+      "ja": "hidupkan ＝ 〜をつける、始動する",
+      "ja_en": "hidupkan = to switch something on"
+     },
+     "why": {
+      "en": "hidupkan fits: someone makes the change happen.",
+      "ja": "hidupkan が合います。だれかがその変化を起こしています。",
+      "ja_en": "hidupkan fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "hidup",
+     "meaning": {
+      "en": "hidup = to be on; to live",
+      "ja": "hidup ＝ （機械が）つく、生きる",
+      "ja_en": "hidup = to come on (machine); to live"
+     },
+     "why": {
+      "en": "hidup can't take a thing after it. Someone does it here, so use hidupkan.",
+      "ja": "hidup の後に「何を」は置けません。だれかがするので hidupkan です。",
+      "ja_en": "hidup can't be followed by an object. Someone does it, so hidupkan."
+     }
+    },
+    {
+     "text": "kehidupan",
+     "meaning": {
+      "en": "kehidupan = life",
+      "ja": "kehidupan ＝ 生活",
+      "ja_en": "kehidupan = life"
+     },
+     "why": {
+      "en": "kehidupan is a noun. A verb is needed here.",
+      "ja": "kehidupan は名詞です。ここには動詞が必要です。",
+      "ja_en": "kehidupan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "cause",
+   "context": "Talking about a taxi driver",
+   "prompt": "Pemandu itu ___ keretanya di depan lobi.",
+   "options": [
+    {
+     "text": "memberhentikan",
+     "meaning": {
+      "en": "memberhentikan = to bring a vehicle to a stop",
+      "ja": "memberhentikan ＝ （車を）止める",
+      "ja_en": "memberhentikan = to stop (a vehicle)"
+     },
+     "why": {
+      "en": "memberhentikan fits: someone makes the change happen.",
+      "ja": "memberhentikan が合います。だれかがその変化を起こしています。",
+      "ja_en": "memberhentikan fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "berhenti",
+     "meaning": {
+      "en": "berhenti = to stop",
+      "ja": "berhenti ＝ 止まる",
+      "ja_en": "berhenti = to stop (intransitive)"
+     },
+     "why": {
+      "en": "berhenti can't take a thing after it. Someone does it here, so use memberhentikan.",
+      "ja": "berhenti の後に「何を」は置けません。だれかがするので memberhentikan です。",
+      "ja_en": "berhenti can't be followed by an object. Someone does it, so memberhentikan."
+     }
+    },
+    {
+     "text": "perhentian",
+     "meaning": {
+      "en": "perhentian = a stop, a bus stop",
+      "ja": "perhentian ＝ 停留所",
+      "ja_en": "perhentian = a stop"
+     },
+     "why": {
+      "en": "perhentian is a noun. A verb is needed here.",
+      "ja": "perhentian は名詞です。ここには動詞が必要です。",
+      "ja_en": "perhentian is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-19",
+   "type": "fix",
+   "band": 2,
+   "topic": "cause",
+   "context": "Leaving a room",
+   "sentence": "Jangan lupa [padam lampu itu sendiri] sebelum balik.",
+   "options": [
+    {
+     "text": "padamkan lampu",
+     "meaning": {
+      "en": "padamkan lampu = switch off the light",
+      "ja": "padamkan lampu ＝ 明かりを消す",
+      "ja_en": "padamkan lampu = turn off the light"
+     },
+     "why": {
+      "en": "padamkan lampu fits: someone makes the change happen.",
+      "ja": "padamkan lampu が合います。だれかがその変化を起こしています。",
+      "ja_en": "padamkan lampu fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "terpadam lampu",
+     "meaning": {
+      "en": "terpadam lampu = a wrong order for \"the light went off\"",
+      "ja": "terpadam lampu ＝ 「明かりが消えた」のまちがった語順",
+      "ja_en": "terpadam lampu = wrong order for \"the light went out\""
+     },
+     "why": {
+      "en": "terpadam lampu can't take a thing after it. Someone does it here, so use padamkan lampu.",
+      "ja": "terpadam lampu の後に「何を」は置けません。だれかがするので padamkan lampu です。",
+      "ja_en": "terpadam lampu can't be followed by an object. Someone does it, so padamkan lampu."
+     }
+    },
+    {
+     "text": "pemadam lampu",
+     "meaning": {
+      "en": "pemadam lampu = something that puts out lights",
+      "ja": "pemadam lampu ＝ 明かりを消す物",
+      "ja_en": "pemadam lampu = a thing that puts out lights"
+     },
+     "why": {
+      "en": "pemadam lampu is a noun. A verb is needed here.",
+      "ja": "pemadam lampu は名詞です。ここには動詞が必要です。",
+      "ja_en": "pemadam lampu is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "corrected": "Jangan lupa padamkan lampu sebelum balik.",
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-20",
+   "type": "fix",
+   "band": 3,
+   "topic": "cause",
+   "context": "A letter from the landlord",
+   "sentence": "Tuan rumah akan [naik] sewa mulai bulan Mac.",
+   "options": [
+    {
+     "text": "menaikkan",
+     "meaning": {
+      "en": "menaikkan = to raise something",
+      "ja": "menaikkan ＝ 〜を上げる",
+      "ja_en": "menaikkan = to raise something"
+     },
+     "why": {
+      "en": "menaikkan fits: someone makes the change happen.",
+      "ja": "menaikkan が合います。だれかがその変化を起こしています。",
+      "ja_en": "menaikkan fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "menaiki",
+     "meaning": {
+      "en": "menaiki = to ride, to climb",
+      "ja": "menaiki ＝ 〜に乗る、登る",
+      "ja_en": "menaiki = to ride, climb"
+     },
+     "why": {
+      "en": "menaiki is a real word, but it means something else.",
+      "ja": "menaiki は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "menaiki is a real word but differs in meaning."
+     }
+    },
+    {
+     "text": "dinaikkan",
+     "meaning": {
+      "en": "dinaikkan = raised by someone",
+      "ja": "dinaikkan ＝ 上げられた",
+      "ja_en": "dinaikkan = raised (by someone)"
+     },
+     "why": {
+      "en": "dinaikkan hides the doer, but the sentence has a doer as its subject.",
+      "ja": "dinaikkan は「される」形です。この文の主語は、する人です。",
+      "ja_en": "dinaikkan is the passive form. The subject here is the doer."
+     }
+    }
+   ],
+   "corrected": "Tuan rumah akan menaikkan sewa mulai bulan Mac.",
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "cause",
+   "context": "A press statement",
+   "prompt": "Kerajaan bercadang untuk ___ harga petrol.",
+   "options": [
+    {
+     "text": "menurunkan",
+     "meaning": {
+      "en": "menurunkan = to lower something",
+      "ja": "menurunkan ＝ 〜を下げる",
+      "ja_en": "menurunkan = to lower something"
+     },
+     "why": {
+      "en": "menurunkan fits: someone makes the change happen.",
+      "ja": "menurunkan が合います。だれかがその変化を起こしています。",
+      "ja_en": "menurunkan fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "turun",
+     "meaning": {
+      "en": "turun = to go down",
+      "ja": "turun ＝ 下がる、降りる",
+      "ja_en": "turun = to go down"
+     },
+     "why": {
+      "en": "turun can't take a thing after it. Someone does it here, so use menurunkan.",
+      "ja": "turun の後に「何を」は置けません。だれかがするので menurunkan です。",
+      "ja_en": "turun can't be followed by an object. Someone does it, so menurunkan."
+     }
+    },
+    {
+     "text": "menuruni",
+     "meaning": {
+      "en": "menuruni = to go down a slope or stairs",
+      "ja": "menuruni ＝ （坂や階段を）降りる",
+      "ja_en": "menuruni = to descend (a slope, stairs)"
+     },
+     "why": {
+      "en": "menuruni is a real word, but it means something else.",
+      "ja": "menuruni は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "menuruni is a real word but differs in meaning."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-22",
+   "type": "fix",
+   "band": 4,
+   "topic": "cause",
+   "context": "A notice about old machines",
+   "sentence": "Kilang itu akan [berhenti] pengeluaran model lama.",
+   "options": [
+    {
+     "text": "menghentikan",
+     "meaning": {
+      "en": "menghentikan = to stop something",
+      "ja": "menghentikan ＝ 〜を止める",
+      "ja_en": "menghentikan = to stop something"
+     },
+     "why": {
+      "en": "menghentikan fits: someone makes the change happen.",
+      "ja": "menghentikan が合います。だれかがその変化を起こしています。",
+      "ja_en": "menghentikan fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "dihentikan",
+     "meaning": {
+      "en": "dihentikan = stopped by someone",
+      "ja": "dihentikan ＝ 止められた",
+      "ja_en": "dihentikan = stopped (by someone)"
+     },
+     "why": {
+      "en": "dihentikan hides the doer, but the sentence has a doer as its subject.",
+      "ja": "dihentikan は「される」形です。この文の主語は、する人です。",
+      "ja_en": "dihentikan is the passive form. The subject here is the doer."
+     }
+    },
+    {
+     "text": "perhentian",
+     "meaning": {
+      "en": "perhentian = a stop, a bus stop",
+      "ja": "perhentian ＝ 停留所",
+      "ja_en": "perhentian = a stop"
+     },
+     "why": {
+      "en": "perhentian is a noun. A verb is needed here.",
+      "ja": "perhentian は名詞です。ここには動詞が必要です。",
+      "ja_en": "perhentian is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "corrected": "Kilang itu akan menghentikan pengeluaran model lama.",
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-23",
+   "type": "build",
+   "band": 2,
+   "topic": "cause",
+   "context": "At a customs counter",
+   "target": "Tolong keluarkan semua barang dari beg ini.",
+   "distractors": [
+    "keluar",
+    "masuk"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-24",
+   "type": "build",
+   "band": 3,
+   "topic": "cause",
+   "context": "Talking about a new manager",
+   "target": "Pengurus baharu itu berjaya menaikkan jualan kami.",
+   "distractors": [
+    "naik",
+    "menaiki"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-25",
+   "type": "build",
+   "band": 4,
+   "topic": "cause",
+   "context": "A plan for next year",
+   "target": "Langkah ini dijangka dapat menurunkan kos operasi.",
+   "distractors": [
+    "turun",
+    "menuruni"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-26",
+   "type": "choose",
+   "band": 2,
+   "topic": "state",
+   "context": "You can't get into the store room",
+   "prompt": "Pintu stor ___. Siapa ada kunci?",
+   "options": [
+    {
+     "text": "terkunci",
+     "meaning": {
+      "en": "terkunci = locked, in a locked state",
+      "ja": "terkunci ＝ 鍵がかかっている",
+      "ja_en": "terkunci = in a locked state"
+     },
+     "why": {
+      "en": "terkunci fits: it tells you how the thing is.",
+      "ja": "terkunci が合います。物の状態を表しています。",
+      "ja_en": "terkunci fits. It shows the state of the thing."
+     }
+    },
+    {
+     "text": "mengunci",
+     "meaning": {
+      "en": "mengunci = to lock something",
+      "ja": "mengunci ＝ 〜に鍵をかける",
+      "ja_en": "mengunci = to lock something"
+     },
+     "why": {
+      "en": "mengunci needs a thing after it. Here nobody is said to do it.",
+      "ja": "mengunci の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "mengunci needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "penguncian",
+     "meaning": {
+      "en": "penguncian = the act of locking",
+      "ja": "penguncian ＝ 鍵をかけること",
+      "ja_en": "penguncian = the act of locking"
+     },
+     "why": {
+      "en": "penguncian is a noun. A verb is needed here.",
+      "ja": "penguncian は名詞です。ここには動詞が必要です。",
+      "ja_en": "penguncian is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-27",
+   "type": "choose",
+   "band": 2,
+   "topic": "state",
+   "context": "Reading a label",
+   "prompt": "Pada botol ini ___ \"simpan di tempat sejuk\".",
+   "options": [
+    {
+     "text": "tertulis",
+     "meaning": {
+      "en": "tertulis = written there",
+      "ja": "tertulis ＝ 書いてある",
+      "ja_en": "tertulis = is written there"
+     },
+     "why": {
+      "en": "tertulis fits: it tells you how the thing is.",
+      "ja": "tertulis が合います。物の状態を表しています。",
+      "ja_en": "tertulis fits. It shows the state of the thing."
+     }
+    },
+    {
+     "text": "menulis",
+     "meaning": {
+      "en": "menulis = to write",
+      "ja": "menulis ＝ 書く",
+      "ja_en": "menulis = to write"
+     },
+     "why": {
+      "en": "menulis needs a thing after it. Here nobody is said to do it.",
+      "ja": "menulis の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "menulis needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "penulis",
+     "meaning": {
+      "en": "penulis = a writer",
+      "ja": "penulis ＝ 書く人、作家",
+      "ja_en": "penulis = a writer"
+     },
+     "why": {
+      "en": "penulis is a noun. A verb is needed here.",
+      "ja": "penulis は名詞です。ここには動詞が必要です。",
+      "ja_en": "penulis is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-28",
+   "type": "choose",
+   "band": 2,
+   "topic": "state",
+   "context": "Asking about a printer",
+   "prompt": "Pencetak ini ___. Guna yang di tingkat atas.",
+   "options": [
+    {
+     "text": "rosak",
+     "meaning": {
+      "en": "rosak = broken, out of order",
+      "ja": "rosak ＝ 壊れている",
+      "ja_en": "rosak = broken"
+     },
+     "why": {
+      "en": "rosak fits: it tells you how the thing is.",
+      "ja": "rosak が合います。物の状態を表しています。",
+      "ja_en": "rosak fits. It shows the state of the thing."
+     }
+    },
+    {
+     "text": "merosakkan",
+     "meaning": {
+      "en": "merosakkan = to damage something",
+      "ja": "merosakkan ＝ 〜を壊す",
+      "ja_en": "merosakkan = to damage something"
+     },
+     "why": {
+      "en": "merosakkan needs a thing after it. Here nobody is said to do it.",
+      "ja": "merosakkan の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "merosakkan needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "kerosakan",
+     "meaning": {
+      "en": "kerosakan = damage",
+      "ja": "kerosakan ＝ 故障、損害",
+      "ja_en": "kerosakan = damage"
+     },
+     "why": {
+      "en": "kerosakan is a noun. A verb is needed here.",
+      "ja": "kerosakan は名詞です。ここには動詞が必要です。",
+      "ja_en": "kerosakan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-29",
+   "type": "choose",
+   "band": 3,
+   "topic": "state",
+   "context": "Describing an office",
+   "prompt": "Pejabat kami ___ di tingkat dua belas.",
+   "options": [
+    {
+     "text": "terletak",
+     "meaning": {
+      "en": "terletak = located",
+      "ja": "terletak ＝ 〜にある、位置している",
+      "ja_en": "terletak = located"
+     },
+     "why": {
+      "en": "terletak fits: it tells you how the thing is.",
+      "ja": "terletak が合います。物の状態を表しています。",
+      "ja_en": "terletak fits. It shows the state of the thing."
+     }
+    },
+    {
+     "text": "meletakkan",
+     "meaning": {
+      "en": "meletakkan = to put something",
+      "ja": "meletakkan ＝ 〜を置く",
+      "ja_en": "meletakkan = to put something"
+     },
+     "why": {
+      "en": "meletakkan needs a thing after it. Here nobody is said to do it.",
+      "ja": "meletakkan の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "meletakkan needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "letaknya",
+     "meaning": {
+      "en": "letaknya = its position",
+      "ja": "letaknya ＝ 位置",
+      "ja_en": "letaknya = its position"
+     },
+     "why": {
+      "en": "letaknya means its position. The sentence still needs a word for \"is located\".",
+      "ja": "letaknya は「その位置」です。「〜にある」を表す言葉が必要です。",
+      "ja_en": "letaknya is \"its position\". A word for \"is located\" is needed."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-30",
+   "type": "choose",
+   "band": 3,
+   "topic": "state",
+   "context": "Praising a store room",
+   "prompt": "Semua fail di stor ini ___ dengan kemas.",
+   "options": [
+    {
+     "text": "tersusun",
+     "meaning": {
+      "en": "tersusun = in good order",
+      "ja": "tersusun ＝ きちんと並んでいる",
+      "ja_en": "tersusun = neatly arranged"
+     },
+     "why": {
+      "en": "tersusun fits: it tells you how the thing is.",
+      "ja": "tersusun が合います。物の状態を表しています。",
+      "ja_en": "tersusun fits. It shows the state of the thing."
+     }
+    },
+    {
+     "text": "menyusun",
+     "meaning": {
+      "en": "menyusun = to arrange something",
+      "ja": "menyusun ＝ 〜を並べる",
+      "ja_en": "menyusun = to arrange something"
+     },
+     "why": {
+      "en": "menyusun needs a thing after it. Here nobody is said to do it.",
+      "ja": "menyusun の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "menyusun needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "susunan",
+     "meaning": {
+      "en": "susunan = an arrangement",
+      "ja": "susunan ＝ 並び",
+      "ja_en": "susunan = an arrangement"
+     },
+     "why": {
+      "en": "susunan is a noun. A verb is needed here.",
+      "ja": "susunan は名詞です。ここには動詞が必要です。",
+      "ja_en": "susunan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-31",
+   "type": "choose",
+   "band": 3,
+   "topic": "state",
+   "context": "Calling from the road",
+   "prompt": "Maaf, saya ___ dalam kesesakan lalu lintas.",
+   "options": [
+    {
+     "text": "tersangkut",
+     "meaning": {
+      "en": "tersangkut = stuck",
+      "ja": "tersangkut ＝ 引っかかって動けない",
+      "ja_en": "tersangkut = stuck"
+     },
+     "why": {
+      "en": "tersangkut fits: it tells you how the thing is.",
+      "ja": "tersangkut が合います。物の状態を表しています。",
+      "ja_en": "tersangkut fits. It shows the state of the thing."
+     }
+    },
+    {
+     "text": "menyangkut",
+     "meaning": {
+      "en": "menyangkut = to hang something; to concern",
+      "ja": "menyangkut ＝ 〜を引っかける、〜に関する",
+      "ja_en": "menyangkut = to hang something; to concern"
+     },
+     "why": {
+      "en": "menyangkut is a real word, but it means something else.",
+      "ja": "menyangkut は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "menyangkut is a real word but differs in meaning."
+     }
+    },
+    {
+     "text": "sangkutan",
+     "meaning": {
+      "en": "sangkutan = a hook, a peg",
+      "ja": "sangkutan ＝ かけるところ",
+      "ja_en": "sangkutan = a hook"
+     },
+     "why": {
+      "en": "sangkutan is a noun. A verb is needed here.",
+      "ja": "sangkutan は名詞です。ここには動詞が必要です。",
+      "ja_en": "sangkutan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-32",
+   "type": "fix",
+   "band": 2,
+   "topic": "state",
+   "context": "Answering a client",
+   "sentence": "Dokumen Puan sudah [menyiapkan].",
+   "options": [
+    {
+     "text": "siap",
+     "meaning": {
+      "en": "siap = ready, finished",
+      "ja": "siap ＝ できている",
+      "ja_en": "siap = ready, finished"
+     },
+     "why": {
+      "en": "siap fits: it tells you how the thing is.",
+      "ja": "siap が合います。物の状態を表しています。",
+      "ja_en": "siap fits. It shows the state of the thing."
+     }
+    },
+    {
+     "text": "persiapan",
+     "meaning": {
+      "en": "persiapan = preparations",
+      "ja": "persiapan ＝ 準備",
+      "ja_en": "persiapan = preparations"
+     },
+     "why": {
+      "en": "persiapan is a noun. A verb is needed here.",
+      "ja": "persiapan は名詞です。ここには動詞が必要です。",
+      "ja_en": "persiapan is a noun. A verb is needed here."
+     }
+    },
+    {
+     "text": "bersiap",
+     "meaning": {
+      "en": "bersiap = to get oneself ready",
+      "ja": "bersiap ＝ 身支度をする",
+      "ja_en": "bersiap = to get oneself ready"
+     },
+     "why": {
+      "en": "bersiap is a real word, but it means something else.",
+      "ja": "bersiap は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "bersiap is a real word but differs in meaning."
+     }
+    }
+   ],
+   "corrected": "Dokumen Puan sudah siap.",
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-33",
+   "type": "fix",
+   "band": 4,
+   "topic": "state",
+   "context": "A safety report",
+   "sentence": "Alat pemadam api hendaklah sentiasa [memasang] di setiap tingkat.",
+   "options": [
+    {
+     "text": "terpasang",
+     "meaning": {
+      "en": "terpasang = fitted; switched on",
+      "ja": "terpasang ＝ 取り付けてある、ついている",
+      "ja_en": "terpasang = fitted; on"
+     },
+     "why": {
+      "en": "terpasang fits: it tells you how the thing is.",
+      "ja": "terpasang が合います。物の状態を表しています。",
+      "ja_en": "terpasang fits. It shows the state of the thing."
+     }
+    },
+    {
+     "text": "pemasangan",
+     "meaning": {
+      "en": "pemasangan = installation",
+      "ja": "pemasangan ＝ 取り付け",
+      "ja_en": "pemasangan = installation"
+     },
+     "why": {
+      "en": "pemasangan is a noun. A verb is needed here.",
+      "ja": "pemasangan は名詞です。ここには動詞が必要です。",
+      "ja_en": "pemasangan is a noun. A verb is needed here."
+     }
+    },
+    {
+     "text": "berpasang",
+     "meaning": {
+      "en": "berpasang = to be in pairs",
+      "ja": "berpasang ＝ 二つで組になっている",
+      "ja_en": "berpasang = to be in pairs"
+     },
+     "why": {
+      "en": "berpasang is a real word, but it means something else.",
+      "ja": "berpasang は実際にある言葉ですが、意味がちがいます。",
+      "ja_en": "berpasang is a real word but differs in meaning."
+     }
+    }
+   ],
+   "corrected": "Alat pemadam api hendaklah sentiasa terpasang di setiap tingkat.",
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "state",
+   "context": "A notice in a car park",
+   "prompt": "Pastikan semua tingkap kereta ___ sebelum anda beredar.",
+   "options": [
+    {
+     "text": "tertutup",
+     "meaning": {
+      "en": "tertutup = closed, in a closed state",
+      "ja": "tertutup ＝ 閉まっている",
+      "ja_en": "tertutup = in a closed state"
+     },
+     "why": {
+      "en": "tertutup fits: it tells you how the thing is.",
+      "ja": "tertutup が合います。物の状態を表しています。",
+      "ja_en": "tertutup fits. It shows the state of the thing."
+     }
+    },
+    {
+     "text": "menutup",
+     "meaning": {
+      "en": "menutup = to close something",
+      "ja": "menutup ＝ 〜を閉める",
+      "ja_en": "menutup = to close something"
+     },
+     "why": {
+      "en": "menutup needs a thing after it. Here nobody is said to do it.",
+      "ja": "menutup の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "menutup needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "penutup",
+     "meaning": {
+      "en": "penutup = a lid; a closing",
+      "ja": "penutup ＝ ふた、結び",
+      "ja_en": "penutup = a lid; an ending"
+     },
+     "why": {
+      "en": "penutup is a noun. A verb is needed here.",
+      "ja": "penutup は名詞です。ここには動詞が必要です。",
+      "ja_en": "penutup is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-35",
+   "type": "build",
+   "band": 2,
+   "topic": "state",
+   "context": "Looking at a shop from outside",
+   "target": "Lampu kedai itu masih terpasang.",
+   "distractors": [
+    "memasang",
+    "pasangan"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-36",
+   "type": "build",
+   "band": 4,
+   "topic": "state",
+   "context": "Describing a hotel for a client",
+   "target": "Hotel itu terletak kira-kira dua kilometer dari stesen.",
+   "distractors": [
+    "meletakkan",
+    "letak"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup.",
+    "ja": "ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。",
+    "ja_en": "ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked)."
+   }
+  },
+  {
+   "id": "ms-change-37",
+   "type": "choose",
+   "band": 2,
+   "topic": "blame",
+   "context": "On a crowded train",
+   "prompt": "Maaf, saya ___ kaki Encik.",
+   "options": [
+    {
+     "text": "terpijak",
+     "meaning": {
+      "en": "terpijak = stepped on by accident",
+      "ja": "terpijak ＝ うっかり踏んだ",
+      "ja_en": "terpijak = stepped on by accident"
+     },
+     "why": {
+      "en": "terpijak fits: it shows whether it was an accident or your own act.",
+      "ja": "terpijak が合います。うっかりか、自分がしたことかを正しく表しています。",
+      "ja_en": "terpijak fits. It rightly shows whether an accident or one's own act."
+     }
+    },
+    {
+     "text": "memijak",
+     "meaning": {
+      "en": "memijak = to step on something, on purpose",
+      "ja": "memijak ＝ 〜を踏む",
+      "ja_en": "memijak = to step on something"
+     },
+     "why": {
+      "en": "memijak says it was done on purpose. Here it was an accident.",
+      "ja": "memijak だと、わざとしたことになります。ここではうっかりです。",
+      "ja_en": "memijak would mean on purpose. Here it's by accident."
+     }
+    },
+    {
+     "text": "dipijak",
+     "meaning": {
+      "en": "dipijak = stepped on by someone",
+      "ja": "dipijak ＝ 踏まれた",
+      "ja_en": "dipijak = was stepped on"
+     },
+     "why": {
+      "en": "dipijak hides the doer, but the sentence has a doer as its subject.",
+      "ja": "dipijak は「される」形です。この文の主語は、する人です。",
+      "ja_en": "dipijak is the passive form. The subject here is the doer."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "blame",
+   "context": "You left a book at home",
+   "prompt": "Alamak, saya ___ bawa buku itu.",
+   "options": [
+    {
+     "text": "terlupa",
+     "meaning": {
+      "en": "terlupa = forgot without meaning to",
+      "ja": "terlupa ＝ うっかり忘れた",
+      "ja_en": "terlupa = forgot unintentionally"
+     },
+     "why": {
+      "en": "terlupa fits: it shows whether it was an accident or your own act.",
+      "ja": "terlupa が合います。うっかりか、自分がしたことかを正しく表しています。",
+      "ja_en": "terlupa fits. It rightly shows whether an accident or one's own act."
+     }
+    },
+    {
+     "text": "pelupa",
+     "meaning": {
+      "en": "pelupa = a forgetful person",
+      "ja": "pelupa ＝ 忘れっぽい人",
+      "ja_en": "pelupa = a forgetful person"
+     },
+     "why": {
+      "en": "pelupa is a noun. A verb is needed here.",
+      "ja": "pelupa は名詞です。ここには動詞が必要です。",
+      "ja_en": "pelupa is a noun. A verb is needed here."
+     }
+    },
+    {
+     "text": "dilupakan",
+     "meaning": {
+      "en": "dilupakan = forgotten by someone",
+      "ja": "dilupakan ＝ 忘れられた",
+      "ja_en": "dilupakan = was forgotten"
+     },
+     "why": {
+      "en": "dilupakan hides the doer, but the sentence has a doer as its subject.",
+      "ja": "dilupakan は「される」形です。この文の主語は、する人です。",
+      "ja_en": "dilupakan is the passive form. The subject here is the doer."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-39",
+   "type": "choose",
+   "band": 3,
+   "topic": "blame",
+   "context": "At a café table",
+   "prompt": "Maaf, saya ___ kopi di atas meja.",
+   "options": [
+    {
+     "text": "tertumpahkan",
+     "meaning": {
+      "en": "tertumpahkan = spilt by accident",
+      "ja": "tertumpahkan ＝ うっかりこぼした",
+      "ja_en": "tertumpahkan = spilt by accident"
+     },
+     "why": {
+      "en": "tertumpahkan fits: it shows whether it was an accident or your own act.",
+      "ja": "tertumpahkan が合います。うっかりか、自分がしたことかを正しく表しています。",
+      "ja_en": "tertumpahkan fits. It rightly shows whether an accident or one's own act."
+     }
+    },
+    {
+     "text": "menumpahkan",
+     "meaning": {
+      "en": "menumpahkan = to spill something, on purpose",
+      "ja": "menumpahkan ＝ 〜を（わざと）こぼす",
+      "ja_en": "menumpahkan = to spill something (on purpose)"
+     },
+     "why": {
+      "en": "menumpahkan says it was done on purpose. Here it was an accident.",
+      "ja": "menumpahkan だと、わざとしたことになります。ここではうっかりです。",
+      "ja_en": "menumpahkan would mean on purpose. Here it's by accident."
+     }
+    },
+    {
+     "text": "tumpahan",
+     "meaning": {
+      "en": "tumpahan = something spilt",
+      "ja": "tumpahan ＝ こぼれたもの",
+      "ja_en": "tumpahan = a spill"
+     },
+     "why": {
+      "en": "tumpahan is a noun. A verb is needed here.",
+      "ja": "tumpahan は名詞です。ここには動詞が必要です。",
+      "ja_en": "tumpahan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-40",
+   "type": "choose",
+   "band": 3,
+   "topic": "blame",
+   "context": "Two bags look the same",
+   "prompt": "Beg kita ___ semalam. Ini beg awak.",
+   "options": [
+    {
+     "text": "tertukar",
+     "meaning": {
+      "en": "tertukar = swapped by mistake",
+      "ja": "tertukar ＝ まちがって入れかわった",
+      "ja_en": "tertukar = swapped by mistake"
+     },
+     "why": {
+      "en": "tertukar fits: it shows whether it was an accident or your own act.",
+      "ja": "tertukar が合います。うっかりか、自分がしたことかを正しく表しています。",
+      "ja_en": "tertukar fits. It rightly shows whether an accident or one's own act."
+     }
+    },
+    {
+     "text": "menukar",
+     "meaning": {
+      "en": "menukar = to exchange something",
+      "ja": "menukar ＝ 〜を取りかえる",
+      "ja_en": "menukar = to exchange something"
+     },
+     "why": {
+      "en": "menukar needs a thing after it. Here nobody is said to do it.",
+      "ja": "menukar の後には「何を」が必要です。ここではだれがするか言っていません。",
+      "ja_en": "menukar needs an object after it. Here no doer is stated."
+     }
+    },
+    {
+     "text": "penukaran",
+     "meaning": {
+      "en": "penukaran = an exchange",
+      "ja": "penukaran ＝ 交換",
+      "ja_en": "penukaran = an exchange"
+     },
+     "why": {
+      "en": "penukaran is a noun. A verb is needed here.",
+      "ja": "penukaran は名詞です。ここには動詞が必要です。",
+      "ja_en": "penukaran is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-41",
+   "type": "choose",
+   "band": 4,
+   "topic": "blame",
+   "context": "You deleted a file and you tell your manager honestly",
+   "prompt": "Maaf, ___ fail itu semalam. Saya akan cari salinannya.",
+   "options": [
+    {
+     "text": "saya terpadamkan",
+     "meaning": {
+      "en": "saya terpadamkan = I deleted it by accident",
+      "ja": "saya terpadamkan ＝ うっかり消してしまった",
+      "ja_en": "saya terpadamkan = I deleted it by accident"
+     },
+     "why": {
+      "en": "saya terpadamkan fits: it shows whether it was an accident or your own act.",
+      "ja": "saya terpadamkan が合います。うっかりか、自分がしたことかを正しく表しています。",
+      "ja_en": "saya terpadamkan fits. It rightly shows whether an accident or one's own act."
+     }
+    },
+    {
+     "text": "fail itu dipadamkan orang",
+     "meaning": {
+      "en": "fail itu dipadamkan orang = someone deleted the file",
+      "ja": "fail itu dipadamkan orang ＝ だれかがファイルを消した",
+      "ja_en": "fail itu dipadamkan orang = someone deleted the file"
+     },
+     "why": {
+      "en": "fail itu dipadamkan orang sounds as if nobody is responsible. To own up, say who did it.",
+      "ja": "fail itu dipadamkan orang だと、だれの責任でもないように聞こえます。認めるなら、だれがしたか言います。",
+      "ja_en": "fail itu dipadamkan orang sounds as if no one is responsible. To admit it, say who did it."
+     }
+    },
+    {
+     "text": "fail itu memadamkan",
+     "meaning": {
+      "en": "fail itu memadamkan = the file deletes something",
+      "ja": "fail itu memadamkan ＝ ファイルが何かを消す",
+      "ja_en": "fail itu memadamkan = the file deletes something"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-42",
+   "type": "choose",
+   "band": 4,
+   "topic": "blame",
+   "context": "A careful letter to a client. You don't want to blame anyone.",
+   "prompt": "___ dalam invois yang dihantar semalam. Kami sedang membetulkannya.",
+   "options": [
+    {
+     "text": "Terdapat kesilapan",
+     "meaning": {
+      "en": "Terdapat kesilapan = there is a mistake",
+      "ja": "Terdapat kesilapan ＝ まちがいがある",
+      "ja_en": "Terdapat kesilapan = there is a mistake"
+     },
+     "why": {
+      "en": "Terdapat kesilapan fits: it shows whether it was an accident or your own act.",
+      "ja": "Terdapat kesilapan が合います。うっかりか、自分がしたことかを正しく表しています。",
+      "ja_en": "Terdapat kesilapan fits. It rightly shows whether an accident or one's own act."
+     }
+    },
+    {
+     "text": "Tuan membuat kesilapan",
+     "meaning": {
+      "en": "Tuan membuat kesilapan = you made a mistake",
+      "ja": "Tuan membuat kesilapan ＝ そちらがまちがえた",
+      "ja_en": "Tuan membuat kesilapan = you made a mistake"
+     },
+     "why": {
+      "en": "This puts the blame on the client.",
+      "ja": "お客様のせいにする言い方です。",
+      "ja_en": "This puts the blame on the client."
+     }
+    },
+    {
+     "text": "Kesilapan membuat",
+     "meaning": {
+      "en": "Kesilapan membuat = a wrong order",
+      "ja": "Kesilapan membuat ＝ まちがった語順",
+      "ja_en": "Kesilapan membuat = wrong order"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-43",
+   "type": "fix",
+   "band": 3,
+   "topic": "blame",
+   "context": "Bumping into someone in a corridor",
+   "sentence": "Maaf, saya [melanggar] awak tadi. Saya tak nampak.",
+   "options": [
+    {
+     "text": "terlanggar",
+     "meaning": {
+      "en": "terlanggar = bumped into by accident",
+      "ja": "terlanggar ＝ うっかりぶつかった",
+      "ja_en": "terlanggar = bumped by accident"
+     },
+     "why": {
+      "en": "terlanggar fits: it shows whether it was an accident or your own act.",
+      "ja": "terlanggar が合います。うっかりか、自分がしたことかを正しく表しています。",
+      "ja_en": "terlanggar fits. It rightly shows whether an accident or one's own act."
+     }
+    },
+    {
+     "text": "pelanggaran",
+     "meaning": {
+      "en": "pelanggaran = a collision; a breach",
+      "ja": "pelanggaran ＝ 衝突、違反",
+      "ja_en": "pelanggaran = a collision; a violation"
+     },
+     "why": {
+      "en": "pelanggaran is a noun. A verb is needed here.",
+      "ja": "pelanggaran は名詞です。ここには動詞が必要です。",
+      "ja_en": "pelanggaran is a noun. A verb is needed here."
+     }
+    },
+    {
+     "text": "dilanggar",
+     "meaning": {
+      "en": "dilanggar = hit by someone",
+      "ja": "dilanggar ＝ ぶつけられた",
+      "ja_en": "dilanggar = was hit"
+     },
+     "why": {
+      "en": "dilanggar hides the doer, but the sentence has a doer as its subject.",
+      "ja": "dilanggar は「される」形です。この文の主語は、する人です。",
+      "ja_en": "dilanggar is the passive form. The subject here is the doer."
+     }
+    }
+   ],
+   "corrected": "Maaf, saya terlanggar awak tadi. Saya tak nampak.",
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-44",
+   "type": "fix",
+   "band": 4,
+   "topic": "blame",
+   "context": "Owning a mistake in a report",
+   "sentence": "[Kesilapan itu terjadi sendiri.] Kami akan membetulkannya hari ini.",
+   "options": [
+    {
+     "text": "Kami telah membuat kesilapan.",
+     "meaning": {
+      "en": "Kami telah membuat kesilapan. = we made a mistake",
+      "ja": "Kami telah membuat kesilapan. ＝ 私たちがまちがえました",
+      "ja_en": "Kami telah membuat kesilapan. = we made a mistake"
+     },
+     "why": {
+      "en": "Kami telah membuat kesilapan. fits: it shows whether it was an accident or your own act.",
+      "ja": "Kami telah membuat kesilapan. が合います。うっかりか、自分がしたことかを正しく表しています。",
+      "ja_en": "Kami telah membuat kesilapan. fits. It rightly shows whether an accident or one's own act."
+     }
+    },
+    {
+     "text": "Kesilapan itu membuat kami.",
+     "meaning": {
+      "en": "Kesilapan itu membuat kami. = a sentence with no sense",
+      "ja": "Kesilapan itu membuat kami. ＝ 意味の通らない文",
+      "ja_en": "Kesilapan itu membuat kami. = a sentence without meaning"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    },
+    {
+     "text": "Tuan telah tersalah.",
+     "meaning": {
+      "en": "Tuan telah tersalah. = you made a mistake",
+      "ja": "Tuan telah tersalah. ＝ そちらがまちがえました",
+      "ja_en": "Tuan telah tersalah. = you made a mistake"
+     },
+     "why": {
+      "en": "This puts the blame on the client.",
+      "ja": "お客様のせいにする言い方です。",
+      "ja_en": "This puts the blame on the client."
+     }
+    }
+   ],
+   "corrected": "Kami telah membuat kesilapan. Kami akan membetulkannya hari ini.",
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-45",
+   "type": "build",
+   "band": 2,
+   "topic": "blame",
+   "context": "Apologising to a friend. It was an accident.",
+   "target": "Maaf, saya terambil payung awak semalam.",
+   "distractors": [
+    "mengambil",
+    "diambil"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-46",
+   "type": "build",
+   "band": 3,
+   "topic": "blame",
+   "context": "Explaining a wrong email. It was an accident.",
+   "target": "Saya terhantar e-mel itu kepada orang lain.",
+   "distractors": [
+    "menghantar",
+    "dihantar"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-47",
+   "type": "build",
+   "band": 4,
+   "topic": "blame",
+   "context": "Taking responsibility",
+   "target": "Kami bertanggungjawab atas kelewatan ini.",
+   "distractors": [
+    "tanggungan",
+    "jawapan"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer.",
+    "ja": "動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。",
+    "ja_en": "ter- before the action means \"not on purpose\": Saya terpijak kaki awak. To admit responsibility, make yourself the subject."
+   }
+  },
+  {
+   "id": "ms-change-48",
+   "type": "choose",
+   "band": 4,
+   "topic": "cause",
+   "context": "A plan to improve a service",
+   "prompt": "Sistem baharu ini dapat ___ masa menunggu pelanggan.",
+   "options": [
+    {
+     "text": "mengurangkan",
+     "meaning": {
+      "en": "mengurangkan = to make something less",
+      "ja": "mengurangkan ＝ 〜を減らす",
+      "ja_en": "mengurangkan = to reduce something"
+     },
+     "why": {
+      "en": "mengurangkan fits: someone makes the change happen.",
+      "ja": "mengurangkan が合います。だれかがその変化を起こしています。",
+      "ja_en": "mengurangkan fits. Someone causes the change."
+     }
+    },
+    {
+     "text": "berkurang",
+     "meaning": {
+      "en": "berkurang = to become less",
+      "ja": "berkurang ＝ 減る",
+      "ja_en": "berkurang = to decrease (intransitive)"
+     },
+     "why": {
+      "en": "berkurang can't take a thing after it. Someone does it here, so use mengurangkan.",
+      "ja": "berkurang の後に「何を」は置けません。だれかがするので mengurangkan です。",
+      "ja_en": "berkurang can't be followed by an object. Someone does it, so mengurangkan."
+     }
+    },
+    {
+     "text": "kekurangan",
+     "meaning": {
+      "en": "kekurangan = a shortage; to be short of",
+      "ja": "kekurangan ＝ 不足、〜が足りない",
+      "ja_en": "kekurangan = a shortage"
+     },
+     "why": {
+      "en": "kekurangan is a noun. A verb is needed here.",
+      "ja": "kekurangan は名詞です。ここには動詞が必要です。",
+      "ja_en": "kekurangan is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Add -kan to a word for a change and it means \"make it happen\": naik goes up, menaikkan raises something.",
+    "ja": "変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。",
+    "ja_en": "Adding -kan to a change word means \"cause it\": naik = go up, menaikkan = raise."
+   }
+  },
+  {
+   "id": "ms-change-49",
+   "type": "fix",
+   "band": 4,
+   "topic": "pairs",
+   "context": "A news report",
+   "sentence": "Projek itu dijangka [memulakan] pada suku pertama tahun depan.",
+   "options": [
+    {
+     "text": "bermula",
+     "meaning": {
+      "en": "bermula = to begin, with no doer",
+      "ja": "bermula ＝ 始まる",
+      "ja_en": "bermula = to begin (intransitive)"
+     },
+     "why": {
+      "en": "bermula fits: it matches who or what the sentence is about.",
+      "ja": "bermula が合います。だれが、何がという主語に合っています。",
+      "ja_en": "bermula fits. It matches the subject, who or what."
+     }
+    },
+    {
+     "text": "permulaan",
+     "meaning": {
+      "en": "permulaan = the beginning",
+      "ja": "permulaan ＝ 始まり",
+      "ja_en": "permulaan = the beginning"
+     },
+     "why": {
+      "en": "permulaan is a noun. A verb is needed here.",
+      "ja": "permulaan は名詞です。ここには動詞が必要です。",
+      "ja_en": "permulaan is a noun. A verb is needed here."
+     }
+    },
+    {
+     "text": "pemula",
+     "meaning": {
+      "en": "pemula = a beginner",
+      "ja": "pemula ＝ 初心者",
+      "ja_en": "pemula = a beginner"
+     },
+     "why": {
+      "en": "pemula is a noun. A verb is needed here.",
+      "ja": "pemula は名詞です。ここには動詞が必要です。",
+      "ja_en": "pemula is a noun. A verb is needed here."
+     }
+    }
+   ],
+   "corrected": "Projek itu dijangka bermula pada suku pertama tahun depan.",
+   "rule": {
+    "en": "meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka.",
+    "ja": "meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。",
+    "ja_en": "meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka."
+   }
+  }
+ ]
+}

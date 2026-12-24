@@ -11014,6 +11014,296 @@ content/focus/targets/ms/. Drafts for native review.
 | `ms-aff-45.rule` | peN- = the person or tool (penjual). peN-an = the doing (penjualan). -an = the result or thing (jualan). ke-an = a state or matter (kesihatan). | peN-＝する人・道具（penjual）。peN-an＝すること（penjualan）。-an＝結果・物（jualan）。ke-an＝状態・事柄（kesihatan）。 | peN- = person who does, tool (penjual). peN-an = the doing (penjualan). -an = result, thing (jualan). ke-an = state, matter (kesihatan). |  |
 | `ms-aff-46.rule` | kehadiran = presence, attendance. A noun with ke-an often opens a formal sentence, where Japanese uses a verb. | kehadiran＝出席。改まった文では、日本語なら動詞で言うところを ke-an の名詞で始めることが多いです。 | kehadiran = attendance. Formal sentences often start with a ke-an noun where Japanese would use a verb. |  |
 
+## focus (ms): ms-amounts
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ms-amounts.title` | How many, how often, how much | どのくらい？ 数・回数・割合 | How much? Numbers, frequency, shares | Berapa banyak, berapa kerap |
+| `ms-amounts.summary` | ramai or banyak, dua hari sekali, sekurang-kurangnya, sepuluh ribu for 一万, dua pertiga, naik kepada. The words around a number. | ramai と banyak、「二日に一回」の dua hari sekali、「少なくとも」、一万は sepuluh ribu、三分の二は dua pertiga。数のまわりの言葉です。 | ramai vs banyak, dua hari sekali for "once in two days", "at least", 10,000 is sepuluh ribu, 2/3 is dua pertiga. Words around numbers. | ramai atau banyak, dua hari sekali, sekurang-kurangnya, dua pertiga, naik kepada: perkataan di sekeliling nombor. |
+| `ms-amounts.topics.how_many` | Many, most, some, each | 多い・ほとんど・一部・それぞれ | Many, most, some, each | Ramai, kebanyakan, sesetengah, setiap |
+| `ms-amounts.topics.rates` | How often, and how much for each | 何日に一回・一人いくら | How often, how much per person | Berapa kerap, berapa seorang |
+| `ms-amounts.topics.limits` | At least, up to, within | 少なくとも・〜まで・〜以内 | At least, up to, within | Sekurang-kurangnya, sehingga, dalam masa |
+| `ms-amounts.topics.lengths` | Big numbers, time and age | 大きな数・時間・年齢 | Big numbers, time, age | Nombor besar, masa dan umur |
+| `ms-amounts.topics.shares` | Half, a third, per cent, by or to | 半分・三分の一・〜％・「〜だけ」「〜まで」 | Half, a third, percent, by/to | Separuh, sepertiga, peratus, sebanyak atau kepada |
+| `ms-amounts-01.options[1].meaning` | Ramai = many, of people | Ramai ＝ （人が）多い | Ramai = many (people) |  |
+| `ms-amounts-01.options[1].why` | Ramai fits what is counted and how much of it. | Ramai が、数える物とその量に合っています。 | Ramai fits what's counted and its amount. |  |
+| `ms-amounts-01.options[2].meaning` | Banyak = many, much, of things | Banyak ＝ （物が）多い | Banyak = many (things) |  |
+| `ms-amounts-01.options[2].why` | Banyak is for things. For people, use Ramai. | Banyak は物に使います。人には Ramai です。 | Banyak is for things. For people, Ramai. |  |
+| `ms-amounts-01.options[3].meaning` | Setiap = each, every | Setiap ＝ それぞれの、毎〜 | Setiap = each, every |  |
+| `ms-amounts-01.options[3].why` | Setiap means something else here. | Setiap はここでは意味がちがいます。 | Setiap means something else here. |  |
+| `ms-amounts-01.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-02.options[1].meaning` | banyak = many, much, of things | banyak ＝ （物が）多い | banyak = many (things) |  |
+| `ms-amounts-02.options[1].why` | banyak fits what is counted and how much of it. | banyak が、数える物とその量に合っています。 | banyak fits what's counted and its amount. |  |
+| `ms-amounts-02.options[2].meaning` | ramai = many, of people | ramai ＝ （人が）多い | ramai = many (people) |  |
+| `ms-amounts-02.options[2].why` | ramai is for people. For things, use banyak. | ramai は人に使います。物には banyak です。 | ramai is for people. For things, banyak. |  |
+| `ms-amounts-02.options[3].meaning` | seorang = one person; per person | seorang ＝ 一人、一人あたり | seorang = one person; per person |  |
+| `ms-amounts-02.options[3].why` | seorang means something else here. | seorang はここでは意味がちがいます。 | seorang means something else here. |  |
+| `ms-amounts-02.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-03.options[1].meaning` | Kebanyakan = most | Kebanyakan ＝ ほとんどの | Kebanyakan = most |  |
+| `ms-amounts-03.options[1].why` | Kebanyakan fits what is counted and how much of it. | Kebanyakan が、数える物とその量に合っています。 | Kebanyakan fits what's counted and its amount. |  |
+| `ms-amounts-03.options[2].meaning` | Semua = all | Semua ＝ 全部、全員 | Semua = all |  |
+| `ms-amounts-03.options[2].why` | Semua doesn't match the figures or facts here. | Semua は、ここの数字や事実に合いません。 | Semua doesn't match the figures/facts. |  |
+| `ms-amounts-03.options[3].meaning` | Sebiji = one, for small round things | Sebiji ＝ （小さい丸い物）一つ | Sebiji = one (small round thing) |  |
+| `ms-amounts-03.options[3].why` | Sebiji means something else here. | Sebiji はここでは意味がちがいます。 | Sebiji means something else here. |  |
+| `ms-amounts-03.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-04.options[1].meaning` | Sesetengah = some, not all | Sesetengah ＝ 一部の | Sesetengah = some |  |
+| `ms-amounts-04.options[1].why` | Sesetengah fits what is counted and how much of it. | Sesetengah が、数える物とその量に合っています。 | Sesetengah fits what's counted and its amount. |  |
+| `ms-amounts-04.options[2].meaning` | Semua = all | Semua ＝ 全部、全員 | Semua = all |  |
+| `ms-amounts-04.options[2].why` | Semua doesn't match the figures or facts here. | Semua は、ここの数字や事実に合いません。 | Semua doesn't match the figures/facts. |  |
+| `ms-amounts-04.options[3].meaning` | Kedua = second | Kedua ＝ 二番目の | Kedua = second |  |
+| `ms-amounts-04.options[3].why` | Kedua means something else here. | Kedua はここでは意味がちがいます。 | Kedua means something else here. |  |
+| `ms-amounts-04.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-05.options[1].meaning` | Kedua-dua = both | Kedua-dua ＝ 両方の | Kedua-dua = both |  |
+| `ms-amounts-05.options[1].why` | Kedua-dua fits what is counted and how much of it. | Kedua-dua が、数える物とその量に合っています。 | Kedua-dua fits what's counted and its amount. |  |
+| `ms-amounts-05.options[2].meaning` | Kedua = second | Kedua ＝ 二番目の | Kedua = second |  |
+| `ms-amounts-05.options[2].why` | Kedua means something else here. | Kedua はここでは意味がちがいます。 | Kedua means something else here. |  |
+| `ms-amounts-05.options[3].meaning` | Ramai = many, of people | Ramai ＝ （人が）多い | Ramai = many (people) |  |
+| `ms-amounts-05.options[3].why` | Ramai is for people. For things, use Kedua-dua. | Ramai は人に使います。物には Kedua-dua です。 | Ramai is for people. For things, Kedua-dua. |  |
+| `ms-amounts-05.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-06.options[1].meaning` | ramai = many, of people | ramai ＝ （人が）多い | ramai = many (people) |  |
+| `ms-amounts-06.options[1].why` | ramai fits what is counted and how much of it. | ramai が、数える物とその量に合っています。 | ramai fits what's counted and its amount. |  |
+| `ms-amounts-06.options[2].meaning` | sebuah = one, for big things | sebuah ＝ （大きい物）一つ | sebuah = one (big thing) |  |
+| `ms-amounts-06.options[2].why` | sebuah means something else here. | sebuah はここでは意味がちがいます。 | sebuah means something else here. |  |
+| `ms-amounts-06.options[3].meaning` | beberapa = a few, several | beberapa ＝ いくつかの | beberapa = several |  |
+| `ms-amounts-06.options[3].why` | beberapa means something else here. | beberapa はここでは意味がちがいます。 | beberapa means something else here. |  |
+| `ms-amounts-06.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-07.options[1].meaning` | Setiap orang = each person | Setiap orang ＝ 一人一人、みんな | Setiap orang = each person |  |
+| `ms-amounts-07.options[1].why` | Setiap orang fits what is counted and how much of it. | Setiap orang が、数える物とその量に合っています。 | Setiap orang fits what's counted and its amount. |  |
+| `ms-amounts-07.options[2].meaning` | Setiap orang seorang = a doubled form | Setiap orang seorang ＝ 二重になった形 | Setiap orang seorang = a doubled form |  |
+| `ms-amounts-07.options[2].why` | Setiap orang seorang says the same thing twice. | Setiap orang seorang は同じ意味を二重に言っています。 | Setiap orang seorang says the same thing twice. |  |
+| `ms-amounts-07.options[3].meaning` | Kedua orang = second | Kedua orang ＝ 二番目の | Kedua orang = second |  |
+| `ms-amounts-07.options[3].why` | Kedua orang means something else here. | Kedua orang はここでは意味がちがいます。 | Kedua orang means something else here. |  |
+| `ms-amounts-07.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-08.options[1].meaning` | Sebahagian besar = the greater part, most | Sebahagian besar ＝ 大部分の | Sebahagian besar = the greater part |  |
+| `ms-amounts-08.options[1].why` | Sebahagian besar fits what is counted and how much of it. | Sebahagian besar が、数える物とその量に合っています。 | Sebahagian besar fits what's counted and its amount. |  |
+| `ms-amounts-08.options[2].meaning` | Segelintir = a handful, very few | Segelintir ＝ ごく一部の | Segelintir = only a few |  |
+| `ms-amounts-08.options[2].why` | Segelintir doesn't match the figures or facts here. | Segelintir は、ここの数字や事実に合いません。 | Segelintir doesn't match the figures/facts. |  |
+| `ms-amounts-08.options[3].meaning` | Kedua-dua = both | Kedua-dua ＝ 両方の | Kedua-dua = both |  |
+| `ms-amounts-08.options[3].why` | Kedua-dua doesn't match the figures or facts here. | Kedua-dua は、ここの数字や事実に合いません。 | Kedua-dua doesn't match the figures/facts. |  |
+| `ms-amounts-08.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-09.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-10.rule` | ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both. | ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。 | ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both. |  |
+| `ms-amounts-11.options[1].meaning` | seminggu dua kali = twice a week | seminggu dua kali ＝ 週に二回 | seminggu dua kali = twice a week |  |
+| `ms-amounts-11.options[1].why` | seminggu dua kali puts the period and the number in the right order. | seminggu dua kali は期間と回数の順番が正しいです。 | seminggu dua kali has the right order of period and count. |  |
+| `ms-amounts-11.options[2].meaning` | dua kali minggu = a wrong form of "twice a week" | dua kali minggu ＝ 「週に二回」のまちがった形 | dua kali minggu = wrong form of "twice a week" |  |
+| `ms-amounts-11.options[2].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-amounts-11.options[3].meaning` | minggu dua kali = a wrong form of "twice a week" | minggu dua kali ＝ 「週に二回」のまちがった形 | minggu dua kali = wrong form of "twice a week" |  |
+| `ms-amounts-11.options[3].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-amounts-11.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-12.options[1].meaning` | seorang = one person; per person | seorang ＝ 一人、一人あたり | seorang = one person; per person |  |
+| `ms-amounts-12.options[1].why` | seorang puts the period and the number in the right order. | seorang は期間と回数の順番が正しいです。 | seorang has the right order of period and count. |  |
+| `ms-amounts-12.options[2].meaning` | orang satu = a wrong order | orang satu ＝ まちがった語順 | orang satu = wrong order |  |
+| `ms-amounts-12.options[2].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-amounts-12.options[3].meaning` | sebuah = one, for big things | sebuah ＝ （大きい物）一つ | sebuah = one (big thing) |  |
+| `ms-amounts-12.options[3].why` | sebuah means something else here. | sebuah はここでは意味がちがいます。 | sebuah means something else here. |  |
+| `ms-amounts-12.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-13.options[1].meaning` | selang sehari = every other day | selang sehari ＝ 一日おきに | selang sehari = every other day |  |
+| `ms-amounts-13.options[1].why` | selang sehari puts the period and the number in the right order. | selang sehari は期間と回数の順番が正しいです。 | selang sehari has the right order of period and count. |  |
+| `ms-amounts-13.options[2].meaning` | setiap hari = every day | setiap hari ＝ 毎日 | setiap hari = every day |  |
+| `ms-amounts-13.options[2].why` | setiap hari doesn't match the figures or facts here. | setiap hari は、ここの数字や事実に合いません。 | setiap hari doesn't match the figures/facts. |  |
+| `ms-amounts-13.options[3].meaning` | sehari suntuk = all day long | sehari suntuk ＝ 一日じゅう | sehari suntuk = all day long |  |
+| `ms-amounts-13.options[3].why` | sehari suntuk means something else here. | sehari suntuk はここでは意味がちがいます。 | sehari suntuk means something else here. |  |
+| `ms-amounts-13.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-14.options[1].meaning` | setiap dua puluh minit = every twenty minutes | setiap dua puluh minit ＝ 二十分ごとに | setiap dua puluh minit = every twenty minutes |  |
+| `ms-amounts-14.options[1].why` | setiap dua puluh minit puts the period and the number in the right order. | setiap dua puluh minit は期間と回数の順番が正しいです。 | setiap dua puluh minit has the right order of period and count. |  |
+| `ms-amounts-14.options[2].meaning` | dua puluh minit setiap = a wrong order | dua puluh minit setiap ＝ まちがった語順 | dua puluh minit setiap = wrong order |  |
+| `ms-amounts-14.options[2].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-amounts-14.options[3].meaning` | selama dua puluh minit = for twenty minutes | selama dua puluh minit ＝ 二十分間 | selama dua puluh minit = for twenty minutes |  |
+| `ms-amounts-14.options[3].why` | selama dua puluh minit means something else here. | selama dua puluh minit はここでは意味がちがいます。 | selama dua puluh minit means something else here. |  |
+| `ms-amounts-14.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-15.options[1].meaning` | dua hari sekali = once every two days | dua hari sekali ＝ 二日に一回 | dua hari sekali = once in two days |  |
+| `ms-amounts-15.options[1].why` | dua hari sekali puts the period and the number in the right order. | dua hari sekali は期間と回数の順番が正しいです。 | dua hari sekali has the right order of period and count. |  |
+| `ms-amounts-15.options[2].meaning` | sehari dua kali = twice a day | sehari dua kali ＝ 一日に二回 | sehari dua kali = twice a day |  |
+| `ms-amounts-15.options[2].why` | sehari dua kali doesn't match the figures or facts here. | sehari dua kali は、ここの数字や事実に合いません。 | sehari dua kali doesn't match the figures/facts. |  |
+| `ms-amounts-15.options[3].meaning` | sekali sehari dua = a wrong form | sekali sehari dua ＝ まちがった形 | sekali sehari dua = a wrong form |  |
+| `ms-amounts-15.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-amounts-15.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-16.options[1].meaning` | tiga bulan sekali = once every three months | tiga bulan sekali ＝ 三か月に一回 | tiga bulan sekali = once in three months |  |
+| `ms-amounts-16.options[1].why` | tiga bulan sekali puts the period and the number in the right order. | tiga bulan sekali は期間と回数の順番が正しいです。 | tiga bulan sekali has the right order of period and count. |  |
+| `ms-amounts-16.options[2].meaning` | tiga kali sebulan = three times a month | tiga kali sebulan ＝ 月に三回 | tiga kali sebulan = three times a month |  |
+| `ms-amounts-16.options[2].why` | tiga kali sebulan doesn't match the figures or facts here. | tiga kali sebulan は、ここの数字や事実に合いません。 | tiga kali sebulan doesn't match the figures/facts. |  |
+| `ms-amounts-16.options[3].meaning` | bulan tiga sekali = a wrong order | bulan tiga sekali ＝ まちがった語順 | bulan tiga sekali = wrong order |  |
+| `ms-amounts-16.options[3].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-amounts-16.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-17.options[1].meaning` | untuk satu malam = for one night | untuk satu malam ＝ 一泊で | untuk satu malam = for one night |  |
+| `ms-amounts-17.options[1].why` | untuk satu malam puts the period and the number in the right order. | untuk satu malam は期間と回数の順番が正しいです。 | untuk satu malam has the right order of period and count. |  |
+| `ms-amounts-17.options[2].meaning` | satu untuk malam = a wrong order | satu untuk malam ＝ まちがった語順 | satu untuk malam = wrong order |  |
+| `ms-amounts-17.options[2].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-amounts-17.options[3].meaning` | malam satu untuk = a wrong order | malam satu untuk ＝ まちがった語順 | malam satu untuk = wrong order |  |
+| `ms-amounts-17.options[3].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-amounts-17.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-18.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-19.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-20.rule` | The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each. | 期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。 | The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person. |  |
+| `ms-amounts-21.options[1].meaning` | sekurang-kurangnya = at least | sekurang-kurangnya ＝ 少なくとも | sekurang-kurangnya = at least |  |
+| `ms-amounts-21.options[1].why` | sekurang-kurangnya sets the right limit. | sekurang-kurangnya が正しい上限・下限・期限を表します。 | sekurang-kurangnya shows the right limit. |  |
+| `ms-amounts-21.options[2].meaning` | kurang daripada = less than | kurang daripada ＝ 〜より少ない | kurang daripada = less than |  |
+| `ms-amounts-21.options[2].why` | kurang daripada doesn't match the figures or facts here. | kurang daripada は、ここの数字や事実に合いません。 | kurang daripada doesn't match the figures/facts. |  |
+| `ms-amounts-21.options[3].meaning` | seawal-awalnya = at the earliest | seawal-awalnya ＝ 早くとも | seawal-awalnya = at the earliest |  |
+| `ms-amounts-21.options[3].why` | seawal-awalnya means something else here. | seawal-awalnya はここでは意味がちがいます。 | seawal-awalnya means something else here. |  |
+| `ms-amounts-21.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-22.options[1].meaning` | sehingga = up to, until | sehingga ＝ 〜まで | sehingga = up to, until |  |
+| `ms-amounts-22.options[1].why` | sehingga sets the right limit. | sehingga が正しい上限・下限・期限を表します。 | sehingga shows the right limit. |  |
+| `ms-amounts-22.options[2].meaning` | lebih daripada = more than | lebih daripada ＝ 〜より多い | lebih daripada = more than |  |
+| `ms-amounts-22.options[2].why` | lebih daripada doesn't match the figures or facts here. | lebih daripada は、ここの数字や事実に合いません。 | lebih daripada doesn't match the figures/facts. |  |
+| `ms-amounts-22.options[3].meaning` | sejak = since | sejak ＝ 〜から（ずっと） | sejak = since |  |
+| `ms-amounts-22.options[3].why` | sejak means something else here. | sejak はここでは意味がちがいます。 | sejak means something else here. |  |
+| `ms-amounts-22.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-23.options[1].meaning` | dalam masa = within, in (a length of time) | dalam masa ＝ 〜以内に | dalam masa = within |  |
+| `ms-amounts-23.options[1].why` | dalam masa sets the right limit. | dalam masa が正しい上限・下限・期限を表します。 | dalam masa shows the right limit. |  |
+| `ms-amounts-23.options[2].meaning` | sejak = since | sejak ＝ 〜から（ずっと） | sejak = since |  |
+| `ms-amounts-23.options[2].why` | sejak means something else here. | sejak はここでは意味がちがいます。 | sejak means something else here. |  |
+| `ms-amounts-23.options[3].meaning` | di atas = on top of | di atas ＝ 〜の上に | di atas = on top of |  |
+| `ms-amounts-23.options[3].why` | di atas means something else here. | di atas はここでは意味がちがいます。 | di atas means something else here. |  |
+| `ms-amounts-23.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-24.options[1].meaning` | ke atas = and above | ke atas ＝ 〜以上 | ke atas = and above |  |
+| `ms-amounts-24.options[1].why` | ke atas sets the right limit. | ke atas が正しい上限・下限・期限を表します。 | ke atas shows the right limit. |  |
+| `ms-amounts-24.options[2].meaning` | ke bawah = and below | ke bawah ＝ 〜以下 | ke bawah = and below |  |
+| `ms-amounts-24.options[2].why` | ke bawah doesn't match the figures or facts here. | ke bawah は、ここの数字や事実に合いません。 | ke bawah doesn't match the figures/facts. |  |
+| `ms-amounts-24.options[3].meaning` | di atas = on top of | di atas ＝ 〜の上に | di atas = on top of |  |
+| `ms-amounts-24.options[3].why` | di atas means something else here. | di atas はここでは意味がちがいます。 | di atas means something else here. |  |
+| `ms-amounts-24.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-25.options[1].meaning` | tidak lebih daripada = no more than | tidak lebih daripada ＝ 〜以下、〜を超えない | tidak lebih daripada = not more than |  |
+| `ms-amounts-25.options[1].why` | tidak lebih daripada sets the right limit. | tidak lebih daripada が正しい上限・下限・期限を表します。 | tidak lebih daripada shows the right limit. |  |
+| `ms-amounts-25.options[2].meaning` | sekurang-kurangnya = at least | sekurang-kurangnya ＝ 少なくとも | sekurang-kurangnya = at least |  |
+| `ms-amounts-25.options[2].why` | sekurang-kurangnya doesn't match the figures or facts here. | sekurang-kurangnya は、ここの数字や事実に合いません。 | sekurang-kurangnya doesn't match the figures/facts. |  |
+| `ms-amounts-25.options[3].meaning` | sejak = since | sejak ＝ 〜から（ずっと） | sejak = since |  |
+| `ms-amounts-25.options[3].why` | sejak means something else here. | sejak はここでは意味がちがいます。 | sejak means something else here. |  |
+| `ms-amounts-25.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-26.options[1].meaning` | selewat-lewatnya = at the latest | selewat-lewatnya ＝ 遅くとも | selewat-lewatnya = at the latest |  |
+| `ms-amounts-26.options[1].why` | selewat-lewatnya sets the right limit. | selewat-lewatnya が正しい上限・下限・期限を表します。 | selewat-lewatnya shows the right limit. |  |
+| `ms-amounts-26.options[2].meaning` | lebih daripada = more than | lebih daripada ＝ 〜より多い | lebih daripada = more than |  |
+| `ms-amounts-26.options[2].why` | lebih daripada means something else here. | lebih daripada はここでは意味がちがいます。 | lebih daripada means something else here. |  |
+| `ms-amounts-26.options[3].meaning` | sejak = since | sejak ＝ 〜から（ずっと） | sejak = since |  |
+| `ms-amounts-26.options[3].why` | sejak means something else here. | sejak はここでは意味がちがいます。 | sejak means something else here. |  |
+| `ms-amounts-26.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-27.options[1].meaning` | sekurang-kurangnya = at least | sekurang-kurangnya ＝ 少なくとも | sekurang-kurangnya = at least |  |
+| `ms-amounts-27.options[1].why` | sekurang-kurangnya sets the right limit. | sekurang-kurangnya が正しい上限・下限・期限を表します。 | sekurang-kurangnya shows the right limit. |  |
+| `ms-amounts-27.options[2].meaning` | seawal-awalnya = at the earliest | seawal-awalnya ＝ 早くとも | seawal-awalnya = at the earliest |  |
+| `ms-amounts-27.options[2].why` | seawal-awalnya means something else here. | seawal-awalnya はここでは意味がちがいます。 | seawal-awalnya means something else here. |  |
+| `ms-amounts-27.options[3].meaning` | selewat-lewatnya = at the latest | selewat-lewatnya ＝ 遅くとも | selewat-lewatnya = at the latest |  |
+| `ms-amounts-27.options[3].why` | selewat-lewatnya means something else here. | selewat-lewatnya はここでは意味がちがいます。 | selewat-lewatnya means something else here. |  |
+| `ms-amounts-27.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-28.options[1].meaning` | dalam tempoh = within (a period), formal | dalam tempoh ＝ 〜以内に（改まって） | dalam tempoh = within (formal) |  |
+| `ms-amounts-28.options[1].why` | dalam tempoh sets the right limit. | dalam tempoh が正しい上限・下限・期限を表します。 | dalam tempoh shows the right limit. |  |
+| `ms-amounts-28.options[2].meaning` | sehingga ke = all the way to | sehingga ke ＝ 〜まで（ずっと） | sehingga ke = all the way to |  |
+| `ms-amounts-28.options[2].why` | sehingga ke means something else here. | sehingga ke はここでは意味がちがいます。 | sehingga ke means something else here. |  |
+| `ms-amounts-28.options[3].meaning` | di atas = on top of | di atas ＝ 〜の上に | di atas = on top of |  |
+| `ms-amounts-28.options[3].why` | di atas means something else here. | di atas はここでは意味がちがいます。 | di atas means something else here. |  |
+| `ms-amounts-28.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-29.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-30.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-31.rule` | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above. | sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。 | sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over. |  |
+| `ms-amounts-32.options[1].meaning` | sepuluh ribu = 10,000 | sepuluh ribu ＝ 一万 | sepuluh ribu = 10,000 |  |
+| `ms-amounts-32.options[1].why` | sepuluh ribu is the right size or the right question. | sepuluh ribu が数の大きさ、または聞き方に合っています。 | sepuluh ribu is the right size or way of asking. |  |
+| `ms-amounts-32.options[2].meaning` | satu puluh ribu = a wrong form of 10,000 | satu puluh ribu ＝ 一万のまちがった形 | satu puluh ribu = wrong form of 10,000 |  |
+| `ms-amounts-32.options[2].why` | Ten is sepuluh, never satu puluh. | 10 は sepuluh で、satu puluh とは言いません。 | 10 is sepuluh, never satu puluh. |  |
+| `ms-amounts-32.options[3].meaning` | seribu = 1,000 | seribu ＝ 千 | seribu = 1,000 |  |
+| `ms-amounts-32.options[3].why` | seribu doesn't match the figures or facts here. | seribu は、ここの数字や事実に合いません。 | seribu doesn't match the figures/facts. |  |
+| `ms-amounts-32.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+| `ms-amounts-33.options[1].meaning` | Berapa lama = how long, of time | Berapa lama ＝ どのくらい（時間） | Berapa lama = how long (time) |  |
+| `ms-amounts-33.options[1].why` | Berapa lama is the right size or the right question. | Berapa lama が数の大きさ、または聞き方に合っています。 | Berapa lama is the right size or way of asking. |  |
+| `ms-amounts-33.options[2].meaning` | Berapa besar = how big | Berapa besar ＝ どのくらいの大きさ | Berapa besar = how big |  |
+| `ms-amounts-33.options[2].why` | Berapa besar means something else here. | Berapa besar はここでは意味がちがいます。 | Berapa besar means something else here. |  |
+| `ms-amounts-33.options[3].meaning` | Berapa orang = how many people | Berapa orang ＝ 何人 | Berapa orang = how many people |  |
+| `ms-amounts-33.options[3].why` | Berapa orang means something else here. | Berapa orang はここでは意味がちがいます。 | Berapa orang means something else here. |  |
+| `ms-amounts-33.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+| `ms-amounts-34.options[1].meaning` | seratus ribu = 100,000 | seratus ribu ＝ 十万 | seratus ribu = 100,000 |  |
+| `ms-amounts-34.options[1].why` | seratus ribu is the right size or the right question. | seratus ribu が数の大きさ、または聞き方に合っています。 | seratus ribu is the right size or way of asking. |  |
+| `ms-amounts-34.options[2].meaning` | sepuluh puluh ribu = a wrong form of 100,000 | sepuluh puluh ribu ＝ 十万のまちがった形 | sepuluh puluh ribu = wrong form of 100,000 |  |
+| `ms-amounts-34.options[2].why` | This copies the Japanese 万. Malay counts in thousands. | 日本語の「万」のまねです。マレー語は千で数えます。 | This copies Japanese "man". Malay counts by thousands. |  |
+| `ms-amounts-34.options[3].meaning` | sejuta = 1,000,000 | sejuta ＝ 百万 | sejuta = 1,000,000 |  |
+| `ms-amounts-34.options[3].why` | sejuta doesn't match the figures or facts here. | sejuta は、ここの数字や事実に合いません。 | sejuta doesn't match the figures/facts. |  |
+| `ms-amounts-34.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+| `ms-amounts-35.options[1].meaning` | mengambil masa = to take time | mengambil masa ＝ （時間が）かかる | mengambil masa = to take (time) |  |
+| `ms-amounts-35.options[1].why` | mengambil masa is the right size or the right question. | mengambil masa が数の大きさ、または聞き方に合っています。 | mengambil masa is the right size or way of asking. |  |
+| `ms-amounts-35.options[2].meaning` | menggunakan jam = to use a clock | menggunakan jam ＝ 時計を使う | menggunakan jam = to use a clock |  |
+| `ms-amounts-35.options[2].why` | menggunakan jam means something else here. | menggunakan jam はここでは意味がちがいます。 | menggunakan jam means something else here. |  |
+| `ms-amounts-35.options[3].meaning` | membayar masa = to pay time, not said | membayar masa ＝ 言わない形 | membayar masa = not said |  |
+| `ms-amounts-35.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-amounts-35.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+| `ms-amounts-36.options[1].meaning` | berumur enam tahun = is six years old | berumur enam tahun ＝ 六歳である | berumur enam tahun = is six years old |  |
+| `ms-amounts-36.options[1].why` | berumur enam tahun is the right size or the right question. | berumur enam tahun が数の大きさ、または聞き方に合っています。 | berumur enam tahun is the right size or way of asking. |  |
+| `ms-amounts-36.options[2].meaning` | menjadi umur enam = a form that isn't used | menjadi umur enam ＝ 使わない形 | menjadi umur enam = a form not used |  |
+| `ms-amounts-36.options[2].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-amounts-36.options[3].meaning` | enam umur tahun = a wrong order | enam umur tahun ＝ まちがった語順 | enam umur tahun = wrong order |  |
+| `ms-amounts-36.options[3].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-amounts-36.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+| `ms-amounts-37.options[1].meaning` | jauhnya = away, in distance | jauhnya ＝ （〜km）離れている | jauhnya = away (distance) |  |
+| `ms-amounts-37.options[1].why` | jauhnya is the right size or the right question. | jauhnya が数の大きさ、または聞き方に合っています。 | jauhnya is the right size or way of asking. |  |
+| `ms-amounts-37.options[2].meaning` | tingginya = tall, in height | tingginya ＝ （高さが）〜 | tingginya = tall (height) |  |
+| `ms-amounts-37.options[2].why` | tingginya means something else here. | tingginya はここでは意味がちがいます。 | tingginya means something else here. |  |
+| `ms-amounts-37.options[3].meaning` | besarnya = big, in size | besarnya ＝ （大きさが）〜 | besarnya = big (size) |  |
+| `ms-amounts-37.options[3].why` | besarnya means something else here. | besarnya はここでは意味がちがいます。 | besarnya means something else here. |  |
+| `ms-amounts-37.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+| `ms-amounts-38.options[1].meaning` | seratus juta = 100,000,000 | seratus juta ＝ 一億 | seratus juta = 100,000,000 |  |
+| `ms-amounts-38.options[1].why` | seratus juta is the right size or the right question. | seratus juta が数の大きさ、または聞き方に合っています。 | seratus juta is the right size or way of asking. |  |
+| `ms-amounts-38.options[2].meaning` | sepuluh juta = 10,000,000 | sepuluh juta ＝ 一千万 | sepuluh juta = 10,000,000 |  |
+| `ms-amounts-38.options[2].why` | sepuluh juta doesn't match the figures or facts here. | sepuluh juta は、ここの数字や事実に合いません。 | sepuluh juta doesn't match the figures/facts. |  |
+| `ms-amounts-38.options[3].meaning` | satu bilion = 1,000,000,000 | satu bilion ＝ 十億 | satu bilion = 1,000,000,000 |  |
+| `ms-amounts-38.options[3].why` | satu bilion doesn't match the figures or facts here. | satu bilion は、ここの数字や事実に合いません。 | satu bilion doesn't match the figures/facts. |  |
+| `ms-amounts-38.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+| `ms-amounts-39.options[1].meaning` | lima juta = 5,000,000 | lima juta ＝ 五百万 | lima juta = 5,000,000 |  |
+| `ms-amounts-39.options[1].why` | lima juta is the right size or the right question. | lima juta が数の大きさ、または聞き方に合っています。 | lima juta is the right size or way of asking. |  |
+| `ms-amounts-39.options[2].meaning` | lima ratus ribu = 500,000 | lima ratus ribu ＝ 五十万 | lima ratus ribu = 500,000 |  |
+| `ms-amounts-39.options[2].why` | lima ratus ribu doesn't match the figures or facts here. | lima ratus ribu は、ここの数字や事実に合いません。 | lima ratus ribu doesn't match the figures/facts. |  |
+| `ms-amounts-39.options[3].meaning` | lima bilion = 5,000,000,000 | lima bilion ＝ 五十億 | lima bilion = 5,000,000,000 |  |
+| `ms-amounts-39.options[3].why` | lima bilion doesn't match the figures or facts here. | lima bilion は、ここの数字や事実に合いません。 | lima bilion doesn't match the figures/facts. |  |
+| `ms-amounts-39.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+| `ms-amounts-40.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+| `ms-amounts-41.options[1].meaning` | separuh = half | separuh ＝ 半分 | separuh = half |  |
+| `ms-amounts-41.options[1].why` | separuh fits the figures. | separuh が数字に合っています。 | separuh fits the figures. |  |
+| `ms-amounts-41.options[2].meaning` | sepertiga = a third | sepertiga ＝ 三分の一 | sepertiga = a third |  |
+| `ms-amounts-41.options[2].why` | sepertiga doesn't match the figures or facts here. | sepertiga は、ここの数字や事実に合いません。 | sepertiga doesn't match the figures/facts. |  |
+| `ms-amounts-41.options[3].meaning` | semua = all | semua ＝ 全部、全員 | semua = all |  |
+| `ms-amounts-41.options[3].why` | semua doesn't match the figures or facts here. | semua は、ここの数字や事実に合いません。 | semua doesn't match the figures/facts. |  |
+| `ms-amounts-41.rule` | The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. | 分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。 | The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. |  |
+| `ms-amounts-42.options[1].meaning` | Dua pertiga = two thirds | Dua pertiga ＝ 三分の二 | Dua pertiga = two thirds |  |
+| `ms-amounts-42.options[1].why` | Dua pertiga fits the figures. | Dua pertiga が数字に合っています。 | Dua pertiga fits the figures. |  |
+| `ms-amounts-42.options[2].meaning` | Tiga perdua = three halves | Tiga perdua ＝ 二分の三 | Tiga perdua = three halves |  |
+| `ms-amounts-42.options[2].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-amounts-42.options[3].meaning` | Tiga dua = three two, not a fraction | Tiga dua ＝ 分数ではない | Tiga dua = not a fraction |  |
+| `ms-amounts-42.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-amounts-42.rule` | The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. | 分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。 | The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. |  |
+| `ms-amounts-43.options[1].meaning` | kosong perpuluhan dua lima = 0.25 | kosong perpuluhan dua lima ＝ 0.25 | kosong perpuluhan dua lima = 0.25 |  |
+| `ms-amounts-43.options[1].why` | kosong perpuluhan dua lima fits the figures. | kosong perpuluhan dua lima が数字に合っています。 | kosong perpuluhan dua lima fits the figures. |  |
+| `ms-amounts-43.options[2].meaning` | kosong titik dua puluh lima = a wrong way to say 0.25 | kosong titik dua puluh lima ＝ 0.25のまちがった読み方 | kosong titik dua puluh lima = wrong way to read 0.25 |  |
+| `ms-amounts-43.options[2].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-amounts-43.options[3].meaning` | dua puluh lima perpuluhan = a wrong order | dua puluh lima perpuluhan ＝ まちがった語順 | dua puluh lima perpuluhan = wrong order |  |
+| `ms-amounts-43.options[3].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-amounts-43.rule` | The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. | 分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。 | The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. |  |
+| `ms-amounts-44.options[1].meaning` | peratus = per cent | peratus ＝ パーセント | peratus = percent |  |
+| `ms-amounts-44.options[1].why` | peratus fits the figures. | peratus が数字に合っています。 | peratus fits the figures. |  |
+| `ms-amounts-44.options[2].meaning` | perseratus = a form that isn't used | perseratus ＝ 使わない形 | perseratus = a form not used |  |
+| `ms-amounts-44.options[2].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-amounts-44.options[3].meaning` | separuh = half | separuh ＝ 半分 | separuh = half |  |
+| `ms-amounts-44.options[3].why` | separuh doesn't match the figures or facts here. | separuh は、ここの数字や事実に合いません。 | separuh doesn't match the figures/facts. |  |
+| `ms-amounts-44.rule` | The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. | 分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。 | The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. |  |
+| `ms-amounts-45.options[1].meaning` | sebanyak = by (this amount) | sebanyak ＝ 〜だけ | sebanyak = by (amount) |  |
+| `ms-amounts-45.options[1].why` | sebanyak fits the figures. | sebanyak が数字に合っています。 | sebanyak fits the figures. |  |
+| `ms-amounts-45.options[2].meaning` | kepada = to (this figure) | kepada ＝ 〜まで（数字） | kepada = to (figure) |  |
+| `ms-amounts-45.options[2].why` | kepada is for the new level. The sentence gives how much it changed. | kepada は新しい数字に使います。ここは変わった分です。 | kepada is for the new figure. Here it's the size of the change. |  |
+| `ms-amounts-45.options[3].meaning` | sehingga = up to, until | sehingga ＝ 〜まで | sehingga = up to, until |  |
+| `ms-amounts-45.options[3].why` | sehingga is for the new level. The sentence gives how much it changed. | sehingga は新しい数字に使います。ここは変わった分です。 | sehingga is for the new figure. Here it's the size of the change. |  |
+| `ms-amounts-45.rule` | The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. | 分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。 | The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. |  |
+| `ms-amounts-46.options[1].meaning` | kepada = to (this figure) | kepada ＝ 〜まで（数字） | kepada = to (figure) |  |
+| `ms-amounts-46.options[1].why` | kepada fits the figures. | kepada が数字に合っています。 | kepada fits the figures. |  |
+| `ms-amounts-46.options[2].meaning` | sebanyak = by (this amount) | sebanyak ＝ 〜だけ | sebanyak = by (amount) |  |
+| `ms-amounts-46.options[2].why` | sebanyak is for how much it changed. The sentence gives the new level. | sebanyak は変わった分の大きさに使います。ここは新しい数字です。 | sebanyak is for the size of the change. Here it's the new figure. |  |
+| `ms-amounts-46.options[3].meaning` | dengan = with | dengan ＝ 〜で、〜と | dengan = with |  |
+| `ms-amounts-46.options[3].why` | dengan means something else here. | dengan はここでは意味がちがいます。 | dengan means something else here. |  |
+| `ms-amounts-46.rule` | The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. | 分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。 | The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. |  |
+| `ms-amounts-47.rule` | The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. | 分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。 | The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. |  |
+| `ms-amounts-48.rule` | The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. | 分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。 | The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. |  |
+| `ms-amounts-49.rule` | The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. | 分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。 | The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima. |  |
+| `ms-amounts-50.options[1].meaning` | dua ratus ribu = 200,000 | dua ratus ribu ＝ 二十万 | dua ratus ribu = 200,000 |  |
+| `ms-amounts-50.options[1].why` | dua ratus ribu is the right size or the right question. | dua ratus ribu が数の大きさ、または聞き方に合っています。 | dua ratus ribu is the right size or way of asking. |  |
+| `ms-amounts-50.options[2].meaning` | dua puluh puluh ribu = a wrong form of 200,000 | dua puluh puluh ribu ＝ 二十万のまちがった形 | dua puluh puluh ribu = wrong form of 200,000 |  |
+| `ms-amounts-50.options[2].why` | This copies the Japanese 万. Malay counts in thousands. | 日本語の「万」のまねです。マレー語は千で数えます。 | This copies Japanese "man". Malay counts by thousands. |  |
+| `ms-amounts-50.options[3].meaning` | dua juta = 2,000,000 | dua juta ＝ 二百万 | dua juta = 2,000,000 |  |
+| `ms-amounts-50.options[3].why` | dua juta doesn't match the figures or facts here. | dua juta は、ここの数字や事実に合いません。 | dua juta doesn't match the figures/facts. |  |
+| `ms-amounts-50.rule` | Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance. | マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。 | Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh. |  |
+
 ## focus (ms): ms-aspect
 
 | Key | English | 日本語 | JA → EN | Bahasa Melayu |
@@ -11285,6 +11575,604 @@ content/focus/targets/ms/. Drafts for native review.
 | `ms-asp-44.options[3].why` | Telah diputuskan says the supply was cut already, which clashes with the future date. | telah diputuskan だと「もう停止された」になり、未来の日付と矛盾します。 | telah diputuskan becomes 'was already cut', contradicting the future date. |  |
 | `ms-asp-44.rule` | akan = will, for schedules and forecasts, also with di- verbs. hendak = want, intend: it needs a person who wishes it. | akan＝〜する予定（予定・予測、di- 動詞にも使う）。hendak＝〜したい・〜するつもりで、望む人が主語に必要です。 | akan = plan to do (schedule, forecast; also used with di- verbs). hendak = want to, intend to; a person who wishes is needed as subject. |  |
 | `ms-asp-45.rule` | masih belum + verb = still not done, later than expected. Keep the order masih belum, never belum masih. | masih belum＋動詞＝（予想より遅れて）今もまだ〜していない。語順は masih belum で、belum masih にはしません。 | masih belum + verb = still haven't done ~ now (later than expected). The order is masih belum, not belum masih. |  |
+
+## focus (ms): ms-change
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ms-change.title` | Did it happen, or did someone do it? | 「開く」か「開ける」か | "Opens" or "someone opens it" | Berlaku sendiri atau dilakukan orang? |
+| `ms-change.summary` | terbuka, dibuka, membuka; naik, menaikkan; jatuh, menjatuhkan. Japanese has pairs such as 開く and 開ける. Malay changes the affix instead. | terbuka・dibuka・membuka、naik・menaikkan、jatuh・menjatuhkan。日本語の「開く・開ける」のような組を、マレー語は接辞で作ります。 | terbuka, dibuka, membuka; naik, menaikkan; jatuh, menjatuhkan. Malay makes pairs like "aku/akeru" with affixes. | terbuka, dibuka, membuka; naik, menaikkan; jatuh, menjatuhkan: siapa yang melakukannya, dan apakah hasilnya. |
+| `ms-change.topics.pairs` | It changes, or someone changes it? | 変わる？ 変える？ | It changes, or someone changes it? | Berubah sendiri atau diubah orang? |
+| `ms-change.topics.cause` | Making something happen: -kan | 何かを起こす：-kan | Making something happen: -kan | Menyebabkan sesuatu: -kan |
+| `ms-change.topics.state` | How is it now? | 今の状態は？ | What is the state now? | Bagaimana keadaannya sekarang? |
+| `ms-change.topics.blame` | By accident, or owning up | うっかり？ 自分の責任？ | By accident, or one's own responsibility? | Tidak sengaja atau mengaku salah |
+| `ms-change-01.options[1].meaning` | dibuka = opened by someone | dibuka ＝ （だれかに）開けられた | dibuka = opened (by someone) |  |
+| `ms-change-01.options[1].why` | dibuka fits: it matches who or what the sentence is about. | dibuka が合います。だれが、何がという主語に合っています。 | dibuka fits. It matches the subject, who or what. |  |
+| `ms-change-01.options[2].meaning` | membuka = to open something | membuka ＝ 〜を開ける | membuka = to open something |  |
+| `ms-change-01.options[2].why` | membuka needs a thing after it. Here nobody is said to do it. | membuka の後には「何を」が必要です。ここではだれがするか言っていません。 | membuka needs an object after it. Here no doer is stated. |  |
+| `ms-change-01.options[3].meaning` | berbuka = to break a fast | berbuka ＝ 断食を終えて食べる | berbuka = to break the fast |  |
+| `ms-change-01.options[3].why` | berbuka is a real word, but it means something else. | berbuka は実際にある言葉ですが、意味がちがいます。 | berbuka is a real word but differs in meaning. |  |
+| `ms-change-01.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-02.options[1].meaning` | bermula = to begin, with no doer | bermula ＝ 始まる | bermula = to begin (intransitive) |  |
+| `ms-change-02.options[1].why` | bermula fits: it matches who or what the sentence is about. | bermula が合います。だれが、何がという主語に合っています。 | bermula fits. It matches the subject, who or what. |  |
+| `ms-change-02.options[2].meaning` | memulakan = to start something | memulakan ＝ 〜を始める | memulakan = to start something |  |
+| `ms-change-02.options[2].why` | memulakan needs a thing after it. Here nobody is said to do it. | memulakan の後には「何を」が必要です。ここではだれがするか言っていません。 | memulakan needs an object after it. Here no doer is stated. |  |
+| `ms-change-02.options[3].meaning` | pemula = a beginner | pemula ＝ 初心者 | pemula = a beginner |  |
+| `ms-change-02.options[3].why` | pemula is a noun. A verb is needed here. | pemula は名詞です。ここには動詞が必要です。 | pemula is a noun. A verb is needed here. |  |
+| `ms-change-02.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-03.options[1].meaning` | berubah = to change by itself | berubah ＝ 変わる | berubah = to change (intransitive) |  |
+| `ms-change-03.options[1].why` | berubah fits: it matches who or what the sentence is about. | berubah が合います。だれが、何がという主語に合っています。 | berubah fits. It matches the subject, who or what. |  |
+| `ms-change-03.options[2].meaning` | mengubah = to change something | mengubah ＝ 〜を変える | mengubah = to change something |  |
+| `ms-change-03.options[2].why` | mengubah needs a thing after it. Here nobody is said to do it. | mengubah の後には「何を」が必要です。ここではだれがするか言っていません。 | mengubah needs an object after it. Here no doer is stated. |  |
+| `ms-change-03.options[3].meaning` | perubahan = a change | perubahan ＝ 変化 | perubahan = a change |  |
+| `ms-change-03.options[3].why` | perubahan is a noun. A verb is needed here. | perubahan は名詞です。ここには動詞が必要です。 | perubahan is a noun. A verb is needed here. |  |
+| `ms-change-03.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-04.options[1].meaning` | bertambah = to increase by itself | bertambah ＝ 増える | bertambah = to increase (intransitive) |  |
+| `ms-change-04.options[1].why` | bertambah fits: it matches who or what the sentence is about. | bertambah が合います。だれが、何がという主語に合っています。 | bertambah fits. It matches the subject, who or what. |  |
+| `ms-change-04.options[2].meaning` | menambah = to add something | menambah ＝ 〜を足す、増やす | menambah = to add something |  |
+| `ms-change-04.options[2].why` | menambah needs a thing after it. Here nobody is said to do it. | menambah の後には「何を」が必要です。ここではだれがするか言っていません。 | menambah needs an object after it. Here no doer is stated. |  |
+| `ms-change-04.options[3].meaning` | tambahan = an extra | tambahan ＝ 追加 | tambahan = an addition |  |
+| `ms-change-04.options[3].why` | tambahan is a noun. A verb is needed here. | tambahan は名詞です。ここには動詞が必要です。 | tambahan is a noun. A verb is needed here. |  |
+| `ms-change-04.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-05.options[1].meaning` | mengubah = to change something | mengubah ＝ 〜を変える | mengubah = to change something |  |
+| `ms-change-05.options[1].why` | mengubah fits: it matches who or what the sentence is about. | mengubah が合います。だれが、何がという主語に合っています。 | mengubah fits. It matches the subject, who or what. |  |
+| `ms-change-05.options[2].meaning` | berubah = to change by itself | berubah ＝ 変わる | berubah = to change (intransitive) |  |
+| `ms-change-05.options[2].why` | berubah can't take a thing after it. Someone does it here, so use mengubah. | berubah の後に「何を」は置けません。だれかがするので mengubah です。 | berubah can't be followed by an object. Someone does it, so mengubah. |  |
+| `ms-change-05.options[3].meaning` | diubah = changed by someone | diubah ＝ 変えられた | diubah = changed (by someone) |  |
+| `ms-change-05.options[3].why` | diubah hides the doer, but the sentence has a doer as its subject. | diubah は「される」形です。この文の主語は、する人です。 | diubah is the passive form. The subject here is the doer. |  |
+| `ms-change-05.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-06.options[1].meaning` | memulakan = to start something | memulakan ＝ 〜を始める | memulakan = to start something |  |
+| `ms-change-06.options[1].why` | memulakan fits: it matches who or what the sentence is about. | memulakan が合います。だれが、何がという主語に合っています。 | memulakan fits. It matches the subject, who or what. |  |
+| `ms-change-06.options[2].meaning` | dimulakan = started by someone | dimulakan ＝ （だれかに）始められた | dimulakan = started (by someone) |  |
+| `ms-change-06.options[2].why` | dimulakan hides the doer, but the sentence has a doer as its subject. | dimulakan は「される」形です。この文の主語は、する人です。 | dimulakan is the passive form. The subject here is the doer. |  |
+| `ms-change-06.options[3].meaning` | permulaan = the beginning | permulaan ＝ 始まり | permulaan = the beginning |  |
+| `ms-change-06.options[3].why` | permulaan is a noun. A verb is needed here. | permulaan は名詞です。ここには動詞が必要です。 | permulaan is a noun. A verb is needed here. |  |
+| `ms-change-06.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-07.options[1].meaning` | mengurangkan = to make something less | mengurangkan ＝ 〜を減らす | mengurangkan = to reduce something |  |
+| `ms-change-07.options[1].why` | mengurangkan fits: it matches who or what the sentence is about. | mengurangkan が合います。だれが、何がという主語に合っています。 | mengurangkan fits. It matches the subject, who or what. |  |
+| `ms-change-07.options[2].meaning` | kekurangan = a shortage; to be short of | kekurangan ＝ 不足、〜が足りない | kekurangan = a shortage |  |
+| `ms-change-07.options[2].why` | kekurangan is a real word, but it means something else. | kekurangan は実際にある言葉ですが、意味がちがいます。 | kekurangan is a real word but differs in meaning. |  |
+| `ms-change-07.options[3].meaning` | dikurangkan = reduced by someone | dikurangkan ＝ 減らされた | dikurangkan = reduced (by someone) |  |
+| `ms-change-07.options[3].why` | dikurangkan hides the doer, but the sentence has a doer as its subject. | dikurangkan は「される」形です。この文の主語は、する人です。 | dikurangkan is the passive form. The subject here is the doer. |  |
+| `ms-change-07.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-08.options[1].meaning` | berkurang = to become less | berkurang ＝ 減る | berkurang = to decrease (intransitive) |  |
+| `ms-change-08.options[1].why` | berkurang fits: it matches who or what the sentence is about. | berkurang が合います。だれが、何がという主語に合っています。 | berkurang fits. It matches the subject, who or what. |  |
+| `ms-change-08.options[2].meaning` | mengurangkan = to make something less | mengurangkan ＝ 〜を減らす | mengurangkan = to reduce something |  |
+| `ms-change-08.options[2].why` | mengurangkan needs a thing after it. Here nobody is said to do it. | mengurangkan の後には「何を」が必要です。ここではだれがするか言っていません。 | mengurangkan needs an object after it. Here no doer is stated. |  |
+| `ms-change-08.options[3].meaning` | kekurangan = a shortage; to be short of | kekurangan ＝ 不足、〜が足りない | kekurangan = a shortage |  |
+| `ms-change-08.options[3].why` | kekurangan is a real word, but it means something else. | kekurangan は実際にある言葉ですが、意味がちがいます。 | kekurangan is a real word but differs in meaning. |  |
+| `ms-change-08.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-09.options[1].meaning` | dibuka = opened by someone | dibuka ＝ （だれかに）開けられた | dibuka = opened (by someone) |  |
+| `ms-change-09.options[1].why` | dibuka fits: it matches who or what the sentence is about. | dibuka が合います。だれが、何がという主語に合っています。 | dibuka fits. It matches the subject, who or what. |  |
+| `ms-change-09.options[2].meaning` | berbuka = to break a fast | berbuka ＝ 断食を終えて食べる | berbuka = to break the fast |  |
+| `ms-change-09.options[2].why` | berbuka is a real word, but it means something else. | berbuka は実際にある言葉ですが、意味がちがいます。 | berbuka is a real word but differs in meaning. |  |
+| `ms-change-09.options[3].meaning` | terbuka = open; opened by itself | terbuka ＝ 開いている、ひとりでに開いた | terbuka = open; opened on its own |  |
+| `ms-change-09.options[3].why` | terbuka only says it is open. dibuka ... oleh says who opened it. | terbuka は「開いている」だけです。oleh で「だれが」と言うので dibuka です。 | terbuka is only "is open". With oleh showing who, it's dibuka. |  |
+| `ms-change-09.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-10.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-11.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-12.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+| `ms-change-13.options[1].meaning` | naik = to go up | naik ＝ 上がる | naik = to go up |  |
+| `ms-change-13.options[1].why` | naik fits: someone makes the change happen. | naik が合います。だれかがその変化を起こしています。 | naik fits. Someone causes the change. |  |
+| `ms-change-13.options[2].meaning` | menaikkan = to raise something | menaikkan ＝ 〜を上げる | menaikkan = to raise something |  |
+| `ms-change-13.options[2].why` | menaikkan needs a thing after it. Here nobody is said to do it. | menaikkan の後には「何を」が必要です。ここではだれがするか言っていません。 | menaikkan needs an object after it. Here no doer is stated. |  |
+| `ms-change-13.options[3].meaning` | menaiki = to ride, to climb | menaiki ＝ 〜に乗る、登る | menaiki = to ride, climb |  |
+| `ms-change-13.options[3].why` | menaiki is a real word, but it means something else. | menaiki は実際にある言葉ですが、意味がちがいます。 | menaiki is a real word but differs in meaning. |  |
+| `ms-change-13.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-14.options[1].meaning` | masukkan = to put something in | masukkan ＝ 〜を入れる | masukkan = to put something in |  |
+| `ms-change-14.options[1].why` | masukkan fits: someone makes the change happen. | masukkan が合います。だれかがその変化を起こしています。 | masukkan fits. Someone causes the change. |  |
+| `ms-change-14.options[2].meaning` | masuk = to go in | masuk ＝ 入る | masuk = to go in |  |
+| `ms-change-14.options[2].why` | masuk can't take a thing after it. Someone does it here, so use masukkan. | masuk の後に「何を」は置けません。だれかがするので masukkan です。 | masuk can't be followed by an object. Someone does it, so masukkan. |  |
+| `ms-change-14.options[3].meaning` | memasuki = to enter a place, formal | memasuki ＝ （場所に）入る（改まって） | memasuki = to enter a place (formal) |  |
+| `ms-change-14.options[3].why` | memasuki is a real word, but it means something else. | memasuki は実際にある言葉ですが、意味がちがいます。 | memasuki is a real word but differs in meaning. |  |
+| `ms-change-14.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-15.options[1].meaning` | membangunkan = to wake someone; to develop | membangunkan ＝ 〜を起こす、開発する | membangunkan = to wake someone; to develop |  |
+| `ms-change-15.options[1].why` | membangunkan fits: someone makes the change happen. | membangunkan が合います。だれかがその変化を起こしています。 | membangunkan fits. Someone causes the change. |  |
+| `ms-change-15.options[2].meaning` | bangun = to wake up, to get up | bangun ＝ 起きる | bangun = to wake up |  |
+| `ms-change-15.options[2].why` | bangun can't take a thing after it. Someone does it here, so use membangunkan. | bangun の後に「何を」は置けません。だれかがするので membangunkan です。 | bangun can't be followed by an object. Someone does it, so membangunkan. |  |
+| `ms-change-15.options[3].meaning` | bangunan = a building | bangunan ＝ 建物 | bangunan = a building |  |
+| `ms-change-15.options[3].why` | bangunan is a noun. A verb is needed here. | bangunan は名詞です。ここには動詞が必要です。 | bangunan is a noun. A verb is needed here. |  |
+| `ms-change-15.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-16.options[1].meaning` | memindahkan = to move something | memindahkan ＝ 〜を移す | memindahkan = to move something |  |
+| `ms-change-16.options[1].why` | memindahkan fits: someone makes the change happen. | memindahkan が合います。だれかがその変化を起こしています。 | memindahkan fits. Someone causes the change. |  |
+| `ms-change-16.options[2].meaning` | pindah = to move to another place | pindah ＝ 引っ越す、移る | pindah = to move (oneself) |  |
+| `ms-change-16.options[2].why` | pindah can't take a thing after it. Someone does it here, so use memindahkan. | pindah の後に「何を」は置けません。だれかがするので memindahkan です。 | pindah can't be followed by an object. Someone does it, so memindahkan. |  |
+| `ms-change-16.options[3].meaning` | berpindah-randah = to keep moving from place to place | berpindah-randah ＝ 転々とする | berpindah-randah = to move around a lot |  |
+| `ms-change-16.options[3].why` | berpindah-randah is a real word, but it means something else. | berpindah-randah は実際にある言葉ですが、意味がちがいます。 | berpindah-randah is a real word but differs in meaning. |  |
+| `ms-change-16.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-17.options[1].meaning` | hidupkan = to switch something on | hidupkan ＝ 〜をつける、始動する | hidupkan = to switch something on |  |
+| `ms-change-17.options[1].why` | hidupkan fits: someone makes the change happen. | hidupkan が合います。だれかがその変化を起こしています。 | hidupkan fits. Someone causes the change. |  |
+| `ms-change-17.options[2].meaning` | hidup = to be on; to live | hidup ＝ （機械が）つく、生きる | hidup = to come on (machine); to live |  |
+| `ms-change-17.options[2].why` | hidup can't take a thing after it. Someone does it here, so use hidupkan. | hidup の後に「何を」は置けません。だれかがするので hidupkan です。 | hidup can't be followed by an object. Someone does it, so hidupkan. |  |
+| `ms-change-17.options[3].meaning` | kehidupan = life | kehidupan ＝ 生活 | kehidupan = life |  |
+| `ms-change-17.options[3].why` | kehidupan is a noun. A verb is needed here. | kehidupan は名詞です。ここには動詞が必要です。 | kehidupan is a noun. A verb is needed here. |  |
+| `ms-change-17.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-18.options[1].meaning` | memberhentikan = to bring a vehicle to a stop | memberhentikan ＝ （車を）止める | memberhentikan = to stop (a vehicle) |  |
+| `ms-change-18.options[1].why` | memberhentikan fits: someone makes the change happen. | memberhentikan が合います。だれかがその変化を起こしています。 | memberhentikan fits. Someone causes the change. |  |
+| `ms-change-18.options[2].meaning` | berhenti = to stop | berhenti ＝ 止まる | berhenti = to stop (intransitive) |  |
+| `ms-change-18.options[2].why` | berhenti can't take a thing after it. Someone does it here, so use memberhentikan. | berhenti の後に「何を」は置けません。だれかがするので memberhentikan です。 | berhenti can't be followed by an object. Someone does it, so memberhentikan. |  |
+| `ms-change-18.options[3].meaning` | perhentian = a stop, a bus stop | perhentian ＝ 停留所 | perhentian = a stop |  |
+| `ms-change-18.options[3].why` | perhentian is a noun. A verb is needed here. | perhentian は名詞です。ここには動詞が必要です。 | perhentian is a noun. A verb is needed here. |  |
+| `ms-change-18.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-19.options[1].meaning` | padamkan lampu = switch off the light | padamkan lampu ＝ 明かりを消す | padamkan lampu = turn off the light |  |
+| `ms-change-19.options[1].why` | padamkan lampu fits: someone makes the change happen. | padamkan lampu が合います。だれかがその変化を起こしています。 | padamkan lampu fits. Someone causes the change. |  |
+| `ms-change-19.options[2].meaning` | terpadam lampu = a wrong order for "the light went off" | terpadam lampu ＝ 「明かりが消えた」のまちがった語順 | terpadam lampu = wrong order for "the light went out" |  |
+| `ms-change-19.options[2].why` | terpadam lampu can't take a thing after it. Someone does it here, so use padamkan lampu. | terpadam lampu の後に「何を」は置けません。だれかがするので padamkan lampu です。 | terpadam lampu can't be followed by an object. Someone does it, so padamkan lampu. |  |
+| `ms-change-19.options[3].meaning` | pemadam lampu = something that puts out lights | pemadam lampu ＝ 明かりを消す物 | pemadam lampu = a thing that puts out lights |  |
+| `ms-change-19.options[3].why` | pemadam lampu is a noun. A verb is needed here. | pemadam lampu は名詞です。ここには動詞が必要です。 | pemadam lampu is a noun. A verb is needed here. |  |
+| `ms-change-19.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-20.options[1].meaning` | menaikkan = to raise something | menaikkan ＝ 〜を上げる | menaikkan = to raise something |  |
+| `ms-change-20.options[1].why` | menaikkan fits: someone makes the change happen. | menaikkan が合います。だれかがその変化を起こしています。 | menaikkan fits. Someone causes the change. |  |
+| `ms-change-20.options[2].meaning` | menaiki = to ride, to climb | menaiki ＝ 〜に乗る、登る | menaiki = to ride, climb |  |
+| `ms-change-20.options[2].why` | menaiki is a real word, but it means something else. | menaiki は実際にある言葉ですが、意味がちがいます。 | menaiki is a real word but differs in meaning. |  |
+| `ms-change-20.options[3].meaning` | dinaikkan = raised by someone | dinaikkan ＝ 上げられた | dinaikkan = raised (by someone) |  |
+| `ms-change-20.options[3].why` | dinaikkan hides the doer, but the sentence has a doer as its subject. | dinaikkan は「される」形です。この文の主語は、する人です。 | dinaikkan is the passive form. The subject here is the doer. |  |
+| `ms-change-20.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-21.options[1].meaning` | menurunkan = to lower something | menurunkan ＝ 〜を下げる | menurunkan = to lower something |  |
+| `ms-change-21.options[1].why` | menurunkan fits: someone makes the change happen. | menurunkan が合います。だれかがその変化を起こしています。 | menurunkan fits. Someone causes the change. |  |
+| `ms-change-21.options[2].meaning` | turun = to go down | turun ＝ 下がる、降りる | turun = to go down |  |
+| `ms-change-21.options[2].why` | turun can't take a thing after it. Someone does it here, so use menurunkan. | turun の後に「何を」は置けません。だれかがするので menurunkan です。 | turun can't be followed by an object. Someone does it, so menurunkan. |  |
+| `ms-change-21.options[3].meaning` | menuruni = to go down a slope or stairs | menuruni ＝ （坂や階段を）降りる | menuruni = to descend (a slope, stairs) |  |
+| `ms-change-21.options[3].why` | menuruni is a real word, but it means something else. | menuruni は実際にある言葉ですが、意味がちがいます。 | menuruni is a real word but differs in meaning. |  |
+| `ms-change-21.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-22.options[1].meaning` | menghentikan = to stop something | menghentikan ＝ 〜を止める | menghentikan = to stop something |  |
+| `ms-change-22.options[1].why` | menghentikan fits: someone makes the change happen. | menghentikan が合います。だれかがその変化を起こしています。 | menghentikan fits. Someone causes the change. |  |
+| `ms-change-22.options[2].meaning` | dihentikan = stopped by someone | dihentikan ＝ 止められた | dihentikan = stopped (by someone) |  |
+| `ms-change-22.options[2].why` | dihentikan hides the doer, but the sentence has a doer as its subject. | dihentikan は「される」形です。この文の主語は、する人です。 | dihentikan is the passive form. The subject here is the doer. |  |
+| `ms-change-22.options[3].meaning` | perhentian = a stop, a bus stop | perhentian ＝ 停留所 | perhentian = a stop |  |
+| `ms-change-22.options[3].why` | perhentian is a noun. A verb is needed here. | perhentian は名詞です。ここには動詞が必要です。 | perhentian is a noun. A verb is needed here. |  |
+| `ms-change-22.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-23.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-24.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-25.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-26.options[1].meaning` | terkunci = locked, in a locked state | terkunci ＝ 鍵がかかっている | terkunci = in a locked state |  |
+| `ms-change-26.options[1].why` | terkunci fits: it tells you how the thing is. | terkunci が合います。物の状態を表しています。 | terkunci fits. It shows the state of the thing. |  |
+| `ms-change-26.options[2].meaning` | mengunci = to lock something | mengunci ＝ 〜に鍵をかける | mengunci = to lock something |  |
+| `ms-change-26.options[2].why` | mengunci needs a thing after it. Here nobody is said to do it. | mengunci の後には「何を」が必要です。ここではだれがするか言っていません。 | mengunci needs an object after it. Here no doer is stated. |  |
+| `ms-change-26.options[3].meaning` | penguncian = the act of locking | penguncian ＝ 鍵をかけること | penguncian = the act of locking |  |
+| `ms-change-26.options[3].why` | penguncian is a noun. A verb is needed here. | penguncian は名詞です。ここには動詞が必要です。 | penguncian is a noun. A verb is needed here. |  |
+| `ms-change-26.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-27.options[1].meaning` | tertulis = written there | tertulis ＝ 書いてある | tertulis = is written there |  |
+| `ms-change-27.options[1].why` | tertulis fits: it tells you how the thing is. | tertulis が合います。物の状態を表しています。 | tertulis fits. It shows the state of the thing. |  |
+| `ms-change-27.options[2].meaning` | menulis = to write | menulis ＝ 書く | menulis = to write |  |
+| `ms-change-27.options[2].why` | menulis needs a thing after it. Here nobody is said to do it. | menulis の後には「何を」が必要です。ここではだれがするか言っていません。 | menulis needs an object after it. Here no doer is stated. |  |
+| `ms-change-27.options[3].meaning` | penulis = a writer | penulis ＝ 書く人、作家 | penulis = a writer |  |
+| `ms-change-27.options[3].why` | penulis is a noun. A verb is needed here. | penulis は名詞です。ここには動詞が必要です。 | penulis is a noun. A verb is needed here. |  |
+| `ms-change-27.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-28.options[1].meaning` | rosak = broken, out of order | rosak ＝ 壊れている | rosak = broken |  |
+| `ms-change-28.options[1].why` | rosak fits: it tells you how the thing is. | rosak が合います。物の状態を表しています。 | rosak fits. It shows the state of the thing. |  |
+| `ms-change-28.options[2].meaning` | merosakkan = to damage something | merosakkan ＝ 〜を壊す | merosakkan = to damage something |  |
+| `ms-change-28.options[2].why` | merosakkan needs a thing after it. Here nobody is said to do it. | merosakkan の後には「何を」が必要です。ここではだれがするか言っていません。 | merosakkan needs an object after it. Here no doer is stated. |  |
+| `ms-change-28.options[3].meaning` | kerosakan = damage | kerosakan ＝ 故障、損害 | kerosakan = damage |  |
+| `ms-change-28.options[3].why` | kerosakan is a noun. A verb is needed here. | kerosakan は名詞です。ここには動詞が必要です。 | kerosakan is a noun. A verb is needed here. |  |
+| `ms-change-28.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-29.options[1].meaning` | terletak = located | terletak ＝ 〜にある、位置している | terletak = located |  |
+| `ms-change-29.options[1].why` | terletak fits: it tells you how the thing is. | terletak が合います。物の状態を表しています。 | terletak fits. It shows the state of the thing. |  |
+| `ms-change-29.options[2].meaning` | meletakkan = to put something | meletakkan ＝ 〜を置く | meletakkan = to put something |  |
+| `ms-change-29.options[2].why` | meletakkan needs a thing after it. Here nobody is said to do it. | meletakkan の後には「何を」が必要です。ここではだれがするか言っていません。 | meletakkan needs an object after it. Here no doer is stated. |  |
+| `ms-change-29.options[3].meaning` | letaknya = its position | letaknya ＝ 位置 | letaknya = its position |  |
+| `ms-change-29.options[3].why` | letaknya means its position. The sentence still needs a word for "is located". | letaknya は「その位置」です。「〜にある」を表す言葉が必要です。 | letaknya is "its position". A word for "is located" is needed. |  |
+| `ms-change-29.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-30.options[1].meaning` | tersusun = in good order | tersusun ＝ きちんと並んでいる | tersusun = neatly arranged |  |
+| `ms-change-30.options[1].why` | tersusun fits: it tells you how the thing is. | tersusun が合います。物の状態を表しています。 | tersusun fits. It shows the state of the thing. |  |
+| `ms-change-30.options[2].meaning` | menyusun = to arrange something | menyusun ＝ 〜を並べる | menyusun = to arrange something |  |
+| `ms-change-30.options[2].why` | menyusun needs a thing after it. Here nobody is said to do it. | menyusun の後には「何を」が必要です。ここではだれがするか言っていません。 | menyusun needs an object after it. Here no doer is stated. |  |
+| `ms-change-30.options[3].meaning` | susunan = an arrangement | susunan ＝ 並び | susunan = an arrangement |  |
+| `ms-change-30.options[3].why` | susunan is a noun. A verb is needed here. | susunan は名詞です。ここには動詞が必要です。 | susunan is a noun. A verb is needed here. |  |
+| `ms-change-30.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-31.options[1].meaning` | tersangkut = stuck | tersangkut ＝ 引っかかって動けない | tersangkut = stuck |  |
+| `ms-change-31.options[1].why` | tersangkut fits: it tells you how the thing is. | tersangkut が合います。物の状態を表しています。 | tersangkut fits. It shows the state of the thing. |  |
+| `ms-change-31.options[2].meaning` | menyangkut = to hang something; to concern | menyangkut ＝ 〜を引っかける、〜に関する | menyangkut = to hang something; to concern |  |
+| `ms-change-31.options[2].why` | menyangkut is a real word, but it means something else. | menyangkut は実際にある言葉ですが、意味がちがいます。 | menyangkut is a real word but differs in meaning. |  |
+| `ms-change-31.options[3].meaning` | sangkutan = a hook, a peg | sangkutan ＝ かけるところ | sangkutan = a hook |  |
+| `ms-change-31.options[3].why` | sangkutan is a noun. A verb is needed here. | sangkutan は名詞です。ここには動詞が必要です。 | sangkutan is a noun. A verb is needed here. |  |
+| `ms-change-31.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-32.options[1].meaning` | siap = ready, finished | siap ＝ できている | siap = ready, finished |  |
+| `ms-change-32.options[1].why` | siap fits: it tells you how the thing is. | siap が合います。物の状態を表しています。 | siap fits. It shows the state of the thing. |  |
+| `ms-change-32.options[2].meaning` | persiapan = preparations | persiapan ＝ 準備 | persiapan = preparations |  |
+| `ms-change-32.options[2].why` | persiapan is a noun. A verb is needed here. | persiapan は名詞です。ここには動詞が必要です。 | persiapan is a noun. A verb is needed here. |  |
+| `ms-change-32.options[3].meaning` | bersiap = to get oneself ready | bersiap ＝ 身支度をする | bersiap = to get oneself ready |  |
+| `ms-change-32.options[3].why` | bersiap is a real word, but it means something else. | bersiap は実際にある言葉ですが、意味がちがいます。 | bersiap is a real word but differs in meaning. |  |
+| `ms-change-32.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-33.options[1].meaning` | terpasang = fitted; switched on | terpasang ＝ 取り付けてある、ついている | terpasang = fitted; on |  |
+| `ms-change-33.options[1].why` | terpasang fits: it tells you how the thing is. | terpasang が合います。物の状態を表しています。 | terpasang fits. It shows the state of the thing. |  |
+| `ms-change-33.options[2].meaning` | pemasangan = installation | pemasangan ＝ 取り付け | pemasangan = installation |  |
+| `ms-change-33.options[2].why` | pemasangan is a noun. A verb is needed here. | pemasangan は名詞です。ここには動詞が必要です。 | pemasangan is a noun. A verb is needed here. |  |
+| `ms-change-33.options[3].meaning` | berpasang = to be in pairs | berpasang ＝ 二つで組になっている | berpasang = to be in pairs |  |
+| `ms-change-33.options[3].why` | berpasang is a real word, but it means something else. | berpasang は実際にある言葉ですが、意味がちがいます。 | berpasang is a real word but differs in meaning. |  |
+| `ms-change-33.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-34.options[1].meaning` | tertutup = closed, in a closed state | tertutup ＝ 閉まっている | tertutup = in a closed state |  |
+| `ms-change-34.options[1].why` | tertutup fits: it tells you how the thing is. | tertutup が合います。物の状態を表しています。 | tertutup fits. It shows the state of the thing. |  |
+| `ms-change-34.options[2].meaning` | menutup = to close something | menutup ＝ 〜を閉める | menutup = to close something |  |
+| `ms-change-34.options[2].why` | menutup needs a thing after it. Here nobody is said to do it. | menutup の後には「何を」が必要です。ここではだれがするか言っていません。 | menutup needs an object after it. Here no doer is stated. |  |
+| `ms-change-34.options[3].meaning` | penutup = a lid; a closing | penutup ＝ ふた、結び | penutup = a lid; an ending |  |
+| `ms-change-34.options[3].why` | penutup is a noun. A verb is needed here. | penutup は名詞です。ここには動詞が必要です。 | penutup is a noun. A verb is needed here. |  |
+| `ms-change-34.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-35.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-36.rule` | ter- shows how something is now: terkunci, tertutup. di- says that someone did it: dikunci, ditutup. | ter- は今の状態を表します：terkunci（鍵がかかっている）。di- はだれかがしたことを表します：dikunci（鍵をかけられた）。 | ter- shows the present state: terkunci (is locked). di- shows someone did it: dikunci (was locked). |  |
+| `ms-change-37.options[1].meaning` | terpijak = stepped on by accident | terpijak ＝ うっかり踏んだ | terpijak = stepped on by accident |  |
+| `ms-change-37.options[1].why` | terpijak fits: it shows whether it was an accident or your own act. | terpijak が合います。うっかりか、自分がしたことかを正しく表しています。 | terpijak fits. It rightly shows whether an accident or one's own act. |  |
+| `ms-change-37.options[2].meaning` | memijak = to step on something, on purpose | memijak ＝ 〜を踏む | memijak = to step on something |  |
+| `ms-change-37.options[2].why` | memijak says it was done on purpose. Here it was an accident. | memijak だと、わざとしたことになります。ここではうっかりです。 | memijak would mean on purpose. Here it's by accident. |  |
+| `ms-change-37.options[3].meaning` | dipijak = stepped on by someone | dipijak ＝ 踏まれた | dipijak = was stepped on |  |
+| `ms-change-37.options[3].why` | dipijak hides the doer, but the sentence has a doer as its subject. | dipijak は「される」形です。この文の主語は、する人です。 | dipijak is the passive form. The subject here is the doer. |  |
+| `ms-change-37.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-38.options[1].meaning` | terlupa = forgot without meaning to | terlupa ＝ うっかり忘れた | terlupa = forgot unintentionally |  |
+| `ms-change-38.options[1].why` | terlupa fits: it shows whether it was an accident or your own act. | terlupa が合います。うっかりか、自分がしたことかを正しく表しています。 | terlupa fits. It rightly shows whether an accident or one's own act. |  |
+| `ms-change-38.options[2].meaning` | pelupa = a forgetful person | pelupa ＝ 忘れっぽい人 | pelupa = a forgetful person |  |
+| `ms-change-38.options[2].why` | pelupa is a noun. A verb is needed here. | pelupa は名詞です。ここには動詞が必要です。 | pelupa is a noun. A verb is needed here. |  |
+| `ms-change-38.options[3].meaning` | dilupakan = forgotten by someone | dilupakan ＝ 忘れられた | dilupakan = was forgotten |  |
+| `ms-change-38.options[3].why` | dilupakan hides the doer, but the sentence has a doer as its subject. | dilupakan は「される」形です。この文の主語は、する人です。 | dilupakan is the passive form. The subject here is the doer. |  |
+| `ms-change-38.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-39.options[1].meaning` | tertumpahkan = spilt by accident | tertumpahkan ＝ うっかりこぼした | tertumpahkan = spilt by accident |  |
+| `ms-change-39.options[1].why` | tertumpahkan fits: it shows whether it was an accident or your own act. | tertumpahkan が合います。うっかりか、自分がしたことかを正しく表しています。 | tertumpahkan fits. It rightly shows whether an accident or one's own act. |  |
+| `ms-change-39.options[2].meaning` | menumpahkan = to spill something, on purpose | menumpahkan ＝ 〜を（わざと）こぼす | menumpahkan = to spill something (on purpose) |  |
+| `ms-change-39.options[2].why` | menumpahkan says it was done on purpose. Here it was an accident. | menumpahkan だと、わざとしたことになります。ここではうっかりです。 | menumpahkan would mean on purpose. Here it's by accident. |  |
+| `ms-change-39.options[3].meaning` | tumpahan = something spilt | tumpahan ＝ こぼれたもの | tumpahan = a spill |  |
+| `ms-change-39.options[3].why` | tumpahan is a noun. A verb is needed here. | tumpahan は名詞です。ここには動詞が必要です。 | tumpahan is a noun. A verb is needed here. |  |
+| `ms-change-39.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-40.options[1].meaning` | tertukar = swapped by mistake | tertukar ＝ まちがって入れかわった | tertukar = swapped by mistake |  |
+| `ms-change-40.options[1].why` | tertukar fits: it shows whether it was an accident or your own act. | tertukar が合います。うっかりか、自分がしたことかを正しく表しています。 | tertukar fits. It rightly shows whether an accident or one's own act. |  |
+| `ms-change-40.options[2].meaning` | menukar = to exchange something | menukar ＝ 〜を取りかえる | menukar = to exchange something |  |
+| `ms-change-40.options[2].why` | menukar needs a thing after it. Here nobody is said to do it. | menukar の後には「何を」が必要です。ここではだれがするか言っていません。 | menukar needs an object after it. Here no doer is stated. |  |
+| `ms-change-40.options[3].meaning` | penukaran = an exchange | penukaran ＝ 交換 | penukaran = an exchange |  |
+| `ms-change-40.options[3].why` | penukaran is a noun. A verb is needed here. | penukaran は名詞です。ここには動詞が必要です。 | penukaran is a noun. A verb is needed here. |  |
+| `ms-change-40.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-41.options[1].meaning` | saya terpadamkan = I deleted it by accident | saya terpadamkan ＝ うっかり消してしまった | saya terpadamkan = I deleted it by accident |  |
+| `ms-change-41.options[1].why` | saya terpadamkan fits: it shows whether it was an accident or your own act. | saya terpadamkan が合います。うっかりか、自分がしたことかを正しく表しています。 | saya terpadamkan fits. It rightly shows whether an accident or one's own act. |  |
+| `ms-change-41.options[2].meaning` | fail itu dipadamkan orang = someone deleted the file | fail itu dipadamkan orang ＝ だれかがファイルを消した | fail itu dipadamkan orang = someone deleted the file |  |
+| `ms-change-41.options[2].why` | fail itu dipadamkan orang sounds as if nobody is responsible. To own up, say who did it. | fail itu dipadamkan orang だと、だれの責任でもないように聞こえます。認めるなら、だれがしたか言います。 | fail itu dipadamkan orang sounds as if no one is responsible. To admit it, say who did it. |  |
+| `ms-change-41.options[3].meaning` | fail itu memadamkan = the file deletes something | fail itu memadamkan ＝ ファイルが何かを消す | fail itu memadamkan = the file deletes something |  |
+| `ms-change-41.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-change-41.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-42.options[1].meaning` | Terdapat kesilapan = there is a mistake | Terdapat kesilapan ＝ まちがいがある | Terdapat kesilapan = there is a mistake |  |
+| `ms-change-42.options[1].why` | Terdapat kesilapan fits: it shows whether it was an accident or your own act. | Terdapat kesilapan が合います。うっかりか、自分がしたことかを正しく表しています。 | Terdapat kesilapan fits. It rightly shows whether an accident or one's own act. |  |
+| `ms-change-42.options[2].meaning` | Tuan membuat kesilapan = you made a mistake | Tuan membuat kesilapan ＝ そちらがまちがえた | Tuan membuat kesilapan = you made a mistake |  |
+| `ms-change-42.options[2].why` | This puts the blame on the client. | お客様のせいにする言い方です。 | This puts the blame on the client. |  |
+| `ms-change-42.options[3].meaning` | Kesilapan membuat = a wrong order | Kesilapan membuat ＝ まちがった語順 | Kesilapan membuat = wrong order |  |
+| `ms-change-42.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-change-42.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-43.options[1].meaning` | terlanggar = bumped into by accident | terlanggar ＝ うっかりぶつかった | terlanggar = bumped by accident |  |
+| `ms-change-43.options[1].why` | terlanggar fits: it shows whether it was an accident or your own act. | terlanggar が合います。うっかりか、自分がしたことかを正しく表しています。 | terlanggar fits. It rightly shows whether an accident or one's own act. |  |
+| `ms-change-43.options[2].meaning` | pelanggaran = a collision; a breach | pelanggaran ＝ 衝突、違反 | pelanggaran = a collision; a violation |  |
+| `ms-change-43.options[2].why` | pelanggaran is a noun. A verb is needed here. | pelanggaran は名詞です。ここには動詞が必要です。 | pelanggaran is a noun. A verb is needed here. |  |
+| `ms-change-43.options[3].meaning` | dilanggar = hit by someone | dilanggar ＝ ぶつけられた | dilanggar = was hit |  |
+| `ms-change-43.options[3].why` | dilanggar hides the doer, but the sentence has a doer as its subject. | dilanggar は「される」形です。この文の主語は、する人です。 | dilanggar is the passive form. The subject here is the doer. |  |
+| `ms-change-43.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-44.options[1].meaning` | Kami telah membuat kesilapan. = we made a mistake | Kami telah membuat kesilapan. ＝ 私たちがまちがえました | Kami telah membuat kesilapan. = we made a mistake |  |
+| `ms-change-44.options[1].why` | Kami telah membuat kesilapan. fits: it shows whether it was an accident or your own act. | Kami telah membuat kesilapan. が合います。うっかりか、自分がしたことかを正しく表しています。 | Kami telah membuat kesilapan. fits. It rightly shows whether an accident or one's own act. |  |
+| `ms-change-44.options[2].meaning` | Kesilapan itu membuat kami. = a sentence with no sense | Kesilapan itu membuat kami. ＝ 意味の通らない文 | Kesilapan itu membuat kami. = a sentence without meaning |  |
+| `ms-change-44.options[2].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-change-44.options[3].meaning` | Tuan telah tersalah. = you made a mistake | Tuan telah tersalah. ＝ そちらがまちがえました | Tuan telah tersalah. = you made a mistake |  |
+| `ms-change-44.options[3].why` | This puts the blame on the client. | お客様のせいにする言い方です。 | This puts the blame on the client. |  |
+| `ms-change-44.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-45.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-46.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-47.rule` | ter- before the action says you didn't mean it: Saya terpijak kaki awak. To own up, name yourself as the doer. | 動作の前の ter- は「わざとではない」という意味です：Saya terpijak kaki awak。自分の責任を認めるときは、自分を主語にします。 | ter- before the action means "not on purpose": Saya terpijak kaki awak. To admit responsibility, make yourself the subject. |  |
+| `ms-change-48.options[1].meaning` | mengurangkan = to make something less | mengurangkan ＝ 〜を減らす | mengurangkan = to reduce something |  |
+| `ms-change-48.options[1].why` | mengurangkan fits: someone makes the change happen. | mengurangkan が合います。だれかがその変化を起こしています。 | mengurangkan fits. Someone causes the change. |  |
+| `ms-change-48.options[2].meaning` | berkurang = to become less | berkurang ＝ 減る | berkurang = to decrease (intransitive) |  |
+| `ms-change-48.options[2].why` | berkurang can't take a thing after it. Someone does it here, so use mengurangkan. | berkurang の後に「何を」は置けません。だれかがするので mengurangkan です。 | berkurang can't be followed by an object. Someone does it, so mengurangkan. |  |
+| `ms-change-48.options[3].meaning` | kekurangan = a shortage; to be short of | kekurangan ＝ 不足、〜が足りない | kekurangan = a shortage |  |
+| `ms-change-48.options[3].why` | kekurangan is a noun. A verb is needed here. | kekurangan は名詞です。ここには動詞が必要です。 | kekurangan is a noun. A verb is needed here. |  |
+| `ms-change-48.rule` | Add -kan to a word for a change and it means "make it happen": naik goes up, menaikkan raises something. | 変化を表す言葉に -kan をつけると「そうさせる」になります：naik＝上がる、menaikkan＝上げる。 | Adding -kan to a change word means "cause it": naik = go up, menaikkan = raise. |  |
+| `ms-change-49.options[1].meaning` | bermula = to begin, with no doer | bermula ＝ 始まる | bermula = to begin (intransitive) |  |
+| `ms-change-49.options[1].why` | bermula fits: it matches who or what the sentence is about. | bermula が合います。だれが、何がという主語に合っています。 | bermula fits. It matches the subject, who or what. |  |
+| `ms-change-49.options[2].meaning` | permulaan = the beginning | permulaan ＝ 始まり | permulaan = the beginning |  |
+| `ms-change-49.options[2].why` | permulaan is a noun. A verb is needed here. | permulaan は名詞です。ここには動詞が必要です。 | permulaan is a noun. A verb is needed here. |  |
+| `ms-change-49.options[3].meaning` | pemula = a beginner | pemula ＝ 初心者 | pemula = a beginner |  |
+| `ms-change-49.options[3].why` | pemula is a noun. A verb is needed here. | pemula は名詞です。ここには動詞が必要です。 | pemula is a noun. A verb is needed here. |  |
+| `ms-change-49.rule` | meN- needs a doer and a thing: Ali membuka pintu. With no doer, use the plain word, ber- or ter-: Pintu terbuka. | meN- は「だれが何を」が必要です：Ali membuka pintu。だれがしたか言わないときは、もとの形か ber-、ter- です：Pintu terbuka。 | meN- needs who does what: Ali membuka pintu. When not saying who, the plain form, ber- or ter-: Pintu terbuka. |  |
+
+## focus (ms): ms-describing
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ms-describing.title` | Describing: feelings, manner, degree | 気持ち・様子・程度を言う | Saying feelings, manner, degree | Menghuraikan: perasaan, cara, darjah |
+| `ms-describing.summary` | bosan or membosankan, dengan cepat, terlalu or cukup, nampaknya, macam. Say how something is, how it is done, and how it seems. | bosan と membosankan、dengan cepat、terlalu と cukup、nampaknya、macam。物の様子、やり方、「〜そうだ・〜みたいだ」を言います。 | bosan vs membosankan, dengan cepat, terlalu vs cukup, nampaknya, macam. How things are, how done, how they seem. | bosan atau membosankan, dengan cepat, terlalu atau cukup, nampaknya, macam: keadaan sesuatu, cara dilakukan, dan bagaimana ia kelihatan. |
+| `ms-describing.topics.feelings` | Bored or boring? | 「退屈した」か「退屈な」か | "Bored" or "boring"? | Bosan atau membosankan? |
+| `ms-describing.topics.adverbs` | How it is done: dengan, secara | どうやって：dengan・secara | How: dengan, secara | Cara: dengan, secara |
+| `ms-describing.topics.degree` | Too, enough, quite, so ... that | 〜すぎる・十分・かなり・とても〜ので | Too, enough, quite, so...that | Terlalu, cukup, agak, begitu ... sehingga |
+| `ms-describing.topics.seems` | It looks, sounds, seems, like | 〜そう・〜みたい・〜ようだ | Looks, seems, like | Nampak, macam, seolah-olah |
+| `ms-describing.topics.order` | Which word goes where | 言葉の順番 | Word order | Susunan kata |
+| `ms-describing-01.options[1].meaning` | bosan = bored | bosan ＝ 退屈した | bosan = bored |  |
+| `ms-describing-01.options[1].why` | bosan fits: it matches the person who feels, or the thing that causes the feeling. | bosan が合います。感じる人か、そうさせる物かに合っています。 | bosan fits: matches the one who feels or the thing causing it. |  |
+| `ms-describing-01.options[2].meaning` | membosankan = boring | membosankan ＝ 退屈な、退屈させる | membosankan = boring |  |
+| `ms-describing-01.options[2].why` | membosankan is for the thing that causes the feeling. Here it is the person. | membosankan はそう感じさせる物に使います。ここは人です。 | membosankan is for the thing causing the feeling. Here it's a person. |  |
+| `ms-describing-01.options[3].meaning` | kebosanan = boredom | kebosanan ＝ 退屈（名詞） | kebosanan = boredom |  |
+| `ms-describing-01.options[3].why` | kebosanan is a noun. A describing word is needed here. | kebosanan は名詞です。ここには様子を表す言葉が必要です。 | kebosanan is a noun. A describing word is needed here. |  |
+| `ms-describing-01.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-02.options[1].meaning` | memenatkan = tiring | memenatkan ＝ 疲れさせる | memenatkan = tiring |  |
+| `ms-describing-02.options[1].why` | memenatkan fits: it matches the person who feels, or the thing that causes the feeling. | memenatkan が合います。感じる人か、そうさせる物かに合っています。 | memenatkan fits: matches the one who feels or the thing causing it. |  |
+| `ms-describing-02.options[2].meaning` | penat = tired | penat ＝ 疲れた | penat = tired |  |
+| `ms-describing-02.options[2].why` | penat is for the person who feels. Here it is the thing. | penat は感じる人に使います。ここは物です。 | penat is for the person who feels. Here it's a thing. |  |
+| `ms-describing-02.options[3].meaning` | kepenatan = tiredness | kepenatan ＝ 疲れ | kepenatan = fatigue |  |
+| `ms-describing-02.options[3].why` | kepenatan is a noun. A describing word is needed here. | kepenatan は名詞です。ここには様子を表す言葉が必要です。 | kepenatan is a noun. A describing word is needed here. |  |
+| `ms-describing-02.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-03.options[1].meaning` | terkejut = surprised | terkejut ＝ おどろいた | terkejut = surprised |  |
+| `ms-describing-03.options[1].why` | terkejut fits: it matches the person who feels, or the thing that causes the feeling. | terkejut が合います。感じる人か、そうさせる物かに合っています。 | terkejut fits: matches the one who feels or the thing causing it. |  |
+| `ms-describing-03.options[2].meaning` | mengejutkan = surprising; to wake someone | mengejutkan ＝ おどろくような、（人を）起こす | mengejutkan = surprising; to wake someone |  |
+| `ms-describing-03.options[2].why` | mengejutkan is for the thing that causes the feeling. Here it is the person. | mengejutkan はそう感じさせる物に使います。ここは人です。 | mengejutkan is for the thing causing the feeling. Here it's a person. |  |
+| `ms-describing-03.options[3].meaning` | kejutan = a surprise | kejutan ＝ サプライズ | kejutan = a surprise |  |
+| `ms-describing-03.options[3].why` | kejutan is a noun. A describing word is needed here. | kejutan は名詞です。ここには様子を表す言葉が必要です。 | kejutan is a noun. A describing word is needed here. |  |
+| `ms-describing-03.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-04.options[1].meaning` | mengelirukan = confusing | mengelirukan ＝ 紛らわしい | mengelirukan = confusing |  |
+| `ms-describing-04.options[1].why` | mengelirukan fits: it matches the person who feels, or the thing that causes the feeling. | mengelirukan が合います。感じる人か、そうさせる物かに合っています。 | mengelirukan fits: matches the one who feels or the thing causing it. |  |
+| `ms-describing-04.options[2].meaning` | keliru = confused | keliru ＝ 混乱した | keliru = confused |  |
+| `ms-describing-04.options[2].why` | keliru is for the person who feels. Here it is the thing. | keliru は感じる人に使います。ここは物です。 | keliru is for the person who feels. Here it's a thing. |  |
+| `ms-describing-04.options[3].meaning` | kekeliruan = a mix-up | kekeliruan ＝ 混乱（名詞） | kekeliruan = confusion |  |
+| `ms-describing-04.options[3].why` | kekeliruan is a noun. A describing word is needed here. | kekeliruan は名詞です。ここには様子を表す言葉が必要です。 | kekeliruan is a noun. A describing word is needed here. |  |
+| `ms-describing-04.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-05.options[1].meaning` | berminat = interested | berminat ＝ 興味がある | berminat = interested |  |
+| `ms-describing-05.options[1].why` | berminat fits: it matches the person who feels, or the thing that causes the feeling. | berminat が合います。感じる人か、そうさせる物かに合っています。 | berminat fits: matches the one who feels or the thing causing it. |  |
+| `ms-describing-05.options[2].meaning` | menarik = interesting; to pull | menarik ＝ おもしろい、引く | menarik = interesting; to pull |  |
+| `ms-describing-05.options[2].why` | menarik is for the thing that causes the feeling. Here it is the person. | menarik はそう感じさせる物に使います。ここは人です。 | menarik is for the thing causing the feeling. Here it's a person. |  |
+| `ms-describing-05.options[3].meaning` | tarikan = an attraction | tarikan ＝ 魅力、見どころ | tarikan = an attraction |  |
+| `ms-describing-05.options[3].why` | tarikan is a noun. A describing word is needed here. | tarikan は名詞です。ここには様子を表す言葉が必要です。 | tarikan is a noun. A describing word is needed here. |  |
+| `ms-describing-05.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-06.options[1].meaning` | menakutkan = frightening | menakutkan ＝ 怖い、怖がらせる | menakutkan = frightening |  |
+| `ms-describing-06.options[1].why` | menakutkan fits: it matches the person who feels, or the thing that causes the feeling. | menakutkan が合います。感じる人か、そうさせる物かに合っています。 | menakutkan fits: matches the one who feels or the thing causing it. |  |
+| `ms-describing-06.options[2].meaning` | ketakutan = fear | ketakutan ＝ 恐怖 | ketakutan = fear |  |
+| `ms-describing-06.options[2].why` | ketakutan is a noun. A describing word is needed here. | ketakutan は名詞です。ここには様子を表す言葉が必要です。 | ketakutan is a noun. A describing word is needed here. |  |
+| `ms-describing-06.options[3].meaning` | ditakuti = feared by people | ditakuti ＝ 恐れられている | ditakuti = feared |  |
+| `ms-describing-06.options[3].why` | ditakuti has a different meaning here. | ditakuti はここでは意味がちがいます。 | ditakuti has a different meaning here. |  |
+| `ms-describing-06.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-07.options[1].meaning` | kecewa = disappointed | kecewa ＝ がっかりした | kecewa = disappointed |  |
+| `ms-describing-07.options[1].why` | kecewa fits: it matches the person who feels, or the thing that causes the feeling. | kecewa が合います。感じる人か、そうさせる物かに合っています。 | kecewa fits: matches the one who feels or the thing causing it. |  |
+| `ms-describing-07.options[2].meaning` | kekecewaan = disappointment | kekecewaan ＝ 失望 | kekecewaan = disappointment |  |
+| `ms-describing-07.options[2].why` | kekecewaan is a noun. A describing word is needed here. | kekecewaan は名詞です。ここには様子を表す言葉が必要です。 | kekecewaan is a noun. A describing word is needed here. |  |
+| `ms-describing-07.options[3].meaning` | dikecewa = a form that isn't used | dikecewa ＝ 使わない形 | dikecewa = a form not used |  |
+| `ms-describing-07.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-describing-07.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-08.options[1].meaning` | mengecewakan = disappointing | mengecewakan ＝ がっかりさせる、残念な | mengecewakan = disappointing |  |
+| `ms-describing-08.options[1].why` | mengecewakan fits: it matches the person who feels, or the thing that causes the feeling. | mengecewakan が合います。感じる人か、そうさせる物かに合っています。 | mengecewakan fits: matches the one who feels or the thing causing it. |  |
+| `ms-describing-08.options[2].meaning` | kecewa = disappointed | kecewa ＝ がっかりした | kecewa = disappointed |  |
+| `ms-describing-08.options[2].why` | kecewa is for the person who feels. Here it is the thing. | kecewa は感じる人に使います。ここは物です。 | kecewa is for the person who feels. Here it's a thing. |  |
+| `ms-describing-08.options[3].meaning` | kekecewaan = disappointment | kekecewaan ＝ 失望 | kekecewaan = disappointment |  |
+| `ms-describing-08.options[3].why` | kekecewaan is a noun. A describing word is needed here. | kekecewaan は名詞です。ここには様子を表す言葉が必要です。 | kekecewaan is a noun. A describing word is needed here. |  |
+| `ms-describing-08.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-09.options[1].meaning` | memuaskan = satisfying | memuaskan ＝ 満足のいく | memuaskan = satisfactory |  |
+| `ms-describing-09.options[1].why` | memuaskan fits: it matches the person who feels, or the thing that causes the feeling. | memuaskan が合います。感じる人か、そうさせる物かに合っています。 | memuaskan fits: matches the one who feels or the thing causing it. |  |
+| `ms-describing-09.options[2].meaning` | kepuasan = satisfaction | kepuasan ＝ 満足（名詞） | kepuasan = satisfaction |  |
+| `ms-describing-09.options[2].why` | kepuasan is a noun. A describing word is needed here. | kepuasan は名詞です。ここには様子を表す言葉が必要です。 | kepuasan is a noun. A describing word is needed here. |  |
+| `ms-describing-09.options[3].meaning` | berpuas = a form that isn't used alone | berpuas ＝ 一語では使わない形 | berpuas = not used alone |  |
+| `ms-describing-09.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-describing-09.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-10.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-11.rule` | The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan. | 人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。 | A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan. |  |
+| `ms-describing-12.options[1].meaning` | dengan jelas = clearly | dengan jelas ＝ はっきりと | dengan jelas = clearly |  |
+| `ms-describing-12.options[1].why` | dengan jelas tells how it is done. | dengan jelas がやり方・様子を表します。 | dengan jelas shows the manner. |  |
+| `ms-describing-12.options[2].meaning` | kejelasan = clarity | kejelasan ＝ 明瞭さ | kejelasan = clarity |  |
+| `ms-describing-12.options[2].why` | kejelasan is a noun. A describing word is needed here. | kejelasan は名詞です。ここには様子を表す言葉が必要です。 | kejelasan is a noun. A describing word is needed here. |  |
+| `ms-describing-12.options[3].meaning` | memperjelaskan = to explain, to make clear | memperjelaskan ＝ 説明する、はっきりさせる | memperjelaskan = to explain, clarify |  |
+| `ms-describing-12.options[3].why` | memperjelaskan has a different meaning here. | memperjelaskan はここでは意味がちがいます。 | memperjelaskan has a different meaning here. |  |
+| `ms-describing-12.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-13.options[1].meaning` | secara dalam talian = online | secara dalam talian ＝ オンラインで | secara dalam talian = online |  |
+| `ms-describing-13.options[1].why` | secara dalam talian tells how it is done. | secara dalam talian がやり方・様子を表します。 | secara dalam talian shows the manner. |  |
+| `ms-describing-13.options[2].meaning` | dengan dalam talian = a wrong phrase for "online" | dengan dalam talian ＝ 「オンラインで」のまちがった言い方 | dengan dalam talian = wrong phrase for "online" |  |
+| `ms-describing-13.options[2].why` | dengan is for a quality. For a method such as online, use secara. | dengan は様子に使います。「オンラインで」のような方法には secara です。 | dengan is for a quality. For a method like "online", secara. |  |
+| `ms-describing-13.options[3].meaning` | talian = a line | talian ＝ 回線 | talian = a line |  |
+| `ms-describing-13.options[3].why` | talian is a noun. A describing word is needed here. | talian は名詞です。ここには様子を表す言葉が必要です。 | talian is a noun. A describing word is needed here. |  |
+| `ms-describing-13.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-14.options[1].meaning` | dengan berhati-hati = carefully | dengan berhati-hati ＝ 気をつけて | dengan berhati-hati = carefully |  |
+| `ms-describing-14.options[1].why` | dengan berhati-hati tells how it is done. | dengan berhati-hati がやり方・様子を表します。 | dengan berhati-hati shows the manner. |  |
+| `ms-describing-14.options[2].meaning` | secara hati = by heart, not said | secara hati ＝ 言わない形 | secara hati = not said |  |
+| `ms-describing-14.options[2].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-describing-14.options[3].meaning` | perhatian = attention | perhatian ＝ 注意 | perhatian = attention |  |
+| `ms-describing-14.options[3].why` | perhatian is a noun. A describing word is needed here. | perhatian は名詞です。ここには様子を表す言葉が必要です。 | perhatian is a noun. A describing word is needed here. |  |
+| `ms-describing-14.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-15.options[1].meaning` | dengan lebat = heavily | dengan lebat ＝ 激しく | dengan lebat = heavily |  |
+| `ms-describing-15.options[1].why` | dengan lebat tells how it is done. | dengan lebat がやり方・様子を表します。 | dengan lebat shows the manner. |  |
+| `ms-describing-15.options[2].meaning` | kelebatan = thickness, density | kelebatan ＝ 茂り、濃さ | kelebatan = density |  |
+| `ms-describing-15.options[2].why` | kelebatan is a noun. A describing word is needed here. | kelebatan は名詞です。ここには様子を表す言葉が必要です。 | kelebatan is a noun. A describing word is needed here. |  |
+| `ms-describing-15.options[3].meaning` | melebatkan = to make thick or heavy | melebatkan ＝ 濃くする | melebatkan = to make thick |  |
+| `ms-describing-15.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-describing-15.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-16.options[1].meaning` | dengan baik = well | dengan baik ＝ 上手に | dengan baik = well |  |
+| `ms-describing-16.options[1].why` | dengan baik tells how it is done. | dengan baik がやり方・様子を表します。 | dengan baik shows the manner. |  |
+| `ms-describing-16.options[2].meaning` | membaiki = to repair | membaiki ＝ 直す | membaiki = to repair |  |
+| `ms-describing-16.options[2].why` | membaiki has a different meaning here. | membaiki はここでは意味がちがいます。 | membaiki has a different meaning here. |  |
+| `ms-describing-16.options[3].meaning` | terbaik = the best | terbaik ＝ いちばんいい | terbaik = the best |  |
+| `ms-describing-16.options[3].why` | terbaik has a different meaning here. | terbaik はここでは意味がちがいます。 | terbaik has a different meaning here. |  |
+| `ms-describing-16.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-17.options[1].meaning` | dengan cepat = quickly | dengan cepat ＝ 速く | dengan cepat = quickly |  |
+| `ms-describing-17.options[1].why` | dengan cepat tells how it is done. | dengan cepat がやり方・様子を表します。 | dengan cepat shows the manner. |  |
+| `ms-describing-17.options[2].meaning` | percepatkan = to speed something up | percepatkan ＝ 速める | percepatkan = to speed up |  |
+| `ms-describing-17.options[2].why` | percepatkan has a different meaning here. | percepatkan はここでは意味がちがいます。 | percepatkan has a different meaning here. |  |
+| `ms-describing-17.options[3].meaning` | secepat = as fast as | secepat ＝ 〜と同じくらい速く | secepat = as fast as |  |
+| `ms-describing-17.options[3].why` | secepat needs something to compare with: secepat kilat. | secepat は比べる物が必要です：secepat kilat。 | secepat needs something to compare: secepat kilat. |  |
+| `ms-describing-17.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-18.options[1].meaning` | secara percuma = free of charge | secara percuma ＝ 無料で | secara percuma = free of charge |  |
+| `ms-describing-18.options[1].why` | secara percuma tells how it is done. | secara percuma がやり方・様子を表します。 | secara percuma shows the manner. |  |
+| `ms-describing-18.options[2].meaning` | berpercuma = a form that isn't used | berpercuma ＝ 使わない形 | berpercuma = a form not used |  |
+| `ms-describing-18.options[2].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-describing-18.options[3].meaning` | percumanya = a form that isn't used here | percumanya ＝ ここでは使わない形 | percumanya = a form not used here |  |
+| `ms-describing-18.options[3].why` | percumanya has a different meaning here. | percumanya はここでは意味がちがいます。 | percumanya has a different meaning here. |  |
+| `ms-describing-18.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-19.options[1].meaning` | secara terperinci = in detail | secara terperinci ＝ くわしく | secara terperinci = in detail |  |
+| `ms-describing-19.options[1].why` | secara terperinci tells how it is done. | secara terperinci がやり方・様子を表します。 | secara terperinci shows the manner. |  |
+| `ms-describing-19.options[2].meaning` | perincian = details | perincian ＝ くわしい内容 | perincian = details |  |
+| `ms-describing-19.options[2].why` | perincian is a noun. A describing word is needed here. | perincian は名詞です。ここには様子を表す言葉が必要です。 | perincian is a noun. A describing word is needed here. |  |
+| `ms-describing-19.options[3].meaning` | memperincikan = to set out in detail | memperincikan ＝ くわしく述べる | memperincikan = to detail |  |
+| `ms-describing-19.options[3].why` | memperincikan has a different meaning here. | memperincikan はここでは意味がちがいます。 | memperincikan has a different meaning here. |  |
+| `ms-describing-19.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-20.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-21.rule` | dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan. | dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。 | dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan. |  |
+| `ms-describing-22.options[1].meaning` | terlalu = too | terlalu ＝ 〜すぎる | terlalu = too |  |
+| `ms-describing-22.options[1].why` | terlalu fits how strong the word should be. | terlalu が程度に合っています。 | terlalu fits the degree. |  |
+| `ms-describing-22.options[2].meaning` | kurang = less, not very | kurang ＝ あまり〜ない | kurang = less |  |
+| `ms-describing-22.options[2].why` | kurang doesn't fit the facts in the sentence. | kurang は文の内容に合いません。 | kurang doesn't fit the sentence's content. |  |
+| `ms-describing-22.options[3].meaning` | paling = the most | paling ＝ いちばん | paling = most |  |
+| `ms-describing-22.options[3].why` | paling has a different meaning here. | paling はここでは意味がちがいます。 | paling has a different meaning here. |  |
+| `ms-describing-22.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-23.options[1].meaning` | cukup = enough; quite | cukup ＝ 十分、なかなか | cukup = enough; quite |  |
+| `ms-describing-23.options[1].why` | cukup fits how strong the word should be. | cukup が程度に合っています。 | cukup fits the degree. |  |
+| `ms-describing-23.options[2].meaning` | terlalu = too | terlalu ＝ 〜すぎる | terlalu = too |  |
+| `ms-describing-23.options[2].why` | terlalu has a different meaning here. | terlalu はここでは意味がちがいます。 | terlalu has a different meaning here. |  |
+| `ms-describing-23.options[3].meaning` | sangat = very | sangat ＝ とても | sangat = very |  |
+| `ms-describing-23.options[3].why` | sangat has a different meaning here. | sangat はここでは意味がちがいます。 | sangat has a different meaning here. |  |
+| `ms-describing-23.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-24.options[1].meaning` | semakin = more and more | semakin ＝ だんだん、ますます | semakin = increasingly |  |
+| `ms-describing-24.options[1].why` | semakin fits how strong the word should be. | semakin が程度に合っています。 | semakin fits the degree. |  |
+| `ms-describing-24.options[2].meaning` | paling = the most | paling ＝ いちばん | paling = most |  |
+| `ms-describing-24.options[2].why` | paling has a different meaning here. | paling はここでは意味がちがいます。 | paling has a different meaning here. |  |
+| `ms-describing-24.options[3].meaning` | sangat sekali = a doubled form | sangat sekali ＝ 二重になった形 | sangat sekali = a doubled form |  |
+| `ms-describing-24.options[3].why` | sangat sekali says "very" twice. | sangat sekali は「とても」が二重です。 | sangat sekali says "very" twice. |  |
+| `ms-describing-24.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-25.options[1].meaning` | begitu = so, that much | begitu ＝ とても、それほど | begitu = so |  |
+| `ms-describing-25.options[1].why` | begitu fits how strong the word should be. | begitu が程度に合っています。 | begitu fits the degree. |  |
+| `ms-describing-25.options[2].meaning` | paling = the most | paling ＝ いちばん | paling = most |  |
+| `ms-describing-25.options[2].why` | paling has a different meaning here. | paling はここでは意味がちがいます。 | paling has a different meaning here. |  |
+| `ms-describing-25.options[3].meaning` | kurang = less, not very | kurang ＝ あまり〜ない | kurang = less |  |
+| `ms-describing-25.options[3].why` | kurang doesn't fit the facts in the sentence. | kurang は文の内容に合いません。 | kurang doesn't fit the sentence's content. |  |
+| `ms-describing-25.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-26.options[1].meaning` | agak = rather, a bit | agak ＝ やや、少し | agak = rather |  |
+| `ms-describing-26.options[1].why` | agak fits how strong the word should be. | agak が程度に合っています。 | agak fits the degree. |  |
+| `ms-describing-26.options[2].meaning` | paling = the most | paling ＝ いちばん | paling = most |  |
+| `ms-describing-26.options[2].why` | paling has a different meaning here. | paling はここでは意味がちがいます。 | paling has a different meaning here. |  |
+| `ms-describing-26.options[3].meaning` | kurang = less, not very | kurang ＝ あまり〜ない | kurang = less |  |
+| `ms-describing-26.options[3].why` | kurang doesn't fit the facts in the sentence. | kurang は文の内容に合いません。 | kurang doesn't fit the sentence's content. |  |
+| `ms-describing-26.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-27.options[1].meaning` | sangat baik = very kind, very good | sangat baik ＝ とても親切な | sangat baik = very kind |  |
+| `ms-describing-27.options[1].why` | sangat baik fits how strong the word should be. | sangat baik が程度に合っています。 | sangat baik fits the degree. |  |
+| `ms-describing-27.options[2].meaning` | baik sangat paling = a doubled form | baik sangat paling ＝ 二重になった形 | baik sangat paling = a doubled form |  |
+| `ms-describing-27.options[2].why` | baik sangat paling says "very" twice. | baik sangat paling は「とても」が二重です。 | baik sangat paling says "very" twice. |  |
+| `ms-describing-27.options[3].meaning` | amat sangat baik = a doubled form | amat sangat baik ＝ 二重になった形 | amat sangat baik = a doubled form |  |
+| `ms-describing-27.options[3].why` | amat sangat baik says "very" twice. | amat sangat baik は「とても」が二重です。 | amat sangat baik says "very" twice. |  |
+| `ms-describing-27.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-28.options[1].meaning` | sehingga = so ... that; until | sehingga ＝ 〜ほど、〜まで | sehingga = so that; until |  |
+| `ms-describing-28.options[1].why` | sehingga fits how strong the word should be. | sehingga が程度に合っています。 | sehingga fits the degree. |  |
+| `ms-describing-28.options[2].meaning` | kerana = because | kerana ＝ 〜から | kerana = because |  |
+| `ms-describing-28.options[2].why` | kerana has a different meaning here. | kerana はここでは意味がちがいます。 | kerana has a different meaning here. |  |
+| `ms-describing-28.options[3].meaning` | walaupun = although | walaupun ＝ 〜けれども | walaupun = although |  |
+| `ms-describing-28.options[3].why` | walaupun has a different meaning here. | walaupun はここでは意味がちがいます。 | walaupun has a different meaning here. |  |
+| `ms-describing-28.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-29.options[1].meaning` | semakin = more and more | semakin ＝ だんだん、ますます | semakin = increasingly |  |
+| `ms-describing-29.options[1].why` | semakin fits how strong the word should be. | semakin が程度に合っています。 | semakin fits the degree. |  |
+| `ms-describing-29.options[2].meaning` | begitu = so, that much | begitu ＝ とても、それほど | begitu = so |  |
+| `ms-describing-29.options[2].why` | begitu needs a sehingga part after it. Here the change goes on over time. | begitu は後に sehingga が必要です。ここは時間とともに変わります。 | begitu needs sehingga after it. Here it changes over time. |  |
+| `ms-describing-29.options[3].meaning` | sangat sekali = a doubled form | sangat sekali ＝ 二重になった形 | sangat sekali = a doubled form |  |
+| `ms-describing-29.options[3].why` | sangat sekali says "very" twice. | sangat sekali は「とても」が二重です。 | sangat sekali says "very" twice. |  |
+| `ms-describing-29.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-30.options[1].meaning` | begitu = so, that much | begitu ＝ とても、それほど | begitu = so |  |
+| `ms-describing-30.options[1].why` | begitu fits how strong the word should be. | begitu が程度に合っています。 | begitu fits the degree. |  |
+| `ms-describing-30.options[2].meaning` | semakin = more and more | semakin ＝ だんだん、ますます | semakin = increasingly |  |
+| `ms-describing-30.options[2].why` | semakin has a different meaning here. | semakin はここでは意味がちがいます。 | semakin has a different meaning here. |  |
+| `ms-describing-30.options[3].meaning` | kurang = less, not very | kurang ＝ あまり〜ない | kurang = less |  |
+| `ms-describing-30.options[3].why` | kurang doesn't fit the facts in the sentence. | kurang は文の内容に合いません。 | kurang doesn't fit the sentence's content. |  |
+| `ms-describing-30.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-31.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-32.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
+| `ms-describing-33.options[1].meaning` | nampak = looks | nampak ＝ 〜そうに見える | nampak = looks |  |
+| `ms-describing-33.options[1].why` | nampak fits how the speaker sees or senses it. | nampak が話し手の見た感じ・受けた感じに合います。 | nampak fits the speaker's impression. |  |
+| `ms-describing-33.options[2].meaning` | melihat = to look at | melihat ＝ 見る | melihat = to look at |  |
+| `ms-describing-33.options[2].why` | melihat has a different meaning here. | melihat はここでは意味がちがいます。 | melihat has a different meaning here. |  |
+| `ms-describing-33.options[3].meaning` | menampakkan = to show | menampakkan ＝ 〜を見せる | menampakkan = to show |  |
+| `ms-describing-33.options[3].why` | menampakkan has a different meaning here. | menampakkan はここでは意味がちがいます。 | menampakkan has a different meaning here. |  |
+| `ms-describing-33.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-34.options[1].meaning` | Nampaknya = it seems | Nampaknya ＝ 〜ようだ | Nampaknya = it seems |  |
+| `ms-describing-34.options[1].why` | Nampaknya fits how the speaker sees or senses it. | Nampaknya が話し手の見た感じ・受けた感じに合います。 | Nampaknya fits the speaker's impression. |  |
+| `ms-describing-34.options[2].meaning` | Melihat = to look at | Melihat ＝ 見る | Melihat = to look at |  |
+| `ms-describing-34.options[2].why` | Melihat has a different meaning here. | Melihat はここでは意味がちがいます。 | Melihat has a different meaning here. |  |
+| `ms-describing-34.options[3].meaning` | Contohnya = for example | Contohnya ＝ 例えば | Contohnya = for example |  |
+| `ms-describing-34.options[3].why` | Contohnya has a different meaning here. | Contohnya はここでは意味がちがいます。 | Contohnya has a different meaning here. |  |
+| `ms-describing-34.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-35.options[1].meaning` | macam = like | macam ＝ 〜みたい | macam = like |  |
+| `ms-describing-35.options[1].why` | macam fits how the speaker sees or senses it. | macam が話し手の見た感じ・受けた感じに合います。 | macam fits the speaker's impression. |  |
+| `ms-describing-35.options[2].meaning` | nampaknya = it seems | nampaknya ＝ 〜ようだ | nampaknya = it seems |  |
+| `ms-describing-35.options[2].why` | nampaknya has a different meaning here. | nampaknya はここでは意味がちがいます。 | nampaknya has a different meaning here. |  |
+| `ms-describing-35.options[3].meaning` | contohnya = for example | contohnya ＝ 例えば | contohnya = for example |  |
+| `ms-describing-35.options[3].why` | contohnya has a different meaning here. | contohnya はここでは意味がちがいます。 | contohnya has a different meaning here. |  |
+| `ms-describing-35.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-36.options[1].meaning` | berbau = smells of | berbau ＝ 〜のにおいがする | berbau = smells of |  |
+| `ms-describing-36.options[1].why` | berbau fits how the speaker sees or senses it. | berbau が話し手の見た感じ・受けた感じに合います。 | berbau fits the speaker's impression. |  |
+| `ms-describing-36.options[2].meaning` | membau = to smell something | membau ＝ 〜をかぐ | membau = to smell something |  |
+| `ms-describing-36.options[2].why` | membau has a different meaning here. | membau はここでは意味がちがいます。 | membau has a different meaning here. |  |
+| `ms-describing-36.options[3].meaning` | mencium = to sniff; to kiss | mencium ＝ かぐ、キスする | mencium = to sniff; to kiss |  |
+| `ms-describing-36.options[3].why` | mencium has a different meaning here. | mencium はここでは意味がちがいます。 | mencium has a different meaning here. |  |
+| `ms-describing-36.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-37.options[1].meaning` | seolah-olah = as if | seolah-olah ＝ まるで〜かのように | seolah-olah = as if |  |
+| `ms-describing-37.options[1].why` | seolah-olah fits how the speaker sees or senses it. | seolah-olah が話し手の見た感じ・受けた感じに合います。 | seolah-olah fits the speaker's impression. |  |
+| `ms-describing-37.options[2].meaning` | contohnya = for example | contohnya ＝ 例えば | contohnya = for example |  |
+| `ms-describing-37.options[2].why` | contohnya has a different meaning here. | contohnya はここでは意味がちがいます。 | contohnya has a different meaning here. |  |
+| `ms-describing-37.options[3].meaning` | nampak = looks | nampak ＝ 〜そうに見える | nampak = looks |  |
+| `ms-describing-37.options[3].why` | nampak has a different meaning here. | nampak はここでは意味がちがいます。 | nampak has a different meaning here. |  |
+| `ms-describing-37.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-38.options[1].meaning` | terasa = feels, tastes | terasa ＝ 〜と感じる、〜の味がする | terasa = feels, tastes |  |
+| `ms-describing-38.options[1].why` | terasa fits how the speaker sees or senses it. | terasa が話し手の見た感じ・受けた感じに合います。 | terasa fits the speaker's impression. |  |
+| `ms-describing-38.options[2].meaning` | perasaan = a feeling | perasaan ＝ 気持ち | perasaan = a feeling |  |
+| `ms-describing-38.options[2].why` | perasaan is a noun. A describing word is needed here. | perasaan は名詞です。ここには様子を表す言葉が必要です。 | perasaan is a noun. A describing word is needed here. |  |
+| `ms-describing-38.options[3].meaning` | dirasai = felt by someone | dirasai ＝ 感じられる | dirasai = is felt |  |
+| `ms-describing-38.options[3].why` | dirasai has a different meaning here. | dirasai はここでは意味がちがいます。 | dirasai has a different meaning here. |  |
+| `ms-describing-38.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-39.options[1].meaning` | kelihatannya = it appears | kelihatannya ＝ 〜ようだ | kelihatannya = it appears |  |
+| `ms-describing-39.options[1].why` | kelihatannya fits how the speaker sees or senses it. | kelihatannya が話し手の見た感じ・受けた感じに合います。 | kelihatannya fits the speaker's impression. |  |
+| `ms-describing-39.options[2].meaning` | melihat = to look at | melihat ＝ 見る | melihat = to look at |  |
+| `ms-describing-39.options[2].why` | melihat has a different meaning here. | melihat はここでは意味がちがいます。 | melihat has a different meaning here. |  |
+| `ms-describing-39.options[3].meaning` | menampakkan = to show | menampakkan ＝ 〜を見せる | menampakkan = to show |  |
+| `ms-describing-39.options[3].why` | menampakkan has a different meaning here. | menampakkan はここでは意味がちがいます。 | menampakkan has a different meaning here. |  |
+| `ms-describing-39.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-40.options[1].meaning` | kelihatan = appears, looks | kelihatan ＝ 〜に見える | kelihatan = appears |  |
+| `ms-describing-40.options[1].why` | kelihatan fits how the speaker sees or senses it. | kelihatan が話し手の見た感じ・受けた感じに合います。 | kelihatan fits the speaker's impression. |  |
+| `ms-describing-40.options[2].meaning` | dilihati = a form that isn't used | dilihati ＝ 使わない形 | dilihati = a form not used |  |
+| `ms-describing-40.options[2].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-describing-40.options[3].meaning` | penglihatan = eyesight | penglihatan ＝ 視力 | penglihatan = eyesight |  |
+| `ms-describing-40.options[3].why` | penglihatan is a noun. A describing word is needed here. | penglihatan は名詞です。ここには様子を表す言葉が必要です。 | penglihatan is a noun. A describing word is needed here. |  |
+| `ms-describing-40.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-41.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-42.rule` | nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels. | nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。 | nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels. |  |
+| `ms-describing-43.options[1].meaning` | meja kayu besar itu = that big wooden table | meja kayu besar itu ＝ あの大きい木の机 | meja kayu besar itu = that big wooden table |  |
+| `ms-describing-43.options[1].why` | The words are in the right order. | 語順が正しいです。 | The word order is right. |  |
+| `ms-describing-43.options[2].meaning` | itu besar kayu meja = the Japanese order | itu besar kayu meja ＝ 日本語の順 | itu besar kayu meja = the Japanese order |  |
+| `ms-describing-43.options[2].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-43.options[3].meaning` | besar meja kayu itu = a wrong order | besar meja kayu itu ＝ まちがった語順 | besar meja kayu itu = wrong order |  |
+| `ms-describing-43.options[3].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-43.rule` | The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja. | 物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。 | The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja. |  |
+| `ms-describing-44.options[1].meaning` | beg kulit hitam = a black leather bag | beg kulit hitam ＝ 黒い革のかばん | beg kulit hitam = a black leather bag |  |
+| `ms-describing-44.options[1].why` | The words are in the right order. | 語順が正しいです。 | The word order is right. |  |
+| `ms-describing-44.options[2].meaning` | hitam kulit beg = the Japanese order | hitam kulit beg ＝ 日本語の順 | hitam kulit beg = the Japanese order |  |
+| `ms-describing-44.options[2].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-44.options[3].meaning` | hitam beg kulit = a wrong order | hitam beg kulit ＝ まちがった語順 | hitam beg kulit = wrong order |  |
+| `ms-describing-44.options[3].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-44.rule` | The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja. | 物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。 | The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja. |  |
+| `ms-describing-45.options[1].meaning` | Sebuah kedai buku baharu = a new bookshop | Sebuah kedai buku baharu ＝ 新しい本屋（一軒） | Sebuah kedai buku baharu = a new bookshop |  |
+| `ms-describing-45.options[1].why` | The words are in the right order. | 語順が正しいです。 | The word order is right. |  |
+| `ms-describing-45.options[2].meaning` | Kedai buku baharu sebuah = a wrong order | Kedai buku baharu sebuah ＝ まちがった語順 | Kedai buku baharu sebuah = wrong order |  |
+| `ms-describing-45.options[2].why` | The number and classifier come first: sebuah kedai. | 数と助数詞が先です：sebuah kedai。 | The number and counter come first: sebuah kedai. |  |
+| `ms-describing-45.options[3].meaning` | Baharu sebuah kedai buku = a wrong order | Baharu sebuah kedai buku ＝ まちがった語順 | Baharu sebuah kedai buku = wrong order |  |
+| `ms-describing-45.options[3].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-45.rule` | The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja. | 物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。 | The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja. |  |
+| `ms-describing-46.options[1].meaning` | Rumah baharu dia = their new house | Rumah baharu dia ＝ その人の新しい家 | Rumah baharu dia = their new house |  |
+| `ms-describing-46.options[1].why` | The words are in the right order. | 語順が正しいです。 | The word order is right. |  |
+| `ms-describing-46.options[2].meaning` | Dia baharu rumah = a wrong order | Dia baharu rumah ＝ まちがった語順 | Dia baharu rumah = wrong order |  |
+| `ms-describing-46.options[2].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-46.options[3].meaning` | Rumah dia baharu yang = a broken phrase | Rumah dia baharu yang ＝ 成り立たない言い方 | Rumah dia baharu yang = a broken phrase |  |
+| `ms-describing-46.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-describing-46.rule` | The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja. | 物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。 | The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja. |  |
+| `ms-describing-47.options[1].meaning` | Dua orang pekerja baharu itu = those two new workers | Dua orang pekerja baharu itu ＝ あの二人の新しい従業員 | Dua orang pekerja baharu itu = those two new workers |  |
+| `ms-describing-47.options[1].why` | The words are in the right order. | 語順が正しいです。 | The word order is right. |  |
+| `ms-describing-47.options[2].meaning` | Itu dua orang pekerja baharu = the Japanese order | Itu dua orang pekerja baharu ＝ 日本語の順 | Itu dua orang pekerja baharu = the Japanese order |  |
+| `ms-describing-47.options[2].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-47.options[3].meaning` | Orang dua pekerja baharu itu = a wrong order | Orang dua pekerja baharu itu ＝ まちがった語順 | Orang dua pekerja baharu itu = wrong order |  |
+| `ms-describing-47.options[3].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-47.rule` | The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja. | 物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。 | The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja. |  |
+| `ms-describing-48.options[1].meaning` | bengkel keselamatan selama dua jam = a two-hour safety workshop | bengkel keselamatan selama dua jam ＝ 二時間の安全講習 | bengkel keselamatan selama dua jam = a two-hour safety workshop |  |
+| `ms-describing-48.options[1].why` | The words are in the right order. | 語順が正しいです。 | The word order is right. |  |
+| `ms-describing-48.options[2].meaning` | dua jam keselamatan bengkel = the Japanese order | dua jam keselamatan bengkel ＝ 日本語の順 | dua jam keselamatan bengkel = the Japanese order |  |
+| `ms-describing-48.options[2].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-48.options[3].meaning` | keselamatan bengkel dua jam = a wrong order | keselamatan bengkel dua jam ＝ まちがった語順 | keselamatan bengkel dua jam = wrong order |  |
+| `ms-describing-48.options[3].why` | The words are in the wrong order. In Malay the thing comes first. | 語順がちがいます。マレー語では物が先です。 | The word order is wrong. In Malay the thing comes first. |  |
+| `ms-describing-48.rule` | The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja. | 物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。 | The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja. |  |
+| `ms-describing-49.rule` | The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja. | 物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。 | The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja. |  |
+| `ms-describing-50.rule` | The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja. | 物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。 | The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja. |  |
+| `ms-describing-51.rule` | The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja. | 物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。 | The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja. |  |
+| `ms-describing-52.options[1].meaning` | agak = rather, a bit | agak ＝ やや、少し | agak = rather |  |
+| `ms-describing-52.options[1].why` | agak fits how strong the word should be. | agak が程度に合っています。 | agak fits the degree. |  |
+| `ms-describing-52.options[2].meaning` | paling = the most | paling ＝ いちばん | paling = most |  |
+| `ms-describing-52.options[2].why` | paling has a different meaning here. | paling はここでは意味がちがいます。 | paling has a different meaning here. |  |
+| `ms-describing-52.options[3].meaning` | kurang = less, not very | kurang ＝ あまり〜ない | kurang = less |  |
+| `ms-describing-52.options[3].why` | kurang doesn't fit the facts in the sentence. | kurang は文の内容に合いません。 | kurang doesn't fit the sentence's content. |  |
+| `ms-describing-52.rule` | terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. | terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。 | terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more. |  |
 
 ## focus (ms): ms-emails
 
@@ -11561,6 +12449,302 @@ content/focus/targets/ms/. Drafts for native review.
 | `close.options[3].why` | Formal is right, but this motto belongs only to government letters. | 改まった調子は正しいですが、この標語は政府の手紙だけのものです。 | Formality is right, but this motto belongs only to government letters. |  |
 | `ms-update.write.task` | Write the request in your own words: ask Encik Kamal to approve the new go-live date (15 February) by 23 December. | 依頼の部分を自分のことばで書きましょう。新しい稼働日（2月15日）を12月23日までに承認してほしいと Kamal さんに頼みます。 | Let's write the request part in your own words. Ask Kamal-san to approve the new go-live date (15 February) by 23 December. |  |
 
+## focus (ms): ms-giving
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ms-giving.title` | Give, lend, let, and pass it on | あげる・貸す・させる・伝える | Give, lend, let, convey | Beri, pinjamkan, benarkan dan sampaikan |
+| `ms-giving.summary` | Who gives, who gets, who lets, who asks. In Malay the verb or its ending -kan shows the direction; there is no あげる, くれる, もらう. | だれがあげて、だれがもらい、だれが許し、だれが頼むか。マレー語では動詞や -kan が方向を表し、「あげる・くれる・もらう」の区別はありません。 | Who gives, receives, permits, asks. In Malay the verb or -kan shows direction; there is no split like ageru/kureru/morau. | Siapa memberi, siapa menerima, siapa membenarkan, siapa meminta: kata kerja dan akhiran -kan menunjukkan arahnya. |
+| `ms-giving.topics.things` | Give, lend, bring, fetch | あげる・貸す・持ってくる・迎えに行く | Give, lend, bring, fetch | Beri, pinjamkan, bawa, jemput |
+| `ms-giving.topics.favours` | Doing something for someone | だれかのためにする | Doing for someone | Melakukan sesuatu untuk orang |
+| `ms-giving.topics.letting` | Let, tell, make someone do it | させる・させてもらう | Make or let someone do | Benarkan, suruh, paksa |
+| `ms-giving.topics.passed_on` | Passing on what people said | 人の言葉を伝える | Conveying what someone said | Menyampaikan kata orang |
+| `ms-giving-01.options[1].meaning` | pinjam = to borrow | pinjam ＝ 借りる | pinjam = to borrow |  |
+| `ms-giving-01.options[1].why` | pinjam goes in the right direction here. | pinjam は物や人の動く向きに合っています。 | pinjam matches the direction things or people move. |  |
+| `ms-giving-01.options[2].meaning` | pinjamkan = to lend | pinjamkan ＝ 貸す | pinjamkan = to lend |  |
+| `ms-giving-01.options[2].why` | pinjamkan goes the other way. | pinjamkan では向きが反対です。 | With pinjamkan the direction is reversed. |  |
+| `ms-giving-01.options[3].meaning` | pulangkan = to give back | pulangkan ＝ 返す | pulangkan = to give back |  |
+| `ms-giving-01.options[3].why` | pulangkan goes the other way. | pulangkan では向きが反対です。 | With pulangkan the direction is reversed. |  |
+| `ms-giving-01.rule` | pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite. | pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。 | pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite. |  |
+| `ms-giving-02.options[1].meaning` | pinjamkan = to lend | pinjamkan ＝ 貸す | pinjamkan = to lend |  |
+| `ms-giving-02.options[1].why` | pinjamkan goes in the right direction here. | pinjamkan は物や人の動く向きに合っています。 | pinjamkan matches the direction things or people move. |  |
+| `ms-giving-02.options[2].meaning` | pinjam = to borrow | pinjam ＝ 借りる | pinjam = to borrow |  |
+| `ms-giving-02.options[2].why` | pinjam goes the other way. | pinjam では向きが反対です。 | With pinjam the direction is reversed. |  |
+| `ms-giving-02.options[3].meaning` | ambil = to get, to pick up | ambil ＝ 取る、取りに行く | ambil = to take, go get |  |
+| `ms-giving-02.options[3].why` | ambil goes the other way. | ambil では向きが反対です。 | With ambil the direction is reversed. |  |
+| `ms-giving-02.rule` | pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite. | pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。 | pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite. |  |
+| `ms-giving-03.options[1].meaning` | kepada = to, for the receiver | kepada ＝ （人）に | kepada = to (a person) |  |
+| `ms-giving-03.options[1].why` | The person and the thing are in the right order. | 人と物の順番が正しいです。 | The order of person and thing is right. |  |
+| `ms-giving-03.options[2].meaning` | daripada = from, of a giver | daripada ＝ （人）から | daripada = from (a person) |  |
+| `ms-giving-03.options[2].why` | daripada goes the other way. | daripada では向きが反対です。 | With daripada the direction is reversed. |  |
+| `ms-giving-03.options[3].meaning` | dari = from a place or time | dari ＝ （場所・時間）から | dari = from (place, time) |  |
+| `ms-giving-03.options[3].why` | dari goes the other way. | dari では向きが反対です。 | With dari the direction is reversed. |  |
+| `ms-giving-03.rule` | beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya. | beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。 | With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya. |  |
+| `ms-giving-04.options[1].meaning` | kepada = to, for the receiver | kepada ＝ （人）に | kepada = to (a person) |  |
+| `ms-giving-04.options[1].why` | The person and the thing are in the right order. | 人と物の順番が正しいです。 | The order of person and thing is right. |  |
+| `ms-giving-04.options[2].meaning` | dari = from a place or time | dari ＝ （場所・時間）から | dari = from (place, time) |  |
+| `ms-giving-04.options[2].why` | dari goes the other way. | dari では向きが反対です。 | With dari the direction is reversed. |  |
+| `ms-giving-04.options[3].meaning` | untuk = for the good of | untuk ＝ 〜のために | untuk = for the sake of |  |
+| `ms-giving-04.options[3].why` | untuk means "for the good of". The person who receives takes kepada. | untuk は「〜のために」です。もらう人には kepada を使います。 | untuk is "for the sake of". The receiver takes kepada. |  |
+| `ms-giving-04.rule` | beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya. | beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。 | With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya. |  |
+| `ms-giving-05.options[1].meaning` | jemput = to fetch, to invite | jemput ＝ 迎えに行く、招く | jemput = to pick up, invite |  |
+| `ms-giving-05.options[1].why` | jemput goes in the right direction here. | jemput は物や人の動く向きに合っています。 | jemput matches the direction things or people move. |  |
+| `ms-giving-05.options[2].meaning` | jual = to sell | jual ＝ 売る | jual = to sell |  |
+| `ms-giving-05.options[2].why` | jual means something else here. | jual はここでは意味がちがいます。 | jual means something else here. |  |
+| `ms-giving-05.options[3].meaning` | tinggal = to stay, to be left | tinggal ＝ 残る、住む | tinggal = to remain, live |  |
+| `ms-giving-05.options[3].why` | tinggal means something else here. | tinggal はここでは意味がちがいます。 | tinggal means something else here. |  |
+| `ms-giving-05.rule` | pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite. | pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。 | pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite. |  |
+| `ms-giving-06.options[1].meaning` | sewakan = to rent out | sewakan ＝ （お金を取って）貸す | sewakan = to rent out |  |
+| `ms-giving-06.options[1].why` | sewakan goes in the right direction here. | sewakan は物や人の動く向きに合っています。 | sewakan matches the direction things or people move. |  |
+| `ms-giving-06.options[2].meaning` | sewa = to rent from someone | sewa ＝ （お金を払って）借りる | sewa = to rent (pay) |  |
+| `ms-giving-06.options[2].why` | sewa goes the other way. | sewa では向きが反対です。 | With sewa the direction is reversed. |  |
+| `ms-giving-06.options[3].meaning` | beli = to buy | beli ＝ 買う | beli = to buy |  |
+| `ms-giving-06.options[3].why` | beli goes the other way. | beli では向きが反対です。 | With beli the direction is reversed. |  |
+| `ms-giving-06.rule` | pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite. | pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。 | pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite. |  |
+| `ms-giving-07.options[1].meaning` | saya resipi itu = me that recipe | saya resipi itu ＝ 私にそのレシピを | saya resipi itu = me that recipe |  |
+| `ms-giving-07.options[1].why` | The person and the thing are in the right order. | 人と物の順番が正しいです。 | The order of person and thing is right. |  |
+| `ms-giving-07.options[2].meaning` | resipi itu saya = that recipe me, without kepada | resipi itu saya ＝ 「私に」の kepada がない形 | resipi itu saya = "to me" lacking kepada |  |
+| `ms-giving-07.options[2].why` | The thing comes first here, so kepada is needed before the person. | 物が先なので、人の前に kepada が必要です。 | The thing comes first, so kepada is needed before the person. |  |
+| `ms-giving-07.options[3].meaning` | untuk saya resipi = for me recipe, a wrong order | untuk saya resipi ＝ まちがった語順 | untuk saya resipi = wrong order |  |
+| `ms-giving-07.options[3].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-giving-07.rule` | beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya. | beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。 | With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya. |  |
+| `ms-giving-08.options[1].meaning` | sewa = to rent from someone | sewa ＝ （お金を払って）借りる | sewa = to rent (pay) |  |
+| `ms-giving-08.options[1].why` | sewa goes in the right direction here. | sewa は物や人の動く向きに合っています。 | sewa matches the direction things or people move. |  |
+| `ms-giving-08.options[2].meaning` | jual = to sell | jual ＝ 売る | jual = to sell |  |
+| `ms-giving-08.options[2].why` | jual means something else here. | jual はここでは意味がちがいます。 | jual means something else here. |  |
+| `ms-giving-08.options[3].meaning` | pinjamkan = to lend | pinjamkan ＝ 貸す | pinjamkan = to lend |  |
+| `ms-giving-08.options[3].why` | pinjamkan goes the other way. | pinjamkan では向きが反対です。 | With pinjamkan the direction is reversed. |  |
+| `ms-giving-08.rule` | pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite. | pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。 | pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite. |  |
+| `ms-giving-09.options[1].meaning` | pulangkan = to give back | pulangkan ＝ 返す | pulangkan = to give back |  |
+| `ms-giving-09.options[1].why` | pulangkan goes in the right direction here. | pulangkan は物や人の動く向きに合っています。 | pulangkan matches the direction things or people move. |  |
+| `ms-giving-09.options[2].meaning` | pinjam = to borrow | pinjam ＝ 借りる | pinjam = to borrow |  |
+| `ms-giving-09.options[2].why` | pinjam goes the other way. | pinjam では向きが反対です。 | With pinjam the direction is reversed. |  |
+| `ms-giving-09.options[3].meaning` | ambil = to get, to pick up | ambil ＝ 取る、取りに行く | ambil = to take, go get |  |
+| `ms-giving-09.options[3].why` | ambil goes the other way. | ambil では向きが反対です。 | With ambil the direction is reversed. |  |
+| `ms-giving-09.rule` | pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite. | pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。 | pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite. |  |
+| `ms-giving-10.options[1].meaning` | kepada = to, for the receiver | kepada ＝ （人）に | kepada = to (a person) |  |
+| `ms-giving-10.options[1].why` | The person and the thing are in the right order. | 人と物の順番が正しいです。 | The order of person and thing is right. |  |
+| `ms-giving-10.options[2].meaning` | dari = from a place or time | dari ＝ （場所・時間）から | dari = from (place, time) |  |
+| `ms-giving-10.options[2].why` | dari goes the other way. | dari では向きが反対です。 | With dari the direction is reversed. |  |
+| `ms-giving-10.options[3].meaning` | untuk = for the good of | untuk ＝ 〜のために | untuk = for the sake of |  |
+| `ms-giving-10.options[3].why` | untuk means "for the good of". The person who receives takes kepada. | untuk は「〜のために」です。もらう人には kepada を使います。 | untuk is "for the sake of". The receiver takes kepada. |  |
+| `ms-giving-10.rule` | beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya. | beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。 | With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya. |  |
+| `ms-giving-11.rule` | beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya. | beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。 | With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya. |  |
+| `ms-giving-12.rule` | pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite. | pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。 | pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite. |  |
+| `ms-giving-13.options[1].meaning` | bantu saya angkat = help me lift | bantu saya angkat ＝ 私が持ち上げるのを手伝う | bantu saya angkat = help me lift |  |
+| `ms-giving-13.options[1].why` | bantu saya angkat shows clearly who does it for whom. | bantu saya angkat なら、だれがだれのためにするかはっきりします。 | bantu saya angkat makes clear who does it for whom. |  |
+| `ms-giving-13.options[2].meaning` | bantu angkat saya = help lift me up | bantu angkat saya ＝ 私を持ち上げるのを手伝う | bantu angkat saya = help lift me up |  |
+| `ms-giving-13.options[2].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-giving-13.options[3].meaning` | bantu kepada saya = help to me, not said | bantu kepada saya ＝ kepada は使わない | bantu kepada saya = kepada isn't used |  |
+| `ms-giving-13.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-giving-13.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-14.options[1].meaning` | belikan = to buy for someone | belikan ＝ 〜に買ってあげる | belikan = to buy for someone |  |
+| `ms-giving-14.options[1].why` | belikan shows clearly who does it for whom. | belikan なら、だれがだれのためにするかはっきりします。 | belikan makes clear who does it for whom. |  |
+| `ms-giving-14.options[2].meaning` | belikan untuk = two ways of saying "for", together | belikan untuk ＝ 「〜のために」が二重になった形 | belikan untuk = "for" said twice |  |
+| `ms-giving-14.options[2].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-giving-14.options[3].meaning` | jual = to sell | jual ＝ 売る | jual = to sell |  |
+| `ms-giving-14.options[3].why` | jual means something else here. | jual はここでは意味がちがいます。 | jual means something else here. |  |
+| `ms-giving-14.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-15.options[1].meaning` | bukakan = to open for someone | bukakan ＝ 〜に開けてあげる | bukakan = to open for someone |  |
+| `ms-giving-15.options[1].why` | bukakan shows clearly who does it for whom. | bukakan なら、だれがだれのためにするかはっきりします。 | bukakan makes clear who does it for whom. |  |
+| `ms-giving-15.options[2].meaning` | terbuka = open, in an open state | terbuka ＝ 開いている | terbuka = open |  |
+| `ms-giving-15.options[2].why` | terbuka means something else here. | terbuka はここでは意味がちがいます。 | terbuka means something else here. |  |
+| `ms-giving-15.options[3].meaning` | buka kepada = open to, not said for a person | buka kepada ＝ 人には使わない形 | buka kepada = not used for a person |  |
+| `ms-giving-15.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-giving-15.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-16.options[1].meaning` | masakkan = to cook for someone | masakkan ＝ 〜に作ってあげる | masakkan = to cook for someone |  |
+| `ms-giving-16.options[1].why` | masakkan shows clearly who does it for whom. | masakkan なら、だれがだれのためにするかはっきりします。 | masakkan makes clear who does it for whom. |  |
+| `ms-giving-16.options[2].meaning` | masakan = cooking, a dish | masakan ＝ 料理 | masakan = cooking |  |
+| `ms-giving-16.options[2].why` | masakan means something else here. | masakan はここでは意味がちがいます。 | masakan means something else here. |  |
+| `ms-giving-16.options[3].meaning` | dimasak = cooked by someone | dimasak ＝ 料理された | dimasak = cooked (by someone) |  |
+| `ms-giving-16.options[3].why` | dimasak means something else here. | dimasak はここでは意味がちがいます。 | dimasak means something else here. |  |
+| `ms-giving-16.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-17.options[1].meaning` | bacakan = to read aloud to someone | bacakan ＝ 〜に読んであげる | bacakan = to read aloud to someone |  |
+| `ms-giving-17.options[1].why` | bacakan shows clearly who does it for whom. | bacakan なら、だれがだれのためにするかはっきりします。 | bacakan makes clear who does it for whom. |  |
+| `ms-giving-17.options[2].meaning` | bacaan = reading material | bacaan ＝ 読み物 | bacaan = reading matter |  |
+| `ms-giving-17.options[2].why` | bacaan means something else here. | bacaan はここでは意味がちがいます。 | bacaan means something else here. |  |
+| `ms-giving-17.options[3].meaning` | dibaca = read by someone | dibaca ＝ 読まれた | dibaca = read (by someone) |  |
+| `ms-giving-17.options[3].why` | dibaca means something else here. | dibaca はここでは意味がちがいます。 | dibaca means something else here. |  |
+| `ms-giving-17.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-18.options[1].meaning` | membantu = to help | membantu ＝ 手伝う | membantu = to help |  |
+| `ms-giving-18.options[1].why` | membantu shows clearly who does it for whom. | membantu なら、だれがだれのためにするかはっきりします。 | membantu makes clear who does it for whom. |  |
+| `ms-giving-18.options[2].meaning` | dibantu = helped by someone | dibantu ＝ 手伝ってもらった | dibantu = helped by someone |  |
+| `ms-giving-18.options[2].why` | dibantu goes the other way. | dibantu では向きが反対です。 | With dibantu the direction is reversed. |  |
+| `ms-giving-18.options[3].meaning` | meminta bantuan = to ask for help | meminta bantuan ＝ 助けを求める | meminta bantuan = to ask for help |  |
+| `ms-giving-18.options[3].why` | meminta bantuan goes the other way. | meminta bantuan では向きが反対です。 | With meminta bantuan the direction is reversed. |  |
+| `ms-giving-18.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-19.options[1].meaning` | saya isi = me fill in | saya isi ＝ 私が書き込む（のを） | saya isi = me fill in |  |
+| `ms-giving-19.options[1].why` | saya isi shows clearly who does it for whom. | saya isi なら、だれがだれのためにするかはっきりします。 | saya isi makes clear who does it for whom. |  |
+| `ms-giving-19.options[2].meaning` | isi saya = my contents; a wrong order | isi saya ＝ 「私の中身」、まちがった語順 | isi saya = "my contents"; wrong order |  |
+| `ms-giving-19.options[2].why` | The words are in the wrong order. | 語順がちがいます。 | The word order is wrong. |  |
+| `ms-giving-19.options[3].meaning` | saya diisi = I am filled | saya diisi ＝ 私が満たされる | saya diisi = I am filled |  |
+| `ms-giving-19.options[3].why` | After the person, use the plain verb, not saya diisi. | 人の後は動詞のもとの形で、saya diisi ではありません。 | After the person use the plain verb, not saya diisi. |  |
+| `ms-giving-19.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-20.options[1].meaning` | atas bantuan = for the help | atas bantuan ＝ 手伝いに対して | atas bantuan = for the help |  |
+| `ms-giving-20.options[1].why` | atas bantuan shows clearly who does it for whom. | atas bantuan なら、だれがだれのためにするかはっきりします。 | atas bantuan makes clear who does it for whom. |  |
+| `ms-giving-20.options[2].meaning` | kerana membantu = because you helped | kerana membantu ＝ 手伝ってくれたので | kerana membantu = because (you) helped |  |
+| `ms-giving-20.options[2].why` | kerana membantu needs a doer who helped. yang telah diberikan describes the noun bantuan. | kerana membantu は「だれが手伝ったか」を言う形です。yang telah diberikan は名詞 bantuan を説明します。 | kerana membantu states who helped. yang telah diberikan describes the noun bantuan. |  |
+| `ms-giving-20.options[3].meaning` | untuk dibantu = in order to be helped | untuk dibantu ＝ 手伝ってもらうために | untuk dibantu = in order to be helped |  |
+| `ms-giving-20.options[3].why` | untuk dibantu goes the other way. | untuk dibantu では向きが反対です。 | With untuk dibantu the direction is reversed. |  |
+| `ms-giving-20.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-21.options[1].meaning` | sudi = to be willing, polite | sudi ＝ （快く）〜してくださる | sudi = to be willing (polite) |  |
+| `ms-giving-21.options[1].why` | sudi shows clearly who does it for whom. | sudi なら、だれがだれのためにするかはっきりします。 | sudi makes clear who does it for whom. |  |
+| `ms-giving-21.options[2].meaning` | suruh = to tell someone to do | suruh ＝ 〜するように言う | suruh = to tell to do |  |
+| `ms-giving-21.options[2].why` | suruh goes the other way. | suruh では向きが反対です。 | With suruh the direction is reversed. |  |
+| `ms-giving-21.options[3].meaning` | paksa = to force | paksa ＝ 無理にさせる | paksa = to force |  |
+| `ms-giving-21.options[3].why` | paksa goes the other way. | paksa では向きが反対です。 | With paksa the direction is reversed. |  |
+| `ms-giving-21.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-22.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-23.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-24.rule` | tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya. | tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。 | tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya. |  |
+| `ms-giving-25.options[1].meaning` | benarkan = to allow | benarkan ＝ 許す | benarkan = to permit |  |
+| `ms-giving-25.options[1].why` | benarkan fits how much choice the person had. | benarkan は、その人に選ぶ自由があったかどうかに合っています。 | benarkan fits whether the person had freedom to choose. |  |
+| `ms-giving-25.options[2].meaning` | paksa = to force | paksa ＝ 無理にさせる | paksa = to force |  |
+| `ms-giving-25.options[2].why` | paksa would mean that she pushes me to go out. The sentence says she stops me. | paksa だと、無理に外出させないという意味になります。ここでは止めています。 | paksa would be about forcing one to go out. Here she stops it. |  |
+| `ms-giving-25.options[3].meaning` | minta = to ask for | minta ＝ 頼む | minta = to request |  |
+| `ms-giving-25.options[3].why` | minta means something else here. | minta はここでは意味がちがいます。 | minta means something else here. |  |
+| `ms-giving-25.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-26.options[1].meaning` | suruh = to tell someone to do | suruh ＝ 〜するように言う | suruh = to tell to do |  |
+| `ms-giving-26.options[1].why` | suruh fits how much choice the person had. | suruh は、その人に選ぶ自由があったかどうかに合っています。 | suruh fits whether the person had freedom to choose. |  |
+| `ms-giving-26.options[2].meaning` | larang = to forbid | larang ＝ 禁じる | larang = to forbid |  |
+| `ms-giving-26.options[2].why` | larang says the opposite of what happened. | larang だと、事実と反対になります。 | larang is the opposite of the facts. |  |
+| `ms-giving-26.options[3].meaning` | paksa = to force | paksa ＝ 無理にさせる | paksa = to force |  |
+| `ms-giving-26.options[3].why` | paksa is too strong. Nobody was made to do it. | paksa は強すぎます。無理にさせたのではありません。 | paksa is too strong. No one was forced. |  |
+| `ms-giving-26.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-27.options[1].meaning` | Biarkan = to leave as it is | Biarkan ＝ そのままにする | Biarkan = to leave as is |  |
+| `ms-giving-27.options[1].why` | Biarkan fits how much choice the person had. | Biarkan は、その人に選ぶ自由があったかどうかに合っています。 | Biarkan fits whether the person had freedom to choose. |  |
+| `ms-giving-27.options[2].meaning` | Suruh = to tell someone to do | Suruh ＝ 〜するように言う | Suruh = to tell to do |  |
+| `ms-giving-27.options[2].why` | Suruh means something else here. | Suruh はここでは意味がちがいます。 | Suruh means something else here. |  |
+| `ms-giving-27.options[3].meaning` | Benarkan = to allow | Benarkan ＝ 許す | Benarkan = to permit |  |
+| `ms-giving-27.options[3].why` | Benarkan is for people and rules. Soup doesn't ask for permission. | Benarkan は人や規則に使います。スープは許可を求めません。 | Benarkan is for people and rules. Soup doesn't ask permission. |  |
+| `ms-giving-27.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-28.options[1].meaning` | memaksa = to force | memaksa ＝ 無理にさせる | memaksa = to force |  |
+| `ms-giving-28.options[1].why` | memaksa fits how much choice the person had. | memaksa は、その人に選ぶ自由があったかどうかに合っています。 | memaksa fits whether the person had freedom to choose. |  |
+| `ms-giving-28.options[2].meaning` | membiarkan = to leave as it is | membiarkan ＝ そのままにする | membiarkan = to leave as is |  |
+| `ms-giving-28.options[2].why` | With membiarkan the person had a choice or wanted it. That doesn't fit. | membiarkan だと、本人が望んだことになり、合いません。 | membiarkan would mean the person wanted it. It doesn't fit. |  |
+| `ms-giving-28.options[3].meaning` | membenarkan = to allow | membenarkan ＝ 許す | membenarkan = to permit |  |
+| `ms-giving-28.options[3].why` | With membenarkan the person had a choice or wanted it. That doesn't fit. | membenarkan だと、本人が望んだことになり、合いません。 | membenarkan would mean the person wanted it. It doesn't fit. |  |
+| `ms-giving-28.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-29.options[1].meaning` | tunggu = to wait | tunggu ＝ 待つ | tunggu = to wait |  |
+| `ms-giving-29.options[1].why` | tunggu fits how much choice the person had. | tunggu は、その人に選ぶ自由があったかどうかに合っています。 | tunggu fits whether the person had freedom to choose. |  |
+| `ms-giving-29.options[2].meaning` | ditunggu = waited for by someone | ditunggu ＝ 待たれている | ditunggu = awaited |  |
+| `ms-giving-29.options[2].why` | After the person, use the plain verb, not ditunggu. | 人の後は動詞のもとの形で、ditunggu ではありません。 | After the person use the plain verb, not ditunggu. |  |
+| `ms-giving-29.options[3].meaning` | menunggui = to watch over a place | menunggui ＝ （場所の）番をする | menunggui = to watch over (a place) |  |
+| `ms-giving-29.options[3].why` | This form isn't used in Malay. | マレー語にこの形はありません。 | This form doesn't exist in Malay. |  |
+| `ms-giving-29.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-30.options[1].meaning` | masuk = to go in | masuk ＝ 入る | masuk = to go in |  |
+| `ms-giving-30.options[1].why` | masuk fits how much choice the person had. | masuk は、その人に選ぶ自由があったかどうかに合っています。 | masuk fits whether the person had freedom to choose. |  |
+| `ms-giving-30.options[2].meaning` | dimasuki = entered by someone | dimasuki ＝ 入られた | dimasuki = entered (by someone) |  |
+| `ms-giving-30.options[2].why` | After the person, use the plain verb, not dimasuki. | 人の後は動詞のもとの形で、dimasuki ではありません。 | After the person use the plain verb, not dimasuki. |  |
+| `ms-giving-30.options[3].meaning` | kemasukan = entry, admission | kemasukan ＝ 入ること、入場 | kemasukan = entry |  |
+| `ms-giving-30.options[3].why` | After the person, use the plain verb, not kemasukan. | 人の後は動詞のもとの形で、kemasukan ではありません。 | After the person use the plain verb, not kemasukan. |  |
+| `ms-giving-30.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-31.options[1].meaning` | membenarkan = to allow | membenarkan ＝ 許す | membenarkan = to permit |  |
+| `ms-giving-31.options[1].why` | membenarkan fits how much choice the person had. | membenarkan は、その人に選ぶ自由があったかどうかに合っています。 | membenarkan fits whether the person had freedom to choose. |  |
+| `ms-giving-31.options[2].meaning` | memaksa = to force | memaksa ＝ 無理にさせる | memaksa = to force |  |
+| `ms-giving-31.options[2].why` | memaksa means they have no choice. Working from home is offered as a benefit here. | memaksa だと、選べないことになります。ここでは「してもよい」です。 | memaksa would mean no choice. Here it's "may". |  |
+| `ms-giving-31.options[3].meaning` | melarang = to forbid | melarang ＝ 禁じる | melarang = to forbid |  |
+| `ms-giving-31.options[3].why` | melarang says the opposite of what happened. | melarang だと、事実と反対になります。 | melarang is the opposite of the facts. |  |
+| `ms-giving-31.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-32.options[1].meaning` | membiarkan = to leave as it is | membiarkan ＝ そのままにする | membiarkan = to leave as is |  |
+| `ms-giving-32.options[1].why` | membiarkan fits how much choice the person had. | membiarkan は、その人に選ぶ自由があったかどうかに合っています。 | membiarkan fits whether the person had freedom to choose. |  |
+| `ms-giving-32.options[2].meaning` | memaksa = to force | memaksa ＝ 無理にさせる | memaksa = to force |  |
+| `ms-giving-32.options[2].why` | memaksa means something else here. | memaksa はここでは意味がちがいます。 | memaksa means something else here. |  |
+| `ms-giving-32.options[3].meaning` | menyuruh = to tell someone to do | menyuruh ＝ 〜するように言う | menyuruh = to tell to do |  |
+| `ms-giving-32.options[3].why` | menyuruh means something else here. | menyuruh はここでは意味がちがいます。 | menyuruh means something else here. |  |
+| `ms-giving-32.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-33.options[1].meaning` | membenarkan = to allow | membenarkan ＝ 許す | membenarkan = to permit |  |
+| `ms-giving-33.options[1].why` | membenarkan fits how much choice the person had. | membenarkan は、その人に選ぶ自由があったかどうかに合っています。 | membenarkan fits whether the person had freedom to choose. |  |
+| `ms-giving-33.options[2].meaning` | dibenarkan = allowed | dibenarkan ＝ 許された | dibenarkan = permitted |  |
+| `ms-giving-33.options[2].why` | After the person, use the plain verb, not dibenarkan. | 人の後は動詞のもとの形で、dibenarkan ではありません。 | After the person use the plain verb, not dibenarkan. |  |
+| `ms-giving-33.options[3].meaning` | kebenaran = permission; truth | kebenaran ＝ 許可、真実 | kebenaran = permission; truth |  |
+| `ms-giving-33.options[3].why` | After the person, use the plain verb, not kebenaran. | 人の後は動詞のもとの形で、kebenaran ではありません。 | After the person use the plain verb, not kebenaran. |  |
+| `ms-giving-33.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-34.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-35.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-36.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+| `ms-giving-37.options[1].meaning` | beritahu = to tell someone | beritahu ＝ （人に）伝える | beritahu = to tell (someone) |  |
+| `ms-giving-37.options[1].why` | beritahu is the right word for this kind of speaking. | beritahu がこの場面の「言う・聞く・頼む」に合います。 | beritahu fits the "say/ask/request" of this scene. |  |
+| `ms-giving-37.options[2].meaning` | kata = to say | kata ＝ 言う | kata = to say |  |
+| `ms-giving-37.options[2].why` | kata can't take a person straight after it. | kata のすぐ後に人は置けません。 | A person can't come right after kata. |  |
+| `ms-giving-37.options[3].meaning` | bercakap = to talk | bercakap ＝ 話す | bercakap = to talk |  |
+| `ms-giving-37.options[3].why` | bercakap can't take a person straight after it. | bercakap のすぐ後に人は置けません。 | A person can't come right after bercakap. |  |
+| `ms-giving-37.rule` | kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act. | kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。 | kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request. |  |
+| `ms-giving-38.options[1].meaning` | tanya = to ask a question | tanya ＝ 質問する | tanya = to ask (a question) |  |
+| `ms-giving-38.options[1].why` | tanya is the right word for this kind of speaking. | tanya がこの場面の「言う・聞く・頼む」に合います。 | tanya fits the "say/ask/request" of this scene. |  |
+| `ms-giving-38.options[2].meaning` | minta = to ask for | minta ＝ 頼む | minta = to request |  |
+| `ms-giving-38.options[2].why` | minta is for a request. This is a question. | minta は依頼に使います。これは質問です。 | minta is for requests. This is a question. |  |
+| `ms-giving-38.options[3].meaning` | jawab = to answer | jawab ＝ 答える | jawab = to answer |  |
+| `ms-giving-38.options[3].why` | jawab means something else here. | jawab はここでは意味がちがいます。 | jawab means something else here. |  |
+| `ms-giving-38.rule` | kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act. | kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。 | kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request. |  |
+| `ms-giving-39.options[1].meaning` | dia sakit = they are ill | dia sakit ＝ （本人が）病気だ | dia sakit = the person is ill |  |
+| `ms-giving-39.options[1].why` | The words are changed to fit the person who passes them on. | 伝える人の立場に合わせて言葉が変わっています。 | The words are changed to the conveyer's viewpoint. |  |
+| `ms-giving-39.options[2].meaning` | saya sakit = I am ill | saya sakit ＝ 私が病気だ | saya sakit = I am ill |  |
+| `ms-giving-39.options[2].why` | These are the speaker's own words. When you pass them on, change them. | 話した人の言葉のままです。伝えるときは変えます。 | It's the speaker's own words. Change them when conveying. |  |
+| `ms-giving-39.options[3].meaning` | awak sakit = you are ill | awak sakit ＝ あなたが病気だ | awak sakit = you are ill |  |
+| `ms-giving-39.options[3].why` | awak sakit means something else here. | awak sakit はここでは意味がちがいます。 | awak sakit means something else here. |  |
+| `ms-giving-39.rule` | When you pass words on, change saya to dia, and the days too: "Saya datang esok" → Dia kata dia datang hari ini. | 人の言葉を伝えるときは saya を dia に変え、日も変えます："Saya datang esok" → Dia kata dia datang hari ini。 | When conveying someone's words, change saya to dia and the days too: "Saya datang esok" → Dia kata dia datang hari ini. |  |
+| `ms-giving-40.options[1].meaning` | minta = to ask for | minta ＝ 頼む | minta = to request |  |
+| `ms-giving-40.options[1].why` | minta is the right word for this kind of speaking. | minta がこの場面の「言う・聞く・頼む」に合います。 | minta fits the "say/ask/request" of this scene. |  |
+| `ms-giving-40.options[2].meaning` | tanya = to ask a question | tanya ＝ 質問する | tanya = to ask (a question) |  |
+| `ms-giving-40.options[2].why` | tanya is for a question. This is a request. | tanya は質問に使います。これは依頼です。 | tanya is for questions. This is a request. |  |
+| `ms-giving-40.options[3].meaning` | jawab = to answer | jawab ＝ 答える | jawab = to answer |  |
+| `ms-giving-40.options[3].why` | jawab means something else here. | jawab はここでは意味がちがいます。 | jawab means something else here. |  |
+| `ms-giving-40.rule` | kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act. | kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。 | kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request. |  |
+| `ms-giving-41.options[1].meaning` | sama ada = whether | sama ada ＝ 〜かどうか | sama ada = whether |  |
+| `ms-giving-41.options[1].why` | The words are changed to fit the person who passes them on. | 伝える人の立場に合わせて言葉が変わっています。 | The words are changed to the conveyer's viewpoint. |  |
+| `ms-giving-41.options[2].meaning` | bahawa = that, before a statement | bahawa ＝ 〜ということ | bahawa = that (before a statement) |  |
+| `ms-giving-41.options[2].why` | bahawa means something else here. | bahawa はここでは意味がちがいます。 | bahawa means something else here. |  |
+| `ms-giving-41.options[3].meaning` | supaya = so that | supaya ＝ 〜するように | supaya = so that |  |
+| `ms-giving-41.options[3].why` | supaya means something else here. | supaya はここでは意味がちがいます。 | supaya means something else here. |  |
+| `ms-giving-41.rule` | When you pass words on, change saya to dia, and the days too: "Saya datang esok" → Dia kata dia datang hari ini. | 人の言葉を伝えるときは saya を dia に変え、日も変えます："Saya datang esok" → Dia kata dia datang hari ini。 | When conveying someone's words, change saya to dia and the days too: "Saya datang esok" → Dia kata dia datang hari ini. |  |
+| `ms-giving-42.options[1].meaning` | jangan = don't | jangan ＝ 〜するな | jangan = don't |  |
+| `ms-giving-42.options[1].why` | The words are changed to fit the person who passes them on. | 伝える人の立場に合わせて言葉が変わっています。 | The words are changed to the conveyer's viewpoint. |  |
+| `ms-giving-42.options[2].meaning` | tidak = not | tidak ＝ 〜ない | tidak = not |  |
+| `ms-giving-42.options[2].why` | tidak means something else here. | tidak はここでは意味がちがいます。 | tidak means something else here. |  |
+| `ms-giving-42.options[3].meaning` | bukan = not, before a noun | bukan ＝ （名詞）ではない | bukan = not (noun) |  |
+| `ms-giving-42.options[3].why` | bukan means something else here. | bukan はここでは意味がちがいます。 | bukan means something else here. |  |
+| `ms-giving-42.rule` | When you pass words on, change saya to dia, and the days too: "Saya datang esok" → Dia kata dia datang hari ini. | 人の言葉を伝えるときは saya を dia に変え、日も変えます："Saya datang esok" → Dia kata dia datang hari ini。 | When conveying someone's words, change saya to dia and the days too: "Saya datang esok" → Dia kata dia datang hari ini. |  |
+| `ms-giving-43.options[1].meaning` | beritahu saya = told me | beritahu saya ＝ 私に伝えた | beritahu saya = told me |  |
+| `ms-giving-43.options[1].why` | beritahu saya is the right word for this kind of speaking. | beritahu saya がこの場面の「言う・聞く・頼む」に合います。 | beritahu saya fits the "say/ask/request" of this scene. |  |
+| `ms-giving-43.options[2].meaning` | kata saya = I say; not "told me" | kata saya ＝ 「私は言う」、人には使えない | kata saya = "I say"; not usable for "told me" |  |
+| `ms-giving-43.options[2].why` | kata saya can't take a person straight after it. | kata saya のすぐ後に人は置けません。 | A person can't come right after kata saya. |  |
+| `ms-giving-43.options[3].meaning` | tanya saya = asked me | tanya saya ＝ 私に聞いた | tanya saya = asked me |  |
+| `ms-giving-43.options[3].why` | tanya saya is for a question. This is a statement. | tanya saya は質問に使います。これは質問ではありません。 | tanya saya is for questions. This isn't one. |  |
+| `ms-giving-43.rule` | kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act. | kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。 | kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request. |  |
+| `ms-giving-44.options[1].meaning` | kata = to say | kata ＝ 言う | kata = to say |  |
+| `ms-giving-44.options[1].why` | kata is the right word for this kind of speaking. | kata がこの場面の「言う・聞く・頼む」に合います。 | kata fits the "say/ask/request" of this scene. |  |
+| `ms-giving-44.options[2].meaning` | tanya = to ask a question | tanya ＝ 質問する | tanya = to ask (a question) |  |
+| `ms-giving-44.options[2].why` | tanya is for a question. This is a statement. | tanya は質問に使います。これは質問ではありません。 | tanya is for questions. This isn't one. |  |
+| `ms-giving-44.options[3].meaning` | minta = to ask for | minta ＝ 頼む | minta = to request |  |
+| `ms-giving-44.options[3].why` | minta means something else here. | minta はここでは意味がちがいます。 | minta means something else here. |  |
+| `ms-giving-44.rule` | kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act. | kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。 | kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request. |  |
+| `ms-giving-45.options[1].meaning` | memaklumkan = to inform, formal | memaklumkan ＝ 知らせる（改まって） | memaklumkan = to inform (formal) |  |
+| `ms-giving-45.options[1].why` | memaklumkan is the right word for this kind of speaking. | memaklumkan がこの場面の「言う・聞く・頼む」に合います。 | memaklumkan fits the "say/ask/request" of this scene. |  |
+| `ms-giving-45.options[2].meaning` | bertanyakan = to ask about something | bertanyakan ＝ 〜について聞く | bertanyakan = to ask about |  |
+| `ms-giving-45.options[2].why` | bertanyakan is for a question. This is a statement. | bertanyakan は質問に使います。これは質問ではありません。 | bertanyakan is for questions. This isn't one. |  |
+| `ms-giving-45.options[3].meaning` | meminta = to ask someone to act | meminta ＝ 頼む | meminta = to request |  |
+| `ms-giving-45.options[3].why` | meminta means something else here. | meminta はここでは意味がちがいます。 | meminta means something else here. |  |
+| `ms-giving-45.rule` | kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act. | kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。 | kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request. |  |
+| `ms-giving-46.options[1].meaning` | hari ini = today | hari ini ＝ 今日 | hari ini = today |  |
+| `ms-giving-46.options[1].why` | The words are changed to fit the person who passes them on. | 伝える人の立場に合わせて言葉が変わっています。 | The words are changed to the conveyer's viewpoint. |  |
+| `ms-giving-46.options[2].meaning` | esok = tomorrow | esok ＝ 明日 | esok = tomorrow |  |
+| `ms-giving-46.options[2].why` | These are the speaker's own words. When you pass them on, change them. | 話した人の言葉のままです。伝えるときは変えます。 | It's the speaker's own words. Change them when conveying. |  |
+| `ms-giving-46.options[3].meaning` | semalam = yesterday | semalam ＝ 昨日 | semalam = yesterday |  |
+| `ms-giving-46.options[3].why` | semalam means something else here. | semalam はここでは意味がちがいます。 | semalam means something else here. |  |
+| `ms-giving-46.rule` | When you pass words on, change saya to dia, and the days too: "Saya datang esok" → Dia kata dia datang hari ini. | 人の言葉を伝えるときは saya を dia に変え、日も変えます："Saya datang esok" → Dia kata dia datang hari ini。 | When conveying someone's words, change saya to dia and the days too: "Saya datang esok" → Dia kata dia datang hari ini. |  |
+| `ms-giving-47.options[1].meaning` | sama ada = whether | sama ada ＝ 〜かどうか | sama ada = whether |  |
+| `ms-giving-47.options[1].why` | The words are changed to fit the person who passes them on. | 伝える人の立場に合わせて言葉が変わっています。 | The words are changed to the conveyer's viewpoint. |  |
+| `ms-giving-47.options[2].meaning` | supaya = so that | supaya ＝ 〜するように | supaya = so that |  |
+| `ms-giving-47.options[2].why` | supaya means something else here. | supaya はここでは意味がちがいます。 | supaya means something else here. |  |
+| `ms-giving-47.options[3].meaning` | jangan = don't | jangan ＝ 〜するな | jangan = don't |  |
+| `ms-giving-47.options[3].why` | jangan means something else here. | jangan はここでは意味がちがいます。 | jangan means something else here. |  |
+| `ms-giving-47.rule` | When you pass words on, change saya to dia, and the days too: "Saya datang esok" → Dia kata dia datang hari ini. | 人の言葉を伝えるときは saya を dia に変え、日も変えます："Saya datang esok" → Dia kata dia datang hari ini。 | When conveying someone's words, change saya to dia and the days too: "Saya datang esok" → Dia kata dia datang hari ini. |  |
+| `ms-giving-48.rule` | When you pass words on, change saya to dia, and the days too: "Saya datang esok" → Dia kata dia datang hari ini. | 人の言葉を伝えるときは saya を dia に変え、日も変えます："Saya datang esok" → Dia kata dia datang hari ini。 | When conveying someone's words, change saya to dia and the days too: "Saya datang esok" → Dia kata dia datang hari ini. |  |
+| `ms-giving-49.rule` | kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act. | kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。 | kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request. |  |
+| `ms-giving-50.rule` | kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act. | kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。 | kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request. |  |
+| `ms-giving-51.rule` | benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb. | benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。 | benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb. |  |
+
 ## focus (ms): ms-linkers
 
 | Key | English | 日本語 | JA → EN | Bahasa Melayu |
@@ -11808,6 +12992,323 @@ content/focus/targets/ms/. Drafts for native review.
 | `ms-lin-44.options[3].why` | Both facts are known, so nothing is supposed. | どちらも事実で、仮定ではありません。 | Both are facts, not suppositions. |  |
 | `ms-lin-44.rule` | manakala, sedangkan = on the other hand (comparing). sedangkan can also carry surprise. | manakala・sedangkan＝一方で（比べる）。sedangkan には「〜のに」の気持ちもあります。 | manakala, sedangkan = on the other hand (comparing). sedangkan also has a "despite" feeling. |  |
 | `ms-lin-45.rule` | sementara = while, in the meantime. It suits something you do while you wait. | sementara＝〜の間に。何かを待つ間にすることを言うときに合います。 | sementara = while, in the meantime. Suits things done while waiting. |  |
+
+## focus (ms): ms-negation
+
+| Key | English | 日本語 | JA → EN | Bahasa Melayu |
+|---|---|---|---|---|
+| `ms-negation.title` | No, not all, without, may not | 「いいえ」「全部ではない」「〜ずに」「〜てはいけない」 | "No", "not all", "without", "must not" | Tidak, bukan semua, tanpa, tidak boleh |
+| `ms-negation.summary` | Answering "Tak lapar?", saying "not everyone", doing without, and the difference between "you needn't" and "you mustn't". Here はい and いいえ don't match ya and tidak. | 「お腹すいてない？」への答え、「全員ではない」、「〜しないで」、「しなくていい」と「してはいけない」。「はい・いいえ」と ya・tidak は一致しないことがあります。 | Answering "not hungry?", "not everyone", "without doing", "needn't" vs "mustn't". hai/iie don't always match ya/tidak. | Menjawab soalan negatif, "bukan semua", "tanpa", serta beza "tidak perlu" dengan "tidak boleh". |
+| `ms-negation.topics.answers` | Answering a negative question | 「〜ない？」への答え方 | Answering "...not?" | Menjawab soalan negatif |
+| `ms-negation.topics.partial` | Not all, hardly, not always | 全部ではない・ほとんど〜ない | Not all, hardly | Bukan semua, hampir tidak |
+| `ms-negation.topics.without` | Without, instead, not A but B | 〜ずに・〜のかわりに・A ではなく B | Without, instead of, not A but B | Tanpa, sebaliknya, bukan A tetapi B |
+| `ms-negation.topics.rules` | Must, needn't, mustn't | しなければならない・しなくていい・してはいけない | Must, needn't, mustn't | Mesti, tidak perlu, tidak boleh |
+| `ms-negation.topics.sure` | Maybe, surely, can't be | かもしれない・きっと・はずがない | Maybe, surely, can't be | Mungkin, tentu, mustahil |
+| `ms-negation-01.options[1].meaning` | Tak, saya tak minum = no, I don't drink it | Tak, saya tak minum ＝ いいえ、飲みません（＝はい、飲みません） | Tak, saya tak minum = no, I don't drink it |  |
+| `ms-negation-01.options[1].why` | The answer fits the facts, not the shape of the question. | 質問の形ではなく、事実に合った答えです。 | The answer matches the facts, not the question's form. |  |
+| `ms-negation-01.options[2].meaning` | Ya, saya minum = yes, I drink it | Ya, saya minum ＝ はい、飲みます | Ya, saya minum = yes, I drink it |  |
+| `ms-negation-01.options[2].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-01.options[3].meaning` | Bukan, saya minum = a mixed answer that doesn't fit | Bukan, saya minum ＝ 合わない混ざった答え | Bukan, saya minum = a mixed answer that doesn't fit |  |
+| `ms-negation-01.options[3].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-01.rule` | To "Tak lapar?" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya. | 「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。 | To "Tak lapar?" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya. |  |
+| `ms-negation-02.options[1].meaning` | Lapar = hungry | Lapar ＝ お腹がすいた | Lapar = hungry |  |
+| `ms-negation-02.options[1].why` | The answer fits the facts, not the shape of the question. | 質問の形ではなく、事実に合った答えです。 | The answer matches the facts, not the question's form. |  |
+| `ms-negation-02.options[2].meaning` | Tak = no; not | Tak ＝ いいえ、〜ない | Tak = no; not |  |
+| `ms-negation-02.options[2].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-02.options[3].meaning` | Belum = not yet | Belum ＝ まだ | Belum = not yet |  |
+| `ms-negation-02.options[3].why` | Belum has a different meaning here. | Belum はここでは意味がちがいます。 | Belum has a different meaning here. |  |
+| `ms-negation-02.rule` | To "Tak lapar?" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya. | 「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。 | To "Tak lapar?" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya. |  |
+| `ms-negation-03.options[1].meaning` | Bukan = no, not a (noun) | Bukan ＝ いいえ、〜ではない | Bukan = no, not a (noun) |  |
+| `ms-negation-03.options[1].why` | The answer fits the facts, not the shape of the question. | 質問の形ではなく、事実に合った答えです。 | The answer matches the facts, not the question's form. |  |
+| `ms-negation-03.options[2].meaning` | Tidak = not (verb, adjective) | Tidak ＝ 〜ない（動詞・形容詞） | Tidak = not (verb, adjective) |  |
+| `ms-negation-03.options[2].why` | tidak is for a verb or an adjective. A noun takes bukan. | tidak は動詞・形容詞に使います。名詞は bukan です。 | tidak is for verbs/adjectives. Nouns take bukan. |  |
+| `ms-negation-03.options[3].meaning` | Belum = not yet | Belum ＝ まだ | Belum = not yet |  |
+| `ms-negation-03.options[3].why` | Belum has a different meaning here. | Belum はここでは意味がちがいます。 | Belum has a different meaning here. |  |
+| `ms-negation-03.rule` | To "Tak lapar?" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya. | 「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。 | To "Tak lapar?" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya. |  |
+| `ms-negation-04.options[1].meaning` | Tinggal = I do live there | Tinggal ＝ 住んでいます | Tinggal = I do live there |  |
+| `ms-negation-04.options[1].why` | The answer fits the facts, not the shape of the question. | 質問の形ではなく、事実に合った答えです。 | The answer matches the facts, not the question's form. |  |
+| `ms-negation-04.options[2].meaning` | Tak tinggal = I don't live there | Tak tinggal ＝ 住んでいません | Tak tinggal = I don't live there |  |
+| `ms-negation-04.options[2].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-04.options[3].meaning` | Bukan tinggal = a noun word with a verb | Bukan tinggal ＝ 動詞に名詞用の bukan をつけた形 | Bukan tinggal = bukan attached to a verb |  |
+| `ms-negation-04.options[3].why` | bukan is for a noun or for correcting. A verb or adjective takes tidak or tak. | bukan は名詞や訂正に使います。動詞・形容詞は tidak・tak です。 | bukan is for nouns and corrections. Verbs/adjectives take tidak/tak. |  |
+| `ms-negation-04.rule` | To "Tak lapar?" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya. | 「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。 | To "Tak lapar?" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya. |  |
+| `ms-negation-05.options[1].meaning` | Saya pun tidak = neither do I | Saya pun tidak ＝ 私も〜ない | Saya pun tidak = me neither |  |
+| `ms-negation-05.options[1].why` | Saya pun tidak agrees with something negative. | Saya pun tidak は「〜ない」に同意する言い方です。 | Saya pun tidak agrees with a negative statement. |  |
+| `ms-negation-05.options[2].meaning` | Saya pun ya = me yes too | Saya pun ya ＝ 私もはい | Saya pun ya = me yes too |  |
+| `ms-negation-05.options[2].why` | This isn't said in Malay. | マレー語ではこう言いません。 | It isn't said this way in Malay. |  |
+| `ms-negation-05.options[3].meaning` | Saya juga bukan = not a noun-kind either | Saya juga bukan ＝ （名詞）私も〜ではない | Saya juga bukan = me neither (noun) |  |
+| `ms-negation-05.options[3].why` | bukan is for a noun or for correcting. A verb or adjective takes tidak or tak. | bukan は名詞や訂正に使います。動詞・形容詞は tidak・tak です。 | bukan is for nouns and corrections. Verbs/adjectives take tidak/tak. |  |
+| `ms-negation-05.rule` | pun after the person means "either, too": Saya pun tidak suka. Nobody says juga tidak alone here. | 人の後の pun は「〜も」です：Saya pun tidak suka（私も好きではない）。 | pun after a person is "also/either": Saya pun tidak suka. |  |
+| `ms-negation-06.options[1].meaning` | Saya pun belum = neither have I, not yet | Saya pun belum ＝ 私もまだ | Saya pun belum = me neither, not yet |  |
+| `ms-negation-06.options[1].why` | Saya pun belum agrees with something negative. | Saya pun belum は「〜ない」に同意する言い方です。 | Saya pun belum agrees with a negative statement. |  |
+| `ms-negation-06.options[2].meaning` | Saya pun ya = me yes too | Saya pun ya ＝ 私もはい | Saya pun ya = me yes too |  |
+| `ms-negation-06.options[2].why` | This isn't said in Malay. | マレー語ではこう言いません。 | It isn't said this way in Malay. |  |
+| `ms-negation-06.options[3].meaning` | Saya juga bukan = not a noun-kind either | Saya juga bukan ＝ （名詞）私も〜ではない | Saya juga bukan = me neither (noun) |  |
+| `ms-negation-06.options[3].why` | bukan is for a noun or for correcting. A verb or adjective takes tidak or tak. | bukan は名詞や訂正に使います。動詞・形容詞は tidak・tak です。 | bukan is for nouns and corrections. Verbs/adjectives take tidak/tak. |  |
+| `ms-negation-06.rule` | pun after the person means "either, too": Saya pun tidak suka. Nobody says juga tidak alone here. | 人の後の pun は「〜も」です：Saya pun tidak suka（私も好きではない）。 | pun after a person is "also/either": Saya pun tidak suka. |  |
+| `ms-negation-07.options[1].meaning` | Bukan = no, not a (noun) | Bukan ＝ いいえ、〜ではない | Bukan = no, not a (noun) |  |
+| `ms-negation-07.options[1].why` | The answer fits the facts, not the shape of the question. | 質問の形ではなく、事実に合った答えです。 | The answer matches the facts, not the question's form. |  |
+| `ms-negation-07.options[2].meaning` | Belum = not yet | Belum ＝ まだ | Belum = not yet |  |
+| `ms-negation-07.options[2].why` | Belum has a different meaning here. | Belum はここでは意味がちがいます。 | Belum has a different meaning here. |  |
+| `ms-negation-07.options[3].meaning` | Jangan = don't | Jangan ＝ 〜するな | Jangan = don't |  |
+| `ms-negation-07.options[3].why` | Jangan has a different meaning here. | Jangan はここでは意味がちがいます。 | Jangan has a different meaning here. |  |
+| `ms-negation-07.rule` | To "Tak lapar?" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya. | 「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。 | To "Tak lapar?" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya. |  |
+| `ms-negation-08.options[1].meaning` | Buka = it is open | Buka ＝ 開いています | Buka = it is open |  |
+| `ms-negation-08.options[1].why` | The answer fits the facts, not the shape of the question. | 質問の形ではなく、事実に合った答えです。 | The answer matches the facts, not the question's form. |  |
+| `ms-negation-08.options[2].meaning` | Bukan = no, not a (noun) | Bukan ＝ いいえ、〜ではない | Bukan = no, not a (noun) |  |
+| `ms-negation-08.options[2].why` | bukan is for a noun or for correcting. A verb or adjective takes tidak or tak. | bukan は名詞や訂正に使います。動詞・形容詞は tidak・tak です。 | bukan is for nouns and corrections. Verbs/adjectives take tidak/tak. |  |
+| `ms-negation-08.options[3].meaning` | Belum = not yet | Belum ＝ まだ | Belum = not yet |  |
+| `ms-negation-08.options[3].why` | Belum has a different meaning here. | Belum はここでは意味がちがいます。 | Belum has a different meaning here. |  |
+| `ms-negation-08.rule` | To "Tak lapar?" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya. | 「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。 | To "Tak lapar?" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya. |  |
+| `ms-negation-09.options[1].meaning` | Sudah kami terima = we have received it | Sudah kami terima ＝ もう受け取りました | Sudah kami terima = we have received it |  |
+| `ms-negation-09.options[1].why` | The answer fits the facts, not the shape of the question. | 質問の形ではなく、事実に合った答えです。 | The answer matches the facts, not the question's form. |  |
+| `ms-negation-09.options[2].meaning` | Tidak kami terima = we didn't receive it | Tidak kami terima ＝ 受け取りませんでした | Tidak kami terima = we didn't receive it |  |
+| `ms-negation-09.options[2].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-09.options[3].meaning` | Belum kami terima = we haven't received it yet | Belum kami terima ＝ まだ受け取っていません | Belum kami terima = we haven't received it yet |  |
+| `ms-negation-09.options[3].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-09.rule` | To "Tak lapar?" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya. | 「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。 | To "Tak lapar?" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya. |  |
+| `ms-negation-10.rule` | pun after the person means "either, too": Saya pun tidak suka. Nobody says juga tidak alone here. | 人の後の pun は「〜も」です：Saya pun tidak suka（私も好きではない）。 | pun after a person is "also/either": Saya pun tidak suka. |  |
+| `ms-negation-11.rule` | To "Tak lapar?" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya. | 「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。 | To "Tak lapar?" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya. |  |
+| `ms-negation-12.options[1].meaning` | Bukan semua = not all | Bukan semua ＝ 全部・全員ではない | Bukan semua = not all |  |
+| `ms-negation-12.options[1].why` | Bukan semua fits the numbers in the sentence. | Bukan semua が文の内容の数や回数に合います。 | Bukan semua fits the amount or frequency stated. |  |
+| `ms-negation-12.options[2].meaning` | Semua bukan = a wrong order | Semua bukan ＝ まちがった語順 | Semua bukan = wrong order |  |
+| `ms-negation-12.options[2].why` | This isn't said in Malay. | マレー語ではこう言いません。 | It isn't said this way in Malay. |  |
+| `ms-negation-12.options[3].meaning` | Semua = all | Semua ＝ 全部、全員 | Semua = all |  |
+| `ms-negation-12.options[3].why` | Semua says too much for these facts. | Semua では言いすぎです。 | Semua says too much. |  |
+| `ms-negation-12.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-13.options[1].meaning` | jarang = seldom | jarang ＝ めったに〜ない | jarang = rarely |  |
+| `ms-negation-13.options[1].why` | jarang fits the numbers in the sentence. | jarang が文の内容の数や回数に合います。 | jarang fits the amount or frequency stated. |  |
+| `ms-negation-13.options[2].meaning` | kerap = often | kerap ＝ よく | kerap = often |  |
+| `ms-negation-13.options[2].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-13.options[3].meaning` | selalu = always | selalu ＝ いつも | selalu = always |  |
+| `ms-negation-13.options[3].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-13.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-14.options[1].meaning` | tidak semestinya = not necessarily | tidak semestinya ＝ 必ずしも〜ない | tidak semestinya = not necessarily |  |
+| `ms-negation-14.options[1].why` | tidak semestinya fits the numbers in the sentence. | tidak semestinya が文の内容の数や回数に合います。 | tidak semestinya fits the amount or frequency stated. |  |
+| `ms-negation-14.options[2].meaning` | mesti = must | mesti ＝ しなければならない | mesti = must |  |
+| `ms-negation-14.options[2].why` | mesti says too much for these facts. | mesti では言いすぎです。 | mesti says too much. |  |
+| `ms-negation-14.options[3].meaning` | selalu = always | selalu ＝ いつも | selalu = always |  |
+| `ms-negation-14.options[3].why` | selalu says too much for these facts. | selalu では言いすぎです。 | selalu says too much. |  |
+| `ms-negation-14.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-15.options[1].meaning` | tidak selalu = not always | tidak selalu ＝ いつもではない | tidak selalu = not always |  |
+| `ms-negation-15.options[1].why` | tidak selalu fits the numbers in the sentence. | tidak selalu が文の内容の数や回数に合います。 | tidak selalu fits the amount or frequency stated. |  |
+| `ms-negation-15.options[2].meaning` | selalu tidak = always not | selalu tidak ＝ いつも〜ない | selalu tidak = always not |  |
+| `ms-negation-15.options[2].why` | selalu tidak says that nobody or nothing does. The sentence says some do. | selalu tidak だと「一人も・一つも〜ない」になります。実際には一部あります。 | selalu tidak would be "none at all". In fact some do. |  |
+| `ms-negation-15.options[3].meaning` | tidak pernah = never | tidak pernah ＝ 一度も〜ない | tidak pernah = never |  |
+| `ms-negation-15.options[3].why` | tidak pernah says that nobody or nothing does. The sentence says some do. | tidak pernah だと「一人も・一つも〜ない」になります。実際には一部あります。 | tidak pernah would be "none at all". In fact some do. |  |
+| `ms-negation-15.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-16.options[1].meaning` | hampir tidak = hardly | hampir tidak ＝ ほとんど〜ない | hampir tidak = hardly |  |
+| `ms-negation-16.options[1].why` | hampir tidak fits the numbers in the sentence. | hampir tidak が文の内容の数や回数に合います。 | hampir tidak fits the amount or frequency stated. |  |
+| `ms-negation-16.options[2].meaning` | hampir = nearly | hampir ＝ もう少しで、ほとんど | hampir = almost |  |
+| `ms-negation-16.options[2].why` | hampir has a different meaning here. | hampir はここでは意味がちがいます。 | hampir has a different meaning here. |  |
+| `ms-negation-16.options[3].meaning` | kerap = often | kerap ＝ よく | kerap = often |  |
+| `ms-negation-16.options[3].why` | kerap has a different meaning here. | kerap はここでは意味がちがいます。 | kerap has a different meaning here. |  |
+| `ms-negation-16.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-17.options[1].meaning` | Bukan semua kedai = not all shops | Bukan semua kedai ＝ 全部の店ではない | Bukan semua kedai = not all shops |  |
+| `ms-negation-17.options[1].why` | Bukan semua kedai fits the numbers in the sentence. | Bukan semua kedai が文の内容の数や回数に合います。 | Bukan semua kedai fits the amount or frequency stated. |  |
+| `ms-negation-17.options[2].meaning` | Kedai semua bukan = a wrong order | Kedai semua bukan ＝ まちがった語順 | Kedai semua bukan = wrong order |  |
+| `ms-negation-17.options[2].why` | This isn't said in Malay. | マレー語ではこう言いません。 | It isn't said this way in Malay. |  |
+| `ms-negation-17.options[3].meaning` | Tiada kedai = no shop | Tiada kedai ＝ 一軒もない | Tiada kedai = no shop at all |  |
+| `ms-negation-17.options[3].why` | Tiada kedai says that nobody or nothing does. The sentence says some do. | Tiada kedai だと「一人も・一つも〜ない」になります。実際には一部あります。 | Tiada kedai would be "none at all". In fact some do. |  |
+| `ms-negation-17.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-18.options[1].meaning` | jarang = seldom | jarang ＝ めったに〜ない | jarang = rarely |  |
+| `ms-negation-18.options[1].why` | jarang fits the numbers in the sentence. | jarang が文の内容の数や回数に合います。 | jarang fits the amount or frequency stated. |  |
+| `ms-negation-18.options[2].meaning` | selalu = always | selalu ＝ いつも | selalu = always |  |
+| `ms-negation-18.options[2].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-18.options[3].meaning` | kerap = often | kerap ＝ よく | kerap = often |  |
+| `ms-negation-18.options[3].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-18.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-19.options[1].meaning` | Tidak semua = not all | Tidak semua ＝ 全部・全員ではない | Tidak semua = not all |  |
+| `ms-negation-19.options[1].why` | Tidak semua fits the numbers in the sentence. | Tidak semua が文の内容の数や回数に合います。 | Tidak semua fits the amount or frequency stated. |  |
+| `ms-negation-19.options[2].meaning` | Tiada = none, there is no | Tiada ＝ 一人も・一つもない | Tiada = there is none |  |
+| `ms-negation-19.options[2].why` | Tiada says that nobody or nothing does. The sentence says some do. | Tiada だと「一人も・一つも〜ない」になります。実際には一部あります。 | Tiada would be "none at all". In fact some do. |  |
+| `ms-negation-19.options[3].meaning` | Semua = all | Semua ＝ 全部、全員 | Semua = all |  |
+| `ms-negation-19.options[3].why` | Semua says too much for these facts. | Semua では言いすぎです。 | Semua says too much. |  |
+| `ms-negation-19.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-20.options[1].meaning` | tidak semestinya = not necessarily | tidak semestinya ＝ 必ずしも〜ない | tidak semestinya = not necessarily |  |
+| `ms-negation-20.options[1].why` | tidak semestinya fits the numbers in the sentence. | tidak semestinya が文の内容の数や回数に合います。 | tidak semestinya fits the amount or frequency stated. |  |
+| `ms-negation-20.options[2].meaning` | jarang tidak = seldom not, nearly always | jarang tidak ＝ めったに〜ないことはない | jarang tidak = rarely not |  |
+| `ms-negation-20.options[2].why` | jarang tidak says "not" twice. | jarang tidak だと「〜ない」が二重になります。 | jarang tidak doubles the "not". |  |
+| `ms-negation-20.options[3].meaning` | semestinya = of course, as it should be | semestinya ＝ 当然 | semestinya = naturally, as should be |  |
+| `ms-negation-20.options[3].why` | semestinya says too much for these facts. | semestinya では言いすぎです。 | semestinya says too much. |  |
+| `ms-negation-20.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-21.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-22.rule` | bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly. | bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。 | bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly. |  |
+| `ms-negation-23.options[1].meaning` | tanpa = without | tanpa ＝ 〜なしで、〜ないで | tanpa = without |  |
+| `ms-negation-23.options[1].why` | tanpa joins the two parts with the right meaning. | tanpa が二つの部分を正しい意味でつなぎます。 | tanpa joins the two parts with the right meaning. |  |
+| `ms-negation-23.options[2].meaning` | dan = and | dan ＝ そして | dan = and |  |
+| `ms-negation-23.options[2].why` | dan says the opposite. | dan だと反対の意味になります。 | dan gives the opposite meaning. |  |
+| `ms-negation-23.options[3].meaning` | selepas = after | selepas ＝ 〜した後で | selepas = after |  |
+| `ms-negation-23.options[3].why` | selepas has a different meaning here. | selepas はここでは意味がちがいます。 | selepas has a different meaning here. |  |
+| `ms-negation-23.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-24.options[1].meaning` | tanpa = without | tanpa ＝ 〜なしで、〜ないで | tanpa = without |  |
+| `ms-negation-24.options[1].why` | tanpa joins the two parts with the right meaning. | tanpa が二つの部分を正しい意味でつなぎます。 | tanpa joins the two parts with the right meaning. |  |
+| `ms-negation-24.options[2].meaning` | dengan = with | dengan ＝ 〜と、〜で | dengan = with |  |
+| `ms-negation-24.options[2].why` | dengan says the opposite. | dengan だと反対の意味になります。 | dengan gives the opposite meaning. |  |
+| `ms-negation-24.options[3].meaning` | selain = besides | selain ＝ 〜のほかに | selain = besides |  |
+| `ms-negation-24.options[3].why` | selain has a different meaning here. | selain はここでは意味がちがいます。 | selain has a different meaning here. |  |
+| `ms-negation-24.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-25.options[1].meaning` | bukan = no, not a (noun) | bukan ＝ いいえ、〜ではない | bukan = no, not a (noun) |  |
+| `ms-negation-25.options[1].why` | bukan joins the two parts with the right meaning. | bukan が二つの部分を正しい意味でつなぎます。 | bukan joins the two parts with the right meaning. |  |
+| `ms-negation-25.options[2].meaning` | tidak = not (verb, adjective) | tidak ＝ 〜ない（動詞・形容詞） | tidak = not (verb, adjective) |  |
+| `ms-negation-25.options[2].why` | tidak is for a verb or an adjective. A noun takes bukan. | tidak は動詞・形容詞に使います。名詞は bukan です。 | tidak is for verbs/adjectives. Nouns take bukan. |  |
+| `ms-negation-25.options[3].meaning` | belum = not yet | belum ＝ まだ | belum = not yet |  |
+| `ms-negation-25.options[3].why` | belum has a different meaning here. | belum はここでは意味がちがいます。 | belum has a different meaning here. |  |
+| `ms-negation-25.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-26.options[1].meaning` | Daripada = rather than; from | Daripada ＝ 〜より、〜から | Daripada = rather than; from |  |
+| `ms-negation-26.options[1].why` | Daripada joins the two parts with the right meaning. | Daripada が二つの部分を正しい意味でつなぎます。 | Daripada joins the two parts with the right meaning. |  |
+| `ms-negation-26.options[2].meaning` | Walaupun = although | Walaupun ＝ 〜けれども | Walaupun = although |  |
+| `ms-negation-26.options[2].why` | Walaupun has a different meaning here. | Walaupun はここでは意味がちがいます。 | Walaupun has a different meaning here. |  |
+| `ms-negation-26.options[3].meaning` | Sebelum = before | Sebelum ＝ 〜する前に | Sebelum = before |  |
+| `ms-negation-26.options[3].why` | Sebelum has a different meaning here. | Sebelum はここでは意味がちがいます。 | Sebelum has a different meaning here. |  |
+| `ms-negation-26.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-27.options[1].meaning` | tanpa = without | tanpa ＝ 〜なしで、〜ないで | tanpa = without |  |
+| `ms-negation-27.options[1].why` | tanpa joins the two parts with the right meaning. | tanpa が二つの部分を正しい意味でつなぎます。 | tanpa joins the two parts with the right meaning. |  |
+| `ms-negation-27.options[2].meaning` | kecuali = except | kecuali ＝ 〜以外 | kecuali = except |  |
+| `ms-negation-27.options[2].why` | kecuali has a different meaning here. | kecuali はここでは意味がちがいます。 | kecuali has a different meaning here. |  |
+| `ms-negation-27.options[3].meaning` | tiada tanpa = a doubled form | tiada tanpa ＝ 二重になった形 | tiada tanpa = a doubled form |  |
+| `ms-negation-27.options[3].why` | tiada tanpa says "not" twice. | tiada tanpa だと「〜ない」が二重になります。 | tiada tanpa doubles the "not". |  |
+| `ms-negation-27.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-28.options[1].meaning` | bukan = no, not a (noun) | bukan ＝ いいえ、〜ではない | bukan = no, not a (noun) |  |
+| `ms-negation-28.options[1].why` | bukan joins the two parts with the right meaning. | bukan が二つの部分を正しい意味でつなぎます。 | bukan joins the two parts with the right meaning. |  |
+| `ms-negation-28.options[2].meaning` | jangan = don't | jangan ＝ 〜するな | jangan = don't |  |
+| `ms-negation-28.options[2].why` | jangan has a different meaning here. | jangan はここでは意味がちがいます。 | jangan has a different meaning here. |  |
+| `ms-negation-28.options[3].meaning` | tanpa = without | tanpa ＝ 〜なしで、〜ないで | tanpa = without |  |
+| `ms-negation-28.options[3].why` | tanpa has a different meaning here. | tanpa はここでは意味がちがいます。 | tanpa has a different meaning here. |  |
+| `ms-negation-28.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-29.options[1].meaning` | Sebaliknya = instead, on the contrary | Sebaliknya ＝ かわりに、反対に | Sebaliknya = instead, on the contrary |  |
+| `ms-negation-29.options[1].why` | Sebaliknya joins the two parts with the right meaning. | Sebaliknya が二つの部分を正しい意味でつなぎます。 | Sebaliknya joins the two parts with the right meaning. |  |
+| `ms-negation-29.options[2].meaning` | Kecuali = except | Kecuali ＝ 〜以外 | Kecuali = except |  |
+| `ms-negation-29.options[2].why` | Kecuali has a different meaning here. | Kecuali はここでは意味がちがいます。 | Kecuali has a different meaning here. |  |
+| `ms-negation-29.options[3].meaning` | Selain = besides | Selain ＝ 〜のほかに | Selain = besides |  |
+| `ms-negation-29.options[3].why` | Selain has a different meaning here. | Selain はここでは意味がちがいます。 | Selain has a different meaning here. |  |
+| `ms-negation-29.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-30.options[1].meaning` | tanpa = without | tanpa ＝ 〜なしで、〜ないで | tanpa = without |  |
+| `ms-negation-30.options[1].why` | tanpa joins the two parts with the right meaning. | tanpa が二つの部分を正しい意味でつなぎます。 | tanpa joins the two parts with the right meaning. |  |
+| `ms-negation-30.options[2].meaning` | tiada tanpa = a doubled form | tiada tanpa ＝ 二重になった形 | tiada tanpa = a doubled form |  |
+| `ms-negation-30.options[2].why` | tiada tanpa says "not" twice. | tiada tanpa だと「〜ない」が二重になります。 | tiada tanpa doubles the "not". |  |
+| `ms-negation-30.options[3].meaning` | kecuali = except | kecuali ＝ 〜以外 | kecuali = except |  |
+| `ms-negation-30.options[3].why` | kecuali has a different meaning here. | kecuali はここでは意味がちがいます。 | kecuali has a different meaning here. |  |
+| `ms-negation-30.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-31.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-32.rule` | tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better. | tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。 | tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A. |  |
+| `ms-negation-33.options[1].meaning` | tak payah = needn't, casual | tak payah ＝ しなくていい（会話） | tak payah = needn't (casual) |  |
+| `ms-negation-33.options[1].why` | tak payah gives the right strength: a must, a choice or a ban. | tak payah が「義務・自由・禁止」のどれかに正しく合います。 | tak payah rightly fits obligation, freedom or prohibition. |  |
+| `ms-negation-33.options[2].meaning` | mesti = must | mesti ＝ しなければならない | mesti = must |  |
+| `ms-negation-33.options[2].why` | mesti means you have to do it. That doesn't fit here. | mesti だと「しなければならない」になり、合いません。 | mesti would mean "must" and doesn't fit. |  |
+| `ms-negation-33.options[3].meaning` | dilarang = forbidden, on a notice | dilarang ＝ 禁止 | dilarang = prohibited |  |
+| `ms-negation-33.options[3].why` | dilarang forbids it. Here people may choose. | dilarang は禁止です。ここではしてもしなくてもよいです。 | dilarang is a prohibition. Here it's optional. |  |
+| `ms-negation-33.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-34.options[1].meaning` | Jangan = don't | Jangan ＝ 〜するな | Jangan = don't |  |
+| `ms-negation-34.options[1].why` | Jangan gives the right strength: a must, a choice or a ban. | Jangan が「義務・自由・禁止」のどれかに正しく合います。 | Jangan rightly fits obligation, freedom or prohibition. |  |
+| `ms-negation-34.options[2].meaning` | Tak payah = needn't, casual | Tak payah ＝ しなくていい（会話） | Tak payah = needn't (casual) |  |
+| `ms-negation-34.options[2].why` | Tak payah means there is a choice. Here there is none. | Tak payah だと、しなくてもよいことになります。ここでは選べません。 | Tak payah would mean it's optional. Here there's no choice. |  |
+| `ms-negation-34.options[3].meaning` | Mesti = must | Mesti ＝ しなければならない | Mesti = must |  |
+| `ms-negation-34.options[3].why` | Mesti means you have to do it. That doesn't fit here. | Mesti だと「しなければならない」になり、合いません。 | Mesti would mean "must" and doesn't fit. |  |
+| `ms-negation-34.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-35.options[1].meaning` | mesti = must | mesti ＝ しなければならない | mesti = must |  |
+| `ms-negation-35.options[1].why` | mesti gives the right strength: a must, a choice or a ban. | mesti が「義務・自由・禁止」のどれかに正しく合います。 | mesti rightly fits obligation, freedom or prohibition. |  |
+| `ms-negation-35.options[2].meaning` | tak payah = needn't, casual | tak payah ＝ しなくていい（会話） | tak payah = needn't (casual) |  |
+| `ms-negation-35.options[2].why` | tak payah says the opposite. | tak payah だと反対の意味になります。 | tak payah gives the opposite meaning. |  |
+| `ms-negation-35.options[3].meaning` | jangan = don't | jangan ＝ 〜するな | jangan = don't |  |
+| `ms-negation-35.options[3].why` | jangan says the opposite. | jangan だと反対の意味になります。 | jangan gives the opposite meaning. |  |
+| `ms-negation-35.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-36.options[1].meaning` | tidak perlu = needn't | tidak perlu ＝ しなくていい | tidak perlu = needn't |  |
+| `ms-negation-36.options[1].why` | tidak perlu gives the right strength: a must, a choice or a ban. | tidak perlu が「義務・自由・禁止」のどれかに正しく合います。 | tidak perlu rightly fits obligation, freedom or prohibition. |  |
+| `ms-negation-36.options[2].meaning` | tidak boleh = mustn't; can't | tidak boleh ＝ してはいけない、できない | tidak boleh = must not; can't |  |
+| `ms-negation-36.options[2].why` | tidak boleh forbids it. Here people may choose. | tidak boleh は禁止です。ここではしてもしなくてもよいです。 | tidak boleh is a prohibition. Here it's optional. |  |
+| `ms-negation-36.options[3].meaning` | wajib = required by a rule | wajib ＝ 義務で | wajib = obligatory |  |
+| `ms-negation-36.options[3].why` | wajib means you have to do it. That doesn't fit here. | wajib だと「しなければならない」になり、合いません。 | wajib would mean "must" and doesn't fit. |  |
+| `ms-negation-36.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-37.options[1].meaning` | Dilarang = forbidden, on a notice | Dilarang ＝ 禁止 | Dilarang = prohibited |  |
+| `ms-negation-37.options[1].why` | Dilarang gives the right strength: a must, a choice or a ban. | Dilarang が「義務・自由・禁止」のどれかに正しく合います。 | Dilarang rightly fits obligation, freedom or prohibition. |  |
+| `ms-negation-37.options[2].meaning` | Tidak perlu = needn't | Tidak perlu ＝ しなくていい | Tidak perlu = needn't |  |
+| `ms-negation-37.options[2].why` | Tidak perlu means there is a choice. Here there is none. | Tidak perlu だと、しなくてもよいことになります。ここでは選べません。 | Tidak perlu would mean it's optional. Here there's no choice. |  |
+| `ms-negation-37.options[3].meaning` | Melarang = to forbid | Melarang ＝ 禁じる | Melarang = to forbid |  |
+| `ms-negation-37.options[3].why` | melarang needs someone who forbids. A notice uses dilarang. | melarang は「だれが禁じるか」が必要です。掲示では dilarang です。 | melarang needs who forbids. On a notice, dilarang. |  |
+| `ms-negation-37.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-38.options[1].meaning` | tidak boleh = mustn't; can't | tidak boleh ＝ してはいけない、できない | tidak boleh = must not; can't |  |
+| `ms-negation-38.options[1].why` | tidak boleh gives the right strength: a must, a choice or a ban. | tidak boleh が「義務・自由・禁止」のどれかに正しく合います。 | tidak boleh rightly fits obligation, freedom or prohibition. |  |
+| `ms-negation-38.options[2].meaning` | wajib = required by a rule | wajib ＝ 義務で | wajib = obligatory |  |
+| `ms-negation-38.options[2].why` | wajib means you have to do it. That doesn't fit here. | wajib だと「しなければならない」になり、合いません。 | wajib would mean "must" and doesn't fit. |  |
+| `ms-negation-38.options[3].meaning` | perlu = need to | perlu ＝ する必要がある | perlu = need to |  |
+| `ms-negation-38.options[3].why` | perlu means you have to do it. That doesn't fit here. | perlu だと「しなければならない」になり、合いません。 | perlu would mean "must" and doesn't fit. |  |
+| `ms-negation-38.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-39.options[1].meaning` | wajib = required by a rule | wajib ＝ 義務で | wajib = obligatory |  |
+| `ms-negation-39.options[1].why` | wajib gives the right strength: a must, a choice or a ban. | wajib が「義務・自由・禁止」のどれかに正しく合います。 | wajib rightly fits obligation, freedom or prohibition. |  |
+| `ms-negation-39.options[2].meaning` | dilarang = forbidden, on a notice | dilarang ＝ 禁止 | dilarang = prohibited |  |
+| `ms-negation-39.options[2].why` | dilarang forbids it. Here people may choose. | dilarang は禁止です。ここではしてもしなくてもよいです。 | dilarang is a prohibition. Here it's optional. |  |
+| `ms-negation-39.options[3].meaning` | tidak perlu = needn't | tidak perlu ＝ しなくていい | tidak perlu = needn't |  |
+| `ms-negation-39.options[3].why` | tidak perlu means there is a choice. Here there is none. | tidak perlu だと、しなくてもよいことになります。ここでは選べません。 | tidak perlu would mean it's optional. Here there's no choice. |  |
+| `ms-negation-39.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-40.options[1].meaning` | digalakkan = encouraged | digalakkan ＝ すすめられている | digalakkan = encouraged |  |
+| `ms-negation-40.options[1].why` | digalakkan gives the right strength: a must, a choice or a ban. | digalakkan が「義務・自由・禁止」のどれかに正しく合います。 | digalakkan rightly fits obligation, freedom or prohibition. |  |
+| `ms-negation-40.options[2].meaning` | dilarang = forbidden, on a notice | dilarang ＝ 禁止 | dilarang = prohibited |  |
+| `ms-negation-40.options[2].why` | dilarang forbids it. Here people may choose. | dilarang は禁止です。ここではしてもしなくてもよいです。 | dilarang is a prohibition. Here it's optional. |  |
+| `ms-negation-40.options[3].meaning` | mesti = must | mesti ＝ しなければならない | mesti = must |  |
+| `ms-negation-40.options[3].why` | mesti means you have to do it. That doesn't fit here. | mesti だと「しなければならない」になり、合いません。 | mesti would mean "must" and doesn't fit. |  |
+| `ms-negation-40.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-41.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-42.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
+| `ms-negation-43.options[1].meaning` | mungkin = maybe | mungkin ＝ かもしれない | mungkin = maybe |  |
+| `ms-negation-43.options[1].why` | mungkin shows how sure the speaker is. | mungkin が話し手の確かさに合います。 | mungkin fits how sure the speaker is. |  |
+| `ms-negation-43.options[2].meaning` | pasti = certain | pasti ＝ 確かに、きっと | pasti = certainly |  |
+| `ms-negation-43.options[2].why` | pasti is too sure. The speaker doesn't know. | pasti は強すぎます。話し手ははっきり知りません。 | pasti is too strong. The speaker doesn't know. |  |
+| `ms-negation-43.options[3].meaning` | tentu = surely | tentu ＝ きっと | tentu = surely |  |
+| `ms-negation-43.options[3].why` | tentu is too sure. The speaker doesn't know. | tentu は強すぎます。話し手ははっきり知りません。 | tentu is too strong. The speaker doesn't know. |  |
+| `ms-negation-43.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-44.options[1].meaning` | tentu = surely | tentu ＝ きっと | tentu = surely |  |
+| `ms-negation-44.options[1].why` | tentu shows how sure the speaker is. | tentu が話し手の確かさに合います。 | tentu fits how sure the speaker is. |  |
+| `ms-negation-44.options[2].meaning` | tak mungkin = it can't be | tak mungkin ＝ はずがない | tak mungkin = can't be |  |
+| `ms-negation-44.options[2].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-44.options[3].meaning` | belum = not yet | belum ＝ まだ | belum = not yet |  |
+| `ms-negation-44.options[3].why` | belum has a different meaning here. | belum はここでは意味がちがいます。 | belum has a different meaning here. |  |
+| `ms-negation-44.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-45.options[1].meaning` | Mustahil = impossible | Mustahil ＝ ありえない | Mustahil = impossible |  |
+| `ms-negation-45.options[1].why` | Mustahil shows how sure the speaker is. | Mustahil が話し手の確かさに合います。 | Mustahil fits how sure the speaker is. |  |
+| `ms-negation-45.options[2].meaning` | Tentu = surely | Tentu ＝ きっと | Tentu = surely |  |
+| `ms-negation-45.options[2].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-45.options[3].meaning` | Barangkali = perhaps | Barangkali ＝ もしかすると | Barangkali = perhaps |  |
+| `ms-negation-45.options[3].why` | Barangkali is not sure enough for these facts. | Barangkali では、この場面の確かさに足りません。 | Barangkali is not certain enough for this situation. |  |
+| `ms-negation-45.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-46.options[1].meaning` | belum tentu = not certain yet | belum tentu ＝ まだ分からない | belum tentu = not certain yet |  |
+| `ms-negation-46.options[1].why` | belum tentu shows how sure the speaker is. | belum tentu が話し手の確かさに合います。 | belum tentu fits how sure the speaker is. |  |
+| `ms-negation-46.options[2].meaning` | mustahil = impossible | mustahil ＝ ありえない | mustahil = impossible |  |
+| `ms-negation-46.options[2].why` | mustahil is too sure. The speaker doesn't know. | mustahil は強すぎます。話し手ははっきり知りません。 | mustahil is too strong. The speaker doesn't know. |  |
+| `ms-negation-46.options[3].meaning` | memang = indeed, as everyone knows | memang ＝ 確かに、もともと | memang = indeed |  |
+| `ms-negation-46.options[3].why` | memang is too sure. The speaker doesn't know. | memang は強すぎます。話し手ははっきり知りません。 | memang is too strong. The speaker doesn't know. |  |
+| `ms-negation-46.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-47.options[1].meaning` | Tak mungkin = it can't be | Tak mungkin ＝ はずがない | Tak mungkin = can't be |  |
+| `ms-negation-47.options[1].why` | Tak mungkin shows how sure the speaker is. | Tak mungkin が話し手の確かさに合います。 | Tak mungkin fits how sure the speaker is. |  |
+| `ms-negation-47.options[2].meaning` | Tentu = surely | Tentu ＝ きっと | Tentu = surely |  |
+| `ms-negation-47.options[2].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-47.options[3].meaning` | Memang = indeed, as everyone knows | Memang ＝ 確かに、もともと | Memang = indeed |  |
+| `ms-negation-47.options[3].why` | This says the opposite of the facts in the situation. | 場面の事実と反対になります。 | This is the opposite of the facts. |  |
+| `ms-negation-47.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-48.options[1].meaning` | berkemungkinan = likely, possibly | berkemungkinan ＝ 〜の可能性がある | berkemungkinan = possibly |  |
+| `ms-negation-48.options[1].why` | berkemungkinan shows how sure the speaker is. | berkemungkinan が話し手の確かさに合います。 | berkemungkinan fits how sure the speaker is. |  |
+| `ms-negation-48.options[2].meaning` | sudah pasti = already certain | sudah pasti ＝ もう確かだ | sudah pasti = already certain |  |
+| `ms-negation-48.options[2].why` | sudah pasti is too sure. The speaker doesn't know. | sudah pasti は強すぎます。話し手ははっきり知りません。 | sudah pasti is too strong. The speaker doesn't know. |  |
+| `ms-negation-48.options[3].meaning` | mustahil = impossible | mustahil ＝ ありえない | mustahil = impossible |  |
+| `ms-negation-48.options[3].why` | mustahil is too sure. The speaker doesn't know. | mustahil は強すぎます。話し手ははっきり知りません。 | mustahil is too strong. The speaker doesn't know. |  |
+| `ms-negation-48.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-49.options[1].meaning` | telah = has (done), formal | telah ＝ 〜した（改まって） | telah = has (formal) |  |
+| `ms-negation-49.options[1].why` | telah shows how sure the speaker is. | telah が話し手の確かさに合います。 | telah fits how sure the speaker is. |  |
+| `ms-negation-49.options[2].meaning` | mungkin = maybe | mungkin ＝ かもしれない | mungkin = maybe |  |
+| `ms-negation-49.options[2].why` | mungkin is not sure enough for these facts. | mungkin では、この場面の確かさに足りません。 | mungkin is not certain enough for this situation. |  |
+| `ms-negation-49.options[3].meaning` | belum tentu = not certain yet | belum tentu ＝ まだ分からない | belum tentu = not certain yet |  |
+| `ms-negation-49.options[3].why` | belum tentu is not sure enough for these facts. | belum tentu では、この場面の確かさに足りません。 | belum tentu is not certain enough for this situation. |  |
+| `ms-negation-49.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-50.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-51.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-52.rule` | mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be. | mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。 | mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be. |  |
+| `ms-negation-53.options[1].meaning` | tidak perlu = needn't | tidak perlu ＝ しなくていい | tidak perlu = needn't |  |
+| `ms-negation-53.options[1].why` | tidak perlu gives the right strength: a must, a choice or a ban. | tidak perlu が「義務・自由・禁止」のどれかに正しく合います。 | tidak perlu rightly fits obligation, freedom or prohibition. |  |
+| `ms-negation-53.options[2].meaning` | mesti = must | mesti ＝ しなければならない | mesti = must |  |
+| `ms-negation-53.options[2].why` | mesti means you have to do it. That doesn't fit here. | mesti だと「しなければならない」になり、合いません。 | mesti would mean "must" and doesn't fit. |  |
+| `ms-negation-53.options[3].meaning` | wajib = required by a rule | wajib ＝ 義務で | wajib = obligatory |  |
+| `ms-negation-53.options[3].why` | wajib means you have to do it. That doesn't fit here. | wajib だと「しなければならない」になり、合いません。 | wajib would mean "must" and doesn't fit. |  |
+| `ms-negation-53.rule` | mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't. | mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。 | mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not. |  |
 
 ## focus (ms): ms-passive
 

@@ -187,7 +187,7 @@ try {
   await learn(2);
   await go('#/focus');
   await page.getByTestId('pack-group-trouble').waitFor();
-  check((await page.locator('[data-testid=pack-group-trouble] [data-testid=focus-pack]').count()) === 4, 'Focus lists four Malay trouble spots');
+  check((await page.locator('[data-testid=pack-group-trouble] [data-testid=focus-pack]').count()) === 9, 'Focus lists nine Malay trouble spots');
   const silap = page.locator('[data-testid=focus-silap] a');
   check((await silap.count()) === 11 && (await silap.first().getAttribute('href')) === 'https://katakata.vonhatsune.workers.dev/#/silap/ms/salam', 'and links to the eleven beginner ones in Kata-Kata');
   await shot('fs-ms-focus');

@@ -131,7 +131,7 @@ const portedFit = (lang: 'ms' | 'ja', warmup: string[], trouble: string[]): Clas
 };
 const MS_CORE = ['ms-aspect', 'ms-prepositions', 'ms-polite'];
 const JA_CORE = ['ja-aspect', 'ja-particles', 'ja-polite'];
-const MS_TROUBLE = ['ms-affixes', 'ms-passive', 'ms-linkers', 'ms-sounds'];
+const MS_TROUBLE = ['ms-affixes', 'ms-passive', 'ms-linkers', 'ms-sounds', 'ms-change', 'ms-giving', 'ms-negation', 'ms-amounts', 'ms-describing'];
 const JA_TROUBLE = ['ja-forms', 'ja-pairs', 'ja-counters', 'ja-giving', 'ja-sounds'];
 /** The trouble-spot round falls back on a core pack (never the lesson's warm-up) where a language has no trouble-spot packs. */
 export const CLASS_FIT: Record<TargetLang, ClassFit> = {

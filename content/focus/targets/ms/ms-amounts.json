@@ -1,0 +1,2332 @@
+{
+ "id": "ms-amounts",
+ "kind": "grammar",
+ "icon": "📏",
+ "order": 13,
+ "group": "trouble",
+ "title": {
+  "en": "How many, how often, how much",
+  "ja": "どのくらい？ 数・回数・割合",
+  "ja_en": "How much? Numbers, frequency, shares",
+  "ms": "Berapa banyak, berapa kerap"
+ },
+ "summary": {
+  "en": "ramai or banyak, dua hari sekali, sekurang-kurangnya, sepuluh ribu for 一万, dua pertiga, naik kepada. The words around a number.",
+  "ja": "ramai と banyak、「二日に一回」の dua hari sekali、「少なくとも」、一万は sepuluh ribu、三分の二は dua pertiga。数のまわりの言葉です。",
+  "ja_en": "ramai vs banyak, dua hari sekali for \"once in two days\", \"at least\", 10,000 is sepuluh ribu, 2/3 is dua pertiga. Words around numbers.",
+  "ms": "ramai atau banyak, dua hari sekali, sekurang-kurangnya, dua pertiga, naik kepada: perkataan di sekeliling nombor."
+ },
+ "topics": {
+  "how_many": {
+   "en": "Many, most, some, each",
+   "ja": "多い・ほとんど・一部・それぞれ",
+   "ja_en": "Many, most, some, each",
+   "ms": "Ramai, kebanyakan, sesetengah, setiap"
+  },
+  "rates": {
+   "en": "How often, and how much for each",
+   "ja": "何日に一回・一人いくら",
+   "ja_en": "How often, how much per person",
+   "ms": "Berapa kerap, berapa seorang"
+  },
+  "limits": {
+   "en": "At least, up to, within",
+   "ja": "少なくとも・〜まで・〜以内",
+   "ja_en": "At least, up to, within",
+   "ms": "Sekurang-kurangnya, sehingga, dalam masa"
+  },
+  "lengths": {
+   "en": "Big numbers, time and age",
+   "ja": "大きな数・時間・年齢",
+   "ja_en": "Big numbers, time, age",
+   "ms": "Nombor besar, masa dan umur"
+  },
+  "shares": {
+   "en": "Half, a third, per cent, by or to",
+   "ja": "半分・三分の一・〜％・「〜だけ」「〜まで」",
+   "ja_en": "Half, a third, percent, by/to",
+   "ms": "Separuh, sepertiga, peratus, sebanyak atau kepada"
+  }
+ },
+ "items": [
+  {
+   "id": "ms-amounts-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "how_many",
+   "context": "A busy night market",
+   "prompt": "___ orang di pasar malam tadi.",
+   "options": [
+    {
+     "text": "Ramai",
+     "meaning": {
+      "en": "Ramai = many, of people",
+      "ja": "Ramai ＝ （人が）多い",
+      "ja_en": "Ramai = many (people)"
+     },
+     "why": {
+      "en": "Ramai fits what is counted and how much of it.",
+      "ja": "Ramai が、数える物とその量に合っています。",
+      "ja_en": "Ramai fits what's counted and its amount."
+     }
+    },
+    {
+     "text": "Banyak",
+     "meaning": {
+      "en": "Banyak = many, much, of things",
+      "ja": "Banyak ＝ （物が）多い",
+      "ja_en": "Banyak = many (things)"
+     },
+     "why": {
+      "en": "Banyak is for things. For people, use Ramai.",
+      "ja": "Banyak は物に使います。人には Ramai です。",
+      "ja_en": "Banyak is for things. For people, Ramai."
+     }
+    },
+    {
+     "text": "Setiap",
+     "meaning": {
+      "en": "Setiap = each, every",
+      "ja": "Setiap ＝ それぞれの、毎〜",
+      "ja_en": "Setiap = each, every"
+     },
+     "why": {
+      "en": "Setiap means something else here.",
+      "ja": "Setiap はここでは意味がちがいます。",
+      "ja_en": "Setiap means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "how_many",
+   "context": "Talking about a new shop",
+   "prompt": "Kedai itu ada ___ jenis roti.",
+   "options": [
+    {
+     "text": "banyak",
+     "meaning": {
+      "en": "banyak = many, much, of things",
+      "ja": "banyak ＝ （物が）多い",
+      "ja_en": "banyak = many (things)"
+     },
+     "why": {
+      "en": "banyak fits what is counted and how much of it.",
+      "ja": "banyak が、数える物とその量に合っています。",
+      "ja_en": "banyak fits what's counted and its amount."
+     }
+    },
+    {
+     "text": "ramai",
+     "meaning": {
+      "en": "ramai = many, of people",
+      "ja": "ramai ＝ （人が）多い",
+      "ja_en": "ramai = many (people)"
+     },
+     "why": {
+      "en": "ramai is for people. For things, use banyak.",
+      "ja": "ramai は人に使います。物には banyak です。",
+      "ja_en": "ramai is for people. For things, banyak."
+     }
+    },
+    {
+     "text": "seorang",
+     "meaning": {
+      "en": "seorang = one person; per person",
+      "ja": "seorang ＝ 一人、一人あたり",
+      "ja_en": "seorang = one person; per person"
+     },
+     "why": {
+      "en": "seorang means something else here.",
+      "ja": "seorang はここでは意味がちがいます。",
+      "ja_en": "seorang means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "how_many",
+   "context": "18 of 20 students come by bus",
+   "prompt": "___ pelajar datang naik bas.",
+   "options": [
+    {
+     "text": "Kebanyakan",
+     "meaning": {
+      "en": "Kebanyakan = most",
+      "ja": "Kebanyakan ＝ ほとんどの",
+      "ja_en": "Kebanyakan = most"
+     },
+     "why": {
+      "en": "Kebanyakan fits what is counted and how much of it.",
+      "ja": "Kebanyakan が、数える物とその量に合っています。",
+      "ja_en": "Kebanyakan fits what's counted and its amount."
+     }
+    },
+    {
+     "text": "Semua",
+     "meaning": {
+      "en": "Semua = all",
+      "ja": "Semua ＝ 全部、全員",
+      "ja_en": "Semua = all"
+     },
+     "why": {
+      "en": "Semua doesn't match the figures or facts here.",
+      "ja": "Semua は、ここの数字や事実に合いません。",
+      "ja_en": "Semua doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "Sebiji",
+     "meaning": {
+      "en": "Sebiji = one, for small round things",
+      "ja": "Sebiji ＝ （小さい丸い物）一つ",
+      "ja_en": "Sebiji = one (small round thing)"
+     },
+     "why": {
+      "en": "Sebiji means something else here.",
+      "ja": "Sebiji はここでは意味がちがいます。",
+      "ja_en": "Sebiji means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "how_many",
+   "context": "Some people agree and some don't",
+   "prompt": "___ orang suka cara baharu itu, tetapi yang lain tidak.",
+   "options": [
+    {
+     "text": "Sesetengah",
+     "meaning": {
+      "en": "Sesetengah = some, not all",
+      "ja": "Sesetengah ＝ 一部の",
+      "ja_en": "Sesetengah = some"
+     },
+     "why": {
+      "en": "Sesetengah fits what is counted and how much of it.",
+      "ja": "Sesetengah が、数える物とその量に合っています。",
+      "ja_en": "Sesetengah fits what's counted and its amount."
+     }
+    },
+    {
+     "text": "Semua",
+     "meaning": {
+      "en": "Semua = all",
+      "ja": "Semua ＝ 全部、全員",
+      "ja_en": "Semua = all"
+     },
+     "why": {
+      "en": "Semua doesn't match the figures or facts here.",
+      "ja": "Semua は、ここの数字や事実に合いません。",
+      "ja_en": "Semua doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "Kedua",
+     "meaning": {
+      "en": "Kedua = second",
+      "ja": "Kedua ＝ 二番目の",
+      "ja_en": "Kedua = second"
+     },
+     "why": {
+      "en": "Kedua means something else here.",
+      "ja": "Kedua はここでは意味がちがいます。",
+      "ja_en": "Kedua means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "how_many",
+   "context": "Two hotels are both full",
+   "prompt": "___ hotel itu sudah penuh.",
+   "options": [
+    {
+     "text": "Kedua-dua",
+     "meaning": {
+      "en": "Kedua-dua = both",
+      "ja": "Kedua-dua ＝ 両方の",
+      "ja_en": "Kedua-dua = both"
+     },
+     "why": {
+      "en": "Kedua-dua fits what is counted and how much of it.",
+      "ja": "Kedua-dua が、数える物とその量に合っています。",
+      "ja_en": "Kedua-dua fits what's counted and its amount."
+     }
+    },
+    {
+     "text": "Kedua",
+     "meaning": {
+      "en": "Kedua = second",
+      "ja": "Kedua ＝ 二番目の",
+      "ja_en": "Kedua = second"
+     },
+     "why": {
+      "en": "Kedua means something else here.",
+      "ja": "Kedua はここでは意味がちがいます。",
+      "ja_en": "Kedua means something else here."
+     }
+    },
+    {
+     "text": "Ramai",
+     "meaning": {
+      "en": "Ramai = many, of people",
+      "ja": "Ramai ＝ （人が）多い",
+      "ja_en": "Ramai = many (people)"
+     },
+     "why": {
+      "en": "Ramai is for people. For things, use Kedua-dua.",
+      "ja": "Ramai は人に使います。物には Kedua-dua です。",
+      "ja_en": "Ramai is for people. For things, Kedua-dua."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "how_many",
+   "context": "Talking about a family",
+   "sentence": "Kami [banyak] di rumah: sebelas orang!",
+   "options": [
+    {
+     "text": "ramai",
+     "meaning": {
+      "en": "ramai = many, of people",
+      "ja": "ramai ＝ （人が）多い",
+      "ja_en": "ramai = many (people)"
+     },
+     "why": {
+      "en": "ramai fits what is counted and how much of it.",
+      "ja": "ramai が、数える物とその量に合っています。",
+      "ja_en": "ramai fits what's counted and its amount."
+     }
+    },
+    {
+     "text": "sebuah",
+     "meaning": {
+      "en": "sebuah = one, for big things",
+      "ja": "sebuah ＝ （大きい物）一つ",
+      "ja_en": "sebuah = one (big thing)"
+     },
+     "why": {
+      "en": "sebuah means something else here.",
+      "ja": "sebuah はここでは意味がちがいます。",
+      "ja_en": "sebuah means something else here."
+     }
+    },
+    {
+     "text": "beberapa",
+     "meaning": {
+      "en": "beberapa = a few, several",
+      "ja": "beberapa ＝ いくつかの",
+      "ja_en": "beberapa = several"
+     },
+     "why": {
+      "en": "beberapa means something else here.",
+      "ja": "beberapa はここでは意味がちがいます。",
+      "ja_en": "beberapa means something else here."
+     }
+    }
+   ],
+   "corrected": "Kami ramai di rumah: sebelas orang!",
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "how_many",
+   "context": "Handing out forms",
+   "sentence": "[Semua orang seorang] mendapat dua helai borang.",
+   "options": [
+    {
+     "text": "Setiap orang",
+     "meaning": {
+      "en": "Setiap orang = each person",
+      "ja": "Setiap orang ＝ 一人一人、みんな",
+      "ja_en": "Setiap orang = each person"
+     },
+     "why": {
+      "en": "Setiap orang fits what is counted and how much of it.",
+      "ja": "Setiap orang が、数える物とその量に合っています。",
+      "ja_en": "Setiap orang fits what's counted and its amount."
+     }
+    },
+    {
+     "text": "Setiap orang seorang",
+     "meaning": {
+      "en": "Setiap orang seorang = a doubled form",
+      "ja": "Setiap orang seorang ＝ 二重になった形",
+      "ja_en": "Setiap orang seorang = a doubled form"
+     },
+     "why": {
+      "en": "Setiap orang seorang says the same thing twice.",
+      "ja": "Setiap orang seorang は同じ意味を二重に言っています。",
+      "ja_en": "Setiap orang seorang says the same thing twice."
+     }
+    },
+    {
+     "text": "Kedua orang",
+     "meaning": {
+      "en": "Kedua orang = second",
+      "ja": "Kedua orang ＝ 二番目の",
+      "ja_en": "Kedua orang = second"
+     },
+     "why": {
+      "en": "Kedua orang means something else here.",
+      "ja": "Kedua orang はここでは意味がちがいます。",
+      "ja_en": "Kedua orang means something else here."
+     }
+    }
+   ],
+   "corrected": "Setiap orang mendapat dua helai borang.",
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "how_many",
+   "context": "A report on a survey",
+   "prompt": "___ responden, iaitu 180 daripada 200 orang, memilih pilihan pertama.",
+   "options": [
+    {
+     "text": "Sebahagian besar",
+     "meaning": {
+      "en": "Sebahagian besar = the greater part, most",
+      "ja": "Sebahagian besar ＝ 大部分の",
+      "ja_en": "Sebahagian besar = the greater part"
+     },
+     "why": {
+      "en": "Sebahagian besar fits what is counted and how much of it.",
+      "ja": "Sebahagian besar が、数える物とその量に合っています。",
+      "ja_en": "Sebahagian besar fits what's counted and its amount."
+     }
+    },
+    {
+     "text": "Segelintir",
+     "meaning": {
+      "en": "Segelintir = a handful, very few",
+      "ja": "Segelintir ＝ ごく一部の",
+      "ja_en": "Segelintir = only a few"
+     },
+     "why": {
+      "en": "Segelintir doesn't match the figures or facts here.",
+      "ja": "Segelintir は、ここの数字や事実に合いません。",
+      "ja_en": "Segelintir doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "Kedua-dua",
+     "meaning": {
+      "en": "Kedua-dua = both",
+      "ja": "Kedua-dua ＝ 両方の",
+      "ja_en": "Kedua-dua = both"
+     },
+     "why": {
+      "en": "Kedua-dua doesn't match the figures or facts here.",
+      "ja": "Kedua-dua は、ここの数字や事実に合いません。",
+      "ja_en": "Kedua-dua doesn't match the figures/facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-09",
+   "type": "build",
+   "band": 2,
+   "topic": "how_many",
+   "context": "Talking about a park",
+   "target": "Ramai kanak-kanak bermain di taman itu.",
+   "distractors": [
+    "banyak",
+    "sebuah"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-10",
+   "type": "build",
+   "band": 4,
+   "topic": "how_many",
+   "context": "A notice to residents",
+   "target": "Setiap unit hanya dibenarkan dua petak letak kereta.",
+   "distractors": [
+    "ramai",
+    "kedua"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "ramai is for people. banyak is for things. kebanyakan = most. sesetengah = some, not all. setiap, tiap-tiap = each. kedua-dua = both.",
+    "ja": "ramai は人、banyak は物に使います。kebanyakan＝ほとんどの。sesetengah＝一部の。setiap・tiap-tiap＝それぞれの。kedua-dua＝両方の。",
+    "ja_en": "ramai is for people, banyak for things. kebanyakan = most. sesetengah = some. setiap/tiap-tiap = each. kedua-dua = both."
+   }
+  },
+  {
+   "id": "ms-amounts-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "rates",
+   "context": "Monday and Thursday",
+   "prompt": "Saya ada kelas ___.",
+   "options": [
+    {
+     "text": "seminggu dua kali",
+     "meaning": {
+      "en": "seminggu dua kali = twice a week",
+      "ja": "seminggu dua kali ＝ 週に二回",
+      "ja_en": "seminggu dua kali = twice a week"
+     },
+     "why": {
+      "en": "seminggu dua kali puts the period and the number in the right order.",
+      "ja": "seminggu dua kali は期間と回数の順番が正しいです。",
+      "ja_en": "seminggu dua kali has the right order of period and count."
+     }
+    },
+    {
+     "text": "dua kali minggu",
+     "meaning": {
+      "en": "dua kali minggu = a wrong form of \"twice a week\"",
+      "ja": "dua kali minggu ＝ 「週に二回」のまちがった形",
+      "ja_en": "dua kali minggu = wrong form of \"twice a week\""
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    },
+    {
+     "text": "minggu dua kali",
+     "meaning": {
+      "en": "minggu dua kali = a wrong form of \"twice a week\"",
+      "ja": "minggu dua kali ＝ 「週に二回」のまちがった形",
+      "ja_en": "minggu dua kali = wrong form of \"twice a week\""
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "rates",
+   "context": "Paying for a buffet",
+   "prompt": "Bufet ini RM60 ___.",
+   "options": [
+    {
+     "text": "seorang",
+     "meaning": {
+      "en": "seorang = one person; per person",
+      "ja": "seorang ＝ 一人、一人あたり",
+      "ja_en": "seorang = one person; per person"
+     },
+     "why": {
+      "en": "seorang puts the period and the number in the right order.",
+      "ja": "seorang は期間と回数の順番が正しいです。",
+      "ja_en": "seorang has the right order of period and count."
+     }
+    },
+    {
+     "text": "orang satu",
+     "meaning": {
+      "en": "orang satu = a wrong order",
+      "ja": "orang satu ＝ まちがった語順",
+      "ja_en": "orang satu = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    },
+    {
+     "text": "sebuah",
+     "meaning": {
+      "en": "sebuah = one, for big things",
+      "ja": "sebuah ＝ （大きい物）一つ",
+      "ja_en": "sebuah = one (big thing)"
+     },
+     "why": {
+      "en": "sebuah means something else here.",
+      "ja": "sebuah はここでは意味がちがいます。",
+      "ja_en": "sebuah means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "rates",
+   "context": "Watering a plant on Monday, Wednesday and Friday",
+   "prompt": "Siram pokok ini ___ sahaja.",
+   "options": [
+    {
+     "text": "selang sehari",
+     "meaning": {
+      "en": "selang sehari = every other day",
+      "ja": "selang sehari ＝ 一日おきに",
+      "ja_en": "selang sehari = every other day"
+     },
+     "why": {
+      "en": "selang sehari puts the period and the number in the right order.",
+      "ja": "selang sehari は期間と回数の順番が正しいです。",
+      "ja_en": "selang sehari has the right order of period and count."
+     }
+    },
+    {
+     "text": "setiap hari",
+     "meaning": {
+      "en": "setiap hari = every day",
+      "ja": "setiap hari ＝ 毎日",
+      "ja_en": "setiap hari = every day"
+     },
+     "why": {
+      "en": "setiap hari doesn't match the figures or facts here.",
+      "ja": "setiap hari は、ここの数字や事実に合いません。",
+      "ja_en": "setiap hari doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "sehari suntuk",
+     "meaning": {
+      "en": "sehari suntuk = all day long",
+      "ja": "sehari suntuk ＝ 一日じゅう",
+      "ja_en": "sehari suntuk = all day long"
+     },
+     "why": {
+      "en": "sehari suntuk means something else here.",
+      "ja": "sehari suntuk はここでは意味がちがいます。",
+      "ja_en": "sehari suntuk means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "rates",
+   "context": "Asking about a train",
+   "prompt": "Tren ke KL Sentral datang ___.",
+   "options": [
+    {
+     "text": "setiap dua puluh minit",
+     "meaning": {
+      "en": "setiap dua puluh minit = every twenty minutes",
+      "ja": "setiap dua puluh minit ＝ 二十分ごとに",
+      "ja_en": "setiap dua puluh minit = every twenty minutes"
+     },
+     "why": {
+      "en": "setiap dua puluh minit puts the period and the number in the right order.",
+      "ja": "setiap dua puluh minit は期間と回数の順番が正しいです。",
+      "ja_en": "setiap dua puluh minit has the right order of period and count."
+     }
+    },
+    {
+     "text": "dua puluh minit setiap",
+     "meaning": {
+      "en": "dua puluh minit setiap = a wrong order",
+      "ja": "dua puluh minit setiap ＝ まちがった語順",
+      "ja_en": "dua puluh minit setiap = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    },
+    {
+     "text": "selama dua puluh minit",
+     "meaning": {
+      "en": "selama dua puluh minit = for twenty minutes",
+      "ja": "selama dua puluh minit ＝ 二十分間",
+      "ja_en": "selama dua puluh minit = for twenty minutes"
+     },
+     "why": {
+      "en": "selama dua puluh minit means something else here.",
+      "ja": "selama dua puluh minit はここでは意味がちがいます。",
+      "ja_en": "selama dua puluh minit means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-15",
+   "type": "fix",
+   "band": 2,
+   "topic": "rates",
+   "context": "On a medicine label: once in two days",
+   "sentence": "Makan ubat ini [sekali dua hari].",
+   "options": [
+    {
+     "text": "dua hari sekali",
+     "meaning": {
+      "en": "dua hari sekali = once every two days",
+      "ja": "dua hari sekali ＝ 二日に一回",
+      "ja_en": "dua hari sekali = once in two days"
+     },
+     "why": {
+      "en": "dua hari sekali puts the period and the number in the right order.",
+      "ja": "dua hari sekali は期間と回数の順番が正しいです。",
+      "ja_en": "dua hari sekali has the right order of period and count."
+     }
+    },
+    {
+     "text": "sehari dua kali",
+     "meaning": {
+      "en": "sehari dua kali = twice a day",
+      "ja": "sehari dua kali ＝ 一日に二回",
+      "ja_en": "sehari dua kali = twice a day"
+     },
+     "why": {
+      "en": "sehari dua kali doesn't match the figures or facts here.",
+      "ja": "sehari dua kali は、ここの数字や事実に合いません。",
+      "ja_en": "sehari dua kali doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "sekali sehari dua",
+     "meaning": {
+      "en": "sekali sehari dua = a wrong form",
+      "ja": "sekali sehari dua ＝ まちがった形",
+      "ja_en": "sekali sehari dua = a wrong form"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "corrected": "Makan ubat ini dua hari sekali.",
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-16",
+   "type": "fix",
+   "band": 4,
+   "topic": "rates",
+   "context": "A maintenance plan",
+   "sentence": "Penapis udara perlu ditukar [sekali tiga bulan].",
+   "options": [
+    {
+     "text": "tiga bulan sekali",
+     "meaning": {
+      "en": "tiga bulan sekali = once every three months",
+      "ja": "tiga bulan sekali ＝ 三か月に一回",
+      "ja_en": "tiga bulan sekali = once in three months"
+     },
+     "why": {
+      "en": "tiga bulan sekali puts the period and the number in the right order.",
+      "ja": "tiga bulan sekali は期間と回数の順番が正しいです。",
+      "ja_en": "tiga bulan sekali has the right order of period and count."
+     }
+    },
+    {
+     "text": "tiga kali sebulan",
+     "meaning": {
+      "en": "tiga kali sebulan = three times a month",
+      "ja": "tiga kali sebulan ＝ 月に三回",
+      "ja_en": "tiga kali sebulan = three times a month"
+     },
+     "why": {
+      "en": "tiga kali sebulan doesn't match the figures or facts here.",
+      "ja": "tiga kali sebulan は、ここの数字や事実に合いません。",
+      "ja_en": "tiga kali sebulan doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "bulan tiga sekali",
+     "meaning": {
+      "en": "bulan tiga sekali = a wrong order",
+      "ja": "bulan tiga sekali ＝ まちがった語順",
+      "ja_en": "bulan tiga sekali = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    }
+   ],
+   "corrected": "Penapis udara perlu ditukar tiga bulan sekali.",
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-17",
+   "type": "choose",
+   "band": 4,
+   "topic": "rates",
+   "context": "Comparing two hotels",
+   "prompt": "Hotel kedua lebih murah, iaitu RM150 ___.",
+   "options": [
+    {
+     "text": "untuk satu malam",
+     "meaning": {
+      "en": "untuk satu malam = for one night",
+      "ja": "untuk satu malam ＝ 一泊で",
+      "ja_en": "untuk satu malam = for one night"
+     },
+     "why": {
+      "en": "untuk satu malam puts the period and the number in the right order.",
+      "ja": "untuk satu malam は期間と回数の順番が正しいです。",
+      "ja_en": "untuk satu malam has the right order of period and count."
+     }
+    },
+    {
+     "text": "satu untuk malam",
+     "meaning": {
+      "en": "satu untuk malam = a wrong order",
+      "ja": "satu untuk malam ＝ まちがった語順",
+      "ja_en": "satu untuk malam = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    },
+    {
+     "text": "malam satu untuk",
+     "meaning": {
+      "en": "malam satu untuk = a wrong order",
+      "ja": "malam satu untuk ＝ まちがった語順",
+      "ja_en": "malam satu untuk = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-18",
+   "type": "build",
+   "band": 2,
+   "topic": "rates",
+   "context": "Talking about mangoes",
+   "target": "Mangga ini dua belas ringgit sekilo.",
+   "distractors": [
+    "kilo",
+    "sebuah"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-19",
+   "type": "build",
+   "band": 3,
+   "topic": "rates",
+   "context": "Talking about a phone battery",
+   "target": "Saya kena cas telefon ini dua kali sehari.",
+   "distractors": [
+    "hari",
+    "sekali"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-20",
+   "type": "build",
+   "band": 4,
+   "topic": "rates",
+   "context": "A rental contract",
+   "target": "Sewa hendaklah dibayar pada setiap awal bulan.",
+   "distractors": [
+    "sebulan",
+    "sekali"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (every two days), selang sehari (every other day). RM60 seorang = RM60 each.",
+    "ja": "期間が先です：seminggu dua kali（週に二回）、dua hari sekali（二日に一回）、selang sehari（一日おき）。RM60 seorang＝一人60リンギット。",
+    "ja_en": "The period comes first: seminggu dua kali (twice a week), dua hari sekali (once in two days), selang sehari (every other day). RM60 seorang = RM60 per person."
+   }
+  },
+  {
+   "id": "ms-amounts-21",
+   "type": "choose",
+   "band": 2,
+   "topic": "limits",
+   "context": "Eight or more people are coming",
+   "prompt": "Kita perlu ___ lapan kerusi.",
+   "options": [
+    {
+     "text": "sekurang-kurangnya",
+     "meaning": {
+      "en": "sekurang-kurangnya = at least",
+      "ja": "sekurang-kurangnya ＝ 少なくとも",
+      "ja_en": "sekurang-kurangnya = at least"
+     },
+     "why": {
+      "en": "sekurang-kurangnya sets the right limit.",
+      "ja": "sekurang-kurangnya が正しい上限・下限・期限を表します。",
+      "ja_en": "sekurang-kurangnya shows the right limit."
+     }
+    },
+    {
+     "text": "kurang daripada",
+     "meaning": {
+      "en": "kurang daripada = less than",
+      "ja": "kurang daripada ＝ 〜より少ない",
+      "ja_en": "kurang daripada = less than"
+     },
+     "why": {
+      "en": "kurang daripada doesn't match the figures or facts here.",
+      "ja": "kurang daripada は、ここの数字や事実に合いません。",
+      "ja_en": "kurang daripada doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "seawal-awalnya",
+     "meaning": {
+      "en": "seawal-awalnya = at the earliest",
+      "ja": "seawal-awalnya ＝ 早くとも",
+      "ja_en": "seawal-awalnya = at the earliest"
+     },
+     "why": {
+      "en": "seawal-awalnya means something else here.",
+      "ja": "seawal-awalnya はここでは意味がちがいます。",
+      "ja_en": "seawal-awalnya means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-22",
+   "type": "choose",
+   "band": 2,
+   "topic": "limits",
+   "context": "A lift for ten people at most",
+   "prompt": "Lif ini boleh membawa ___ sepuluh orang.",
+   "options": [
+    {
+     "text": "sehingga",
+     "meaning": {
+      "en": "sehingga = up to, until",
+      "ja": "sehingga ＝ 〜まで",
+      "ja_en": "sehingga = up to, until"
+     },
+     "why": {
+      "en": "sehingga sets the right limit.",
+      "ja": "sehingga が正しい上限・下限・期限を表します。",
+      "ja_en": "sehingga shows the right limit."
+     }
+    },
+    {
+     "text": "lebih daripada",
+     "meaning": {
+      "en": "lebih daripada = more than",
+      "ja": "lebih daripada ＝ 〜より多い",
+      "ja_en": "lebih daripada = more than"
+     },
+     "why": {
+      "en": "lebih daripada doesn't match the figures or facts here.",
+      "ja": "lebih daripada は、ここの数字や事実に合いません。",
+      "ja_en": "lebih daripada doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "sejak",
+     "meaning": {
+      "en": "sejak = since",
+      "ja": "sejak ＝ 〜から（ずっと）",
+      "ja_en": "sejak = since"
+     },
+     "why": {
+      "en": "sejak means something else here.",
+      "ja": "sejak はここでは意味がちがいます。",
+      "ja_en": "sejak means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "limits",
+   "context": "Today is Monday, the parcel comes by Thursday",
+   "prompt": "Barang akan sampai ___ tiga hari.",
+   "options": [
+    {
+     "text": "dalam masa",
+     "meaning": {
+      "en": "dalam masa = within, in (a length of time)",
+      "ja": "dalam masa ＝ 〜以内に",
+      "ja_en": "dalam masa = within"
+     },
+     "why": {
+      "en": "dalam masa sets the right limit.",
+      "ja": "dalam masa が正しい上限・下限・期限を表します。",
+      "ja_en": "dalam masa shows the right limit."
+     }
+    },
+    {
+     "text": "sejak",
+     "meaning": {
+      "en": "sejak = since",
+      "ja": "sejak ＝ 〜から（ずっと）",
+      "ja_en": "sejak = since"
+     },
+     "why": {
+      "en": "sejak means something else here.",
+      "ja": "sejak はここでは意味がちがいます。",
+      "ja_en": "sejak means something else here."
+     }
+    },
+    {
+     "text": "di atas",
+     "meaning": {
+      "en": "di atas = on top of",
+      "ja": "di atas ＝ 〜の上に",
+      "ja_en": "di atas = on top of"
+     },
+     "why": {
+      "en": "di atas means something else here.",
+      "ja": "di atas はここでは意味がちがいます。",
+      "ja_en": "di atas means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "limits",
+   "context": "A discount for 10, 11, 12 people and more",
+   "prompt": "Kumpulan sepuluh orang ___ mendapat diskaun.",
+   "options": [
+    {
+     "text": "ke atas",
+     "meaning": {
+      "en": "ke atas = and above",
+      "ja": "ke atas ＝ 〜以上",
+      "ja_en": "ke atas = and above"
+     },
+     "why": {
+      "en": "ke atas sets the right limit.",
+      "ja": "ke atas が正しい上限・下限・期限を表します。",
+      "ja_en": "ke atas shows the right limit."
+     }
+    },
+    {
+     "text": "ke bawah",
+     "meaning": {
+      "en": "ke bawah = and below",
+      "ja": "ke bawah ＝ 〜以下",
+      "ja_en": "ke bawah = and below"
+     },
+     "why": {
+      "en": "ke bawah doesn't match the figures or facts here.",
+      "ja": "ke bawah は、ここの数字や事実に合いません。",
+      "ja_en": "ke bawah doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "di atas",
+     "meaning": {
+      "en": "di atas = on top of",
+      "ja": "di atas ＝ 〜の上に",
+      "ja_en": "di atas = on top of"
+     },
+     "why": {
+      "en": "di atas means something else here.",
+      "ja": "di atas はここでは意味がちがいます。",
+      "ja_en": "di atas means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-25",
+   "type": "fix",
+   "band": 2,
+   "topic": "limits",
+   "context": "The plane allows 7 kg or less",
+   "sentence": "Berat beg mesti [lebih daripada] 7 kilogram.",
+   "options": [
+    {
+     "text": "tidak lebih daripada",
+     "meaning": {
+      "en": "tidak lebih daripada = no more than",
+      "ja": "tidak lebih daripada ＝ 〜以下、〜を超えない",
+      "ja_en": "tidak lebih daripada = not more than"
+     },
+     "why": {
+      "en": "tidak lebih daripada sets the right limit.",
+      "ja": "tidak lebih daripada が正しい上限・下限・期限を表します。",
+      "ja_en": "tidak lebih daripada shows the right limit."
+     }
+    },
+    {
+     "text": "sekurang-kurangnya",
+     "meaning": {
+      "en": "sekurang-kurangnya = at least",
+      "ja": "sekurang-kurangnya ＝ 少なくとも",
+      "ja_en": "sekurang-kurangnya = at least"
+     },
+     "why": {
+      "en": "sekurang-kurangnya doesn't match the figures or facts here.",
+      "ja": "sekurang-kurangnya は、ここの数字や事実に合いません。",
+      "ja_en": "sekurang-kurangnya doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "sejak",
+     "meaning": {
+      "en": "sejak = since",
+      "ja": "sejak ＝ 〜から（ずっと）",
+      "ja_en": "sejak = since"
+     },
+     "why": {
+      "en": "sejak means something else here.",
+      "ja": "sejak はここでは意味がちがいます。",
+      "ja_en": "sejak means something else here."
+     }
+    }
+   ],
+   "corrected": "Berat beg mesti tidak lebih daripada 7 kilogram.",
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "limits",
+   "context": "Asking for a report",
+   "sentence": "Sila hantar laporan itu [akhir-akhir ini] pada hari Jumaat.",
+   "options": [
+    {
+     "text": "selewat-lewatnya",
+     "meaning": {
+      "en": "selewat-lewatnya = at the latest",
+      "ja": "selewat-lewatnya ＝ 遅くとも",
+      "ja_en": "selewat-lewatnya = at the latest"
+     },
+     "why": {
+      "en": "selewat-lewatnya sets the right limit.",
+      "ja": "selewat-lewatnya が正しい上限・下限・期限を表します。",
+      "ja_en": "selewat-lewatnya shows the right limit."
+     }
+    },
+    {
+     "text": "lebih daripada",
+     "meaning": {
+      "en": "lebih daripada = more than",
+      "ja": "lebih daripada ＝ 〜より多い",
+      "ja_en": "lebih daripada = more than"
+     },
+     "why": {
+      "en": "lebih daripada means something else here.",
+      "ja": "lebih daripada はここでは意味がちがいます。",
+      "ja_en": "lebih daripada means something else here."
+     }
+    },
+    {
+     "text": "sejak",
+     "meaning": {
+      "en": "sejak = since",
+      "ja": "sejak ＝ 〜から（ずっと）",
+      "ja_en": "sejak = since"
+     },
+     "why": {
+      "en": "sejak means something else here.",
+      "ja": "sejak はここでは意味がちがいます。",
+      "ja_en": "sejak means something else here."
+     }
+    }
+   ],
+   "corrected": "Sila hantar laporan itu selewat-lewatnya pada hari Jumaat.",
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-27",
+   "type": "choose",
+   "band": 4,
+   "topic": "limits",
+   "context": "A job advertisement",
+   "prompt": "Pemohon mesti mempunyai ___ lima tahun pengalaman.",
+   "options": [
+    {
+     "text": "sekurang-kurangnya",
+     "meaning": {
+      "en": "sekurang-kurangnya = at least",
+      "ja": "sekurang-kurangnya ＝ 少なくとも",
+      "ja_en": "sekurang-kurangnya = at least"
+     },
+     "why": {
+      "en": "sekurang-kurangnya sets the right limit.",
+      "ja": "sekurang-kurangnya が正しい上限・下限・期限を表します。",
+      "ja_en": "sekurang-kurangnya shows the right limit."
+     }
+    },
+    {
+     "text": "seawal-awalnya",
+     "meaning": {
+      "en": "seawal-awalnya = at the earliest",
+      "ja": "seawal-awalnya ＝ 早くとも",
+      "ja_en": "seawal-awalnya = at the earliest"
+     },
+     "why": {
+      "en": "seawal-awalnya means something else here.",
+      "ja": "seawal-awalnya はここでは意味がちがいます。",
+      "ja_en": "seawal-awalnya means something else here."
+     }
+    },
+    {
+     "text": "selewat-lewatnya",
+     "meaning": {
+      "en": "selewat-lewatnya = at the latest",
+      "ja": "selewat-lewatnya ＝ 遅くとも",
+      "ja_en": "selewat-lewatnya = at the latest"
+     },
+     "why": {
+      "en": "selewat-lewatnya means something else here.",
+      "ja": "selewat-lewatnya はここでは意味がちがいます。",
+      "ja_en": "selewat-lewatnya means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-28",
+   "type": "fix",
+   "band": 4,
+   "topic": "limits",
+   "context": "Terms of payment",
+   "sentence": "Bayaran hendaklah dibuat [sejak] tiga puluh hari dari tarikh invois.",
+   "options": [
+    {
+     "text": "dalam tempoh",
+     "meaning": {
+      "en": "dalam tempoh = within (a period), formal",
+      "ja": "dalam tempoh ＝ 〜以内に（改まって）",
+      "ja_en": "dalam tempoh = within (formal)"
+     },
+     "why": {
+      "en": "dalam tempoh sets the right limit.",
+      "ja": "dalam tempoh が正しい上限・下限・期限を表します。",
+      "ja_en": "dalam tempoh shows the right limit."
+     }
+    },
+    {
+     "text": "sehingga ke",
+     "meaning": {
+      "en": "sehingga ke = all the way to",
+      "ja": "sehingga ke ＝ 〜まで（ずっと）",
+      "ja_en": "sehingga ke = all the way to"
+     },
+     "why": {
+      "en": "sehingga ke means something else here.",
+      "ja": "sehingga ke はここでは意味がちがいます。",
+      "ja_en": "sehingga ke means something else here."
+     }
+    },
+    {
+     "text": "di atas",
+     "meaning": {
+      "en": "di atas = on top of",
+      "ja": "di atas ＝ 〜の上に",
+      "ja_en": "di atas = on top of"
+     },
+     "why": {
+      "en": "di atas means something else here.",
+      "ja": "di atas はここでは意味がちがいます。",
+      "ja_en": "di atas means something else here."
+     }
+    }
+   ],
+   "corrected": "Bayaran hendaklah dibuat dalam tempoh tiga puluh hari dari tarikh invois.",
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-29",
+   "type": "build",
+   "band": 2,
+   "topic": "limits",
+   "context": "Talking about a class",
+   "target": "Kelas ini paling ramai dua puluh orang.",
+   "distractors": [
+    "banyak",
+    "setiap"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-30",
+   "type": "build",
+   "band": 3,
+   "topic": "limits",
+   "context": "A ticket rule",
+   "target": "Kanak-kanak berumur enam tahun ke bawah masuk percuma.",
+   "distractors": [
+    "atas",
+    "kurang"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-31",
+   "type": "build",
+   "band": 4,
+   "topic": "limits",
+   "context": "A deadline",
+   "target": "Permohonan mesti diterima sebelum atau pada 30 April.",
+   "distractors": [
+    "sejak",
+    "selepas"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = no more than. dalam masa = within. ke atas = and above.",
+    "ja": "sekurang-kurangnya＝少なくとも。selewat-lewatnya＝遅くとも。tidak lebih daripada＝〜以下。dalam masa＝〜以内。ke atas＝〜以上。",
+    "ja_en": "sekurang-kurangnya = at least. selewat-lewatnya = at the latest. tidak lebih daripada = not more than. dalam masa = within. ke atas = and over."
+   }
+  },
+  {
+   "id": "ms-amounts-32",
+   "type": "choose",
+   "band": 2,
+   "topic": "lengths",
+   "context": "Reading a price of RM10,000 aloud",
+   "prompt": "Motosikal itu ___ ringgit.",
+   "options": [
+    {
+     "text": "sepuluh ribu",
+     "meaning": {
+      "en": "sepuluh ribu = 10,000",
+      "ja": "sepuluh ribu ＝ 一万",
+      "ja_en": "sepuluh ribu = 10,000"
+     },
+     "why": {
+      "en": "sepuluh ribu is the right size or the right question.",
+      "ja": "sepuluh ribu が数の大きさ、または聞き方に合っています。",
+      "ja_en": "sepuluh ribu is the right size or way of asking."
+     }
+    },
+    {
+     "text": "satu puluh ribu",
+     "meaning": {
+      "en": "satu puluh ribu = a wrong form of 10,000",
+      "ja": "satu puluh ribu ＝ 一万のまちがった形",
+      "ja_en": "satu puluh ribu = wrong form of 10,000"
+     },
+     "why": {
+      "en": "Ten is sepuluh, never satu puluh.",
+      "ja": "10 は sepuluh で、satu puluh とは言いません。",
+      "ja_en": "10 is sepuluh, never satu puluh."
+     }
+    },
+    {
+     "text": "seribu",
+     "meaning": {
+      "en": "seribu = 1,000",
+      "ja": "seribu ＝ 千",
+      "ja_en": "seribu = 1,000"
+     },
+     "why": {
+      "en": "seribu doesn't match the figures or facts here.",
+      "ja": "seribu は、ここの数字や事実に合いません。",
+      "ja_en": "seribu doesn't match the figures/facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  },
+  {
+   "id": "ms-amounts-33",
+   "type": "choose",
+   "band": 2,
+   "topic": "lengths",
+   "context": "Asking about a trip",
+   "prompt": "___ dari sini ke lapangan terbang? Sejam?",
+   "options": [
+    {
+     "text": "Berapa lama",
+     "meaning": {
+      "en": "Berapa lama = how long, of time",
+      "ja": "Berapa lama ＝ どのくらい（時間）",
+      "ja_en": "Berapa lama = how long (time)"
+     },
+     "why": {
+      "en": "Berapa lama is the right size or the right question.",
+      "ja": "Berapa lama が数の大きさ、または聞き方に合っています。",
+      "ja_en": "Berapa lama is the right size or way of asking."
+     }
+    },
+    {
+     "text": "Berapa besar",
+     "meaning": {
+      "en": "Berapa besar = how big",
+      "ja": "Berapa besar ＝ どのくらいの大きさ",
+      "ja_en": "Berapa besar = how big"
+     },
+     "why": {
+      "en": "Berapa besar means something else here.",
+      "ja": "Berapa besar はここでは意味がちがいます。",
+      "ja_en": "Berapa besar means something else here."
+     }
+    },
+    {
+     "text": "Berapa orang",
+     "meaning": {
+      "en": "Berapa orang = how many people",
+      "ja": "Berapa orang ＝ 何人",
+      "ja_en": "Berapa orang = how many people"
+     },
+     "why": {
+      "en": "Berapa orang means something else here.",
+      "ja": "Berapa orang はここでは意味がちがいます。",
+      "ja_en": "Berapa orang means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  },
+  {
+   "id": "ms-amounts-34",
+   "type": "choose",
+   "band": 3,
+   "topic": "lengths",
+   "context": "A city of 100,000 people",
+   "prompt": "Penduduk bandar itu kira-kira ___ orang.",
+   "options": [
+    {
+     "text": "seratus ribu",
+     "meaning": {
+      "en": "seratus ribu = 100,000",
+      "ja": "seratus ribu ＝ 十万",
+      "ja_en": "seratus ribu = 100,000"
+     },
+     "why": {
+      "en": "seratus ribu is the right size or the right question.",
+      "ja": "seratus ribu が数の大きさ、または聞き方に合っています。",
+      "ja_en": "seratus ribu is the right size or way of asking."
+     }
+    },
+    {
+     "text": "sepuluh puluh ribu",
+     "meaning": {
+      "en": "sepuluh puluh ribu = a wrong form of 100,000",
+      "ja": "sepuluh puluh ribu ＝ 十万のまちがった形",
+      "ja_en": "sepuluh puluh ribu = wrong form of 100,000"
+     },
+     "why": {
+      "en": "This copies the Japanese 万. Malay counts in thousands.",
+      "ja": "日本語の「万」のまねです。マレー語は千で数えます。",
+      "ja_en": "This copies Japanese \"man\". Malay counts by thousands."
+     }
+    },
+    {
+     "text": "sejuta",
+     "meaning": {
+      "en": "sejuta = 1,000,000",
+      "ja": "sejuta ＝ 百万",
+      "ja_en": "sejuta = 1,000,000"
+     },
+     "why": {
+      "en": "sejuta doesn't match the figures or facts here.",
+      "ja": "sejuta は、ここの数字や事実に合いません。",
+      "ja_en": "sejuta doesn't match the figures/facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  },
+  {
+   "id": "ms-amounts-35",
+   "type": "choose",
+   "band": 3,
+   "topic": "lengths",
+   "context": "Talking about the way to work",
+   "prompt": "Perjalanan ke pejabat ___ empat puluh minit.",
+   "options": [
+    {
+     "text": "mengambil masa",
+     "meaning": {
+      "en": "mengambil masa = to take time",
+      "ja": "mengambil masa ＝ （時間が）かかる",
+      "ja_en": "mengambil masa = to take (time)"
+     },
+     "why": {
+      "en": "mengambil masa is the right size or the right question.",
+      "ja": "mengambil masa が数の大きさ、または聞き方に合っています。",
+      "ja_en": "mengambil masa is the right size or way of asking."
+     }
+    },
+    {
+     "text": "menggunakan jam",
+     "meaning": {
+      "en": "menggunakan jam = to use a clock",
+      "ja": "menggunakan jam ＝ 時計を使う",
+      "ja_en": "menggunakan jam = to use a clock"
+     },
+     "why": {
+      "en": "menggunakan jam means something else here.",
+      "ja": "menggunakan jam はここでは意味がちがいます。",
+      "ja_en": "menggunakan jam means something else here."
+     }
+    },
+    {
+     "text": "membayar masa",
+     "meaning": {
+      "en": "membayar masa = to pay time, not said",
+      "ja": "membayar masa ＝ 言わない形",
+      "ja_en": "membayar masa = not said"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  },
+  {
+   "id": "ms-amounts-36",
+   "type": "fix",
+   "band": 2,
+   "topic": "lengths",
+   "context": "Talking about a daughter",
+   "sentence": "Anak saya [ada enam tahun].",
+   "options": [
+    {
+     "text": "berumur enam tahun",
+     "meaning": {
+      "en": "berumur enam tahun = is six years old",
+      "ja": "berumur enam tahun ＝ 六歳である",
+      "ja_en": "berumur enam tahun = is six years old"
+     },
+     "why": {
+      "en": "berumur enam tahun is the right size or the right question.",
+      "ja": "berumur enam tahun が数の大きさ、または聞き方に合っています。",
+      "ja_en": "berumur enam tahun is the right size or way of asking."
+     }
+    },
+    {
+     "text": "menjadi umur enam",
+     "meaning": {
+      "en": "menjadi umur enam = a form that isn't used",
+      "ja": "menjadi umur enam ＝ 使わない形",
+      "ja_en": "menjadi umur enam = a form not used"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    },
+    {
+     "text": "enam umur tahun",
+     "meaning": {
+      "en": "enam umur tahun = a wrong order",
+      "ja": "enam umur tahun ＝ まちがった語順",
+      "ja_en": "enam umur tahun = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    }
+   ],
+   "corrected": "Anak saya berumur enam tahun.",
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  },
+  {
+   "id": "ms-amounts-37",
+   "type": "fix",
+   "band": 3,
+   "topic": "lengths",
+   "context": "Telling a visitor about a hotel",
+   "sentence": "Hotel itu dua kilometer [lamanya] dari sini.",
+   "options": [
+    {
+     "text": "jauhnya",
+     "meaning": {
+      "en": "jauhnya = away, in distance",
+      "ja": "jauhnya ＝ （〜km）離れている",
+      "ja_en": "jauhnya = away (distance)"
+     },
+     "why": {
+      "en": "jauhnya is the right size or the right question.",
+      "ja": "jauhnya が数の大きさ、または聞き方に合っています。",
+      "ja_en": "jauhnya is the right size or way of asking."
+     }
+    },
+    {
+     "text": "tingginya",
+     "meaning": {
+      "en": "tingginya = tall, in height",
+      "ja": "tingginya ＝ （高さが）〜",
+      "ja_en": "tingginya = tall (height)"
+     },
+     "why": {
+      "en": "tingginya means something else here.",
+      "ja": "tingginya はここでは意味がちがいます。",
+      "ja_en": "tingginya means something else here."
+     }
+    },
+    {
+     "text": "besarnya",
+     "meaning": {
+      "en": "besarnya = big, in size",
+      "ja": "besarnya ＝ （大きさが）〜",
+      "ja_en": "besarnya = big (size)"
+     },
+     "why": {
+      "en": "besarnya means something else here.",
+      "ja": "besarnya はここでは意味がちがいます。",
+      "ja_en": "besarnya means something else here."
+     }
+    }
+   ],
+   "corrected": "Hotel itu dua kilometer jauhnya dari sini.",
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  },
+  {
+   "id": "ms-amounts-38",
+   "type": "choose",
+   "band": 4,
+   "topic": "lengths",
+   "context": "1億円 in a report",
+   "prompt": "Jualan mencecah ___ yen.",
+   "options": [
+    {
+     "text": "seratus juta",
+     "meaning": {
+      "en": "seratus juta = 100,000,000",
+      "ja": "seratus juta ＝ 一億",
+      "ja_en": "seratus juta = 100,000,000"
+     },
+     "why": {
+      "en": "seratus juta is the right size or the right question.",
+      "ja": "seratus juta が数の大きさ、または聞き方に合っています。",
+      "ja_en": "seratus juta is the right size or way of asking."
+     }
+    },
+    {
+     "text": "sepuluh juta",
+     "meaning": {
+      "en": "sepuluh juta = 10,000,000",
+      "ja": "sepuluh juta ＝ 一千万",
+      "ja_en": "sepuluh juta = 10,000,000"
+     },
+     "why": {
+      "en": "sepuluh juta doesn't match the figures or facts here.",
+      "ja": "sepuluh juta は、ここの数字や事実に合いません。",
+      "ja_en": "sepuluh juta doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "satu bilion",
+     "meaning": {
+      "en": "satu bilion = 1,000,000,000",
+      "ja": "satu bilion ＝ 十億",
+      "ja_en": "satu bilion = 1,000,000,000"
+     },
+     "why": {
+      "en": "satu bilion doesn't match the figures or facts here.",
+      "ja": "satu bilion は、ここの数字や事実に合いません。",
+      "ja_en": "satu bilion doesn't match the figures/facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  },
+  {
+   "id": "ms-amounts-39",
+   "type": "fix",
+   "band": 4,
+   "topic": "lengths",
+   "context": "5,000,000 in a budget",
+   "sentence": "Projek ini menelan belanja [lima ratus puluh ribu] ringgit.",
+   "options": [
+    {
+     "text": "lima juta",
+     "meaning": {
+      "en": "lima juta = 5,000,000",
+      "ja": "lima juta ＝ 五百万",
+      "ja_en": "lima juta = 5,000,000"
+     },
+     "why": {
+      "en": "lima juta is the right size or the right question.",
+      "ja": "lima juta が数の大きさ、または聞き方に合っています。",
+      "ja_en": "lima juta is the right size or way of asking."
+     }
+    },
+    {
+     "text": "lima ratus ribu",
+     "meaning": {
+      "en": "lima ratus ribu = 500,000",
+      "ja": "lima ratus ribu ＝ 五十万",
+      "ja_en": "lima ratus ribu = 500,000"
+     },
+     "why": {
+      "en": "lima ratus ribu doesn't match the figures or facts here.",
+      "ja": "lima ratus ribu は、ここの数字や事実に合いません。",
+      "ja_en": "lima ratus ribu doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "lima bilion",
+     "meaning": {
+      "en": "lima bilion = 5,000,000,000",
+      "ja": "lima bilion ＝ 五十億",
+      "ja_en": "lima bilion = 5,000,000,000"
+     },
+     "why": {
+      "en": "lima bilion doesn't match the figures or facts here.",
+      "ja": "lima bilion は、ここの数字や事実に合いません。",
+      "ja_en": "lima bilion doesn't match the figures/facts."
+     }
+    }
+   ],
+   "corrected": "Projek ini menelan belanja lima juta ringgit.",
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  },
+  {
+   "id": "ms-amounts-40",
+   "type": "build",
+   "band": 4,
+   "topic": "lengths",
+   "context": "A report on an audience",
+   "target": "Beribu-ribu orang menghadiri pesta cahaya itu.",
+   "distractors": [
+    "seribu",
+    "banyak"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  },
+  {
+   "id": "ms-amounts-41",
+   "type": "choose",
+   "band": 2,
+   "topic": "shares",
+   "context": "Six pieces for two people",
+   "prompt": "Ambil ___, tiga keping untuk awak dan tiga untuk saya.",
+   "options": [
+    {
+     "text": "separuh",
+     "meaning": {
+      "en": "separuh = half",
+      "ja": "separuh ＝ 半分",
+      "ja_en": "separuh = half"
+     },
+     "why": {
+      "en": "separuh fits the figures.",
+      "ja": "separuh が数字に合っています。",
+      "ja_en": "separuh fits the figures."
+     }
+    },
+    {
+     "text": "sepertiga",
+     "meaning": {
+      "en": "sepertiga = a third",
+      "ja": "sepertiga ＝ 三分の一",
+      "ja_en": "sepertiga = a third"
+     },
+     "why": {
+      "en": "sepertiga doesn't match the figures or facts here.",
+      "ja": "sepertiga は、ここの数字や事実に合いません。",
+      "ja_en": "sepertiga doesn't match the figures/facts."
+     }
+    },
+    {
+     "text": "semua",
+     "meaning": {
+      "en": "semua = all",
+      "ja": "semua ＝ 全部、全員",
+      "ja_en": "semua = all"
+     },
+     "why": {
+      "en": "semua doesn't match the figures or facts here.",
+      "ja": "semua は、ここの数字や事実に合いません。",
+      "ja_en": "semua doesn't match the figures/facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima.",
+    "ja": "分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。",
+    "ja_en": "The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima."
+   }
+  },
+  {
+   "id": "ms-amounts-42",
+   "type": "choose",
+   "band": 3,
+   "topic": "shares",
+   "context": "200 of 300 people said yes",
+   "prompt": "___ daripada mereka setuju.",
+   "options": [
+    {
+     "text": "Dua pertiga",
+     "meaning": {
+      "en": "Dua pertiga = two thirds",
+      "ja": "Dua pertiga ＝ 三分の二",
+      "ja_en": "Dua pertiga = two thirds"
+     },
+     "why": {
+      "en": "Dua pertiga fits the figures.",
+      "ja": "Dua pertiga が数字に合っています。",
+      "ja_en": "Dua pertiga fits the figures."
+     }
+    },
+    {
+     "text": "Tiga perdua",
+     "meaning": {
+      "en": "Tiga perdua = three halves",
+      "ja": "Tiga perdua ＝ 二分の三",
+      "ja_en": "Tiga perdua = three halves"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    },
+    {
+     "text": "Tiga dua",
+     "meaning": {
+      "en": "Tiga dua = three two, not a fraction",
+      "ja": "Tiga dua ＝ 分数ではない",
+      "ja_en": "Tiga dua = not a fraction"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima.",
+    "ja": "分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。",
+    "ja_en": "The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima."
+   }
+  },
+  {
+   "id": "ms-amounts-43",
+   "type": "choose",
+   "band": 3,
+   "topic": "shares",
+   "context": "Reading 0.25 mm aloud",
+   "prompt": "Tebalnya ___ milimeter.",
+   "options": [
+    {
+     "text": "kosong perpuluhan dua lima",
+     "meaning": {
+      "en": "kosong perpuluhan dua lima = 0.25",
+      "ja": "kosong perpuluhan dua lima ＝ 0.25",
+      "ja_en": "kosong perpuluhan dua lima = 0.25"
+     },
+     "why": {
+      "en": "kosong perpuluhan dua lima fits the figures.",
+      "ja": "kosong perpuluhan dua lima が数字に合っています。",
+      "ja_en": "kosong perpuluhan dua lima fits the figures."
+     }
+    },
+    {
+     "text": "kosong titik dua puluh lima",
+     "meaning": {
+      "en": "kosong titik dua puluh lima = a wrong way to say 0.25",
+      "ja": "kosong titik dua puluh lima ＝ 0.25のまちがった読み方",
+      "ja_en": "kosong titik dua puluh lima = wrong way to read 0.25"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    },
+    {
+     "text": "dua puluh lima perpuluhan",
+     "meaning": {
+      "en": "dua puluh lima perpuluhan = a wrong order",
+      "ja": "dua puluh lima perpuluhan ＝ まちがった語順",
+      "ja_en": "dua puluh lima perpuluhan = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima.",
+    "ja": "分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。",
+    "ja_en": "The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima."
+   }
+  },
+  {
+   "id": "ms-amounts-44",
+   "type": "fix",
+   "band": 3,
+   "topic": "shares",
+   "context": "Talking about a discount",
+   "sentence": "Ahli mendapat diskaun dua puluh [peratusan].",
+   "options": [
+    {
+     "text": "peratus",
+     "meaning": {
+      "en": "peratus = per cent",
+      "ja": "peratus ＝ パーセント",
+      "ja_en": "peratus = percent"
+     },
+     "why": {
+      "en": "peratus fits the figures.",
+      "ja": "peratus が数字に合っています。",
+      "ja_en": "peratus fits the figures."
+     }
+    },
+    {
+     "text": "perseratus",
+     "meaning": {
+      "en": "perseratus = a form that isn't used",
+      "ja": "perseratus ＝ 使わない形",
+      "ja_en": "perseratus = a form not used"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    },
+    {
+     "text": "separuh",
+     "meaning": {
+      "en": "separuh = half",
+      "ja": "separuh ＝ 半分",
+      "ja_en": "separuh = half"
+     },
+     "why": {
+      "en": "separuh doesn't match the figures or facts here.",
+      "ja": "separuh は、ここの数字や事実に合いません。",
+      "ja_en": "separuh doesn't match the figures/facts."
+     }
+    }
+   ],
+   "corrected": "Ahli mendapat diskaun dua puluh peratus.",
+   "rule": {
+    "en": "The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima.",
+    "ja": "分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。",
+    "ja_en": "The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima."
+   }
+  },
+  {
+   "id": "ms-amounts-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "shares",
+   "context": "Sales went from 100 to 120",
+   "prompt": "Jualan meningkat ___ 20 unit.",
+   "options": [
+    {
+     "text": "sebanyak",
+     "meaning": {
+      "en": "sebanyak = by (this amount)",
+      "ja": "sebanyak ＝ 〜だけ",
+      "ja_en": "sebanyak = by (amount)"
+     },
+     "why": {
+      "en": "sebanyak fits the figures.",
+      "ja": "sebanyak が数字に合っています。",
+      "ja_en": "sebanyak fits the figures."
+     }
+    },
+    {
+     "text": "kepada",
+     "meaning": {
+      "en": "kepada = to (this figure)",
+      "ja": "kepada ＝ 〜まで（数字）",
+      "ja_en": "kepada = to (figure)"
+     },
+     "why": {
+      "en": "kepada is for the new level. The sentence gives how much it changed.",
+      "ja": "kepada は新しい数字に使います。ここは変わった分です。",
+      "ja_en": "kepada is for the new figure. Here it's the size of the change."
+     }
+    },
+    {
+     "text": "sehingga",
+     "meaning": {
+      "en": "sehingga = up to, until",
+      "ja": "sehingga ＝ 〜まで",
+      "ja_en": "sehingga = up to, until"
+     },
+     "why": {
+      "en": "sehingga is for the new level. The sentence gives how much it changed.",
+      "ja": "sehingga は新しい数字に使います。ここは変わった分です。",
+      "ja_en": "sehingga is for the new figure. Here it's the size of the change."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima.",
+    "ja": "分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。",
+    "ja_en": "The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima."
+   }
+  },
+  {
+   "id": "ms-amounts-46",
+   "type": "choose",
+   "band": 4,
+   "topic": "shares",
+   "context": "The price was RM80 and is now RM60",
+   "prompt": "Harga turun ___ RM60.",
+   "options": [
+    {
+     "text": "kepada",
+     "meaning": {
+      "en": "kepada = to (this figure)",
+      "ja": "kepada ＝ 〜まで（数字）",
+      "ja_en": "kepada = to (figure)"
+     },
+     "why": {
+      "en": "kepada fits the figures.",
+      "ja": "kepada が数字に合っています。",
+      "ja_en": "kepada fits the figures."
+     }
+    },
+    {
+     "text": "sebanyak",
+     "meaning": {
+      "en": "sebanyak = by (this amount)",
+      "ja": "sebanyak ＝ 〜だけ",
+      "ja_en": "sebanyak = by (amount)"
+     },
+     "why": {
+      "en": "sebanyak is for how much it changed. The sentence gives the new level.",
+      "ja": "sebanyak は変わった分の大きさに使います。ここは新しい数字です。",
+      "ja_en": "sebanyak is for the size of the change. Here it's the new figure."
+     }
+    },
+    {
+     "text": "dengan",
+     "meaning": {
+      "en": "dengan = with",
+      "ja": "dengan ＝ 〜で、〜と",
+      "ja_en": "dengan = with"
+     },
+     "why": {
+      "en": "dengan means something else here.",
+      "ja": "dengan はここでは意味がちがいます。",
+      "ja_en": "dengan means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima.",
+    "ja": "分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。",
+    "ja_en": "The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima."
+   }
+  },
+  {
+   "id": "ms-amounts-47",
+   "type": "build",
+   "band": 2,
+   "topic": "shares",
+   "context": "Ordering drinks",
+   "target": "Separuh daripada kami minum teh.",
+   "distractors": [
+    "sebuah",
+    "setiap"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima.",
+    "ja": "分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。",
+    "ja_en": "The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima."
+   }
+  },
+  {
+   "id": "ms-amounts-48",
+   "type": "build",
+   "band": 3,
+   "topic": "shares",
+   "context": "A project update",
+   "target": "Tiga suku daripada kerja itu sudah siap.",
+   "distractors": [
+    "empat",
+    "peratus"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima.",
+    "ja": "分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。",
+    "ja_en": "The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima."
+   }
+  },
+  {
+   "id": "ms-amounts-49",
+   "type": "build",
+   "band": 4,
+   "topic": "shares",
+   "context": "A market report",
+   "target": "Harga minyak naik tiga peratus berbanding bulan lalu.",
+   "distractors": [
+    "peratusan",
+    "kepada"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The top number comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima.",
+    "ja": "分子が先です：dua pertiga＝三分の二。naik sebanyak 20＝20上がる。naik kepada 120＝120まで上がる。0.5＝kosong perpuluhan lima。",
+    "ja_en": "The numerator comes first: dua pertiga = 2/3. naik sebanyak 20 = up by 20. naik kepada 120 = up to 120. 0.5 = kosong perpuluhan lima."
+   }
+  },
+  {
+   "id": "ms-amounts-50",
+   "type": "choose",
+   "band": 4,
+   "topic": "lengths",
+   "context": "A company profile",
+   "prompt": "Kami menghasilkan ___ kotak setahun, iaitu 200,000.",
+   "options": [
+    {
+     "text": "dua ratus ribu",
+     "meaning": {
+      "en": "dua ratus ribu = 200,000",
+      "ja": "dua ratus ribu ＝ 二十万",
+      "ja_en": "dua ratus ribu = 200,000"
+     },
+     "why": {
+      "en": "dua ratus ribu is the right size or the right question.",
+      "ja": "dua ratus ribu が数の大きさ、または聞き方に合っています。",
+      "ja_en": "dua ratus ribu is the right size or way of asking."
+     }
+    },
+    {
+     "text": "dua puluh puluh ribu",
+     "meaning": {
+      "en": "dua puluh puluh ribu = a wrong form of 200,000",
+      "ja": "dua puluh puluh ribu ＝ 二十万のまちがった形",
+      "ja_en": "dua puluh puluh ribu = wrong form of 200,000"
+     },
+     "why": {
+      "en": "This copies the Japanese 万. Malay counts in thousands.",
+      "ja": "日本語の「万」のまねです。マレー語は千で数えます。",
+      "ja_en": "This copies Japanese \"man\". Malay counts by thousands."
+     }
+    },
+    {
+     "text": "dua juta",
+     "meaning": {
+      "en": "dua juta = 2,000,000",
+      "ja": "dua juta ＝ 二百万",
+      "ja_en": "dua juta = 2,000,000"
+     },
+     "why": {
+      "en": "dua juta doesn't match the figures or facts here.",
+      "ja": "dua juta は、ここの数字や事実に合いません。",
+      "ja_en": "dua juta doesn't match the figures/facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Malay counts in thousands: 一万 = sepuluh ribu, 十万 = seratus ribu, 百万 = sejuta. berapa lama for time, berapa jauh for distance.",
+    "ja": "マレー語は千で数えます：一万＝sepuluh ribu、十万＝seratus ribu、百万＝sejuta。時間は berapa lama、距離は berapa jauh です。",
+    "ja_en": "Malay counts by thousands: 10,000 = sepuluh ribu, 100,000 = seratus ribu, 1,000,000 = sejuta. Time: berapa lama; distance: berapa jauh."
+   }
+  }
+ ]
+}
