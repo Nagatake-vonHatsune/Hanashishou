@@ -196,6 +196,27 @@ async function run(browser, ui) {
   await page.waitForFunction(() => !location.hash.includes('target='));
   check((await settingsOf(page)).targetLang === 'en', `[${ui}] back to English`);
 
+  // ---- a Focus pack belongs to one language too: Kata-Kata's concept ladders open a question set in its own language ----
+  const SET = '#/focus/ms-change?mode=2&topic=pairs&target=ms&from=katakata&concept=ms-affixes&back=' + encodeURIComponent('#/konsep/ms-affixes');
+  await goHash(page, SET);
+  await page.getByTestId('target-confirm').waitFor();
+  check((await page.getByTestId('target-confirm').locator('h1').innerText()) === s.ask, `[${ui}] a Malay question set asks "${s.ask}"`);
+  await page.getByTestId('target-cancel').click();
+  await page.waitForFunction(() => location.hash === '#/' || location.hash === '#');
+  check((await settingsOf(page)).targetLang === 'en', `[${ui}] Cancel on a question set keeps English and goes home`);
+  await goHash(page, SET);
+  await page.getByTestId('target-switch').click();
+  await page.locator('progress.focus-progress').waitFor({ timeout: 10000 });
+  check((await settingsOf(page)).targetLang === 'ms' && (await vis(page.getByTestId('focus-topic'))), `[${ui}] Switch opens the Malay round on its topic`);
+  check((await page.getByTestId('return-chip').getAttribute('href')) === 'https://katakata.vonhatsune.workers.dev/#/konsep/ms-affixes', `[${ui}] the way back leads to the ladder`);
+  await goHash(page, '#/focus/tenses?mode=2&target=en');
+  await page.getByTestId('target-switch').click();
+  await page.locator('progress.focus-progress').waitFor({ timeout: 10000 });
+  check((await settingsOf(page)).targetLang === 'en', `[${ui}] an English set brings English back`);
+  // Leaving Focus drops the way back, so the checks below start without one.
+  await goHash(page, '#/');
+  await page.getByTestId('return-chip').waitFor({ state: 'hidden', timeout: 5000 });
+
   // ---- topic ----
   const roundLen = async () => Number(await page.locator('progress.focus-progress').getAttribute('max'));
   await goHash(page, '#/focus/tenses?mode=mix&topic=plans');

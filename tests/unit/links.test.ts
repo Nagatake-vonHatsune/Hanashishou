@@ -127,7 +127,8 @@ describe('parseLinkParams', () => {
 });
 
 describe('routes carry the link parameters', () => {
-  it('lesson and episode routes read target', () => {
+  it('lesson, Focus pack and episode routes read target', () => {
+    expect(parseRoute('#/focus/ms-change?mode=2&topic=pairs&target=ms')).toMatchObject({ name: 'focus', pack: 'ms-change', mode: '2', topic: 'pairs', target: 'ms' });
     expect(parseRoute('#/focus/lesson/tenses-lesson?target=en')).toMatchObject({ name: 'focus', pack: 'lesson', unit: 'tenses-lesson', target: 'en' });
     expect(parseRoute('#/play/office/standup_update?target=ms&scene=a')).toMatchObject({ name: 'play', packId: 'office', episodeId: 'standup_update', sceneId: 'a', target: 'ms' });
   });
