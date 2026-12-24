@@ -1,0 +1,2531 @@
+{
+ "id": "ms-negation",
+ "kind": "grammar",
+ "icon": "🚫",
+ "order": 12,
+ "group": "trouble",
+ "title": {
+  "en": "No, not all, without, may not",
+  "ja": "「いいえ」「全部ではない」「〜ずに」「〜てはいけない」",
+  "ja_en": "\"No\", \"not all\", \"without\", \"must not\"",
+  "ms": "Tidak, bukan semua, tanpa, tidak boleh"
+ },
+ "summary": {
+  "en": "Answering \"Tak lapar?\", saying \"not everyone\", doing without, and the difference between \"you needn't\" and \"you mustn't\". Here はい and いいえ don't match ya and tidak.",
+  "ja": "「お腹すいてない？」への答え、「全員ではない」、「〜しないで」、「しなくていい」と「してはいけない」。「はい・いいえ」と ya・tidak は一致しないことがあります。",
+  "ja_en": "Answering \"not hungry?\", \"not everyone\", \"without doing\", \"needn't\" vs \"mustn't\". hai/iie don't always match ya/tidak.",
+  "ms": "Menjawab soalan negatif, \"bukan semua\", \"tanpa\", serta beza \"tidak perlu\" dengan \"tidak boleh\"."
+ },
+ "topics": {
+  "answers": {
+   "en": "Answering a negative question",
+   "ja": "「〜ない？」への答え方",
+   "ja_en": "Answering \"...not?\"",
+   "ms": "Menjawab soalan negatif"
+  },
+  "partial": {
+   "en": "Not all, hardly, not always",
+   "ja": "全部ではない・ほとんど〜ない",
+   "ja_en": "Not all, hardly",
+   "ms": "Bukan semua, hampir tidak"
+  },
+  "without": {
+   "en": "Without, instead, not A but B",
+   "ja": "〜ずに・〜のかわりに・A ではなく B",
+   "ja_en": "Without, instead of, not A but B",
+   "ms": "Tanpa, sebaliknya, bukan A tetapi B"
+  },
+  "rules": {
+   "en": "Must, needn't, mustn't",
+   "ja": "しなければならない・しなくていい・してはいけない",
+   "ja_en": "Must, needn't, mustn't",
+   "ms": "Mesti, tidak perlu, tidak boleh"
+  },
+  "sure": {
+   "en": "Maybe, surely, can't be",
+   "ja": "かもしれない・きっと・はずがない",
+   "ja_en": "Maybe, surely, can't be",
+   "ms": "Mungkin, tentu, mustahil"
+  }
+ },
+ "items": [
+  {
+   "id": "ms-negation-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"Awak tak minum kopi?\" You never drink coffee.",
+   "prompt": "___. Saya minum teh.",
+   "options": [
+    {
+     "text": "Tak, saya tak minum",
+     "meaning": {
+      "en": "Tak, saya tak minum = no, I don't drink it",
+      "ja": "Tak, saya tak minum ＝ いいえ、飲みません（＝はい、飲みません）",
+      "ja_en": "Tak, saya tak minum = no, I don't drink it"
+     },
+     "why": {
+      "en": "The answer fits the facts, not the shape of the question.",
+      "ja": "質問の形ではなく、事実に合った答えです。",
+      "ja_en": "The answer matches the facts, not the question's form."
+     }
+    },
+    {
+     "text": "Ya, saya minum",
+     "meaning": {
+      "en": "Ya, saya minum = yes, I drink it",
+      "ja": "Ya, saya minum ＝ はい、飲みます",
+      "ja_en": "Ya, saya minum = yes, I drink it"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    },
+    {
+     "text": "Bukan, saya minum",
+     "meaning": {
+      "en": "Bukan, saya minum = a mixed answer that doesn't fit",
+      "ja": "Bukan, saya minum ＝ 合わない混ざった答え",
+      "ja_en": "Bukan, saya minum = a mixed answer that doesn't fit"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To \"Tak lapar?\" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya.",
+    "ja": "「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。",
+    "ja_en": "To \"Tak lapar?\" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya."
+   }
+  },
+  {
+   "id": "ms-negation-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"Awak tak lapar?\" You are very hungry.",
+   "prompt": "___! Jom makan.",
+   "options": [
+    {
+     "text": "Lapar",
+     "meaning": {
+      "en": "Lapar = hungry",
+      "ja": "Lapar ＝ お腹がすいた",
+      "ja_en": "Lapar = hungry"
+     },
+     "why": {
+      "en": "The answer fits the facts, not the shape of the question.",
+      "ja": "質問の形ではなく、事実に合った答えです。",
+      "ja_en": "The answer matches the facts, not the question's form."
+     }
+    },
+    {
+     "text": "Tak",
+     "meaning": {
+      "en": "Tak = no; not",
+      "ja": "Tak ＝ いいえ、〜ない",
+      "ja_en": "Tak = no; not"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    },
+    {
+     "text": "Belum",
+     "meaning": {
+      "en": "Belum = not yet",
+      "ja": "Belum ＝ まだ",
+      "ja_en": "Belum = not yet"
+     },
+     "why": {
+      "en": "Belum has a different meaning here.",
+      "ja": "Belum はここでは意味がちがいます。",
+      "ja_en": "Belum has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To \"Tak lapar?\" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya.",
+    "ja": "「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。",
+    "ja_en": "To \"Tak lapar?\" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya."
+   }
+  },
+  {
+   "id": "ms-negation-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"Ini bukan beg awak?\" It isn't your bag.",
+   "prompt": "___. Beg saya warna hitam.",
+   "options": [
+    {
+     "text": "Bukan",
+     "meaning": {
+      "en": "Bukan = no, not a (noun)",
+      "ja": "Bukan ＝ いいえ、〜ではない",
+      "ja_en": "Bukan = no, not a (noun)"
+     },
+     "why": {
+      "en": "The answer fits the facts, not the shape of the question.",
+      "ja": "質問の形ではなく、事実に合った答えです。",
+      "ja_en": "The answer matches the facts, not the question's form."
+     }
+    },
+    {
+     "text": "Tidak",
+     "meaning": {
+      "en": "Tidak = not (verb, adjective)",
+      "ja": "Tidak ＝ 〜ない（動詞・形容詞）",
+      "ja_en": "Tidak = not (verb, adjective)"
+     },
+     "why": {
+      "en": "tidak is for a verb or an adjective. A noun takes bukan.",
+      "ja": "tidak は動詞・形容詞に使います。名詞は bukan です。",
+      "ja_en": "tidak is for verbs/adjectives. Nouns take bukan."
+     }
+    },
+    {
+     "text": "Belum",
+     "meaning": {
+      "en": "Belum = not yet",
+      "ja": "Belum ＝ まだ",
+      "ja_en": "Belum = not yet"
+     },
+     "why": {
+      "en": "Belum has a different meaning here.",
+      "ja": "Belum はここでは意味がちがいます。",
+      "ja_en": "Belum has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To \"Tak lapar?\" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya.",
+    "ja": "「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。",
+    "ja_en": "To \"Tak lapar?\" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya."
+   }
+  },
+  {
+   "id": "ms-negation-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"Encik tidak tinggal di Subang?\" You do live in Subang.",
+   "prompt": "___, dekat stesen.",
+   "options": [
+    {
+     "text": "Tinggal",
+     "meaning": {
+      "en": "Tinggal = I do live there",
+      "ja": "Tinggal ＝ 住んでいます",
+      "ja_en": "Tinggal = I do live there"
+     },
+     "why": {
+      "en": "The answer fits the facts, not the shape of the question.",
+      "ja": "質問の形ではなく、事実に合った答えです。",
+      "ja_en": "The answer matches the facts, not the question's form."
+     }
+    },
+    {
+     "text": "Tak tinggal",
+     "meaning": {
+      "en": "Tak tinggal = I don't live there",
+      "ja": "Tak tinggal ＝ 住んでいません",
+      "ja_en": "Tak tinggal = I don't live there"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    },
+    {
+     "text": "Bukan tinggal",
+     "meaning": {
+      "en": "Bukan tinggal = a noun word with a verb",
+      "ja": "Bukan tinggal ＝ 動詞に名詞用の bukan をつけた形",
+      "ja_en": "Bukan tinggal = bukan attached to a verb"
+     },
+     "why": {
+      "en": "bukan is for a noun or for correcting. A verb or adjective takes tidak or tak.",
+      "ja": "bukan は名詞や訂正に使います。動詞・形容詞は tidak・tak です。",
+      "ja_en": "bukan is for nouns and corrections. Verbs/adjectives take tidak/tak."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To \"Tak lapar?\" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya.",
+    "ja": "「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。",
+    "ja_en": "To \"Tak lapar?\" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya."
+   }
+  },
+  {
+   "id": "ms-negation-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "A friend says, \"Saya tidak suka durian.\" You don't either.",
+   "prompt": "___. Baunya kuat.",
+   "options": [
+    {
+     "text": "Saya pun tidak",
+     "meaning": {
+      "en": "Saya pun tidak = neither do I",
+      "ja": "Saya pun tidak ＝ 私も〜ない",
+      "ja_en": "Saya pun tidak = me neither"
+     },
+     "why": {
+      "en": "Saya pun tidak agrees with something negative.",
+      "ja": "Saya pun tidak は「〜ない」に同意する言い方です。",
+      "ja_en": "Saya pun tidak agrees with a negative statement."
+     }
+    },
+    {
+     "text": "Saya pun ya",
+     "meaning": {
+      "en": "Saya pun ya = me yes too",
+      "ja": "Saya pun ya ＝ 私もはい",
+      "ja_en": "Saya pun ya = me yes too"
+     },
+     "why": {
+      "en": "This isn't said in Malay.",
+      "ja": "マレー語ではこう言いません。",
+      "ja_en": "It isn't said this way in Malay."
+     }
+    },
+    {
+     "text": "Saya juga bukan",
+     "meaning": {
+      "en": "Saya juga bukan = not a noun-kind either",
+      "ja": "Saya juga bukan ＝ （名詞）私も〜ではない",
+      "ja_en": "Saya juga bukan = me neither (noun)"
+     },
+     "why": {
+      "en": "bukan is for a noun or for correcting. A verb or adjective takes tidak or tak.",
+      "ja": "bukan は名詞や訂正に使います。動詞・形容詞は tidak・tak です。",
+      "ja_en": "bukan is for nouns and corrections. Verbs/adjectives take tidak/tak."
+     }
+    }
+   ],
+   "rule": {
+    "en": "pun after the person means \"either, too\": Saya pun tidak suka. Nobody says juga tidak alone here.",
+    "ja": "人の後の pun は「〜も」です：Saya pun tidak suka（私も好きではない）。",
+    "ja_en": "pun after a person is \"also/either\": Saya pun tidak suka."
+   }
+  },
+  {
+   "id": "ms-negation-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"Saya belum bayar yuran.\" You haven't paid either.",
+   "prompt": "___. Mari kita bayar sekarang.",
+   "options": [
+    {
+     "text": "Saya pun belum",
+     "meaning": {
+      "en": "Saya pun belum = neither have I, not yet",
+      "ja": "Saya pun belum ＝ 私もまだ",
+      "ja_en": "Saya pun belum = me neither, not yet"
+     },
+     "why": {
+      "en": "Saya pun belum agrees with something negative.",
+      "ja": "Saya pun belum は「〜ない」に同意する言い方です。",
+      "ja_en": "Saya pun belum agrees with a negative statement."
+     }
+    },
+    {
+     "text": "Saya pun ya",
+     "meaning": {
+      "en": "Saya pun ya = me yes too",
+      "ja": "Saya pun ya ＝ 私もはい",
+      "ja_en": "Saya pun ya = me yes too"
+     },
+     "why": {
+      "en": "This isn't said in Malay.",
+      "ja": "マレー語ではこう言いません。",
+      "ja_en": "It isn't said this way in Malay."
+     }
+    },
+    {
+     "text": "Saya juga bukan",
+     "meaning": {
+      "en": "Saya juga bukan = not a noun-kind either",
+      "ja": "Saya juga bukan ＝ （名詞）私も〜ではない",
+      "ja_en": "Saya juga bukan = me neither (noun)"
+     },
+     "why": {
+      "en": "bukan is for a noun or for correcting. A verb or adjective takes tidak or tak.",
+      "ja": "bukan は名詞や訂正に使います。動詞・形容詞は tidak・tak です。",
+      "ja_en": "bukan is for nouns and corrections. Verbs/adjectives take tidak/tak."
+     }
+    }
+   ],
+   "rule": {
+    "en": "pun after the person means \"either, too\": Saya pun tidak suka. Nobody says juga tidak alone here.",
+    "ja": "人の後の pun は「〜も」です：Saya pun tidak suka（私も好きではない）。",
+    "ja_en": "pun after a person is \"also/either\": Saya pun tidak suka."
+   }
+  },
+  {
+   "id": "ms-negation-07",
+   "type": "fix",
+   "band": 2,
+   "topic": "answers",
+   "context": "\"Dia bukan adik awak, kan?\" The girl is your niece.",
+   "sentence": "[Tidak], dia anak saudara saya.",
+   "options": [
+    {
+     "text": "Bukan",
+     "meaning": {
+      "en": "Bukan = no, not a (noun)",
+      "ja": "Bukan ＝ いいえ、〜ではない",
+      "ja_en": "Bukan = no, not a (noun)"
+     },
+     "why": {
+      "en": "The answer fits the facts, not the shape of the question.",
+      "ja": "質問の形ではなく、事実に合った答えです。",
+      "ja_en": "The answer matches the facts, not the question's form."
+     }
+    },
+    {
+     "text": "Belum",
+     "meaning": {
+      "en": "Belum = not yet",
+      "ja": "Belum ＝ まだ",
+      "ja_en": "Belum = not yet"
+     },
+     "why": {
+      "en": "Belum has a different meaning here.",
+      "ja": "Belum はここでは意味がちがいます。",
+      "ja_en": "Belum has a different meaning here."
+     }
+    },
+    {
+     "text": "Jangan",
+     "meaning": {
+      "en": "Jangan = don't",
+      "ja": "Jangan ＝ 〜するな",
+      "ja_en": "Jangan = don't"
+     },
+     "why": {
+      "en": "Jangan has a different meaning here.",
+      "ja": "Jangan はここでは意味がちがいます。",
+      "ja_en": "Jangan has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Bukan, dia anak saudara saya.",
+   "rule": {
+    "en": "To \"Tak lapar?\" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya.",
+    "ja": "「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。",
+    "ja_en": "To \"Tak lapar?\" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya."
+   }
+  },
+  {
+   "id": "ms-negation-08",
+   "type": "fix",
+   "band": 3,
+   "topic": "answers",
+   "context": "\"Kedai itu tak buka hari Ahad?\" It is open on Sundays.",
+   "sentence": "[Tak], sampai pukul lapan malam.",
+   "options": [
+    {
+     "text": "Buka",
+     "meaning": {
+      "en": "Buka = it is open",
+      "ja": "Buka ＝ 開いています",
+      "ja_en": "Buka = it is open"
+     },
+     "why": {
+      "en": "The answer fits the facts, not the shape of the question.",
+      "ja": "質問の形ではなく、事実に合った答えです。",
+      "ja_en": "The answer matches the facts, not the question's form."
+     }
+    },
+    {
+     "text": "Bukan",
+     "meaning": {
+      "en": "Bukan = no, not a (noun)",
+      "ja": "Bukan ＝ いいえ、〜ではない",
+      "ja_en": "Bukan = no, not a (noun)"
+     },
+     "why": {
+      "en": "bukan is for a noun or for correcting. A verb or adjective takes tidak or tak.",
+      "ja": "bukan は名詞や訂正に使います。動詞・形容詞は tidak・tak です。",
+      "ja_en": "bukan is for nouns and corrections. Verbs/adjectives take tidak/tak."
+     }
+    },
+    {
+     "text": "Belum",
+     "meaning": {
+      "en": "Belum = not yet",
+      "ja": "Belum ＝ まだ",
+      "ja_en": "Belum = not yet"
+     },
+     "why": {
+      "en": "Belum has a different meaning here.",
+      "ja": "Belum はここでは意味がちがいます。",
+      "ja_en": "Belum has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Buka, sampai pukul lapan malam.",
+   "rule": {
+    "en": "To \"Tak lapar?\" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya.",
+    "ja": "「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。",
+    "ja_en": "To \"Tak lapar?\" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya."
+   }
+  },
+  {
+   "id": "ms-negation-09",
+   "type": "choose",
+   "band": 4,
+   "topic": "answers",
+   "context": "\"Pihak tuan tidak menerima surat kami?\" The letter arrived last week.",
+   "prompt": "___ minggu lalu, tetapi kami masih menyemaknya.",
+   "options": [
+    {
+     "text": "Sudah kami terima",
+     "meaning": {
+      "en": "Sudah kami terima = we have received it",
+      "ja": "Sudah kami terima ＝ もう受け取りました",
+      "ja_en": "Sudah kami terima = we have received it"
+     },
+     "why": {
+      "en": "The answer fits the facts, not the shape of the question.",
+      "ja": "質問の形ではなく、事実に合った答えです。",
+      "ja_en": "The answer matches the facts, not the question's form."
+     }
+    },
+    {
+     "text": "Tidak kami terima",
+     "meaning": {
+      "en": "Tidak kami terima = we didn't receive it",
+      "ja": "Tidak kami terima ＝ 受け取りませんでした",
+      "ja_en": "Tidak kami terima = we didn't receive it"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    },
+    {
+     "text": "Belum kami terima",
+     "meaning": {
+      "en": "Belum kami terima = we haven't received it yet",
+      "ja": "Belum kami terima ＝ まだ受け取っていません",
+      "ja_en": "Belum kami terima = we haven't received it yet"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "To \"Tak lapar?\" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya.",
+    "ja": "「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。",
+    "ja_en": "To \"Tak lapar?\" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya."
+   }
+  },
+  {
+   "id": "ms-negation-10",
+   "type": "build",
+   "band": 2,
+   "topic": "answers",
+   "context": "Agreeing with a friend",
+   "target": "Saya pun tidak faham soalan itu.",
+   "distractors": [
+    "bukan",
+    "jangan"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "pun after the person means \"either, too\": Saya pun tidak suka. Nobody says juga tidak alone here.",
+    "ja": "人の後の pun は「〜も」です：Saya pun tidak suka（私も好きではない）。",
+    "ja_en": "pun after a person is \"also/either\": Saya pun tidak suka."
+   }
+  },
+  {
+   "id": "ms-negation-11",
+   "type": "build",
+   "band": 4,
+   "topic": "answers",
+   "context": "Correcting a client politely",
+   "target": "Bukan, mesyuarat itu diadakan di Ipoh, bukan di Melaka.",
+   "distractors": [
+    "Tidak",
+    "tiada"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "To \"Tak lapar?\" say Tak when you are not hungry, and repeat the verb when you are: Lapar. A noun takes bukan: Bukan, dia abang saya.",
+    "ja": "「Tak lapar?」には、すいていなければ Tak、すいていれば Lapar と言葉をくり返します。名詞には bukan：Bukan, dia abang saya。",
+    "ja_en": "To \"Tak lapar?\" say Tak if not hungry; repeat the word (Lapar) if hungry. For nouns, bukan: Bukan, dia abang saya."
+   }
+  },
+  {
+   "id": "ms-negation-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "partial",
+   "context": "Three of ten people don't eat spicy food",
+   "prompt": "___ orang di sini makan pedas.",
+   "options": [
+    {
+     "text": "Bukan semua",
+     "meaning": {
+      "en": "Bukan semua = not all",
+      "ja": "Bukan semua ＝ 全部・全員ではない",
+      "ja_en": "Bukan semua = not all"
+     },
+     "why": {
+      "en": "Bukan semua fits the numbers in the sentence.",
+      "ja": "Bukan semua が文の内容の数や回数に合います。",
+      "ja_en": "Bukan semua fits the amount or frequency stated."
+     }
+    },
+    {
+     "text": "Semua bukan",
+     "meaning": {
+      "en": "Semua bukan = a wrong order",
+      "ja": "Semua bukan ＝ まちがった語順",
+      "ja_en": "Semua bukan = wrong order"
+     },
+     "why": {
+      "en": "This isn't said in Malay.",
+      "ja": "マレー語ではこう言いません。",
+      "ja_en": "It isn't said this way in Malay."
+     }
+    },
+    {
+     "text": "Semua",
+     "meaning": {
+      "en": "Semua = all",
+      "ja": "Semua ＝ 全部、全員",
+      "ja_en": "Semua = all"
+     },
+     "why": {
+      "en": "Semua says too much for these facts.",
+      "ja": "Semua では言いすぎです。",
+      "ja_en": "Semua says too much."
+     }
+    }
+   ],
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-13",
+   "type": "choose",
+   "band": 2,
+   "topic": "partial",
+   "context": "Hafiz eats out once a month",
+   "prompt": "Hafiz ___ makan di luar.",
+   "options": [
+    {
+     "text": "jarang",
+     "meaning": {
+      "en": "jarang = seldom",
+      "ja": "jarang ＝ めったに〜ない",
+      "ja_en": "jarang = rarely"
+     },
+     "why": {
+      "en": "jarang fits the numbers in the sentence.",
+      "ja": "jarang が文の内容の数や回数に合います。",
+      "ja_en": "jarang fits the amount or frequency stated."
+     }
+    },
+    {
+     "text": "kerap",
+     "meaning": {
+      "en": "kerap = often",
+      "ja": "kerap ＝ よく",
+      "ja_en": "kerap = often"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    },
+    {
+     "text": "selalu",
+     "meaning": {
+      "en": "selalu = always",
+      "ja": "selalu ＝ いつも",
+      "ja_en": "selalu = always"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "partial",
+   "context": "Some expensive things break quickly",
+   "prompt": "Barang mahal ___ tahan lama.",
+   "options": [
+    {
+     "text": "tidak semestinya",
+     "meaning": {
+      "en": "tidak semestinya = not necessarily",
+      "ja": "tidak semestinya ＝ 必ずしも〜ない",
+      "ja_en": "tidak semestinya = not necessarily"
+     },
+     "why": {
+      "en": "tidak semestinya fits the numbers in the sentence.",
+      "ja": "tidak semestinya が文の内容の数や回数に合います。",
+      "ja_en": "tidak semestinya fits the amount or frequency stated."
+     }
+    },
+    {
+     "text": "mesti",
+     "meaning": {
+      "en": "mesti = must",
+      "ja": "mesti ＝ しなければならない",
+      "ja_en": "mesti = must"
+     },
+     "why": {
+      "en": "mesti says too much for these facts.",
+      "ja": "mesti では言いすぎです。",
+      "ja_en": "mesti says too much."
+     }
+    },
+    {
+     "text": "selalu",
+     "meaning": {
+      "en": "selalu = always",
+      "ja": "selalu ＝ いつも",
+      "ja_en": "selalu = always"
+     },
+     "why": {
+      "en": "selalu says too much for these facts.",
+      "ja": "selalu では言いすぎです。",
+      "ja_en": "selalu says too much."
+     }
+    }
+   ],
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "partial",
+   "context": "The bus is late on some days",
+   "prompt": "Bas ini ___ tepat pada masanya.",
+   "options": [
+    {
+     "text": "tidak selalu",
+     "meaning": {
+      "en": "tidak selalu = not always",
+      "ja": "tidak selalu ＝ いつもではない",
+      "ja_en": "tidak selalu = not always"
+     },
+     "why": {
+      "en": "tidak selalu fits the numbers in the sentence.",
+      "ja": "tidak selalu が文の内容の数や回数に合います。",
+      "ja_en": "tidak selalu fits the amount or frequency stated."
+     }
+    },
+    {
+     "text": "selalu tidak",
+     "meaning": {
+      "en": "selalu tidak = always not",
+      "ja": "selalu tidak ＝ いつも〜ない",
+      "ja_en": "selalu tidak = always not"
+     },
+     "why": {
+      "en": "selalu tidak says that nobody or nothing does. The sentence says some do.",
+      "ja": "selalu tidak だと「一人も・一つも〜ない」になります。実際には一部あります。",
+      "ja_en": "selalu tidak would be \"none at all\". In fact some do."
+     }
+    },
+    {
+     "text": "tidak pernah",
+     "meaning": {
+      "en": "tidak pernah = never",
+      "ja": "tidak pernah ＝ 一度も〜ない",
+      "ja_en": "tidak pernah = never"
+     },
+     "why": {
+      "en": "tidak pernah says that nobody or nothing does. The sentence says some do.",
+      "ja": "tidak pernah だと「一人も・一つも〜ない」になります。実際には一部あります。",
+      "ja_en": "tidak pernah would be \"none at all\". In fact some do."
+     }
+    }
+   ],
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "partial",
+   "context": "A bad phone line",
+   "prompt": "Suara awak ___ kedengaran. Cuba telefon semula.",
+   "options": [
+    {
+     "text": "hampir tidak",
+     "meaning": {
+      "en": "hampir tidak = hardly",
+      "ja": "hampir tidak ＝ ほとんど〜ない",
+      "ja_en": "hampir tidak = hardly"
+     },
+     "why": {
+      "en": "hampir tidak fits the numbers in the sentence.",
+      "ja": "hampir tidak が文の内容の数や回数に合います。",
+      "ja_en": "hampir tidak fits the amount or frequency stated."
+     }
+    },
+    {
+     "text": "hampir",
+     "meaning": {
+      "en": "hampir = nearly",
+      "ja": "hampir ＝ もう少しで、ほとんど",
+      "ja_en": "hampir = almost"
+     },
+     "why": {
+      "en": "hampir has a different meaning here.",
+      "ja": "hampir はここでは意味がちがいます。",
+      "ja_en": "hampir has a different meaning here."
+     }
+    },
+    {
+     "text": "kerap",
+     "meaning": {
+      "en": "kerap = often",
+      "ja": "kerap ＝ よく",
+      "ja_en": "kerap = often"
+     },
+     "why": {
+      "en": "kerap has a different meaning here.",
+      "ja": "kerap はここでは意味がちがいます。",
+      "ja_en": "kerap has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-17",
+   "type": "fix",
+   "band": 2,
+   "topic": "partial",
+   "context": "Some shops take cards and some don't",
+   "sentence": "[Semua kedai tidak] terima kad di sini.",
+   "options": [
+    {
+     "text": "Bukan semua kedai",
+     "meaning": {
+      "en": "Bukan semua kedai = not all shops",
+      "ja": "Bukan semua kedai ＝ 全部の店ではない",
+      "ja_en": "Bukan semua kedai = not all shops"
+     },
+     "why": {
+      "en": "Bukan semua kedai fits the numbers in the sentence.",
+      "ja": "Bukan semua kedai が文の内容の数や回数に合います。",
+      "ja_en": "Bukan semua kedai fits the amount or frequency stated."
+     }
+    },
+    {
+     "text": "Kedai semua bukan",
+     "meaning": {
+      "en": "Kedai semua bukan = a wrong order",
+      "ja": "Kedai semua bukan ＝ まちがった語順",
+      "ja_en": "Kedai semua bukan = wrong order"
+     },
+     "why": {
+      "en": "This isn't said in Malay.",
+      "ja": "マレー語ではこう言いません。",
+      "ja_en": "It isn't said this way in Malay."
+     }
+    },
+    {
+     "text": "Tiada kedai",
+     "meaning": {
+      "en": "Tiada kedai = no shop",
+      "ja": "Tiada kedai ＝ 一軒もない",
+      "ja_en": "Tiada kedai = no shop at all"
+     },
+     "why": {
+      "en": "Tiada kedai says that nobody or nothing does. The sentence says some do.",
+      "ja": "Tiada kedai だと「一人も・一つも〜ない」になります。実際には一部あります。",
+      "ja_en": "Tiada kedai would be \"none at all\". In fact some do."
+     }
+    }
+   ],
+   "corrected": "Bukan semua kedai terima kad di sini.",
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "partial",
+   "context": "Talking about habits",
+   "sentence": "Dia [jarang tidak] datang lewat, cuma sekali setahun.",
+   "options": [
+    {
+     "text": "jarang",
+     "meaning": {
+      "en": "jarang = seldom",
+      "ja": "jarang ＝ めったに〜ない",
+      "ja_en": "jarang = rarely"
+     },
+     "why": {
+      "en": "jarang fits the numbers in the sentence.",
+      "ja": "jarang が文の内容の数や回数に合います。",
+      "ja_en": "jarang fits the amount or frequency stated."
+     }
+    },
+    {
+     "text": "selalu",
+     "meaning": {
+      "en": "selalu = always",
+      "ja": "selalu ＝ いつも",
+      "ja_en": "selalu = always"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    },
+    {
+     "text": "kerap",
+     "meaning": {
+      "en": "kerap = often",
+      "ja": "kerap ＝ よく",
+      "ja_en": "kerap = often"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    }
+   ],
+   "corrected": "Dia jarang datang lewat, cuma sekali setahun.",
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-19",
+   "type": "choose",
+   "band": 4,
+   "topic": "partial",
+   "context": "180 of 200 customers answered yes",
+   "prompt": "___ pelanggan berpuas hati: dua puluh orang membuat aduan.",
+   "options": [
+    {
+     "text": "Tidak semua",
+     "meaning": {
+      "en": "Tidak semua = not all",
+      "ja": "Tidak semua ＝ 全部・全員ではない",
+      "ja_en": "Tidak semua = not all"
+     },
+     "why": {
+      "en": "Tidak semua fits the numbers in the sentence.",
+      "ja": "Tidak semua が文の内容の数や回数に合います。",
+      "ja_en": "Tidak semua fits the amount or frequency stated."
+     }
+    },
+    {
+     "text": "Tiada",
+     "meaning": {
+      "en": "Tiada = none, there is no",
+      "ja": "Tiada ＝ 一人も・一つもない",
+      "ja_en": "Tiada = there is none"
+     },
+     "why": {
+      "en": "Tiada says that nobody or nothing does. The sentence says some do.",
+      "ja": "Tiada だと「一人も・一つも〜ない」になります。実際には一部あります。",
+      "ja_en": "Tiada would be \"none at all\". In fact some do."
+     }
+    },
+    {
+     "text": "Semua",
+     "meaning": {
+      "en": "Semua = all",
+      "ja": "Semua ＝ 全部、全員",
+      "ja_en": "Semua = all"
+     },
+     "why": {
+      "en": "Semua says too much for these facts.",
+      "ja": "Semua では言いすぎです。",
+      "ja_en": "Semua says too much."
+     }
+    }
+   ],
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-20",
+   "type": "fix",
+   "band": 4,
+   "topic": "partial",
+   "context": "A careful sentence in a report",
+   "sentence": "Harga yang tinggi [mesti] menjamin kualiti yang baik.",
+   "options": [
+    {
+     "text": "tidak semestinya",
+     "meaning": {
+      "en": "tidak semestinya = not necessarily",
+      "ja": "tidak semestinya ＝ 必ずしも〜ない",
+      "ja_en": "tidak semestinya = not necessarily"
+     },
+     "why": {
+      "en": "tidak semestinya fits the numbers in the sentence.",
+      "ja": "tidak semestinya が文の内容の数や回数に合います。",
+      "ja_en": "tidak semestinya fits the amount or frequency stated."
+     }
+    },
+    {
+     "text": "jarang tidak",
+     "meaning": {
+      "en": "jarang tidak = seldom not, nearly always",
+      "ja": "jarang tidak ＝ めったに〜ないことはない",
+      "ja_en": "jarang tidak = rarely not"
+     },
+     "why": {
+      "en": "jarang tidak says \"not\" twice.",
+      "ja": "jarang tidak だと「〜ない」が二重になります。",
+      "ja_en": "jarang tidak doubles the \"not\"."
+     }
+    },
+    {
+     "text": "semestinya",
+     "meaning": {
+      "en": "semestinya = of course, as it should be",
+      "ja": "semestinya ＝ 当然",
+      "ja_en": "semestinya = naturally, as should be"
+     },
+     "why": {
+      "en": "semestinya says too much for these facts.",
+      "ja": "semestinya では言いすぎです。",
+      "ja_en": "semestinya says too much."
+     }
+    }
+   ],
+   "corrected": "Harga yang tinggi tidak semestinya menjamin kualiti yang baik.",
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-21",
+   "type": "build",
+   "band": 3,
+   "topic": "partial",
+   "context": "Talking about a restaurant",
+   "target": "Tidak semua hidangan di restoran ini pedas.",
+   "distractors": [
+    "tiada",
+    "bukannya"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-22",
+   "type": "build",
+   "band": 4,
+   "topic": "partial",
+   "context": "A comment on a meeting",
+   "target": "Hampir tiada sesiapa yang menyokong cadangan itu.",
+   "distractors": [
+    "semua",
+    "selalu"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "bukan semua and tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = seldom. hampir tidak = hardly.",
+    "ja": "bukan semua・tidak semua＝全部ではない。semuanya tidak＝全部〜ない。tidak selalu＝いつもではない。jarang＝めったに〜ない。hampir tidak＝ほとんど〜ない。",
+    "ja_en": "bukan semua/tidak semua = not all. semuanya tidak = none. tidak selalu = not always. jarang = rarely. hampir tidak = hardly."
+   }
+  },
+  {
+   "id": "ms-negation-23",
+   "type": "choose",
+   "band": 2,
+   "topic": "without",
+   "context": "Ordering a drink",
+   "prompt": "Saya nak teh o ais ___ gula.",
+   "options": [
+    {
+     "text": "tanpa",
+     "meaning": {
+      "en": "tanpa = without",
+      "ja": "tanpa ＝ 〜なしで、〜ないで",
+      "ja_en": "tanpa = without"
+     },
+     "why": {
+      "en": "tanpa joins the two parts with the right meaning.",
+      "ja": "tanpa が二つの部分を正しい意味でつなぎます。",
+      "ja_en": "tanpa joins the two parts with the right meaning."
+     }
+    },
+    {
+     "text": "dan",
+     "meaning": {
+      "en": "dan = and",
+      "ja": "dan ＝ そして",
+      "ja_en": "dan = and"
+     },
+     "why": {
+      "en": "dan says the opposite.",
+      "ja": "dan だと反対の意味になります。",
+      "ja_en": "dan gives the opposite meaning."
+     }
+    },
+    {
+     "text": "selepas",
+     "meaning": {
+      "en": "selepas = after",
+      "ja": "selepas ＝ 〜した後で",
+      "ja_en": "selepas = after"
+     },
+     "why": {
+      "en": "selepas has a different meaning here.",
+      "ja": "selepas はここでは意味がちがいます。",
+      "ja_en": "selepas has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-24",
+   "type": "choose",
+   "band": 2,
+   "topic": "without",
+   "context": "Someone left in a hurry",
+   "prompt": "Dia keluar ___ membawa telefon.",
+   "options": [
+    {
+     "text": "tanpa",
+     "meaning": {
+      "en": "tanpa = without",
+      "ja": "tanpa ＝ 〜なしで、〜ないで",
+      "ja_en": "tanpa = without"
+     },
+     "why": {
+      "en": "tanpa joins the two parts with the right meaning.",
+      "ja": "tanpa が二つの部分を正しい意味でつなぎます。",
+      "ja_en": "tanpa joins the two parts with the right meaning."
+     }
+    },
+    {
+     "text": "dengan",
+     "meaning": {
+      "en": "dengan = with",
+      "ja": "dengan ＝ 〜と、〜で",
+      "ja_en": "dengan = with"
+     },
+     "why": {
+      "en": "dengan says the opposite.",
+      "ja": "dengan だと反対の意味になります。",
+      "ja_en": "dengan gives the opposite meaning."
+     }
+    },
+    {
+     "text": "selain",
+     "meaning": {
+      "en": "selain = besides",
+      "ja": "selain ＝ 〜のほかに",
+      "ja_en": "selain = besides"
+     },
+     "why": {
+      "en": "selain has a different meaning here.",
+      "ja": "selain はここでは意味がちがいます。",
+      "ja_en": "selain has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "without",
+   "context": "Correcting the day",
+   "prompt": "Mesyuarat itu ___ hari Isnin, tetapi hari Selasa.",
+   "options": [
+    {
+     "text": "bukan",
+     "meaning": {
+      "en": "bukan = no, not a (noun)",
+      "ja": "bukan ＝ いいえ、〜ではない",
+      "ja_en": "bukan = no, not a (noun)"
+     },
+     "why": {
+      "en": "bukan joins the two parts with the right meaning.",
+      "ja": "bukan が二つの部分を正しい意味でつなぎます。",
+      "ja_en": "bukan joins the two parts with the right meaning."
+     }
+    },
+    {
+     "text": "tidak",
+     "meaning": {
+      "en": "tidak = not (verb, adjective)",
+      "ja": "tidak ＝ 〜ない（動詞・形容詞）",
+      "ja_en": "tidak = not (verb, adjective)"
+     },
+     "why": {
+      "en": "tidak is for a verb or an adjective. A noun takes bukan.",
+      "ja": "tidak は動詞・形容詞に使います。名詞は bukan です。",
+      "ja_en": "tidak is for verbs/adjectives. Nouns take bukan."
+     }
+    },
+    {
+     "text": "belum",
+     "meaning": {
+      "en": "belum = not yet",
+      "ja": "belum ＝ まだ",
+      "ja_en": "belum = not yet"
+     },
+     "why": {
+      "en": "belum has a different meaning here.",
+      "ja": "belum はここでは意味がちがいます。",
+      "ja_en": "belum has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-26",
+   "type": "choose",
+   "band": 3,
+   "topic": "without",
+   "context": "The road is jammed",
+   "prompt": "___ memandu, lebih baik kita naik LRT.",
+   "options": [
+    {
+     "text": "Daripada",
+     "meaning": {
+      "en": "Daripada = rather than; from",
+      "ja": "Daripada ＝ 〜より、〜から",
+      "ja_en": "Daripada = rather than; from"
+     },
+     "why": {
+      "en": "Daripada joins the two parts with the right meaning.",
+      "ja": "Daripada が二つの部分を正しい意味でつなぎます。",
+      "ja_en": "Daripada joins the two parts with the right meaning."
+     }
+    },
+    {
+     "text": "Walaupun",
+     "meaning": {
+      "en": "Walaupun = although",
+      "ja": "Walaupun ＝ 〜けれども",
+      "ja_en": "Walaupun = although"
+     },
+     "why": {
+      "en": "Walaupun has a different meaning here.",
+      "ja": "Walaupun はここでは意味がちがいます。",
+      "ja_en": "Walaupun has a different meaning here."
+     }
+    },
+    {
+     "text": "Sebelum",
+     "meaning": {
+      "en": "Sebelum = before",
+      "ja": "Sebelum ＝ 〜する前に",
+      "ja_en": "Sebelum = before"
+     },
+     "why": {
+      "en": "Sebelum has a different meaning here.",
+      "ja": "Sebelum はここでは意味がちがいます。",
+      "ja_en": "Sebelum has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-27",
+   "type": "fix",
+   "band": 2,
+   "topic": "without",
+   "context": "Talking about breakfast",
+   "sentence": "Saya datang ke pejabat [tidak dengan] sarapan.",
+   "options": [
+    {
+     "text": "tanpa",
+     "meaning": {
+      "en": "tanpa = without",
+      "ja": "tanpa ＝ 〜なしで、〜ないで",
+      "ja_en": "tanpa = without"
+     },
+     "why": {
+      "en": "tanpa joins the two parts with the right meaning.",
+      "ja": "tanpa が二つの部分を正しい意味でつなぎます。",
+      "ja_en": "tanpa joins the two parts with the right meaning."
+     }
+    },
+    {
+     "text": "kecuali",
+     "meaning": {
+      "en": "kecuali = except",
+      "ja": "kecuali ＝ 〜以外",
+      "ja_en": "kecuali = except"
+     },
+     "why": {
+      "en": "kecuali has a different meaning here.",
+      "ja": "kecuali はここでは意味がちがいます。",
+      "ja_en": "kecuali has a different meaning here."
+     }
+    },
+    {
+     "text": "tiada tanpa",
+     "meaning": {
+      "en": "tiada tanpa = a doubled form",
+      "ja": "tiada tanpa ＝ 二重になった形",
+      "ja_en": "tiada tanpa = a doubled form"
+     },
+     "why": {
+      "en": "tiada tanpa says \"not\" twice.",
+      "ja": "tiada tanpa だと「〜ない」が二重になります。",
+      "ja_en": "tiada tanpa doubles the \"not\"."
+     }
+    }
+   ],
+   "corrected": "Saya datang ke pejabat tanpa sarapan.",
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-28",
+   "type": "fix",
+   "band": 3,
+   "topic": "without",
+   "context": "Correcting a name",
+   "sentence": "Pengurus kami [tidak] Encik Tan, tetapi Puan Tan.",
+   "options": [
+    {
+     "text": "bukan",
+     "meaning": {
+      "en": "bukan = no, not a (noun)",
+      "ja": "bukan ＝ いいえ、〜ではない",
+      "ja_en": "bukan = no, not a (noun)"
+     },
+     "why": {
+      "en": "bukan joins the two parts with the right meaning.",
+      "ja": "bukan が二つの部分を正しい意味でつなぎます。",
+      "ja_en": "bukan joins the two parts with the right meaning."
+     }
+    },
+    {
+     "text": "jangan",
+     "meaning": {
+      "en": "jangan = don't",
+      "ja": "jangan ＝ 〜するな",
+      "ja_en": "jangan = don't"
+     },
+     "why": {
+      "en": "jangan has a different meaning here.",
+      "ja": "jangan はここでは意味がちがいます。",
+      "ja_en": "jangan has a different meaning here."
+     }
+    },
+    {
+     "text": "tanpa",
+     "meaning": {
+      "en": "tanpa = without",
+      "ja": "tanpa ＝ 〜なしで、〜ないで",
+      "ja_en": "tanpa = without"
+     },
+     "why": {
+      "en": "tanpa has a different meaning here.",
+      "ja": "tanpa はここでは意味がちがいます。",
+      "ja_en": "tanpa has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Pengurus kami bukan Encik Tan, tetapi Puan Tan.",
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-29",
+   "type": "choose",
+   "band": 4,
+   "topic": "without",
+   "context": "A report on staff numbers",
+   "prompt": "Bilangan pekerja tidak berkurang. ___, kami mengambil lima orang lagi.",
+   "options": [
+    {
+     "text": "Sebaliknya",
+     "meaning": {
+      "en": "Sebaliknya = instead, on the contrary",
+      "ja": "Sebaliknya ＝ かわりに、反対に",
+      "ja_en": "Sebaliknya = instead, on the contrary"
+     },
+     "why": {
+      "en": "Sebaliknya joins the two parts with the right meaning.",
+      "ja": "Sebaliknya が二つの部分を正しい意味でつなぎます。",
+      "ja_en": "Sebaliknya joins the two parts with the right meaning."
+     }
+    },
+    {
+     "text": "Kecuali",
+     "meaning": {
+      "en": "Kecuali = except",
+      "ja": "Kecuali ＝ 〜以外",
+      "ja_en": "Kecuali = except"
+     },
+     "why": {
+      "en": "Kecuali has a different meaning here.",
+      "ja": "Kecuali はここでは意味がちがいます。",
+      "ja_en": "Kecuali has a different meaning here."
+     }
+    },
+    {
+     "text": "Selain",
+     "meaning": {
+      "en": "Selain = besides",
+      "ja": "Selain ＝ 〜のほかに",
+      "ja_en": "Selain = besides"
+     },
+     "why": {
+      "en": "Selain has a different meaning here.",
+      "ja": "Selain はここでは意味がちがいます。",
+      "ja_en": "Selain has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-30",
+   "type": "fix",
+   "band": 4,
+   "topic": "without",
+   "context": "A rule about data",
+   "sentence": "Maklumat pelanggan tidak boleh dikongsi [tidak] kebenaran bertulis.",
+   "options": [
+    {
+     "text": "tanpa",
+     "meaning": {
+      "en": "tanpa = without",
+      "ja": "tanpa ＝ 〜なしで、〜ないで",
+      "ja_en": "tanpa = without"
+     },
+     "why": {
+      "en": "tanpa joins the two parts with the right meaning.",
+      "ja": "tanpa が二つの部分を正しい意味でつなぎます。",
+      "ja_en": "tanpa joins the two parts with the right meaning."
+     }
+    },
+    {
+     "text": "tiada tanpa",
+     "meaning": {
+      "en": "tiada tanpa = a doubled form",
+      "ja": "tiada tanpa ＝ 二重になった形",
+      "ja_en": "tiada tanpa = a doubled form"
+     },
+     "why": {
+      "en": "tiada tanpa says \"not\" twice.",
+      "ja": "tiada tanpa だと「〜ない」が二重になります。",
+      "ja_en": "tiada tanpa doubles the \"not\"."
+     }
+    },
+    {
+     "text": "kecuali",
+     "meaning": {
+      "en": "kecuali = except",
+      "ja": "kecuali ＝ 〜以外",
+      "ja_en": "kecuali = except"
+     },
+     "why": {
+      "en": "kecuali has a different meaning here.",
+      "ja": "kecuali はここでは意味がちがいます。",
+      "ja_en": "kecuali has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Maklumat pelanggan tidak boleh dikongsi tanpa kebenaran bertulis.",
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-31",
+   "type": "build",
+   "band": 2,
+   "topic": "without",
+   "context": "Talking about a trip",
+   "target": "Mereka pergi ke Langkawi tanpa saya.",
+   "distractors": [
+    "tiada",
+    "bukan"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-32",
+   "type": "build",
+   "band": 4,
+   "topic": "without",
+   "context": "A suggestion on costs",
+   "target": "Kita boleh menjimatkan kos tanpa menjejaskan mutu.",
+   "distractors": [
+    "tidak",
+    "selain"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "tanpa + noun or verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = rather than A, B is better.",
+    "ja": "tanpa ＋ 名詞・動詞＝〜なしで、〜ないで。bukan A, tetapi B＝A ではなく B。daripada A, lebih baik B＝A するより B のほうがいい。",
+    "ja_en": "tanpa + noun/verb = without. bukan A, tetapi B = not A but B. daripada A, lebih baik B = better B than A."
+   }
+  },
+  {
+   "id": "ms-negation-33",
+   "type": "choose",
+   "band": 2,
+   "topic": "rules",
+   "context": "The class is free",
+   "prompt": "Awak ___ bayar apa-apa. Kelas ini percuma.",
+   "options": [
+    {
+     "text": "tak payah",
+     "meaning": {
+      "en": "tak payah = needn't, casual",
+      "ja": "tak payah ＝ しなくていい（会話）",
+      "ja_en": "tak payah = needn't (casual)"
+     },
+     "why": {
+      "en": "tak payah gives the right strength: a must, a choice or a ban.",
+      "ja": "tak payah が「義務・自由・禁止」のどれかに正しく合います。",
+      "ja_en": "tak payah rightly fits obligation, freedom or prohibition."
+     }
+    },
+    {
+     "text": "mesti",
+     "meaning": {
+      "en": "mesti = must",
+      "ja": "mesti ＝ しなければならない",
+      "ja_en": "mesti = must"
+     },
+     "why": {
+      "en": "mesti means you have to do it. That doesn't fit here.",
+      "ja": "mesti だと「しなければならない」になり、合いません。",
+      "ja_en": "mesti would mean \"must\" and doesn't fit."
+     }
+    },
+    {
+     "text": "dilarang",
+     "meaning": {
+      "en": "dilarang = forbidden, on a notice",
+      "ja": "dilarang ＝ 禁止",
+      "ja_en": "dilarang = prohibited"
+     },
+     "why": {
+      "en": "dilarang forbids it. Here people may choose.",
+      "ja": "dilarang は禁止です。ここではしてもしなくてもよいです。",
+      "ja_en": "dilarang is a prohibition. Here it's optional."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-34",
+   "type": "choose",
+   "band": 2,
+   "topic": "rules",
+   "context": "A sign at a hospital",
+   "prompt": "___ bising di wad ini.",
+   "options": [
+    {
+     "text": "Jangan",
+     "meaning": {
+      "en": "Jangan = don't",
+      "ja": "Jangan ＝ 〜するな",
+      "ja_en": "Jangan = don't"
+     },
+     "why": {
+      "en": "Jangan gives the right strength: a must, a choice or a ban.",
+      "ja": "Jangan が「義務・自由・禁止」のどれかに正しく合います。",
+      "ja_en": "Jangan rightly fits obligation, freedom or prohibition."
+     }
+    },
+    {
+     "text": "Tak payah",
+     "meaning": {
+      "en": "Tak payah = needn't, casual",
+      "ja": "Tak payah ＝ しなくていい（会話）",
+      "ja_en": "Tak payah = needn't (casual)"
+     },
+     "why": {
+      "en": "Tak payah means there is a choice. Here there is none.",
+      "ja": "Tak payah だと、しなくてもよいことになります。ここでは選べません。",
+      "ja_en": "Tak payah would mean it's optional. Here there's no choice."
+     }
+    },
+    {
+     "text": "Mesti",
+     "meaning": {
+      "en": "Mesti = must",
+      "ja": "Mesti ＝ しなければならない",
+      "ja_en": "Mesti = must"
+     },
+     "why": {
+      "en": "Mesti means you have to do it. That doesn't fit here.",
+      "ja": "Mesti だと「しなければならない」になり、合いません。",
+      "ja_en": "Mesti would mean \"must\" and doesn't fit."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-35",
+   "type": "choose",
+   "band": 2,
+   "topic": "rules",
+   "context": "Before getting on a motorbike",
+   "prompt": "Awak ___ pakai topi keledar.",
+   "options": [
+    {
+     "text": "mesti",
+     "meaning": {
+      "en": "mesti = must",
+      "ja": "mesti ＝ しなければならない",
+      "ja_en": "mesti = must"
+     },
+     "why": {
+      "en": "mesti gives the right strength: a must, a choice or a ban.",
+      "ja": "mesti が「義務・自由・禁止」のどれかに正しく合います。",
+      "ja_en": "mesti rightly fits obligation, freedom or prohibition."
+     }
+    },
+    {
+     "text": "tak payah",
+     "meaning": {
+      "en": "tak payah = needn't, casual",
+      "ja": "tak payah ＝ しなくていい（会話）",
+      "ja_en": "tak payah = needn't (casual)"
+     },
+     "why": {
+      "en": "tak payah says the opposite.",
+      "ja": "tak payah だと反対の意味になります。",
+      "ja_en": "tak payah gives the opposite meaning."
+     }
+    },
+    {
+     "text": "jangan",
+     "meaning": {
+      "en": "jangan = don't",
+      "ja": "jangan ＝ 〜するな",
+      "ja_en": "jangan = don't"
+     },
+     "why": {
+      "en": "jangan says the opposite.",
+      "ja": "jangan だと反対の意味になります。",
+      "ja_en": "jangan gives the opposite meaning."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-36",
+   "type": "choose",
+   "band": 3,
+   "topic": "rules",
+   "context": "Shoes at a friend's house, where people do as they like",
+   "prompt": "Awak ___ buka kasut di sini. Terpulang kepada awak.",
+   "options": [
+    {
+     "text": "tidak perlu",
+     "meaning": {
+      "en": "tidak perlu = needn't",
+      "ja": "tidak perlu ＝ しなくていい",
+      "ja_en": "tidak perlu = needn't"
+     },
+     "why": {
+      "en": "tidak perlu gives the right strength: a must, a choice or a ban.",
+      "ja": "tidak perlu が「義務・自由・禁止」のどれかに正しく合います。",
+      "ja_en": "tidak perlu rightly fits obligation, freedom or prohibition."
+     }
+    },
+    {
+     "text": "tidak boleh",
+     "meaning": {
+      "en": "tidak boleh = mustn't; can't",
+      "ja": "tidak boleh ＝ してはいけない、できない",
+      "ja_en": "tidak boleh = must not; can't"
+     },
+     "why": {
+      "en": "tidak boleh forbids it. Here people may choose.",
+      "ja": "tidak boleh は禁止です。ここではしてもしなくてもよいです。",
+      "ja_en": "tidak boleh is a prohibition. Here it's optional."
+     }
+    },
+    {
+     "text": "wajib",
+     "meaning": {
+      "en": "wajib = required by a rule",
+      "ja": "wajib ＝ 義務で",
+      "ja_en": "wajib = obligatory"
+     },
+     "why": {
+      "en": "wajib means you have to do it. That doesn't fit here.",
+      "ja": "wajib だと「しなければならない」になり、合いません。",
+      "ja_en": "wajib would mean \"must\" and doesn't fit."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-37",
+   "type": "choose",
+   "band": 3,
+   "topic": "rules",
+   "context": "A sign at a petrol station",
+   "prompt": "___ merokok di kawasan ini.",
+   "options": [
+    {
+     "text": "Dilarang",
+     "meaning": {
+      "en": "Dilarang = forbidden, on a notice",
+      "ja": "Dilarang ＝ 禁止",
+      "ja_en": "Dilarang = prohibited"
+     },
+     "why": {
+      "en": "Dilarang gives the right strength: a must, a choice or a ban.",
+      "ja": "Dilarang が「義務・自由・禁止」のどれかに正しく合います。",
+      "ja_en": "Dilarang rightly fits obligation, freedom or prohibition."
+     }
+    },
+    {
+     "text": "Tidak perlu",
+     "meaning": {
+      "en": "Tidak perlu = needn't",
+      "ja": "Tidak perlu ＝ しなくていい",
+      "ja_en": "Tidak perlu = needn't"
+     },
+     "why": {
+      "en": "Tidak perlu means there is a choice. Here there is none.",
+      "ja": "Tidak perlu だと、しなくてもよいことになります。ここでは選べません。",
+      "ja_en": "Tidak perlu would mean it's optional. Here there's no choice."
+     }
+    },
+    {
+     "text": "Melarang",
+     "meaning": {
+      "en": "Melarang = to forbid",
+      "ja": "Melarang ＝ 禁じる",
+      "ja_en": "Melarang = to forbid"
+     },
+     "why": {
+      "en": "melarang needs someone who forbids. A notice uses dilarang.",
+      "ja": "melarang は「だれが禁じるか」が必要です。掲示では dilarang です。",
+      "ja_en": "melarang needs who forbids. On a notice, dilarang."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-38",
+   "type": "fix",
+   "band": 3,
+   "topic": "rules",
+   "context": "Explaining a rule on passes",
+   "sentence": "Pelawat [tidak perlu] masuk tanpa pas. Pengawal akan menghalang.",
+   "options": [
+    {
+     "text": "tidak boleh",
+     "meaning": {
+      "en": "tidak boleh = mustn't; can't",
+      "ja": "tidak boleh ＝ してはいけない、できない",
+      "ja_en": "tidak boleh = must not; can't"
+     },
+     "why": {
+      "en": "tidak boleh gives the right strength: a must, a choice or a ban.",
+      "ja": "tidak boleh が「義務・自由・禁止」のどれかに正しく合います。",
+      "ja_en": "tidak boleh rightly fits obligation, freedom or prohibition."
+     }
+    },
+    {
+     "text": "wajib",
+     "meaning": {
+      "en": "wajib = required by a rule",
+      "ja": "wajib ＝ 義務で",
+      "ja_en": "wajib = obligatory"
+     },
+     "why": {
+      "en": "wajib means you have to do it. That doesn't fit here.",
+      "ja": "wajib だと「しなければならない」になり、合いません。",
+      "ja_en": "wajib would mean \"must\" and doesn't fit."
+     }
+    },
+    {
+     "text": "perlu",
+     "meaning": {
+      "en": "perlu = need to",
+      "ja": "perlu ＝ する必要がある",
+      "ja_en": "perlu = need to"
+     },
+     "why": {
+      "en": "perlu means you have to do it. That doesn't fit here.",
+      "ja": "perlu だと「しなければならない」になり、合いません。",
+      "ja_en": "perlu would mean \"must\" and doesn't fit."
+     }
+    }
+   ],
+   "corrected": "Pelawat tidak boleh masuk tanpa pas. Pengawal akan menghalang.",
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-39",
+   "type": "fix",
+   "band": 4,
+   "topic": "rules",
+   "context": "A training notice",
+   "sentence": "Kehadiran adalah [tak payah] bagi semua pekerja baharu, tanpa pengecualian.",
+   "options": [
+    {
+     "text": "wajib",
+     "meaning": {
+      "en": "wajib = required by a rule",
+      "ja": "wajib ＝ 義務で",
+      "ja_en": "wajib = obligatory"
+     },
+     "why": {
+      "en": "wajib gives the right strength: a must, a choice or a ban.",
+      "ja": "wajib が「義務・自由・禁止」のどれかに正しく合います。",
+      "ja_en": "wajib rightly fits obligation, freedom or prohibition."
+     }
+    },
+    {
+     "text": "dilarang",
+     "meaning": {
+      "en": "dilarang = forbidden, on a notice",
+      "ja": "dilarang ＝ 禁止",
+      "ja_en": "dilarang = prohibited"
+     },
+     "why": {
+      "en": "dilarang forbids it. Here people may choose.",
+      "ja": "dilarang は禁止です。ここではしてもしなくてもよいです。",
+      "ja_en": "dilarang is a prohibition. Here it's optional."
+     }
+    },
+    {
+     "text": "tidak perlu",
+     "meaning": {
+      "en": "tidak perlu = needn't",
+      "ja": "tidak perlu ＝ しなくていい",
+      "ja_en": "tidak perlu = needn't"
+     },
+     "why": {
+      "en": "tidak perlu means there is a choice. Here there is none.",
+      "ja": "tidak perlu だと、しなくてもよいことになります。ここでは選べません。",
+      "ja_en": "tidak perlu would mean it's optional. Here there's no choice."
+     }
+    }
+   ],
+   "corrected": "Kehadiran adalah wajib bagi semua pekerja baharu, tanpa pengecualian.",
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-40",
+   "type": "choose",
+   "band": 4,
+   "topic": "rules",
+   "context": "A letter about an optional talk",
+   "prompt": "Kehadiran amat ___, tetapi tidak wajib.",
+   "options": [
+    {
+     "text": "digalakkan",
+     "meaning": {
+      "en": "digalakkan = encouraged",
+      "ja": "digalakkan ＝ すすめられている",
+      "ja_en": "digalakkan = encouraged"
+     },
+     "why": {
+      "en": "digalakkan gives the right strength: a must, a choice or a ban.",
+      "ja": "digalakkan が「義務・自由・禁止」のどれかに正しく合います。",
+      "ja_en": "digalakkan rightly fits obligation, freedom or prohibition."
+     }
+    },
+    {
+     "text": "dilarang",
+     "meaning": {
+      "en": "dilarang = forbidden, on a notice",
+      "ja": "dilarang ＝ 禁止",
+      "ja_en": "dilarang = prohibited"
+     },
+     "why": {
+      "en": "dilarang forbids it. Here people may choose.",
+      "ja": "dilarang は禁止です。ここではしてもしなくてもよいです。",
+      "ja_en": "dilarang is a prohibition. Here it's optional."
+     }
+    },
+    {
+     "text": "mesti",
+     "meaning": {
+      "en": "mesti = must",
+      "ja": "mesti ＝ しなければならない",
+      "ja_en": "mesti = must"
+     },
+     "why": {
+      "en": "mesti means you have to do it. That doesn't fit here.",
+      "ja": "mesti だと「しなければならない」になり、合いません。",
+      "ja_en": "mesti would mean \"must\" and doesn't fit."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-41",
+   "type": "build",
+   "band": 3,
+   "topic": "rules",
+   "context": "Telling a guest that it's their choice",
+   "target": "Puan tidak perlu tempah bilik lebih awal.",
+   "distractors": [
+    "jangan",
+    "dilarang"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-42",
+   "type": "build",
+   "band": 4,
+   "topic": "rules",
+   "context": "A rule in a contract",
+   "target": "Penyewa tidak boleh mengubah suai rumah ini tanpa kebenaran.",
+   "distractors": [
+    "jangan",
+    "perlu"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  },
+  {
+   "id": "ms-negation-43",
+   "type": "choose",
+   "band": 2,
+   "topic": "sure",
+   "context": "You don't know where Aiman is",
+   "prompt": "Dia ___ ada di pantri. Saya tak pasti.",
+   "options": [
+    {
+     "text": "mungkin",
+     "meaning": {
+      "en": "mungkin = maybe",
+      "ja": "mungkin ＝ かもしれない",
+      "ja_en": "mungkin = maybe"
+     },
+     "why": {
+      "en": "mungkin shows how sure the speaker is.",
+      "ja": "mungkin が話し手の確かさに合います。",
+      "ja_en": "mungkin fits how sure the speaker is."
+     }
+    },
+    {
+     "text": "pasti",
+     "meaning": {
+      "en": "pasti = certain",
+      "ja": "pasti ＝ 確かに、きっと",
+      "ja_en": "pasti = certainly"
+     },
+     "why": {
+      "en": "pasti is too sure. The speaker doesn't know.",
+      "ja": "pasti は強すぎます。話し手ははっきり知りません。",
+      "ja_en": "pasti is too strong. The speaker doesn't know."
+     }
+    },
+    {
+     "text": "tentu",
+     "meaning": {
+      "en": "tentu = surely",
+      "ja": "tentu ＝ きっと",
+      "ja_en": "tentu = surely"
+     },
+     "why": {
+      "en": "tentu is too sure. The speaker doesn't know.",
+      "ja": "tentu は強すぎます。話し手ははっきり知りません。",
+      "ja_en": "tentu is too strong. The speaker doesn't know."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-44",
+   "type": "choose",
+   "band": 2,
+   "topic": "sure",
+   "context": "The lights are on and you hear music",
+   "prompt": "Jiran kita ___ ada di rumah.",
+   "options": [
+    {
+     "text": "tentu",
+     "meaning": {
+      "en": "tentu = surely",
+      "ja": "tentu ＝ きっと",
+      "ja_en": "tentu = surely"
+     },
+     "why": {
+      "en": "tentu shows how sure the speaker is.",
+      "ja": "tentu が話し手の確かさに合います。",
+      "ja_en": "tentu fits how sure the speaker is."
+     }
+    },
+    {
+     "text": "tak mungkin",
+     "meaning": {
+      "en": "tak mungkin = it can't be",
+      "ja": "tak mungkin ＝ はずがない",
+      "ja_en": "tak mungkin = can't be"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    },
+    {
+     "text": "belum",
+     "meaning": {
+      "en": "belum = not yet",
+      "ja": "belum ＝ まだ",
+      "ja_en": "belum = not yet"
+     },
+     "why": {
+      "en": "belum has a different meaning here.",
+      "ja": "belum はここでは意味がちがいます。",
+      "ja_en": "belum has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-45",
+   "type": "choose",
+   "band": 3,
+   "topic": "sure",
+   "context": "Two coffees cost RM200 on the bill",
+   "prompt": "___ dua cawan kopi semahal ini!",
+   "options": [
+    {
+     "text": "Mustahil",
+     "meaning": {
+      "en": "Mustahil = impossible",
+      "ja": "Mustahil ＝ ありえない",
+      "ja_en": "Mustahil = impossible"
+     },
+     "why": {
+      "en": "Mustahil shows how sure the speaker is.",
+      "ja": "Mustahil が話し手の確かさに合います。",
+      "ja_en": "Mustahil fits how sure the speaker is."
+     }
+    },
+    {
+     "text": "Tentu",
+     "meaning": {
+      "en": "Tentu = surely",
+      "ja": "Tentu ＝ きっと",
+      "ja_en": "Tentu = surely"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    },
+    {
+     "text": "Barangkali",
+     "meaning": {
+      "en": "Barangkali = perhaps",
+      "ja": "Barangkali ＝ もしかすると",
+      "ja_en": "Barangkali = perhaps"
+     },
+     "why": {
+      "en": "Barangkali is not sure enough for these facts.",
+      "ja": "Barangkali では、この場面の確かさに足りません。",
+      "ja_en": "Barangkali is not certain enough for this situation."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-46",
+   "type": "choose",
+   "band": 3,
+   "topic": "sure",
+   "context": "The client's answer comes next week",
+   "prompt": "Mereka ___ setuju. Kita tunggu jawapan minggu depan.",
+   "options": [
+    {
+     "text": "belum tentu",
+     "meaning": {
+      "en": "belum tentu = not certain yet",
+      "ja": "belum tentu ＝ まだ分からない",
+      "ja_en": "belum tentu = not certain yet"
+     },
+     "why": {
+      "en": "belum tentu shows how sure the speaker is.",
+      "ja": "belum tentu が話し手の確かさに合います。",
+      "ja_en": "belum tentu fits how sure the speaker is."
+     }
+    },
+    {
+     "text": "mustahil",
+     "meaning": {
+      "en": "mustahil = impossible",
+      "ja": "mustahil ＝ ありえない",
+      "ja_en": "mustahil = impossible"
+     },
+     "why": {
+      "en": "mustahil is too sure. The speaker doesn't know.",
+      "ja": "mustahil は強すぎます。話し手ははっきり知りません。",
+      "ja_en": "mustahil is too strong. The speaker doesn't know."
+     }
+    },
+    {
+     "text": "memang",
+     "meaning": {
+      "en": "memang = indeed, as everyone knows",
+      "ja": "memang ＝ 確かに、もともと",
+      "ja_en": "memang = indeed"
+     },
+     "why": {
+      "en": "memang is too sure. The speaker doesn't know.",
+      "ja": "memang は強すぎます。話し手ははっきり知りません。",
+      "ja_en": "memang is too strong. The speaker doesn't know."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-47",
+   "type": "fix",
+   "band": 3,
+   "topic": "sure",
+   "context": "He was in Osaka all week",
+   "sentence": "[Mungkin] dia yang ambil fail itu. Dia di Osaka minggu lalu.",
+   "options": [
+    {
+     "text": "Tak mungkin",
+     "meaning": {
+      "en": "Tak mungkin = it can't be",
+      "ja": "Tak mungkin ＝ はずがない",
+      "ja_en": "Tak mungkin = can't be"
+     },
+     "why": {
+      "en": "Tak mungkin shows how sure the speaker is.",
+      "ja": "Tak mungkin が話し手の確かさに合います。",
+      "ja_en": "Tak mungkin fits how sure the speaker is."
+     }
+    },
+    {
+     "text": "Tentu",
+     "meaning": {
+      "en": "Tentu = surely",
+      "ja": "Tentu ＝ きっと",
+      "ja_en": "Tentu = surely"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    },
+    {
+     "text": "Memang",
+     "meaning": {
+      "en": "Memang = indeed, as everyone knows",
+      "ja": "Memang ＝ 確かに、もともと",
+      "ja_en": "Memang = indeed"
+     },
+     "why": {
+      "en": "This says the opposite of the facts in the situation.",
+      "ja": "場面の事実と反対になります。",
+      "ja_en": "This is the opposite of the facts."
+     }
+    }
+   ],
+   "corrected": "Tak mungkin dia yang ambil fail itu. Dia di Osaka minggu lalu.",
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-48",
+   "type": "choose",
+   "band": 4,
+   "topic": "sure",
+   "context": "A careful sentence in a report",
+   "prompt": "Kelewatan ini ___ berpunca daripada kesilapan alamat, tetapi kami masih menyiasat.",
+   "options": [
+    {
+     "text": "berkemungkinan",
+     "meaning": {
+      "en": "berkemungkinan = likely, possibly",
+      "ja": "berkemungkinan ＝ 〜の可能性がある",
+      "ja_en": "berkemungkinan = possibly"
+     },
+     "why": {
+      "en": "berkemungkinan shows how sure the speaker is.",
+      "ja": "berkemungkinan が話し手の確かさに合います。",
+      "ja_en": "berkemungkinan fits how sure the speaker is."
+     }
+    },
+    {
+     "text": "sudah pasti",
+     "meaning": {
+      "en": "sudah pasti = already certain",
+      "ja": "sudah pasti ＝ もう確かだ",
+      "ja_en": "sudah pasti = already certain"
+     },
+     "why": {
+      "en": "sudah pasti is too sure. The speaker doesn't know.",
+      "ja": "sudah pasti は強すぎます。話し手ははっきり知りません。",
+      "ja_en": "sudah pasti is too strong. The speaker doesn't know."
+     }
+    },
+    {
+     "text": "mustahil",
+     "meaning": {
+      "en": "mustahil = impossible",
+      "ja": "mustahil ＝ ありえない",
+      "ja_en": "mustahil = impossible"
+     },
+     "why": {
+      "en": "mustahil is too sure. The speaker doesn't know.",
+      "ja": "mustahil は強すぎます。話し手ははっきり知りません。",
+      "ja_en": "mustahil is too strong. The speaker doesn't know."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-49",
+   "type": "fix",
+   "band": 4,
+   "topic": "sure",
+   "context": "The result has been confirmed",
+   "sentence": "Syarikat itu [barangkali] memenangi kontrak tersebut; suratnya sudah kami terima.",
+   "options": [
+    {
+     "text": "telah",
+     "meaning": {
+      "en": "telah = has (done), formal",
+      "ja": "telah ＝ 〜した（改まって）",
+      "ja_en": "telah = has (formal)"
+     },
+     "why": {
+      "en": "telah shows how sure the speaker is.",
+      "ja": "telah が話し手の確かさに合います。",
+      "ja_en": "telah fits how sure the speaker is."
+     }
+    },
+    {
+     "text": "mungkin",
+     "meaning": {
+      "en": "mungkin = maybe",
+      "ja": "mungkin ＝ かもしれない",
+      "ja_en": "mungkin = maybe"
+     },
+     "why": {
+      "en": "mungkin is not sure enough for these facts.",
+      "ja": "mungkin では、この場面の確かさに足りません。",
+      "ja_en": "mungkin is not certain enough for this situation."
+     }
+    },
+    {
+     "text": "belum tentu",
+     "meaning": {
+      "en": "belum tentu = not certain yet",
+      "ja": "belum tentu ＝ まだ分からない",
+      "ja_en": "belum tentu = not certain yet"
+     },
+     "why": {
+      "en": "belum tentu is not sure enough for these facts.",
+      "ja": "belum tentu では、この場面の確かさに足りません。",
+      "ja_en": "belum tentu is not certain enough for this situation."
+     }
+    }
+   ],
+   "corrected": "Syarikat itu telah memenangi kontrak tersebut; suratnya sudah kami terima.",
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-50",
+   "type": "build",
+   "band": 2,
+   "topic": "sure",
+   "context": "Looking at the sky. You aren't sure.",
+   "target": "Mungkin petang nanti hujan.",
+   "distractors": [
+    "mustahil",
+    "jangan"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-51",
+   "type": "build",
+   "band": 3,
+   "topic": "sure",
+   "context": "Guessing why the client is late",
+   "target": "Agaknya dia tersangkut dalam kesesakan.",
+   "distractors": [
+    "mustahil",
+    "jangan"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-52",
+   "type": "build",
+   "band": 4,
+   "topic": "sure",
+   "context": "A forecast",
+   "target": "Permintaan dijangka terus meningkat sehingga akhir tahun.",
+   "distractors": [
+    "menjangka",
+    "mustahil"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "mungkin, barangkali = maybe. agaknya = I guess. tentu, pasti = surely. tak mungkin, mustahil = it can't be.",
+    "ja": "mungkin・barangkali＝かもしれない。agaknya＝たぶん〜だろう。tentu・pasti＝きっと。tak mungkin・mustahil＝はずがない。",
+    "ja_en": "mungkin/barangkali = maybe. agaknya = probably. tentu/pasti = surely. tak mungkin/mustahil = can't be."
+   }
+  },
+  {
+   "id": "ms-negation-53",
+   "type": "choose",
+   "band": 4,
+   "topic": "rules",
+   "context": "Instructions for a form",
+   "prompt": "Bahagian C ___ diisi oleh pemohon; bahagian itu untuk kegunaan pejabat.",
+   "options": [
+    {
+     "text": "tidak perlu",
+     "meaning": {
+      "en": "tidak perlu = needn't",
+      "ja": "tidak perlu ＝ しなくていい",
+      "ja_en": "tidak perlu = needn't"
+     },
+     "why": {
+      "en": "tidak perlu gives the right strength: a must, a choice or a ban.",
+      "ja": "tidak perlu が「義務・自由・禁止」のどれかに正しく合います。",
+      "ja_en": "tidak perlu rightly fits obligation, freedom or prohibition."
+     }
+    },
+    {
+     "text": "mesti",
+     "meaning": {
+      "en": "mesti = must",
+      "ja": "mesti ＝ しなければならない",
+      "ja_en": "mesti = must"
+     },
+     "why": {
+      "en": "mesti means you have to do it. That doesn't fit here.",
+      "ja": "mesti だと「しなければならない」になり、合いません。",
+      "ja_en": "mesti would mean \"must\" and doesn't fit."
+     }
+    },
+    {
+     "text": "wajib",
+     "meaning": {
+      "en": "wajib = required by a rule",
+      "ja": "wajib ＝ 義務で",
+      "ja_en": "wajib = obligatory"
+     },
+     "why": {
+      "en": "wajib means you have to do it. That doesn't fit here.",
+      "ja": "wajib だと「しなければならない」になり、合いません。",
+      "ja_en": "wajib would mean \"must\" and doesn't fit."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mesti, wajib = you must. tidak perlu, tak payah = you needn't. tidak boleh, dilarang, jangan = you mustn't.",
+    "ja": "mesti・wajib＝しなければならない。tidak perlu・tak payah＝しなくていい。tidak boleh・dilarang・jangan＝してはいけない。",
+    "ja_en": "mesti/wajib = must. tidak perlu/tak payah = needn't. tidak boleh/dilarang/jangan = must not."
+   }
+  }
+ ]
+}

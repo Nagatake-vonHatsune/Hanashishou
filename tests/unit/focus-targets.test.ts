@@ -83,7 +83,7 @@ describe('Focus for each learnt language', () => {
 describe('trouble spots in Japanese and Malay', () => {
   const SPOTS = {
     ja: { drills: ['ja-forms', 'ja-pairs', 'ja-counters', 'ja-giving'], sounds: 'ja-sounds' },
-    ms: { drills: ['ms-affixes', 'ms-passive', 'ms-linkers'], sounds: 'ms-sounds' },
+    ms: { drills: ['ms-affixes', 'ms-passive', 'ms-linkers', 'ms-change', 'ms-giving', 'ms-negation', 'ms-amounts', 'ms-describing'], sounds: 'ms-sounds' },
   } as const;
   const read = (lang: string, id: string) => JSON.parse(fs.readFileSync(path.join(CONTENT, 'focus', 'targets', lang, `${id}.json`), 'utf8')) as GrammarPack;
   it('drill packs: 45 items or more, 15 or more per band, all three item types, six or more per topic, on the trouble shelf', () => {

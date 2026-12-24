@@ -1,0 +1,2479 @@
+{
+ "id": "ms-describing",
+ "kind": "grammar",
+ "icon": "🖌️",
+ "order": 14,
+ "group": "trouble",
+ "title": {
+  "en": "Describing: feelings, manner, degree",
+  "ja": "気持ち・様子・程度を言う",
+  "ja_en": "Saying feelings, manner, degree",
+  "ms": "Menghuraikan: perasaan, cara, darjah"
+ },
+ "summary": {
+  "en": "bosan or membosankan, dengan cepat, terlalu or cukup, nampaknya, macam. Say how something is, how it is done, and how it seems.",
+  "ja": "bosan と membosankan、dengan cepat、terlalu と cukup、nampaknya、macam。物の様子、やり方、「〜そうだ・〜みたいだ」を言います。",
+  "ja_en": "bosan vs membosankan, dengan cepat, terlalu vs cukup, nampaknya, macam. How things are, how done, how they seem.",
+  "ms": "bosan atau membosankan, dengan cepat, terlalu atau cukup, nampaknya, macam: keadaan sesuatu, cara dilakukan, dan bagaimana ia kelihatan."
+ },
+ "topics": {
+  "feelings": {
+   "en": "Bored or boring?",
+   "ja": "「退屈した」か「退屈な」か",
+   "ja_en": "\"Bored\" or \"boring\"?",
+   "ms": "Bosan atau membosankan?"
+  },
+  "adverbs": {
+   "en": "How it is done: dengan, secara",
+   "ja": "どうやって：dengan・secara",
+   "ja_en": "How: dengan, secara",
+   "ms": "Cara: dengan, secara"
+  },
+  "degree": {
+   "en": "Too, enough, quite, so ... that",
+   "ja": "〜すぎる・十分・かなり・とても〜ので",
+   "ja_en": "Too, enough, quite, so...that",
+   "ms": "Terlalu, cukup, agak, begitu ... sehingga"
+  },
+  "seems": {
+   "en": "It looks, sounds, seems, like",
+   "ja": "〜そう・〜みたい・〜ようだ",
+   "ja_en": "Looks, seems, like",
+   "ms": "Nampak, macam, seolah-olah"
+  },
+  "order": {
+   "en": "Which word goes where",
+   "ja": "言葉の順番",
+   "ja_en": "Word order",
+   "ms": "Susunan kata"
+  }
+ },
+ "items": [
+  {
+   "id": "ms-describing-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "feelings",
+   "context": "After a long talk",
+   "prompt": "Ucapan itu panjang sangat. Saya ___.",
+   "options": [
+    {
+     "text": "bosan",
+     "meaning": {
+      "en": "bosan = bored",
+      "ja": "bosan ＝ 退屈した",
+      "ja_en": "bosan = bored"
+     },
+     "why": {
+      "en": "bosan fits: it matches the person who feels, or the thing that causes the feeling.",
+      "ja": "bosan が合います。感じる人か、そうさせる物かに合っています。",
+      "ja_en": "bosan fits: matches the one who feels or the thing causing it."
+     }
+    },
+    {
+     "text": "membosankan",
+     "meaning": {
+      "en": "membosankan = boring",
+      "ja": "membosankan ＝ 退屈な、退屈させる",
+      "ja_en": "membosankan = boring"
+     },
+     "why": {
+      "en": "membosankan is for the thing that causes the feeling. Here it is the person.",
+      "ja": "membosankan はそう感じさせる物に使います。ここは人です。",
+      "ja_en": "membosankan is for the thing causing the feeling. Here it's a person."
+     }
+    },
+    {
+     "text": "kebosanan",
+     "meaning": {
+      "en": "kebosanan = boredom",
+      "ja": "kebosanan ＝ 退屈（名詞）",
+      "ja_en": "kebosanan = boredom"
+     },
+     "why": {
+      "en": "kebosanan is a noun. A describing word is needed here.",
+      "ja": "kebosanan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "kebosanan is a noun. A describing word is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "feelings",
+   "context": "Talking about a bus trip",
+   "prompt": "Perjalanan ke Kuantan sangat ___.",
+   "options": [
+    {
+     "text": "memenatkan",
+     "meaning": {
+      "en": "memenatkan = tiring",
+      "ja": "memenatkan ＝ 疲れさせる",
+      "ja_en": "memenatkan = tiring"
+     },
+     "why": {
+      "en": "memenatkan fits: it matches the person who feels, or the thing that causes the feeling.",
+      "ja": "memenatkan が合います。感じる人か、そうさせる物かに合っています。",
+      "ja_en": "memenatkan fits: matches the one who feels or the thing causing it."
+     }
+    },
+    {
+     "text": "penat",
+     "meaning": {
+      "en": "penat = tired",
+      "ja": "penat ＝ 疲れた",
+      "ja_en": "penat = tired"
+     },
+     "why": {
+      "en": "penat is for the person who feels. Here it is the thing.",
+      "ja": "penat は感じる人に使います。ここは物です。",
+      "ja_en": "penat is for the person who feels. Here it's a thing."
+     }
+    },
+    {
+     "text": "kepenatan",
+     "meaning": {
+      "en": "kepenatan = tiredness",
+      "ja": "kepenatan ＝ 疲れ",
+      "ja_en": "kepenatan = fatigue"
+     },
+     "why": {
+      "en": "kepenatan is a noun. A describing word is needed here.",
+      "ja": "kepenatan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "kepenatan is a noun. A describing word is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "feelings",
+   "context": "Hearing a price",
+   "prompt": "Saya ___ dengar harga itu. Murahnya!",
+   "options": [
+    {
+     "text": "terkejut",
+     "meaning": {
+      "en": "terkejut = surprised",
+      "ja": "terkejut ＝ おどろいた",
+      "ja_en": "terkejut = surprised"
+     },
+     "why": {
+      "en": "terkejut fits: it matches the person who feels, or the thing that causes the feeling.",
+      "ja": "terkejut が合います。感じる人か、そうさせる物かに合っています。",
+      "ja_en": "terkejut fits: matches the one who feels or the thing causing it."
+     }
+    },
+    {
+     "text": "mengejutkan",
+     "meaning": {
+      "en": "mengejutkan = surprising; to wake someone",
+      "ja": "mengejutkan ＝ おどろくような、（人を）起こす",
+      "ja_en": "mengejutkan = surprising; to wake someone"
+     },
+     "why": {
+      "en": "mengejutkan is for the thing that causes the feeling. Here it is the person.",
+      "ja": "mengejutkan はそう感じさせる物に使います。ここは人です。",
+      "ja_en": "mengejutkan is for the thing causing the feeling. Here it's a person."
+     }
+    },
+    {
+     "text": "kejutan",
+     "meaning": {
+      "en": "kejutan = a surprise",
+      "ja": "kejutan ＝ サプライズ",
+      "ja_en": "kejutan = a surprise"
+     },
+     "why": {
+      "en": "kejutan is a noun. A describing word is needed here.",
+      "ja": "kejutan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "kejutan is a noun. A describing word is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "feelings",
+   "context": "Nobody knows which box to tick",
+   "prompt": "Borang baharu ini ___.",
+   "options": [
+    {
+     "text": "mengelirukan",
+     "meaning": {
+      "en": "mengelirukan = confusing",
+      "ja": "mengelirukan ＝ 紛らわしい",
+      "ja_en": "mengelirukan = confusing"
+     },
+     "why": {
+      "en": "mengelirukan fits: it matches the person who feels, or the thing that causes the feeling.",
+      "ja": "mengelirukan が合います。感じる人か、そうさせる物かに合っています。",
+      "ja_en": "mengelirukan fits: matches the one who feels or the thing causing it."
+     }
+    },
+    {
+     "text": "keliru",
+     "meaning": {
+      "en": "keliru = confused",
+      "ja": "keliru ＝ 混乱した",
+      "ja_en": "keliru = confused"
+     },
+     "why": {
+      "en": "keliru is for the person who feels. Here it is the thing.",
+      "ja": "keliru は感じる人に使います。ここは物です。",
+      "ja_en": "keliru is for the person who feels. Here it's a thing."
+     }
+    },
+    {
+     "text": "kekeliruan",
+     "meaning": {
+      "en": "kekeliruan = a mix-up",
+      "ja": "kekeliruan ＝ 混乱（名詞）",
+      "ja_en": "kekeliruan = confusion"
+     },
+     "why": {
+      "en": "kekeliruan is a noun. A describing word is needed here.",
+      "ja": "kekeliruan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "kekeliruan is a noun. A describing word is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "feelings",
+   "context": "Talking about a hobby",
+   "prompt": "Saya ___ dengan fotografi.",
+   "options": [
+    {
+     "text": "berminat",
+     "meaning": {
+      "en": "berminat = interested",
+      "ja": "berminat ＝ 興味がある",
+      "ja_en": "berminat = interested"
+     },
+     "why": {
+      "en": "berminat fits: it matches the person who feels, or the thing that causes the feeling.",
+      "ja": "berminat が合います。感じる人か、そうさせる物かに合っています。",
+      "ja_en": "berminat fits: matches the one who feels or the thing causing it."
+     }
+    },
+    {
+     "text": "menarik",
+     "meaning": {
+      "en": "menarik = interesting; to pull",
+      "ja": "menarik ＝ おもしろい、引く",
+      "ja_en": "menarik = interesting; to pull"
+     },
+     "why": {
+      "en": "menarik is for the thing that causes the feeling. Here it is the person.",
+      "ja": "menarik はそう感じさせる物に使います。ここは人です。",
+      "ja_en": "menarik is for the thing causing the feeling. Here it's a person."
+     }
+    },
+    {
+     "text": "tarikan",
+     "meaning": {
+      "en": "tarikan = an attraction",
+      "ja": "tarikan ＝ 魅力、見どころ",
+      "ja_en": "tarikan = an attraction"
+     },
+     "why": {
+      "en": "tarikan is a noun. A describing word is needed here.",
+      "ja": "tarikan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "tarikan is a noun. A describing word is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-06",
+   "type": "fix",
+   "band": 2,
+   "topic": "feelings",
+   "context": "Talking about a film",
+   "sentence": "Filem hantu itu sangat [takut].",
+   "options": [
+    {
+     "text": "menakutkan",
+     "meaning": {
+      "en": "menakutkan = frightening",
+      "ja": "menakutkan ＝ 怖い、怖がらせる",
+      "ja_en": "menakutkan = frightening"
+     },
+     "why": {
+      "en": "menakutkan fits: it matches the person who feels, or the thing that causes the feeling.",
+      "ja": "menakutkan が合います。感じる人か、そうさせる物かに合っています。",
+      "ja_en": "menakutkan fits: matches the one who feels or the thing causing it."
+     }
+    },
+    {
+     "text": "ketakutan",
+     "meaning": {
+      "en": "ketakutan = fear",
+      "ja": "ketakutan ＝ 恐怖",
+      "ja_en": "ketakutan = fear"
+     },
+     "why": {
+      "en": "ketakutan is a noun. A describing word is needed here.",
+      "ja": "ketakutan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "ketakutan is a noun. A describing word is needed here."
+     }
+    },
+    {
+     "text": "ditakuti",
+     "meaning": {
+      "en": "ditakuti = feared by people",
+      "ja": "ditakuti ＝ 恐れられている",
+      "ja_en": "ditakuti = feared"
+     },
+     "why": {
+      "en": "ditakuti has a different meaning here.",
+      "ja": "ditakuti はここでは意味がちがいます。",
+      "ja_en": "ditakuti has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Filem hantu itu sangat menakutkan.",
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "feelings",
+   "context": "A customer review",
+   "sentence": "Kami [mengecewakan] dengan layanan di kaunter.",
+   "options": [
+    {
+     "text": "kecewa",
+     "meaning": {
+      "en": "kecewa = disappointed",
+      "ja": "kecewa ＝ がっかりした",
+      "ja_en": "kecewa = disappointed"
+     },
+     "why": {
+      "en": "kecewa fits: it matches the person who feels, or the thing that causes the feeling.",
+      "ja": "kecewa が合います。感じる人か、そうさせる物かに合っています。",
+      "ja_en": "kecewa fits: matches the one who feels or the thing causing it."
+     }
+    },
+    {
+     "text": "kekecewaan",
+     "meaning": {
+      "en": "kekecewaan = disappointment",
+      "ja": "kekecewaan ＝ 失望",
+      "ja_en": "kekecewaan = disappointment"
+     },
+     "why": {
+      "en": "kekecewaan is a noun. A describing word is needed here.",
+      "ja": "kekecewaan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "kekecewaan is a noun. A describing word is needed here."
+     }
+    },
+    {
+     "text": "dikecewa",
+     "meaning": {
+      "en": "dikecewa = a form that isn't used",
+      "ja": "dikecewa ＝ 使わない形",
+      "ja_en": "dikecewa = a form not used"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "corrected": "Kami kecewa dengan layanan di kaunter.",
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "feelings",
+   "context": "A sales report",
+   "prompt": "Keputusan suku pertama agak ___, jadi rancangan ini perlu disemak semula.",
+   "options": [
+    {
+     "text": "mengecewakan",
+     "meaning": {
+      "en": "mengecewakan = disappointing",
+      "ja": "mengecewakan ＝ がっかりさせる、残念な",
+      "ja_en": "mengecewakan = disappointing"
+     },
+     "why": {
+      "en": "mengecewakan fits: it matches the person who feels, or the thing that causes the feeling.",
+      "ja": "mengecewakan が合います。感じる人か、そうさせる物かに合っています。",
+      "ja_en": "mengecewakan fits: matches the one who feels or the thing causing it."
+     }
+    },
+    {
+     "text": "kecewa",
+     "meaning": {
+      "en": "kecewa = disappointed",
+      "ja": "kecewa ＝ がっかりした",
+      "ja_en": "kecewa = disappointed"
+     },
+     "why": {
+      "en": "kecewa is for the person who feels. Here it is the thing.",
+      "ja": "kecewa は感じる人に使います。ここは物です。",
+      "ja_en": "kecewa is for the person who feels. Here it's a thing."
+     }
+    },
+    {
+     "text": "kekecewaan",
+     "meaning": {
+      "en": "kekecewaan = disappointment",
+      "ja": "kekecewaan ＝ 失望",
+      "ja_en": "kekecewaan = disappointment"
+     },
+     "why": {
+      "en": "kekecewaan is a noun. A describing word is needed here.",
+      "ja": "kekecewaan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "kekecewaan is a noun. A describing word is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-09",
+   "type": "fix",
+   "band": 4,
+   "topic": "feelings",
+   "context": "A letter to a supplier",
+   "sentence": "Mutu bahan yang dihantar tidak [puas hati].",
+   "options": [
+    {
+     "text": "memuaskan",
+     "meaning": {
+      "en": "memuaskan = satisfying",
+      "ja": "memuaskan ＝ 満足のいく",
+      "ja_en": "memuaskan = satisfactory"
+     },
+     "why": {
+      "en": "memuaskan fits: it matches the person who feels, or the thing that causes the feeling.",
+      "ja": "memuaskan が合います。感じる人か、そうさせる物かに合っています。",
+      "ja_en": "memuaskan fits: matches the one who feels or the thing causing it."
+     }
+    },
+    {
+     "text": "kepuasan",
+     "meaning": {
+      "en": "kepuasan = satisfaction",
+      "ja": "kepuasan ＝ 満足（名詞）",
+      "ja_en": "kepuasan = satisfaction"
+     },
+     "why": {
+      "en": "kepuasan is a noun. A describing word is needed here.",
+      "ja": "kepuasan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "kepuasan is a noun. A describing word is needed here."
+     }
+    },
+    {
+     "text": "berpuas",
+     "meaning": {
+      "en": "berpuas = a form that isn't used alone",
+      "ja": "berpuas ＝ 一語では使わない形",
+      "ja_en": "berpuas = not used alone"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "corrected": "Mutu bahan yang dihantar tidak memuaskan.",
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-10",
+   "type": "build",
+   "band": 2,
+   "topic": "feelings",
+   "context": "Talking about a class",
+   "target": "Kelas ini sangat menyeronokkan.",
+   "distractors": [
+    "keseronokan",
+    "berseronok"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-11",
+   "type": "build",
+   "band": 4,
+   "topic": "feelings",
+   "context": "Comment on a delay",
+   "target": "Menunggu tanpa berita ialah bahagian yang paling memenatkan.",
+   "distractors": [
+    "kepenatan",
+    "berpenat"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The person feels bosan, penat, keliru. The thing that causes it is membosankan, memenatkan, mengelirukan.",
+    "ja": "人の気持ちは bosan, penat, keliru。そうさせる物は membosankan, memenatkan, mengelirukan です。",
+    "ja_en": "A person's feeling is bosan, penat, keliru. The thing causing it is membosankan, memenatkan, mengelirukan."
+   }
+  },
+  {
+   "id": "ms-describing-12",
+   "type": "choose",
+   "band": 2,
+   "topic": "adverbs",
+   "context": "Practising a talk",
+   "prompt": "Tolong cakap ___ supaya orang di belakang dapat dengar.",
+   "options": [
+    {
+     "text": "dengan jelas",
+     "meaning": {
+      "en": "dengan jelas = clearly",
+      "ja": "dengan jelas ＝ はっきりと",
+      "ja_en": "dengan jelas = clearly"
+     },
+     "why": {
+      "en": "dengan jelas tells how it is done.",
+      "ja": "dengan jelas がやり方・様子を表します。",
+      "ja_en": "dengan jelas shows the manner."
+     }
+    },
+    {
+     "text": "kejelasan",
+     "meaning": {
+      "en": "kejelasan = clarity",
+      "ja": "kejelasan ＝ 明瞭さ",
+      "ja_en": "kejelasan = clarity"
+     },
+     "why": {
+      "en": "kejelasan is a noun. A describing word is needed here.",
+      "ja": "kejelasan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "kejelasan is a noun. A describing word is needed here."
+     }
+    },
+    {
+     "text": "memperjelaskan",
+     "meaning": {
+      "en": "memperjelaskan = to explain, to make clear",
+      "ja": "memperjelaskan ＝ 説明する、はっきりさせる",
+      "ja_en": "memperjelaskan = to explain, clarify"
+     },
+     "why": {
+      "en": "memperjelaskan has a different meaning here.",
+      "ja": "memperjelaskan はここでは意味がちがいます。",
+      "ja_en": "memperjelaskan has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "adverbs",
+   "context": "Applying for a course",
+   "prompt": "Permohonan boleh dibuat ___.",
+   "options": [
+    {
+     "text": "secara dalam talian",
+     "meaning": {
+      "en": "secara dalam talian = online",
+      "ja": "secara dalam talian ＝ オンラインで",
+      "ja_en": "secara dalam talian = online"
+     },
+     "why": {
+      "en": "secara dalam talian tells how it is done.",
+      "ja": "secara dalam talian がやり方・様子を表します。",
+      "ja_en": "secara dalam talian shows the manner."
+     }
+    },
+    {
+     "text": "dengan dalam talian",
+     "meaning": {
+      "en": "dengan dalam talian = a wrong phrase for \"online\"",
+      "ja": "dengan dalam talian ＝ 「オンラインで」のまちがった言い方",
+      "ja_en": "dengan dalam talian = wrong phrase for \"online\""
+     },
+     "why": {
+      "en": "dengan is for a quality. For a method such as online, use secara.",
+      "ja": "dengan は様子に使います。「オンラインで」のような方法には secara です。",
+      "ja_en": "dengan is for a quality. For a method like \"online\", secara."
+     }
+    },
+    {
+     "text": "talian",
+     "meaning": {
+      "en": "talian = a line",
+      "ja": "talian ＝ 回線",
+      "ja_en": "talian = a line"
+     },
+     "why": {
+      "en": "talian is a noun. A describing word is needed here.",
+      "ja": "talian は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "talian is a noun. A describing word is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "adverbs",
+   "context": "The floor is wet",
+   "prompt": "Jalan ___, lantai licin.",
+   "options": [
+    {
+     "text": "dengan berhati-hati",
+     "meaning": {
+      "en": "dengan berhati-hati = carefully",
+      "ja": "dengan berhati-hati ＝ 気をつけて",
+      "ja_en": "dengan berhati-hati = carefully"
+     },
+     "why": {
+      "en": "dengan berhati-hati tells how it is done.",
+      "ja": "dengan berhati-hati がやり方・様子を表します。",
+      "ja_en": "dengan berhati-hati shows the manner."
+     }
+    },
+    {
+     "text": "secara hati",
+     "meaning": {
+      "en": "secara hati = by heart, not said",
+      "ja": "secara hati ＝ 言わない形",
+      "ja_en": "secara hati = not said"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    },
+    {
+     "text": "perhatian",
+     "meaning": {
+      "en": "perhatian = attention",
+      "ja": "perhatian ＝ 注意",
+      "ja_en": "perhatian = attention"
+     },
+     "why": {
+      "en": "perhatian is a noun. A describing word is needed here.",
+      "ja": "perhatian は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "perhatian is a noun. A describing word is needed here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-15",
+   "type": "choose",
+   "band": 2,
+   "topic": "adverbs",
+   "context": "Talking about rain",
+   "prompt": "Hujan turun ___ malam tadi.",
+   "options": [
+    {
+     "text": "dengan lebat",
+     "meaning": {
+      "en": "dengan lebat = heavily",
+      "ja": "dengan lebat ＝ 激しく",
+      "ja_en": "dengan lebat = heavily"
+     },
+     "why": {
+      "en": "dengan lebat tells how it is done.",
+      "ja": "dengan lebat がやり方・様子を表します。",
+      "ja_en": "dengan lebat shows the manner."
+     }
+    },
+    {
+     "text": "kelebatan",
+     "meaning": {
+      "en": "kelebatan = thickness, density",
+      "ja": "kelebatan ＝ 茂り、濃さ",
+      "ja_en": "kelebatan = density"
+     },
+     "why": {
+      "en": "kelebatan is a noun. A describing word is needed here.",
+      "ja": "kelebatan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "kelebatan is a noun. A describing word is needed here."
+     }
+    },
+    {
+     "text": "melebatkan",
+     "meaning": {
+      "en": "melebatkan = to make thick or heavy",
+      "ja": "melebatkan ＝ 濃くする",
+      "ja_en": "melebatkan = to make thick"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-16",
+   "type": "fix",
+   "band": 2,
+   "topic": "adverbs",
+   "context": "Talking about a colleague",
+   "sentence": "Mei Ling bertutur bahasa Jepun [kebaikan].",
+   "options": [
+    {
+     "text": "dengan baik",
+     "meaning": {
+      "en": "dengan baik = well",
+      "ja": "dengan baik ＝ 上手に",
+      "ja_en": "dengan baik = well"
+     },
+     "why": {
+      "en": "dengan baik tells how it is done.",
+      "ja": "dengan baik がやり方・様子を表します。",
+      "ja_en": "dengan baik shows the manner."
+     }
+    },
+    {
+     "text": "membaiki",
+     "meaning": {
+      "en": "membaiki = to repair",
+      "ja": "membaiki ＝ 直す",
+      "ja_en": "membaiki = to repair"
+     },
+     "why": {
+      "en": "membaiki has a different meaning here.",
+      "ja": "membaiki はここでは意味がちがいます。",
+      "ja_en": "membaiki has a different meaning here."
+     }
+    },
+    {
+     "text": "terbaik",
+     "meaning": {
+      "en": "terbaik = the best",
+      "ja": "terbaik ＝ いちばんいい",
+      "ja_en": "terbaik = the best"
+     },
+     "why": {
+      "en": "terbaik has a different meaning here.",
+      "ja": "terbaik はここでは意味がちがいます。",
+      "ja_en": "terbaik has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Mei Ling bertutur bahasa Jepun dengan baik.",
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-17",
+   "type": "fix",
+   "band": 3,
+   "topic": "adverbs",
+   "context": "Praising a team",
+   "sentence": "Mereka menyiapkan kerja itu [kecepatan].",
+   "options": [
+    {
+     "text": "dengan cepat",
+     "meaning": {
+      "en": "dengan cepat = quickly",
+      "ja": "dengan cepat ＝ 速く",
+      "ja_en": "dengan cepat = quickly"
+     },
+     "why": {
+      "en": "dengan cepat tells how it is done.",
+      "ja": "dengan cepat がやり方・様子を表します。",
+      "ja_en": "dengan cepat shows the manner."
+     }
+    },
+    {
+     "text": "percepatkan",
+     "meaning": {
+      "en": "percepatkan = to speed something up",
+      "ja": "percepatkan ＝ 速める",
+      "ja_en": "percepatkan = to speed up"
+     },
+     "why": {
+      "en": "percepatkan has a different meaning here.",
+      "ja": "percepatkan はここでは意味がちがいます。",
+      "ja_en": "percepatkan has a different meaning here."
+     }
+    },
+    {
+     "text": "secepat",
+     "meaning": {
+      "en": "secepat = as fast as",
+      "ja": "secepat ＝ 〜と同じくらい速く",
+      "ja_en": "secepat = as fast as"
+     },
+     "why": {
+      "en": "secepat needs something to compare with: secepat kilat.",
+      "ja": "secepat は比べる物が必要です：secepat kilat。",
+      "ja_en": "secepat needs something to compare: secepat kilat."
+     }
+    }
+   ],
+   "corrected": "Mereka menyiapkan kerja itu dengan cepat.",
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-18",
+   "type": "choose",
+   "band": 4,
+   "topic": "adverbs",
+   "context": "A notice about a talk",
+   "prompt": "Bahan kursus akan diedarkan ___ kepada semua peserta.",
+   "options": [
+    {
+     "text": "secara percuma",
+     "meaning": {
+      "en": "secara percuma = free of charge",
+      "ja": "secara percuma ＝ 無料で",
+      "ja_en": "secara percuma = free of charge"
+     },
+     "why": {
+      "en": "secara percuma tells how it is done.",
+      "ja": "secara percuma がやり方・様子を表します。",
+      "ja_en": "secara percuma shows the manner."
+     }
+    },
+    {
+     "text": "berpercuma",
+     "meaning": {
+      "en": "berpercuma = a form that isn't used",
+      "ja": "berpercuma ＝ 使わない形",
+      "ja_en": "berpercuma = a form not used"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    },
+    {
+     "text": "percumanya",
+     "meaning": {
+      "en": "percumanya = a form that isn't used here",
+      "ja": "percumanya ＝ ここでは使わない形",
+      "ja_en": "percumanya = a form not used here"
+     },
+     "why": {
+      "en": "percumanya has a different meaning here.",
+      "ja": "percumanya はここでは意味がちがいます。",
+      "ja_en": "percumanya has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-19",
+   "type": "fix",
+   "band": 4,
+   "topic": "adverbs",
+   "context": "Minutes of a meeting",
+   "sentence": "Perkara itu telah dibincangkan [terperincian].",
+   "options": [
+    {
+     "text": "secara terperinci",
+     "meaning": {
+      "en": "secara terperinci = in detail",
+      "ja": "secara terperinci ＝ くわしく",
+      "ja_en": "secara terperinci = in detail"
+     },
+     "why": {
+      "en": "secara terperinci tells how it is done.",
+      "ja": "secara terperinci がやり方・様子を表します。",
+      "ja_en": "secara terperinci shows the manner."
+     }
+    },
+    {
+     "text": "perincian",
+     "meaning": {
+      "en": "perincian = details",
+      "ja": "perincian ＝ くわしい内容",
+      "ja_en": "perincian = details"
+     },
+     "why": {
+      "en": "perincian is a noun. A describing word is needed here.",
+      "ja": "perincian は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "perincian is a noun. A describing word is needed here."
+     }
+    },
+    {
+     "text": "memperincikan",
+     "meaning": {
+      "en": "memperincikan = to set out in detail",
+      "ja": "memperincikan ＝ くわしく述べる",
+      "ja_en": "memperincikan = to detail"
+     },
+     "why": {
+      "en": "memperincikan has a different meaning here.",
+      "ja": "memperincikan はここでは意味がちがいます。",
+      "ja_en": "memperincikan has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Perkara itu telah dibincangkan secara terperinci.",
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-20",
+   "type": "build",
+   "band": 3,
+   "topic": "adverbs",
+   "context": "Praising a colleague",
+   "target": "Dia menjawab setiap soalan dengan sopan.",
+   "distractors": [
+    "sopannya",
+    "kesopanan"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-21",
+   "type": "build",
+   "band": 4,
+   "topic": "adverbs",
+   "context": "A policy on data",
+   "target": "Maklumat pelanggan disimpan secara berasingan.",
+   "distractors": [
+    "asing",
+    "keasingan"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "dengan + adjective = in that manner: dengan cepat. secara + noun or type = by way of: secara dalam talian. Everyday speech often drops dengan: jalan perlahan.",
+    "ja": "dengan ＋ 形容詞＝〜く、〜に：dengan cepat。secara ＋ 方法＝〜の方法で：secara dalam talian。会話では dengan をよく省きます：jalan perlahan。",
+    "ja_en": "dengan + adjective = -ly: dengan cepat. secara + method = by way of: secara dalam talian. Speech often drops dengan: jalan perlahan."
+   }
+  },
+  {
+   "id": "ms-describing-22",
+   "type": "choose",
+   "band": 2,
+   "topic": "degree",
+   "context": "Complaining about a drink",
+   "prompt": "Teh ini ___ panas. Saya tak boleh minum lagi.",
+   "options": [
+    {
+     "text": "terlalu",
+     "meaning": {
+      "en": "terlalu = too",
+      "ja": "terlalu ＝ 〜すぎる",
+      "ja_en": "terlalu = too"
+     },
+     "why": {
+      "en": "terlalu fits how strong the word should be.",
+      "ja": "terlalu が程度に合っています。",
+      "ja_en": "terlalu fits the degree."
+     }
+    },
+    {
+     "text": "kurang",
+     "meaning": {
+      "en": "kurang = less, not very",
+      "ja": "kurang ＝ あまり〜ない",
+      "ja_en": "kurang = less"
+     },
+     "why": {
+      "en": "kurang doesn't fit the facts in the sentence.",
+      "ja": "kurang は文の内容に合いません。",
+      "ja_en": "kurang doesn't fit the sentence's content."
+     }
+    },
+    {
+     "text": "paling",
+     "meaning": {
+      "en": "paling = the most",
+      "ja": "paling ＝ いちばん",
+      "ja_en": "paling = most"
+     },
+     "why": {
+      "en": "paling has a different meaning here.",
+      "ja": "paling はここでは意味がちがいます。",
+      "ja_en": "paling has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-23",
+   "type": "choose",
+   "band": 2,
+   "topic": "degree",
+   "context": "Checking a meeting room",
+   "prompt": "Kerusi ___ tak untuk semua orang?",
+   "options": [
+    {
+     "text": "cukup",
+     "meaning": {
+      "en": "cukup = enough; quite",
+      "ja": "cukup ＝ 十分、なかなか",
+      "ja_en": "cukup = enough; quite"
+     },
+     "why": {
+      "en": "cukup fits how strong the word should be.",
+      "ja": "cukup が程度に合っています。",
+      "ja_en": "cukup fits the degree."
+     }
+    },
+    {
+     "text": "terlalu",
+     "meaning": {
+      "en": "terlalu = too",
+      "ja": "terlalu ＝ 〜すぎる",
+      "ja_en": "terlalu = too"
+     },
+     "why": {
+      "en": "terlalu has a different meaning here.",
+      "ja": "terlalu はここでは意味がちがいます。",
+      "ja_en": "terlalu has a different meaning here."
+     }
+    },
+    {
+     "text": "sangat",
+     "meaning": {
+      "en": "sangat = very",
+      "ja": "sangat ＝ とても",
+      "ja_en": "sangat = very"
+     },
+     "why": {
+      "en": "sangat has a different meaning here.",
+      "ja": "sangat はここでは意味がちがいます。",
+      "ja_en": "sangat has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-24",
+   "type": "choose",
+   "band": 2,
+   "topic": "degree",
+   "context": "Prices go up every month",
+   "prompt": "Harga barang ___ mahal.",
+   "options": [
+    {
+     "text": "semakin",
+     "meaning": {
+      "en": "semakin = more and more",
+      "ja": "semakin ＝ だんだん、ますます",
+      "ja_en": "semakin = increasingly"
+     },
+     "why": {
+      "en": "semakin fits how strong the word should be.",
+      "ja": "semakin が程度に合っています。",
+      "ja_en": "semakin fits the degree."
+     }
+    },
+    {
+     "text": "paling",
+     "meaning": {
+      "en": "paling = the most",
+      "ja": "paling ＝ いちばん",
+      "ja_en": "paling = most"
+     },
+     "why": {
+      "en": "paling has a different meaning here.",
+      "ja": "paling はここでは意味がちがいます。",
+      "ja_en": "paling has a different meaning here."
+     }
+    },
+    {
+     "text": "sangat sekali",
+     "meaning": {
+      "en": "sangat sekali = a doubled form",
+      "ja": "sangat sekali ＝ 二重になった形",
+      "ja_en": "sangat sekali = a doubled form"
+     },
+     "why": {
+      "en": "sangat sekali says \"very\" twice.",
+      "ja": "sangat sekali は「とても」が二重です。",
+      "ja_en": "sangat sekali says \"very\" twice."
+     }
+    }
+   ],
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "degree",
+   "context": "Talking about a queue",
+   "prompt": "Barisan itu ___ panjang sehingga kami balik.",
+   "options": [
+    {
+     "text": "begitu",
+     "meaning": {
+      "en": "begitu = so, that much",
+      "ja": "begitu ＝ とても、それほど",
+      "ja_en": "begitu = so"
+     },
+     "why": {
+      "en": "begitu fits how strong the word should be.",
+      "ja": "begitu が程度に合っています。",
+      "ja_en": "begitu fits the degree."
+     }
+    },
+    {
+     "text": "paling",
+     "meaning": {
+      "en": "paling = the most",
+      "ja": "paling ＝ いちばん",
+      "ja_en": "paling = most"
+     },
+     "why": {
+      "en": "paling has a different meaning here.",
+      "ja": "paling はここでは意味がちがいます。",
+      "ja_en": "paling has a different meaning here."
+     }
+    },
+    {
+     "text": "kurang",
+     "meaning": {
+      "en": "kurang = less, not very",
+      "ja": "kurang ＝ あまり〜ない",
+      "ja_en": "kurang = less"
+     },
+     "why": {
+      "en": "kurang doesn't fit the facts in the sentence.",
+      "ja": "kurang は文の内容に合いません。",
+      "ja_en": "kurang doesn't fit the sentence's content."
+     }
+    }
+   ],
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-26",
+   "type": "choose",
+   "band": 3,
+   "topic": "degree",
+   "context": "Careful feedback",
+   "prompt": "Laporan ini bagus, cuma pendahuluannya ___ panjang.",
+   "options": [
+    {
+     "text": "agak",
+     "meaning": {
+      "en": "agak = rather, a bit",
+      "ja": "agak ＝ やや、少し",
+      "ja_en": "agak = rather"
+     },
+     "why": {
+      "en": "agak fits how strong the word should be.",
+      "ja": "agak が程度に合っています。",
+      "ja_en": "agak fits the degree."
+     }
+    },
+    {
+     "text": "paling",
+     "meaning": {
+      "en": "paling = the most",
+      "ja": "paling ＝ いちばん",
+      "ja_en": "paling = most"
+     },
+     "why": {
+      "en": "paling has a different meaning here.",
+      "ja": "paling はここでは意味がちがいます。",
+      "ja_en": "paling has a different meaning here."
+     }
+    },
+    {
+     "text": "kurang",
+     "meaning": {
+      "en": "kurang = less, not very",
+      "ja": "kurang ＝ あまり〜ない",
+      "ja_en": "kurang = less"
+     },
+     "why": {
+      "en": "kurang doesn't fit the facts in the sentence.",
+      "ja": "kurang は文の内容に合いません。",
+      "ja_en": "kurang doesn't fit the sentence's content."
+     }
+    }
+   ],
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-27",
+   "type": "fix",
+   "band": 2,
+   "topic": "degree",
+   "context": "Praising a new colleague",
+   "sentence": "Dia [sangat baik sekali amat].",
+   "options": [
+    {
+     "text": "sangat baik",
+     "meaning": {
+      "en": "sangat baik = very kind, very good",
+      "ja": "sangat baik ＝ とても親切な",
+      "ja_en": "sangat baik = very kind"
+     },
+     "why": {
+      "en": "sangat baik fits how strong the word should be.",
+      "ja": "sangat baik が程度に合っています。",
+      "ja_en": "sangat baik fits the degree."
+     }
+    },
+    {
+     "text": "baik sangat paling",
+     "meaning": {
+      "en": "baik sangat paling = a doubled form",
+      "ja": "baik sangat paling ＝ 二重になった形",
+      "ja_en": "baik sangat paling = a doubled form"
+     },
+     "why": {
+      "en": "baik sangat paling says \"very\" twice.",
+      "ja": "baik sangat paling は「とても」が二重です。",
+      "ja_en": "baik sangat paling says \"very\" twice."
+     }
+    },
+    {
+     "text": "amat sangat baik",
+     "meaning": {
+      "en": "amat sangat baik = a doubled form",
+      "ja": "amat sangat baik ＝ 二重になった形",
+      "ja_en": "amat sangat baik = a doubled form"
+     },
+     "why": {
+      "en": "amat sangat baik says \"very\" twice.",
+      "ja": "amat sangat baik は「とても」が二重です。",
+      "ja_en": "amat sangat baik says \"very\" twice."
+     }
+    }
+   ],
+   "corrected": "Dia sangat baik.",
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-28",
+   "type": "fix",
+   "band": 3,
+   "topic": "degree",
+   "context": "Talking about a busy day",
+   "sentence": "Saya begitu sibuk [supaya] terlupa makan.",
+   "options": [
+    {
+     "text": "sehingga",
+     "meaning": {
+      "en": "sehingga = so ... that; until",
+      "ja": "sehingga ＝ 〜ほど、〜まで",
+      "ja_en": "sehingga = so that; until"
+     },
+     "why": {
+      "en": "sehingga fits how strong the word should be.",
+      "ja": "sehingga が程度に合っています。",
+      "ja_en": "sehingga fits the degree."
+     }
+    },
+    {
+     "text": "kerana",
+     "meaning": {
+      "en": "kerana = because",
+      "ja": "kerana ＝ 〜から",
+      "ja_en": "kerana = because"
+     },
+     "why": {
+      "en": "kerana has a different meaning here.",
+      "ja": "kerana はここでは意味がちがいます。",
+      "ja_en": "kerana has a different meaning here."
+     }
+    },
+    {
+     "text": "walaupun",
+     "meaning": {
+      "en": "walaupun = although",
+      "ja": "walaupun ＝ 〜けれども",
+      "ja_en": "walaupun = although"
+     },
+     "why": {
+      "en": "walaupun has a different meaning here.",
+      "ja": "walaupun はここでは意味がちがいます。",
+      "ja_en": "walaupun has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Saya begitu sibuk sehingga terlupa makan.",
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-29",
+   "type": "choose",
+   "band": 4,
+   "topic": "degree",
+   "context": "A market report",
+   "prompt": "Pasaran telefon pintar dijangka ___ kecil tahun depan.",
+   "options": [
+    {
+     "text": "semakin",
+     "meaning": {
+      "en": "semakin = more and more",
+      "ja": "semakin ＝ だんだん、ますます",
+      "ja_en": "semakin = increasingly"
+     },
+     "why": {
+      "en": "semakin fits how strong the word should be.",
+      "ja": "semakin が程度に合っています。",
+      "ja_en": "semakin fits the degree."
+     }
+    },
+    {
+     "text": "begitu",
+     "meaning": {
+      "en": "begitu = so, that much",
+      "ja": "begitu ＝ とても、それほど",
+      "ja_en": "begitu = so"
+     },
+     "why": {
+      "en": "begitu needs a sehingga part after it. Here the change goes on over time.",
+      "ja": "begitu は後に sehingga が必要です。ここは時間とともに変わります。",
+      "ja_en": "begitu needs sehingga after it. Here it changes over time."
+     }
+    },
+    {
+     "text": "sangat sekali",
+     "meaning": {
+      "en": "sangat sekali = a doubled form",
+      "ja": "sangat sekali ＝ 二重になった形",
+      "ja_en": "sangat sekali = a doubled form"
+     },
+     "why": {
+      "en": "sangat sekali says \"very\" twice.",
+      "ja": "sangat sekali は「とても」が二重です。",
+      "ja_en": "sangat sekali says \"very\" twice."
+     }
+    }
+   ],
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-30",
+   "type": "fix",
+   "band": 4,
+   "topic": "degree",
+   "context": "A review of an offer",
+   "sentence": "Tawaran itu [paling] menarik sehingga kami terus bersetuju.",
+   "options": [
+    {
+     "text": "begitu",
+     "meaning": {
+      "en": "begitu = so, that much",
+      "ja": "begitu ＝ とても、それほど",
+      "ja_en": "begitu = so"
+     },
+     "why": {
+      "en": "begitu fits how strong the word should be.",
+      "ja": "begitu が程度に合っています。",
+      "ja_en": "begitu fits the degree."
+     }
+    },
+    {
+     "text": "semakin",
+     "meaning": {
+      "en": "semakin = more and more",
+      "ja": "semakin ＝ だんだん、ますます",
+      "ja_en": "semakin = increasingly"
+     },
+     "why": {
+      "en": "semakin has a different meaning here.",
+      "ja": "semakin はここでは意味がちがいます。",
+      "ja_en": "semakin has a different meaning here."
+     }
+    },
+    {
+     "text": "kurang",
+     "meaning": {
+      "en": "kurang = less, not very",
+      "ja": "kurang ＝ あまり〜ない",
+      "ja_en": "kurang = less"
+     },
+     "why": {
+      "en": "kurang doesn't fit the facts in the sentence.",
+      "ja": "kurang は文の内容に合いません。",
+      "ja_en": "kurang doesn't fit the sentence's content."
+     }
+    }
+   ],
+   "corrected": "Tawaran itu begitu menarik sehingga kami terus bersetuju.",
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-31",
+   "type": "build",
+   "band": 2,
+   "topic": "degree",
+   "context": "Talking about a child",
+   "target": "Anak saya belum cukup umur untuk memandu.",
+   "distractors": [
+    "terlalu",
+    "berumur"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-32",
+   "type": "build",
+   "band": 4,
+   "topic": "degree",
+   "context": "A comment in a report",
+   "target": "Permintaan semakin meningkat walaupun harga dinaikkan.",
+   "distractors": [
+    "paling",
+    "sehingga"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  },
+  {
+   "id": "ms-describing-33",
+   "type": "choose",
+   "band": 2,
+   "topic": "seems",
+   "context": "Looking at a colleague's lunch",
+   "prompt": "Wah, ___ sedap!",
+   "options": [
+    {
+     "text": "nampak",
+     "meaning": {
+      "en": "nampak = looks",
+      "ja": "nampak ＝ 〜そうに見える",
+      "ja_en": "nampak = looks"
+     },
+     "why": {
+      "en": "nampak fits how the speaker sees or senses it.",
+      "ja": "nampak が話し手の見た感じ・受けた感じに合います。",
+      "ja_en": "nampak fits the speaker's impression."
+     }
+    },
+    {
+     "text": "melihat",
+     "meaning": {
+      "en": "melihat = to look at",
+      "ja": "melihat ＝ 見る",
+      "ja_en": "melihat = to look at"
+     },
+     "why": {
+      "en": "melihat has a different meaning here.",
+      "ja": "melihat はここでは意味がちがいます。",
+      "ja_en": "melihat has a different meaning here."
+     }
+    },
+    {
+     "text": "menampakkan",
+     "meaning": {
+      "en": "menampakkan = to show",
+      "ja": "menampakkan ＝ 〜を見せる",
+      "ja_en": "menampakkan = to show"
+     },
+     "why": {
+      "en": "menampakkan has a different meaning here.",
+      "ja": "menampakkan はここでは意味がちがいます。",
+      "ja_en": "menampakkan has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-34",
+   "type": "choose",
+   "band": 2,
+   "topic": "seems",
+   "context": "Looking at the sky",
+   "prompt": "___ hari nak hujan. Bawa payung.",
+   "options": [
+    {
+     "text": "Nampaknya",
+     "meaning": {
+      "en": "Nampaknya = it seems",
+      "ja": "Nampaknya ＝ 〜ようだ",
+      "ja_en": "Nampaknya = it seems"
+     },
+     "why": {
+      "en": "Nampaknya fits how the speaker sees or senses it.",
+      "ja": "Nampaknya が話し手の見た感じ・受けた感じに合います。",
+      "ja_en": "Nampaknya fits the speaker's impression."
+     }
+    },
+    {
+     "text": "Melihat",
+     "meaning": {
+      "en": "Melihat = to look at",
+      "ja": "Melihat ＝ 見る",
+      "ja_en": "Melihat = to look at"
+     },
+     "why": {
+      "en": "Melihat has a different meaning here.",
+      "ja": "Melihat はここでは意味がちがいます。",
+      "ja_en": "Melihat has a different meaning here."
+     }
+    },
+    {
+     "text": "Contohnya",
+     "meaning": {
+      "en": "Contohnya = for example",
+      "ja": "Contohnya ＝ 例えば",
+      "ja_en": "Contohnya = for example"
+     },
+     "why": {
+      "en": "Contohnya has a different meaning here.",
+      "ja": "Contohnya はここでは意味がちがいます。",
+      "ja_en": "Contohnya has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-35",
+   "type": "choose",
+   "band": 3,
+   "topic": "seems",
+   "context": "Two sisters look alike",
+   "prompt": "Muka dia ___ muka kakaknya.",
+   "options": [
+    {
+     "text": "macam",
+     "meaning": {
+      "en": "macam = like",
+      "ja": "macam ＝ 〜みたい",
+      "ja_en": "macam = like"
+     },
+     "why": {
+      "en": "macam fits how the speaker sees or senses it.",
+      "ja": "macam が話し手の見た感じ・受けた感じに合います。",
+      "ja_en": "macam fits the speaker's impression."
+     }
+    },
+    {
+     "text": "nampaknya",
+     "meaning": {
+      "en": "nampaknya = it seems",
+      "ja": "nampaknya ＝ 〜ようだ",
+      "ja_en": "nampaknya = it seems"
+     },
+     "why": {
+      "en": "nampaknya has a different meaning here.",
+      "ja": "nampaknya はここでは意味がちがいます。",
+      "ja_en": "nampaknya has a different meaning here."
+     }
+    },
+    {
+     "text": "contohnya",
+     "meaning": {
+      "en": "contohnya = for example",
+      "ja": "contohnya ＝ 例えば",
+      "ja_en": "contohnya = for example"
+     },
+     "why": {
+      "en": "contohnya has a different meaning here.",
+      "ja": "contohnya はここでは意味がちがいます。",
+      "ja_en": "contohnya has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-36",
+   "type": "choose",
+   "band": 3,
+   "topic": "seems",
+   "context": "A strange smell in the pantry",
+   "prompt": "Bilik ini ___ gas. Buka tingkap!",
+   "options": [
+    {
+     "text": "berbau",
+     "meaning": {
+      "en": "berbau = smells of",
+      "ja": "berbau ＝ 〜のにおいがする",
+      "ja_en": "berbau = smells of"
+     },
+     "why": {
+      "en": "berbau fits how the speaker sees or senses it.",
+      "ja": "berbau が話し手の見た感じ・受けた感じに合います。",
+      "ja_en": "berbau fits the speaker's impression."
+     }
+    },
+    {
+     "text": "membau",
+     "meaning": {
+      "en": "membau = to smell something",
+      "ja": "membau ＝ 〜をかぐ",
+      "ja_en": "membau = to smell something"
+     },
+     "why": {
+      "en": "membau has a different meaning here.",
+      "ja": "membau はここでは意味がちがいます。",
+      "ja_en": "membau has a different meaning here."
+     }
+    },
+    {
+     "text": "mencium",
+     "meaning": {
+      "en": "mencium = to sniff; to kiss",
+      "ja": "mencium ＝ かぐ、キスする",
+      "ja_en": "mencium = to sniff; to kiss"
+     },
+     "why": {
+      "en": "mencium has a different meaning here.",
+      "ja": "mencium はここでは意味がちがいます。",
+      "ja_en": "mencium has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-37",
+   "type": "fix",
+   "band": 3,
+   "topic": "seems",
+   "context": "He isn't the boss",
+   "sentence": "Dia bercakap [sama] dia bos di sini.",
+   "options": [
+    {
+     "text": "seolah-olah",
+     "meaning": {
+      "en": "seolah-olah = as if",
+      "ja": "seolah-olah ＝ まるで〜かのように",
+      "ja_en": "seolah-olah = as if"
+     },
+     "why": {
+      "en": "seolah-olah fits how the speaker sees or senses it.",
+      "ja": "seolah-olah が話し手の見た感じ・受けた感じに合います。",
+      "ja_en": "seolah-olah fits the speaker's impression."
+     }
+    },
+    {
+     "text": "contohnya",
+     "meaning": {
+      "en": "contohnya = for example",
+      "ja": "contohnya ＝ 例えば",
+      "ja_en": "contohnya = for example"
+     },
+     "why": {
+      "en": "contohnya has a different meaning here.",
+      "ja": "contohnya はここでは意味がちがいます。",
+      "ja_en": "contohnya has a different meaning here."
+     }
+    },
+    {
+     "text": "nampak",
+     "meaning": {
+      "en": "nampak = looks",
+      "ja": "nampak ＝ 〜そうに見える",
+      "ja_en": "nampak = looks"
+     },
+     "why": {
+      "en": "nampak has a different meaning here.",
+      "ja": "nampak はここでは意味がちがいます。",
+      "ja_en": "nampak has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Dia bercakap seolah-olah dia bos di sini.",
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-38",
+   "type": "fix",
+   "band": 2,
+   "topic": "seems",
+   "context": "Tasting a soup",
+   "sentence": "Sup ini [merasa] masin sikit.",
+   "options": [
+    {
+     "text": "terasa",
+     "meaning": {
+      "en": "terasa = feels, tastes",
+      "ja": "terasa ＝ 〜と感じる、〜の味がする",
+      "ja_en": "terasa = feels, tastes"
+     },
+     "why": {
+      "en": "terasa fits how the speaker sees or senses it.",
+      "ja": "terasa が話し手の見た感じ・受けた感じに合います。",
+      "ja_en": "terasa fits the speaker's impression."
+     }
+    },
+    {
+     "text": "perasaan",
+     "meaning": {
+      "en": "perasaan = a feeling",
+      "ja": "perasaan ＝ 気持ち",
+      "ja_en": "perasaan = a feeling"
+     },
+     "why": {
+      "en": "perasaan is a noun. A describing word is needed here.",
+      "ja": "perasaan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "perasaan is a noun. A describing word is needed here."
+     }
+    },
+    {
+     "text": "dirasai",
+     "meaning": {
+      "en": "dirasai = felt by someone",
+      "ja": "dirasai ＝ 感じられる",
+      "ja_en": "dirasai = is felt"
+     },
+     "why": {
+      "en": "dirasai has a different meaning here.",
+      "ja": "dirasai はここでは意味がちがいます。",
+      "ja_en": "dirasai has a different meaning here."
+     }
+    }
+   ],
+   "corrected": "Sup ini terasa masin sikit.",
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-39",
+   "type": "choose",
+   "band": 4,
+   "topic": "seems",
+   "context": "A careful comment on a survey",
+   "prompt": "Pelanggan ___ lebih menggemari saiz yang kecil.",
+   "options": [
+    {
+     "text": "kelihatannya",
+     "meaning": {
+      "en": "kelihatannya = it appears",
+      "ja": "kelihatannya ＝ 〜ようだ",
+      "ja_en": "kelihatannya = it appears"
+     },
+     "why": {
+      "en": "kelihatannya fits how the speaker sees or senses it.",
+      "ja": "kelihatannya が話し手の見た感じ・受けた感じに合います。",
+      "ja_en": "kelihatannya fits the speaker's impression."
+     }
+    },
+    {
+     "text": "melihat",
+     "meaning": {
+      "en": "melihat = to look at",
+      "ja": "melihat ＝ 見る",
+      "ja_en": "melihat = to look at"
+     },
+     "why": {
+      "en": "melihat has a different meaning here.",
+      "ja": "melihat はここでは意味がちがいます。",
+      "ja_en": "melihat has a different meaning here."
+     }
+    },
+    {
+     "text": "menampakkan",
+     "meaning": {
+      "en": "menampakkan = to show",
+      "ja": "menampakkan ＝ 〜を見せる",
+      "ja_en": "menampakkan = to show"
+     },
+     "why": {
+      "en": "menampakkan has a different meaning here.",
+      "ja": "menampakkan はここでは意味がちがいます。",
+      "ja_en": "menampakkan has a different meaning here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-40",
+   "type": "fix",
+   "band": 4,
+   "topic": "seems",
+   "context": "A report on a machine",
+   "sentence": "Mesin itu [melihat] berfungsi seperti biasa semula.",
+   "options": [
+    {
+     "text": "kelihatan",
+     "meaning": {
+      "en": "kelihatan = appears, looks",
+      "ja": "kelihatan ＝ 〜に見える",
+      "ja_en": "kelihatan = appears"
+     },
+     "why": {
+      "en": "kelihatan fits how the speaker sees or senses it.",
+      "ja": "kelihatan が話し手の見た感じ・受けた感じに合います。",
+      "ja_en": "kelihatan fits the speaker's impression."
+     }
+    },
+    {
+     "text": "dilihati",
+     "meaning": {
+      "en": "dilihati = a form that isn't used",
+      "ja": "dilihati ＝ 使わない形",
+      "ja_en": "dilihati = a form not used"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    },
+    {
+     "text": "penglihatan",
+     "meaning": {
+      "en": "penglihatan = eyesight",
+      "ja": "penglihatan ＝ 視力",
+      "ja_en": "penglihatan = eyesight"
+     },
+     "why": {
+      "en": "penglihatan is a noun. A describing word is needed here.",
+      "ja": "penglihatan は名詞です。ここには様子を表す言葉が必要です。",
+      "ja_en": "penglihatan is a noun. A describing word is needed here."
+     }
+    }
+   ],
+   "corrected": "Mesin itu kelihatan berfungsi seperti biasa semula.",
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-41",
+   "type": "build",
+   "band": 2,
+   "topic": "seems",
+   "context": "Trying on shoes",
+   "target": "Kasut ini terasa ketat sedikit.",
+   "distractors": [
+    "merasa",
+    "macam"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-42",
+   "type": "build",
+   "band": 4,
+   "topic": "seems",
+   "context": "Talking about a colleague",
+   "target": "Dia berlagak seolah-olah tiada apa-apa yang berlaku.",
+   "distractors": [
+    "sama",
+    "nampak"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "nampak, kelihatan + adjective = looks. nampaknya = it seems. macam, seperti = like. seolah-olah = as if. berbau, berbunyi, terasa = smells, sounds, feels.",
+    "ja": "nampak・kelihatan ＋ 形容詞＝〜そうだ。nampaknya＝〜ようだ。macam・seperti＝〜みたい。seolah-olah＝まるで〜ように。berbau・berbunyi・terasa＝においがする・音がする・感じがする。",
+    "ja_en": "nampak/kelihatan + adjective = looks. nampaknya = it seems. macam/seperti = like. seolah-olah = as if. berbau/berbunyi/terasa = smells/sounds/feels."
+   }
+  },
+  {
+   "id": "ms-describing-43",
+   "type": "choose",
+   "band": 2,
+   "topic": "order",
+   "context": "Pointing at a table in a shop",
+   "prompt": "Saya nak ___.",
+   "options": [
+    {
+     "text": "meja kayu besar itu",
+     "meaning": {
+      "en": "meja kayu besar itu = that big wooden table",
+      "ja": "meja kayu besar itu ＝ あの大きい木の机",
+      "ja_en": "meja kayu besar itu = that big wooden table"
+     },
+     "why": {
+      "en": "The words are in the right order.",
+      "ja": "語順が正しいです。",
+      "ja_en": "The word order is right."
+     }
+    },
+    {
+     "text": "itu besar kayu meja",
+     "meaning": {
+      "en": "itu besar kayu meja = the Japanese order",
+      "ja": "itu besar kayu meja ＝ 日本語の順",
+      "ja_en": "itu besar kayu meja = the Japanese order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    },
+    {
+     "text": "besar meja kayu itu",
+     "meaning": {
+      "en": "besar meja kayu itu = a wrong order",
+      "ja": "besar meja kayu itu ＝ まちがった語順",
+      "ja_en": "besar meja kayu itu = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja.",
+    "ja": "物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。",
+    "ja_en": "The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja."
+   }
+  },
+  {
+   "id": "ms-describing-44",
+   "type": "choose",
+   "band": 3,
+   "topic": "order",
+   "context": "Reporting a lost bag",
+   "prompt": "Saya kehilangan ___ di dalam LRT.",
+   "options": [
+    {
+     "text": "beg kulit hitam",
+     "meaning": {
+      "en": "beg kulit hitam = a black leather bag",
+      "ja": "beg kulit hitam ＝ 黒い革のかばん",
+      "ja_en": "beg kulit hitam = a black leather bag"
+     },
+     "why": {
+      "en": "The words are in the right order.",
+      "ja": "語順が正しいです。",
+      "ja_en": "The word order is right."
+     }
+    },
+    {
+     "text": "hitam kulit beg",
+     "meaning": {
+      "en": "hitam kulit beg = the Japanese order",
+      "ja": "hitam kulit beg ＝ 日本語の順",
+      "ja_en": "hitam kulit beg = the Japanese order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    },
+    {
+     "text": "hitam beg kulit",
+     "meaning": {
+      "en": "hitam beg kulit = a wrong order",
+      "ja": "hitam beg kulit ＝ まちがった語順",
+      "ja_en": "hitam beg kulit = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja.",
+    "ja": "物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。",
+    "ja_en": "The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja."
+   }
+  },
+  {
+   "id": "ms-describing-45",
+   "type": "choose",
+   "band": 3,
+   "topic": "order",
+   "context": "Talking about a new shop",
+   "prompt": "___ sudah dibuka di tingkat bawah.",
+   "options": [
+    {
+     "text": "Sebuah kedai buku baharu",
+     "meaning": {
+      "en": "Sebuah kedai buku baharu = a new bookshop",
+      "ja": "Sebuah kedai buku baharu ＝ 新しい本屋（一軒）",
+      "ja_en": "Sebuah kedai buku baharu = a new bookshop"
+     },
+     "why": {
+      "en": "The words are in the right order.",
+      "ja": "語順が正しいです。",
+      "ja_en": "The word order is right."
+     }
+    },
+    {
+     "text": "Kedai buku baharu sebuah",
+     "meaning": {
+      "en": "Kedai buku baharu sebuah = a wrong order",
+      "ja": "Kedai buku baharu sebuah ＝ まちがった語順",
+      "ja_en": "Kedai buku baharu sebuah = wrong order"
+     },
+     "why": {
+      "en": "The number and classifier come first: sebuah kedai.",
+      "ja": "数と助数詞が先です：sebuah kedai。",
+      "ja_en": "The number and counter come first: sebuah kedai."
+     }
+    },
+    {
+     "text": "Baharu sebuah kedai buku",
+     "meaning": {
+      "en": "Baharu sebuah kedai buku = a wrong order",
+      "ja": "Baharu sebuah kedai buku ＝ まちがった語順",
+      "ja_en": "Baharu sebuah kedai buku = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja.",
+    "ja": "物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。",
+    "ja_en": "The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja."
+   }
+  },
+  {
+   "id": "ms-describing-46",
+   "type": "fix",
+   "band": 2,
+   "topic": "order",
+   "context": "Talking about a friend's house",
+   "sentence": "[Baharu rumah dia] dekat dengan sekolah.",
+   "options": [
+    {
+     "text": "Rumah baharu dia",
+     "meaning": {
+      "en": "Rumah baharu dia = their new house",
+      "ja": "Rumah baharu dia ＝ その人の新しい家",
+      "ja_en": "Rumah baharu dia = their new house"
+     },
+     "why": {
+      "en": "The words are in the right order.",
+      "ja": "語順が正しいです。",
+      "ja_en": "The word order is right."
+     }
+    },
+    {
+     "text": "Dia baharu rumah",
+     "meaning": {
+      "en": "Dia baharu rumah = a wrong order",
+      "ja": "Dia baharu rumah ＝ まちがった語順",
+      "ja_en": "Dia baharu rumah = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    },
+    {
+     "text": "Rumah dia baharu yang",
+     "meaning": {
+      "en": "Rumah dia baharu yang = a broken phrase",
+      "ja": "Rumah dia baharu yang ＝ 成り立たない言い方",
+      "ja_en": "Rumah dia baharu yang = a broken phrase"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "corrected": "Rumah baharu dia dekat dengan sekolah.",
+   "rule": {
+    "en": "The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja.",
+    "ja": "物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。",
+    "ja_en": "The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja."
+   }
+  },
+  {
+   "id": "ms-describing-47",
+   "type": "fix",
+   "band": 3,
+   "topic": "order",
+   "context": "Talking about two workers",
+   "sentence": "[Pekerja dua orang baharu itu] datang dari Ipoh.",
+   "options": [
+    {
+     "text": "Dua orang pekerja baharu itu",
+     "meaning": {
+      "en": "Dua orang pekerja baharu itu = those two new workers",
+      "ja": "Dua orang pekerja baharu itu ＝ あの二人の新しい従業員",
+      "ja_en": "Dua orang pekerja baharu itu = those two new workers"
+     },
+     "why": {
+      "en": "The words are in the right order.",
+      "ja": "語順が正しいです。",
+      "ja_en": "The word order is right."
+     }
+    },
+    {
+     "text": "Itu dua orang pekerja baharu",
+     "meaning": {
+      "en": "Itu dua orang pekerja baharu = the Japanese order",
+      "ja": "Itu dua orang pekerja baharu ＝ 日本語の順",
+      "ja_en": "Itu dua orang pekerja baharu = the Japanese order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    },
+    {
+     "text": "Orang dua pekerja baharu itu",
+     "meaning": {
+      "en": "Orang dua pekerja baharu itu = a wrong order",
+      "ja": "Orang dua pekerja baharu itu ＝ まちがった語順",
+      "ja_en": "Orang dua pekerja baharu itu = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    }
+   ],
+   "corrected": "Dua orang pekerja baharu itu datang dari Ipoh.",
+   "rule": {
+    "en": "The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja.",
+    "ja": "物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。",
+    "ja_en": "The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja."
+   }
+  },
+  {
+   "id": "ms-describing-48",
+   "type": "choose",
+   "band": 4,
+   "topic": "order",
+   "context": "A plan for a workshop",
+   "prompt": "Kami akan mengadakan ___ pada bulan Mei.",
+   "options": [
+    {
+     "text": "bengkel keselamatan selama dua jam",
+     "meaning": {
+      "en": "bengkel keselamatan selama dua jam = a two-hour safety workshop",
+      "ja": "bengkel keselamatan selama dua jam ＝ 二時間の安全講習",
+      "ja_en": "bengkel keselamatan selama dua jam = a two-hour safety workshop"
+     },
+     "why": {
+      "en": "The words are in the right order.",
+      "ja": "語順が正しいです。",
+      "ja_en": "The word order is right."
+     }
+    },
+    {
+     "text": "dua jam keselamatan bengkel",
+     "meaning": {
+      "en": "dua jam keselamatan bengkel = the Japanese order",
+      "ja": "dua jam keselamatan bengkel ＝ 日本語の順",
+      "ja_en": "dua jam keselamatan bengkel = the Japanese order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    },
+    {
+     "text": "keselamatan bengkel dua jam",
+     "meaning": {
+      "en": "keselamatan bengkel dua jam = a wrong order",
+      "ja": "keselamatan bengkel dua jam ＝ まちがった語順",
+      "ja_en": "keselamatan bengkel dua jam = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order. In Malay the thing comes first.",
+      "ja": "語順がちがいます。マレー語では物が先です。",
+      "ja_en": "The word order is wrong. In Malay the thing comes first."
+     }
+    }
+   ],
+   "rule": {
+    "en": "The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja.",
+    "ja": "物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。",
+    "ja_en": "The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja."
+   }
+  },
+  {
+   "id": "ms-describing-49",
+   "type": "build",
+   "band": 2,
+   "topic": "order",
+   "context": "Describing someone in the lobby",
+   "target": "Perempuan berambut panjang itu guru saya.",
+   "distractors": [
+    "rambutnya",
+    "panjangnya"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja.",
+    "ja": "物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。",
+    "ja_en": "The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja."
+   }
+  },
+  {
+   "id": "ms-describing-50",
+   "type": "build",
+   "band": 3,
+   "topic": "order",
+   "context": "Buying a present",
+   "target": "Saya beli sebuah mangkuk kaca yang cantik.",
+   "distractors": [
+    "bercantik",
+    "sekeping"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja.",
+    "ja": "物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。",
+    "ja_en": "The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja."
+   }
+  },
+  {
+   "id": "ms-describing-51",
+   "type": "build",
+   "band": 4,
+   "topic": "order",
+   "context": "Describing a building",
+   "target": "Mereka tinggal di blok pangsapuri dua puluh tingkat berhampiran sungai.",
+   "distractors": [
+    "bertingkat-tingkat",
+    "hampiran"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "The thing comes first, then what describes it, and itu or ini last: meja kayu besar itu. The number comes before: dua buah meja.",
+    "ja": "物が先で、説明は後、itu・ini は最後です：meja kayu besar itu。数は前です：dua buah meja。",
+    "ja_en": "The thing first, then descriptions, itu/ini last: meja kayu besar itu. Numbers go before: dua buah meja."
+   }
+  },
+  {
+   "id": "ms-describing-52",
+   "type": "choose",
+   "band": 4,
+   "topic": "degree",
+   "context": "A careful sentence in a proposal",
+   "prompt": "Kos cadangan ini ___ tinggi, tetapi faedahnya jauh lebih besar.",
+   "options": [
+    {
+     "text": "agak",
+     "meaning": {
+      "en": "agak = rather, a bit",
+      "ja": "agak ＝ やや、少し",
+      "ja_en": "agak = rather"
+     },
+     "why": {
+      "en": "agak fits how strong the word should be.",
+      "ja": "agak が程度に合っています。",
+      "ja_en": "agak fits the degree."
+     }
+    },
+    {
+     "text": "paling",
+     "meaning": {
+      "en": "paling = the most",
+      "ja": "paling ＝ いちばん",
+      "ja_en": "paling = most"
+     },
+     "why": {
+      "en": "paling has a different meaning here.",
+      "ja": "paling はここでは意味がちがいます。",
+      "ja_en": "paling has a different meaning here."
+     }
+    },
+    {
+     "text": "kurang",
+     "meaning": {
+      "en": "kurang = less, not very",
+      "ja": "kurang ＝ あまり〜ない",
+      "ja_en": "kurang = less"
+     },
+     "why": {
+      "en": "kurang doesn't fit the facts in the sentence.",
+      "ja": "kurang は文の内容に合いません。",
+      "ja_en": "kurang doesn't fit the sentence's content."
+     }
+    }
+   ],
+   "rule": {
+    "en": "terlalu = too much. sangat, amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more.",
+    "ja": "terlalu＝〜すぎる。sangat・amat＝とても。cukup＝十分。agak＝やや。begitu … sehingga＝とても〜ので。semakin＝だんだん。",
+    "ja_en": "terlalu = too. sangat/amat = very. cukup = enough. agak = rather. begitu ... sehingga = so ... that. semakin = more and more."
+   }
+  }
+ ]
+}

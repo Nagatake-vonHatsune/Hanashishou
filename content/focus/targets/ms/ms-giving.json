@@ -1,0 +1,2380 @@
+{
+ "id": "ms-giving",
+ "kind": "grammar",
+ "icon": "🎁",
+ "order": 11,
+ "group": "trouble",
+ "title": {
+  "en": "Give, lend, let, and pass it on",
+  "ja": "あげる・貸す・させる・伝える",
+  "ja_en": "Give, lend, let, convey",
+  "ms": "Beri, pinjamkan, benarkan dan sampaikan"
+ },
+ "summary": {
+  "en": "Who gives, who gets, who lets, who asks. In Malay the verb or its ending -kan shows the direction; there is no あげる, くれる, もらう.",
+  "ja": "だれがあげて、だれがもらい、だれが許し、だれが頼むか。マレー語では動詞や -kan が方向を表し、「あげる・くれる・もらう」の区別はありません。",
+  "ja_en": "Who gives, receives, permits, asks. In Malay the verb or -kan shows direction; there is no split like ageru/kureru/morau.",
+  "ms": "Siapa memberi, siapa menerima, siapa membenarkan, siapa meminta: kata kerja dan akhiran -kan menunjukkan arahnya."
+ },
+ "topics": {
+  "things": {
+   "en": "Give, lend, bring, fetch",
+   "ja": "あげる・貸す・持ってくる・迎えに行く",
+   "ja_en": "Give, lend, bring, fetch",
+   "ms": "Beri, pinjamkan, bawa, jemput"
+  },
+  "favours": {
+   "en": "Doing something for someone",
+   "ja": "だれかのためにする",
+   "ja_en": "Doing for someone",
+   "ms": "Melakukan sesuatu untuk orang"
+  },
+  "letting": {
+   "en": "Let, tell, make someone do it",
+   "ja": "させる・させてもらう",
+   "ja_en": "Make or let someone do",
+   "ms": "Benarkan, suruh, paksa"
+  },
+  "passed_on": {
+   "en": "Passing on what people said",
+   "ja": "人の言葉を伝える",
+   "ja_en": "Conveying what someone said",
+   "ms": "Menyampaikan kata orang"
+  }
+ },
+ "items": [
+  {
+   "id": "ms-giving-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "things",
+   "context": "Your phone is nearly dead",
+   "prompt": "Boleh saya ___ pengecas awak sekejap?",
+   "options": [
+    {
+     "text": "pinjam",
+     "meaning": {
+      "en": "pinjam = to borrow",
+      "ja": "pinjam ＝ 借りる",
+      "ja_en": "pinjam = to borrow"
+     },
+     "why": {
+      "en": "pinjam goes in the right direction here.",
+      "ja": "pinjam は物や人の動く向きに合っています。",
+      "ja_en": "pinjam matches the direction things or people move."
+     }
+    },
+    {
+     "text": "pinjamkan",
+     "meaning": {
+      "en": "pinjamkan = to lend",
+      "ja": "pinjamkan ＝ 貸す",
+      "ja_en": "pinjamkan = to lend"
+     },
+     "why": {
+      "en": "pinjamkan goes the other way.",
+      "ja": "pinjamkan では向きが反対です。",
+      "ja_en": "With pinjamkan the direction is reversed."
+     }
+    },
+    {
+     "text": "pulangkan",
+     "meaning": {
+      "en": "pulangkan = to give back",
+      "ja": "pulangkan ＝ 返す",
+      "ja_en": "pulangkan = to give back"
+     },
+     "why": {
+      "en": "pulangkan goes the other way.",
+      "ja": "pulangkan では向きが反対です。",
+      "ja_en": "With pulangkan the direction is reversed."
+     }
+    }
+   ],
+   "rule": {
+    "en": "pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite.",
+    "ja": "pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。",
+    "ja_en": "pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite."
+   }
+  },
+  {
+   "id": "ms-giving-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "things",
+   "context": "A friend has no umbrella",
+   "prompt": "Hujan lebat. Saya boleh ___ payung saya kepada awak.",
+   "options": [
+    {
+     "text": "pinjamkan",
+     "meaning": {
+      "en": "pinjamkan = to lend",
+      "ja": "pinjamkan ＝ 貸す",
+      "ja_en": "pinjamkan = to lend"
+     },
+     "why": {
+      "en": "pinjamkan goes in the right direction here.",
+      "ja": "pinjamkan は物や人の動く向きに合っています。",
+      "ja_en": "pinjamkan matches the direction things or people move."
+     }
+    },
+    {
+     "text": "pinjam",
+     "meaning": {
+      "en": "pinjam = to borrow",
+      "ja": "pinjam ＝ 借りる",
+      "ja_en": "pinjam = to borrow"
+     },
+     "why": {
+      "en": "pinjam goes the other way.",
+      "ja": "pinjam では向きが反対です。",
+      "ja_en": "With pinjam the direction is reversed."
+     }
+    },
+    {
+     "text": "ambil",
+     "meaning": {
+      "en": "ambil = to get, to pick up",
+      "ja": "ambil ＝ 取る、取りに行く",
+      "ja_en": "ambil = to take, go get"
+     },
+     "why": {
+      "en": "ambil goes the other way.",
+      "ja": "ambil では向きが反対です。",
+      "ja_en": "With ambil the direction is reversed."
+     }
+    }
+   ],
+   "rule": {
+    "en": "pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite.",
+    "ja": "pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。",
+    "ja_en": "pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite."
+   }
+  },
+  {
+   "id": "ms-giving-03",
+   "type": "choose",
+   "band": 2,
+   "topic": "things",
+   "context": "Paying at a stall",
+   "prompt": "Tolong beri wang ini ___ mak cik itu.",
+   "options": [
+    {
+     "text": "kepada",
+     "meaning": {
+      "en": "kepada = to, for the receiver",
+      "ja": "kepada ＝ （人）に",
+      "ja_en": "kepada = to (a person)"
+     },
+     "why": {
+      "en": "The person and the thing are in the right order.",
+      "ja": "人と物の順番が正しいです。",
+      "ja_en": "The order of person and thing is right."
+     }
+    },
+    {
+     "text": "daripada",
+     "meaning": {
+      "en": "daripada = from, of a giver",
+      "ja": "daripada ＝ （人）から",
+      "ja_en": "daripada = from (a person)"
+     },
+     "why": {
+      "en": "daripada goes the other way.",
+      "ja": "daripada では向きが反対です。",
+      "ja_en": "With daripada the direction is reversed."
+     }
+    },
+    {
+     "text": "dari",
+     "meaning": {
+      "en": "dari = from a place or time",
+      "ja": "dari ＝ （場所・時間）から",
+      "ja_en": "dari = from (place, time)"
+     },
+     "why": {
+      "en": "dari goes the other way.",
+      "ja": "dari では向きが反対です。",
+      "ja_en": "With dari the direction is reversed."
+     }
+    }
+   ],
+   "rule": {
+    "en": "beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya.",
+    "ja": "beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。",
+    "ja_en": "With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya."
+   }
+  },
+  {
+   "id": "ms-giving-04",
+   "type": "fix",
+   "band": 2,
+   "topic": "things",
+   "context": "Handing out snacks",
+   "sentence": "Dia beri sebiji oren [daripada] setiap murid.",
+   "options": [
+    {
+     "text": "kepada",
+     "meaning": {
+      "en": "kepada = to, for the receiver",
+      "ja": "kepada ＝ （人）に",
+      "ja_en": "kepada = to (a person)"
+     },
+     "why": {
+      "en": "The person and the thing are in the right order.",
+      "ja": "人と物の順番が正しいです。",
+      "ja_en": "The order of person and thing is right."
+     }
+    },
+    {
+     "text": "dari",
+     "meaning": {
+      "en": "dari = from a place or time",
+      "ja": "dari ＝ （場所・時間）から",
+      "ja_en": "dari = from (place, time)"
+     },
+     "why": {
+      "en": "dari goes the other way.",
+      "ja": "dari では向きが反対です。",
+      "ja_en": "With dari the direction is reversed."
+     }
+    },
+    {
+     "text": "untuk",
+     "meaning": {
+      "en": "untuk = for the good of",
+      "ja": "untuk ＝ 〜のために",
+      "ja_en": "untuk = for the sake of"
+     },
+     "why": {
+      "en": "untuk means \"for the good of\". The person who receives takes kepada.",
+      "ja": "untuk は「〜のために」です。もらう人には kepada を使います。",
+      "ja_en": "untuk is \"for the sake of\". The receiver takes kepada."
+     }
+    }
+   ],
+   "corrected": "Dia beri sebiji oren kepada setiap murid.",
+   "rule": {
+    "en": "beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya.",
+    "ja": "beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。",
+    "ja_en": "With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya."
+   }
+  },
+  {
+   "id": "ms-giving-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "things",
+   "context": "After work",
+   "prompt": "Pukul lima nanti saya kena ___ anak di sekolah.",
+   "options": [
+    {
+     "text": "jemput",
+     "meaning": {
+      "en": "jemput = to fetch, to invite",
+      "ja": "jemput ＝ 迎えに行く、招く",
+      "ja_en": "jemput = to pick up, invite"
+     },
+     "why": {
+      "en": "jemput goes in the right direction here.",
+      "ja": "jemput は物や人の動く向きに合っています。",
+      "ja_en": "jemput matches the direction things or people move."
+     }
+    },
+    {
+     "text": "jual",
+     "meaning": {
+      "en": "jual = to sell",
+      "ja": "jual ＝ 売る",
+      "ja_en": "jual = to sell"
+     },
+     "why": {
+      "en": "jual means something else here.",
+      "ja": "jual はここでは意味がちがいます。",
+      "ja_en": "jual means something else here."
+     }
+    },
+    {
+     "text": "tinggal",
+     "meaning": {
+      "en": "tinggal = to stay, to be left",
+      "ja": "tinggal ＝ 残る、住む",
+      "ja_en": "tinggal = to remain, live"
+     },
+     "why": {
+      "en": "tinggal means something else here.",
+      "ja": "tinggal はここでは意味がちがいます。",
+      "ja_en": "tinggal means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite.",
+    "ja": "pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。",
+    "ja_en": "pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite."
+   }
+  },
+  {
+   "id": "ms-giving-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "things",
+   "context": "A flat near the LRT",
+   "prompt": "Encik Raj ada dua buah rumah. Dia ___ satu daripadanya kepada pelajar.",
+   "options": [
+    {
+     "text": "sewakan",
+     "meaning": {
+      "en": "sewakan = to rent out",
+      "ja": "sewakan ＝ （お金を取って）貸す",
+      "ja_en": "sewakan = to rent out"
+     },
+     "why": {
+      "en": "sewakan goes in the right direction here.",
+      "ja": "sewakan は物や人の動く向きに合っています。",
+      "ja_en": "sewakan matches the direction things or people move."
+     }
+    },
+    {
+     "text": "sewa",
+     "meaning": {
+      "en": "sewa = to rent from someone",
+      "ja": "sewa ＝ （お金を払って）借りる",
+      "ja_en": "sewa = to rent (pay)"
+     },
+     "why": {
+      "en": "sewa goes the other way.",
+      "ja": "sewa では向きが反対です。",
+      "ja_en": "With sewa the direction is reversed."
+     }
+    },
+    {
+     "text": "beli",
+     "meaning": {
+      "en": "beli = to buy",
+      "ja": "beli ＝ 買う",
+      "ja_en": "beli = to buy"
+     },
+     "why": {
+      "en": "beli goes the other way.",
+      "ja": "beli では向きが反対です。",
+      "ja_en": "With beli the direction is reversed."
+     }
+    }
+   ],
+   "rule": {
+    "en": "pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite.",
+    "ja": "pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。",
+    "ja_en": "pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite."
+   }
+  },
+  {
+   "id": "ms-giving-07",
+   "type": "choose",
+   "band": 3,
+   "topic": "things",
+   "context": "Asking a neighbour about her curry",
+   "prompt": "Boleh Puan beri ___?",
+   "options": [
+    {
+     "text": "saya resipi itu",
+     "meaning": {
+      "en": "saya resipi itu = me that recipe",
+      "ja": "saya resipi itu ＝ 私にそのレシピを",
+      "ja_en": "saya resipi itu = me that recipe"
+     },
+     "why": {
+      "en": "The person and the thing are in the right order.",
+      "ja": "人と物の順番が正しいです。",
+      "ja_en": "The order of person and thing is right."
+     }
+    },
+    {
+     "text": "resipi itu saya",
+     "meaning": {
+      "en": "resipi itu saya = that recipe me, without kepada",
+      "ja": "resipi itu saya ＝ 「私に」の kepada がない形",
+      "ja_en": "resipi itu saya = \"to me\" lacking kepada"
+     },
+     "why": {
+      "en": "The thing comes first here, so kepada is needed before the person.",
+      "ja": "物が先なので、人の前に kepada が必要です。",
+      "ja_en": "The thing comes first, so kepada is needed before the person."
+     }
+    },
+    {
+     "text": "untuk saya resipi",
+     "meaning": {
+      "en": "untuk saya resipi = for me recipe, a wrong order",
+      "ja": "untuk saya resipi ＝ まちがった語順",
+      "ja_en": "untuk saya resipi = wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    }
+   ],
+   "rule": {
+    "en": "beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya.",
+    "ja": "beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。",
+    "ja_en": "With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya."
+   }
+  },
+  {
+   "id": "ms-giving-08",
+   "type": "fix",
+   "band": 3,
+   "topic": "things",
+   "context": "Talking about a car",
+   "sentence": "Kami tidak ada kereta, jadi kami [sewakan] kereta untuk dua hari.",
+   "options": [
+    {
+     "text": "sewa",
+     "meaning": {
+      "en": "sewa = to rent from someone",
+      "ja": "sewa ＝ （お金を払って）借りる",
+      "ja_en": "sewa = to rent (pay)"
+     },
+     "why": {
+      "en": "sewa goes in the right direction here.",
+      "ja": "sewa は物や人の動く向きに合っています。",
+      "ja_en": "sewa matches the direction things or people move."
+     }
+    },
+    {
+     "text": "jual",
+     "meaning": {
+      "en": "jual = to sell",
+      "ja": "jual ＝ 売る",
+      "ja_en": "jual = to sell"
+     },
+     "why": {
+      "en": "jual means something else here.",
+      "ja": "jual はここでは意味がちがいます。",
+      "ja_en": "jual means something else here."
+     }
+    },
+    {
+     "text": "pinjamkan",
+     "meaning": {
+      "en": "pinjamkan = to lend",
+      "ja": "pinjamkan ＝ 貸す",
+      "ja_en": "pinjamkan = to lend"
+     },
+     "why": {
+      "en": "pinjamkan goes the other way.",
+      "ja": "pinjamkan では向きが反対です。",
+      "ja_en": "With pinjamkan the direction is reversed."
+     }
+    }
+   ],
+   "corrected": "Kami tidak ada kereta, jadi kami sewa kereta untuk dua hari.",
+   "rule": {
+    "en": "pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite.",
+    "ja": "pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。",
+    "ja_en": "pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite."
+   }
+  },
+  {
+   "id": "ms-giving-09",
+   "type": "choose",
+   "band": 4,
+   "topic": "things",
+   "context": "A letter about a parcel",
+   "prompt": "Sila ___ barang yang rosak itu kepada kami dalam masa tujuh hari.",
+   "options": [
+    {
+     "text": "pulangkan",
+     "meaning": {
+      "en": "pulangkan = to give back",
+      "ja": "pulangkan ＝ 返す",
+      "ja_en": "pulangkan = to give back"
+     },
+     "why": {
+      "en": "pulangkan goes in the right direction here.",
+      "ja": "pulangkan は物や人の動く向きに合っています。",
+      "ja_en": "pulangkan matches the direction things or people move."
+     }
+    },
+    {
+     "text": "pinjam",
+     "meaning": {
+      "en": "pinjam = to borrow",
+      "ja": "pinjam ＝ 借りる",
+      "ja_en": "pinjam = to borrow"
+     },
+     "why": {
+      "en": "pinjam goes the other way.",
+      "ja": "pinjam では向きが反対です。",
+      "ja_en": "With pinjam the direction is reversed."
+     }
+    },
+    {
+     "text": "ambil",
+     "meaning": {
+      "en": "ambil = to get, to pick up",
+      "ja": "ambil ＝ 取る、取りに行く",
+      "ja_en": "ambil = to take, go get"
+     },
+     "why": {
+      "en": "ambil goes the other way.",
+      "ja": "ambil では向きが反対です。",
+      "ja_en": "With ambil the direction is reversed."
+     }
+    }
+   ],
+   "rule": {
+    "en": "pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite.",
+    "ja": "pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。",
+    "ja_en": "pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite."
+   }
+  },
+  {
+   "id": "ms-giving-10",
+   "type": "fix",
+   "band": 4,
+   "topic": "things",
+   "context": "A minute of thanks",
+   "sentence": "Sijil penghargaan disampaikan [daripada] semua peserta pada akhir kursus.",
+   "options": [
+    {
+     "text": "kepada",
+     "meaning": {
+      "en": "kepada = to, for the receiver",
+      "ja": "kepada ＝ （人）に",
+      "ja_en": "kepada = to (a person)"
+     },
+     "why": {
+      "en": "The person and the thing are in the right order.",
+      "ja": "人と物の順番が正しいです。",
+      "ja_en": "The order of person and thing is right."
+     }
+    },
+    {
+     "text": "dari",
+     "meaning": {
+      "en": "dari = from a place or time",
+      "ja": "dari ＝ （場所・時間）から",
+      "ja_en": "dari = from (place, time)"
+     },
+     "why": {
+      "en": "dari goes the other way.",
+      "ja": "dari では向きが反対です。",
+      "ja_en": "With dari the direction is reversed."
+     }
+    },
+    {
+     "text": "untuk",
+     "meaning": {
+      "en": "untuk = for the good of",
+      "ja": "untuk ＝ 〜のために",
+      "ja_en": "untuk = for the sake of"
+     },
+     "why": {
+      "en": "untuk means \"for the good of\". The person who receives takes kepada.",
+      "ja": "untuk は「〜のために」です。もらう人には kepada を使います。",
+      "ja_en": "untuk is \"for the sake of\". The receiver takes kepada."
+     }
+    }
+   ],
+   "corrected": "Sijil penghargaan disampaikan kepada semua peserta pada akhir kursus.",
+   "rule": {
+    "en": "beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya.",
+    "ja": "beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。",
+    "ja_en": "With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya."
+   }
+  },
+  {
+   "id": "ms-giving-11",
+   "type": "build",
+   "band": 2,
+   "topic": "things",
+   "context": "At the office library",
+   "target": "Tolong pulangkan buku itu kepada Kak Ina.",
+   "distractors": [
+    "dari",
+    "pinjam"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "beri or bagi takes the person first: beri saya buku. With the thing first, add kepada: beri buku kepada saya.",
+    "ja": "beri や bagi は人が先です：beri saya buku。物が先なら kepada をつけます：beri buku kepada saya。",
+    "ja_en": "With beri/bagi the person comes first: beri saya buku. If the thing comes first, add kepada: beri buku kepada saya."
+   }
+  },
+  {
+   "id": "ms-giving-12",
+   "type": "build",
+   "band": 4,
+   "topic": "things",
+   "context": "Preparing for a site visit",
+   "target": "Pemandu kami akan menjemput tuan di lapangan terbang.",
+   "distractors": [
+    "menghantarkan",
+    "meminjam"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "pinjam = borrow. pinjamkan = lend. bawa = bring or take. ambil = get. hantar = send, take someone there. jemput = fetch, invite.",
+    "ja": "pinjam＝借りる。pinjamkan＝貸す。bawa＝持って行く・来る。ambil＝取る。hantar＝送る。jemput＝迎えに行く、招く。",
+    "ja_en": "pinjam = borrow. pinjamkan = lend. bawa = carry there/here. ambil = take. hantar = send. jemput = pick up, invite."
+   }
+  },
+  {
+   "id": "ms-giving-13",
+   "type": "choose",
+   "band": 2,
+   "topic": "favours",
+   "context": "Moving a cupboard",
+   "prompt": "Boleh awak ___ almari ini? Berat.",
+   "options": [
+    {
+     "text": "bantu saya angkat",
+     "meaning": {
+      "en": "bantu saya angkat = help me lift",
+      "ja": "bantu saya angkat ＝ 私が持ち上げるのを手伝う",
+      "ja_en": "bantu saya angkat = help me lift"
+     },
+     "why": {
+      "en": "bantu saya angkat shows clearly who does it for whom.",
+      "ja": "bantu saya angkat なら、だれがだれのためにするかはっきりします。",
+      "ja_en": "bantu saya angkat makes clear who does it for whom."
+     }
+    },
+    {
+     "text": "bantu angkat saya",
+     "meaning": {
+      "en": "bantu angkat saya = help lift me up",
+      "ja": "bantu angkat saya ＝ 私を持ち上げるのを手伝う",
+      "ja_en": "bantu angkat saya = help lift me up"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    },
+    {
+     "text": "bantu kepada saya",
+     "meaning": {
+      "en": "bantu kepada saya = help to me, not said",
+      "ja": "bantu kepada saya ＝ kepada は使わない",
+      "ja_en": "bantu kepada saya = kepada isn't used"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-14",
+   "type": "choose",
+   "band": 2,
+   "topic": "favours",
+   "context": "Going to the shop for a colleague",
+   "prompt": "Awak nak ke kedai? Tolong ___ saya sebotol air.",
+   "options": [
+    {
+     "text": "belikan",
+     "meaning": {
+      "en": "belikan = to buy for someone",
+      "ja": "belikan ＝ 〜に買ってあげる",
+      "ja_en": "belikan = to buy for someone"
+     },
+     "why": {
+      "en": "belikan shows clearly who does it for whom.",
+      "ja": "belikan なら、だれがだれのためにするかはっきりします。",
+      "ja_en": "belikan makes clear who does it for whom."
+     }
+    },
+    {
+     "text": "belikan untuk",
+     "meaning": {
+      "en": "belikan untuk = two ways of saying \"for\", together",
+      "ja": "belikan untuk ＝ 「〜のために」が二重になった形",
+      "ja_en": "belikan untuk = \"for\" said twice"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    },
+    {
+     "text": "jual",
+     "meaning": {
+      "en": "jual = to sell",
+      "ja": "jual ＝ 売る",
+      "ja_en": "jual = to sell"
+     },
+     "why": {
+      "en": "jual means something else here.",
+      "ja": "jual はここでは意味がちがいます。",
+      "ja_en": "jual means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-15",
+   "type": "choose",
+   "band": 2,
+   "topic": "favours",
+   "context": "Your hands are full",
+   "prompt": "Tolong ___ saya pintu itu, boleh?",
+   "options": [
+    {
+     "text": "bukakan",
+     "meaning": {
+      "en": "bukakan = to open for someone",
+      "ja": "bukakan ＝ 〜に開けてあげる",
+      "ja_en": "bukakan = to open for someone"
+     },
+     "why": {
+      "en": "bukakan shows clearly who does it for whom.",
+      "ja": "bukakan なら、だれがだれのためにするかはっきりします。",
+      "ja_en": "bukakan makes clear who does it for whom."
+     }
+    },
+    {
+     "text": "terbuka",
+     "meaning": {
+      "en": "terbuka = open, in an open state",
+      "ja": "terbuka ＝ 開いている",
+      "ja_en": "terbuka = open"
+     },
+     "why": {
+      "en": "terbuka means something else here.",
+      "ja": "terbuka はここでは意味がちがいます。",
+      "ja_en": "terbuka means something else here."
+     }
+    },
+    {
+     "text": "buka kepada",
+     "meaning": {
+      "en": "buka kepada = open to, not said for a person",
+      "ja": "buka kepada ＝ 人には使わない形",
+      "ja_en": "buka kepada = not used for a person"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "favours",
+   "context": "Talking about a grandmother",
+   "prompt": "Nenek selalu ___ kami bubur bila kami demam.",
+   "options": [
+    {
+     "text": "masakkan",
+     "meaning": {
+      "en": "masakkan = to cook for someone",
+      "ja": "masakkan ＝ 〜に作ってあげる",
+      "ja_en": "masakkan = to cook for someone"
+     },
+     "why": {
+      "en": "masakkan shows clearly who does it for whom.",
+      "ja": "masakkan なら、だれがだれのためにするかはっきりします。",
+      "ja_en": "masakkan makes clear who does it for whom."
+     }
+    },
+    {
+     "text": "masakan",
+     "meaning": {
+      "en": "masakan = cooking, a dish",
+      "ja": "masakan ＝ 料理",
+      "ja_en": "masakan = cooking"
+     },
+     "why": {
+      "en": "masakan means something else here.",
+      "ja": "masakan はここでは意味がちがいます。",
+      "ja_en": "masakan means something else here."
+     }
+    },
+    {
+     "text": "dimasak",
+     "meaning": {
+      "en": "dimasak = cooked by someone",
+      "ja": "dimasak ＝ 料理された",
+      "ja_en": "dimasak = cooked (by someone)"
+     },
+     "why": {
+      "en": "dimasak means something else here.",
+      "ja": "dimasak はここでは意味がちがいます。",
+      "ja_en": "dimasak means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "favours",
+   "context": "Reading at bedtime",
+   "prompt": "Setiap malam ayah ___ kami sebuah cerita.",
+   "options": [
+    {
+     "text": "bacakan",
+     "meaning": {
+      "en": "bacakan = to read aloud to someone",
+      "ja": "bacakan ＝ 〜に読んであげる",
+      "ja_en": "bacakan = to read aloud to someone"
+     },
+     "why": {
+      "en": "bacakan shows clearly who does it for whom.",
+      "ja": "bacakan なら、だれがだれのためにするかはっきりします。",
+      "ja_en": "bacakan makes clear who does it for whom."
+     }
+    },
+    {
+     "text": "bacaan",
+     "meaning": {
+      "en": "bacaan = reading material",
+      "ja": "bacaan ＝ 読み物",
+      "ja_en": "bacaan = reading matter"
+     },
+     "why": {
+      "en": "bacaan means something else here.",
+      "ja": "bacaan はここでは意味がちがいます。",
+      "ja_en": "bacaan means something else here."
+     }
+    },
+    {
+     "text": "dibaca",
+     "meaning": {
+      "en": "dibaca = read by someone",
+      "ja": "dibaca ＝ 読まれた",
+      "ja_en": "dibaca = read (by someone)"
+     },
+     "why": {
+      "en": "dibaca means something else here.",
+      "ja": "dibaca はここでは意味がちがいます。",
+      "ja_en": "dibaca means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-18",
+   "type": "fix",
+   "band": 2,
+   "topic": "favours",
+   "context": "Thanking a colleague",
+   "sentence": "Terima kasih kerana [bantuan] saya semalam.",
+   "options": [
+    {
+     "text": "membantu",
+     "meaning": {
+      "en": "membantu = to help",
+      "ja": "membantu ＝ 手伝う",
+      "ja_en": "membantu = to help"
+     },
+     "why": {
+      "en": "membantu shows clearly who does it for whom.",
+      "ja": "membantu なら、だれがだれのためにするかはっきりします。",
+      "ja_en": "membantu makes clear who does it for whom."
+     }
+    },
+    {
+     "text": "dibantu",
+     "meaning": {
+      "en": "dibantu = helped by someone",
+      "ja": "dibantu ＝ 手伝ってもらった",
+      "ja_en": "dibantu = helped by someone"
+     },
+     "why": {
+      "en": "dibantu goes the other way.",
+      "ja": "dibantu では向きが反対です。",
+      "ja_en": "With dibantu the direction is reversed."
+     }
+    },
+    {
+     "text": "meminta bantuan",
+     "meaning": {
+      "en": "meminta bantuan = to ask for help",
+      "ja": "meminta bantuan ＝ 助けを求める",
+      "ja_en": "meminta bantuan = to ask for help"
+     },
+     "why": {
+      "en": "meminta bantuan goes the other way.",
+      "ja": "meminta bantuan では向きが反対です。",
+      "ja_en": "With meminta bantuan the direction is reversed."
+     }
+    }
+   ],
+   "corrected": "Terima kasih kerana membantu saya semalam.",
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-19",
+   "type": "fix",
+   "band": 3,
+   "topic": "favours",
+   "context": "Asking for help at a counter",
+   "sentence": "Boleh tolong [untuk saya isi] borang ini?",
+   "options": [
+    {
+     "text": "saya isi",
+     "meaning": {
+      "en": "saya isi = me fill in",
+      "ja": "saya isi ＝ 私が書き込む（のを）",
+      "ja_en": "saya isi = me fill in"
+     },
+     "why": {
+      "en": "saya isi shows clearly who does it for whom.",
+      "ja": "saya isi なら、だれがだれのためにするかはっきりします。",
+      "ja_en": "saya isi makes clear who does it for whom."
+     }
+    },
+    {
+     "text": "isi saya",
+     "meaning": {
+      "en": "isi saya = my contents; a wrong order",
+      "ja": "isi saya ＝ 「私の中身」、まちがった語順",
+      "ja_en": "isi saya = \"my contents\"; wrong order"
+     },
+     "why": {
+      "en": "The words are in the wrong order.",
+      "ja": "語順がちがいます。",
+      "ja_en": "The word order is wrong."
+     }
+    },
+    {
+     "text": "saya diisi",
+     "meaning": {
+      "en": "saya diisi = I am filled",
+      "ja": "saya diisi ＝ 私が満たされる",
+      "ja_en": "saya diisi = I am filled"
+     },
+     "why": {
+      "en": "After the person, use the plain verb, not saya diisi.",
+      "ja": "人の後は動詞のもとの形で、saya diisi ではありません。",
+      "ja_en": "After the person use the plain verb, not saya diisi."
+     }
+    }
+   ],
+   "corrected": "Boleh tolong saya isi borang ini?",
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-20",
+   "type": "choose",
+   "band": 4,
+   "topic": "favours",
+   "context": "A formal letter of thanks",
+   "prompt": "Kami mengucapkan terima kasih ___ yang telah diberikan.",
+   "options": [
+    {
+     "text": "atas bantuan",
+     "meaning": {
+      "en": "atas bantuan = for the help",
+      "ja": "atas bantuan ＝ 手伝いに対して",
+      "ja_en": "atas bantuan = for the help"
+     },
+     "why": {
+      "en": "atas bantuan shows clearly who does it for whom.",
+      "ja": "atas bantuan なら、だれがだれのためにするかはっきりします。",
+      "ja_en": "atas bantuan makes clear who does it for whom."
+     }
+    },
+    {
+     "text": "kerana membantu",
+     "meaning": {
+      "en": "kerana membantu = because you helped",
+      "ja": "kerana membantu ＝ 手伝ってくれたので",
+      "ja_en": "kerana membantu = because (you) helped"
+     },
+     "why": {
+      "en": "kerana membantu needs a doer who helped. yang telah diberikan describes the noun bantuan.",
+      "ja": "kerana membantu は「だれが手伝ったか」を言う形です。yang telah diberikan は名詞 bantuan を説明します。",
+      "ja_en": "kerana membantu states who helped. yang telah diberikan describes the noun bantuan."
+     }
+    },
+    {
+     "text": "untuk dibantu",
+     "meaning": {
+      "en": "untuk dibantu = in order to be helped",
+      "ja": "untuk dibantu ＝ 手伝ってもらうために",
+      "ja_en": "untuk dibantu = in order to be helped"
+     },
+     "why": {
+      "en": "untuk dibantu goes the other way.",
+      "ja": "untuk dibantu では向きが反対です。",
+      "ja_en": "With untuk dibantu the direction is reversed."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "favours",
+   "context": "Asking a client politely",
+   "prompt": "Kami amat berbesar hati sekiranya pihak tuan ___ mengisi soal selidik ini.",
+   "options": [
+    {
+     "text": "sudi",
+     "meaning": {
+      "en": "sudi = to be willing, polite",
+      "ja": "sudi ＝ （快く）〜してくださる",
+      "ja_en": "sudi = to be willing (polite)"
+     },
+     "why": {
+      "en": "sudi shows clearly who does it for whom.",
+      "ja": "sudi なら、だれがだれのためにするかはっきりします。",
+      "ja_en": "sudi makes clear who does it for whom."
+     }
+    },
+    {
+     "text": "suruh",
+     "meaning": {
+      "en": "suruh = to tell someone to do",
+      "ja": "suruh ＝ 〜するように言う",
+      "ja_en": "suruh = to tell to do"
+     },
+     "why": {
+      "en": "suruh goes the other way.",
+      "ja": "suruh では向きが反対です。",
+      "ja_en": "With suruh the direction is reversed."
+     }
+    },
+    {
+     "text": "paksa",
+     "meaning": {
+      "en": "paksa = to force",
+      "ja": "paksa ＝ 無理にさせる",
+      "ja_en": "paksa = to force"
+     },
+     "why": {
+      "en": "paksa goes the other way.",
+      "ja": "paksa では向きが反対です。",
+      "ja_en": "With paksa the direction is reversed."
+     }
+    }
+   ],
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-22",
+   "type": "build",
+   "band": 2,
+   "topic": "favours",
+   "context": "On a busy morning",
+   "target": "Boleh tolong saya cari fail biru itu?",
+   "distractors": [
+    "kepada",
+    "mencari"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-23",
+   "type": "build",
+   "band": 3,
+   "topic": "favours",
+   "context": "Talking about a kind friend",
+   "target": "Farid tolong hantarkan saya ke klinik semalam.",
+   "distractors": [
+    "menjemputkan",
+    "kepada"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-24",
+   "type": "build",
+   "band": 4,
+   "topic": "favours",
+   "context": "Ending a letter",
+   "target": "Segala bantuan pihak tuan amat kami hargai.",
+   "distractors": [
+    "membantu",
+    "menghargai"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "tolong or bantu + person + verb. -kan or untuk says who it is for: belikan saya, beli untuk saya.",
+    "ja": "tolong・bantu ＋ 人 ＋ 動詞。だれのためかは -kan か untuk で言います：belikan saya、beli untuk saya。",
+    "ja_en": "tolong/bantu + person + verb. For whom: -kan or untuk: belikan saya, beli untuk saya."
+   }
+  },
+  {
+   "id": "ms-giving-25",
+   "type": "choose",
+   "band": 2,
+   "topic": "letting",
+   "context": "Talking about a strict mother",
+   "prompt": "Emak tidak ___ saya keluar malam.",
+   "options": [
+    {
+     "text": "benarkan",
+     "meaning": {
+      "en": "benarkan = to allow",
+      "ja": "benarkan ＝ 許す",
+      "ja_en": "benarkan = to permit"
+     },
+     "why": {
+      "en": "benarkan fits how much choice the person had.",
+      "ja": "benarkan は、その人に選ぶ自由があったかどうかに合っています。",
+      "ja_en": "benarkan fits whether the person had freedom to choose."
+     }
+    },
+    {
+     "text": "paksa",
+     "meaning": {
+      "en": "paksa = to force",
+      "ja": "paksa ＝ 無理にさせる",
+      "ja_en": "paksa = to force"
+     },
+     "why": {
+      "en": "paksa would mean that she pushes me to go out. The sentence says she stops me.",
+      "ja": "paksa だと、無理に外出させないという意味になります。ここでは止めています。",
+      "ja_en": "paksa would be about forcing one to go out. Here she stops it."
+     }
+    },
+    {
+     "text": "minta",
+     "meaning": {
+      "en": "minta = to ask for",
+      "ja": "minta ＝ 頼む",
+      "ja_en": "minta = to request"
+     },
+     "why": {
+      "en": "minta means something else here.",
+      "ja": "minta はここでは意味がちがいます。",
+      "ja_en": "minta means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-26",
+   "type": "choose",
+   "band": 2,
+   "topic": "letting",
+   "context": "Talking about a doctor",
+   "prompt": "Doktor ___ saya minum banyak air. Saya ikut nasihatnya.",
+   "options": [
+    {
+     "text": "suruh",
+     "meaning": {
+      "en": "suruh = to tell someone to do",
+      "ja": "suruh ＝ 〜するように言う",
+      "ja_en": "suruh = to tell to do"
+     },
+     "why": {
+      "en": "suruh fits how much choice the person had.",
+      "ja": "suruh は、その人に選ぶ自由があったかどうかに合っています。",
+      "ja_en": "suruh fits whether the person had freedom to choose."
+     }
+    },
+    {
+     "text": "larang",
+     "meaning": {
+      "en": "larang = to forbid",
+      "ja": "larang ＝ 禁じる",
+      "ja_en": "larang = to forbid"
+     },
+     "why": {
+      "en": "larang says the opposite of what happened.",
+      "ja": "larang だと、事実と反対になります。",
+      "ja_en": "larang is the opposite of the facts."
+     }
+    },
+    {
+     "text": "paksa",
+     "meaning": {
+      "en": "paksa = to force",
+      "ja": "paksa ＝ 無理にさせる",
+      "ja_en": "paksa = to force"
+     },
+     "why": {
+      "en": "paksa is too strong. Nobody was made to do it.",
+      "ja": "paksa は強すぎます。無理にさせたのではありません。",
+      "ja_en": "paksa is too strong. No one was forced."
+     }
+    }
+   ],
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-27",
+   "type": "choose",
+   "band": 3,
+   "topic": "letting",
+   "context": "The food is hot",
+   "prompt": "___ sup itu sejuk dahulu.",
+   "options": [
+    {
+     "text": "Biarkan",
+     "meaning": {
+      "en": "Biarkan = to leave as it is",
+      "ja": "Biarkan ＝ そのままにする",
+      "ja_en": "Biarkan = to leave as is"
+     },
+     "why": {
+      "en": "Biarkan fits how much choice the person had.",
+      "ja": "Biarkan は、その人に選ぶ自由があったかどうかに合っています。",
+      "ja_en": "Biarkan fits whether the person had freedom to choose."
+     }
+    },
+    {
+     "text": "Suruh",
+     "meaning": {
+      "en": "Suruh = to tell someone to do",
+      "ja": "Suruh ＝ 〜するように言う",
+      "ja_en": "Suruh = to tell to do"
+     },
+     "why": {
+      "en": "Suruh means something else here.",
+      "ja": "Suruh はここでは意味がちがいます。",
+      "ja_en": "Suruh means something else here."
+     }
+    },
+    {
+     "text": "Benarkan",
+     "meaning": {
+      "en": "Benarkan = to allow",
+      "ja": "Benarkan ＝ 許す",
+      "ja_en": "Benarkan = to permit"
+     },
+     "why": {
+      "en": "Benarkan is for people and rules. Soup doesn't ask for permission.",
+      "ja": "Benarkan は人や規則に使います。スープは許可を求めません。",
+      "ja_en": "Benarkan is for people and rules. Soup doesn't ask permission."
+     }
+    }
+   ],
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-28",
+   "type": "choose",
+   "band": 3,
+   "topic": "letting",
+   "context": "A child who hates carrots",
+   "prompt": "Dia menangis, tetapi ayahnya tetap ___ dia makan lobak merah.",
+   "options": [
+    {
+     "text": "memaksa",
+     "meaning": {
+      "en": "memaksa = to force",
+      "ja": "memaksa ＝ 無理にさせる",
+      "ja_en": "memaksa = to force"
+     },
+     "why": {
+      "en": "memaksa fits how much choice the person had.",
+      "ja": "memaksa は、その人に選ぶ自由があったかどうかに合っています。",
+      "ja_en": "memaksa fits whether the person had freedom to choose."
+     }
+    },
+    {
+     "text": "membiarkan",
+     "meaning": {
+      "en": "membiarkan = to leave as it is",
+      "ja": "membiarkan ＝ そのままにする",
+      "ja_en": "membiarkan = to leave as is"
+     },
+     "why": {
+      "en": "With membiarkan the person had a choice or wanted it. That doesn't fit.",
+      "ja": "membiarkan だと、本人が望んだことになり、合いません。",
+      "ja_en": "membiarkan would mean the person wanted it. It doesn't fit."
+     }
+    },
+    {
+     "text": "membenarkan",
+     "meaning": {
+      "en": "membenarkan = to allow",
+      "ja": "membenarkan ＝ 許す",
+      "ja_en": "membenarkan = to permit"
+     },
+     "why": {
+      "en": "With membenarkan the person had a choice or wanted it. That doesn't fit.",
+      "ja": "membenarkan だと、本人が望んだことになり、合いません。",
+      "ja_en": "membenarkan would mean the person wanted it. It doesn't fit."
+     }
+    }
+   ],
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-29",
+   "type": "fix",
+   "band": 2,
+   "topic": "letting",
+   "context": "At a reception desk",
+   "sentence": "Encik Lim suruh kami [penunggu] di lobi.",
+   "options": [
+    {
+     "text": "tunggu",
+     "meaning": {
+      "en": "tunggu = to wait",
+      "ja": "tunggu ＝ 待つ",
+      "ja_en": "tunggu = to wait"
+     },
+     "why": {
+      "en": "tunggu fits how much choice the person had.",
+      "ja": "tunggu は、その人に選ぶ自由があったかどうかに合っています。",
+      "ja_en": "tunggu fits whether the person had freedom to choose."
+     }
+    },
+    {
+     "text": "ditunggu",
+     "meaning": {
+      "en": "ditunggu = waited for by someone",
+      "ja": "ditunggu ＝ 待たれている",
+      "ja_en": "ditunggu = awaited"
+     },
+     "why": {
+      "en": "After the person, use the plain verb, not ditunggu.",
+      "ja": "人の後は動詞のもとの形で、ditunggu ではありません。",
+      "ja_en": "After the person use the plain verb, not ditunggu."
+     }
+    },
+    {
+     "text": "menunggui",
+     "meaning": {
+      "en": "menunggui = to watch over a place",
+      "ja": "menunggui ＝ （場所の）番をする",
+      "ja_en": "menunggui = to watch over (a place)"
+     },
+     "why": {
+      "en": "This form isn't used in Malay.",
+      "ja": "マレー語にこの形はありません。",
+      "ja_en": "This form doesn't exist in Malay."
+     }
+    }
+   ],
+   "corrected": "Encik Lim suruh kami tunggu di lobi.",
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-30",
+   "type": "fix",
+   "band": 3,
+   "topic": "letting",
+   "context": "Talking about a guard",
+   "sentence": "Pengawal itu tidak benarkan kami [memasukkan] ke dalam bangunan.",
+   "options": [
+    {
+     "text": "masuk",
+     "meaning": {
+      "en": "masuk = to go in",
+      "ja": "masuk ＝ 入る",
+      "ja_en": "masuk = to go in"
+     },
+     "why": {
+      "en": "masuk fits how much choice the person had.",
+      "ja": "masuk は、その人に選ぶ自由があったかどうかに合っています。",
+      "ja_en": "masuk fits whether the person had freedom to choose."
+     }
+    },
+    {
+     "text": "dimasuki",
+     "meaning": {
+      "en": "dimasuki = entered by someone",
+      "ja": "dimasuki ＝ 入られた",
+      "ja_en": "dimasuki = entered (by someone)"
+     },
+     "why": {
+      "en": "After the person, use the plain verb, not dimasuki.",
+      "ja": "人の後は動詞のもとの形で、dimasuki ではありません。",
+      "ja_en": "After the person use the plain verb, not dimasuki."
+     }
+    },
+    {
+     "text": "kemasukan",
+     "meaning": {
+      "en": "kemasukan = entry, admission",
+      "ja": "kemasukan ＝ 入ること、入場",
+      "ja_en": "kemasukan = entry"
+     },
+     "why": {
+      "en": "After the person, use the plain verb, not kemasukan.",
+      "ja": "人の後は動詞のもとの形で、kemasukan ではありません。",
+      "ja_en": "After the person use the plain verb, not kemasukan."
+     }
+    }
+   ],
+   "corrected": "Pengawal itu tidak benarkan kami masuk ke dalam bangunan.",
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-31",
+   "type": "choose",
+   "band": 4,
+   "topic": "letting",
+   "context": "A company rule",
+   "prompt": "Syarikat ___ pekerja bekerja dari rumah dua hari seminggu.",
+   "options": [
+    {
+     "text": "membenarkan",
+     "meaning": {
+      "en": "membenarkan = to allow",
+      "ja": "membenarkan ＝ 許す",
+      "ja_en": "membenarkan = to permit"
+     },
+     "why": {
+      "en": "membenarkan fits how much choice the person had.",
+      "ja": "membenarkan は、その人に選ぶ自由があったかどうかに合っています。",
+      "ja_en": "membenarkan fits whether the person had freedom to choose."
+     }
+    },
+    {
+     "text": "memaksa",
+     "meaning": {
+      "en": "memaksa = to force",
+      "ja": "memaksa ＝ 無理にさせる",
+      "ja_en": "memaksa = to force"
+     },
+     "why": {
+      "en": "memaksa means they have no choice. Working from home is offered as a benefit here.",
+      "ja": "memaksa だと、選べないことになります。ここでは「してもよい」です。",
+      "ja_en": "memaksa would mean no choice. Here it's \"may\"."
+     }
+    },
+    {
+     "text": "melarang",
+     "meaning": {
+      "en": "melarang = to forbid",
+      "ja": "melarang ＝ 禁じる",
+      "ja_en": "melarang = to forbid"
+     },
+     "why": {
+      "en": "melarang says the opposite of what happened.",
+      "ja": "melarang だと、事実と反対になります。",
+      "ja_en": "melarang is the opposite of the facts."
+     }
+    }
+   ],
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-32",
+   "type": "choose",
+   "band": 4,
+   "topic": "letting",
+   "context": "A report on a problem that nobody fixed",
+   "prompt": "Kita tidak boleh ___ masalah ini berlarutan.",
+   "options": [
+    {
+     "text": "membiarkan",
+     "meaning": {
+      "en": "membiarkan = to leave as it is",
+      "ja": "membiarkan ＝ そのままにする",
+      "ja_en": "membiarkan = to leave as is"
+     },
+     "why": {
+      "en": "membiarkan fits how much choice the person had.",
+      "ja": "membiarkan は、その人に選ぶ自由があったかどうかに合っています。",
+      "ja_en": "membiarkan fits whether the person had freedom to choose."
+     }
+    },
+    {
+     "text": "memaksa",
+     "meaning": {
+      "en": "memaksa = to force",
+      "ja": "memaksa ＝ 無理にさせる",
+      "ja_en": "memaksa = to force"
+     },
+     "why": {
+      "en": "memaksa means something else here.",
+      "ja": "memaksa はここでは意味がちがいます。",
+      "ja_en": "memaksa means something else here."
+     }
+    },
+    {
+     "text": "menyuruh",
+     "meaning": {
+      "en": "menyuruh = to tell someone to do",
+      "ja": "menyuruh ＝ 〜するように言う",
+      "ja_en": "menyuruh = to tell to do"
+     },
+     "why": {
+      "en": "menyuruh means something else here.",
+      "ja": "menyuruh はここでは意味がちがいます。",
+      "ja_en": "menyuruh means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-33",
+   "type": "fix",
+   "band": 4,
+   "topic": "letting",
+   "context": "A notice on school trips",
+   "sentence": "Ibu bapa diminta [supaya membenarkan kepada] anak mereka menyertai lawatan ini.",
+   "options": [
+    {
+     "text": "membenarkan",
+     "meaning": {
+      "en": "membenarkan = to allow",
+      "ja": "membenarkan ＝ 許す",
+      "ja_en": "membenarkan = to permit"
+     },
+     "why": {
+      "en": "membenarkan fits how much choice the person had.",
+      "ja": "membenarkan は、その人に選ぶ自由があったかどうかに合っています。",
+      "ja_en": "membenarkan fits whether the person had freedom to choose."
+     }
+    },
+    {
+     "text": "dibenarkan",
+     "meaning": {
+      "en": "dibenarkan = allowed",
+      "ja": "dibenarkan ＝ 許された",
+      "ja_en": "dibenarkan = permitted"
+     },
+     "why": {
+      "en": "After the person, use the plain verb, not dibenarkan.",
+      "ja": "人の後は動詞のもとの形で、dibenarkan ではありません。",
+      "ja_en": "After the person use the plain verb, not dibenarkan."
+     }
+    },
+    {
+     "text": "kebenaran",
+     "meaning": {
+      "en": "kebenaran = permission; truth",
+      "ja": "kebenaran ＝ 許可、真実",
+      "ja_en": "kebenaran = permission; truth"
+     },
+     "why": {
+      "en": "After the person, use the plain verb, not kebenaran.",
+      "ja": "人の後は動詞のもとの形で、kebenaran ではありません。",
+      "ja_en": "After the person use the plain verb, not kebenaran."
+     }
+    }
+   ],
+   "corrected": "Ibu bapa diminta membenarkan anak mereka menyertai lawatan ini.",
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-34",
+   "type": "build",
+   "band": 2,
+   "topic": "letting",
+   "context": "Asking for a chance",
+   "target": "Tolong beri saya cuba sekali lagi.",
+   "distractors": [
+    "kepada",
+    "dicuba"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-35",
+   "type": "build",
+   "band": 3,
+   "topic": "letting",
+   "context": "Talking about a manager",
+   "target": "Pengurus suruh saya siapkan laporan itu dahulu.",
+   "distractors": [
+    "menyuruhkan",
+    "disiapkan"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-36",
+   "type": "build",
+   "band": 4,
+   "topic": "letting",
+   "context": "A rule at a pool",
+   "target": "Kanak-kanak tidak dibenarkan berenang tanpa pengawasan orang dewasa.",
+   "distractors": [
+    "membenarkan",
+    "melarang"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  },
+  {
+   "id": "ms-giving-37",
+   "type": "choose",
+   "band": 2,
+   "topic": "passed_on",
+   "context": "Passing on a message",
+   "prompt": "Tolong ___ Puan Lee yang saya lambat sikit.",
+   "options": [
+    {
+     "text": "beritahu",
+     "meaning": {
+      "en": "beritahu = to tell someone",
+      "ja": "beritahu ＝ （人に）伝える",
+      "ja_en": "beritahu = to tell (someone)"
+     },
+     "why": {
+      "en": "beritahu is the right word for this kind of speaking.",
+      "ja": "beritahu がこの場面の「言う・聞く・頼む」に合います。",
+      "ja_en": "beritahu fits the \"say/ask/request\" of this scene."
+     }
+    },
+    {
+     "text": "kata",
+     "meaning": {
+      "en": "kata = to say",
+      "ja": "kata ＝ 言う",
+      "ja_en": "kata = to say"
+     },
+     "why": {
+      "en": "kata can't take a person straight after it.",
+      "ja": "kata のすぐ後に人は置けません。",
+      "ja_en": "A person can't come right after kata."
+     }
+    },
+    {
+     "text": "bercakap",
+     "meaning": {
+      "en": "bercakap = to talk",
+      "ja": "bercakap ＝ 話す",
+      "ja_en": "bercakap = to talk"
+     },
+     "why": {
+      "en": "bercakap can't take a person straight after it.",
+      "ja": "bercakap のすぐ後に人は置けません。",
+      "ja_en": "A person can't come right after bercakap."
+     }
+    }
+   ],
+   "rule": {
+    "en": "kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act.",
+    "ja": "kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。",
+    "ja_en": "kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request."
+   }
+  },
+  {
+   "id": "ms-giving-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "passed_on",
+   "context": "At a bus stop",
+   "prompt": "Saya hendak ___, bas ini pergi ke Klang?",
+   "options": [
+    {
+     "text": "tanya",
+     "meaning": {
+      "en": "tanya = to ask a question",
+      "ja": "tanya ＝ 質問する",
+      "ja_en": "tanya = to ask (a question)"
+     },
+     "why": {
+      "en": "tanya is the right word for this kind of speaking.",
+      "ja": "tanya がこの場面の「言う・聞く・頼む」に合います。",
+      "ja_en": "tanya fits the \"say/ask/request\" of this scene."
+     }
+    },
+    {
+     "text": "minta",
+     "meaning": {
+      "en": "minta = to ask for",
+      "ja": "minta ＝ 頼む",
+      "ja_en": "minta = to request"
+     },
+     "why": {
+      "en": "minta is for a request. This is a question.",
+      "ja": "minta は依頼に使います。これは質問です。",
+      "ja_en": "minta is for requests. This is a question."
+     }
+    },
+    {
+     "text": "jawab",
+     "meaning": {
+      "en": "jawab = to answer",
+      "ja": "jawab ＝ 答える",
+      "ja_en": "jawab = to answer"
+     },
+     "why": {
+      "en": "jawab means something else here.",
+      "ja": "jawab はここでは意味がちがいます。",
+      "ja_en": "jawab means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act.",
+    "ja": "kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。",
+    "ja_en": "kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request."
+   }
+  },
+  {
+   "id": "ms-giving-39",
+   "type": "choose",
+   "band": 2,
+   "topic": "passed_on",
+   "context": "Hafiz rang you: \"Saya sakit.\" You tell your manager.",
+   "prompt": "Hafiz kata ___.",
+   "options": [
+    {
+     "text": "dia sakit",
+     "meaning": {
+      "en": "dia sakit = they are ill",
+      "ja": "dia sakit ＝ （本人が）病気だ",
+      "ja_en": "dia sakit = the person is ill"
+     },
+     "why": {
+      "en": "The words are changed to fit the person who passes them on.",
+      "ja": "伝える人の立場に合わせて言葉が変わっています。",
+      "ja_en": "The words are changed to the conveyer's viewpoint."
+     }
+    },
+    {
+     "text": "saya sakit",
+     "meaning": {
+      "en": "saya sakit = I am ill",
+      "ja": "saya sakit ＝ 私が病気だ",
+      "ja_en": "saya sakit = I am ill"
+     },
+     "why": {
+      "en": "These are the speaker's own words. When you pass them on, change them.",
+      "ja": "話した人の言葉のままです。伝えるときは変えます。",
+      "ja_en": "It's the speaker's own words. Change them when conveying."
+     }
+    },
+    {
+     "text": "awak sakit",
+     "meaning": {
+      "en": "awak sakit = you are ill",
+      "ja": "awak sakit ＝ あなたが病気だ",
+      "ja_en": "awak sakit = you are ill"
+     },
+     "why": {
+      "en": "awak sakit means something else here.",
+      "ja": "awak sakit はここでは意味がちがいます。",
+      "ja_en": "awak sakit means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When you pass words on, change saya to dia, and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini.",
+    "ja": "人の言葉を伝えるときは saya を dia に変え、日も変えます：\"Saya datang esok\" → Dia kata dia datang hari ini。",
+    "ja_en": "When conveying someone's words, change saya to dia and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini."
+   }
+  },
+  {
+   "id": "ms-giving-40",
+   "type": "choose",
+   "band": 3,
+   "topic": "passed_on",
+   "context": "A client on the phone",
+   "prompt": "Pelanggan itu ___ kami hantar katalog baharu.",
+   "options": [
+    {
+     "text": "minta",
+     "meaning": {
+      "en": "minta = to ask for",
+      "ja": "minta ＝ 頼む",
+      "ja_en": "minta = to request"
+     },
+     "why": {
+      "en": "minta is the right word for this kind of speaking.",
+      "ja": "minta がこの場面の「言う・聞く・頼む」に合います。",
+      "ja_en": "minta fits the \"say/ask/request\" of this scene."
+     }
+    },
+    {
+     "text": "tanya",
+     "meaning": {
+      "en": "tanya = to ask a question",
+      "ja": "tanya ＝ 質問する",
+      "ja_en": "tanya = to ask (a question)"
+     },
+     "why": {
+      "en": "tanya is for a question. This is a request.",
+      "ja": "tanya は質問に使います。これは依頼です。",
+      "ja_en": "tanya is for questions. This is a request."
+     }
+    },
+    {
+     "text": "jawab",
+     "meaning": {
+      "en": "jawab = to answer",
+      "ja": "jawab ＝ 答える",
+      "ja_en": "jawab = to answer"
+     },
+     "why": {
+      "en": "jawab means something else here.",
+      "ja": "jawab はここでは意味がちがいます。",
+      "ja_en": "jawab means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act.",
+    "ja": "kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。",
+    "ja_en": "kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request."
+   }
+  },
+  {
+   "id": "ms-giving-41",
+   "type": "choose",
+   "band": 3,
+   "topic": "passed_on",
+   "context": "A visitor asked, \"Kedai ini buka hari Ahad?\"",
+   "prompt": "Dia tanya ___ kedai kita buka hari Ahad.",
+   "options": [
+    {
+     "text": "sama ada",
+     "meaning": {
+      "en": "sama ada = whether",
+      "ja": "sama ada ＝ 〜かどうか",
+      "ja_en": "sama ada = whether"
+     },
+     "why": {
+      "en": "The words are changed to fit the person who passes them on.",
+      "ja": "伝える人の立場に合わせて言葉が変わっています。",
+      "ja_en": "The words are changed to the conveyer's viewpoint."
+     }
+    },
+    {
+     "text": "bahawa",
+     "meaning": {
+      "en": "bahawa = that, before a statement",
+      "ja": "bahawa ＝ 〜ということ",
+      "ja_en": "bahawa = that (before a statement)"
+     },
+     "why": {
+      "en": "bahawa means something else here.",
+      "ja": "bahawa はここでは意味がちがいます。",
+      "ja_en": "bahawa means something else here."
+     }
+    },
+    {
+     "text": "supaya",
+     "meaning": {
+      "en": "supaya = so that",
+      "ja": "supaya ＝ 〜するように",
+      "ja_en": "supaya = so that"
+     },
+     "why": {
+      "en": "supaya means something else here.",
+      "ja": "supaya はここでは意味がちがいます。",
+      "ja_en": "supaya means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When you pass words on, change saya to dia, and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini.",
+    "ja": "人の言葉を伝えるときは saya を dia に変え、日も変えます：\"Saya datang esok\" → Dia kata dia datang hari ini。",
+    "ja_en": "When conveying someone's words, change saya to dia and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini."
+   }
+  },
+  {
+   "id": "ms-giving-42",
+   "type": "choose",
+   "band": 3,
+   "topic": "passed_on",
+   "context": "The guard said, \"Jangan letak kereta di sini.\"",
+   "prompt": "Pengawal itu kata ___ letak kereta di sini.",
+   "options": [
+    {
+     "text": "jangan",
+     "meaning": {
+      "en": "jangan = don't",
+      "ja": "jangan ＝ 〜するな",
+      "ja_en": "jangan = don't"
+     },
+     "why": {
+      "en": "The words are changed to fit the person who passes them on.",
+      "ja": "伝える人の立場に合わせて言葉が変わっています。",
+      "ja_en": "The words are changed to the conveyer's viewpoint."
+     }
+    },
+    {
+     "text": "tidak",
+     "meaning": {
+      "en": "tidak = not",
+      "ja": "tidak ＝ 〜ない",
+      "ja_en": "tidak = not"
+     },
+     "why": {
+      "en": "tidak means something else here.",
+      "ja": "tidak はここでは意味がちがいます。",
+      "ja_en": "tidak means something else here."
+     }
+    },
+    {
+     "text": "bukan",
+     "meaning": {
+      "en": "bukan = not, before a noun",
+      "ja": "bukan ＝ （名詞）ではない",
+      "ja_en": "bukan = not (noun)"
+     },
+     "why": {
+      "en": "bukan means something else here.",
+      "ja": "bukan はここでは意味がちがいます。",
+      "ja_en": "bukan means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When you pass words on, change saya to dia, and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini.",
+    "ja": "人の言葉を伝えるときは saya を dia に変え、日も変えます：\"Saya datang esok\" → Dia kata dia datang hari ini。",
+    "ja_en": "When conveying someone's words, change saya to dia and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini."
+   }
+  },
+  {
+   "id": "ms-giving-43",
+   "type": "fix",
+   "band": 3,
+   "topic": "passed_on",
+   "context": "Talking about a meeting",
+   "sentence": "Puan Tan [beritahu kepada bahawa] dia tidak dapat datang.",
+   "options": [
+    {
+     "text": "beritahu saya",
+     "meaning": {
+      "en": "beritahu saya = told me",
+      "ja": "beritahu saya ＝ 私に伝えた",
+      "ja_en": "beritahu saya = told me"
+     },
+     "why": {
+      "en": "beritahu saya is the right word for this kind of speaking.",
+      "ja": "beritahu saya がこの場面の「言う・聞く・頼む」に合います。",
+      "ja_en": "beritahu saya fits the \"say/ask/request\" of this scene."
+     }
+    },
+    {
+     "text": "kata saya",
+     "meaning": {
+      "en": "kata saya = I say; not \"told me\"",
+      "ja": "kata saya ＝ 「私は言う」、人には使えない",
+      "ja_en": "kata saya = \"I say\"; not usable for \"told me\""
+     },
+     "why": {
+      "en": "kata saya can't take a person straight after it.",
+      "ja": "kata saya のすぐ後に人は置けません。",
+      "ja_en": "A person can't come right after kata saya."
+     }
+    },
+    {
+     "text": "tanya saya",
+     "meaning": {
+      "en": "tanya saya = asked me",
+      "ja": "tanya saya ＝ 私に聞いた",
+      "ja_en": "tanya saya = asked me"
+     },
+     "why": {
+      "en": "tanya saya is for a question. This is a statement.",
+      "ja": "tanya saya は質問に使います。これは質問ではありません。",
+      "ja_en": "tanya saya is for questions. This isn't one."
+     }
+    }
+   ],
+   "corrected": "Puan Tan beritahu saya dia tidak dapat datang.",
+   "rule": {
+    "en": "kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act.",
+    "ja": "kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。",
+    "ja_en": "kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request."
+   }
+  },
+  {
+   "id": "ms-giving-44",
+   "type": "fix",
+   "band": 2,
+   "topic": "passed_on",
+   "context": "Reporting what the client said",
+   "sentence": "Encik Sato [bercakap] dia akan sampai pukul tiga.",
+   "options": [
+    {
+     "text": "kata",
+     "meaning": {
+      "en": "kata = to say",
+      "ja": "kata ＝ 言う",
+      "ja_en": "kata = to say"
+     },
+     "why": {
+      "en": "kata is the right word for this kind of speaking.",
+      "ja": "kata がこの場面の「言う・聞く・頼む」に合います。",
+      "ja_en": "kata fits the \"say/ask/request\" of this scene."
+     }
+    },
+    {
+     "text": "tanya",
+     "meaning": {
+      "en": "tanya = to ask a question",
+      "ja": "tanya ＝ 質問する",
+      "ja_en": "tanya = to ask (a question)"
+     },
+     "why": {
+      "en": "tanya is for a question. This is a statement.",
+      "ja": "tanya は質問に使います。これは質問ではありません。",
+      "ja_en": "tanya is for questions. This isn't one."
+     }
+    },
+    {
+     "text": "minta",
+     "meaning": {
+      "en": "minta = to ask for",
+      "ja": "minta ＝ 頼む",
+      "ja_en": "minta = to request"
+     },
+     "why": {
+      "en": "minta means something else here.",
+      "ja": "minta はここでは意味がちがいます。",
+      "ja_en": "minta means something else here."
+     }
+    }
+   ],
+   "corrected": "Encik Sato kata dia akan sampai pukul tiga.",
+   "rule": {
+    "en": "kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act.",
+    "ja": "kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。",
+    "ja_en": "kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request."
+   }
+  },
+  {
+   "id": "ms-giving-45",
+   "type": "choose",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "Minutes of a meeting",
+   "prompt": "Pengerusi ___ bahawa bajet tahun depan telah diluluskan.",
+   "options": [
+    {
+     "text": "memaklumkan",
+     "meaning": {
+      "en": "memaklumkan = to inform, formal",
+      "ja": "memaklumkan ＝ 知らせる（改まって）",
+      "ja_en": "memaklumkan = to inform (formal)"
+     },
+     "why": {
+      "en": "memaklumkan is the right word for this kind of speaking.",
+      "ja": "memaklumkan がこの場面の「言う・聞く・頼む」に合います。",
+      "ja_en": "memaklumkan fits the \"say/ask/request\" of this scene."
+     }
+    },
+    {
+     "text": "bertanyakan",
+     "meaning": {
+      "en": "bertanyakan = to ask about something",
+      "ja": "bertanyakan ＝ 〜について聞く",
+      "ja_en": "bertanyakan = to ask about"
+     },
+     "why": {
+      "en": "bertanyakan is for a question. This is a statement.",
+      "ja": "bertanyakan は質問に使います。これは質問ではありません。",
+      "ja_en": "bertanyakan is for questions. This isn't one."
+     }
+    },
+    {
+     "text": "meminta",
+     "meaning": {
+      "en": "meminta = to ask someone to act",
+      "ja": "meminta ＝ 頼む",
+      "ja_en": "meminta = to request"
+     },
+     "why": {
+      "en": "meminta means something else here.",
+      "ja": "meminta はここでは意味がちがいます。",
+      "ja_en": "meminta means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act.",
+    "ja": "kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。",
+    "ja_en": "kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request."
+   }
+  },
+  {
+   "id": "ms-giving-46",
+   "type": "choose",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "On Monday the supplier said, \"Barang sampai esok.\" Today is Tuesday.",
+   "prompt": "Pembekal kata barang itu sampai ___.",
+   "options": [
+    {
+     "text": "hari ini",
+     "meaning": {
+      "en": "hari ini = today",
+      "ja": "hari ini ＝ 今日",
+      "ja_en": "hari ini = today"
+     },
+     "why": {
+      "en": "The words are changed to fit the person who passes them on.",
+      "ja": "伝える人の立場に合わせて言葉が変わっています。",
+      "ja_en": "The words are changed to the conveyer's viewpoint."
+     }
+    },
+    {
+     "text": "esok",
+     "meaning": {
+      "en": "esok = tomorrow",
+      "ja": "esok ＝ 明日",
+      "ja_en": "esok = tomorrow"
+     },
+     "why": {
+      "en": "These are the speaker's own words. When you pass them on, change them.",
+      "ja": "話した人の言葉のままです。伝えるときは変えます。",
+      "ja_en": "It's the speaker's own words. Change them when conveying."
+     }
+    },
+    {
+     "text": "semalam",
+     "meaning": {
+      "en": "semalam = yesterday",
+      "ja": "semalam ＝ 昨日",
+      "ja_en": "semalam = yesterday"
+     },
+     "why": {
+      "en": "semalam means something else here.",
+      "ja": "semalam はここでは意味がちがいます。",
+      "ja_en": "semalam means something else here."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When you pass words on, change saya to dia, and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini.",
+    "ja": "人の言葉を伝えるときは saya を dia に変え、日も変えます：\"Saya datang esok\" → Dia kata dia datang hari ini。",
+    "ja_en": "When conveying someone's words, change saya to dia and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini."
+   }
+  },
+  {
+   "id": "ms-giving-47",
+   "type": "fix",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "Reporting a client's question",
+   "sentence": "Mereka ingin tahu [bahawa] kami boleh menghantar sebelum cuti.",
+   "options": [
+    {
+     "text": "sama ada",
+     "meaning": {
+      "en": "sama ada = whether",
+      "ja": "sama ada ＝ 〜かどうか",
+      "ja_en": "sama ada = whether"
+     },
+     "why": {
+      "en": "The words are changed to fit the person who passes them on.",
+      "ja": "伝える人の立場に合わせて言葉が変わっています。",
+      "ja_en": "The words are changed to the conveyer's viewpoint."
+     }
+    },
+    {
+     "text": "supaya",
+     "meaning": {
+      "en": "supaya = so that",
+      "ja": "supaya ＝ 〜するように",
+      "ja_en": "supaya = so that"
+     },
+     "why": {
+      "en": "supaya means something else here.",
+      "ja": "supaya はここでは意味がちがいます。",
+      "ja_en": "supaya means something else here."
+     }
+    },
+    {
+     "text": "jangan",
+     "meaning": {
+      "en": "jangan = don't",
+      "ja": "jangan ＝ 〜するな",
+      "ja_en": "jangan = don't"
+     },
+     "why": {
+      "en": "jangan means something else here.",
+      "ja": "jangan はここでは意味がちがいます。",
+      "ja_en": "jangan means something else here."
+     }
+    }
+   ],
+   "corrected": "Mereka ingin tahu sama ada kami boleh menghantar sebelum cuti.",
+   "rule": {
+    "en": "When you pass words on, change saya to dia, and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini.",
+    "ja": "人の言葉を伝えるときは saya を dia に変え、日も変えます：\"Saya datang esok\" → Dia kata dia datang hari ini。",
+    "ja_en": "When conveying someone's words, change saya to dia and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini."
+   }
+  },
+  {
+   "id": "ms-giving-48",
+   "type": "build",
+   "band": 2,
+   "topic": "passed_on",
+   "context": "Passing on a message",
+   "target": "Dia pesan jangan lupa bawa pasport.",
+   "distractors": [
+    "tidak",
+    "tanya"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "When you pass words on, change saya to dia, and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini.",
+    "ja": "人の言葉を伝えるときは saya を dia に変え、日も変えます：\"Saya datang esok\" → Dia kata dia datang hari ini。",
+    "ja_en": "When conveying someone's words, change saya to dia and the days too: \"Saya datang esok\" → Dia kata dia datang hari ini."
+   }
+  },
+  {
+   "id": "ms-giving-49",
+   "type": "build",
+   "band": 3,
+   "topic": "passed_on",
+   "context": "Talking about a phone call",
+   "target": "Pelanggan tanya bila barangnya akan sampai.",
+   "distractors": [
+    "minta",
+    "bahawa"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act.",
+    "ja": "kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。",
+    "ja_en": "kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request."
+   }
+  },
+  {
+   "id": "ms-giving-50",
+   "type": "build",
+   "band": 4,
+   "topic": "passed_on",
+   "context": "Closing a letter",
+   "target": "Mohon tuan maklumkan kepada kami tarikh yang sesuai.",
+   "distractors": [
+    "dimaklumkan",
+    "daripada"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "kata and cakap give the words. beritahu + person tells someone. tanya asks a question. minta asks for something or asks someone to act.",
+    "ja": "kata・cakap は言った内容。beritahu＋人＝人に伝える。tanya＝質問する。minta＝頼む、求める。",
+    "ja_en": "kata/cakap give what was said. beritahu + person = tell someone. tanya = ask a question. minta = request."
+   }
+  },
+  {
+   "id": "ms-giving-51",
+   "type": "build",
+   "band": 4,
+   "topic": "letting",
+   "context": "A plan for new staff",
+   "target": "Beri mereka masa untuk memahami sistem ini.",
+   "distractors": [
+    "kepada",
+    "difahami"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "benarkan = allow. suruh = tell to do. paksa = force. biar, biarkan = leave, let be. The person comes next, then the plain verb.",
+    "ja": "benarkan＝許す。suruh＝するように言う。paksa＝無理にさせる。biar・biarkan＝そのままにする。次に人、それから動詞のもとの形です。",
+    "ja_en": "benarkan = permit. suruh = tell to do. paksa = force. biar/biarkan = leave as is. Then the person, then the plain verb."
+   }
+  }
+ ]
+}

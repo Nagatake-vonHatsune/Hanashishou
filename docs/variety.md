@@ -11,7 +11,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Kind | Questions | Concepts | Fewest per concept | Below 6 (allowlisted) |
 |---|---:|---:|---:|---:|
-| Focus grammar packs and trouble spots | 1558 | 139 | 6 | 0 (0) |
+| Focus grammar packs and trouble spots | 1813 | 162 | 6 | 0 (0) |
 | Lesson items | 1340 | 27 | 20 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
 | Exam practice (reading and listening) | 1365 | 67 | 6 | 0 (0) |
@@ -19,7 +19,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **5369** | **547** | | |
+| **All** | **5624** | **570** | | |
 
 ## Allowlist
 
@@ -102,14 +102,37 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `ms-affixes:kan_i` | Malay | 12 |
 | `ms-affixes:men` | Malay | 12 |
 | `ms-affixes:nouns` | Malay | 9 |
+| `ms-amounts:how_many` | Malay | 10 |
+| `ms-amounts:lengths` | Malay | 10 |
+| `ms-amounts:limits` | Malay | 11 |
+| `ms-amounts:rates` | Malay | 10 |
+| `ms-amounts:shares` | Malay | 9 |
 | `ms-aspect:done` | Malay | 13 |
 | `ms-aspect:future` | Malay | 8 |
 | `ms-aspect:not_yet` | Malay | 13 |
 | `ms-aspect:progress` | Malay | 11 |
+| `ms-change:blame` | Malay | 11 |
+| `ms-change:cause` | Malay | 14 |
+| `ms-change:pairs` | Malay | 13 |
+| `ms-change:state` | Malay | 11 |
+| `ms-describing:adverbs` | Malay | 10 |
+| `ms-describing:degree` | Malay | 12 |
+| `ms-describing:feelings` | Malay | 11 |
+| `ms-describing:order` | Malay | 9 |
+| `ms-describing:seems` | Malay | 10 |
+| `ms-giving:favours` | Malay | 12 |
+| `ms-giving:letting` | Malay | 13 |
+| `ms-giving:passed_on` | Malay | 14 |
+| `ms-giving:things` | Malay | 12 |
 | `ms-linkers:contrast` | Malay | 10 |
 | `ms-linkers:reason` | Malay | 12 |
 | `ms-linkers:time_if` | Malay | 11 |
 | `ms-linkers:yang` | Malay | 12 |
+| `ms-negation:answers` | Malay | 11 |
+| `ms-negation:partial` | Malay | 11 |
+| `ms-negation:rules` | Malay | 11 |
+| `ms-negation:sure` | Malay | 10 |
+| `ms-negation:without` | Malay | 10 |
 | `ms-passive:di` | Malay | 13 |
 | `ms-passive:japanese` | Malay | 12 |
 | `ms-passive:notices` | Malay | 9 |

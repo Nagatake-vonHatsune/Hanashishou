@@ -408,6 +408,8 @@ and 〜しています covering both is doing and has done).
 other two languages need it as well, and write it there too in that language's own way, not as a translation. Leave out only
 what the language doesn't have (articles in Malay, particles in English). English has ten such packs on the trouble-spot
 shelf: `joining`, `passive`, `giving`, `negation`, `must-might`, `describing`, `amounts`, `word-building`, `idioms`, `people`.
+Malay has five: `ms-change`, `ms-giving`, `ms-negation`, `ms-amounts`, `ms-describing`. In a `build` item, check that no other
+order and no distractor also makes a good sentence: the Sentence Builder takes one order only.
 The `context` line carries the facts that make one answer right (who doesn't know what, what day it is, what the figures are).
 
 **Trouble spots in Malay and Japanese** (Sam, 22 Dec 2026): `content/focus/targets/<lang>/` packs with `group: "trouble"`, at the
