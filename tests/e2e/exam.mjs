@@ -1,6 +1,7 @@
 // Exam practice in the three learnt languages, end to end on top of the built app: the Home tile and both sections, a reading
 // part with readings over the Japanese, a listening part in practice (plays, slow, the words, letters until answered), the
-// timed listening test (plays once, no words, results and review), the mixed test, and listening with no voice on the device.
+// timed listening test (plays once, no words, results and review), the mixed test, the full mock (start, pause, leave the app,
+// carry on, listening then reading, results), and listening with no voice on the device.
 // Screenshots with SHOTS_DIR.
 // Usage: npm run build && node tests/e2e/exam.mjs
 import { createRequire } from 'node:module';
@@ -161,6 +162,57 @@ try {
     await page.locator('.exam-history').waitFor();
     check((await page.locator('.exam-history li').count()) === 1, `[${lang}] recent results are this language's own`);
     await go('#/games/mistakes');
+
+    // The full mock: started, paused, still there after the app is closed and opened, then finished early
+    await go('#/exam');
+    await page.getByTestId('exam-mock-open').click();
+    await page.getByTestId('mock-intro').waitFor();
+    const intro = await page.getByTestId('mock-intro').innerText();
+    check(/TOEIC/.test(intro) === (lang === 'en') && !/[{}]|exam\.[a-z]/.test(intro), `[${lang}] the mock explains itself${lang === 'en' ? '' : ' and names no test'}`);
+    await shot(`mock-${lang}-intro`);
+    await page.getByTestId('mock-start').click();
+    await page.getByTestId('mock-run').waitFor();
+    check(/200/.test(await page.locator('.exam-bar').innerText()) && /^⏱ 4[45]:/.test(await page.getByTestId('exam-timer').innerText()), `[${lang}] 200 questions, 45 minutes for listening`);
+    await said();
+    await page.getByTestId('exam-play').click();
+    check((await said()).length === 4 && (await page.getByTestId('exam-play').isDisabled()), `[${lang}] a recording plays once in the mock`);
+    await page.getByTestId('exam-option').nth(2).click();
+    await shot(`mock-${lang}-listening`);
+    await page.getByTestId('exam-next').click();
+    await page.getByTestId('mock-pause').click();
+    await page.getByTestId('mock-paused').waitFor();
+    check(/\b1\b/.test(await page.getByTestId('mock-left').innerText()), `[${lang}] a pause shows how far it has come`);
+    await shot(`mock-${lang}-paused`);
+    await page.waitForTimeout(400);
+    await page.reload();
+    await go('#/exam');
+    await page.getByTestId('exam-mock-open').click();
+    await page.getByTestId('mock-resume').click();
+    await page.getByTestId('exam-back').click();
+    check((await page.getByTestId('exam-option').nth(2).getAttribute('aria-pressed')) === 'true', `[${lang}] the answer is still there after the app is closed`);
+    check(!(await page.getByTestId('exam-feedback').count()), `[${lang}] with no answer shown yet`);
+    await page.getByTestId('mock-map').locator('summary').click();
+    await page.getByTestId('mock-map').locator('button').last().click();
+    check(await vis(page.getByTestId('mock-blanks')), `[${lang}] the end of listening counts the blanks`);
+    await page.getByTestId('mock-listen-done').click();
+    await page.getByTestId('mock-read').click();
+    check((await page.getByTestId('mock-run').getAttribute('data-section')) === 'read' && /101/.test(await page.locator('.exam-bar').innerText()) && /^⏱ 7[45]:/.test(await page.getByTestId('exam-timer').innerText()), `[${lang}] reading starts at question 101 with 75 minutes`);
+    await answerSet();
+    await go('#/'); // left without pausing: the test waits
+    await page.getByTestId('home-exam').click();
+    await page.getByTestId('exam-mock-open').click();
+    await page.getByTestId('mock-end').click();
+    await page.getByTestId('mock-sure').click();
+    await page.getByTestId('exam-score').waitFor();
+    check((await page.getByTestId('mock-by-part').locator('li').count()) === 9, `[${lang}] results by section and by part`);
+    check((await page.getByTestId('mixed-idea').count()) > 15, `[${lang}] and by idea`);
+    check(await vis(page.getByTestId('mock-not-score')), `[${lang}] with the line that it is not an official score`);
+    check((await page.getByTestId('mock-misses').count()) === 7, `[${lang}] the review is folded by part`);
+    await page.getByTestId('mock-misses').first().locator('summary').click();
+    // The page draws a part's questions once the fold has opened, a moment after the tap.
+    const reviewed = await page.locator('[data-testid=mock-misses] [data-testid=exam-photo]').first().waitFor({ timeout: 5000 }).then(() => true, () => false);
+    check(reviewed, `[${lang}] and opens`);
+    await shot(`mock-${lang}-results`);
   }
 
   // ---------- No voice on the device: the words show, so the questions can be answered

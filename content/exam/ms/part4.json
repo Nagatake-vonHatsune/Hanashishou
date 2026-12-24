@@ -1023,6 +1023,262 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p4-017",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement in a cinema",
+        "ja": "映画館のアナウンス"
+      },
+      "script": [
+        {
+          "text": "Selamat datang ke Pawagam Cahaya. Tayangan pukul lapan di Dewan Tiga akan bermula lewat lima belas minit kerana masalah teknikal. Kami memohon maaf. Sementara menunggu, penonton Dewan Tiga boleh mendapatkan segelas minuman percuma di kaunter makanan. Sila tunjukkan tiket anda. Tayangan di dewan lain berjalan seperti biasa."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-017-q1",
+          "prompt": "Apakah tujuan pengumuman ini?",
+          "options": [
+            "Mencari tiket yang hilang",
+            "Mengiklankan filem baharu",
+            "Menutup sebuah dewan",
+            "Memberitahu tentang kelewatan"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "The eight o'clock film will start late.",
+            "ja": "八時の上映が遅れるというお知らせです。"
+          }
+        },
+        {
+          "id": "ms-p4-017-q2",
+          "prompt": "Pukul berapakah tayangan itu akan bermula?",
+          "options": [
+            "8.15 malam",
+            "7.45 malam",
+            "8.00 malam",
+            "8.50 malam"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Eight o'clock plus fifteen minutes.",
+            "ja": "八時の十五分後です。"
+          }
+        },
+        {
+          "id": "ms-p4-017-q3",
+          "prompt": "Apakah yang boleh diperoleh dengan percuma?",
+          "options": [
+            "Tiket",
+            "Minuman",
+            "Tempat duduk yang lebih baik",
+            "Makanan ringan"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "A free drink for people with a ticket for Hall Three.",
+            "ja": "三番ホールの客は飲み物が一杯無料です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-018",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A talk to volunteers on a beach",
+        "ja": "海岸でボランティアに話す人"
+      },
+      "script": [
+        {
+          "text": "Terima kasih kerana sudi datang seawal ini. Air akan mula naik pukul sepuluh, jadi kita ada dua jam sahaja. Plastik masuk ke dalam beg biru, kaca ke dalam baldi. Jangan pegang kaca tanpa sarung tangan, ya. Kalau terjumpa telur penyu, jangan sentuh. Panggil saya. Tahun lepas kita kutip tiga ratus kilo sampah. Saya harap tahun ini kurang, kerana itu bermakna pantai kita lebih bersih."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-018-q1",
+          "prompt": "Pukul berapakah ucapan ini mungkin disampaikan?",
+          "options": [
+            "Pukul 10 pagi",
+            "Pukul 2 petang",
+            "Pukul 8 pagi",
+            "Tengah hari"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The tide comes in at ten and they have two hours.",
+            "ja": "満ち始めるのは十時で、あと二時間あると言っています。"
+          }
+        },
+        {
+          "id": "ms-p4-018-q2",
+          "prompt": "Apakah yang perlu dilakukan jika seseorang menjumpai telur penyu?",
+          "options": [
+            "Memanggil penyelaras",
+            "Memindahkannya ke tempat selamat",
+            "Menutupnya dengan pasir",
+            "Memasukkannya ke dalam baldi"
+          ],
+          "answer": 0,
+          "skill": "listen-next",
+          "why": {
+            "en": "«Jangan sentuh. Panggil saya.»",
+            "ja": "触らずに、担当者を呼びます。"
+          }
+        },
+        {
+          "id": "ms-p4-018-q3",
+          "prompt": "Mengapakah penyelaras itu berharap sampah tahun ini kurang?",
+          "options": [
+            "Masa terlalu singkat.",
+            "Beg yang ada tidak mencukupi.",
+            "Itu tanda pantai semakin bersih.",
+            "Sukarelawan tidak ramai."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Less rubbish would mean a cleaner beach.",
+            "ja": "ごみが少なければ、海岸がきれいになった証拠だからです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-019",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A recorded message from a clinic",
+        "ja": "診療所の録音メッセージ"
+      },
+      "script": [
+        {
+          "text": "Anda telah menghubungi Klinik Seri Damai. Klinik kami telah berpindah ke Jalan Kemboja, bertentangan dengan balai bomba. Tempat letak kereta disediakan di belakang bangunan. Waktu operasi tidak berubah, kecuali pada hari Ahad, klinik kini dibuka hingga pukul satu tengah hari. Untuk membuat temu janji, tekan satu. Untuk keputusan ujian darah, tekan dua. Jika kecemasan, sila hubungi 999."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-019-q1",
+          "prompt": "Apakah berita utama dalam mesej ini?",
+          "options": [
+            "Nombor telefon klinik sudah bertukar.",
+            "Klinik itu sudah berpindah.",
+            "Klinik itu mencari jururawat.",
+            "Klinik itu akan ditutup."
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "The clinic is now on Jalan Kemboja, across from the fire station.",
+            "ja": "診療所が移転したというお知らせです。"
+          }
+        },
+        {
+          "id": "ms-p4-019-q2",
+          "prompt": "Apakah yang berbeza tentang hari Ahad?",
+          "options": [
+            "Hanya ujian darah dilakukan.",
+            "Klinik ditutup sepanjang hari.",
+            "Tiada tempat letak kereta.",
+            "Klinik dibuka sehingga tengah hari."
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "On Sundays it is now open until one in the afternoon.",
+            "ja": "日曜は午後一時まで開くようになりました。"
+          }
+        },
+        {
+          "id": "ms-p4-019-q3",
+          "prompt": "Apakah yang perlu dilakukan untuk mendapatkan keputusan ujian darah?",
+          "options": [
+            "Menghubungi 999",
+            "Menekan satu",
+            "Menekan dua",
+            "Datang pada hari Ahad"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "«Untuk keputusan ujian darah, tekan dua.»",
+            "ja": "血液検査の結果は二番です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-020",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "Part of a radio talk about language",
+        "ja": "言葉についてのラジオの話"
+      },
+      "script": [
+        {
+          "text": "Ramai pelajar saya malu bertutur kerana takut tersalah. Saya selalu ceritakan tentang datuk saya. Dia berniaga kain di tiga buah negeri, dan bahasa Melayunya, kalau diuji, pasti gagal. Tetapi dia tahu nama anak setiap pelanggannya. Orang tidak ingat tatabahasanya; orang ingat dia bertanya khabar. Saya bukan menyuruh anda berhenti belajar imbuhan. Saya cuma mahu anda mula bercakap sebelum anda berasa bersedia, kerana hari itu mungkin tidak akan tiba."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-020-q1",
+          "prompt": "Apakah nasihat utama penceramah ini?",
+          "options": [
+            "Belajarlah berniaga dahulu.",
+            "Hafal nama semua pelanggan.",
+            "Tatabahasa tidak perlu dipelajari.",
+            "Bercakaplah walaupun belum sempurna."
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "Start speaking before you feel ready. He does not say to stop learning grammar.",
+            "ja": "完璧でなくても話し始めよう、という助言です。文法をやめろとは言っていません。"
+          }
+        },
+        {
+          "id": "ms-p4-020-q2",
+          "prompt": "Mengapakah dia bercerita tentang datuknya?",
+          "options": [
+            "Untuk mengkritik cara orang dahulu bertutur",
+            "Untuk menunjukkan bahawa hubungan lebih penting daripada ketepatan",
+            "Untuk menerangkan asal usul imbuhan",
+            "Untuk mempromosikan perniagaan kain keluarganya"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "His grandfather's grammar was poor, but people remembered his kindness.",
+            "ja": "文法は下手でも、相手を気にかける人として覚えられていたという例です。"
+          }
+        },
+        {
+          "id": "ms-p4-020-q3",
+          "prompt": "Apakah yang dimaksudkan dengan «hari itu mungkin tidak akan tiba»?",
+          "options": [
+            "Kita tidak akan pernah berasa cukup bersedia.",
+            "Kelas itu mungkin dibatalkan.",
+            "Peperiksaan itu sudah ditangguhkan.",
+            "Datuknya sudah tiada."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "«Hari itu» is the day you feel ready.",
+            "ja": "«hari itu» は「準備ができたと感じる日」のことです。"
+          }
+        }
+      ]
     }
   ]
 }
