@@ -97,9 +97,9 @@ try {
 
   // Class view on a laptop, nothing recorded for the learner: one right, one wrong then right, one shown by the teacher.
   await page.setViewportSize({ width: 1280, height: 720 });
-  await to(page, '#/focus/tenses');
-  await page.getByTestId('focus-view-class').first().click();
-  await to(page, '#/focus/tenses?mode=1');
+  await to(page, '#/focus');
+  await page.getByTestId('focus-view-class').click();
+  await to(page, '#/focus/tenses?mode=mix');
   await page.locator('.focus-item').first().waitFor();
   let wrong = 0;
   for (let i = 0; i < 10 && (await page.locator('.focus-item').count()); i++) {
@@ -118,8 +118,8 @@ try {
   await to(page, '#/play/daily-life/mamak_order');
   await page.locator('.play').waitFor();
   check(await page.evaluate(() => document.documentElement.scrollHeight <= innerHeight + 1), 'a story still fits the screen under the class bar');
-  for (let i = 0, picked = 0; i < 80 && picked < 2; i++) {
-    const c = page.locator('.choice').first();
+  for (let i = 0, picked = 0; i < 200 && picked < 2; i++) {
+    const c = page.locator('.choice:not([data-trap])').first();
     if (await c.isVisible().catch(() => false)) {
       await c.click();
       picked++;
