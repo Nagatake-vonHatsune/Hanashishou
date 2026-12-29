@@ -141,7 +141,10 @@ try {
   check(!!round && wrong > 0 && round.asked >= wrong && round.mistakes.length === wrong, `the grammar round is in the record (${round?.right} of ${round?.asked}, ${round?.mistakes.length} mistakes)`);
   check(rec.activities.some((a) => a.kind === 'episode'), 'so is the story');
   check(!JSON.stringify(rec).includes('Student A'), 'the record holds no name');
-  check((await mine(page, 'mistakes')).length >= wrong, 'what the class got wrong is in Student A’s Redo my mistakes');
+  // Redo my mistakes keeps one entry for an idea, with the questions missed on it.
+  const redo = (await mine(page, 'mistakes')).flatMap((m) => [`${m.focusPack}/${m.unitId}`, ...(m.missed ?? [])]);
+  const lost = round.mistakes.filter((m) => !redo.includes(m.id.replace(/^focus:/, '')));
+  check(!lost.length, `what the class got wrong is in Student A’s Redo my mistakes${lost.length ? `: not ${lost.map((m) => m.id).join(', ')} in ${redo.join(', ')}` : ''}`);
 
   // The report.
   await page.getByTestId('class-note').fill('Good start');
@@ -150,6 +153,7 @@ try {
   await page.waitForFunction(() => document.querySelector('[data-testid=report-view]').textContent.includes('The next scene'));
   const brief = await page.getByTestId('report-view').innerText();
   await page.getByTestId('report-detailed').click();
+  await page.waitForFunction((n) => document.querySelector('[data-testid=report-view]').innerText.length !== n, brief.length);
   const detailed = await page.getByTestId('report-view').innerText();
   check(brief.includes('Good start') && detailed.length > brief.length, 'brief and detailed');
   await shot(page, 'class-detailed-1280');
@@ -158,6 +162,7 @@ try {
   const xlsx = fs.readFileSync(await download(page, 'report-xlsx'));
   check(xlsx.subarray(0, 2).toString() === 'PK' && !xlsx.includes('docProps'), 'the Excel file is saved, with no properties in it');
   await page.getByTestId('report-lang-ja').click();
+  await page.waitForFunction(() => document.querySelector('[data-testid=report-view]').innerText.includes('授業'));
   check((await page.getByTestId('report-view').innerText()).includes('授業') && fs.statSync(await download(page, 'report-pdf')).size > 3000, 'the report can be in Japanese while the app is in English');
 
   // Homework from what the class got wrong: a worksheet, and the set done on a phone that has never opened the app.
