@@ -136,6 +136,7 @@ export function Home() {
           <a class={`btn tile${!save && (tutorialDone || !tutorial) && profile.history.every((r) => (r.target ?? 'en') !== profile.settings.targetLang) ? ' primary' : ''}`} href={href.warmup()} data-testid="home-warmup">
             🔥 {t('warmup.title')} <span class="sub">{t('warmup.home.sub')}</span>
           </a>
+          <a class="btn tile" href={href.quick()} data-testid="home-quick">⚡ {t('quick.title')} <span class="sub">{t('quick.home.sub')}</span></a>
           <a class="btn tile" href={href.classLesson()} data-testid="home-class">📋 {t('classlesson.title')} <span class="sub">{t('classlesson.home.sub')}</span></a>
           <a class="btn tile" href={href.exam()} data-testid="home-exam">📝 {t('exam.title')} <span class="sub">{t(profile.settings.targetLang === 'en' ? 'exam.home.sub' : 'exam.home.sub.general')}</span></a>
           {profile.level.band !== 1 && primerTile}

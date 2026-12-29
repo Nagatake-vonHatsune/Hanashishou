@@ -1,5 +1,5 @@
 // «What's next» on an end screen (src/next/index.ts picks the step): one clear button to a related exercise and a line on why. The
-// screen's own buttons (again, home) stay under it. In class view and while a class lesson is open nothing shows: the teacher sets the pace.
+// screen's own buttons (again, home) stay under it. In class view and while a class lesson or a quick class is open nothing shows: the teacher sets the pace.
 import { useEffect, useState } from 'preact/hooks';
 import { href } from '../app/hooks';
 import { loadFocusIndex, loadIndex } from '../content/loader';
@@ -9,6 +9,7 @@ import type { FocusIndex } from '../focus/types';
 import { cl, t } from '../i18n';
 import { dueMistakesFor } from '../mistakes';
 import { rolePlayRecord } from '../roleplay';
+import { quickUnderWay } from '../quickclass/store';
 import { loadClassPlace } from '../screens/ClassLesson';
 import { currentTarget, getProfile, sceneKey } from '../store';
 import { nextFor, noteDone, type Finished, type Learner, type NextUp } from './index';
@@ -49,7 +50,7 @@ export function useNext(at: Finished | null, inClass = false): Next | null {
   const sign = at ? `${at.kind}|${at.id ?? ''}` : '';
   useEffect(() => {
     setNext(null);
-    if (!at || !on || loadClassPlace()) return;
+    if (!at || !on || loadClassPlace() || quickUnderWay()) return;
     if (at.id) noteDone(at.id, currentTarget());
     let off = false;
     void Promise.all([loadIndex(), loadFocusIndex().catch(() => null)])
