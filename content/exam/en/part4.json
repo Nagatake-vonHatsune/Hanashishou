@@ -1359,6 +1359,686 @@
           }
         }
       ]
+    },
+    {
+      "id": "p4-021",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement at a swimming pool",
+        "ja": "プールでの放送",
+        "ms": "Pengumuman di kolam renang"
+      },
+      "script": [
+        {
+          "text": "Attention, please. We can hear thunder, so the outdoor pool is now closed. Please leave the water and move inside. The indoor pool and the café are still open. We'll open the outdoor pool again thirty minutes after the last thunder. If you bought your ticket after three o'clock, you can use it again on another day. Please ask at the front desk."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-021-q1",
+          "prompt": "Why is the outdoor pool closed?",
+          "options": [
+            "A storm is near.",
+            "A swimmer is hurt.",
+            "It is being cleaned.",
+            "It is closing time."
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "\"We can hear thunder.\"",
+            "ja": "雷が鳴っているからです。",
+            "ms": "Bunyi guruh kedengaran, jadi ribut sudah dekat."
+          }
+        },
+        {
+          "id": "p4-021-q2",
+          "prompt": "When will the outdoor pool open again?",
+          "options": [
+            "At three o'clock",
+            "Half an hour after the last thunder",
+            "When the café closes",
+            "Tomorrow morning"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Thirty minutes after the last thunder.\"",
+            "ja": "最後の雷から 30 分後です。",
+            "ms": "Tiga puluh minit selepas guruh yang terakhir."
+          }
+        },
+        {
+          "id": "p4-021-q3",
+          "prompt": "Who should go to the front desk?",
+          "options": [
+            "People who want a drink",
+            "People who lost something",
+            "People who came after three",
+            "People who can't swim"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Tickets bought after three can be used on another day.",
+            "ja": "3 時以降の券は別の日に使えるので、受付で聞きます。",
+            "ms": "Tiket yang dibeli selepas pukul tiga boleh digunakan pada hari lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-022",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A message from a neighbour",
+        "ja": "隣人からの留守番電話",
+        "ms": "Mesej daripada seorang jiran"
+      },
+      "script": [
+        {
+          "text": "Hi, Sara, it's Mrs. Pillai from next door. A man came with a big parcel for you this morning, so I took it in. It's quite cold, so I think it's food. I've put it in my fridge. I'm going out at six for my dance class, and I'll be back about half past eight. So come before six if you can. If not, my son will be at home, but he'll be listening to music. Knock loudly!"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-022-q1",
+          "prompt": "Why is Mrs. Pillai calling?",
+          "options": [
+            "She needs help with a parcel.",
+            "She is having a party.",
+            "She wants to buy some food.",
+            "She has something for Sara."
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "She took in a parcel for Sara.",
+            "ja": "サラさんあての荷物を預かっています。",
+            "ms": "Dia menerima bungkusan untuk Sara."
+          }
+        },
+        {
+          "id": "p4-022-q2",
+          "prompt": "Where is the parcel now?",
+          "options": [
+            "At the post office",
+            "In a fridge",
+            "Outside Sara's door",
+            "In a car"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"I've put it in my fridge.\"",
+            "ja": "冷蔵庫に入れてあります。",
+            "ms": "Bungkusan itu ada di dalam peti sejuk Mrs. Pillai."
+          }
+        },
+        {
+          "id": "p4-022-q3",
+          "prompt": "What should Sara do if she comes at seven?",
+          "options": [
+            "Call the delivery man",
+            "Come back the next day",
+            "Wait for the dance class to end",
+            "Knock hard on the door"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The son will be listening to music and may not hear.",
+            "ja": "息子が音楽を聴いていて、ノックに気づかないかもしれません。",
+            "ms": "Anaknya akan mendengar muzik dan mungkin tidak mendengar ketukan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-023",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A gardening tip on the radio",
+        "ja": "ラジオの園芸コーナー",
+        "ms": "Petua berkebun di radio"
+      },
+      "script": [
+        {
+          "text": "Today's question is from Mr. Ho in Klang. His chilli plants have lots of leaves but no chillies. Mr. Ho, I think you're too kind! You water them twice a day and feed them every week. A plant with an easy life grows leaves. Give it water only when the soil is dry, and stop the plant food for a month. And move the pots into full sun. Try that, and send us a photo in June."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-023-q1",
+          "prompt": "What is Mr. Ho's problem?",
+          "options": [
+            "His plants have lost their leaves.",
+            "His chillies are too hot.",
+            "His plants have no chillies.",
+            "His garden has no sun."
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Lots of leaves but no chillies.\"",
+            "ja": "葉は多いのに、実がなりません。",
+            "ms": "Pokoknya banyak daun tetapi tiada cili."
+          }
+        },
+        {
+          "id": "p4-023-q2",
+          "prompt": "What does the speaker mean by \"you're too kind\"?",
+          "options": [
+            "He gives the plants too much.",
+            "He gives his plants to others.",
+            "He sends too many letters.",
+            "He asks a very good question."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "He waters and feeds them more than they need.",
+            "ja": "水と肥料をやりすぎているという意味です。",
+            "ms": "Dia memberi terlalu banyak air dan baja."
+          }
+        },
+        {
+          "id": "p4-023-q3",
+          "prompt": "What should Mr. Ho do first?",
+          "options": [
+            "Add more plant food",
+            "Buy new pots",
+            "Give less water",
+            "Take a photo"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "Water only when the soil is dry. The photo is for June.",
+            "ja": "土が乾いたときだけ水をやります。写真は 6 月です。",
+            "ms": "Siram hanya apabila tanah kering. Gambar pula untuk bulan Jun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-024",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A safety officer speaks to factory staff",
+        "ja": "工場の従業員に話す安全担当者",
+        "ms": "Pegawai keselamatan bercakap dengan pekerja kilang"
+      },
+      "script": [
+        {
+          "text": "Morning, everyone. We had our fire drill on Tuesday, and we were all outside in four minutes and ten seconds. The target is three. I watched the video, and I'll tell you where the time went. Nobody was slow on the stairs. Forty of you went back for your bags. In a real fire, that bag is the most expensive thing you'll ever carry. So we're doing it again some day this week, and I'm not going to say when. Leave everything and walk."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-024-q1",
+          "prompt": "What is the talk mainly about?",
+          "options": [
+            "How to use the new stairs",
+            "How to leave the building faster",
+            "When the factory will close",
+            "Why some bags were stolen"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "They took over four minutes, but the target is three.",
+            "ja": "避難に 4 分以上かかったので、3 分にしたいという話です。",
+            "ms": "Mereka mengambil masa lebih empat minit, sedangkan sasarannya tiga minit."
+          }
+        },
+        {
+          "id": "p4-024-q2",
+          "prompt": "What did the officer learn from the video?",
+          "options": [
+            "People stopped to fetch their things.",
+            "People ran on the stairs.",
+            "The alarm wasn't loud enough.",
+            "Two of the doors were locked."
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Forty of you went back for your bags.\"",
+            "ja": "40 人がかばんを取りに戻っていました。",
+            "ms": "Empat puluh orang berpatah balik untuk mengambil beg."
+          }
+        },
+        {
+          "id": "p4-024-q3",
+          "prompt": "Why won't the officer give the date of the next drill?",
+          "options": [
+            "To give staff time to rest",
+            "Because visitors will be there",
+            "Because the date isn't fixed yet",
+            "To see how people really act"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "A surprise shows what people would do in a real fire.",
+            "ja": "予告しないほうが、本当の火事に近い行動が分かるからです。",
+            "ms": "Latihan mengejut menunjukkan tindakan sebenar pekerja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-025",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A guide on a tea farm",
+        "ja": "茶畑の案内人",
+        "ms": "Pemandu pelancong di ladang teh"
+      },
+      "script": [
+        {
+          "text": "These bushes were planted in 1931. Left alone, they'd be trees taller than the bus. They're kept at your waist so that people can pick them without bending. The pickers take only the top two leaves, and each of them brings in about thirty kilos a day by hand. The machines over there do ten times that, but they can't tell a young leaf from an old one. We'll taste both in a moment. I won't tell you which is which until you've decided."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-025-q1",
+          "prompt": "Why are the bushes kept low?",
+          "options": [
+            "To make them easier to pick",
+            "To protect them from the wind",
+            "To let the bus drive past",
+            "To help them live longer"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"So that people can pick them without bending.\"",
+            "ja": "腰をかがめずに摘めるようにするためです。",
+            "ms": "Supaya orang boleh memetik tanpa membongkok."
+          }
+        },
+        {
+          "id": "p4-025-q2",
+          "prompt": "What does the guide suggest about the machines?",
+          "options": [
+            "They are used only at night.",
+            "They are older than the bushes.",
+            "They are faster but less careful.",
+            "They cost too much to repair."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "They pick ten times as much but can't choose the young leaves.",
+            "ja": "10 倍摘めますが、若い葉だけを選べません。",
+            "ms": "Mesin memetik sepuluh kali ganda tetapi tidak dapat memilih daun muda."
+          }
+        },
+        {
+          "id": "p4-025-q3",
+          "prompt": "What will the listeners do next?",
+          "options": [
+            "Pick some leaves",
+            "Compare two teas",
+            "Get back on the bus",
+            "Watch a machine at work"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "They will taste both kinds and decide before the guide tells them.",
+            "ja": "手摘みと機械摘みのお茶を飲み比べます。",
+            "ms": "Mereka akan merasa kedua-dua jenis teh dan membandingkannya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-026",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A message to a new employee",
+        "ja": "新入社員への留守番電話",
+        "ms": "Mesej kepada pekerja baharu"
+      },
+      "script": [
+        {
+          "text": "Hello, Ben, this is Janet from Human Resources at Orkid Travel. We're all looking forward to Monday. Two small things. Your first morning will be at our Bangsar branch, not at head office, because the whole team is there for a workshop. Lunch is on us. And we still don't have a copy of your degree. An email with a photo is fine for now, but please bring the real one with you, and I'll give it straight back. See you at nine."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-026-q1",
+          "prompt": "Why is Janet calling?",
+          "options": [
+            "To offer Ben a job",
+            "To ask Ben to lead a workshop",
+            "To change the date of an interview",
+            "To give information about the first day"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "She tells him where to go on Monday and what to bring.",
+            "ja": "初日にどこへ行き、何を持ってくるかを伝えています。",
+            "ms": "Dia memberitahu tempat dan barang yang perlu dibawa pada hari pertama."
+          }
+        },
+        {
+          "id": "p4-026-q2",
+          "prompt": "Where should Ben go on Monday morning?",
+          "options": [
+            "To a branch office",
+            "To a restaurant",
+            "To head office",
+            "To his university"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"At our Bangsar branch, not at head office.\"",
+            "ja": "本社ではなく、バンサー支店です。",
+            "ms": "Di cawangan Bangsar, bukan ibu pejabat."
+          }
+        },
+        {
+          "id": "p4-026-q3",
+          "prompt": "What will Janet do with the document on Monday?",
+          "options": [
+            "Post it to Ben's home",
+            "Send it to the university",
+            "Keep it in the office",
+            "Look at it and return it"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"I'll give it straight back.\"",
+            "ja": "確認したら、すぐに返すと言っています。",
+            "ms": "Dia akan memulangkannya dengan segera."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-027",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A report on local radio",
+        "ja": "地元ラジオのニュース",
+        "ms": "Laporan di radio tempatan"
+      },
+      "script": [
+        {
+          "text": "After sixty-four years beside the river, the morning market in Seri Mawar opened today in its new building, two streets away. Shoppers told us they liked the wide paths and the clean floors. Sellers were less sure. Rent has gone up by a third, and one fish seller said her regular customers walked past her twice because every stall now looks the same. The council says it will let sellers paint their own signs from next week. The old market will become a park."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-027-q1",
+          "prompt": "What is the report about?",
+          "options": [
+            "A shop that sells signs",
+            "A river that is being cleaned",
+            "A market that has moved",
+            "A park that has closed"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "The market opened today in a new building.",
+            "ja": "市場が新しい建物に移りました。",
+            "ms": "Pasar itu berpindah ke bangunan baharu."
+          }
+        },
+        {
+          "id": "p4-027-q2",
+          "prompt": "What do shoppers like about the new building?",
+          "options": [
+            "The signs on the stalls",
+            "The space inside it",
+            "The view of the river",
+            "The lower prices"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "They liked the wide paths and the clean floors.",
+            "ja": "通路が広く、床がきれいなところです。",
+            "ms": "Mereka suka laluan yang luas dan lantai yang bersih."
+          }
+        },
+        {
+          "id": "p4-027-q3",
+          "prompt": "What problem will the painted signs help to solve?",
+          "options": [
+            "Sellers can't pay the higher rent.",
+            "The walls are hard to clean.",
+            "Children get lost in the building.",
+            "Customers can't find the seller they want."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Every stall looks the same, so regular customers walked past.",
+            "ja": "店がどれも同じに見えて、常連客が通り過ぎてしまうからです。",
+            "ms": "Semua gerai kelihatan sama, jadi pelanggan tetap tidak perasan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-028",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "Part of a podcast about waiting in line",
+        "ja": "列に並ぶことについてのポッドキャスト",
+        "ms": "Sebahagian podcast tentang beratur"
+      },
+      "script": [
+        {
+          "text": "An airport once had a problem: people complained about the long wait for their suitcases. So it hired more staff and cut the wait to eight minutes. The complaints went on. Then someone looked at the walk. It took one minute to reach the hall and seven to stand there. So they moved the planes further away. Now people walk for six minutes and wait for two, and the complaints have all but stopped. We don't hate losing time. We hate watching ourselves lose it."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-028-q1",
+          "prompt": "What is the speaker's main point?",
+          "options": [
+            "Waiting feels worse when we have nothing to do.",
+            "Airports need more staff.",
+            "People should carry smaller suitcases.",
+            "Complaints rarely lead to change."
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "The total time was the same, but walking felt better than standing.",
+            "ja": "合計の時間は同じでも、ただ立って待つより歩くほうが気になりません。",
+            "ms": "Jumlah masanya sama, tetapi berjalan terasa lebih baik daripada berdiri menunggu."
+          }
+        },
+        {
+          "id": "p4-028-q2",
+          "prompt": "What did the airport do after hiring more staff?",
+          "options": [
+            "It built a new hall.",
+            "It stopped answering complaints.",
+            "It made passengers walk further.",
+            "It sent suitcases by train."
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"They moved the planes further away.\"",
+            "ja": "飛行機を遠くに止め、歩く距離を長くしました。",
+            "ms": "Kapal terbang diletakkan lebih jauh supaya penumpang berjalan lebih lama."
+          }
+        },
+        {
+          "id": "p4-028-q3",
+          "prompt": "What is true of the total time after the last change?",
+          "options": [
+            "It became twice as long.",
+            "It stayed the same.",
+            "It was never measured.",
+            "It became much shorter."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "One and seven is eight; six and two is eight as well.",
+            "ja": "1 分と 7 分、6 分と 2 分で、どちらも 8 分です。",
+            "ms": "Satu campur tujuh, dan enam campur dua, kedua-duanya lapan minit."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-029",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speech at a retirement party",
+        "ja": "退職祝いの会でのスピーチ",
+        "ms": "Ucapan di majlis persaraan"
+      },
+      "script": [
+        {
+          "text": "Friends, I was told to keep this short, which is what I told you all for thirty years, so I suppose it's my turn. When I joined this newspaper, I was afraid of making a mistake. I've since made most of them, two on the front page. What I learned is that readers forgive a mistake if you print it as large as the story. They never forgive a small correction on page nineteen. So, to whoever sits at my desk on Monday: the big letters are in the second drawer. You'll need them."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-029-q1",
+          "prompt": "Who is the speaker?",
+          "options": [
+            "A politician",
+            "A school teacher",
+            "A newspaper editor",
+            "A shop owner"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The speaker joined the newspaper, checked other people's writing and asked for short texts.",
+            "ja": "新聞社に勤め、記者に「短く」と言い続けてきた編集者です。",
+            "ms": "Penutur bekerja di akhbar dan menyuruh orang lain menulis dengan ringkas."
+          }
+        },
+        {
+          "id": "p4-029-q2",
+          "prompt": "What does the speaker say people should do about mistakes?",
+          "options": [
+            "Forget them quickly",
+            "Admit them openly",
+            "Avoid them at all costs",
+            "Laugh at them"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "\"Print it as large as the story\" means admit it where everyone can see.",
+            "ja": "間違いは、記事と同じ大きさで認めるべきだと言っています。",
+            "ms": "Kesilapan patut diakui secara terbuka, sebesar berita asalnya."
+          }
+        },
+        {
+          "id": "p4-029-q3",
+          "prompt": "Why does the speaker mention the second drawer?",
+          "options": [
+            "To say that the next person will make mistakes too",
+            "To ask someone to clean the desk",
+            "To explain where the story is",
+            "To give away some old papers"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The big letters are for printing large corrections. \"You'll need them\" is a joke with a lesson in it.",
+            "ja": "大きな活字は訂正を載せるためのものです。次の人も間違えるだろう、という冗談です。",
+            "ms": "Huruf besar itu untuk mencetak pembetulan, jadi orang seterusnya juga akan membuat kesilapan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4-030",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speaker introduces a prize winner",
+        "ja": "受賞者を紹介する話し手",
+        "ms": "Penceramah memperkenalkan pemenang hadiah"
+      },
+      "script": [
+        {
+          "text": "Every year the judges argue about this prize until midnight. This year we finished before the soup arrived. Tonight's winner has never built anything taller than a bus stop. In fact, she has built sixty of them, all in villages where people used to wait in the sun. She sat at each place for a whole day before she drew a line. That's why no two are alike, and why, in eleven years, not one has been broken or painted on. Please welcome the architect who listens first, Noraini Salleh."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p4-030-q1",
+          "prompt": "What does the speaker suggest about the judges' decision?",
+          "options": [
+            "It was a mistake.",
+            "It was changed at midnight.",
+            "It was made by one person.",
+            "It was easy."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "They finished \"before the soup arrived\", when they normally argue until midnight.",
+            "ja": "いつもは夜中まで議論するのに、今年はすぐに決まりました。",
+            "ms": "Biasanya mereka berbincang sehingga tengah malam, tetapi kali ini cepat selesai."
+          }
+        },
+        {
+          "id": "p4-030-q2",
+          "prompt": "What did the winner do before each design?",
+          "options": [
+            "She drew sixty pictures.",
+            "She spent a day at the place.",
+            "She travelled by bus.",
+            "She asked for the villagers' money."
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"She sat at each place for a whole day before she drew a line.\"",
+            "ja": "設計の前に、その場所に一日中座っていました。",
+            "ms": "Dia duduk di setiap tempat sepanjang hari sebelum melukis."
+          }
+        },
+        {
+          "id": "p4-030-q3",
+          "prompt": "Why does the speaker say that no bus stop has been broken?",
+          "options": [
+            "To explain why they cost so much",
+            "To show that they are made of steel",
+            "To show that people value them",
+            "To say that few people use them"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The villagers take care of something made for them.",
+            "ja": "自分たちのために作られた物なので、大切にされているという意味です。",
+            "ms": "Penduduk menjaganya kerana ia dibuat khas untuk mereka."
+          }
+        }
+      ]
     }
   ]
 }

@@ -1279,6 +1279,646 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p4-021",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement at a school sports day",
+        "ja": "学校の運動会での放送"
+      },
+      "script": [
+        {
+          "text": "Perhatian, ibu bapa sekalian. Acara lari seratus meter akan bermula sebentar lagi di padang utama. Acara tarik tali pula ditangguhkan ke pukul sebelas kerana padang kecil masih basah. Sementara menunggu, sila singgah di gerai minuman di bawah pokok besar. Semua hasil jualan adalah untuk membeli buku perpustakaan. Terima kasih."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-021-q1",
+          "prompt": "Mengapakah acara tarik tali ditangguhkan?",
+          "options": [
+            "Padangnya basah.",
+            "Pesertanya tidak cukup.",
+            "Gurunya belum tiba.",
+            "Talinya putus."
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The small field is still wet.",
+            "ja": "小さいグラウンドがまだ濡れているからです。"
+          }
+        },
+        {
+          "id": "ms-p4-021-q2",
+          "prompt": "Apakah acara yang akan berlangsung dahulu?",
+          "options": [
+            "Tarik tali",
+            "Pertandingan minum",
+            "Jualan buku",
+            "Lari seratus meter"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "The hundred metres starts shortly; the tug-of-war is at eleven.",
+            "ja": "まもなく百メートル走が始まります。綱引きは十一時です。"
+          }
+        },
+        {
+          "id": "ms-p4-021-q3",
+          "prompt": "Untuk apakah wang jualan minuman itu?",
+          "options": [
+            "Membayar guru",
+            "Membaiki padang",
+            "Membeli buku",
+            "Membeli hadiah"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The money goes to buy library books.",
+            "ja": "売り上げは図書館の本を買うために使われます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-022",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A message from a workshop",
+        "ja": "修理工場からの留守番電話"
+      },
+      "script": [
+        {
+          "text": "Helo Cik Aina, ini Raju dari bengkel. Kereta cik dah siap. Rupa-rupanya bateri saja yang lemah, enjin tak ada masalah. Jadi harganya dua ratus empat puluh, bukan enam ratus seperti yang saya cakap semalam. Bengkel tutup pukul enam hari ini. Esok kami cuti. Kalau tak sempat, saya boleh tinggalkan kunci di kedai runcit sebelah."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-022-q1",
+          "prompt": "Mengapakah Raju menelefon?",
+          "options": [
+            "Harga baiki sudah naik.",
+            "Kereta sudah boleh diambil.",
+            "Bengkel itu akan berpindah.",
+            "Enjin kereta itu rosak."
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "«Kereta cik dah siap.»",
+            "ja": "車の修理が終わったという連絡です。"
+          }
+        },
+        {
+          "id": "ms-p4-022-q2",
+          "prompt": "Berapakah yang perlu dibayar oleh Cik Aina?",
+          "options": [
+            "RM600",
+            "RM360",
+            "RM840",
+            "RM240"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Only the battery was weak, so it is less than he said yesterday.",
+            "ja": "バッテリーだけだったので、昨日の話より安くなりました。"
+          }
+        },
+        {
+          "id": "ms-p4-022-q3",
+          "prompt": "Apakah yang patut dilakukan oleh Cik Aina jika dia sampai pada pukul tujuh?",
+          "options": [
+            "Mengambil kunci di kedai runcit",
+            "Menunggu Raju di bengkel",
+            "Membeli bateri di tempat lain",
+            "Datang semula esok"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The workshop shuts at six, but the key can be left at the shop next door.",
+            "ja": "工場は六時に閉まりますが、鍵は隣の雑貨店に預けてもらえます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-023",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement on a train",
+        "ja": "電車の車内放送"
+      },
+      "script": [
+        {
+          "text": "Penumpang sekalian, kita akan tiba di Stesen Batu Tiga sebentar lagi. Pintu akan dibuka di sebelah kanan. Penumpang yang hendak ke Klang, sila tukar kereta api di platform dua. Kereta api ini akan terus ke Pelabuhan tanpa berhenti di Klang hari ini kerana kerja baik pulih. Jangan lupa barang-barang anda. Terima kasih."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-023-q1",
+          "prompt": "Apakah yang berbeza hari ini?",
+          "options": [
+            "Pintu sebelah kanan rosak.",
+            "Kereta api ini tidak berhenti di Klang.",
+            "Kereta api ini lewat.",
+            "Tambang lebih murah."
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "It goes straight on without stopping at Klang because of repair work.",
+            "ja": "工事のため、今日はクランに止まりません。"
+          }
+        },
+        {
+          "id": "ms-p4-023-q2",
+          "prompt": "Apakah yang perlu dilakukan oleh penumpang ke Klang?",
+          "options": [
+            "Duduk sehingga stesen akhir",
+            "Menaiki bas di luar stesen",
+            "Turun dan pergi ke platform dua",
+            "Membeli tiket baharu"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "They must change trains at platform two.",
+            "ja": "バトゥティガで降りて、二番線で乗り換えます。"
+          }
+        },
+        {
+          "id": "ms-p4-023-q3",
+          "prompt": "Pintu yang manakah akan dibuka?",
+          "options": [
+            "Sebelah kanan",
+            "Sebelah kiri",
+            "Bahagian belakang",
+            "Bahagian depan"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Pintu akan dibuka di sebelah kanan.»",
+            "ja": "右側のドアが開きます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-024",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A cook on the radio",
+        "ja": "ラジオの料理コーナー"
+      },
+      "script": [
+        {
+          "text": "Ramai yang bertanya, kenapa sambal di rumah cepat basi, tapi sambal di kedai tahan lama. Mereka sangka kedai letak bahan pengawet. Sebenarnya, rahsianya masa. Cili itu mesti ditumis sampai minyaknya naik ke atas. Di rumah, kita tak sabar. Lima minit, dah angkat. Cuba dua puluh minit dengan api kecil. Dan satu lagi, sudu yang basah jangan sekali-kali masuk ke dalam balang."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-024-q1",
+          "prompt": "Apakah yang diterangkan oleh tukang masak itu?",
+          "options": [
+            "Cara memilih cili yang segar",
+            "Bahaya bahan pengawet",
+            "Cara membuat sambal yang tahan lama",
+            "Sebab sambal di kedai mahal"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "He explains how to keep sambal from going bad.",
+            "ja": "サンバルを長持ちさせる作り方の説明です。"
+          }
+        },
+        {
+          "id": "ms-p4-024-q2",
+          "prompt": "Apakah kesilapan biasa orang di rumah?",
+          "options": [
+            "Mereka menggunakan terlalu banyak minyak.",
+            "Mereka membeli cili yang lama.",
+            "Mereka memakai api yang terlalu kecil.",
+            "Mereka memasaknya terlalu sekejap."
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Five minutes is too short; it needs about twenty over a low flame.",
+            "ja": "五分では短すぎます。弱火で二十分ほど必要です。"
+          }
+        },
+        {
+          "id": "ms-p4-024-q3",
+          "prompt": "Mengapakah sudu yang basah tidak patut digunakan?",
+          "options": [
+            "Sudu itu akan berkarat.",
+            "Air menyebabkan sambal cepat rosak.",
+            "Balang itu mungkin pecah.",
+            "Sambal akan menjadi terlalu pedas."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The whole talk is about keeping it fresh, and water would spoil it.",
+            "ja": "長持ちさせる話なので、水が入ると傷みやすいという意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-025",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A librarian speaks to visitors",
+        "ja": "来館者に話す図書館員"
+      },
+      "script": [
+        {
+          "text": "Selamat datang ke perpustakaan baharu kita. Mulai hari ini, buku boleh dipinjam di mesin ini tanpa beratur di kaunter. Letakkan saja semua buku sekali gus, tak perlu satu-satu. Ada yang tanya, kalau begitu, apa kerja kami? Dulu, separuh hari kami habis dengan mengecap tarikh. Sekarang, kami ada masa untuk bertanya apa yang anda cari. Jadi, tanyalah. Mesin itu laju, tapi dia tak pernah membaca."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-025-q1",
+          "prompt": "Tentang apakah ucapan ini?",
+          "options": [
+            "Buku baharu bulan ini",
+            "Kerja kosong di perpustakaan",
+            "Mesin untuk meminjam buku",
+            "Peraturan bercakap di perpustakaan"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "It introduces a machine for borrowing books.",
+            "ja": "本を借りる機械を紹介しています。"
+          }
+        },
+        {
+          "id": "ms-p4-025-q2",
+          "prompt": "Bagaimanakah cara menggunakan mesin itu?",
+          "options": [
+            "Letak buku satu demi satu",
+            "Letak semua buku serentak",
+            "Minta bantuan di kaunter dahulu",
+            "Tulis tarikh pada kad"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Sekali gus, tak perlu satu-satu.»",
+            "ja": "本は一冊ずつではなく、まとめて置けます。"
+          }
+        },
+        {
+          "id": "ms-p4-025-q3",
+          "prompt": "Apakah maksud pustakawan dengan «dia tak pernah membaca»?",
+          "options": [
+            "Mesin tidak dapat mencadangkan buku.",
+            "Pengunjung malas membaca.",
+            "Mesin itu selalu rosak.",
+            "Pustakawan baharu belum dilatih."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "For advice about books, people should ask the librarians.",
+            "ja": "本の相談は、機械ではなく人にしてほしいという意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-026",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A guide in the rice fields",
+        "ja": "田んぼの案内人"
+      },
+      "script": [
+        {
+          "text": "Kalau datang bulan lepas, semua ini hijau. Hari ini, kuning. Dua minggu lagi, tinggal tanah. Jadi, kalau ada kawan tanya bila masa terbaik untuk datang, jawabnya bergantung pada warna yang dia suka. Rumah burung kecil di tepi sawah itu bukan hiasan. Burung hantu tinggal di dalamnya, dan seekor boleh makan lebih seribu ekor tikus setahun. Sebab itu petani di sini tak gunakan racun. Sekarang, jom kita ke kilang beras."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-026-q1",
+          "prompt": "Apakah yang akan berlaku dalam masa dua minggu?",
+          "options": [
+            "Sawah akan bertukar hijau.",
+            "Benih akan ditanam.",
+            "Burung akan berpindah.",
+            "Padi akan dituai."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The field is yellow now, and soon only soil will be left.",
+            "ja": "今は黄色く実っていて、二週間後には刈り取りが終わっています。"
+          }
+        },
+        {
+          "id": "ms-p4-026-q2",
+          "prompt": "Mengapakah ada rumah burung di tepi sawah?",
+          "options": [
+            "Untuk menyimpan benih",
+            "Untuk menarik pelancong",
+            "Untuk mengawal tikus",
+            "Untuk menghiasi sawah"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "An owl can eat more than a thousand rats a year.",
+            "ja": "フクロウがネズミを食べてくれるからです。"
+          }
+        },
+        {
+          "id": "ms-p4-026-q3",
+          "prompt": "Ke manakah mereka akan pergi selepas ini?",
+          "options": [
+            "Ke rumah petani",
+            "Ke kedai cenderamata",
+            "Ke sawah yang lain",
+            "Ke kilang beras"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "«Jom kita ke kilang beras.»",
+            "ja": "次は精米所へ行きます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-027",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "Local news on the radio",
+        "ja": "ラジオの地元ニュース"
+      },
+      "script": [
+        {
+          "text": "Pemandu di Jalan Hulu mungkin perasan papan tanda baharu bergambar tapir. Sepanjang tahun lepas, sembilan ekor tapir dilanggar kereta di jalan itu, semuanya selepas tengah malam. Jabatan yang bertanggungjawab pada mulanya mahu memasang lampu. Namun, pakar mengatakan cahaya terang membuat haiwan itu terkejut lalu berhenti di tengah jalan. Oleh itu, had laju pula diturunkan kepada enam puluh. Sejak bulan Mac, tiada seekor pun yang dilanggar."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-027-q1",
+          "prompt": "Apakah topik berita ini?",
+          "options": [
+            "Pembinaan jalan baharu",
+            "Langkah untuk melindungi tapir",
+            "Kemalangan antara dua buah kereta",
+            "Zoo yang baru dibuka"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "The report is about stopping cars from hitting tapirs.",
+            "ja": "車にはねられるバクを減らすための対策です。"
+          }
+        },
+        {
+          "id": "ms-p4-027-q2",
+          "prompt": "Mengapakah lampu tidak dipasang?",
+          "options": [
+            "Lampu boleh membahayakan tapir.",
+            "Pemandu tidak bersetuju.",
+            "Lampu terlalu mahal.",
+            "Jalan itu sudah terang."
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Bright light makes the animals stop in the road.",
+            "ja": "明るい光に驚いて、道の真ん中で止まってしまうからです。"
+          }
+        },
+        {
+          "id": "ms-p4-027-q3",
+          "prompt": "Apakah yang dapat difahami tentang had laju baharu itu?",
+          "options": [
+            "Pemandu tidak mematuhinya.",
+            "Langkah itu hanya untuk waktu siang.",
+            "Had itu akan dinaikkan semula.",
+            "Langkah itu berkesan."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "No tapir has been hit since March.",
+            "ja": "三月から一頭もはねられていないので、効果があったと分かります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-028",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "Part of a talk about being on time",
+        "ja": "時間を守ることについての話"
+      },
+      "script": [
+        {
+          "text": "Dalam bahasa kita ada satu perkataan yang sangat berbahaya: «nanti». Nanti saya buat. Nanti kita jumpa. Nanti itu bila? Suatu hari, saya kira. Dalam seminggu, saya menyebutnya empat puluh tiga kali. Yang benar-benar saya buat, sebelas. Jadi saya cuba satu perkara saja. Setiap kali mulut saya kata «nanti», tangan saya mesti menulis hari dan waktu. Saya tak jadi lebih rajin. Tapi saya jadi lebih malu untuk menyebut «nanti»."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-028-q1",
+          "prompt": "Apakah masalah yang dibincangkan oleh penceramah?",
+          "options": [
+            "Janji yang tidak ditepati",
+            "Bahasa yang semakin rosak",
+            "Tulisan tangan yang buruk",
+            "Mesyuarat yang terlalu kerap"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "«Nanti» lets people promise things they never do.",
+            "ja": "«nanti»（あとで）と言って、結局やらないことが問題です。"
+          }
+        },
+        {
+          "id": "ms-p4-028-q2",
+          "prompt": "Daripada empat puluh tiga perkara itu, berapakah yang benar-benar dilakukan?",
+          "options": [
+            "Semuanya",
+            "Tujuh",
+            "Sebelas",
+            "Tiga puluh dua"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "«Yang benar-benar saya buat, sebelas.»",
+            "ja": "実際にしたのは十一だけです。"
+          }
+        },
+        {
+          "id": "ms-p4-028-q3",
+          "prompt": "Apakah kesan daripada cara baharu penceramah itu?",
+          "options": [
+            "Dia berhenti bertemu kawan-kawannya.",
+            "Dia lebih berhati-hati sebelum berjanji.",
+            "Dia menjadi orang yang sangat rajin.",
+            "Dia sering terlupa menulis."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Writing down a day and time makes him slower to say «nanti».",
+            "ja": "日時を書くことにしたので、簡単に「あとで」と言えなくなりました。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-029",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speech at a restaurant's anniversary",
+        "ja": "レストランの記念日のスピーチ"
+      },
+      "script": [
+        {
+          "text": "Ramai yang puji kejayaan kedai ini. Biar saya cerita tentang hari pertama. Kami masak untuk seratus orang. Yang datang, tujuh, dan empat daripadanya saudara saya. Malam itu, isteri saya bungkus sembilan puluh tiga nasi dan hantar ke setiap rumah di jalan ini, percuma. Saya marah. Saya kata, kita rugi. Dia kata, esok mereka akan pulangkan bekas. Dan memang betul. Orang tak suka pulangkan bekas kosong. Mereka duduk, mereka makan. Jadi, tepukan itu, tolong beri kepada dia."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-029-q1",
+          "prompt": "Apakah yang berlaku pada hari pertama?",
+          "options": [
+            "Sedikit sahaja pelanggan yang datang.",
+            "Makanannya tidak sedap.",
+            "Seratus orang beratur di luar.",
+            "Kedai itu tidak jadi dibuka."
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "They cooked for a hundred, and only seven came.",
+            "ja": "百人分作ったのに、七人しか来ませんでした。"
+          }
+        },
+        {
+          "id": "ms-p4-029-q2",
+          "prompt": "Mengapakah isterinya menghantar nasi secara percuma?",
+          "options": [
+            "Kerana dia mahu menutup kedai",
+            "Supaya jiran tidak marah",
+            "Supaya orang datang ke kedai kemudian",
+            "Kerana nasi itu hampir basi"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "She knew they would come back with the containers, and then eat.",
+            "ja": "容器を返しに来たときに、店で食べてもらえると考えたのです。"
+          }
+        },
+        {
+          "id": "ms-p4-029-q3",
+          "prompt": "Apakah tujuan pemilik itu bercerita?",
+          "options": [
+            "Untuk menerangkan resipi",
+            "Untuk menghargai isterinya",
+            "Untuk mengiklankan bekas makanan",
+            "Untuk meminta sumbangan"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "He asks everyone to give the applause to her.",
+            "ja": "拍手は妻に、と言って感謝を伝えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p4-030",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "Part of a radio talk by a photographer",
+        "ja": "写真家のラジオの話"
+      },
+      "script": [
+        {
+          "text": "Anak saya berumur sepuluh tahun. Saya ada dua puluh ribu keping gambarnya. Bulan lepas, dia tanya, «Ayah, kenapa saya tak ada gambar dengan ayah?» Saya cari. Ada tiga. Dalam ketiga-tiganya, saya cuma bayang-bayang di atas pasir. Selama ini saya fikir, saya sedang menyimpan kenangan. Rupa-rupanya, saya sedang berdiri di luar kenangan itu. Sekarang, bila kami ke pantai, kamera saya beri kepada orang yang lalu. Gambarnya senget. Itulah gambar yang saya gantung."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p4-030-q1",
+          "prompt": "Apakah yang disedari oleh jurugambar itu?",
+          "options": [
+            "Gambarnya banyak yang hilang.",
+            "Anaknya tidak suka bergambar.",
+            "Dia perlu membeli kamera baharu.",
+            "Dia tidak ada dalam kenangan anaknya."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Out of twenty thousand photos, he is in three, and only as a shadow.",
+            "ja": "二万枚のうち、自分が写っているのは影だけの三枚でした。"
+          }
+        },
+        {
+          "id": "ms-p4-030-q2",
+          "prompt": "Apakah yang dilakukannya sekarang?",
+          "options": [
+            "Mengajar anaknya mengambil gambar",
+            "Berhenti pergi ke pantai",
+            "Meminta orang lain mengambil gambar",
+            "Memadamkan gambar lama"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "He gives the camera to passers-by.",
+            "ja": "通りがかりの人にカメラを渡して撮ってもらいます。"
+          }
+        },
+        {
+          "id": "ms-p4-030-q3",
+          "prompt": "Mengapakah dia menggantung gambar yang senget?",
+          "options": [
+            "Kerana tiada gambar lain",
+            "Kerana dia ada di dalamnya bersama anaknya",
+            "Kerana gambar itu memenangi hadiah",
+            "Kerana dindingnya juga senget"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Being in the picture together matters more than a perfect photo.",
+            "ja": "上手な写真より、一緒に写っていることのほうが大切だからです。"
+          }
+        }
+      ]
     }
   ]
 }

@@ -1299,6 +1299,656 @@
           }
         }
       ]
+    },
+    {
+      "id": "ms-p2-051",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Siapa nama cikgu awak?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-051-q1",
+          "options": [
+            "Puan Hasnah.",
+            "Sekolah Damai.",
+            "Sudah dua tahun."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Siapa nama» asks for a person's name, not a school.",
+            "ja": "«siapa nama» は人の名前を聞いています。学校の名前ではありません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-052",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Di mana boleh saya beli tiket?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-052-q1",
+          "options": [
+            "Esok pagi.",
+            "Dua puluh ringgit.",
+            "Di kaunter hujung sana."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Di mana» asks for a place.",
+            "ja": "«di mana» なので場所で答えます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-053",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Awak tahu jalan ke stesen?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-053-q1",
+          "options": [
+            "Tahu, ikut saya.",
+            "Saya tahu memasak.",
+            "Kereta api sudah tiba."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "The speaker wants to find the station, so offering to lead the way fits.",
+            "ja": "駅への道を聞いているので、案内する返事が合います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-054",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Boleh kurang sikit harganya, bang?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-054-q1",
+          "options": [
+            "Kurang gula, ya?",
+            "Boleh, ambil dua, sepuluh ringgit.",
+            "Abang saya di Ipoh."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It is a request for a lower price. «Kurang gula» and «abang» only repeat words.",
+            "ja": "値引きを頼んでいます。«kurang gula» と «abang» は語を繰り返しているだけです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-055",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Bila awak mula belajar bahasa Melayu?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-055-q1",
+          "options": [
+            "Dengan kawan-kawan.",
+            "Di Damansara.",
+            "Tahun lepas."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Bila» asks when.",
+            "ja": "«bila» は「いつ」なので、時で答えます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-056",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Nak tambah nasi?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-056-q1",
+          "options": [
+            "Nasi lemak itu pedas.",
+            "Cukup, terima kasih.",
+            "Dua tambah tiga jadi lima."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It is an offer of more rice. «Cukup» politely says no. The other «tambah» is adding numbers.",
+            "ja": "おかわりをすすめています。«cukup» は丁寧な断りです。もう一つの «tambah» は足し算です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-057",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Telefon siapa yang berbunyi itu?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-057-q1",
+          "options": [
+            "Maaf, telefon saya.",
+            "Bunyinya kuat sangat.",
+            "Nombornya sudah bertukar."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Telefon siapa» asks whose phone it is.",
+            "ja": "«telefon siapa» は「だれの電話」という意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-058",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Awak sihat hari ini?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-058-q1",
+          "options": [
+            "Hari ini hari Selasa.",
+            "Demam sikit, tapi okey.",
+            "Hospital itu agak jauh."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Sihat» asks how someone is feeling.",
+            "ja": "«sihat» は体の調子を聞いています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-059",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Kasut ini ada saiz yang lebih besar?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-059-q1",
+          "options": [
+            "Sekejap ya, saya cek di stor.",
+            "Besar betul kedai ini.",
+            "Kasut saya basah semalam."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "The customer wants a bigger size, so the assistant goes to look.",
+            "ja": "もっと大きいサイズを探しているので、倉庫を見てくるという返事が合います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-060",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Kenapa awak tak jawab mesej saya?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-060-q1",
+          "options": [
+            "Jawapannya nombor tiga.",
+            "Mesejnya sangat panjang.",
+            "Telefon saya kehabisan bateri."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "It gives the reason. «Jawapan» here is the answer to a test question.",
+            "ja": "返事をしなかった理由を言っています。ここでの «jawapan» は問題の答えです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-061",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Kita nak makan di luar atau masak sendiri?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-061-q1",
+          "options": [
+            "Ya, sedap juga masakannya.",
+            "Peti sejuk pun dah kosong.",
+            "Saya makan sendiri semalam."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "An empty fridge means: let's eat out. It answers the choice indirectly.",
+            "ja": "冷蔵庫が空だ、つまり「外で食べよう」と間接的に答えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-062",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Encik pernah datang ke klinik ini?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-062-q1",
+          "options": [
+            "Doktor baru sahaja datang.",
+            "Kliniknya di tingkat dua.",
+            "Belum, ini kali pertama."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Pernah» asks about experience; «belum» answers it.",
+            "ja": "«pernah» は経験を聞いています。«belum» で「まだない」と答えます。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-063",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Siapa yang patut saya hubungi kalau ada masalah?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-063-q1",
+          "options": [
+            "Nombornya ada di belakang kad ini.",
+            "Masalah itu sudah lama selesai.",
+            "Hubungan mereka memang baik."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "It tells the person where to find the contact. «Hubungan» is relationship, not contact by phone.",
+            "ja": "連絡先がどこにあるかを教えています。«hubungan» は「関係」という意味です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-064",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Baju ini boleh dibasuh dengan mesin?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-064-q1",
+          "options": [
+            "Bajunya sudah kering.",
+            "Lebih elok basuh dengan tangan.",
+            "Mesin itu baru dibeli."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It advises washing by hand, so not in the machine.",
+            "ja": "手で洗うほうがよい、つまり洗濯機はすすめないという答えです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-065",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Awak nampak letih hari ini."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-065-q1",
+          "options": [
+            "Anak saya demam, tak tidur semalaman.",
+            "Ya, saya nampak dia tadi.",
+            "Hari ini baru awal bulan."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "It explains why the person looks tired. The other «nampak» means «saw».",
+            "ja": "疲れて見える理由を答えています。もう一つの «nampak» は「見かけた」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-066",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Boleh saya ambil cuti esok?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-066-q1",
+          "options": [
+            "Ambil yang di sebelah kiri itu.",
+            "Cuti sekolah bermula bulan depan.",
+            "Boleh, asalkan laporan itu siap hari ini."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Asalkan» gives permission with a condition.",
+            "ja": "«asalkan» は「〜さえすれば」で、条件付きの許可です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-067",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Berapa orang yang akan datang ke majlis itu?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-067-q1",
+          "options": [
+            "Majlisnya di dewan orang ramai.",
+            "Masih ada yang belum beri jawapan.",
+            "Orangnya peramah dan baik hati."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "The number isn't known yet because some people haven't replied.",
+            "ja": "まだ返事のない人がいるので人数は決まっていない、という答えです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-068",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Kalau bukan sebab awak, habislah saya tadi."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-068-q1",
+          "options": [
+            "Ya, sudah habis semuanya.",
+            "Sebab itulah saya tak datang.",
+            "Alah, perkara kecil saja."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "The speaker is thanking someone who helped. The reply is modest.",
+            "ja": "助けてもらったお礼なので、「大したことないよ」という返事が合います。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-069",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Dia itu memang ringan tulang, kan?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-069-q1",
+          "options": [
+            "Betul, tak payah disuruh.",
+            "Beratnya lima puluh kilo.",
+            "Ya, dia patut makan lebih banyak."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "«Ringan tulang» means hard-working and helpful. It isn't about weight.",
+            "ja": "«ringan tulang» は「働き者」という意味です。体重の話ではありません。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-070",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Takkan awak nak biarkan saja perkara ini?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-070-q1",
+          "options": [
+            "Biar saya angkat beg itu.",
+            "Habis, apa lagi yang boleh saya buat?",
+            "Ya, saya dah biasa dengan tempat ini."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "«Takkan» shows disbelief. The reply says there is nothing else to be done.",
+            "ja": "«takkan» は「まさか〜じゃないよね」です。ほかにどうしようもない、と答えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-071",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Bukan main lagi awak hari ini, berkemeja segala."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-071-q1",
+          "options": [
+            "Saya memang tak pandai main.",
+            "Meja itu belum dilap lagi.",
+            "Ada temu duga petang nanti."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Bukan main» here means «how smart you look». The reply explains the shirt.",
+            "ja": "«bukan main» は「すごいね」という意味です。シャツを着ている理由を答えています。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-072",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Boleh tak kalau kita bincang lain kali?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-072-q1",
+          "options": [
+            "Boleh, tapi jangan lama sangat.",
+            "Kali ini saya yang bayar.",
+            "Lain padang, lain belalang."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "It agrees to wait, but not for long. The proverb only repeats «lain».",
+            "ja": "待つことに同意しつつ、あまり先にしないでと言っています。ことわざは «lain» を繰り返しているだけです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-073",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Saya rasa pembentangan tadi agak meleret."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-073-q1",
+          "options": [
+            "Pembentangnya datang dari Muar.",
+            "Rasanya manis-manis masam.",
+            "Memang, sepuluh minit pun cukup."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "«Meleret» means it went on too long, and the reply agrees. «Rasa» here is opinion, not taste.",
+            "ja": "«meleret» は「だらだら長い」です。それに同意しています。ここでの «rasa» は味ではなく「思う」です。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-074",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Kalaulah saya tahu awal-awal, saya tak beli."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-074-q1",
+          "options": [
+            "Kedai itu buka awal pagi.",
+            "Nasi sudah menjadi bubur.",
+            "Beli dua, lebih murah."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "The proverb «nasi sudah menjadi bubur» says that what is done can't be undone.",
+            "ja": "«nasi sudah menjadi bubur» は「後悔しても遅い」ということわざです。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ms-p2-075",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Dengar khabar Puan Lim dinaikkan pangkat."
+        }
+      ],
+      "questions": [
+        {
+          "id": "ms-p2-075-q1",
+          "options": [
+            "Memang patut pun.",
+            "Khabar baik, terima kasih.",
+            "Dia naik lif ke tingkat lima."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "The news is a promotion, and the reply says she deserves it. «Khabar baik» answers «apa khabar».",
+            "ja": "昇進の話に「当然だね」と答えています。«khabar baik» は «apa khabar» への返事です。"
+          }
+        }
+      ]
     }
   ]
 }

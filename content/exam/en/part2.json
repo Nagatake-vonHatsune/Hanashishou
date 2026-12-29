@@ -1349,6 +1349,681 @@
           }
         }
       ]
+    },
+    {
+      "id": "p2-051",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Where should these chairs go?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-051-q1",
+          "options": [
+            "At half past six.",
+            "No thanks, I'll stand.",
+            "Against the wall, please."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Where\" asks for a place. The other two answer a time and an offer.",
+            "ja": "where なので場所で答えます。ほかは時刻と、すすめられたときの返事です。",
+            "ms": "\"Where\" bertanya tentang tempat. Dua yang lain menjawab masa dan pelawaan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-052",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Who left this umbrella here?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-052-q1",
+          "options": [
+            "By the front door.",
+            "I think it's Daniel's.",
+            "It's raining again."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"Who\" asks for a person. Rain only goes with the word umbrella.",
+            "ja": "who なので人で答えます。雨は umbrella から連想させるだけです。",
+            "ms": "\"Who\" bertanya tentang orang. Hujan hanya berkaitan dengan perkataan umbrella."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-053",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "What time does the post usually come?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-053-q1",
+          "options": [
+            "Two letters and a parcel.",
+            "Along the main road.",
+            "Just after eleven."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"What time\" asks for a time.",
+            "ja": "what time なので時刻で答えます。",
+            "ms": "\"What time\" bertanya tentang masa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-054",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Have you finished with the stapler?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-054-q1",
+          "options": [
+            "Yes, here you are.",
+            "I finished school in May.",
+            "It's a new table."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "The speaker wants to use the stapler, so handing it over fits. \"Table\" only sounds a little like it.",
+            "ja": "ホチキスを使いたいという意味なので、渡す返事が合います。table は音が似ているだけです。",
+            "ms": "Orang itu mahu menggunakan stapler, jadi memberikannya sesuai. \"Table\" hanya bunyinya hampir sama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-055",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Would you like a window seat or an aisle seat?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-055-q1",
+          "options": [
+            "Yes, I'd like that very much, thanks.",
+            "An aisle seat, if there is one.",
+            "The view was lovely."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It is a choice between two seats, so \"yes\" can't answer it.",
+            "ja": "二つの席から選ぶ質問なので、yes では答えられません。",
+            "ms": "Ini pilihan antara dua tempat duduk, jadi \"yes\" tidak menjawabnya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-056",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "How was the food at the new canteen?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-056-q1",
+          "options": [
+            "Better than I expected.",
+            "From twelve to two o'clock.",
+            "On the ground floor."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"How was\" asks for an opinion, not a place or the opening hours.",
+            "ja": "how was は感想を聞いています。場所や営業時間ではありません。",
+            "ms": "\"How was\" bertanya tentang pendapat, bukan tempat atau waktu buka."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-057",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Are you free on Friday afternoon?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-057-q1",
+          "options": [
+            "No, on the third floor.",
+            "Yes, it's free of charge.",
+            "Only after four."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Free\" means not busy here. \"Free of charge\" is about money.",
+            "ja": "ここでの free は「予定が空いている」です。free of charge は「無料」という意味です。",
+            "ms": "\"Free\" di sini bermaksud lapang. \"Free of charge\" pula tentang wang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-058",
+      "part": 2,
+      "band": 2,
+      "script": [
+        {
+          "text": "Why is it so dark in here?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-058-q1",
+          "options": [
+            "It's lighter than it looks.",
+            "One of the lights has gone.",
+            "About seven in the evening."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "A broken light explains the dark. \"Lighter\" here is about weight.",
+            "ja": "電球が切れたのが理由です。ここでの lighter は「軽い」という意味です。",
+            "ms": "Lampu yang rosak ialah sebabnya. \"Lighter\" di sini tentang berat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-059",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Do you mind working late tonight?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-059-q1",
+          "options": [
+            "The clock is five minutes slow.",
+            "Yes, it was a lovely night.",
+            "Not if I can leave early tomorrow."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Not if...\" agrees, with one condition. \"Do you mind\" is answered with \"no\" to say yes.",
+            "ja": "Not if ... は条件付きの承諾です。Do you mind には no で答えると「いいですよ」になります。",
+            "ms": "\"Not if...\" bermaksud setuju dengan syarat. Untuk \"Do you mind\", jawapan \"no\" bermaksud boleh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-060",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "We're running low on coffee, aren't we?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-060-q1",
+          "options": [
+            "I'll pick some up at lunch.",
+            "No, I walked here today.",
+            "The copier's working again."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "The coffee is nearly finished, so an offer to buy some fits. \"Copier\" only sounds like coffee.",
+            "ja": "コーヒーがなくなりそうなので、買ってくるという返事が合います。copier は音が似ているだけです。",
+            "ms": "Kopi hampir habis, jadi tawaran untuk membelinya sesuai. \"Copier\" hanya bunyinya seperti coffee."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-061",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "When did you last hear from the Cebu supplier?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-061-q1",
+          "options": [
+            "I can hear you perfectly.",
+            "Not since the end of last month.",
+            "By express delivery."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It says when: the last contact was at the end of last month.",
+            "ja": "いつ連絡があったかを答えています。先月末から連絡がないという意味です。",
+            "ms": "Jawapan memberi masa: tiada berita sejak hujung bulan lepas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-062",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Shall we take the client to the Indian place or the seafood one?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-062-q1",
+          "options": [
+            "Yes, let's take her there.",
+            "The meeting takes place in India.",
+            "She told me she doesn't eat fish."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "She doesn't eat fish, so the answer is the Indian restaurant, said indirectly.",
+            "ja": "魚を食べない人なので、間接的に「インド料理店」と答えています。",
+            "ms": "Pelanggan tidak makan ikan, jadi jawapannya secara tidak langsung ialah restoran India."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-063",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "This coat doesn't seem to be mine."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-063-q1",
+          "options": [
+            "Try the one behind the door.",
+            "I don't mind at all.",
+            "It seems cold to me, too."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "The speaker has the wrong coat, so pointing to another one helps. \"Mind\" only sounds like mine.",
+            "ja": "コートを間違えたので、別のコートを教える返事が合います。mind は mine と音が似ているだけです。",
+            "ms": "Kot itu salah, jadi menunjukkan kot lain membantu. \"Mind\" hanya bunyinya seperti mine."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-064",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "How soon can you start?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-064-q1",
+          "options": [
+            "As soon as they left the building.",
+            "I have to give a month's notice.",
+            "It started at nine."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "A month's notice at the old job means: in about a month.",
+            "ja": "今の仕事を辞める一か月前に知らせる必要がある、つまり「一か月後」という答えです。",
+            "ms": "Notis sebulan di tempat kerja lama bermaksud dia boleh mula kira-kira sebulan lagi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-065",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "Has anyone seen the key to the meeting room?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-065-q1",
+          "options": [
+            "Yes, the meeting was useful.",
+            "It holds about ten people.",
+            "Lina had it this morning."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "It names the last person who had the key.",
+            "ja": "最後に鍵を持っていた人を教えています。",
+            "ms": "Jawapan menamakan orang terakhir yang memegang kunci itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-066",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "I thought the workshop was tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-066-q1",
+          "options": [
+            "It was, until the trainer got sick.",
+            "I'll think about it.",
+            "The shop opens at ten."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "It explains why the date has changed. \"Shop\" only repeats part of workshop.",
+            "ja": "日にちが変わった理由を答えています。shop は workshop の一部を繰り返しただけです。",
+            "ms": "Jawapan menerangkan sebab tarikhnya berubah. \"Shop\" hanya mengulang sebahagian workshop."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-067",
+      "part": 2,
+      "band": 3,
+      "script": [
+        {
+          "text": "What's the best way to reach you while you're travelling?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-067-q1",
+          "options": [
+            "By train, if I can.",
+            "It's too high for me to reach.",
+            "Email is safest."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Reach you\" means contact you. The train answers how to travel, not how to contact.",
+            "ja": "ここでの reach は「連絡する」です。電車は移動の手段で、答えになりません。",
+            "ms": "\"Reach you\" bermaksud menghubungi anda. Kereta api ialah cara perjalanan, bukan cara menghubungi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-068",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Weren't you supposed to be on leave this week?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-068-q1",
+          "options": [
+            "Something came up, so I postponed it.",
+            "Yes, he left the office on Monday morning.",
+            "Turn left at the traffic lights."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"On leave\" means on holiday from work. \"Left\" in the other answers has another meaning.",
+            "ja": "on leave は「休暇中」です。ほかの left は「左」や「去った」で、意味が違います。",
+            "ms": "\"On leave\" bermaksud bercuti. \"Left\" dalam jawapan lain membawa maksud lain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-069",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "I can't make head or tail of these instructions."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-069-q1",
+          "options": [
+            "No, I've only made one copy.",
+            "Here, let me have a look.",
+            "The tailor's is next to the bank."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"Can't make head or tail of\" means can't understand at all, so an offer of help fits.",
+            "ja": "can't make head or tail of は「さっぱり分からない」なので、手伝う返事が合います。",
+            "ms": "Ungkapan itu bermaksud langsung tidak faham, jadi tawaran bantuan sesuai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-070",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "If it were up to you, which design would you choose?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-070-q1",
+          "options": [
+            "Something far simpler than any of these.",
+            "I'm not up yet, sorry.",
+            "The designer sits upstairs."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"Up to you\" means your decision. The reply chooses none of them, which is still an opinion.",
+            "ja": "up to you は「あなた次第」です。どれも選ばず、もっと単純なものがいいという意見です。",
+            "ms": "\"Up to you\" bermaksud terpulang kepada anda. Jawapan menolak semuanya, tetapi masih satu pendapat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-071",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "You wouldn't happen to know where the adapter is, would you?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-071-q1",
+          "options": [
+            "He'll adapt to it quickly.",
+            "Have you tried the bottom drawer?",
+            "Nothing happened, as far as I know."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "It is a polite way to ask where something is. A question back can be a helpful answer.",
+            "ja": "物の場所を丁寧に聞いています。質問で返しても、場所を教える答えになります。",
+            "ms": "Ini cara sopan untuk bertanya tempat sesuatu. Soalan balas pun boleh menjadi jawapan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-072",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "Let's not decide until the survey results are in."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-072-q1",
+          "options": [
+            "In that case, I'll come in.",
+            "Yes, the surface looks clean.",
+            "But when will that be?"
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "\"Are in\" means have arrived. The reply worries about the wait. \"Surface\" only sounds like survey.",
+            "ja": "are in は「届く」です。いつになるのかを心配しています。surface は survey と音が似ているだけです。",
+            "ms": "\"Are in\" bermaksud sudah diterima. Jawapan bimbang tentang tempoh menunggu. \"Surface\" hanya bunyinya seperti survey."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-073",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "How did Marta take the news?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-073-q1",
+          "options": [
+            "She took it to the post office.",
+            "Better than any of us did.",
+            "The newspaper is on your desk."
+          ],
+          "answer": 1,
+          "skill": "respond",
+          "why": {
+            "en": "\"Take the news\" means react to it.",
+            "ja": "take the news は「知らせをどう受け止めるか」という意味です。",
+            "ms": "\"Take the news\" bermaksud reaksi terhadap berita itu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-074",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "There's no point in calling again, is there?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-074-q1",
+          "options": [
+            "We might as well try once more.",
+            "The pencil needs a sharper point.",
+            "Yes, ten points each."
+          ],
+          "answer": 0,
+          "skill": "respond",
+          "why": {
+            "en": "\"No point in\" means it's useless. The reply gently disagrees.",
+            "ja": "no point in は「しても無駄だ」です。もう一度だけ試そうと、やわらかく反対しています。",
+            "ms": "\"No point in\" bermaksud sia-sia. Jawapan tidak bersetuju secara lembut."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-075",
+      "part": 2,
+      "band": 4,
+      "script": [
+        {
+          "text": "I'd have called first if I'd known you were resting."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p2-075-q1",
+          "options": [
+            "Yes, I'll call you after a rest.",
+            "The rest are in the cupboard.",
+            "No harm done. I was getting up anyway."
+          ],
+          "answer": 2,
+          "skill": "respond",
+          "why": {
+            "en": "The speaker is apologising, and \"no harm done\" accepts it.",
+            "ja": "謝っているので、「大丈夫だよ」と受け入れる no harm done が合います。",
+            "ms": "Penutur meminta maaf, dan \"no harm done\" (tidak mengapa) menerimanya."
+          }
+        }
+      ]
     }
   ]
 }
