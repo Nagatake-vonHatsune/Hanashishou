@@ -1592,7 +1592,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `next.why.grammar` | Ten quick questions on a point that often goes wrong. | 間違えやすいポイントの短い問題が10問あります。 | There are 10 short questions on a point that is easy to get wrong. | Sepuluh soalan ringkas tentang perkara yang selalu tersilap. |
 | `next.why.talk` | Say it in your own words, on a topic that goes with this chapter. | この章に合う話題を、自分の言葉で話します。 | Talk about a topic that fits this chapter in your own words. | Cakap dengan kata-kata sendiri tentang topik yang sesuai dengan bab ini. |
 | `next.why.episode` | Go on with this chapter: {name}. | この章を続けます：{name} | Continue this chapter: {name} | Teruskan bab ini: {name}. |
-| `next.why.chapter` | From another chapter: {name}. | 別の章から：{name} | From a different chapter: {name} | Daripada bab lain: {name}. |
+| `next.why.chapter` | On to a new chapter: {name}. | 新しい章へ進みます：{name} | We go on to a new chapter: {name} | Terus ke bab baharu: {name}. |
 | `next.complete` | Chapter complete: {name}! | この章は完了です：{name} | This chapter is complete: {name} | Bab selesai: {name}! |
 
 ## shared
