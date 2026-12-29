@@ -1591,5 +1591,192 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jbc-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Someone asks for your colleague, who is on another call",
+   "options": [
+    {
+     "text": "申し訳ございません、鈴木はただいま電話に出ております。",
+     "meaning": {
+      "en": "出ております = is on the phone now; humble, for your own side.",
+      "ms": "出ております = sedang di talian; rendah diri, untuk pihak sendiri."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "申し訳ございません、鈴木さんはただいま電話に出ていらっしゃいます。",
+     "meaning": {
+      "en": "出ていらっしゃいます = respectful; never for your own colleague to an outsider.",
+      "ms": "出ていらっしゃいます = bentuk hormat; bukan untuk rakan sendiri kepada orang luar."
+     },
+     "verdict": "wrong",
+     "error": "keigo",
+     "note": {
+      "en": "To a caller, your colleague is your side: 鈴木は…出ております, with no さん.",
+      "ms": "Kepada pemanggil, rakan anda ialah pihak anda: 鈴木は…出ております, tanpa さん."
+     },
+     "fix": "申し訳ございません、鈴木はただいま電話に出ております。"
+    }
+   ]
+  },
+  {
+   "id": "jbc-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Asking someone to call you back",
+   "options": [
+    {
+     "text": "あとで電話して。",
+     "meaning": {
+      "en": "電話して = a bare request, for close friends only.",
+      "ms": "電話して = permintaan terus, untuk kawan rapat sahaja."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese between friends, but too casual at work. Use いただけますか.",
+      "ms": "Betul antara kawan, tetapi terlalu santai di tempat kerja. Gunakan いただけますか."
+     },
+     "fix": "お手すきのときに、お電話をいただけますでしょうか。"
+    },
+    {
+     "text": "あとでお電話をいただけますか。",
+     "meaning": {
+      "en": "お電話をいただけますか = could you call me; polite and simple.",
+      "ms": "お電話をいただけますか = boleh telefon saya; sopan dan ringkas."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "お手すきのときに、折り返しお電話をいただけますでしょうか。",
+     "meaning": {
+      "en": "お手すきのときに = when you have a free moment.",
+      "ms": "お手すきのときに = apabila ada masa lapang."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jbc-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "A caller asks for someone who has left the company",
+   "prompt": "担当者がもういません。どの答え方が使えますか。",
+   "options": [
+    {
+     "text": "申し訳ございません、中村は3月に退職いたしました。",
+     "meaning": {
+      "en": "退職いたしました = left the company; いたす keeps your side humble.",
+      "ms": "退職いたしました = telah berhenti kerja; いたす merendahkan pihak sendiri."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "中村の後任の者におつなぎいたします。少々お待ちください。",
+     "meaning": {
+      "en": "後任の者 = the person who took over the job.",
+      "ms": "後任の者 = orang yang mengambil alih tugas itu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "中村は3月に会社に辞めました。後任におつなぎします。",
+     "meaning": {
+      "en": "会社を辞める = leave a company; what you leave takes を.",
+      "ms": "会社を辞める = berhenti dari syarikat; tempat yang ditinggalkan mengambil を."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "The place you leave takes を: 会社を辞める.",
+      "ms": "Tempat yang ditinggalkan mengambil を: 会社を辞める."
+     },
+     "fix": "中村は3月に会社を辞めました。後任におつなぎします。"
+    }
+   ]
+  },
+  {
+   "id": "jbc-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Aina leaves a message for a client",
+   "options": [
+    {
+     "text": "アオゾラ電子のアイナと申します。",
+     "meaning": {
+      "en": "と申します = my name is; humble, for an outsider.",
+      "ms": "と申します = nama saya; rendah diri, untuk orang luar."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "お見積もりの件でお電話いたしました。",
+     "meaning": {
+      "en": "〜の件で = about this matter.",
+      "ms": "〜の件で = tentang perkara ini."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "資料の一部が変えましたので、もう一度お送りします。",
+     "meaning": {
+      "en": "変わる = change by itself; it goes with が.",
+      "ms": "変わる = berubah sendiri; digunakan dengan が."
+     },
+     "verdict": "wrong",
+     "error": "transitivity",
+     "note": {
+      "en": "With が, use 変わる: 一部が変わりました. 変える needs を.",
+      "ms": "Dengan が, gunakan 変わる: 一部が変わりました. 変える memerlukan を."
+     },
+     "fix": "資料の一部が変わりましたので、もう一度お送りします。"
+    }
+   ],
+   "l1": {
+    "en": "Malay often uses one word, ubah or tukar, in casual speech for both. Japanese keeps 変わる and 変える apart.",
+    "ms": "Dalam pertuturan santai, tukar digunakan untuk kedua-duanya. Bahasa Jepun membezakan 変わる dengan 変える."
+   }
+  },
+  {
+   "id": "jbc-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "The caller speaks too softly",
+   "options": [
+    {
+     "text": "恐れ入りますが、少しお声が遠いようです。",
+     "meaning": {
+      "en": "お声が遠い = I can't hear you well; it doesn't blame the person.",
+      "ms": "お声が遠い = suara kurang jelas; tidak menyalahkan orang itu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "声が小さいです。聞こえません。",
+     "meaning": {
+      "en": "声が小さい = your voice is small; it sounds like a complaint.",
+      "ms": "声が小さい = suara awak perlahan; kedengaran seperti rungutan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it blames the caller. Blame the line: お声が遠いようです.",
+      "ms": "Bahasa Jepun yang betul, tetapi menyalahkan pemanggil. Salahkan talian: お声が遠いようです."
+     },
+     "fix": "恐れ入りますが、少しお声が遠いようです。"
+    }
+   ]
+  }
  ]
 }

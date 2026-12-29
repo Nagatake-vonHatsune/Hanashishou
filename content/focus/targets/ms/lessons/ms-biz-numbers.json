@@ -1759,5 +1759,212 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mbn-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Reading a cost chart",
+   "options": [
+    {
+     "text": "Kos turun kepada RM3 juta pada bulan Mei.",
+     "meaning": {
+      "en": "turun kepada = fall to a new level.",
+      "ja": "turun kepada ＝ 〜まで下がる（新しい水準）。",
+      "ja_en": "turun kepada = fall to a new level."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Kos turun di RM3 juta pada bulan Mei.",
+     "meaning": {
+      "en": "di = a place; the new level needs kepada.",
+      "ja": "di ＝ 場所。新しい水準には kepada。",
+      "ja_en": "di = a place. The new level needs kepada."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "The level after a change takes kepada: turun kepada RM3 juta.",
+      "ja": "変化後の水準には kepada を使います：turun kepada RM3 juta。",
+      "ja_en": "The level after a change takes kepada: turun kepada RM3 juta."
+     },
+     "fix": "Kos turun kepada RM3 juta pada bulan Mei."
+    }
+   ]
+  },
+  {
+   "id": "mbn-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Comparing two factories",
+   "options": [
+    {
+     "text": "Kilang Johor mengeluarkan tiga kali hampir ganda berbanding kilang Pulau Pinang.",
+     "meaning": {
+      "en": "hampir tiga kali ganda = almost three times; hampir comes before the number.",
+      "ja": "hampir tiga kali ganda ＝ ほぼ3倍。hampir は数の前。",
+      "ja_en": "hampir tiga kali ganda = almost three times. Hampir before the number."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "Rounding words come before the number: hampir tiga kali ganda.",
+      "ja": "ぼかす語は数の前に置きます：hampir tiga kali ganda。",
+      "ja_en": "Rounding words come before the number: hampir tiga kali ganda."
+     },
+     "fix": "Kilang Johor mengeluarkan hampir tiga kali ganda berbanding kilang Pulau Pinang."
+    },
+    {
+     "text": "Kilang Johor mengeluarkan hampir tiga kali ganda.",
+     "meaning": {
+      "en": "tiga kali ganda = three times as much.",
+      "ja": "tiga kali ganda ＝ 3倍。",
+      "ja_en": "tiga kali ganda = three times as much."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Pengeluaran kilang Johor hampir tiga kali ganda pengeluaran kilang Pulau Pinang.",
+     "meaning": {
+      "en": "pengeluaran = output, the noun from keluar.",
+      "ja": "pengeluaran ＝ 生産（量）。keluar からできた名詞。",
+      "ja_en": "pengeluaran = output. The noun from keluar."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mbn-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "You aren't sure about a figure",
+   "prompt": "Jawapan mana yang sesuai?",
+   "options": [
+    {
+     "text": "Saya rasa lebih kurang 40 peratus, tetapi saya akan semak.",
+     "meaning": {
+      "en": "lebih kurang = about.",
+      "ja": "lebih kurang ＝ だいたい。",
+      "ja_en": "lebih kurang = about."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Kalau tidak silap saya, sekitar 40 peratus. Saya sahkan selepas ini.",
+     "meaning": {
+      "en": "kalau tidak silap saya = if I'm not mistaken.",
+      "ja": "kalau tidak silap saya ＝ 私の記憶ちがいでなければ。",
+      "ja_en": "kalau tidak silap saya = if I'm not mistaken."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Saya rasa 40 lebih kurang peratus, tetapi saya akan semak.",
+     "meaning": {
+      "en": "lebih kurang 40 peratus = the rounding words go before the number.",
+      "ja": "lebih kurang 40 peratus ＝ ぼかす語は数の前。",
+      "ja_en": "lebih kurang 40 peratus = rounding words before the number."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "Lebih kurang goes before the number and never splits it from peratus.",
+      "ja": "lebih kurang は数の前に置き、数と peratus の間には入れません。",
+      "ja_en": "Lebih kurang goes before the number, never between it and peratus."
+     },
+     "fix": "Saya rasa lebih kurang 40 peratus, tetapi saya akan semak."
+    }
+   ]
+  },
+  {
+   "id": "mbn-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki explains a chart to head office",
+   "options": [
+    {
+     "text": "Carta ini menunjukkan pesanan dari April hingga September.",
+     "meaning": {
+      "en": "dari ... hingga = from ... to, for time.",
+      "ja": "dari ... hingga ＝ 〜から〜まで（時）。",
+      "ja_en": "dari ... hingga = from ... to, for time."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Sejak Jun, pesanan-pesanan setiap bulan-bulan semakin berkurang.",
+     "meaning": {
+      "en": "setiap bulan = every month; never doubled after setiap.",
+      "ja": "setiap bulan ＝ 毎月。setiap の後はくり返さない。",
+      "ja_en": "setiap bulan = every month. Never doubled after setiap."
+     },
+     "verdict": "wrong",
+     "error": "plural",
+     "note": {
+      "en": "Setiap already means each one, so no doubling: setiap bulan.",
+      "ja": "setiap は「それぞれ」なので、くり返しません：setiap bulan。",
+      "ja_en": "Setiap already means each, so no doubling: setiap bulan."
+     },
+     "fix": "Sejak Jun, pesanan setiap bulan semakin berkurang."
+    },
+    {
+     "text": "Kami menjangkakan pesanan akan stabil menjelang akhir tahun.",
+     "meaning": {
+      "en": "menjelang = by, getting close to.",
+      "ja": "menjelang ＝ 〜までには、〜が近づくころ。",
+      "ja_en": "menjelang = by, getting close to."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "日々 and 月々 are doubled in Japanese, so bulan-bulan can feel like \"every month\".",
+    "ja": "日本語の「日々」「月々」はくり返す形なので、bulan-bulan が「毎月」に見えます。",
+    "ja_en": "Japanese doubles in hibi and tsukizuki, so bulan-bulan can look like every month."
+   }
+  },
+  {
+   "id": "mbn-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Your manager is surprised by a drop",
+   "options": [
+    {
+     "text": "Pesanan memang biasanya berkurang selepas Tahun Baharu, jadi ini dalam jangkaan.",
+     "meaning": {
+      "en": "dalam jangkaan = as expected.",
+      "ja": "dalam jangkaan ＝ 予想どおり。",
+      "ja_en": "dalam jangkaan = as expected."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Semua orang tahu pesanan turun selepas Tahun Baharu.",
+     "meaning": {
+      "en": "Semua orang tahu = everyone knows; so why don't you?",
+      "ja": "Semua orang tahu ＝ 皆知っている（なぜ知らないの？）。",
+      "ja_en": "Semua orang tahu = everyone knows, so why don't you?"
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it makes the question sound silly. Just give the reason.",
+      "ja": "マレー語は正しいですが、質問をばかにして聞こえます。理由だけを伝えましょう。",
+      "ja_en": "Correct Malay but makes the question sound silly. Just give the reason."
+     },
+     "fix": "Pesanan biasanya berkurang selepas Tahun Baharu."
+    }
+   ]
+  }
  ]
 }

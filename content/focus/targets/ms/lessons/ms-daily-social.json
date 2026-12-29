@@ -1698,5 +1698,211 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mdx-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Answering a question about your weekend",
+   "options": [
+    {
+     "text": "Saya pergi ke Pulau Pinang dengan kawan-kawan. Awak pula?",
+     "meaning": {
+      "en": "dengan kawan-kawan = with friends; then ask back.",
+      "ja": "dengan kawan-kawan ＝ 友だちと。その後で聞き返す。",
+      "ja_en": "dengan kawan-kawan = with friends. Then ask back."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Saya pergi ke Pulau Pinang kepada kawan-kawan. Awak pula?",
+     "meaning": {
+      "en": "kepada = to a person; for going together use dengan.",
+      "ja": "kepada ＝ 人に。いっしょに行くときは dengan。",
+      "ja_en": "kepada = to a person. Going together takes dengan."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "People you go together with take dengan.",
+      "ja": "いっしょに行く人には dengan を使います。",
+      "ja_en": "People you go with take dengan."
+     },
+     "fix": "Saya pergi ke Pulau Pinang dengan kawan-kawan. Awak pula?"
+    }
+   ]
+  },
+  {
+   "id": "mdx-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "A friend invites you to dinner, but you are busy",
+   "options": [
+    {
+     "text": "Tak dapat.",
+     "meaning": {
+      "en": "Tak dapat = can't; alone it sounds cold.",
+      "ja": "Tak dapat ＝ 行けない。これだけだと冷たい。",
+      "ja_en": "Tak dapat = can't. Alone it sounds cold."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but cold alone. Add thanks and lain kali.",
+      "ja": "マレー語は正しいですが、これだけだと冷たいです。お礼と lain kali をそえましょう。",
+      "ja_en": "Correct Malay but cold alone. Add thanks and lain kali."
+     },
+     "fix": "Terima kasih kerana ajak. Hari ini saya tak dapat, tapi lain kali, ya?"
+    },
+    {
+     "text": "Terima kasih! Malam ini saya sibuk, tapi hari Jumaat boleh?",
+     "meaning": {
+      "en": "hari Jumaat boleh = is Friday OK; it offers another day.",
+      "ja": "hari Jumaat boleh ＝ 金曜日はどう？別の日の提案。",
+      "ja_en": "hari Jumaat boleh = is Friday OK. Offers another day."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Sayangnya saya sudah ada rancangan lain. Lain kali ajak saya lagi, ya!",
+     "meaning": {
+      "en": "sayangnya = it's a pity.",
+      "ja": "sayangnya ＝ 残念ながら。",
+      "ja_en": "sayangnya = it's a pity."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mdx-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "A colleague shows you holiday photos",
+   "prompt": "Jawapan mana yang meneruskan perbualan?",
+   "options": [
+    {
+     "text": "Wah, cantiknya pantai itu! Di mana?",
+     "meaning": {
+      "en": "cantiknya = how beautiful; -nya shows feeling.",
+      "ja": "cantiknya ＝ なんてきれい！-nya が気持ちを表す。",
+      "ja_en": "cantiknya = how beautiful. -nya shows feeling."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Nampak seronok betul. Awak nak pergi lagi?",
+     "meaning": {
+      "en": "seronok betul = really fun.",
+      "ja": "seronok betul ＝ 本当に楽しそう。",
+      "ja_en": "seronok betul = really fun."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Wah, itu pantai cantiknya! Di mana?",
+     "meaning": {
+      "en": "cantiknya pantai itu = the feeling comes first, then the thing.",
+      "ja": "cantiknya pantai itu ＝ 気持ちの語が先、物が後。",
+      "ja_en": "cantiknya pantai itu = feeling first, then the thing."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "In an exclamation the -nya word comes first, and itu goes last.",
+      "ja": "感嘆文では -nya の語が最初、itu は最後です。",
+      "ja_en": "In an exclamation the -nya word is first and itu last."
+     },
+     "fix": "Wah, cantiknya pantai itu! Di mana?"
+    }
+   ]
+  },
+  {
+   "id": "mdx-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Kenji messages a friend about a new hobby",
+   "options": [
+    {
+     "text": "Saya baru mula belajar main ukulele.",
+     "meaning": {
+      "en": "baru mula = have just started.",
+      "ja": "baru mula ＝ 始めたばかり。",
+      "ja_en": "baru mula = have just started."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Cikgu saya baik dan ada level tinggi.",
+     "meaning": {
+      "en": "mahir = skilled; Malay doesn't say level for a person.",
+      "ja": "mahir ＝ 上手な、熟練した。人に level とは言わない。",
+      "ja_en": "mahir = skilled. Malay doesn't use level for a person."
+     },
+     "verdict": "wrong",
+     "error": "false_friend",
+     "note": {
+      "en": "レベルが高い is mahir or pandai in Malay.",
+      "ja": "「レベルが高い」はマレー語では mahir か pandai です。",
+      "ja_en": "A high level is mahir or pandai in Malay."
+     },
+     "fix": "Cikgu saya baik dan sangat mahir."
+    },
+    {
+     "text": "Nanti datanglah ke rumah, saya mainkan satu lagu.",
+     "meaning": {
+      "en": "datanglah = do come; -lah makes it warm.",
+      "ja": "datanglah ＝ ぜひ来てね。-lah であたたかくなる。",
+      "ja_en": "datanglah = do come. -lah makes it warm."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "レベル is an everyday word for skill in Japanese, so it feels natural to keep it in Malay.",
+    "ja": "「レベル」は日本語で実力を表すふだんの言葉なので、そのまま使いたくなります。",
+    "ja_en": "Reberu is an everyday word for skill in Japanese, so learners keep it."
+   }
+  },
+  {
+   "id": "mdx-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Someone asks why you don't drink",
+   "options": [
+    {
+     "text": "Tak ada sebab besar pun. Saya memang suka teh!",
+     "meaning": {
+      "en": "tak ada sebab besar = no big reason; a light answer.",
+      "ja": "tak ada sebab besar ＝ 大した理由はない。軽い答え。",
+      "ja_en": "tak ada sebab besar = no big reason. A light answer."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Itu hal saya. Jangan tanya.",
+     "meaning": {
+      "en": "Jangan tanya = don't ask; it shuts the person down.",
+      "ja": "Jangan tanya ＝ 聞かないで。相手をぴしゃりと止める。",
+      "ja_en": "Jangan tanya = don't ask. It shuts them down."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it kills the mood. Give a light answer and move on.",
+      "ja": "マレー語は正しいですが、場がしらけます。軽く答えて話題を変えましょう。",
+      "ja_en": "Correct Malay but spoils the mood. Answer lightly and move on."
+     },
+     "fix": "Tak ada sebab besar pun. Saya memang suka teh!"
+    }
+   ]
+  }
  ]
 }

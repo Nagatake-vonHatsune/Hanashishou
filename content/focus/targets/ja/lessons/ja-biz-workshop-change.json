@@ -1623,5 +1623,192 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jbw-s1",
+   "kind": "pair",
+   "band": 3,
+   "context": "The workshop goes ahead in any weather",
+   "options": [
+    {
+     "text": "雨が降っても、研修は予定どおり行います。",
+     "meaning": {
+      "en": "降っても = even if it rains; the plan stays.",
+      "ms": "降っても = walaupun hujan; rancangan kekal."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "雨が降りても、研修は予定どおり行います。",
+     "meaning": {
+      "en": "降って = the て-form of 降る (rain falls).",
+      "ms": "降って = bentuk て bagi 降る (hujan turun)."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "降る is a う-verb: 降って, 降っても. 降りる (get off) makes 降りて.",
+      "ms": "降る ialah kata kerja う: 降って, 降っても. 降りる (turun) menjadi 降りて."
+     },
+     "fix": "雨が降っても、研修は予定どおり行います。"
+    }
+   ]
+  },
+  {
+   "id": "jbw-s2",
+   "kind": "spot",
+   "band": 2,
+   "context": "Telling people about a new room",
+   "options": [
+    {
+     "text": "会場は2階で変わりました。",
+     "meaning": {
+      "en": "2階に変わる = change to the second floor; the result takes に.",
+      "ms": "2階に変わる = bertukar ke tingkat dua; hasilnya mengambil に."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "What it changes to takes に: 2階に変わりました.",
+      "ms": "Hasil perubahan mengambil に: 2階に変わりました."
+     },
+     "fix": "会場は2階に変わりました。"
+    },
+    {
+     "text": "会場は2階に変わりました。",
+     "meaning": {
+      "en": "変わりました = has changed; it states the fact.",
+      "ms": "変わりました = telah berubah; menyatakan fakta."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "会場が2階に変更になりましたので、お間違えのないようお願いいたします。",
+     "meaning": {
+      "en": "お間違えのないよう = please take care not to go to the wrong place.",
+      "ms": "お間違えのないよう = sila berhati-hati supaya tidak tersilap tempat."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jbw-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Someone writes that they can't use the stairs",
+   "prompt": "どの返事が使えますか。",
+   "options": [
+    {
+     "text": "ご連絡ありがとうございます。1階の部屋をご用意します。",
+     "meaning": {
+      "en": "ご用意します = I will prepare it for you.",
+      "ms": "ご用意します = saya akan sediakan untuk anda."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "ほかにも必要なことがございましたら、お知らせください。",
+     "meaning": {
+      "en": "ほかにも必要なこと = anything else you need; they choose what to say.",
+      "ms": "ほかにも必要なこと = apa-apa lagi yang diperlukan; mereka yang memilih apa hendak diberitahu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "どうして階段が使えないんですか。",
+     "meaning": {
+      "en": "どうして = why; it asks for private health details.",
+      "ms": "どうして = mengapa; meminta butiran kesihatan peribadi."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but too personal. Ask what helps, not why.",
+      "ms": "Bahasa Jepun yang betul, tetapi terlalu peribadi. Tanya apa yang membantu, bukan sebabnya."
+     },
+     "fix": "1階の部屋でしたら、ご参加いただけそうでしょうか。"
+    }
+   ]
+  },
+  {
+   "id": "jbw-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Aina emails the participants",
+   "options": [
+    {
+     "text": "金曜日の研修にお申し込みいただき、ありがとうございます。",
+     "meaning": {
+      "en": "お申し込みいただき = thank you for signing up.",
+      "ms": "お申し込みいただき = terima kasih kerana mendaftar."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "当日は、パソコンのアダプターとノートブックをお持ちください。メモに使います。",
+     "meaning": {
+      "en": "ノート = a notebook for writing; ノートブック can sound like a laptop.",
+      "ms": "ノート = buku nota; ノートブック boleh difahami sebagai komputer riba."
+     },
+     "verdict": "wrong",
+     "error": "false_friend",
+     "note": {
+      "en": "The paper kind is ノート. ノートブック is easily taken for a laptop.",
+      "ms": "Yang kertas ialah ノート. ノートブック mudah disangka komputer riba."
+     },
+     "fix": "当日は、パソコンのアダプターとノートをお持ちください。メモに使います。"
+    },
+    {
+     "text": "お部屋は、本日5時までに確定いたします。",
+     "meaning": {
+      "en": "確定いたします = will be fixed for certain.",
+      "ms": "確定いたします = akan ditetapkan dengan pasti."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malaysian English says notebook for both paper and laptop, so the full word feels safe in katakana.",
+    "ms": "Bahasa Inggeris Malaysia menggunakan notebook untuk kertas dan komputer riba, jadi perkataan penuh terasa selamat dalam katakana."
+   }
+  },
+  {
+   "id": "jbw-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Only one place is left in the morning group",
+   "options": [
+    {
+     "text": "午前は残り1席です。午後でもよい方はいらっしゃいますか。",
+     "meaning": {
+      "en": "午後でもよい方 = anyone who is fine with the afternoon.",
+      "ms": "午後でもよい方 = sesiapa yang tidak kisah sesi petang."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "午前は1人だけです。早く決めてください。",
+     "meaning": {
+      "en": "早く決めてください = decide quickly; it pushes people.",
+      "ms": "早く決めてください = cepat buat keputusan; mendesak orang."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it pushes. Give the fact, then ask gently.",
+      "ms": "Bahasa Jepun yang betul, tetapi mendesak. Beri fakta, kemudian tanya dengan lembut."
+     },
+     "fix": "午前は残り1席です。ご都合はいかがですか。"
+    }
+   ]
+  }
  ]
 }

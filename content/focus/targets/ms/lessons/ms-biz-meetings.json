@@ -1733,5 +1733,211 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mbm-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Agreeing with a colleague's plan",
+   "options": [
+    {
+     "text": "Saya setuju dengan cadangan Cik Aisyah.",
+     "meaning": {
+      "en": "cadangan Cik Aisyah = Aisyah's suggestion; the owner comes second.",
+      "ja": "cadangan Cik Aisyah ＝ アイシャさんの提案。持ち主は後ろ。",
+      "ja_en": "cadangan Cik Aisyah = Aisyah's suggestion. The owner comes second."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Saya setuju dengan Cik Aisyah cadangan.",
+     "meaning": {
+      "en": "cadangan Cik Aisyah = thing first, then the owner.",
+      "ja": "cadangan Cik Aisyah ＝ 物が先、持ち主が後。",
+      "ja_en": "cadangan Cik Aisyah = thing first, owner after."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "The owner follows the thing: cadangan Cik Aisyah.",
+      "ja": "持ち主は物の後ろに置きます：cadangan Cik Aisyah。",
+      "ja_en": "The owner follows the thing: cadangan Cik Aisyah."
+     },
+     "fix": "Saya setuju dengan cadangan Cik Aisyah."
+    }
+   ]
+  },
+  {
+   "id": "mbm-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "You want a quiet colleague to speak",
+   "options": [
+    {
+     "text": "Encik Kenji, kenapa diam? Cakaplah.",
+     "meaning": {
+      "en": "kenapa diam = why are you silent; it embarrasses him.",
+      "ja": "kenapa diam ＝ なぜ黙っているのか。相手に恥をかかせる。",
+      "ja_en": "kenapa diam = why so silent. It embarrasses him."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it puts Kenji on the spot. Invite his view with a question.",
+      "ja": "マレー語は正しいですが、相手を困らせます。質問で意見を聞きましょう。",
+      "ja_en": "Correct Malay but embarrassing. Invite the view with a question."
+     },
+     "fix": "Encik Kenji, apa pandangan Encik tentang perkara ini?"
+    },
+    {
+     "text": "Encik Kenji, apa pendapat Encik?",
+     "meaning": {
+      "en": "pendapat = opinion.",
+      "ja": "pendapat ＝ 意見。",
+      "ja_en": "pendapat = opinion."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Encik Kenji, kami ingin mendengar pandangan Encik juga.",
+     "meaning": {
+      "en": "ingin mendengar = would like to hear; warm and polite.",
+      "ja": "ingin mendengar ＝ お聞きしたい。あたたかく丁寧。",
+      "ja_en": "ingin mendengar = would like to hear. Warm and polite."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mbm-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "The meeting is running late",
+   "prompt": "Ayat mana yang sesuai untuk meneruskan mesyuarat?",
+   "options": [
+    {
+     "text": "Masa kita tinggal sedikit. Boleh kita pergi ke perkara seterusnya?",
+     "meaning": {
+      "en": "tinggal sedikit = only a little is left.",
+      "ja": "tinggal sedikit ＝ 残りが少ない。",
+      "ja_en": "tinggal sedikit = only a little left."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Oleh sebab masa terhad, mungkin kita boleh sambung perbincangan ini kemudian.",
+     "meaning": {
+      "en": "masa terhad = time is limited.",
+      "ja": "masa terhad ＝ 時間が限られている。",
+      "ja_en": "masa terhad = time is limited."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Kita akan membincangkan perkara ini selama empat puluh minit tadi. Boleh kita teruskan?",
+     "meaning": {
+      "en": "sudah = done up to now; akan points to the future.",
+      "ja": "sudah ＝ 今までにした。akan はこれから。",
+      "ja_en": "sudah = done up to now. Akan is for the future."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "Time already spent needs sudah: sudah membincangkan.",
+      "ja": "すでに使った時間には sudah です：sudah membincangkan。",
+      "ja_en": "Time already spent needs sudah: sudah membincangkan."
+     },
+     "fix": "Kita sudah membincangkan perkara ini selama empat puluh minit. Boleh kita teruskan?"
+    }
+   ]
+  },
+  {
+   "id": "mbm-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Kenji sums up at the end of a meeting",
+   "options": [
+    {
+     "text": "Baik, saya ulang keputusan kita hari ini.",
+     "meaning": {
+      "en": "ulang = go over again.",
+      "ja": "ulang ＝ もう一度確認する。",
+      "ja_en": "ulang = go over again."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Cik Mei Ling akan siap laporan itu sebelum hari Jumaat.",
+     "meaning": {
+      "en": "menyiapkan = finish something; siap = be finished.",
+      "ja": "menyiapkan ＝ 〜を仕上げる。siap ＝ できあがっている。",
+      "ja_en": "menyiapkan = finish something. Siap = be finished."
+     },
+     "verdict": "wrong",
+     "error": "affix",
+     "note": {
+      "en": "With an object, use menyiapkan (speech: siapkan): menyiapkan laporan.",
+      "ja": "目的語があるときは menyiapkan（話し言葉は siapkan）です：menyiapkan laporan。",
+      "ja_en": "With an object use menyiapkan (speech: siapkan): menyiapkan laporan."
+     },
+     "fix": "Cik Mei Ling akan menyiapkan laporan itu sebelum hari Jumaat."
+    },
+    {
+     "text": "Encik Aiman pula akan menyemak sama ada bajet mencukupi.",
+     "meaning": {
+      "en": "sama ada = whether; pula = and for his part.",
+      "ja": "sama ada ＝ 〜かどうか。pula ＝ 一方で。",
+      "ja_en": "sama ada = whether. Pula = for his part."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese splits this as できる and 仕上げる, two different words. Malay keeps the root siap and adds meN-...-kan.",
+    "ja": "日本語では「できる」と「仕上げる」のように別の語ですが、マレー語は語根 siap に meN-...-kan をつけます。",
+    "ja_en": "Japanese uses two different words, dekiru and shiageru. Malay adds meN-...-kan to the root siap."
+   }
+  },
+  {
+   "id": "mbm-s5",
+   "kind": "pair",
+   "band": 4,
+   "context": "Raising a doubt about a director's plan",
+   "options": [
+    {
+     "text": "Saya faham rasional di sebalik cadangan ini, Datuk, cuma saya agak bimbang tentang tempohnya.",
+     "meaning": {
+      "en": "cuma = only; it brings in one doubt gently.",
+      "ja": "cuma ＝ ただ。疑問を1つだけ、やわらかく出す。",
+      "ja_en": "cuma = only. It brings in one doubt gently."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "Pelan ini tak akan jadi, Datuk.",
+     "meaning": {
+      "en": "tak akan jadi = it won't work; a flat verdict.",
+      "ja": "tak akan jadi ＝ うまくいかない。断定的。",
+      "ja_en": "tak akan jadi = it won't work. A flat verdict."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but too hard for a Datuk. Accept one point, then give the doubt.",
+      "ja": "マレー語は正しいですが、目上の人にはきつすぎます。1点認めてから疑問を出しましょう。",
+      "ja_en": "Correct Malay but too harsh for a senior. Accept one point, then the doubt."
+     },
+     "fix": "Saya agak bimbang tentang tempohnya, Datuk. Boleh kita semak semula?"
+    }
+   ]
+  }
  ]
 }

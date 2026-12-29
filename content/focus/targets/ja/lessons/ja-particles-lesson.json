@@ -1556,5 +1556,194 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jap-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Telling a visitor where the bus goes from",
+   "options": [
+    {
+     "text": "バスは、正門の前から出ます。",
+     "meaning": {
+      "en": "前から出る = leave from the front; から marks the start.",
+      "ms": "前から出る = bertolak dari depan; から menandakan titik mula."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "バスは、正門の前へ出ます。空港まで行きます。",
+     "meaning": {
+      "en": "前へ = towards the front; that is where it goes, not where it starts.",
+      "ms": "前へ = ke arah depan; itu tempat tujuan, bukan tempat mula."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "The place a bus leaves from takes から: 正門の前から出ます.",
+      "ms": "Tempat bas bertolak mengambil から: 正門の前から出ます."
+     },
+     "fix": "バスは、正門の前から出ます。空港まで行きます。"
+    }
+   ]
+  },
+  {
+   "id": "jap-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Explaining how staff come to work",
+   "options": [
+    {
+     "text": "多くの社員は、電車を降りて、駅にバスに乗ります。",
+     "meaning": {
+      "en": "駅で乗る = get on at the station; an action takes で.",
+      "ms": "駅で乗る = naik di stesen; perbuatan mengambil で."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "Where you do something takes で: 駅でバスに乗ります.",
+      "ms": "Tempat perbuatan mengambil で: 駅でバスに乗ります."
+     },
+     "fix": "多くの社員は、電車を降りて、駅でバスに乗ります。"
+    },
+    {
+     "text": "多くの社員は、駅でバスに乗ります。",
+     "meaning": {
+      "en": "バスに乗る = get on a bus.",
+      "ms": "バスに乗る = menaiki bas."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "多くの社員は、駅で電車からバスに乗り換えます。",
+     "meaning": {
+      "en": "電車からバスに乗り換える = change from train to bus.",
+      "ms": "電車からバスに乗り換える = bertukar dari kereta api ke bas."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jap-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Saying when the factory is closed",
+   "prompt": "工場の休みを伝えます。どの文が使えますか。",
+   "options": [
+    {
+     "text": "ハリラヤの間、工場は休みです。",
+     "meaning": {
+      "en": "〜の間 = all through that time.",
+      "ms": "〜の間 = sepanjang masa itu."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "工場は、20日から24日まで休業いたします。",
+     "meaning": {
+      "en": "休業いたします = we will be closed; formal.",
+      "ms": "休業いたします = kami akan tutup; formal."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "工場は、20日から24日までに休みです。",
+     "meaning": {
+      "en": "まで = until, for something that goes on.",
+      "ms": "まで = sehingga, untuk perkara yang berterusan."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "Being closed goes on, so use まで. までに is a deadline.",
+      "ms": "Penutupan berterusan, jadi gunakan まで. までに ialah tarikh akhir."
+     },
+     "fix": "工場は、20日から24日まで休みです。"
+    }
+   ]
+  },
+  {
+   "id": "jap-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Hafiz explains the plan for a visit",
+   "options": [
+    {
+     "text": "お客様は、2時に空港に着きます。",
+     "meaning": {
+      "en": "空港に着く = arrive at the airport.",
+      "ms": "空港に着く = tiba di lapangan terbang."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "アフマドさんが、お客様に迎えに行きます。",
+     "meaning": {
+      "en": "お客様を迎える = meet the guests; they take を.",
+      "ms": "お客様を迎える = menyambut tetamu; mereka mengambil を."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "The person you go to meet takes を: お客様を迎えに行く.",
+      "ms": "Orang yang disambut mengambil を: お客様を迎えに行く."
+     },
+     "fix": "アフマドさんが、お客様を迎えに行きます。"
+    },
+    {
+     "text": "そのまま工場に向かい、昼食をとる予定です。",
+     "meaning": {
+      "en": "そのまま = straight on, without a stop.",
+      "ms": "そのまま = terus, tanpa berhenti."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "The person feels like the goal of going, so learners choose に. In Japanese the person belongs to 迎える, which takes を.",
+    "ms": "Orang itu terasa seperti tujuan pergi, jadi pelajar memilih に. Dalam bahasa Jepun, orang itu objek 迎える, yang mengambil を."
+   }
+  },
+  {
+   "id": "jap-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Explaining why the bus was late",
+   "options": [
+    {
+     "text": "高速道路で事故があったので、バスが遅れました。",
+     "meaning": {
+      "en": "高速道路で事故がある = an event takes で, not に.",
+      "ms": "高速道路で事故がある = kejadian mengambil で, bukan に."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "高速道路に事故があったので、バスが遅れました。",
+     "meaning": {
+      "en": "に…ある = a thing is there; an accident is an event.",
+      "ms": "に…ある = benda ada di situ; kemalangan ialah kejadian."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "With ある, a thing takes に but an event takes で: 高速道路で事故があった.",
+      "ms": "Dengan ある, benda mengambil に tetapi kejadian mengambil で: 高速道路で事故があった."
+     },
+     "fix": "高速道路で事故があったので、バスが遅れました。"
+    }
+   ]
+  }
  ]
 }

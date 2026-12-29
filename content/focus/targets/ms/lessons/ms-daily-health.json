@@ -1678,5 +1678,212 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mdc-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Telling the clinic about a rash",
+   "options": [
+    {
+     "text": "Ruam ini sudah seminggu.",
+     "meaning": {
+      "en": "sudah seminggu = it has lasted a week.",
+      "ja": "sudah seminggu ＝ もう1週間続いている。",
+      "ja_en": "sudah seminggu = it has lasted a week."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Ruam ini sejak seminggu.",
+     "meaning": {
+      "en": "sejak = since a point in time; seminggu is a length.",
+      "ja": "sejak ＝ ある時点から。seminggu は期間。",
+      "ja_en": "sejak = since a point in time. Seminggu is a length."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Use sudah with a length (sudah seminggu) and sejak with a start (sejak Isnin).",
+      "ja": "期間には sudah（sudah seminggu）、始まりには sejak（sejak Isnin）です。",
+      "ja_en": "Sudah with a length (sudah seminggu), sejak with a start (sejak Isnin)."
+     },
+     "fix": "Ruam ini sudah seminggu."
+    }
+   ]
+  },
+  {
+   "id": "mdc-s2",
+   "kind": "spot",
+   "band": 2,
+   "context": "Your son at the clinic",
+   "options": [
+    {
+     "text": "Anak saya bukan mahu makan apa-apa.",
+     "meaning": {
+      "en": "tidak mahu = doesn't want to; mahu takes tidak.",
+      "ja": "tidak mahu ＝ したがらない。mahu の否定は tidak。",
+      "ja_en": "tidak mahu = doesn't want to. Mahu takes tidak."
+     },
+     "verdict": "wrong",
+     "error": "negation",
+     "note": {
+      "en": "Mahu is negated with tidak: tidak mahu makan.",
+      "ja": "mahu の否定は tidak です：tidak mahu makan。",
+      "ja_en": "Mahu is negated with tidak: tidak mahu makan."
+     },
+     "fix": "Anak saya tidak mahu makan apa-apa."
+    },
+    {
+     "text": "Anak saya tidak mahu makan apa-apa.",
+     "meaning": {
+      "en": "apa-apa = anything at all.",
+      "ja": "apa-apa ＝ 何も（否定文で）。",
+      "ja_en": "apa-apa = anything at all."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Anak saya tiada selera makan sejak semalam.",
+     "meaning": {
+      "en": "tiada selera makan = no appetite.",
+      "ja": "tiada selera makan ＝ 食欲がない。",
+      "ja_en": "tiada selera makan = no appetite."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mdc-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "You want to be sure how to take a medicine",
+   "prompt": "Soalan mana yang sesuai?",
+   "options": [
+    {
+     "text": "Jadi, sebiji, tiga kali sehari, selepas makan?",
+     "meaning": {
+      "en": "sebiji = one tablet.",
+      "ja": "sebiji ＝ 1錠。",
+      "ja_en": "sebiji = one tablet."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Kalau saya sudah rasa sihat, perlukah saya habiskan ubat ini?",
+     "meaning": {
+      "en": "habiskan = finish it all.",
+      "ja": "habiskan ＝ 全部飲みきる。",
+      "ja_en": "habiskan = finish it all."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Jadi, sebiji, sehari kali tiga, selepas makan?",
+     "meaning": {
+      "en": "tiga kali sehari = three times a day; number, kali, then sehari.",
+      "ja": "tiga kali sehari ＝ 1日3回。数、kali、sehari の順。",
+      "ja_en": "tiga kali sehari = three times a day. Number, kali, then sehari."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "Malay says the times first, then the day: tiga kali sehari.",
+      "ja": "マレー語は回数が先、日が後です：tiga kali sehari。",
+      "ja_en": "Malay says the times first, then the day: tiga kali sehari."
+     },
+     "fix": "Jadi, sebiji, tiga kali sehari, selepas makan?"
+    }
+   ]
+  },
+  {
+   "id": "mdc-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki tells a colleague about her knee",
+   "options": [
+    {
+     "text": "Lutut saya cedera semasa main badminton.",
+     "meaning": {
+      "en": "cedera = hurt, injured.",
+      "ja": "cedera ＝ けがをする。",
+      "ja_en": "cedera = injured."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Doktor menyuruh saya rehatkan selama dua minggu.",
+     "meaning": {
+      "en": "berehat = rest; rehatkan needs something to rest.",
+      "ja": "berehat ＝ 休む。rehatkan は休ませる物が必要。",
+      "ja_en": "berehat = rest. Rehatkan needs an object."
+     },
+     "verdict": "wrong",
+     "error": "affix",
+     "note": {
+      "en": "You rest yourself: berehat. With -kan, name the thing: rehatkan lutut.",
+      "ja": "自分が休むのは berehat です。-kan なら目的語が必要です：rehatkan lutut。",
+      "ja_en": "You rest: berehat. With -kan name the thing: rehatkan lutut."
+     },
+     "fix": "Doktor menyuruh saya berehat selama dua minggu."
+    },
+    {
+     "text": "Harap-harap bulan depan saya boleh bermain semula.",
+     "meaning": {
+      "en": "harap-harap = hopefully.",
+      "ja": "harap-harap ＝ 〜だといいな。",
+      "ja_en": "harap-harap = hopefully."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese has one verb, 休む, for resting. In Malay the affix shows whether you rest or rest something.",
+    "ja": "日本語は「休む」の1語ですが、マレー語は接辞で「休む」と「休ませる」を区別します。",
+    "ja_en": "Japanese has one verb, yasumu. In Malay the affix separates resting from resting something."
+   }
+  },
+  {
+   "id": "mdc-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Asking the price before a test",
+   "options": [
+    {
+     "text": "Sebelum ujian itu dibuat, boleh beritahu saya anggaran kosnya?",
+     "meaning": {
+      "en": "anggaran kos = a rough cost.",
+      "ja": "anggaran kos ＝ だいたいの費用。",
+      "ja_en": "anggaran kos = rough cost."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Berapa? Kalau mahal, saya tak mahu.",
+     "meaning": {
+      "en": "Kalau mahal, saya tak mahu = if it's expensive, no; it sounds like a threat.",
+      "ja": "Kalau mahal, saya tak mahu ＝ 高いならいらない。けんか腰に聞こえる。",
+      "ja_en": "Kalau mahal, saya tak mahu = if expensive, no. Sounds like a threat."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it sounds aggressive. Ask for the rough cost first.",
+      "ja": "マレー語は正しいですが、攻撃的に聞こえます。まずだいたいの費用を聞きましょう。",
+      "ja_en": "Correct Malay but sounds aggressive. Ask the rough cost first."
+     },
+     "fix": "Boleh beritahu saya anggaran kosnya dahulu?"
+    }
+   ]
+  }
  ]
 }

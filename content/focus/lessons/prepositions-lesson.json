@@ -1854,5 +1854,232 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "pre-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Fixing the time of a call with a supplier",
+   "options": [
+    {
+     "text": "Shall we talk on Wednesday at ten?",
+     "meaning": {
+      "en": "on Wednesday at ten = 'on' for the day, 'at' for the clock.",
+      "ja": "on Wednesday at ten ＝ 曜日は on、時刻は at。",
+      "ja_en": "on Wednesday at ten = on for the day, at for the clock.",
+      "ms": "on Wednesday at ten = 'on' untuk hari, 'at' untuk jam."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Shall we talk at Wednesday on ten?",
+     "meaning": {
+      "en": "at Wednesday on ten = the two prepositions have changed places.",
+      "ja": "at Wednesday on ten ＝ 2つの前置詞が入れかわっている。",
+      "ja_en": "at Wednesday on ten = the two prepositions are swapped.",
+      "ms": "at Wednesday on ten = kedua-dua preposisi tertukar."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Days take \"on\" and clock times take \"at\".",
+      "ja": "曜日には on、時刻には at を使います。",
+      "ja_en": "Days take on, clock times take at.",
+      "ms": "Hari mengambil \"on\", waktu jam mengambil \"at\"."
+     },
+     "fix": "Shall we talk on Wednesday at ten?"
+    }
+   ]
+  },
+  {
+   "id": "pre-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Telling a visitor where to park",
+   "options": [
+    {
+     "text": "You can park in front the main building.",
+     "meaning": {
+      "en": "in front of = always three words before a place.",
+      "ja": "in front of ＝ 場所の前では必ず3語。",
+      "ja_en": "in front of = always three words before a place.",
+      "ms": "in front of = sentiasa tiga perkataan sebelum tempat."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "\"In front\" needs \"of\" before a place: \"in front of the main building\".",
+      "ja": "場所の前では of が必要です：in front of the main building。",
+      "ja_en": "Before a place, of is needed: in front of the main building.",
+      "ms": "Sebelum tempat, \"of\" diperlukan: \"in front of the main building\"."
+     },
+     "fix": "You can park in front of the main building."
+    },
+    {
+     "text": "You can park in front of the main building.",
+     "meaning": {
+      "en": "in front of = on the side you see first.",
+      "ja": "in front of ＝ 正面側に。",
+      "ja_en": "in front of = on the front side.",
+      "ms": "in front of = di bahagian hadapan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "There's visitor parking opposite the main building.",
+     "meaning": {
+      "en": "opposite = facing it, across the road; no 'of'.",
+      "ja": "opposite ＝ 向かい側。of は不要。",
+      "ja_en": "opposite = facing it. No of.",
+      "ms": "opposite = bertentangan; tanpa 'of'."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "pre-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Saying when the factory is closed",
+   "prompt": "Which sentences work?",
+   "options": [
+    {
+     "text": "We're closed during the Raya holidays.",
+     "meaning": {
+      "en": "during = inside that period; a noun follows.",
+      "ja": "during ＝ その期間中。後ろは名詞。",
+      "ja_en": "during = within that period. A noun follows.",
+      "ms": "during = dalam tempoh itu; diikuti kata nama."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "The plant will be shut from the 20th to the 24th.",
+     "meaning": {
+      "en": "from ... to = the first day and the last day.",
+      "ja": "from ... to ＝ 最初の日と最後の日。",
+      "ja_en": "from ... to = first day and last day.",
+      "ms": "from ... to = hari pertama dan hari terakhir."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "The plant is closed while the Raya holidays.",
+     "meaning": {
+      "en": "during = goes with a noun; 'while' needs a subject and a verb.",
+      "ja": "during ＝ 名詞といっしょに使う。while の後は主語＋動詞。",
+      "ja_en": "during = goes with a noun. While needs subject and verb.",
+      "ms": "during = digunakan dengan kata nama; 'while' perlu subjek dan kata kerja."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "\"While\" needs a verb after it (\"while we are closed\"). Before a noun, use \"during\".",
+      "ja": "while の後には動詞が必要です（while we are closed）。名詞の前は during です。",
+      "ja_en": "While needs a verb after it. Before a noun use during.",
+      "ms": "\"While\" perlu kata kerja selepasnya. Sebelum kata nama, gunakan \"during\"."
+     },
+     "fix": "The plant is closed during the Raya holidays."
+    }
+   ]
+  },
+  {
+   "id": "pre-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Mei Ling explains the plan for a visit",
+   "options": [
+    {
+     "text": "The guests arrive at the airport at two.",
+     "meaning": {
+      "en": "arrive at = for a building or a point.",
+      "ja": "arrive at ＝ 建物や地点に着く。",
+      "ja_en": "arrive at = for a building or point.",
+      "ms": "arrive at = untuk bangunan atau titik tempat."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Aiman will pick up them at the gate.",
+     "meaning": {
+      "en": "pick them up = the pronoun goes between 'pick' and 'up'.",
+      "ja": "pick them up ＝ 代名詞は pick と up の間。",
+      "ja_en": "pick them up = the pronoun goes between pick and up.",
+      "ms": "pick them up = kata ganti nama terletak antara 'pick' dengan 'up'."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "With a pronoun, split the verb: \"pick them up\".",
+      "ja": "代名詞のときは動詞を分けます：pick them up。",
+      "ja_en": "With a pronoun, split the verb: pick them up.",
+      "ms": "Dengan kata ganti nama, pisahkan kata kerja: \"pick them up\"."
+     },
+     "fix": "Aiman will pick them up at the gate."
+    },
+    {
+     "text": "We'll go straight to the plant and have lunch there.",
+     "meaning": {
+      "en": "go straight to = without stopping anywhere.",
+      "ja": "go straight to ＝ どこにも寄らずに行く。",
+      "ja_en": "go straight to = without stopping anywhere.",
+      "ms": "go straight to = pergi terus tanpa berhenti."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "迎える is one word in Japanese, so \"pick up\" also feels like one word that shouldn't be split.",
+    "ja": "日本語の「迎える」は1語なので、pick up も分けられない1語のように感じます。",
+    "ja_en": "Mukaeru is one word in Japanese, so pick up also feels like one word that can't be split.",
+    "ms": "迎える ialah satu perkataan dalam bahasa Jepun, jadi \"pick up\" juga terasa seperti satu perkataan yang tidak boleh dipisahkan."
+   }
+  },
+  {
+   "id": "pre-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Explaining why a delivery was late",
+   "options": [
+    {
+     "text": "The truck was late because of an accident on the highway.",
+     "meaning": {
+      "en": "because of = before a noun ('an accident').",
+      "ja": "because of ＝ 名詞（an accident）の前。",
+      "ja_en": "because of = before a noun (an accident).",
+      "ms": "because of = sebelum kata nama ('an accident')."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "The truck was late because of there was an accident on the highway.",
+     "meaning": {
+      "en": "because = before a subject and a verb ('there was').",
+      "ja": "because ＝ 主語＋動詞（there was）の前。",
+      "ja_en": "because = before subject and verb (there was).",
+      "ms": "because = sebelum subjek dan kata kerja ('there was')."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "\"Because of\" takes a noun. Before \"there was\", use \"because\" alone.",
+      "ja": "because of の後は名詞です。there was の前は because だけです。",
+      "ja_en": "Because of takes a noun. Before there was, use because alone.",
+      "ms": "\"Because of\" mengambil kata nama. Sebelum \"there was\", gunakan \"because\" sahaja."
+     },
+     "fix": "The truck was late because there was an accident on the highway."
+    }
+   ]
+  }
  ]
 }

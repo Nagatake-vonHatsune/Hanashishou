@@ -7,7 +7,7 @@ import path from 'node:path';
 import { shuffledIdx } from '../../src/focus/shuffle';
 import { newCheck, nextItem, recentIds } from '../../src/levelcheck';
 import { shuffleSessionOptions } from '../../src/exam/logic';
-import { flatten, isItem, reorderPractice } from '../../src/focus/lesson';
+import { allItems, applyPlan, flatten, isItem, lessonItems, notRight, planAgain, recast, recastFormats } from '../../src/focus/lesson';
 import type { CheckItem } from '../../src/content/types';
 import type { ExamSet } from '../../src/exam/types';
 import type { Lesson } from '../../src/focus/types';
@@ -66,18 +66,43 @@ describe('exam sessions', () => {
 });
 
 describe('repeated lessons', () => {
-  const file = path.resolve(import.meta.dirname, '../../content/focus/lessons/tenses-lesson.json');
-  const lesson: Lesson = JSON.parse(fs.readFileSync(file, 'utf8'));
-  it('Again reorders the controlled drills only, keeping every step', () => {
-    const again = reorderPractice(lesson, seq([0.9, 0.1, 0.5, 0.3, 0.7]));
-    const ids = (l: Lesson) => flatten(l).map((f) => f.step.id).sort();
-    expect(ids(again)).toEqual(ids(lesson));
-    lesson.stages.forEach((st, n) => {
-      const a = again.stages[n].steps;
-      if (st.id !== 'controlled') return expect(a).toEqual(st.steps);
-      // non-items stay where they were
-      st.steps.forEach((s, i) => { if (!isItem(s)) expect(a[i]).toBe(s); });
-      expect(a.map((s) => s.id)).not.toEqual(st.steps.map((s) => s.id));
-    });
+  const root = path.resolve(import.meta.dirname, '../../content/focus');
+  const files = [`${root}/lessons`, `${root}/targets/ja/lessons`, `${root}/targets/ms/lessons`].flatMap((d) => fs.readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => `${d}/${f}`));
+  const lessons: Lesson[] = files.map((f) => JSON.parse(fs.readFileSync(f, 'utf8')) as Lesson);
+  const rng = (seed: number) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+  const stage = (l: Lesson, id: string) => l.stages.find((s) => s.id === id)!.steps.filter(isItem);
+
+  it('a first run is the lesson as written, and a plan that no longer fits is dropped', () => {
+    expect(applyPlan(lessons[0], undefined)).toBe(lessons[0]);
+    expect(applyPlan(lessons[0], { controlled: [{ id: 'gone' }] })).toBe(lessons[0]);
+  });
+  it('a second run keeps the parts, cards and talk steps, reorders the drills and asks a new exit check', () => {
+    for (const lesson of lessons) {
+      const again = applyPlan(lesson, planAgain(lesson, (id) => (allItems(lesson).slice(0, lessonItems(lesson).length).some((x) => x.item.id === id) ? 1 : 0), rng(7)));
+      expect(flatten(again).length).toBe(flatten(lesson).length);
+      lesson.stages.forEach((st, n) => st.steps.forEach((s, i) => { if (!isItem(s)) expect(again.stages[n].steps[i]).toBe(s); }));
+      const ids = (l: Lesson, id: string) => stage(l, id).map((x) => x.id);
+      expect(ids(again, 'controlled').sort()).toEqual(ids(lesson, 'controlled').sort());
+      expect(ids(again, 'controlled')).not.toEqual(ids(lesson, 'controlled'));
+      const own = new Set(ids(lesson, 'wrapup'));
+      expect(ids(again, 'wrapup').filter((id) => own.has(id)), lesson.id).toEqual([]);
+      expect(new Set(ids(again, 'wrapup')).size).toBe(own.size);
+      const kinds = (l: Lesson) => lessonItems(l).map((x) => x.item.kind).join();
+      expect(kinds(again)).not.toBe(kinds(lesson));
+    }
+  });
+  it('every item asked in another format is still a sound item of that format', () => {
+    for (const { item } of lessons.flatMap(allItems)) {
+      for (const as of recastFormats(item)) {
+        const r = recast(item, as);
+        const right = r.options.filter((o) => !notRight(o));
+        const miss = r.options.filter(notRight);
+        expect(r.kind).toBe(as);
+        expect(r.id).toBe(item.id);
+        if (as === 'pair') expect([right.length, miss.length], item.id).toEqual([1, 1]);
+        if (as === 'spot') expect([right.length >= 1, miss.length], item.id).toEqual([true, 1]);
+        if (as === 'choice') expect(right.length >= 2 && miss.length >= 1, item.id).toBe(true);
+      }
+    }
   });
 });

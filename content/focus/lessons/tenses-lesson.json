@@ -1809,5 +1809,231 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "ten-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Telling your manager about yesterday",
+   "options": [
+    {
+     "text": "The new server arrived yesterday.",
+     "meaning": {
+      "en": "arrived yesterday = a finished time, so past simple.",
+      "ja": "arrived yesterday ＝ 終わった時なので過去形。",
+      "ja_en": "arrived yesterday = finished time, so past simple.",
+      "ms": "arrived yesterday = masa yang sudah tamat, jadi past simple."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "The new server has arrived yesterday.",
+     "meaning": {
+      "en": "has arrived = no finished time can follow it.",
+      "ja": "has arrived ＝ 終わった時を表す語とは使えない。",
+      "ja_en": "has arrived = can't go with a finished time.",
+      "ms": "has arrived = tidak boleh digunakan dengan masa yang sudah tamat."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "\"Yesterday\" is finished, so use the past simple: \"arrived yesterday\".",
+      "ja": "yesterday は終わった時なので過去形です：arrived yesterday。",
+      "ja_en": "Yesterday is finished, so past simple: arrived yesterday.",
+      "ms": "\"Yesterday\" sudah tamat, jadi past simple: \"arrived yesterday\"."
+     },
+     "fix": "The new server arrived yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ten-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Explaining what happened during a test",
+   "options": [
+    {
+     "text": "The power went off while we tested the pump.",
+     "meaning": {
+      "en": "were testing = the longer action that was cut off.",
+      "ja": "were testing ＝ 途中で止められた長い動作。",
+      "ja_en": "were testing = the longer action that was interrupted.",
+      "ms": "were testing = perbuatan panjang yang terganggu."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "The longer action takes the past continuous: \"while we were testing\".",
+      "ja": "長い動作は過去進行形にします：while we were testing。",
+      "ja_en": "The longer action takes the past continuous: while we were testing.",
+      "ms": "Perbuatan yang panjang mengambil past continuous: \"while we were testing\"."
+     },
+     "fix": "The power went off while we were testing the pump."
+    },
+    {
+     "text": "The power went off while we were testing the pump.",
+     "meaning": {
+      "en": "went off = the short event in the middle.",
+      "ja": "went off ＝ 途中で起きた短い出来事。",
+      "ja_en": "went off = the short event in the middle.",
+      "ms": "went off = kejadian ringkas di tengah-tengah."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "We'd been testing the pump for an hour when the power went off.",
+     "meaning": {
+      "en": "We'd been testing = how long it went on before that.",
+      "ja": "We'd been testing ＝ それまでどのくらい続いていたか。",
+      "ja_en": "We'd been testing = how long it had gone on before.",
+      "ms": "We'd been testing = berapa lama ia berjalan sebelum itu."
+     },
+     "verdict": "correct",
+     "band": 4
+    }
+   ]
+  },
+  {
+   "id": "ten-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Saying what happens next",
+   "prompt": "Which sentences work?",
+   "options": [
+    {
+     "text": "As soon as the parts arrive, we'll start.",
+     "meaning": {
+      "en": "As soon as the parts arrive = present after 'as soon as'.",
+      "ja": "As soon as the parts arrive ＝ as soon as の後は現在形。",
+      "ja_en": "As soon as the parts arrive = present after as soon as.",
+      "ms": "As soon as the parts arrive = present selepas 'as soon as'."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Once we've had the results back, we'll be in a position to decide.",
+     "meaning": {
+      "en": "in a position to = able to, because you have what you need.",
+      "ja": "in a position to ＝ 必要なものがそろって、できる状態。",
+      "ja_en": "in a position to = able to, because you have what you need.",
+      "ms": "in a position to = mampu, kerana sudah ada apa yang perlu."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "As soon as the parts will arrive, we'll start.",
+     "meaning": {
+      "en": "will arrive = 'will' can't follow 'as soon as'.",
+      "ja": "will arrive ＝ as soon as の後に will は使えない。",
+      "ja_en": "will arrive = will can't follow as soon as.",
+      "ms": "will arrive = 'will' tidak boleh selepas 'as soon as'."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "No \"will\" after \"as soon as\": \"as soon as the parts arrive\".",
+      "ja": "as soon as の後に will は使いません：as soon as the parts arrive。",
+      "ja_en": "No will after as soon as: as soon as the parts arrive.",
+      "ms": "Tiada \"will\" selepas \"as soon as\": \"as soon as the parts arrive\"."
+     },
+     "fix": "As soon as the parts arrive, we'll start."
+    }
+   ]
+  },
+  {
+   "id": "ten-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Aiman's update at the weekly meeting",
+   "options": [
+    {
+     "text": "We finished the first test on Tuesday.",
+     "meaning": {
+      "en": "finished ... on Tuesday = done, on a finished day.",
+      "ja": "finished ... on Tuesday ＝ 終わった日に完了した。",
+      "ja_en": "finished ... on Tuesday = done on a finished day.",
+      "ms": "finished ... on Tuesday = selesai pada hari yang sudah berlalu."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "So far, we don't find any problems.",
+     "meaning": {
+      "en": "haven't found = 'so far' means up to now, so present perfect.",
+      "ja": "haven't found ＝ so far は今までなので現在完了形。",
+      "ja_en": "haven't found = so far means up to now, so present perfect.",
+      "ms": "haven't found = 'so far' bermaksud hingga kini, jadi present perfect."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "\"So far\" goes with the present perfect: \"we haven't found any problems\".",
+      "ja": "so far には現在完了形を使います：we haven't found any problems。",
+      "ja_en": "So far goes with the present perfect: we haven't found any problems.",
+      "ms": "\"So far\" digunakan dengan present perfect: \"we haven't found any problems\"."
+     },
+     "fix": "So far, we haven't found any problems."
+    },
+    {
+     "text": "By Friday, we'll have tested all three machines.",
+     "meaning": {
+      "en": "we'll have tested = finished before that time.",
+      "ja": "we'll have tested ＝ その時までに終わっている。",
+      "ja_en": "we'll have tested = finished before that time.",
+      "ms": "we'll have tested = selesai sebelum masa itu."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "今のところ見つかっていません uses 〜ていません, which looks like a present form, so \"don't\" feels right.",
+    "ja": "「見つかっていません」は現在の形に見えるので、don't を使いたくなります。",
+    "ja_en": "The Japanese form looks like a present, so don't feels right.",
+    "ms": "見つかっていません kelihatan seperti bentuk kini, jadi \"don't\" terasa betul."
+   }
+  },
+  {
+   "id": "ten-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Giving a deadline to head office",
+   "options": [
+    {
+     "text": "We'll send you the full report by the end of the week.",
+     "meaning": {
+      "en": "by the end of the week = Friday at the latest.",
+      "ja": "by the end of the week ＝ 遅くとも金曜日に。",
+      "ja_en": "by the end of the week = Friday at the latest.",
+      "ms": "by the end of the week = selewat-lewatnya Jumaat."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "You'll get the report when it's ready.",
+     "meaning": {
+      "en": "when it's ready = gives no date and sounds as if you don't care.",
+      "ja": "when it's ready ＝ 日にちがなく、投げやりに聞こえる。",
+      "ja_en": "when it's ready = no date and sounds careless.",
+      "ms": "when it's ready = tiada tarikh dan kedengaran tidak peduli."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it sounds annoyed. Say what is left and give a date.",
+      "ja": "英語は正しいですが、いら立って聞こえます。残りの作業と日にちを伝えましょう。",
+      "ja_en": "Correct English but sounds annoyed. Say what is left and give a date.",
+      "ms": "Bahasa Inggeris yang betul, tetapi kedengaran jengkel. Nyatakan apa yang tinggal dan beri tarikh."
+     },
+     "fix": "We're still checking the figures. You'll have the report by Friday."
+    }
+   ]
+  }
  ]
 }

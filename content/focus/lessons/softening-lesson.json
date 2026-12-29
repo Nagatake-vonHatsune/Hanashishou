@@ -1840,5 +1840,230 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "sof-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Asking a client to sign a form",
+   "options": [
+    {
+     "text": "Could you sign here, please?",
+     "meaning": {
+      "en": "Could you = asks, and leaves them free to answer.",
+      "ja": "Could you ＝ 頼む形で、相手が答えられる。",
+      "ja_en": "Could you = a request that leaves them free to answer.",
+      "ms": "Could you = meminta dan memberi ruang untuk menjawab."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Sign here.",
+     "meaning": {
+      "en": "Sign here = fine on a form, but an order when you say it to a client.",
+      "ja": "Sign here ＝ 書類の文字ならよいが、口で言うと命令。",
+      "ja_en": "Sign here = fine on a form, but an order when spoken.",
+      "ms": "Sign here = sesuai pada borang, tetapi arahan apabila disebut."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English on paper, but an order from your mouth. Ask with \"Could you\".",
+      "ja": "書類ならよいですが、口で言うと命令です。Could you で頼みましょう。",
+      "ja_en": "Fine on paper, but spoken it's an order. Ask with Could you.",
+      "ms": "Sesuai di atas kertas, tetapi arahan jika disebut. Minta dengan \"Could you\"."
+     },
+     "fix": "Could you sign here, please?"
+    }
+   ]
+  },
+  {
+   "id": "sof-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Asking whether a date can change",
+   "options": [
+    {
+     "text": "I was wondering if would be possible to move the date.",
+     "meaning": {
+      "en": "if it would be possible = 'it' stands for 'to move the date'.",
+      "ja": "if it would be possible ＝ it は to move the date のこと。",
+      "ja_en": "if it would be possible = it stands for to move the date.",
+      "ms": "if it would be possible = 'it' merujuk 'to move the date'."
+     },
+     "verdict": "wrong",
+     "error": "dropped_subject",
+     "note": {
+      "en": "Keep \"it\" after \"if\": \"if it would be possible\".",
+      "ja": "if の後に it を入れます：if it would be possible。",
+      "ja_en": "Keep it after if: if it would be possible.",
+      "ms": "Kekalkan \"it\" selepas \"if\": \"if it would be possible\"."
+     },
+     "fix": "I was wondering if it would be possible to move the date."
+    },
+    {
+     "text": "Could we move the date?",
+     "meaning": {
+      "en": "Could we = a short, polite request.",
+      "ja": "Could we ＝ 短くてていねいな頼み方。",
+      "ja_en": "Could we = a short polite request.",
+      "ms": "Could we = permintaan ringkas dan sopan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "I was wondering if it would be possible to move the date.",
+     "meaning": {
+      "en": "I was wondering if = a very soft way to begin a request.",
+      "ja": "I was wondering if ＝ とてもやわらかい頼み方の始まり。",
+      "ja_en": "I was wondering if = a very soft start to a request.",
+      "ms": "I was wondering if = permulaan yang sangat lembut untuk permintaan."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "sof-s3",
+   "kind": "choice",
+   "band": 4,
+   "context": "Offering something in return",
+   "prompt": "Which offers work?",
+   "options": [
+    {
+     "text": "If you can deliver on Monday, we'll pay early.",
+     "meaning": {
+      "en": "If you can ... we'll = present after 'if', then 'will'.",
+      "ja": "If you can ... we'll ＝ if の後は現在形、その後 will。",
+      "ja_en": "If you can ... we'll = present after if, then will.",
+      "ms": "If you can ... we'll = present selepas 'if', kemudian 'will'."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Were you to deliver on Monday, we would be glad to pay early.",
+     "meaning": {
+      "en": "Were you to = 'If you delivered', in formal English.",
+      "ja": "Were you to ＝ If you delivered の改まった言い方。",
+      "ja_en": "Were you to = formal for If you delivered.",
+      "ms": "Were you to = 'If you delivered' dalam bahasa formal."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "If you would deliver on Monday, we'd pay early.",
+     "meaning": {
+      "en": "If you delivered = past form after 'if', then 'would'.",
+      "ja": "If you delivered ＝ if の後は過去形、その後 would。",
+      "ja_en": "If you delivered = past form after if, then would.",
+      "ms": "If you delivered = bentuk lampau selepas 'if', kemudian 'would'."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "\"Would\" goes in the other half: \"If you delivered..., we'd pay early.\"",
+      "ja": "would はもう一方に置きます：If you delivered..., we'd pay early。",
+      "ja_en": "Would goes in the other half: If you delivered..., we'd pay early.",
+      "ms": "\"Would\" di bahagian yang satu lagi: \"If you delivered..., we'd pay early.\""
+     },
+     "fix": "If you delivered on Monday, we'd pay early."
+    }
+   ]
+  },
+  {
+   "id": "sof-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki emails a supplier about a sample",
+   "options": [
+    {
+     "text": "Thank you for sending the sample so quickly.",
+     "meaning": {
+      "en": "so quickly = a thank-you with a detail.",
+      "ja": "so quickly ＝ 具体的なことを入れたお礼。",
+      "ja_en": "so quickly = thanks with a detail.",
+      "ms": "so quickly = ucapan terima kasih dengan butiran."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "It looks good, though the colour is slightly darker than we expected.",
+     "meaning": {
+      "en": "slightly = makes the problem sound small.",
+      "ja": "slightly ＝ 問題をやわらかく伝える。",
+      "ja_en": "slightly = makes the problem sound small.",
+      "ms": "slightly = menjadikan masalah kedengaran kecil."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Would you mind to send us a lighter one?",
+     "meaning": {
+      "en": "Would you mind sending = '-ing' after 'mind', never 'to'.",
+      "ja": "Would you mind sending ＝ mind の後は to ではなく -ing。",
+      "ja_en": "Would you mind sending = -ing after mind, never to.",
+      "ms": "Would you mind sending = '-ing' selepas 'mind', bukan 'to'."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "After \"Would you mind\", use \"-ing\": \"sending us\".",
+      "ja": "Would you mind の後は -ing です：sending us。",
+      "ja_en": "After Would you mind use -ing: sending us.",
+      "ms": "Selepas \"Would you mind\", gunakan \"-ing\": \"sending us\"."
+     },
+     "fix": "Would you mind sending us a lighter one?"
+    }
+   ],
+   "l1": {
+    "en": "Japanese has one form, 送ること, for both \"to send\" and \"sending\", so learners often pick \"to\" for every verb.",
+    "ja": "日本語では to send も sending も「送ること」なので、いつも to を選びがちです。",
+    "ja_en": "Japanese has one form for both to send and sending, so learners often pick to.",
+    "ms": "Bahasa Jepun ada satu bentuk, 送ること, untuk \"to send\" dan \"sending\", jadi \"to\" sering dipilih."
+   }
+  },
+  {
+   "id": "sof-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Your client asks for something you can't do",
+   "options": [
+    {
+     "text": "I'm afraid that's not something we can do, but here's what we can offer.",
+     "meaning": {
+      "en": "here's what we can offer = the 'no' comes with help.",
+      "ja": "here's what we can offer ＝ 断った後に代案を出す。",
+      "ja_en": "here's what we can offer = the no comes with help.",
+      "ms": "here's what we can offer = penolakan disertai bantuan."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "We don't do that.",
+     "meaning": {
+      "en": "We don't do that = a closed door with no reason or choice.",
+      "ja": "We don't do that ＝ 理由も代案もなく断っている。",
+      "ja_en": "We don't do that = refuses with no reason or alternative.",
+      "ms": "We don't do that = menolak tanpa sebab atau pilihan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it ends the talk. Start with \"I'm afraid\" and offer something.",
+      "ja": "英語は正しいですが、話が終わります。I'm afraid で始め、代案を出しましょう。",
+      "ja_en": "Correct English but ends the talk. Start with I'm afraid and offer something.",
+      "ms": "Bahasa Inggeris yang betul, tetapi menamatkan perbincangan. Mulakan dengan \"I'm afraid\" dan tawarkan sesuatu."
+     },
+     "fix": "I'm afraid we don't offer that, but we could suggest another way."
+    }
+   ]
+  }
  ]
 }

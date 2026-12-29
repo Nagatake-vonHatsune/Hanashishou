@@ -14,9 +14,9 @@ import { BilingualText } from '../nodes/BilingualText';
 import { ActionLine } from '../nudge/ActionLine';
 import type { SpeakRating } from '../level';
 import { DEFAULT_TIMER, TALK_TIMERS, tx, txIn } from './logic';
-import { exitCheck, flatten, isItem, lessonItems, notRight, reorderPractice, stageStarts } from './lesson';
+import { allItems, applyPlan, exitCheck, flatten, isItem, notRight, planAgain, stageStarts, type LessonPlan } from './lesson';
 import { lessonConcept } from '../concepts';
-import { clearLessonPos, lessonPos, recordScored, recordTalk, saveLessonPos } from './record';
+import { clearLessonPos, lessonPos, recordScored, recordTalk, saveLessonPos, unitRecord } from './record';
 import { useFocusKeys } from './keys';
 import { BandChips, FocusHeader, LevelUp, useFocusView } from './ui';
 import { HomeLink, NextCard, passOn, useNext } from '../next/NextCard';
@@ -211,16 +211,20 @@ function Talk({ step, review, onRate, onDone }: { step: TalkStep; review?: boole
   );
 }
 
-export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }) {
+export function LessonRun({ lesson: authored, meta }: { lesson: Lesson; meta: LessonMeta }) {
   const profile = useProfile();
   const { cls, record, view } = useFocusView();
   const ui = profile.settings.uiLang;
   const [run, setRun] = useState(0);
-  // The first run follows the lesson plan; Again (self-paced) reorders the controlled-practice drills.
-  const flat = useMemo(() => flatten(run > 0 && view === 'personal' ? reorderPractice(lesson) : lesson), [lesson, run]);
-  const starts = useMemo(() => stageStarts(flat), [flat]);
   // A reload resumes at the start of the part the learner was in, with the earlier parts' scores kept.
-  const [resumed] = useState(() => lessonPos(lesson.id, { record }));
+  const [resumed] = useState(() => lessonPos(authored.id, { record }));
+  // The first run follows the lesson plan. A lesson done before (self-paced) asks other questions: see planAgain.
+  const last = (id: string) => unitRecord(authored.id, id)?.last ?? 0;
+  const newPlan = () => (view === 'personal' ? planAgain(authored, last) : undefined);
+  const [plan, setPlan] = useState<LessonPlan | undefined>(() => (resumed ? resumed.plan : exitCheck(authored).some((it) => last(it.id)) ? newPlan() : undefined));
+  const lesson = useMemo(() => applyPlan(authored, plan), [authored, plan]);
+  const flat = useMemo(() => flatten(lesson), [lesson]);
+  const starts = useMemo(() => stageStarts(flat), [flat]);
   const [i, setI] = useState(() => (resumed ? (starts[Math.min(resumed.stage, starts.length - 1)] ?? 0) : 0));
   const [scores, setScores] = useState<Record<string, number>>(() => resumed?.scores ?? {});
   // Items already recorded in this run (kept across a reload, so redoing the current part does not record twice).
@@ -236,8 +240,8 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
   useEffect(() => {
     if (done) return clearLessonPos(lesson.id, { record });
     const before = new Set(lesson.stages.slice(0, stage).flatMap((st) => st.steps.map((x) => x.id)));
-    saveLessonPos(lesson.id, { stage, scores: Object.fromEntries(Object.entries(scores).filter(([id]) => before.has(id))), recorded }, { record });
-  }, [stage, done, scores, recorded]);
+    saveLessonPos(lesson.id, { stage, scores: Object.fromEntries(Object.entries(scores).filter(([id]) => before.has(id))), recorded, ...(plan ? { plan } : {}) }, { record });
+  }, [stage, done, scores, recorded, plan]);
   useEffect(() => {
     if (cur && opened[cur.stage] === undefined) setOpened({ ...opened, [cur.stage]: Date.now() });
   }, [cur?.stage]);
@@ -255,7 +259,7 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
       // Lesson items feed the level as minigame accuracy, and one that did not go perfectly (a wrong or a blunt pick)
       // goes to Redo my mistakes. After a reload, an item recorded before it is scored again but not recorded twice.
       if (!recorded.includes(id)) {
-        const item = lessonItems(lesson).find((x) => x.item.id === id)?.item;
+        const item = allItems(authored).find((x) => x.item.id === id)?.item;
         const r = recordScored(lesson.id, id, band as never, score, { record, lesson: true, ...(item ? { concept: lessonConcept(currentTarget(), item) } : {}) });
         if (r.levelUp) setLevelUp(r.levelUp);
         setRecorded([...recorded, id]);
@@ -264,7 +268,7 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
     }
     next();
   };
-  const again = () => { setRun(run + 1); setScores({}); setRecorded([]); setLevelUp(undefined); setOpened({ 0: Date.now() }); go(0); };
+  const again = () => { setRun(run + 1); setPlan(newPlan()); setScores({}); setRecorded([]); setLevelUp(undefined); setOpened({ 0: Date.now() }); go(0); };
 
   const step = cur?.step;
   const parentNext = step && (step.kind === 'intro' || step.kind === 'model');

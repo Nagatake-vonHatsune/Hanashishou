@@ -1894,5 +1894,230 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "neg-s1",
+   "kind": "pair",
+   "band": 3,
+   "context": "Setting a condition for a lower price",
+   "options": [
+    {
+     "text": "We can lower the price, provided you order before June.",
+     "meaning": {
+      "en": "provided = only if; the verb after it stays in the present.",
+      "ja": "provided ＝ 〜という条件で。後ろは現在形。",
+      "ja_en": "provided = on condition that. The present follows.",
+      "ms": "provided = dengan syarat; kata kerja selepasnya kekal present."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "We can lower the price, provided you will order before June.",
+     "meaning": {
+      "en": "provided = a condition word like 'if', so no 'will' after it.",
+      "ja": "provided ＝ if と同じ条件の語。後ろに will は使わない。",
+      "ja_en": "provided = a condition word like if, so no will.",
+      "ms": "provided = kata syarat seperti 'if', jadi tiada 'will' selepasnya."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "After a condition word, use the present: \"provided you order\".",
+      "ja": "条件の語の後ろは現在形です：provided you order。",
+      "ja_en": "After a condition word use the present: provided you order.",
+      "ms": "Selepas kata syarat, gunakan present: \"provided you order\"."
+     },
+     "fix": "We can lower the price, provided you order before June."
+    }
+   ]
+  },
+  {
+   "id": "neg-s2",
+   "kind": "spot",
+   "band": 2,
+   "context": "The other side asks for a discount you can't give",
+   "options": [
+    {
+     "text": "No discount.",
+     "meaning": {
+      "en": "No discount = a flat refusal; it sounds like a sign on a wall.",
+      "ja": "No discount ＝ ただの拒否。張り紙のように聞こえる。",
+      "ja_en": "No discount = a flat refusal. Sounds like a notice on a wall.",
+      "ms": "No discount = penolakan terus; seperti papan tanda."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English on a sign, but too blunt across a table. Soften it, and offer something else if you can.",
+      "ja": "張り紙ならよいですが、交渉ではぶっきらぼうです。やわらげて、できれば代案を出しましょう。",
+      "ja_en": "Fine on a sign, but blunt in a negotiation. Soften it and offer an alternative if possible.",
+      "ms": "Sesuai pada papan tanda, tetapi kasar dalam rundingan. Lembutkan dan tawarkan pilihan lain."
+     },
+     "fix": "I'm afraid we can't offer a discount on this order."
+    },
+    {
+     "text": "I'm afraid we can't offer a discount on this order.",
+     "meaning": {
+      "en": "I'm afraid = a soft start for bad news.",
+      "ja": "I'm afraid ＝ 悪い知らせをやわらげる始め方。",
+      "ja_en": "I'm afraid = a soft start for bad news.",
+      "ms": "I'm afraid = permulaan lembut untuk berita tidak baik."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "We can't move on the price, but we could include delivery.",
+     "meaning": {
+      "en": "can't move on = can't change; then you offer something else.",
+      "ja": "can't move on ＝ 変えられない。その後で代案を出している。",
+      "ja_en": "can't move on = can't change. Then an alternative is offered.",
+      "ms": "can't move on = tidak boleh ubah; kemudian tawarkan perkara lain."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "neg-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "You need time before you answer an offer",
+   "prompt": "Which answers keep the talks open?",
+   "options": [
+    {
+     "text": "Can we think about it and call you on Monday?",
+     "meaning": {
+      "en": "think about it = you don't say yes or no yet, and you give a day.",
+      "ja": "think about it ＝ まだ返事はせず、日を伝えている。",
+      "ja_en": "think about it = no answer yet, but you give a day.",
+      "ms": "think about it = belum ya atau tidak, tetapi anda beri hari."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "That's an interesting offer. I'd need to run it past my manager.",
+     "meaning": {
+      "en": "run it past = show it to someone to get their view.",
+      "ja": "run it past ＝ 人に見せて意見をもらう。",
+      "ja_en": "run it past = show it to someone for their view.",
+      "ms": "run it past = tunjukkan kepada seseorang untuk pandangannya."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "It's a good offer, but I need answer from my manager first.",
+     "meaning": {
+      "en": "an answer = one reply, a countable noun, so it needs 'an'.",
+      "ja": "an answer ＝ 1つの返事。数えられるので an が必要。",
+      "ja_en": "an answer = one reply. Countable, so an is needed.",
+      "ms": "an answer = satu jawapan, kata nama boleh dikira, jadi perlu 'an'."
+     },
+     "verdict": "wrong",
+     "error": "article",
+     "note": {
+      "en": "\"Answer\" is countable here: \"I need an answer\".",
+      "ja": "ここの answer は数えられます：I need an answer。",
+      "ja_en": "Answer is countable here: I need an answer.",
+      "ms": "\"Answer\" boleh dikira di sini: \"I need an answer\"."
+     },
+     "fix": "It's a good offer, but I need an answer from my manager first."
+    }
+   ]
+  },
+  {
+   "id": "neg-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "A supplier writes down the deal after a call",
+   "options": [
+    {
+     "text": "Thank you for your time this morning.",
+     "meaning": {
+      "en": "your time = a polite thank-you for the meeting.",
+      "ja": "your time ＝ 時間を取ってくれたことへのお礼。",
+      "ja_en": "your time = thanks for giving time.",
+      "ms": "your time = ucapan terima kasih yang sopan untuk perjumpaan itu."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "We agreed on a ten-weeks delivery time.",
+     "meaning": {
+      "en": "ten-week = number + noun before another noun: no '-s'.",
+      "ja": "ten-week ＝ 名詞の前の「数＋名詞」には -s をつけない。",
+      "ja_en": "ten-week = number + noun before a noun: no -s.",
+      "ms": "ten-week = nombor + kata nama sebelum kata nama lain: tiada '-s'."
+     },
+     "verdict": "wrong",
+     "error": "plural",
+     "note": {
+      "en": "Before a noun, the number phrase has no \"-s\": \"a ten-week delivery time\".",
+      "ja": "名詞の前では -s をつけません：a ten-week delivery time。",
+      "ja_en": "Before a noun there is no -s: a ten-week delivery time.",
+      "ms": "Sebelum kata nama, frasa nombor tiada \"-s\": \"a ten-week delivery time\"."
+     },
+     "fix": "We agreed on a ten-week delivery time."
+    },
+    {
+     "text": "The price stays the same as long as the order doesn't change.",
+     "meaning": {
+      "en": "as long as = only while that is true.",
+      "ja": "as long as ＝ 〜であるかぎり。",
+      "ja_en": "as long as = only while that is true.",
+      "ms": "as long as = selagi perkara itu benar."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese has no plural \"-s\", so learners add it carefully everywhere, even in \"a ten-week plan\", where English leaves it out.",
+    "ja": "日本語には複数の -s がないため、気をつけて全部につけがちですが、a ten-week plan のような形ではつけません。",
+    "ja_en": "Japanese has no plural -s, so learners tend to add it everywhere, but forms like a ten-week plan have none.",
+    "ms": "Bahasa Jepun tiada \"-s\" jamak, jadi pelajar menambahnya di semua tempat, walaupun \"a ten-week plan\" tidak memerlukannya."
+   }
+  },
+  {
+   "id": "neg-s5",
+   "kind": "pair",
+   "band": 4,
+   "context": "The other side gives a little on price",
+   "options": [
+    {
+     "text": "We appreciate the movement on price. Would you be open to 45-day terms?",
+     "meaning": {
+      "en": "Would you be open to = asks for the next step without pushing.",
+      "ja": "Would you be open to ＝ 押しつけずに次の条件をたずねる。",
+      "ja_en": "Would you be open to = asks about the next term without pushing.",
+      "ms": "Would you be open to = meminta langkah seterusnya tanpa mendesak."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "That's still not enough. Give us 45 days too.",
+     "meaning": {
+      "en": "Give us 45 days too = a demand; it ignores what they just gave you.",
+      "ja": "Give us 45 days too ＝ 要求。相手の譲歩を無視している。",
+      "ja_en": "Give us 45 days too = a demand that ignores their concession.",
+      "ms": "Give us 45 days too = tuntutan; mengabaikan apa yang baru diberikan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it sounds greedy. Thank them for the move first, then ask.",
+      "ja": "英語は正しいですが、欲ばりに聞こえます。まず譲歩に感謝してから頼みましょう。",
+      "ja_en": "Correct English but sounds greedy. Thank them for the concession first, then ask.",
+      "ms": "Bahasa Inggeris yang betul, tetapi kedengaran tamak. Ucapkan terima kasih dahulu, kemudian minta."
+     },
+     "fix": "Thank you. Could we also look at 45-day terms?"
+    }
+   ]
+  }
  ]
 }
