@@ -251,9 +251,9 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `warmup.again` | Warm up again | もう一度ウォームアップ | Warm up once more | Memanaskan badan sekali lagi |
 | `home.tutorial.again` | How to play (tutorial) | 遊び方（チュートリアル） |  | Cara bermain (tutorial) |
 | `lc.title` | Level check | レベルチェック | Level check | Semakan tahap |
-| `lc.home.sub.new` | About 10 minutes: find your starting level | 約10分：始めるレベルを見つけよう | About 10 minutes: let's find the level to start at | Lebih kurang 10 minit: cari tahap permulaan anda |
+| `lc.home.sub.new` | Find your level, take a checkpoint, or see your progress | レベルを見つける、到達度を確かめる、進歩を見る | Find your level, confirm how far you have reached, see your progress | Cari tahap anda, ambil semakan peringkat, atau lihat kemajuan anda |
 | `lc.home.sub.last` | Last result: {level} · {date} | 前回の結果：{level}・{date} | Previous result: {level} · {date} | Keputusan lepas: {level} · {date} |
-| `lc.intro` | Short questions in {language}, in three parts. They get harder as you answer correctly and stop when they become too hard, so nobody sees every question. | {language}の短い問題に、3つのパートで答えます。正解するとだんだん難しくなり、難しすぎるところで終わるので、全部の問題が出るわけではありません。 | You answer short questions in {language} in three parts. When you answer correctly they gradually get harder, and they end where they become too hard, so not every question appears. | Soalan pendek dalam {language}, dalam tiga bahagian. Soalan makin sukar apabila anda menjawab dengan betul dan berhenti apabila terlalu sukar, jadi tiada siapa nampak semua soalan. |
+| `lc.intro` | Short questions in {language}, one part at a time. They get harder as you answer correctly and easier when you don't, so nobody sees every question. | {language}の短い問題に、パートごとに答えます。正解すると難しく、まちがえると易しくなるので、全部の問題が出るわけではありません。 | You answer short questions in {language}, part by part. They get harder when you are right and easier when you are wrong, so not every question appears. | Soalan pendek dalam {language}, satu bahagian demi satu. Soalan menjadi lebih sukar apabila anda menjawab dengan betul dan lebih mudah apabila tidak, jadi tiada siapa nampak semua soalan. |
 | `lc.intro.unsure` | There is no time limit. If you don't know, tap "I'm not sure": guessing makes the result less accurate. | 時間制限はありません。わからないときは「わからない」を押してください。当てずっぽうで答えると、結果が不正確になります。 | There is no time limit. When you do not know, press "I don't know". If you answer by guessing, the result becomes inaccurate. | Tiada had masa. Jika anda tidak tahu, tekan "Saya tidak pasti": meneka menjadikan keputusan kurang tepat. |
 | `lc.start` | Start the level check | レベルチェックを始める | Start the level check | Mula semakan tahap |
 | `lc.skill.words` | Words and grammar | 語彙・文法 | Vocabulary and grammar | Perkataan dan tatabahasa |
@@ -262,16 +262,15 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `lc.skill.words.hint` | Choose what fits the gap best. | （　）に入るいちばんいいものを選んでください。 | Choose the best thing to put in the (　). | Pilih yang paling sesuai untuk tempat kosong. |
 | `lc.skill.reading.hint` | Read the text, then answer the question. | 文章を読んで、質問に答えてください。 | Read the text and answer the question. | Baca teks, kemudian jawab soalan. |
 | `lc.skill.situations.hint` | Choose the best reply. | いちばんいい返事を選んでください。 | Choose the best reply. | Pilih jawapan yang terbaik. |
-| `lc.part` | Part {n} of 3 | パート {n}/3 | Part {n}/3 | Bahagian {n} daripada 3 |
 | `lc.question` | Question {n} | 第{n}問 | Question {n} | Soalan {n} |
 | `lc.unsure` | I'm not sure | わからない | I don't know | Saya tidak pasti |
-| `lc.length` | Length | 長さ | Length | Panjang |
-| `lc.length.quick` | Quick | 短め | Short | Ringkas |
-| `lc.length.standard` | Standard | ふつう | Normal | Biasa |
-| `lc.length.thorough` | Thorough | しっかり | Thorough | Teliti |
-| `lc.length.quick.hint` | About 5 minutes. Words and grammar, and everyday situations (no reading). | 約5分。語彙・文法と、日常の場面（読解なし）。 | About 5 minutes. Vocabulary and grammar, and everyday situations (no reading). | Lebih kurang 5 minit. Perkataan dan tatabahasa, dan situasi harian (tiada bacaan). |
-| `lc.length.standard.hint` | About 10 minutes. All three parts. | 約10分。3つのパートすべて。 | About 10 minutes. All three parts. | Lebih kurang 10 minit. Ketiga-tiga bahagian. |
-| `lc.length.thorough.hint` | About 15 minutes. All three parts, with more questions per level for a surer result. | 約15分。3つのパートすべてで、レベルごとの問題が多く、結果がより確かになります。 | About 15 minutes. All three parts, with more questions per level for a more reliable result. | Lebih kurang 15 minit. Ketiga-tiga bahagian, dengan lebih banyak soalan setiap tahap untuk keputusan yang lebih pasti. |
+| `lc.length` | How long? | 長さ |  | Berapa panjang? |
+| `lc.length.quick` | Quick | 短め |  | Ringkas |
+| `lc.length.standard` | Medium | ふつう |  | Sederhana |
+| `lc.length.thorough` | Thorough | しっかり |  | Teliti |
+| `lc.length.quick.hint` | About 10 minutes, 12 to 24 questions. A first idea, in three parts. | 約10分、12〜24問。3つのパートで、だいたいのレベルがわかります。 | About 10 minutes, 12 to 24 questions. You get a rough level from three parts. | Lebih kurang 10 minit, 12 hingga 24 soalan. Gambaran awal, dalam tiga bahagian. |
+| `lc.length.standard.hint` | About 20 minutes, 28 to 48 questions. All four parts. | 約20分、28〜48問。4つのパートすべて。 |  | Lebih kurang 20 minit, 28 hingga 48 soalan. Keempat-empat bahagian. |
+| `lc.length.thorough.hint` | About 35 minutes, 48 to 80 questions. All four parts, for the surest result. | 約35分、48〜80問。4つのパートすべてで、結果がいちばん確かになります。 | About 35 minutes, 48 to 80 questions. With all four parts the result is the surest. | Lebih kurang 35 minit, 48 hingga 80 soalan. Keempat-empat bahagian, untuk keputusan yang paling pasti. |
 | `lc.warmup.skip` | Skip the warm-up and start at A2 | ウォームアップをとばして、A2から始める | Skip the warm-up and start from A2 | Langkau memanaskan badan dan mula di A2 |
 | `lc.warmup.title` | Warm-up | ウォームアップ | Warm-up | Memanaskan badan |
 | `lc.warmup.intro` | Tap the verbs and phrases you know: ones you could explain or use in a sentence. This sets a comfortable starting point, so the questions are not too hard too soon. | 知っている動詞やフレーズをタップしてください。意味を説明できたり、文で使えたりするものです。これで、ちょうどいいところから始められるので、いきなり難しくなりすぎません。 | Tap the verbs and phrases you know, ones you can explain or use in a sentence. This lets you start at a comfortable point, so it does not get hard too suddenly. | Ketik kata kerja dan frasa yang anda tahu: yang anda boleh terangkan atau guna dalam ayat. Ini menetapkan titik mula yang selesa, supaya soalan tidak terlalu sukar terlalu awal. |
@@ -287,7 +286,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `lc.progress.pct` | About {n}% done | 約{n}%完了 | About {n}% done | Lebih kurang {n}% siap |
 | `lc.tooHard` | This is getting too hard: finish this part | 難しくなってきた：このパートを終える | It is getting hard: end this part | Ini makin sukar: tamatkan bahagian ini |
 | `lc.tooHard.last` | This is getting too hard: see my result | 難しくなってきた：結果を見る | It is getting hard: see my result | Ini makin sukar: lihat keputusan saya |
-| `lc.notInQuick` | Not in the Quick check | 「短め」では出題なし | Not included in the short check | Tiada dalam semakan Ringkas |
+| `lc.notInQuick` | Not in the Quick check | 「短め」では出題なし |  | Tiada dalam semakan Ringkas |
 | `lc.sure.q` | Did you know it, or guess? | わかって選びましたか。それとも、かんですか。 | Did you choose because you knew, or was it a guess? | Anda tahu, atau teka? |
 | `lc.sure.why` | Be honest: a lucky guess counts for half, so your level is your real level. | 正直に答えてください。かんで当たった答えは半分として数えるので、本当のレベルがわかります。 | Please answer honestly. A right guess counts as half, so your real level is found. | Jawab dengan jujur: tekaan yang betul dikira separuh, jadi tahap anda ialah tahap sebenar. |
 | `lc.sure.knew` | I knew it | わかっていた | I knew | Saya tahu |
@@ -329,15 +328,233 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `lc.applied` | Your level is now {band}. It keeps adjusting as you play. | レベルを{band}にしました。プレイしながら自動で調整されます。 | I set the level to {band}. It adjusts automatically as you play. | Tahap anda kini {band}. Ia akan terus diselaraskan semasa anda bermain. |
 | `lc.same` | That is already your level. | すでにこのレベルです。 | It is already this level. | Itu memang tahap anda sekarang. |
 | `lc.keep` | Keep my current level | 今のレベルのままにする | Leave it at the current level | Kekalkan tahap semasa |
-| `lc.honest` | This is an estimate from {n} questions, not an official score. It checks words, grammar, reading and choosing a suitable reply; it cannot hear you speak, and it does not test listening or writing. Only an official test (such as IELTS or the JLPT) gives a certified level. | これは{n}問からの推定で、公式のスコアではありません。語彙・文法・読解と、場面に合った返事を選ぶ力を見ています。あなたの声は聞こえず、聴解や作文も測りません。認定されたレベルは、公式の試験（IELTSやJLPTなど）でしか得られません。 | This is an estimate from {n} questions, not an official score. It looks at vocabulary, grammar, reading, and the ability to choose a reply suited to the situation. It cannot hear your voice and does not measure listening or writing. A certified level can only be obtained from an official test (such as IELTS or the JLPT). | Ini anggaran daripada {n} soalan, bukan skor rasmi. Ia menyemak perkataan, tatabahasa, bacaan dan pemilihan jawapan yang sesuai; ia tidak dapat mendengar anda bertutur, dan tidak menguji pendengaran atau penulisan. Hanya ujian rasmi (seperti IELTS atau JLPT) memberi tahap yang diiktiraf. |
+| `lc.honest` | This is an estimate from {n} questions, not an official score or a certificate. The questions follow published guides for language tests, but they have not yet been tried out on a large group of learners. Only an official test (such as IELTS, SKBMW or the JLPT) gives a certified level. | これは{n}問からの推定で、公式のスコアや証明書ではありません。問題は、公開されている語学テストの作り方の指針に沿って作っていますが、多くの学習者で試したものではまだありません。認定されたレベルは、公式の試験（IELTS、SKBMW、JLPTなど）でしか得られません。 | This is an estimate from {n} questions, not an official score or certificate. The questions are made along published guidelines for making language tests, but they are not yet ones tried with many learners. A certified level can only be obtained in an official exam (IELTS, SKBMW, JLPT, etc.). | Ini anggaran daripada {n} soalan, bukan skor rasmi atau sijil. Soalan disediakan mengikut panduan ujian bahasa yang diterbitkan, tetapi belum dicuba pada kumpulan pelajar yang besar. Hanya ujian rasmi (seperti IELTS, SKBMW atau JLPT) memberi tahap yang diiktiraf. |
 | `lc.retake` | Take it again | もう一度受ける | Take it once more | Ambil semula |
 | `lc.score` | {right} of {n} correct | {n}問中{right}問正解 | {right} correct out of {n} | {right} daripada {n} betul |
 | `lc.tutorial.title` | Find your starting level | 始めるレベルを見つけよう | Let's find the level to start at | Cari tahap permulaan anda |
-| `lc.tutorial.sub` | Sifu Shishi-ou's level check: about 10 minutes | 獅子王師匠のレベルチェック：約10分 | Master Shishi-ou's level check: about 10 minutes | Semakan tahap Sifu Shishi-ou: lebih kurang 10 minit |
+| `lc.tutorial.sub` | Sifu Shishi-ou's level check: quick, medium or thorough | 獅子王師匠のレベルチェック：短め・ふつう・しっかり |  | Semakan tahap Sifu Shishi-ou: ringkas, sederhana atau teliti |
 | `lc.mylevel.none` | You have not taken the level check yet. | まだレベルチェックを受けていません。 | You have not taken the level check yet. | Anda belum mengambil semakan tahap. |
 | `lc.mylevel.latest` | Latest level check | 最新のレベルチェック | Latest level check | Semakan tahap terkini |
 | `lc.mascot.intro` | Answer what you can. When it gets too hard, the check stops: that's how it finds your level! | できるところまで答えてください。難しくなりすぎたら、そこで終わります。それでレベルがわかるんですよ！ | Answer as far as you can. When it gets too hard, it ends there. That is how your level is found! | Jawab apa yang awak boleh. Bila terlalu sukar, semakan berhenti: begitulah cara ia cari tahap awak! |
 | `lc.mascot.done` | Well done. Here is where I'd start you. | よくがんばりました。ここから始めるのがおすすめです。 | You did well. I recommend starting here. | Syabas. Inilah tahap yang saya cadangkan untuk awak mula. |
+| `lc.intro.checkpoint` | Every question is at the level you choose, with the same number from each part. Answer them all: there is no "did you guess?" here. | 問題はすべて、選んだレベルのものです。どのパートも同じ数だけ出ます。全部に答えてください。「かんですか」とは聞きません。 | All the questions are of the level you chose. The same number comes from every part. Please answer all of them. It does not ask "is it a guess?". | Semua soalan berada pada tahap yang anda pilih, dengan bilangan yang sama bagi setiap bahagian. Jawab semuanya: di sini tiada soalan "adakah anda meneka?". |
+| `lc.purpose` | What is this check for? | 何のためのチェックですか |  | Untuk apa semakan ini? |
+| `lc.purpose.place` | Find my level | レベルを見つける |  | Cari tahap saya |
+| `lc.purpose.place.hint` | Shows your level in each skill and what to work on first. | 技能ごとのレベルと、まず練習するといいことがわかります。 | You will know the level of each skill and what is good to practise first. | Menunjukkan tahap anda bagi setiap kemahiran dan perkara yang patut dilatih dahulu. |
+| `lc.purpose.review` | Check my progress | 進歩を確かめる |  | Semak kemajuan saya |
+| `lc.purpose.review.hint` | Starts from your last result ({level}, {date}), with other questions, and shows what has changed. | 前回の結果（{level}、{date}）から始めます。違う問題を使い、何が変わったかを示します。 | Starts from the previous result ({level}, {date}). Uses different questions and shows what changed. To see change, "Thorough" is best. | Bermula daripada keputusan lepas ({level}, {date}), dengan soalan lain, dan menunjukkan apa yang berubah. |
+| `lc.purpose.review.none` | Find your level first. The next check can then show what has changed. | まず「レベルを見つける」を受けてください。次からは、何が変わったかがわかります。 | First please take "Find my level". From the next time, you will know what changed. | Cari tahap anda dahulu. Selepas itu, semakan seterusnya boleh menunjukkan apa yang berubah. |
+| `lc.purpose.checkpoint` | Checkpoint | 到達度テスト |  | Semakan peringkat |
+| `lc.purpose.checkpoint.hint` | For the end of a stage: have you reached this level? | ひと区切りのときに。このレベルに届いたかを確かめます。 | For when one stage ends. Confirms whether you have reached this level. | Untuk akhir sesuatu peringkat: sudahkah anda mencapai tahap ini? |
+| `lc.aim` | Level to check | 確かめるレベル |  | Tahap yang disemak |
+| `lc.cp.hint.quick` | About 10 minutes, 16 questions. | 約10分、16問。 |  | Lebih kurang 10 minit, 16 soalan. |
+| `lc.cp.hint.standard` | About 15 minutes, 24 questions. | 約15分、24問。 |  | Lebih kurang 15 minit, 24 soalan. |
+| `lc.cp.hint.thorough` | About 20 minutes, 32 questions. | 約20分、32問。 |  | Lebih kurang 20 minit, 32 soalan. |
+| `lc.hear` | Listening part | 聴解パート |  | Bahagian mendengar |
+| `lc.hear.on` | With sound | 音声あり |  | Dengan bunyi |
+| `lc.hear.off` | No sound now | 今は音声なし |  | Tanpa bunyi |
+| `lc.hear.on.hint` | Your device's voice reads the questions aloud. Turn the sound on. | 端末の音声が問題を読み上げます。音が出るようにしてください。 | The device's voice reads the questions aloud. Please make it so that sound comes out. | Suara peranti anda membacakan soalan. Hidupkan bunyi. |
+| `lc.hear.off.hint` | Listening is left out, and the result will say so. | 聴解は出題されません。そのことは結果にも書かれます。 | Listening is not asked. That will also be written in the result. | Bahagian mendengar ditinggalkan, dan keputusan akan menyatakannya. |
+| `lc.hear.none` | This device has no {language} voice to use now, so listening is left out, and the result will say so. | この端末には今使える{language}の音声がないので、聴解は出題されません。そのことは結果にも書かれます。 | This device has no {language} voice that can be used now, so listening is not asked. That will also be written in the result. | Peranti ini tiada suara {language} yang boleh digunakan sekarang, jadi bahagian mendengar ditinggalkan, dan keputusan akan menyatakannya. |
+| `lc.skill.listening` | Listening | 聴解 |  | Mendengar |
+| `lc.skill.listening.hint` | Tap Listen, then answer the question. | 「聞く」を押して、質問に答えてください。 | Press "Listen" and answer the question. | Ketik Dengar, kemudian jawab soalan. |
+| `lc.skill.speaking` | Speaking | 話す |  | Bertutur |
+| `lc.skill.writing` | Writing | 書く |  | Menulis |
+| `lc.listen.play` | Listen | 聞く |  | Dengar |
+| `lc.listen.again` | Listen once more | もう一度聞く |  | Dengar sekali lagi |
+| `lc.listen.twice` | You can hear it twice. Read the question first. | 2回まで聞けます。先に質問を読んでください。 | You can listen up to 2 times. Please read the question first. | Anda boleh dengar dua kali. Baca soalan dahulu. |
+| `lc.listen.used` | You have heard it twice. | 2回聞きました。 |  | Anda sudah dengar dua kali. |
+| `lc.form.meaning` | Choose the sentence with the closest meaning. | いちばん近い意味のものを選んでください。 | Please choose the one with the closest meaning. | Pilih ayat yang paling hampir maksudnya. |
+| `lc.form.usage` | Choose the sentence that uses this correctly. | このことばを正しく使っている文を選んでください。 | Please choose the sentence that uses this word correctly. | Pilih ayat yang menggunakannya dengan betul. |
+| `lc.form.text` | Read the whole text, then choose what fits the gap. | 文章を全部読んで、（　）に入るものを選んでください。 | Please read the whole text and choose what goes in the ( ). | Baca keseluruhan teks, kemudian pilih yang sesuai untuk tempat kosong. |
+| `lc.form.wrong` | One sentence has a mistake. Choose that one. | 一つだけ、まちがいのある文があります。それを選んでください。 | There is just one sentence with a mistake. Please choose it. | Satu ayat ada kesalahan. Pilih ayat itu. |
+| `lc.notHeard` | Not checked (no sound) | 確かめていません（音声なし） |  | Tidak disemak (tiada bunyi) |
+| `lc.notAnswered` | Not answered | 答えていません |  | Tidak dijawab |
+| `lc.sure.clear` | Clear | はっきり |  | Jelas |
+| `lc.sure.likely` | Likely | たぶん |  | Berkemungkinan |
+| `lc.sure.border` | On the border | 境目 |  | Di sempadan |
+| `lc.sure.could` | could also be {levels} | {levels}の可能性もあります |  | mungkin juga {levels} |
+| `lc.sure.about` | "Clear" and "likely" say how steady your answers were at that level. A longer check makes it surer. | 「はっきり」「たぶん」は、そのレベルでの答えがどのくらい安定していたかを表します。長いチェックのほうが確かになります。 | "Clear" and "Probably" show how stable the answers at that level were. A longer check becomes surer. | "Jelas" dan "berkemungkinan" menunjukkan sejauh mana jawapan anda konsisten pada tahap itu. Semakan yang lebih panjang lebih pasti. |
+| `lc.profile.about` | People are often one level apart in different skills, so read the skills before the overall level. | 技能によってレベルが違うのは普通です。全体のレベルより先に、技能ごとの結果を見てください。 | It is normal for levels to differ by skill. Please look at the results per skill before the overall level. | Tahap seseorang selalunya berbeza antara kemahiran, jadi lihat setiap kemahiran sebelum tahap keseluruhan. |
+| `lc.ideas.title` | Work on these first | まずここを練習 |  | Latih yang ini dahulu |
+| `lc.ideas.why` | You missed these at or below your level, so they will help you most now. | 自分のレベルかそれより下でまちがえたところです。今、いちばん効果があります。 | These are places you got wrong at your own level or below. Right now they are the most effective. | Anda silap pada perkara ini di tahap anda atau di bawahnya, jadi latihan ini paling membantu sekarang. |
+| `lc.ideas.next` | Then the next step up | その次の段階 |  | Kemudian, langkah seterusnya |
+| `lc.ideas.next.why` | These were hard one level above yours. That is normal, and it is where you grow next. | 一つ上のレベルで難しかったところです。それは普通のことで、次に伸びるところです。 | These were difficult at the level one above. That is normal, and it is where you will grow next. | Perkara ini sukar pada satu tahap di atas tahap anda. Itu biasa, dan di situlah anda akan maju seterusnya. |
+| `lc.ideas.none` | Nothing at your level stood out as a gap. | 自分のレベルでは、目立って弱いところはありませんでした。 | At your own level there was no place that was noticeably weak. | Tiada kelemahan yang ketara pada tahap anda. |
+| `lc.ideas.missed` | {n} of {total} missed | {total}問中{n}問まちがい |  | {n} daripada {total} silap |
+| `lc.ideas.practise` | Practise | 練習する |  | Latih |
+| `lc.ideas.noShow` | We don't show which answers were right, because these questions can come back in a later check. | 同じ問題がまた出ることがあるので、どれが正解だったかは表示しません。 | The same questions may appear again, so we do not show which was correct. | Kami tidak menunjukkan jawapan yang betul, kerana soalan ini mungkin keluar lagi dalam semakan lain. |
+| `lc.since.title` | Since your check on {date} | {date}のチェックと比べて |  | Sejak semakan anda pada {date} |
+| `lc.since.up` | Up: {from} to {to} | 上がりました：{from}→{to} |  | Naik: {from} ke {to} |
+| `lc.since.down` | Lower: {from} to {to} | 下がりました：{from}→{to} |  | Turun: {from} ke {to} |
+| `lc.since.same` | About the same | ほぼ同じ |  | Lebih kurang sama |
+| `lc.since.new` | First time checked | 今回初めて |  | Kali pertama disemak |
+| `lc.since.why` | A skill counts as changed only when the two results clearly differ. Progress usually shows over months, not days. | 二つの結果がはっきり違うときだけ、変わったと数えます。進歩は、数日ではなく数か月で見えてくることが多いです。 | Only when the two results clearly differ is it counted as changed. Progress often becomes visible over several months, not several days. | Sesuatu kemahiran dikira berubah hanya apabila kedua-dua keputusan jelas berbeza. Kemajuan selalunya kelihatan selepas beberapa bulan, bukan beberapa hari. |
+| `lc.since.fixed` | Right this time: {ideas} | 今回はできました：{ideas} |  | Betul kali ini: {ideas} |
+| `lc.since.still` | Still missed: {ideas} | まだまちがいがあります：{ideas} |  | Masih silap: {ideas} |
+| `lc.cp.title` | Checkpoint {level} | 到達度テスト {level} |  | Semakan peringkat {level} |
+| `lc.cp.reached` | {level} reached in this check | このチェックでは{level}に届きました |  | {level} dicapai dalam semakan ini |
+| `lc.cp.nearly` | Nearly at {level} | {level}まであと少し |  | Hampir mencapai {level} |
+| `lc.cp.notyet` | Not at {level} yet | {level}にはまだ届いていません |  | Belum mencapai {level} |
+| `lc.cp.reached.next` | Your answers were steady across the parts. Try the checkpoint one level up after some practice there. | どのパートも安定していました。一つ上のレベルで少し練習してから、次の到達度テストを受けてみてください。 | Every part was stable. After practising a little at the level one above, please try the next attainment test. | Jawapan anda konsisten dalam semua bahagian. Cuba semakan peringkat satu tahap di atas selepas berlatih pada tahap itu. |
+| `lc.cp.nearly.next` | Practise the points below, then take it again. You will get other questions. | 下のところを練習してから、もう一度受けてください。違う問題が出ます。 | Please practise the points below and then take it again. Different questions will appear. | Latih perkara di bawah, kemudian ambil semula. Anda akan mendapat soalan lain. |
+| `lc.cp.notyet.next` | Work at this level for a while first. "Find my level" shows where you are now. | まず、このレベルでしばらく練習しましょう。「レベルを見つける」で今のレベルがわかります。 | First let's practise at this level for a while. With "Find my level" you will know your present level. | Berlatih pada tahap ini dahulu untuk beberapa waktu. "Cari tahap saya" menunjukkan kedudukan anda sekarang. |
+| `lc.cp.rule` | To reach a level: at least 70% in all, and at least half in every part. | 届いたと数える条件：全体で70%以上、しかもどのパートも半分以上。 | Conditions to count as reached: 70% or more overall, and also half or more in every part. | Untuk mencapai sesuatu tahap: sekurang-kurangnya 70% keseluruhan, dan sekurang-kurangnya separuh dalam setiap bahagian. |
+| `lc.cp.low` | below half | 半分未満 |  | kurang separuh |
+| `lc.prod.title` | Speaking and writing | 話す・書く |  | Bertutur dan menulis |
+| `lc.prod.intro` | The app can't hear or mark these. Do the task in {language}, then your teacher, or you, marks it against four statements for the level. | アプリは、これを聞いたり採点したりできません。{language}で課題をしてから、先生か自分が、そのレベルの四つの項目で評価します。 | The app cannot hear or score this. After doing the task in {language}, the teacher or you yourself evaluate with four items of that level. | Aplikasi tidak dapat mendengar atau menanda bahagian ini. Buat tugasan dalam {language}, kemudian cikgu anda, atau anda sendiri, menandanya berdasarkan empat pernyataan bagi tahap itu. |
+| `lc.prod.level` | Level of the task | 課題のレベル |  | Tahap tugasan |
+| `lc.prod.other` | Another task | 別の課題 |  | Tugasan lain |
+| `lc.prod.speak.how` | Say it aloud for one to three minutes. Your teacher can play the other person. | 1〜3分くらい、声に出して話してください。相手の役は先生がしてもかまいません。 | Please speak aloud for about 1 to 3 minutes. The teacher may also play the other person. | Sebutkan dengan kuat selama satu hingga tiga minit. Cikgu boleh menjadi orang yang satu lagi. |
+| `lc.prod.write.how` | Write it here or on paper. | ここか紙に書いてください。 |  | Tulis di sini atau di atas kertas. |
+| `lc.prod.write.label` | Your text | あなたの文章 |  | Teks anda |
+| `lc.prod.write.kept` | Your text stays on this device. | 文章はこの端末にだけ保存されます。 | The text is saved only on this device. | Teks anda disimpan dalam peranti ini sahaja. |
+| `lc.prod.who` | Who is marking? | だれが評価しますか |  | Siapa yang menanda? |
+| `lc.prod.teacher` | Teacher | 先生 |  | Cikgu |
+| `lc.prod.self` | Me | 自分 |  | Saya sendiri |
+| `lc.prod.mark.2` | Yes | はい |  | Ya |
+| `lc.prod.mark.1` | Partly | だいたい |  | Sebahagian |
+| `lc.prod.mark.0` | Not yet | まだ |  | Belum |
+| `lc.prod.save` | Save the marks | 評価を保存する |  | Simpan penilaian |
+| `lc.prod.shown` | {skill}: shown at {level} | {skill}：{level}でできました |  | {skill}: ditunjukkan pada {level} |
+| `lc.prod.notshown` | {skill}: not shown at {level} yet | {skill}：{level}ではまだです |  | {skill}: belum ditunjukkan pada {level} |
+| `lc.prod.by.teacher` | marked by the teacher | 先生の評価 |  | dinilai oleh cikgu |
+| `lc.prod.by.self` | marked by the learner | 自己評価 |  | dinilai sendiri |
+| `lc.prod.rule` | Shown: mostly "yes" and no "not yet". This does not change the level above. | 「はい」が多く、「まだ」がなければ、できたと数えます。上のレベルは変わりません。 | If "Yes" is common and there is no "Not yet", it counts as done. The level above does not change. | Ditunjukkan: kebanyakannya "ya" dan tiada "belum". Ini tidak mengubah tahap di atas. |
+| `lc.prod.add` | Add a speaking or writing task | 話す・書く課題を追加する |  | Tambah tugasan bertutur atau menulis |
+| `lc.honest.hear` | Listening used this device's voice, which is clearer and more even than real people. | 聴解では、この端末の音声を使いました。実際の人の話し方より、はっきりしていて一定です。 | In listening, this device's voice was used. It is clearer and more constant than the way real people speak. | Bahagian mendengar menggunakan suara peranti ini, yang lebih jelas dan sekata daripada orang sebenar. |
+| `lc.result.checkpoint` | Your checkpoint result | 到達度テストの結果 |  | Keputusan semakan peringkat anda |
+| `lc.result.review` | Your progress check | 進歩チェックの結果 |  | Semakan kemajuan anda |
+| `lc.again.review` | Check my progress later | あとで進歩を確かめる |  | Semak kemajuan saya nanti |
+| `lc.home.sub.checkpoint` | Last checkpoint: {level}, {verdict} · {date} | 前回の到達度テスト：{level}、{verdict}・{date} |  | Semakan peringkat lepas: {level}, {verdict} · {date} |
+| `lc.verdict.reached` | reached | 到達 |  | dicapai |
+| `lc.verdict.nearly` | nearly | あと少し |  | hampir |
+| `lc.verdict.notyet` | not yet | まだ |  | belum |
+| `lc.idea.vocab` | Everyday words | 基本の語彙 |  | Kosa kata harian |
+| `lc.idea.colloc` | Words that go together | ことばの組み合わせ |  | Perkataan yang lazim bersama |
+| `lc.idea.tense` | Time and tense | 時・時制の言い方 |  | Masa dan kata bantu masa |
+| `lc.idea.form` | Word forms | ことばの形・活用 |  | Bentuk kata dan imbuhan |
+| `lc.idea.small` | Small words (in, on, at) | 助詞・前置詞 |  | Kata sendi (di, ke, pada) |
+| `lc.idea.amount` | Counting and amounts | 数・量の言い方 |  | Bilangan dan jumlah |
+| `lc.idea.article` | A, an and the | 冠詞（a・an・the） |  | "A", "an" dan "the" |
+| `lc.idea.ask` | Asking questions | 質問のしかた |  | Cara bertanya |
+| `lc.idea.join` | Joining ideas | 文のつなぎ方 |  | Kata hubung |
+| `lc.idea.cond` | If and what if | 条件の言い方（もし〜） |  | Ayat syarat (kalau, jika) |
+| `lc.idea.passive` | The passive | 受け身 |  | Ayat pasif |
+| `lc.idea.modal` | Must, can, might | 義務・可能・推量 |  | Mesti, boleh, mungkin |
+| `lc.idea.order` | Word order | 語順 |  | Susunan ayat |
+| `lc.idea.polite` | Polite forms | ていねいな言い方 |  | Bahasa sopan |
+| `lc.idea.negative` | Saying no and not | 否定の言い方 |  | Ayat nafi |
+| `lc.idea.compare` | Comparing | 比べる言い方 |  | Membandingkan |
+| `lc.idea.giving` | Giving and receiving | あげる・もらう・くれる |  | Memberi dan menerima |
+| `lc.idea.r_detail` | Finding a detail | 必要な情報を探す |  | Mencari butiran |
+| `lc.idea.r_main` | The main point | 要点をつかむ |  | Isi utama |
+| `lc.idea.r_infer` | Meaning between the lines | 書かれていない意味を読む |  | Maksud tersirat |
+| `lc.idea.r_purpose` | Why it was written | 書かれた目的 |  | Tujuan teks |
+| `lc.idea.r_view` | The writer's opinion | 筆者の考え |  | Pendapat penulis |
+| `lc.idea.r_apply` | Using rules and notices | 案内や規則を使う |  | Menggunakan peraturan dan notis |
+| `lc.idea.l_detail` | Hearing a detail | 細かい情報を聞き取る |  | Mendengar butiran |
+| `lc.idea.l_number` | Numbers, times and prices | 数字・時間・値段 |  | Nombor, masa dan harga |
+| `lc.idea.l_main` | What it is about | 何の話かをつかむ |  | Isi utama yang didengar |
+| `lc.idea.l_next` | What happens next | 次にすること |  | Apa yang berlaku seterusnya |
+| `lc.idea.l_infer` | What the speaker really means | 話し手の本当の意味 |  | Maksud sebenar penutur |
+| `lc.idea.l_view` | How the speaker feels | 話し手の気持ち・考え |  | Perasaan dan pendapat penutur |
+| `lc.idea.l_purpose` | Why they are speaking | 話の目的 |  | Tujuan penutur |
+| `lc.idea.s_greet` | Greetings and small talk | あいさつ・雑談 |  | Bertegur sapa |
+| `lc.idea.s_request` | Asking someone to do something | 頼む・頼まれる |  | Meminta bantuan |
+| `lc.idea.s_offer` | Offers and invitations | 申し出・誘い |  | Tawaran dan jemputan |
+| `lc.idea.s_service` | Shops, clinics and services | 店・病院・窓口 |  | Di kedai, klinik dan kaunter |
+| `lc.idea.s_problem` | Problems and apologies | 困ったこと・謝る |  | Masalah dan minta maaf |
+| `lc.idea.s_news` | Good and bad news | いい知らせ・悪い知らせ |  | Berita baik dan buruk |
+| `lc.idea.s_disagree` | Disagreeing kindly | やわらかく反対する |  | Tidak setuju dengan sopan |
+| `lc.idea.s_hint` | Picking up hints | 遠回しな言い方に気づく |  | Memahami sindiran dan bayangan |
+| `lc.idea.s_work` | Meetings and work talk | 会議・仕事の話 |  | Mesyuarat dan urusan kerja |
+| `lc.can.words.A1` | You know a small set of everyday words and fixed phrases. | 日常の基本的なことばと決まった言い方がいくつかわかります。 | You know several basic everyday words and set phrases. | Anda tahu sebilangan kecil perkataan harian dan frasa tetap. |
+| `lc.can.words.A2` | You can use everyday words and simple grammar in familiar situations. | 身近な場面で、日常のことばと簡単な文法が使えます。 | In familiar situations you can use everyday words and simple grammar. | Anda boleh menggunakan perkataan harian dan tatabahasa mudah dalam situasi biasa. |
+| `lc.can.words.B1` | You have enough words and grammar for most everyday topics, and can link ideas with reasons and time. | 日常のたいていの話題に足りる語彙と文法があり、理由や時間で考えをつなげられます。 | You have vocabulary and grammar enough for most everyday topics, and can connect ideas with reasons and time. | Anda ada cukup perkataan dan tatabahasa untuk kebanyakan topik harian, dan boleh menghubungkan idea dengan sebab dan masa. |
+| `lc.can.words.B2` | You use a wide range of words and longer sentences with good control. | 幅広い語彙と長めの文を、あまりまちがえずに使えます。 | You can use wide vocabulary and longish sentences without many mistakes. | Anda menggunakan pelbagai perkataan dan ayat yang lebih panjang dengan kawalan yang baik. |
+| `lc.can.words.C1` | You choose precise words, set phrases and complex grammar, with few mistakes. | ぴったりのことば、慣用的な表現、複雑な文法を、ほとんどまちがえずに使えます。 | You can use exactly fitting words, idiomatic expressions and complex grammar almost without mistakes. | Anda memilih perkataan yang tepat, ungkapan dan tatabahasa yang kompleks, dengan sedikit sahaja kesilapan. |
+| `lc.can.reading.A1` | You can find names, times and prices in short notices and messages. | 短いお知らせやメッセージから、名前・時間・値段を見つけられます。 | From short notices and messages you can find names, times and prices. | Anda boleh mencari nama, masa dan harga dalam notis dan mesej pendek. |
+| `lc.can.reading.A2` | You can understand short, simple texts such as messages, menus and reviews. | メッセージ、メニュー、口コミなど、短くて簡単な文章がわかります。 | You understand short, simple writing such as messages, menus and reviews. | Anda boleh memahami teks pendek dan mudah seperti mesej, menu dan ulasan. |
+| `lc.can.reading.B1` | You can follow emails and articles on familiar topics, and why they were written. | 身近な話題のメールや記事を読んで、内容と書かれた目的がわかります。 | Reading emails and articles on familiar topics, you understand the content and the purpose for which they were written. | Anda boleh memahami e-mel dan rencana tentang topik biasa, serta tujuan ia ditulis. |
+| `lc.can.reading.B2` | You can follow reports and opinion pieces, and see what the writer thinks. | 報告や意見の文章を読んで、筆者の立場がわかります。 | Reading reports and opinion writing, you understand the author's position. | Anda boleh memahami laporan dan rencana pendapat, serta melihat pendirian penulis. |
+| `lc.can.reading.C1` | You can read demanding texts and catch tone and what is only implied. | 難しい文章を読んで、調子や言外の意味までつかめます。 | Reading difficult writing, you can grasp even the tone and the unspoken meaning. | Anda boleh membaca teks yang mencabar serta menangkap nada dan maksud tersirat. |
+| `lc.can.listening.A1` | You can catch familiar words, numbers and times when speech is slow and clear. | ゆっくりはっきり話されれば、知っていることば、数字、時間が聞き取れます。 | If spoken slowly and clearly, you can catch words you know, numbers and times. | Anda boleh menangkap perkataan biasa, nombor dan masa apabila pertuturan perlahan dan jelas. |
+| `lc.can.listening.A2` | You can catch the main point of short, clear messages and announcements. | 短くてはっきりした伝言や放送の要点がわかります。 | You understand the main point of short, clear messages and announcements. | Anda boleh menangkap isi utama mesej dan pengumuman yang pendek dan jelas. |
+| `lc.can.listening.B1` | You can follow clear conversations and talks on everyday and work topics. | 日常や仕事の話題について、はっきり話される会話や話についていけます。 | On everyday and work topics, you can follow conversations and talks that are clearly spoken. | Anda boleh mengikuti perbualan dan ceramah yang jelas tentang topik harian dan kerja. |
+| `lc.can.listening.B2` | You can follow longer talks and discussions, and what the speakers want. | 長めの話や議論についていき、話し手が何を求めているかがわかります。 | You can follow longish talks and discussions, and understand what the speaker wants. | Anda boleh mengikuti ceramah dan perbincangan yang lebih panjang, serta apa yang dikehendaki oleh penutur. |
+| `lc.can.listening.C1` | You can follow long speech even when it is loosely ordered, and hear irony and hints. | まとまりのはっきりしない長い話でもわかり、皮肉や遠回しな言い方にも気づきます。 | You understand even long talk whose organisation is not clear, and notice irony and roundabout ways of speaking. | Anda boleh mengikuti pertuturan panjang walaupun susunannya longgar, serta menangkap sindiran dan bayangan. |
+| `lc.can.situations.A1` | You can greet, thank, and ask for simple things. | あいさつ、お礼、簡単なお願いができます。 | You can do greetings, thanks and simple requests. | Anda boleh bertegur sapa, berterima kasih, dan meminta perkara yang mudah. |
+| `lc.can.situations.A2` | You can handle short, routine exchanges in shops, at work and with friends. | 店、職場、友だちとの、短い決まったやりとりができます。 | You can do short, set exchanges in shops, at the workplace and with friends. | Anda boleh mengendalikan perbualan ringkas dan rutin di kedai, di tempat kerja dan dengan kawan. |
+| `lc.can.situations.B1` | You can deal with most everyday situations, and explain a problem. | 日常のたいていの場面に対応でき、困ったことを説明できます。 | You can handle most everyday situations and explain a trouble. | Anda boleh menangani kebanyakan situasi harian, dan menerangkan masalah. |
+| `lc.can.situations.B2` | You can disagree, refuse and negotiate without giving offence. | 相手の気分を害さずに、反対、断り、交渉ができます。 | Without spoiling the other person's feelings, you can oppose, refuse and negotiate. | Anda boleh menyatakan rasa tidak setuju, menolak dan berunding tanpa menyinggung perasaan. |
+| `lc.can.situations.C1` | You can suit your words to the person and the moment, even in delicate situations. | 難しい場面でも、相手とその場に合わせてことばを選べます。 | Even in difficult situations, you can choose words to match the person and the occasion. | Anda boleh menyesuaikan kata-kata dengan orang dan keadaan, walaupun dalam situasi yang rumit. |
+| `lc.can.pre` | Not at A1 yet. The first scenes and starter words are the place to begin. | まだA1の前です。最初のシーンと基本の単語から始めましょう。 | Still before A1. Let's start from the first scenes and basic words. | Belum mencapai A1. Mulakan dengan babak pertama dan kosa kata asas. |
+| `lc.task.speaking.A1.1` | Introduce yourself: your name, where you are from, your job or studies, and where you live. | 自己紹介をしてください。名前、出身、仕事や勉強、住んでいる所を話します。 | Please introduce yourself. Talk about your name, where you are from, work or study, and the place you live. | Perkenalkan diri: nama, asal, kerja atau pelajaran, dan tempat tinggal anda. |
+| `lc.task.speaking.A1.2` | You are in a café. Greet the server, order a drink and something to eat, ask the price, and say thank you. | カフェにいます。店の人にあいさつし、飲み物と食べ物を注文して、値段を聞き、お礼を言ってください。 | You are in a café. Greet the person of the shop, order a drink and food, ask the price, and please say thanks. | Anda di sebuah kafe. Tegur pelayan, pesan minuman dan makanan, tanya harga, dan ucapkan terima kasih. |
+| `lc.task.speaking.A2.1` | Describe a normal weekday: what you do in the morning, at work or school, and in the evening. | ふつうの平日について話してください。朝、仕事や学校、夜に何をするかを話します。 | Please talk about an ordinary weekday. Talk about what you do in the morning, at work or school, and at night. | Ceritakan satu hari bekerja yang biasa: apa yang anda buat pada waktu pagi, di tempat kerja atau sekolah, dan pada waktu malam. |
+| `lc.task.speaking.A2.2` | You can't meet a friend tomorrow. Say sorry, give a reason, and suggest another day and time. | 明日、友だちに会えなくなりました。謝って、理由を言い、別の日と時間を提案してください。 | You became unable to meet a friend tomorrow. Apologise, say the reason, and please propose another day and time. | Anda tidak dapat berjumpa kawan esok. Minta maaf, beri sebab, dan cadangkan hari dan masa lain. |
+| `lc.task.speaking.B1.1` | Talk about a trip or an event you remember well: what happened, in what order, and how you felt. | よく覚えている旅行や出来事について話してください。何が、どんな順番で起こり、どう感じたかを話します。 | Please talk about a trip or event you remember well. Talk about what happened, in what order, and how you felt. | Ceritakan satu perjalanan atau peristiwa yang anda ingat dengan jelas: apa yang berlaku, mengikut urutan, dan perasaan anda. |
+| `lc.task.speaking.B1.2` | Something you bought doesn't work. Explain the problem to the shop, say what you want, and answer if they refuse. | 買った物が動きません。店に問題を説明し、どうしてほしいかを言い、断られたら答えてください。 | A thing you bought does not work. Explain the problem to the shop, say what you want them to do, and if refused, please answer. | Barang yang anda beli tidak berfungsi. Terangkan masalahnya kepada kedai, nyatakan apa yang anda mahu, dan jawab jika mereka menolak. |
+| `lc.task.speaking.B2.1` | Should companies let people work from home? Give your opinion with two reasons, and answer one argument from the other side. | 会社は在宅勤務を認めるべきですか。理由を二つ挙げて意見を言い、反対の意見の一つに答えてください。 | Should companies allow working at home? State your opinion giving two reasons, and please answer one of the opposing opinions. | Patutkah syarikat membenarkan pekerja bekerja dari rumah? Beri pendapat anda dengan dua sebab, dan jawab satu hujah daripada pihak yang berbeza. |
+| `lc.task.speaking.B2.2` | Two colleagues want different dates for the same event. Explain the problem, compare the choices, and lead them to a decision. | 同じ行事について、二人の同僚が違う日を希望しています。問題を説明し、案を比べて、結論に導いてください。 | About the same event, two colleagues wish for different days. Explain the problem, compare the plans, and please lead them to a conclusion. | Dua orang rakan sekerja mahukan tarikh yang berbeza untuk acara yang sama. Terangkan masalahnya, bandingkan pilihan, dan bimbing mereka membuat keputusan. |
+| `lc.task.speaking.C1.1` | Explain a complex subject you know well to someone from another field: what it is, what people often get wrong, and why it matters. | 自分がよく知っている複雑なことを、違う分野の人に説明してください。それは何か、よくある誤解は何か、なぜ大切かを話します。 | Please explain a complex thing you know well to a person of a different field. Talk about what it is, what common misunderstandings are, and why it is important. | Terangkan satu perkara kompleks yang anda tahu kepada orang daripada bidang lain: apakah ia, apa yang orang selalu tersilap faham, dan mengapa ia penting. |
+| `lc.task.speaking.C1.2` | Tell a client that a project will be late and cost more. Give the news with care, take responsibility, and win their agreement to a new plan. | 計画が遅れ、費用も増えることを取引先に伝えてください。言い方に気をつけ、責任を認めて、新しい計画に同意してもらいます。 | Please tell the client that the plan will be late and the cost will also increase. Take care with how you say it, admit responsibility, and get them to agree to a new plan. | Beritahu pelanggan bahawa projek akan lewat dan kosnya bertambah. Sampaikan dengan berhati-hati, akui tanggungjawab, dan dapatkan persetujuan mereka untuk rancangan baharu. |
+| `lc.task.writing.A1.1` | Write a short message to a new neighbour: your name, where you are from, and one thing you like. (3 or 4 sentences) | 新しいお隣さんに短いメッセージを書いてください。名前、出身、好きなことを一つ書きます。（3〜4文） | Please write a short message to a new neighbour. Write your name, where you are from, and one thing you like. (3 to 4 sentences) | Tulis mesej pendek kepada jiran baharu: nama anda, asal anda, dan satu perkara yang anda suka. (3 atau 4 ayat) |
+| `lc.task.writing.A1.2` | Write a note to a hotel: your name, the dates, how many people, and what time you will arrive. (3 or 4 sentences) | ホテルにメモを書いてください。名前、日にち、人数、着く時間を書きます。（3〜4文） | Please write a memo to a hotel. Write your name, the dates, the number of people, and the arrival time. (3 to 4 sentences) | Tulis nota kepada hotel: nama anda, tarikh, bilangan orang, dan masa anda akan tiba. (3 atau 4 ayat) |
+| `lc.task.writing.A2.1` | Write to a friend about last weekend: where you went, who with, and what you did. (5 or 6 sentences) | 先週末のことを友だちに書いてください。どこへ、だれと行って、何をしたかを書きます。（5〜6文） | Please write to a friend about last weekend. Write where and with whom you went, and what you did. (5 to 6 sentences) | Tulis kepada kawan tentang hujung minggu lepas: ke mana anda pergi, dengan siapa, dan apa yang anda buat. (5 atau 6 ayat) |
+| `lc.task.writing.A2.2` | Write to your teacher: you will miss the next class. Say why, and ask about the homework. (5 or 6 sentences) | 次の授業を休むことを先生に書いてください。理由を書き、宿題について聞きます。（5〜6文） | Please write to the teacher that you will be absent from the next class. Write the reason and ask about the homework. (5 to 6 sentences) | Tulis kepada cikgu: anda tidak dapat hadir kelas seterusnya. Beri sebab, dan tanya tentang kerja rumah. (5 atau 6 ayat) |
+| `lc.task.writing.B1.1` | Write to a friend about a film, a book or a restaurant you like: describe it, say why you like it, and who would enjoy it. (8 to 10 sentences) | 好きな映画、本、店のどれかについて友だちに書いてください。どんなものか、なぜ好きか、どんな人に合うかを書きます。（8〜10文） | Please write to a friend about one of a film, book or restaurant you like. Write what kind of thing it is, why you like it, and what kind of person it suits. (8 to 10 sentences) | Tulis kepada kawan tentang filem, buku atau restoran yang anda suka: gambarkan, terangkan sebab anda menyukainya, dan siapa yang akan suka. (8 hingga 10 ayat) |
+| `lc.task.writing.B1.2` | Something went wrong during your hotel stay. Write an email: what happened, when, and what you would like them to do. (8 to 10 sentences) | 泊まったホテルで問題がありました。何が、いつ起こり、どうしてほしいかをメールに書いてください。（8〜10文） | There was a problem at the hotel you stayed at. Please write in an email what happened, when, and what you want them to do. (8 to 10 sentences) | Berlaku masalah semasa anda menginap di hotel. Tulis e-mel: apa yang berlaku, bila, dan apa yang anda mahu mereka lakukan. (8 hingga 10 ayat) |
+| `lc.task.writing.B2.1` | Write a short report for your manager: a problem at work, two ways to solve it, and which one you recommend and why. (3 paragraphs) | 上司に短い報告書を書いてください。職場の問題を一つ、解決方法を二つ挙げ、どちらを勧めるか、理由も書きます。（3段落） | Please write a short report to your boss. Give one workplace problem and two ways to solve it, and write which you recommend and the reason. (3 paragraphs) | Tulis laporan ringkas untuk pengurus: satu masalah di tempat kerja, dua cara menyelesaikannya, dan cara yang anda cadangkan serta sebabnya. (3 perenggan) |
+| `lc.task.writing.B2.2` | Someone writes: "Nobody needs to learn languages now, because phones can translate." Write a reply: where you agree, where you don't, and why. (3 paragraphs) | 「スマホが翻訳してくれるので、もう外国語を学ぶ必要はない」という意見に返事を書いてください。賛成する点、反対する点、その理由を書きます。（3段落） | Please write a reply to the opinion "Phones translate for us, so there is no longer a need to learn foreign languages". Write the points you agree with, the points you oppose, and the reasons. (3 paragraphs) | Seseorang menulis: "Tiada siapa perlu belajar bahasa sekarang, kerana telefon boleh menterjemah." Tulis balasan: di mana anda setuju, di mana tidak, dan mengapa. (3 perenggan) |
+| `lc.task.writing.C1.1` | Write an article for general readers on a change in your field: its causes, how it affects different people, and what you expect next. (4 or 5 paragraphs) | 自分の分野で起きている変化について、一般の読者に向けた記事を書いてください。原因、さまざまな人への影響、今後の見通しを書きます。（4〜5段落） | Please write an article for general readers about a change occurring in your field. Write the causes, the effects on various people, and the outlook from now on. (4 to 5 paragraphs) | Tulis rencana untuk pembaca umum tentang satu perubahan dalam bidang anda: puncanya, kesannya kepada orang yang berbeza, dan apa yang anda jangka seterusnya. (4 atau 5 perenggan) |
+| `lc.task.writing.C1.2` | A partner organisation has not kept an agreement. Write to them: be firm on the facts, keep the relationship, and set out what should happen next. (4 or 5 paragraphs) | 提携先が約束を守りませんでした。事実ははっきり伝え、関係は保ちながら、これからどうするかを示す手紙を書いてください。（4〜5段落） | The partner did not keep a promise. Please write a letter that states the facts clearly and, while keeping the relationship, shows what to do from now on. (4 to 5 paragraphs) | Sebuah organisasi rakan kongsi tidak mematuhi perjanjian. Tulis kepada mereka: tegas tentang fakta, jaga hubungan baik, dan nyatakan langkah seterusnya. (4 atau 5 perenggan) |
+| `lc.mark.speaking.A1.1` | Said all the points in the task, in words or short sentences. | 課題の点を、単語や短い文で全部言えた。 |  | Menyebut semua perkara dalam tugasan, dengan perkataan atau ayat pendek. |
+| `lc.mark.speaking.A1.2` | Used simple words that fit people, things and places. | 人、物、場所に合う簡単なことばを使えた。 |  | Menggunakan perkataan mudah yang sesuai untuk orang, benda dan tempat. |
+| `lc.mark.speaking.A1.3` | Could be understood by a patient listener. | 聞き手がゆっくり聞けば、言いたいことが伝わった。 |  | Dapat difahami oleh pendengar yang sabar. |
+| `lc.mark.speaking.A1.4` | Could ask or answer a simple question, with help. | 助けてもらいながら、簡単な質問をしたり答えたりできた。 |  | Dapat bertanya atau menjawab soalan mudah, dengan bantuan. |
+| `lc.mark.speaking.A2.1` | Covered every point in a row of simple sentences. | 簡単な文を並べて、すべての点を話せた。 |  | Menyentuh setiap perkara dengan beberapa ayat mudah. |
+| `lc.mark.speaking.A2.2` | Used everyday words and set phrases for the topic. | 話題に合う日常のことばや決まった言い方を使えた。 |  | Menggunakan perkataan harian dan frasa tetap untuk topik itu. |
+| `lc.mark.speaking.A2.3` | Simple structures were mostly right, and the meaning was clear. | 簡単な文の形はだいたい正しく、意味がはっきりしていた。 |  | Struktur mudah kebanyakannya betul, dan maksudnya jelas. |
+| `lc.mark.speaking.A2.4` | Kept a short exchange going, with some pauses and restarts. | 止まったり言い直したりしながらも、短いやりとりを続けられた。 |  | Dapat meneruskan perbualan pendek, dengan sedikit jeda dan pengulangan. |
+| `lc.mark.speaking.B1.1` | Covered every point in a connected story or explanation. | つながりのある話や説明で、すべての点を話せた。 |  | Menyentuh setiap perkara dalam cerita atau penerangan yang bersambung. |
+| `lc.mark.speaking.B1.2` | Had enough words to say most things, sometimes in a roundabout way. | 遠回しになることはあっても、たいていのことを言える語彙があった。 |  | Ada cukup perkataan untuk menyatakan kebanyakan perkara, kadang-kadang secara berbelit. |
+| `lc.mark.speaking.B1.3` | Fairly correct in familiar patterns, and the meaning stayed clear. | よく使う文型はかなり正しく、意味がずっとはっきりしていた。 |  | Agak tepat dalam pola biasa, dan maksudnya kekal jelas. |
+| `lc.mark.speaking.B1.4` | Kept going without much help, even when pausing to plan. | 考えるために間があっても、あまり助けなしで話し続けられた。 |  | Terus bercakap tanpa banyak bantuan, walaupun berhenti sebentar untuk berfikir. |
+| `lc.mark.speaking.B2.1` | Gave clear, detailed points, with reasons for and against. | 賛成と反対の理由を挙げて、はっきり詳しく話せた。 |  | Memberi hujah yang jelas dan terperinci, dengan sebab yang menyokong dan membantah. |
+| `lc.mark.speaking.B2.2` | Varied the words, and found another way when one was missing. | いろいろなことばを使い、出てこないときは言いかえられた。 |  | Mempelbagaikan perkataan, dan mencari cara lain apabila tidak ingat. |
+| `lc.mark.speaking.B2.3` | Good control: few mistakes that confuse, most of them corrected at once. | 誤解を招くまちがいは少なく、ほとんどその場で直せた。 |  | Kawalan yang baik: jarang ada kesilapan yang mengelirukan, dan kebanyakannya terus dibetulkan. |
+| `lc.mark.speaking.B2.4` | Spoke at a steady pace and responded naturally to the other person. | 一定の速さで話し、相手に自然に応じられた。 |  | Bercakap pada kadar yang sekata dan memberi respons yang wajar. |
+| `lc.mark.speaking.C1.1` | Built a clear, well-ordered talk and rounded it off. | 構成のはっきりした話を組み立て、うまくまとめられた。 |  | Menyampaikan ucapan yang jelas dan tersusun, dengan penutup yang sesuai. |
+| `lc.mark.speaking.C1.2` | Chose words precisely, including set phrases and shades of meaning. | 慣用的な表現や細かい意味の違いも含めて、ことばを正確に選べた。 |  | Memilih perkataan dengan tepat, termasuk ungkapan dan perbezaan makna yang halus. |
+| `lc.mark.speaking.C1.3` | Stayed accurate throughout, and slips were rare. | 最後まで正確で、まちがいはめったになかった。 |  | Tepat dari awal hingga akhir, dan jarang tersilap. |
+| `lc.mark.speaking.C1.4` | Spoke almost without effort, in a tone that suited the listener. | ほとんど苦労なく、相手に合った調子で話せた。 |  | Bercakap dengan lancar, dengan nada yang sesuai untuk pendengar. |
+| `lc.mark.writing.A1.1` | Wrote all the points in the task. | 課題の点を全部書けた。 |  | Menulis semua perkara dalam tugasan. |
+| `lc.mark.writing.A1.2` | Used simple words and phrases that fit. | 合っている簡単なことばや言い方を使えた。 |  | Menggunakan perkataan dan frasa mudah yang sesuai. |
+| `lc.mark.writing.A1.3` | Names, numbers and common words can be read easily. | 名前、数字、よく使うことばが読みやすく書けた。 |  | Nama, nombor dan perkataan biasa mudah dibaca. |
+| `lc.mark.writing.A1.4` | Each sentence can be understood by itself. | 一つ一つの文の意味がわかる。 |  | Setiap ayat dapat difahami. |
+| `lc.mark.writing.A2.1` | Covered every point in short, simple sentences. | 短く簡単な文で、すべての点を書けた。 |  | Menyentuh setiap perkara dengan ayat pendek dan mudah. |
+| `lc.mark.writing.A2.2` | Used everyday words, with a fitting greeting and ending. | 日常のことばを使い、合ったあいさつと結びを書けた。 |  | Menggunakan perkataan harian, dengan pembuka dan penutup yang sesuai. |
+| `lc.mark.writing.A2.3` | Simple structures are mostly right, and the meaning is clear. | 簡単な文の形はだいたい正しく、意味がはっきりしている。 |  | Struktur mudah kebanyakannya betul, dan maksudnya jelas. |
+| `lc.mark.writing.A2.4` | Joined sentences with simple linking words. | 簡単な接続のことばで文をつなげられた。 |  | Menghubungkan ayat dengan kata hubung yang mudah. |
+| `lc.mark.writing.B1.1` | Covered every point, with some detail. | すべての点を、少し詳しく書けた。 |  | Menyentuh setiap perkara, dengan sedikit butiran. |
+| `lc.mark.writing.B1.2` | Had the words to describe events, feelings and reasons. | 出来事、気持ち、理由を書くことばがあった。 |  | Ada perkataan untuk menggambarkan peristiwa, perasaan dan sebab. |
+| `lc.mark.writing.B1.3` | Mostly correct in familiar patterns, and mistakes don't confuse the reader. | よく使う文型はだいたい正しく、まちがいがあっても読み手は迷わない。 |  | Kebanyakannya tepat dalam pola biasa, dan kesilapan tidak mengelirukan pembaca. |
+| `lc.mark.writing.B1.4` | Follows a clear order and reads as one text. | 順序がはっきりしていて、一つの文章として読める。 |  | Mengikut susunan yang jelas dan dibaca sebagai satu teks. |
+| `lc.mark.writing.B2.1` | Developed each point and weighed up different sides. | それぞれの点を展開し、いろいろな面を比べられた。 |  | Menghuraikan setiap perkara dan menimbang pelbagai sudut. |
+| `lc.mark.writing.B2.2` | Varied words and sentences, in a style that suits the reader. | 読み手に合った文体で、ことばや文の形に変化をつけられた。 |  | Mempelbagaikan perkataan dan ayat, dalam gaya yang sesuai untuk pembaca. |
+| `lc.mark.writing.B2.3` | Good control of grammar and spelling, with nothing that misleads. | 文法と表記がよくできていて、誤解を招くところがない。 |  | Kawalan tatabahasa dan ejaan yang baik, tanpa kesilapan yang mengelirukan. |
+| `lc.mark.writing.B2.4` | Paragraphs and linking words show how the ideas connect. | 段落と接続のことばで、考えのつながりがわかる。 |  | Perenggan dan kata hubung menunjukkan hubungan antara idea. |
+| `lc.mark.writing.C1.1` | Made the main points stand out, with reasons and examples. | 要点を際立たせ、理由と例で支えられた。 |  | Menonjolkan isi utama, dengan sebab dan contoh. |
+| `lc.mark.writing.C1.2` | Chose words precisely, in the right style for this reader. | この読み手に合った文体で、ことばを正確に選べた。 |  | Memilih perkataan dengan tepat, dalam gaya yang sesuai untuk pembaca ini. |
+| `lc.mark.writing.C1.3` | Accurate throughout, and errors are rare. | 全体を通して正確で、まちがいはめったにない。 |  | Tepat dari awal hingga akhir, dan jarang ada kesilapan. |
+| `lc.mark.writing.C1.4` | Smooth and well built, with a fitting beginning and end. | 流れがよく構成もしっかりしていて、始めと終わりが合っている。 |  | Lancar dan tersusun, dengan permulaan dan penutup yang sesuai. |
+| `lc.hear.drop` | Leave listening out | 聴解を外す |  | Tinggalkan bahagian mendengar |
+| `lc.resume` | Carry on with your check | チェックの続きをする |  | Sambung semakan anda |
+| `lc.resume.sub` | {purpose} · {n} questions answered | {purpose}・{n}問まで回答済み |  | {purpose} · {n} soalan sudah dijawab |
+| `lc.resume.new` | Or start a new one below. | 下から新しく始めることもできます。 |  | Atau mulakan yang baharu di bawah. |
+| `lc.profile.checkpoint` | By part | パート別 |  | Mengikut bahagian |
 | `lvl.languages` | Your languages | 学習中の言語 | Languages you are learning | Bahasa anda |
 | `lvl.languages.hint` | Each language keeps its own level, so you can be Advanced in one and Foundation in another. Switching language switches level. | 言語ごとにレベルは別々です。ある言語は「上級」、別の言語は「基礎」ということもできます。言語を切り替えると、レベルも切り替わります。 | Levels are separate for each language. You can be "advanced" in one and "foundation" in another. When you switch languages, the level switches too. | Setiap bahasa ada tahapnya sendiri, jadi anda boleh berada di tahap Mahir dalam satu bahasa dan Asas dalam bahasa lain. Tukar bahasa, tahap pun bertukar. |
 | `lvl.notStarted` | Not started yet | まだ始めていません | Not started yet | Belum mula |

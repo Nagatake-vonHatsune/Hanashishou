@@ -271,6 +271,8 @@ function ReportPanel({ make, file, version }: { make: (lang: Lang, detail: boole
 
 // ---------- homework ----------
 
+/** Homework leaves the Level Check's questions out, so the next check can still ask them. */
+const forHomework = (rs: ClassRecord[]): ClassRecord[] => rs.map((r) => ({ ...r, activities: r.activities.filter((a) => !a.ref.startsWith('level:')) }));
 /** 📝 A homework set from the mistakes of some classes: a worksheet, or a link the student opens on their own phone. */
 function Homework({ x, records, iso }: { x: StudentMeta; records: ClassRecord[]; iso: string }) {
   const box = useRef<HTMLDivElement>(null);
@@ -278,7 +280,7 @@ function Homework({ x, records, iso }: { x: StudentMeta; records: ClassRecord[];
   useEffect(() => {
     box.current?.replaceChildren(
       homeworkPanel({
-        records,
+        records: forHomework(records),
         student: shownName(x),
         ui: wanted.lang ?? uiLang(),
         base: location.origin + location.pathname,

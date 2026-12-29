@@ -1,21 +1,32 @@
-// Level Check (placement): a short adaptive test that estimates a CEFR level, shows the matching IELTS or JLPT
-// range where an official table exists, and suggests a starting band. Rules live in src/levelcheck.
+// Level Check: the start screen (what for, how long, with or without sound) and the questions. Three purposes: find my level,
+// check my progress, checkpoint. The result is LevelCheckResult.tsx; the rules are src/levelcheck; the plan docs/LEVEL-CHECK.md.
 
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadCheckBank } from '../content/loader';
-import { t, cl } from '../i18n';
+import { t } from '../i18n';
+import { tIn } from '../i18n';
+import { classAnswer, classResult } from '../classlog';
+import { inEvery, ui3, useClassActivity } from '../classlog/screens';
 import { Mascot } from '../mascot/Mascot';
-import { say } from '../app/say';
-import { initialLevel } from '../level';
-import { canListen, currentTarget, getProfile, update, type LevelCheckRecord } from '../store';
+import { currentVoice, say, sayTurns, stopAll } from '../app/say';
+import { useVoices } from '../speech/useVoices';
+import { isFallbackVoice } from '../speech';
+import { canListen, currentTarget, getProfile, update } from '../store';
 import {
-  answer, CHECK_LENGTHS, currentSkill, isFinished, LENGTHS, levelName, newCheck, nextItem, orderCorrect, orderTiles, outcome, progressOf, recentIds, shuffleOptions, skipSkill,
-  START_LEVEL, stopSkill, warmupStart, type CheckLength, type CheckState, type LevelIndex,
+  answer, CHECK_LENGTHS, currentSkill, dropSkill, isFinished, levelName, newCheck, newCheckpoint, nextItem, orderCorrect, orderTiles, progressOf, recentIds, resumeCheck, saveCheck,
+  shuffleOptions, skillsFor, START_LEVEL, stopSkill, warmupStart, type CheckLength, type CheckPurpose, type CheckState,
 } from '../levelcheck';
-import { CEFR_LEVELS, CHECK_SKILLS, type Band, type CheckItem, type WarmupWord } from '../content/types';
+import { gaps, levelRecords, recordOf } from '../levelcheck/diagnose';
+import { levelLabel } from '../levelcheck/label';
+import { CEFR_LEVELS, type CheckItem, type WarmupWord } from '../content/types';
 import { ActionLine } from '../nudge/ActionLine';
 import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
+import { CheckResult } from './LevelCheckResult';
+
+const PURPOSES: CheckPurpose[] = ['place', 'review', 'checkpoint'];
+/** A listening question can be heard twice, as in most language exams. */
+const MAX_PLAYS = 2;
 
 export function LevelCheck({ resultId }: { resultId?: string }) {
   const profile = useProfile();
@@ -34,58 +45,93 @@ export function LevelCheck({ resultId }: { resultId?: string }) {
 }
 
 function CheckRun() {
+  const target = currentTarget();
   const [items, setItems] = useState<CheckItem[] | null>(null);
+  const [warmup, setWarmup] = useState<WarmupWord[]>([]);
   const [state, setState] = useState<CheckState | null>(null);
   const [item, setItem] = useState<CheckItem | null>(null);
   const [feedback, setFeedback] = useState(false);
   const [pending, setPending] = useState<boolean | null>(null); // answered right/wrong; waiting for "knew it / guessed"
-  const [warmup, setWarmup] = useState<WarmupWord[]>([]);
-  const [length, setLength] = useState<CheckLength>('standard');
   const [phase, setPhase] = useState<'intro' | 'warmup'>('intro');
   const [startNote, setStartNote] = useState<{ start: number; fakes: number } | null>(null);
-  const target = currentTarget();
   useEffect(() => {
     void loadCheckBank(target).then((b) => {
       setItems(b.items);
       setWarmup(b.warmup ?? []);
     });
   }, [target]);
-  const begin = (start: number, fakes = 0) => {
-    setStartNote({ start, fakes });
-    advance(newCheck({ length, start }));
-  };
+  useEffect(() => stopAll, []);
+  useClassActivity(state ? { kind: 'check', ref: `level:${target}`, title: ui3('lc.title') } : null);
+
+  // What the start screen has chosen.
+  useVoices();
+  const [last] = useState(() => levelRecords(getProfile().levelChecks, target).pop());
+  const [saved] = useState(() => getProfile().checkRun);
+  const [purpose, setPurpose] = useState<CheckPurpose>('place');
+  const [length, setLength] = useState<CheckLength>('standard');
+  const [aim, setAim] = useState<number>(Math.max(0, last?.overall ?? START_LEVEL));
+  const [sound, setSound] = useState(true);
+  const voice = !!currentVoice();
+  const canHear = sound && voice;
 
   const shuffled = useMemo(() => (item ? shuffleOptions(item) : null), [item]);
   const tiles = useMemo(() => (item?.kind === 'order' ? orderTiles(item) : []), [item]);
 
-  // Questions from the last check in this language wait until the fresh ones run out.
+  // Questions from the last two checks in this language wait until the fresh ones run out; a review asks last time's gaps first.
   const [recent] = useState(() => recentIds(getProfile().levelChecks ?? [], target));
+  const [again] = useState(() => new Set(gaps(last?.ideas)));
   const advance = (s: CheckState) => {
+    const none = new Set<string>();
+    const pick = (x: CheckState) => nextItem(x, items!, Math.random, recent, x.purpose === 'review' ? again : none);
     let next = s;
-    let it = nextItem(next, items!, Math.random, recent);
+    let it = pick(next);
     while (!it && !isFinished(next)) {
-      next = skipSkill(next);
-      it = nextItem(next, items!, Math.random, recent);
+      next = stopSkill(next);
+      it = pick(next);
     }
+    stopAll();
+    setPending(null);
     if (isFinished(next)) {
-      const o = outcome(next);
-      const rec: LevelCheckRecord = { id: `lc-${Date.now().toString(36)}`, at: Date.now(), target, ...o, length: next.length, start: next.start, ids: next.answers.map((a) => a.id) };
+      update('checkRun', () => null);
+      // Every part given up before one answer: there is nothing to report.
+      if (!next.answers.length) {
+        setState(null);
+        setItem(null);
+        setPhase('intro');
+        return;
+      }
+      const rec = recordOf(next, target, next.skills.includes('listening'));
       update('levelChecks', (list) => [...(list ?? []), rec].slice(-50));
+      classResult({ right: rec.correct, total: rec.asked, label: rec.verdict ? inEvery((l) => `${levelName(rec.aim ?? rec.overall) ?? 'A1'}: ${tIn(l, `lc.verdict.${rec.verdict}`)}`) : `≈ ${levelName(rec.overall) ?? '< A1'}` });
       location.hash = href.check({ resultId: rec.id });
       return;
     }
+    update('checkRun', () => (next.answers.length ? saveCheck(next, target) : null));
     setState(next);
     setItem(it);
-    setPending(null);
+  };
+  const place = (start: number, fakes = 0) => {
+    setStartNote({ start, fakes });
+    advance(newCheck({ length, start, canHear }));
+  };
+  const begin = () => {
+    setStartNote(null);
+    if (purpose === 'checkpoint') advance(newCheckpoint(aim, length, items!, { canHear, recent }));
+    else if (purpose === 'review' && last) advance(newCheck({ purpose, length, canHear, starts: last.skills, start: Math.max(0, last.overall) }));
+    else if (warmup.length) setPhase('warmup');
+    else place(START_LEVEL);
   };
 
   if (!items) return <div class="screen center">{t('common.loading')}</div>;
 
   if ((!state || !item || !shuffled) && phase === 'warmup') {
-    return <Warmup words={warmup} lang={target} onDone={(known) => { const w = warmupStart(warmup, known); begin(w.start, w.fakes); }} />;
+    return <Warmup words={warmup} lang={target} onDone={(known) => { const w = warmupStart(warmup, known); place(w.start, w.fakes); }} />;
   }
 
   if (!state || !item || !shuffled) {
+    const language = t(`lang.name.${target}`);
+    const unfinished = resumeCheck(saved, items, target);
+    const parts = skillsFor(length, canHear, purpose);
     return (
       <div class="screen level-check">
         <header class="screen-head">
@@ -93,44 +139,101 @@ function CheckRun() {
           <h1>📏 {t('lc.title')}</h1>
         </header>
         <Mascot line={t('lc.mascot.intro')} />
-        <p>{t('lc.intro')}</p>
+        {unfinished && (
+          <section class="card lc-resume">
+            <button type="button" class="btn primary wide" data-testid="lc-resume" onClick={() => advance(unfinished)}>▶ {t('lc.resume')}</button>
+            <p class="muted small">{t('lc.resume.sub', { purpose: t(`lc.purpose.${unfinished.purpose}`), n: unfinished.answers.length })}. {t('lc.resume.new')}</p>
+          </section>
+        )}
+        <div class="option-rows">
+          <div class="option-row" data-option="lc-purpose">
+            <div class="option-label">{t('lc.purpose')}</div>
+            <div class="segmented lc-purposes">
+              {PURPOSES.map((p) => (
+                <button key={p} type="button" class={`btn small${purpose === p ? ' primary' : ''}`} aria-pressed={purpose === p} disabled={p === 'review' && !last} data-testid={`lc-purpose-${p}`} onClick={() => setPurpose(p)}>
+                  {t(`lc.purpose.${p}`)}
+                </button>
+              ))}
+            </div>
+            <p class="muted small" data-testid="lc-purpose-hint">
+              {purpose === 'review' && last ? t('lc.purpose.review.hint', { level: levelLabel(last.overall), date: new Date(last.at).toLocaleDateString() }) : t(`lc.purpose.${purpose}.hint`)}
+              {!last && purpose === 'place' && ` ${t('lc.purpose.review.none')}`}
+            </p>
+          </div>
+          {purpose === 'checkpoint' && (
+            <div class="option-row" data-option="lc-aim">
+              <div class="option-label">{t('lc.aim')}</div>
+              <div class="segmented lc-levels">
+                {CEFR_LEVELS.map((l, i) => (
+                  <button key={l} type="button" class={`btn small${aim === i ? ' primary' : ''}`} aria-pressed={aim === i} data-testid={`lc-aim-${l}`} onClick={() => setAim(i)}>{l}</button>
+                ))}
+              </div>
+              <p class="muted small">{t(`lc.cefr.${CEFR_LEVELS[aim]}`)}</p>
+            </div>
+          )}
+          <div class="option-row" data-option="lc-length">
+            <div class="option-label">{t('lc.length')}</div>
+            <div class="segmented">
+              {CHECK_LENGTHS.map((l) => (
+                <button key={l} type="button" class={`btn small${length === l ? ' primary' : ''}`} aria-pressed={length === l} data-testid={`lc-length-${l}`} onClick={() => setLength(l)}>
+                  {t(`lc.length.${l}`)}
+                </button>
+              ))}
+            </div>
+            <p class="muted small" data-testid="lc-length-hint">{t(purpose === 'checkpoint' ? `lc.cp.hint.${length}` : `lc.length.${length}.hint`)}</p>
+          </div>
+          <div class="option-row" data-option="lc-hear">
+            <div class="option-label">{t('lc.hear')}</div>
+            {voice ? (
+              <>
+                <div class="segmented">
+                  <button type="button" class={`btn small${sound ? ' primary' : ''}`} aria-pressed={sound} data-testid="lc-hear-on" onClick={() => setSound(true)}>🔊 {t('lc.hear.on')}</button>
+                  <button type="button" class={`btn small${sound ? '' : ' primary'}`} aria-pressed={!sound} data-testid="lc-hear-off" onClick={() => setSound(false)}>🔇 {t('lc.hear.off')}</button>
+                </div>
+                <p class="muted small">{t(sound ? 'lc.hear.on.hint' : 'lc.hear.off.hint')}</p>
+              </>
+            ) : (
+              <p class="muted small" data-testid="lc-no-voice">{t('lc.hear.none', { language })}</p>
+            )}
+          </div>
+        </div>
         <ol class="lc-parts">
-          {LENGTHS[length].skills.map((k) => (
+          {parts.map((k) => (
             <li key={k}>
               <strong>{t(`lc.skill.${k}`)}</strong>
               <span class="muted small"> · {t(`lc.skill.${k}.hint`)}</span>
             </li>
           ))}
         </ol>
-        <p class="muted small">{t('lc.intro.unsure')}</p>
-        <div class="option-row" data-option="lc-length">
-          <div class="option-label">{t('lc.length')}</div>
-          <div class="segmented">
-            {CHECK_LENGTHS.map((l) => (
-              <button key={l} type="button" class={`btn small${length === l ? ' primary' : ''}`} aria-pressed={length === l} data-testid={`lc-length-${l}`} onClick={() => setLength(l)}>
-                {t(`lc.length.${l}`)}
-              </button>
-            ))}
-          </div>
-          <p class="muted small">{t(`lc.length.${length}.hint`)}</p>
-        </div>
-        <button type="button" class="btn primary wide" data-testid="lc-start" onClick={() => (warmup.length ? setPhase('warmup') : begin(START_LEVEL))}>
-          ▶ {t('lc.start')}
-        </button>
-        {warmup.length > 0 && (
-          <button type="button" class="link-btn small muted" data-testid="lc-skip-warmup" onClick={() => begin(START_LEVEL)}>{t('lc.warmup.skip')}</button>
+        <p>{t(purpose === 'checkpoint' ? 'lc.intro.checkpoint' : 'lc.intro')}</p>
+        {purpose === 'checkpoint' ? <p class="muted small">{t('lc.cp.rule')}</p> : <p class="muted small">{t('lc.intro.unsure')}</p>}
+        <button type="button" class="btn primary wide" data-testid="lc-start" onClick={begin}>▶ {t('lc.start')}</button>
+        {purpose === 'place' && warmup.length > 0 && (
+          <button type="button" class="link-btn small muted" data-testid="lc-skip-warmup" onClick={() => place(START_LEVEL)}>{t('lc.warmup.skip')}</button>
         )}
       </div>
     );
   }
 
   const skill = currentSkill(state)!;
+  const checkpoint = state.purpose === 'checkpoint';
   const part = state.skill + 1;
   const pct = Math.round(progressOf(state) * 100);
   const done = state.answers.filter((a) => a.skill === skill).length;
-  // Picking an answer asks how sure the student is; "Not sure" counts as wrong straight away.
-  const choose = (i: number | null) => (i === null ? advance(answer(state, item, false, false)) : setPending(i === shuffled.answer));
+  // Picking an answer asks how sure the student is (not in a checkpoint); "Not sure" counts as wrong straight away.
+  // For a class record: the question with its answer, and what was picked (null: «Not sure»).
+  const note = (right: boolean, said: string | null) => {
+    const best = item.kind === 'order' ? item.order![0] : item.options[0];
+    const text = item.prompt.includes('___') ? item.prompt.replace('___', best) : item.prompt || best;
+    classAnswer({ id: `level:${item.id}`, ok: right, text, answer: said, ...(text === best ? {} : { right: best }) });
+  };
+  const mark = (right: boolean) => (checkpoint ? advance(answer(state, item, right)) : setPending(right));
+  const choose = (i: number | null) => {
+    note(i === shuffled.answer, i === null ? null : shuffled.options[i]);
+    return i === null ? advance(answer(state, item, false, false)) : mark(i === shuffled.answer);
+  };
   const rate = (sure: boolean) => advance(answer(state, item, !!pending, sure));
+  const form = item.form && item.form !== 'gap' ? item.form : undefined;
 
   return (
     <div class="screen level-check">
@@ -138,7 +241,10 @@ function CheckRun() {
         <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
         <div>
           <h1>{t(`lc.skill.${skill}`)}</h1>
-          <div class="muted small">{t('lc.partOf', { n: part, total: state.skills.length })} · {t('lc.question', { n: done + 1 })} · {CEFR_LEVELS[state.progress[skill].level]}</div>
+          <div class="muted small">
+            {checkpoint && `${t('lc.cp.title', { level: item.level })} · `}
+            {t('lc.partOf', { n: part, total: state.skills.length })} · {t('lc.question', { n: done + 1 })}{!checkpoint && ` · ${item.level}`}
+          </div>
         </div>
       </header>
       <div class="lc-overall" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label={t('lc.progress')} data-testid="lc-progress">
@@ -154,16 +260,23 @@ function CheckRun() {
           {startNote.fakes > 0 && <span class="muted small"> {t('lc.warmup.fakes', { n: startNote.fakes })}</span>}
         </p>
       )}
-      {item.kind === 'order' ? <ActionLine kind="build" button="lc.order.done" /> : <ActionLine kind="pick" text={t(`lc.skill.${skill}.hint`)} />}
-      <div class="lc-question" lang={target} data-testid="lc-question" data-level={item.level}>
+      {item.kind === 'order' ? (
+        <ActionLine kind="build" button="lc.order.done" />
+      ) : (
+        <ActionLine kind={skill === 'listening' ? 'listen' : 'pick'} text={form ? t(`lc.form.${form}`) : t(`lc.skill.${skill}.hint`)} />
+      )}
+      <div class="lc-question" lang={target} data-testid="lc-question" data-level={item.level} data-item={item.id}>
         {item.passage && <div class="lc-passage">{item.passage}</div>}
+        {item.script && <Listen key={item.id} script={item.script} onDrop={() => advance(dropSkill(state))} />}
         {item.who && <div class="lc-who">{item.who}</div>}
-        <p class={`lc-prompt${skill === 'situations' ? ' said' : ''}`}>
-          {item.prompt}
-          {skill === 'situations' && canListen() && (
-            <button type="button" class="icon-btn" aria-label={t('speech.replay')} onClick={() => say(item.prompt)}>🔊</button>
-          )}
-        </p>
+        {item.prompt && (
+          <p class={`lc-prompt${skill === 'situations' ? ' said' : ''}${form === 'usage' ? ' word' : ''}`}>
+            {item.prompt}
+            {skill === 'situations' && canListen() && (
+              <button type="button" class="icon-btn" aria-label={t('speech.replay')} onClick={() => say(item.prompt)}>🔊</button>
+            )}
+          </p>
+        )}
       </div>
       {pending !== null ? (
         <div class="lc-sure card" data-testid="lc-sure">
@@ -175,7 +288,7 @@ function CheckRun() {
           </div>
         </div>
       ) : item.kind === 'order' ? (
-        <OrderQuestion key={item.id} tiles={tiles} lang={target} onDone={(placed) => setPending(orderCorrect(item, placed))} onUnsure={() => choose(null)} />
+        <OrderQuestion key={item.id} tiles={tiles} lang={target} onDone={(placed) => { const ok = orderCorrect(item, placed); note(ok, placed.join(' ')); mark(ok); }} onUnsure={() => choose(null)} />
       ) : (
         <div class="lc-options" lang={target}>
           {shuffled.options.map((o, i) => (
@@ -195,10 +308,38 @@ function CheckRun() {
       {feedback && (
         <FeedbackSheet
           context={feedbackContext({ screen: 'levelcheck' })}
-          lines={[{ kind: 'question', itemId: item.id, text: [item.passage, item.prompt].filter(Boolean).join(' / ') }]}
+          lines={[{ kind: 'question', itemId: item.id, text: [item.passage, item.script?.map((l) => l.text).join(' '), item.prompt || item.options.join(' | ')].filter(Boolean).join(' / ') }]}
           onClose={() => setFeedback(false)}
         />
       )}
+    </div>
+  );
+}
+
+/** A listening question: the device's voice reads it, twice at most, and the words are never shown (reading them is not
+ *  listening). When the voice is gone, an online one with no signal for example, the part can be left out. */
+function Listen({ script, onDrop }: { script: NonNullable<CheckItem['script']>; onDrop: () => void }) {
+  useVoices();
+  const [plays, setPlays] = useState(0);
+  const voice = currentVoice();
+  const names = [...new Set(script.map((l) => l.who ?? ''))];
+  const play = () => {
+    if (plays < MAX_PLAYS && sayTurns(script.map((l) => ({ text: l.text, who: names.indexOf(l.who ?? '') })))) setPlays(plays + 1);
+  };
+  const ui = getProfile().settings.uiLang;
+  if (!voice) {
+    return (
+      <div class="lc-listen" lang={ui}>
+        <p class="muted small">{t('lc.hear.none', { language: t(`lang.name.${currentTarget()}`) })}</p>
+        <button type="button" class="btn small" data-testid="lc-hear-drop" onClick={onDrop}>{t('lc.hear.drop')}</button>
+      </div>
+    );
+  }
+  return (
+    <div class="lc-listen" lang={ui}>
+      <button type="button" class="btn primary" disabled={plays >= MAX_PLAYS} data-testid="lc-play" onClick={play}>▶ {t(plays ? 'lc.listen.again' : 'lc.listen.play')}</button>
+      <p class="muted small">{t(plays >= MAX_PLAYS ? 'lc.listen.used' : 'lc.listen.twice')}</p>
+      {isFallbackVoice(voice, currentTarget()) && <p class="muted small">{t('voice.fallbackId')}</p>}
     </div>
   );
 }
@@ -265,115 +406,4 @@ function OrderQuestion({ tiles, lang, onDone, onUnsure }: { tiles: string[]; lan
       </div>
     </div>
   );
-}
-
-const levelLabel = (l: LevelIndex) => levelName(l) ?? t('lc.result.pre');
-
-function CheckResult({ record }: { record: LevelCheckRecord }) {
-  const profile = useProfile();
-  const [applied, setApplied] = useState(false);
-  const target = record.target;
-  const sameTarget = target === currentTarget();
-  const current = profile.level.band;
-  const played = profile.history.some((r) => (r.target ?? 'en') === target);
-  const name = levelName(record.overall);
-  const apply = (b: Band) => {
-    update('settings', (s) => ({ ...s, startBand: b }));
-    update('level', () => initialLevel(b));
-    setApplied(true);
-  };
-
-  return (
-    <div class="screen results level-check">
-      <article class="eval-card" data-testid="lc-result">
-        <header class="eval-head">
-          <Mascot size="small" />
-          <div>
-            <div class="card-kicker">{t('results.kicker')}</div>
-            <h1>{t('lc.result.title')}</h1>
-          </div>
-        </header>
-        <p class="muted small">{t('lc.mascot.done')}</p>
-
-        <section class="levels">
-          <div class="level-box big">
-            <div class="label">{t('lc.result.overall')}</div>
-            <div class="value" data-testid="lc-overall">{levelLabel(record.overall)}</div>
-          </div>
-        </section>
-        <p>{t(`lc.cefr.${name ?? 'pre'}`)}</p>
-
-        <section>
-          <h2>{t('lc.result.skills')}</h2>
-          <ul class="lc-skills">
-            {CHECK_SKILLS.map((k) => (
-              <li key={k}>
-                <span class="lc-skill-name">{t(`lc.skill.${k}`)}</span>
-                {record.skills[k] === undefined ? (
-                  <span class="muted small">{t('lc.notInQuick')}</span>
-                ) : (
-                  <span class="lc-scale" aria-label={levelLabel(record.skills[k]!)}>
-                    {CEFR_LEVELS.map((l, i) => <span key={l} class={i <= record.skills[k]! ? 'on' : ''}>{l}</span>)}
-                  </span>
-                )}
-              </li>
-            ))}
-          </ul>
-          <p class="muted small">{t('lc.score', { right: record.correct, n: record.asked })}{record.guessed ? ` · ${t('lc.guessed', { n: record.guessed })}` : ''}</p>
-        </section>
-
-        <section class="lc-equiv">
-          {target === 'en' && (
-            <>
-              <div class="level-box"><div class="label">{t('lc.result.equiv.ielts')}</div><div class="value" data-testid="lc-ielts">{t(`lc.ielts.${name ?? 'pre'}`)}</div></div>
-              <p class="muted small">{t('lc.equiv.note.en')}</p>
-            </>
-          )}
-          {target === 'ja' && (
-            <>
-              <div class="level-box"><div class="label">{t('lc.result.equiv.jlpt')}</div><div class="value" data-testid="lc-jlpt">{t(`lc.jlpt.${name ?? 'pre'}`)}</div></div>
-              <p class="muted small">{t('lc.equiv.note.ja')}</p>
-            </>
-          )}
-          {target === 'ms' && <p class="muted small">{t('lc.equiv.note.ms')}</p>}
-        </section>
-
-        {sameTarget && (
-          <section class="lc-suggest">
-            <div class="levels">
-              <div class="level-box">
-                <div class="label">{t('lc.result.scenes')}</div>
-                <div class="value">{played ? cl(`band.${current}`) : '–'}</div>
-                {!played && <div class="muted small">{t('lc.result.scenes.none')}</div>}
-              </div>
-              <div class="level-box">
-                <div class="label">{t('lc.result.suggest')}</div>
-                <div class="value" data-testid="lc-band">{cl(`band.${record.band}`)}</div>
-                <div class="muted small">CEFR {t(`band.equiv.cefr.${record.band}`)}</div>
-              </div>
-            </div>
-            {applied ? (
-              <p class="framing" data-testid="lc-applied">🦁 {t('lc.applied', { band: cl(`band.${record.band}`) })}</p>
-            ) : current === record.band ? (
-              <p class="framing">✓ {t('lc.same')}</p>
-            ) : (
-              <button type="button" class="btn primary wide" data-testid="lc-apply" onClick={() => apply(record.band)}>
-                {t('lc.apply', { band: cl(`band.${record.band}`) })}
-              </button>
-            )}
-          </section>
-        )}
-        <p class="honest">ℹ️ {t('lc.honest', { n: record.asked })}</p>
-      </article>
-      <div class="row actions">
-        <a class="btn" href={href.check()}>{t('lc.retake')}</a>
-        <a class="btn" href={href.home()}>{t('common.home')}</a>
-      </div>
-    </div>
-  );
-}
-
-/** One-line summary for Home and My Level. */
-export function lastCheckLabel(rec: LevelCheckRecord): string {
-  return t('lc.home.sub.last', { level: levelLabel(rec.overall), date: new Date(rec.at).toLocaleDateString() });
 }

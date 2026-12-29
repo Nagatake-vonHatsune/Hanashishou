@@ -1492,6 +1492,26 @@ mark.focus-sound { font-weight: 700; }
   border-top: 1px dashed var(--line);
 }
 
+/* ---- Level Check: purposes, listening, result by idea, speaking and writing tasks ---- */
+.lc-levels { grid-template-columns: repeat(5, 1fr) !important; }
+.lc-purposes { grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); }
+.lc-resume p { margin: 0.5rem 0 0; }
+.lc-listen { margin-bottom: 0.75rem; }
+.lc-listen p { margin: 0.4rem 0 0; }
+.lc-prompt.word { font-weight: 700; }
+.lc-can { flex-basis: 100%; }
+.lc-verdict.reached { border-color: var(--accent); }
+.lc-verdict .value { font-size: 1.4rem; }
+.lc-since, .lc-ideas, .lc-tasks { margin-top: 1rem; }
+.lc-ideas li .lc-skill-name { flex: 1 1 9rem; }
+.lc-up { font-weight: 700; color: var(--accent-text); }
+.lc-task { display: flex; flex-direction: column; gap: 12px; }
+.lc-text { display: flex; flex-direction: column; gap: 4px; }
+.lc-text textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); }
+.lc-marks { padding-left: 1.2rem; margin: 0; }
+.lc-marks li { margin-bottom: 0.75rem; }
+.lc-marks .segmented { margin-top: 0.35rem; grid-template-columns: repeat(3, 1fr); }
+
 /* «What's next» on an end screen (src/next). */
 .next-card { border-color: var(--accent); display: flex; flex-direction: column; gap: 8px; text-align: start; }
 .next-card > p { margin: 0; }

@@ -2,7 +2,7 @@ import { href, useProfile } from '../app/hooks';
 import { t, cl } from '../i18n';
 import { learn, currentTarget, update } from '../store';
 import { TARGET_LANGS } from '../content/types';
-import { lastCheckLabel } from './LevelCheck';
+import { lastCheckLabel } from '../levelcheck/label';
 
 export function MyLevel() {
   const profile = useProfile();

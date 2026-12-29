@@ -4,6 +4,7 @@
 import type { Band, ContentIndex, TargetLang } from '../content/types';
 import type { LevelCheckRecord, Profile } from '../store';
 import { sceneKey } from '../store';
+import { levelRecords } from '../levelcheck/diagnose';
 
 export const DAY = 24 * 60 * 60 * 1000;
 export const MASTERED_DAYS = 21; // a word whose review interval reaches three weeks counts as mastered
@@ -48,7 +49,7 @@ export function langStats(profile: Profile, target: TargetLang, index: ContentIn
   const minutesOf = (filter: (at: number) => boolean) => played.filter((x) => filter(x.prog!.lastPlayedAt)).reduce((n, x) => n + x.s.minutes, 0);
 
   const history = profile.history.filter((r) => (r.target ?? 'en') === target).sort((a, b) => a.at - b.at);
-  const checks = (profile.levelChecks ?? []).filter((r) => r.target === target).sort((a, b) => a.at - b.at);
+  const checks = levelRecords(profile.levelChecks, target);
   const deck = Object.values(profile.vocab).filter((e) => (e.target ?? 'en') === target);
 
   const usesFramework = (fw: string) => scenes.filter((x) => x.s.framework === fw);

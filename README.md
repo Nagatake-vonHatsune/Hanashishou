@@ -56,7 +56,7 @@ src/focus     Focus packs (集中練習): grammar rounds, finish the email, free
 src/exam      Exam practice (試験対策): reading and listening in exam formats for the three languages (English: TOEIC-style), practice and timed modes, and the mixed test
 src/bridge    import from Kata-Kata (word file → Malay deck)
 src/app/links.ts  deep-link parameters (target, topic, return chip) and the back-route allowlist
-src/levelcheck Level Check rules (adaptive ladder per skill, CEFR outcome, starting band)
+src/levelcheck Level Check rules (level by skill, checkpoint, progress, ideas to practise; plan in docs/LEVEL-CHECK.md)
 src/random    Random picker and Home's rotating suggestion (unplayed first, then least recently played; skips the tutorial)
 src/store     on-device progress (IndexedDB)
 ```

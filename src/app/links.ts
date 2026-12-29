@@ -1,6 +1,6 @@
 // Deep-link parameters from Kata-Kata (concept ladder plan, section E). Pure parsing and the return-chip allowlist.
 // Grammar (all in the hash query, after "?" or "&"):
-//   target=en|ms|ja     #/focus/lesson/<id>, #/focus/<pack>, #/primer/<chapter> and #/play/<pack>/<episode> only. Never applied without a confirm
+//   target=en|ms|ja     #/focus/lesson/<id>, #/focus/<pack>, #/primer/<chapter>, #/play/<pack>/<episode> and #/check only. Never applied without a confirm
 //                       card. A lesson, a Focus pack or a First steps chapter belongs to one learnt language, so the link names that language.
 //   topic=<topic id>    #/focus/<pack>?mode=2|3|4|mix. Narrows the round to one topic; an unknown topic is ignored with a note.
 //   from=katakata&concept=<id>&back=<hash route>   any route. The return chip; back must pass `safeBack`.
@@ -24,6 +24,7 @@ const BACK_PATTERNS: RegExp[] = [
   new RegExp(`^#/konsep(/${SEG}){1,2}$`),
   new RegExp(`^#/main(/${SEG}){0,1}$`),
   /^#\/jambatan$/,
+  /^#\/((en|ja)\/)?rekod$/, // «My record», which links to the Level Check
   /^#\/semak$/, // «Practise again», which lists what waits in both apps (src/bridge/weak.ts)
   // Kata-Kata's English and Japanese courses: a chapter, its reading or its drill (Sam, 22 and 23 Dec 2026).
   new RegExp(`^#/(en|ja)/(sedia|bacaan|latihan)(/${SEG}){1,2}$`),

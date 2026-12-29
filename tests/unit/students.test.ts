@@ -2,7 +2,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { classAnswer, classActivity, classAutoStart, classCover, classEnd, classesOf, classNow, classPause, classStart, loadClass, resetClass } from '../../src/classlog';
 import { classFocus, classMixed, itemWords } from '../../src/classlog/items';
-import { levelResults, studentProgress } from '../../src/classlog/report';
+import { levelsFor, studentProgress } from '../../src/classlog/report';
 import { readBundle, bundle, packRecords, unpackRecords } from '../../src/classrecord/link';
 import { classDoc, type Block } from '../../src/classrecord/report';
 import type { MixedQuestion } from '../../src/exam/mixed';
@@ -178,13 +178,16 @@ describe('to Kata-Kata and the reports', () => {
   it('the progress report has the level, the topics and the next steps, in the report’s language', () => {
     const data = { ...freshData(), levelChecks: [{ id: 'x', at: T0, target: 'en', overall: 2, band: 3, skills: { words: 2, reading: 1 }, asked: 20, correct: 14 }] } as never;
     const index = { byTarget: { en: { packs: [] } }, packs: [], frameworks: {} } as never;
-    expect(levelResults(data)[0]).toMatchObject({ level: 'B1', right: 14, total: 20 });
+    expect(levelsFor(data, 'en', 'en')[0]).toMatchObject({ level: '≈ B1', right: 14, total: 20 });
+    const cp = { ...(data as { levelChecks: object[] }).levelChecks[0], purpose: 'checkpoint', aim: 2, verdict: 'nearly' };
+    expect(levelsFor({ ...freshData(), levelChecks: [cp] } as never, 'en', 'en')[0].level).toBe('Checkpoint B1: nearly'); // not the learner’s level
     const doc = studentProgress({ data, index, name: 'Student A', lang: 'ms', detail: true, classes: [], now: T0 });
     const text = JSON.stringify(doc);
     expect(text).toContain('Student A');
     expect(text).toContain('Perbualan selesai');
     expect(text).toContain('B1');
     expect(text).not.toContain('undefined');
+    expect(text).not.toContain('Semakan Tahap untuk'); // one check has been done, so the next steps do not ask for a first
   });
   it('addresses', () => {
     expect(parseRoute('#/students')).toEqual({ name: 'students', id: undefined, cls: undefined });
