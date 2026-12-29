@@ -2449,6 +2449,1239 @@
           }
         }
       ]
+    },
+    {
+      "id": "p3-027",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At a library desk",
+        "ja": "図書館のカウンターで",
+        "ms": "Di kaunter perpustakaan"
+      },
+      "script": [
+        {
+          "who": "Librarian",
+          "text": "Hello. Are you returning these?"
+        },
+        {
+          "who": "Visitor",
+          "text": "Yes. They're two days late. How much do I owe you?"
+        },
+        {
+          "who": "Librarian",
+          "text": "Nothing. We stopped charging for late books in January."
+        },
+        {
+          "who": "Visitor",
+          "text": "Oh, that's nice. And this one got a bit wet. I'm sorry."
+        },
+        {
+          "who": "Librarian",
+          "text": "Let me see. It's only the cover. That's fine."
+        },
+        {
+          "who": "Visitor",
+          "text": "Thank you. Can I still borrow something today?"
+        },
+        {
+          "who": "Librarian",
+          "text": "Of course. You can take up to six."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-027-q1",
+          "prompt": "How much does the visitor have to pay?",
+          "options": [
+            "The price of a new book",
+            "Nothing",
+            "Two ringgit",
+            "Six ringgit"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "They stopped charging for late books in January.",
+            "ja": "1 月から、返却が遅れてもお金は取らなくなりました。",
+            "ms": "Denda buku lewat sudah dihentikan pada bulan Januari."
+          }
+        },
+        {
+          "id": "p3-027-q2",
+          "prompt": "What happened to one of the books?",
+          "options": [
+            "A page is missing.",
+            "It was lost for two days.",
+            "Its cover got wet.",
+            "Someone wrote in it."
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"This one got a bit wet.\" Only the cover was damaged.",
+            "ja": "少しぬれてしまいましたが、表紙だけでした。",
+            "ms": "Buku itu terkena air, tetapi hanya pada kulitnya."
+          }
+        },
+        {
+          "id": "p3-027-q3",
+          "prompt": "What will the visitor probably do next?",
+          "options": [
+            "Pay at another desk",
+            "Go home for a card",
+            "Buy a new cover",
+            "Choose some books"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "The visitor asks about borrowing something today, and may take up to six.",
+            "ja": "今日も借りられるか聞き、6 冊まで借りられると言われました。",
+            "ms": "Pelawat itu bertanya tentang meminjam hari ini dan boleh mengambil enam buah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-028",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "On a bus",
+        "ja": "バスの中で",
+        "ms": "Di dalam bas"
+      },
+      "script": [
+        {
+          "who": "Passenger",
+          "text": "Excuse me, does this bus go to the hospital?"
+        },
+        {
+          "who": "Driver",
+          "text": "It stops near it. You have to walk about ten minutes."
+        },
+        {
+          "who": "Passenger",
+          "text": "My mother can't walk that far. Is there another one?"
+        },
+        {
+          "who": "Driver",
+          "text": "Take the 15. It goes right to the main door."
+        },
+        {
+          "who": "Passenger",
+          "text": "Where does that leave from?"
+        },
+        {
+          "who": "Driver",
+          "text": "The stop across the road. You've got time. It comes at twenty past."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-028-q1",
+          "prompt": "Why won't the passenger take this bus?",
+          "options": [
+            "It stops too far from the hospital.",
+            "It is already full.",
+            "It is too expensive.",
+            "It leaves too late."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The stop is a ten-minute walk away, and the mother can't walk that far.",
+            "ja": "停留所から 10 分歩きますが、お母さんはそんなに歩けません。",
+            "ms": "Hentiannya sepuluh minit berjalan kaki, dan ibunya tidak larat berjalan sejauh itu."
+          }
+        },
+        {
+          "id": "p3-028-q2",
+          "prompt": "What does the driver say about the number 15 bus?",
+          "options": [
+            "It leaves from the hospital.",
+            "It takes ten minutes.",
+            "It stops at the hospital entrance.",
+            "It is free for older people."
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"It goes right to the main door.\"",
+            "ja": "正面の入口まで行きます。",
+            "ms": "Bas itu pergi terus ke pintu utama."
+          }
+        },
+        {
+          "id": "p3-028-q3",
+          "prompt": "What will the passenger probably do next?",
+          "options": [
+            "Call a taxi",
+            "Cross the road",
+            "Sit down near the driver",
+            "Walk to the hospital"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "The other bus leaves from the stop across the road.",
+            "ja": "15 番のバスは道の向かい側から出ます。",
+            "ms": "Bas itu bertolak dari hentian di seberang jalan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-029",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "Two friends outside a cinema",
+        "ja": "映画館の前の友人二人",
+        "ms": "Dua orang kawan di luar pawagam"
+      },
+      "script": [
+        {
+          "who": "Mina",
+          "text": "So, the space film or the comedy?"
+        },
+        {
+          "who": "Joel",
+          "text": "I've already seen the space one. With my brother, last week."
+        },
+        {
+          "who": "Mina",
+          "text": "Was it good?"
+        },
+        {
+          "who": "Joel",
+          "text": "Great, but it's three hours long. And the last train's at eleven."
+        },
+        {
+          "who": "Mina",
+          "text": "It's half past eight now. All right, let's laugh, then."
+        },
+        {
+          "who": "Joel",
+          "text": "Perfect. You get the tickets and I'll get the popcorn."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-029-q1",
+          "prompt": "Which film will they probably see?",
+          "options": [
+            "Neither film",
+            "The space film",
+            "Both films",
+            "The comedy"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"Let's laugh, then\" means she chooses the comedy.",
+            "ja": "Let's laugh は「コメディーにしよう」という意味です。",
+            "ms": "\"Let's laugh\" bermaksud mereka memilih filem komedi."
+          }
+        },
+        {
+          "id": "p3-029-q2",
+          "prompt": "Why is the last train important?",
+          "options": [
+            "One of the films ends too late for it.",
+            "Joel's brother is coming on it.",
+            "The cinema closes when it leaves.",
+            "The tickets include the train."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "It is 8.30, and a three-hour film would end after eleven.",
+            "ja": "今 8 時半なので、3 時間の映画では 11 時を過ぎてしまいます。",
+            "ms": "Sekarang pukul 8.30, jadi filem tiga jam akan tamat selepas pukul sebelas."
+          }
+        },
+        {
+          "id": "p3-029-q3",
+          "prompt": "What will Joel do next?",
+          "options": [
+            "Call his brother",
+            "Buy the tickets",
+            "Buy something to eat",
+            "Go to the station"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"I'll get the popcorn.\" Mina gets the tickets.",
+            "ja": "ジョエルはポップコーン、ミナはチケットを買います。",
+            "ms": "Joel membeli bertih jagung; Mina membeli tiket."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-030",
+      "part": 3,
+      "band": 2,
+      "scene": {
+        "en": "At the front desk of a gym",
+        "ja": "ジムの受付で",
+        "ms": "Di kaunter sebuah gim"
+      },
+      "script": [
+        {
+          "who": "Staff",
+          "text": "Good evening. Can I see your card?"
+        },
+        {
+          "who": "Member",
+          "text": "Sorry, it won't open the gate any more. The light just goes red."
+        },
+        {
+          "who": "Staff",
+          "text": "Let me check. Ah, your membership ended yesterday."
+        },
+        {
+          "who": "Member",
+          "text": "Really? I thought it was good until the thirtieth."
+        },
+        {
+          "who": "Staff",
+          "text": "You're looking at last year's email, I think. It was the twentieth."
+        },
+        {
+          "who": "Member",
+          "text": "I see. Can I renew it here?"
+        },
+        {
+          "who": "Staff",
+          "text": "Yes, and if you do it for a year, you get one month free."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-030-q1",
+          "prompt": "What is the member's problem?",
+          "options": [
+            "A light is broken.",
+            "The card has stopped working.",
+            "The gym is too crowded.",
+            "The card has been stolen."
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "The light goes red and the gate doesn't open.",
+            "ja": "カードを当てても赤いランプがつき、入口が開きません。",
+            "ms": "Lampu menjadi merah dan pintu tidak terbuka."
+          }
+        },
+        {
+          "id": "p3-030-q2",
+          "prompt": "What is today's date?",
+          "options": [
+            "The twentieth",
+            "The thirty-first",
+            "The twenty-first",
+            "The thirtieth"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The membership ended yesterday, on the twentieth.",
+            "ja": "会員期限は昨日の 20 日でした。",
+            "ms": "Keahlian itu tamat semalam, iaitu pada dua puluh hari bulan."
+          }
+        },
+        {
+          "id": "p3-030-q3",
+          "prompt": "What does the staff member offer?",
+          "options": [
+            "A new card for free",
+            "An extra month",
+            "A cheaper locker",
+            "A visit from a trainer"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "People who renew for a year get one month free.",
+            "ja": "1 年分を更新すると、1 か月無料になります。",
+            "ms": "Sesiapa yang memperbaharui untuk setahun mendapat sebulan percuma."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-031",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A customer returns a rice cooker",
+        "ja": "炊飯器を返品しに来た客",
+        "ms": "Seorang pelanggan memulangkan periuk nasi"
+      },
+      "script": [
+        {
+          "who": "Clerk",
+          "text": "What seems to be wrong with it?"
+        },
+        {
+          "who": "Customer",
+          "text": "Nothing, really. It cooks beautifully."
+        },
+        {
+          "who": "Clerk",
+          "text": "Then why bring it back?"
+        },
+        {
+          "who": "Customer",
+          "text": "My sister gave us the same one for our wedding. I can't tell her I'd already bought one."
+        },
+        {
+          "who": "Clerk",
+          "text": "I see! Well, it's been used, so I can't give you the money back."
+        },
+        {
+          "who": "Customer",
+          "text": "Could I change it for something else?"
+        },
+        {
+          "who": "Clerk",
+          "text": "I can give you store credit, less twenty percent. That's a hundred and sixty ringgit."
+        },
+        {
+          "who": "Customer",
+          "text": "That's fair. I've been looking at that blender anyway."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-031-q1",
+          "prompt": "Why is the customer returning the rice cooker?",
+          "options": [
+            "It is the wrong colour.",
+            "It burns the rice.",
+            "Her sister wants it.",
+            "She doesn't need two."
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "Her sister gave her the same model as a wedding present.",
+            "ja": "結婚祝いに、姉妹から同じ物をもらったからです。",
+            "ms": "Adik-beradiknya memberikan periuk yang sama sebagai hadiah perkahwinan."
+          }
+        },
+        {
+          "id": "p3-031-q2",
+          "prompt": "How much did the rice cooker cost?",
+          "options": [
+            "RM200",
+            "RM120",
+            "RM160",
+            "RM180"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "A hundred and sixty is the price less twenty percent, so it cost two hundred.",
+            "ja": "160 は 20% を引いた額なので、元の値段は 200 です。",
+            "ms": "RM160 ialah harga selepas ditolak dua puluh peratus, jadi harga asalnya RM200."
+          }
+        },
+        {
+          "id": "p3-031-q3",
+          "prompt": "What will the customer probably do next?",
+          "options": [
+            "Ask for the manager",
+            "Call her sister",
+            "Look at another machine",
+            "Take the rice cooker home"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "She has had her eye on a blender and will use the store credit.",
+            "ja": "気になっていたミキサーを、店のポイントで買いそうです。",
+            "ms": "Dia sudah lama melihat pengisar itu dan akan menggunakan kredit kedai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-032",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "Two colleagues plan a training video",
+        "ja": "研修ビデオを計画する同僚二人",
+        "ms": "Dua orang rakan sekerja merancang video latihan"
+      },
+      "script": [
+        {
+          "who": "Rina",
+          "text": "How's the safety video coming along?"
+        },
+        {
+          "who": "Marcus",
+          "text": "The script's finished. It's twelve minutes."
+        },
+        {
+          "who": "Rina",
+          "text": "Twelve? Nobody watches past three."
+        },
+        {
+          "who": "Marcus",
+          "text": "I know, but Legal wants every rule in it."
+        },
+        {
+          "who": "Rina",
+          "text": "Then make four short ones. One for each area of the factory."
+        },
+        {
+          "who": "Marcus",
+          "text": "So people only watch the part they need. I like that."
+        },
+        {
+          "who": "Rina",
+          "text": "And use our own staff, not actors. People pay attention when it's someone they know."
+        },
+        {
+          "who": "Marcus",
+          "text": "In that case, I'd better ask Mr. Selvam. Everyone knows him."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-032-q1",
+          "prompt": "What is Rina worried about?",
+          "options": [
+            "The length of the video",
+            "The quality of the sound",
+            "The cost of the actors",
+            "The rules of the factory"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Twelve? Nobody watches past three.\"",
+            "ja": "12 分は長すぎて、だれも最後まで見ないと言っています。",
+            "ms": "Dia berkata dua belas minit terlalu panjang; tiada orang akan menontonnya sampai habis."
+          }
+        },
+        {
+          "id": "p3-032-q2",
+          "prompt": "What do they decide to do?",
+          "options": [
+            "Take out some of the rules",
+            "Show it only to new staff",
+            "Hire a film company",
+            "Divide the video into parts"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "There will be four short videos, one for each area.",
+            "ja": "区域ごとに 4 本の短いビデオに分けます。",
+            "ms": "Video itu akan dibahagikan kepada empat, satu bagi setiap kawasan."
+          }
+        },
+        {
+          "id": "p3-032-q3",
+          "prompt": "Why will Marcus talk to Mr. Selvam?",
+          "options": [
+            "To change the script with him",
+            "To ask him to appear in the video",
+            "To check the rules with him",
+            "To borrow his camera"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "They want staff that people know, and everyone knows Mr. Selvam.",
+            "ja": "みんなが知っている社員に出てもらいたいからです。",
+            "ms": "Mereka mahu pekerja yang dikenali ramai, dan semua orang kenal Encik Selvam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-033",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A courier at a reception desk",
+        "ja": "受付に来た配達員",
+        "ms": "Seorang penghantar di kaunter penyambut tetamu"
+      },
+      "script": [
+        {
+          "who": "Courier",
+          "text": "Parcel for a Ms. Wong, tenth floor. It needs a signature."
+        },
+        {
+          "who": "Receptionist",
+          "text": "Ms. Wong? We have three. Is there a first name?"
+        },
+        {
+          "who": "Courier",
+          "text": "Just a W. W. Wong."
+        },
+        {
+          "who": "Receptionist",
+          "text": "That's all three of them, I'm afraid. Wendy, Winnie and Wai Ling."
+        },
+        {
+          "who": "Courier",
+          "text": "The sender's a company called Bright Lens, if that helps."
+        },
+        {
+          "who": "Receptionist",
+          "text": "Bright Lens... Winnie takes the photos for our magazine. Let me call her."
+        },
+        {
+          "who": "Courier",
+          "text": "Thanks. I'm on a double yellow line out there."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-033-q1",
+          "prompt": "What is the problem with the parcel?",
+          "options": [
+            "It has been opened.",
+            "It is too big for the lift.",
+            "It isn't clear who it is for.",
+            "It came to the wrong building."
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "Three people are called W. Wong.",
+            "ja": "W. Wong という名前の人が 3 人いるからです。",
+            "ms": "Ada tiga orang yang bernama W. Wong."
+          }
+        },
+        {
+          "id": "p3-033-q2",
+          "prompt": "Why does the receptionist think it is for Winnie?",
+          "options": [
+            "The sender probably sells camera equipment.",
+            "She often receives parcels.",
+            "Her full name is written on the box.",
+            "She is the only one on the tenth floor."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Winnie takes photos, and \"Bright Lens\" sounds like a camera company.",
+            "ja": "ウィニーは写真担当で、送り主の名前がカメラの会社らしいからです。",
+            "ms": "Winnie mengambil gambar, dan \"Bright Lens\" bunyinya seperti syarikat kamera."
+          }
+        },
+        {
+          "id": "p3-033-q3",
+          "prompt": "What does the courier mean when he says, \"I'm on a double yellow line\"?",
+          "options": [
+            "He would like a cup of tea.",
+            "He has a second parcel.",
+            "He is lost in the building.",
+            "He can't wait very long."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Parking isn't allowed on a double yellow line, so he is in a hurry.",
+            "ja": "二重の黄色い線は駐車禁止なので、急いでほしいという意味です。",
+            "ms": "Garisan kuning berkembar bermaksud dilarang meletak kereta, jadi dia perlu cepat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-034",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "A homeowner and a painter",
+        "ja": "家の持ち主とペンキ職人",
+        "ms": "Tuan rumah dan tukang cat"
+      },
+      "script": [
+        {
+          "who": "Painter",
+          "text": "I've finished the kitchen, but I wouldn't start the hall today."
+        },
+        {
+          "who": "Owner",
+          "text": "Why not? You said two days for everything."
+        },
+        {
+          "who": "Painter",
+          "text": "It's the air. With this rain, the paint won't dry before tomorrow night."
+        },
+        {
+          "who": "Owner",
+          "text": "But I have twelve people coming on Saturday."
+        },
+        {
+          "who": "Painter",
+          "text": "That's three days away. If I start tomorrow at seven, we're fine."
+        },
+        {
+          "who": "Owner",
+          "text": "At seven? The baby will still be asleep."
+        },
+        {
+          "who": "Painter",
+          "text": "I'm only using a brush. You won't know I'm here."
+        },
+        {
+          "who": "Owner",
+          "text": "All right. I'll leave the gate open for you."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-034-q1",
+          "prompt": "Why does the painter want to wait?",
+          "options": [
+            "He has run out of paint.",
+            "The weather is too wet.",
+            "The kitchen isn't finished.",
+            "He has another job today."
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "With the rain, the paint would dry too slowly.",
+            "ja": "雨で湿気が多く、ペンキが乾かないからです。",
+            "ms": "Hujan menyebabkan cat lambat kering."
+          }
+        },
+        {
+          "id": "p3-034-q2",
+          "prompt": "What day is it today?",
+          "options": [
+            "Saturday",
+            "Friday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Saturday is three days away.",
+            "ja": "土曜まであと 3 日なので、今日は水曜です。",
+            "ms": "Sabtu tinggal tiga hari lagi, jadi hari ini Rabu."
+          }
+        },
+        {
+          "id": "p3-034-q3",
+          "prompt": "What does the painter mean when he says, \"You won't know I'm here\"?",
+          "options": [
+            "He will work while they are out.",
+            "He will work quietly.",
+            "He will send someone else.",
+            "He will come through the back door."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "A brush makes no noise, so the baby won't wake up.",
+            "ja": "はけを使うだけで音がしないので、赤ちゃんは起きないという意味です。",
+            "ms": "Berus tidak berbunyi, jadi bayi tidak akan terjaga."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-035",
+      "part": 3,
+      "band": 3,
+      "scene": {
+        "en": "Three colleagues talk about a charity run",
+        "ja": "チャリティーランについて話す同僚三人",
+        "ms": "Tiga orang rakan sekerja bercakap tentang larian amal"
+      },
+      "script": [
+        {
+          "who": "Tom",
+          "text": "Only nine people have signed up for the charity run. We had thirty last year."
+        },
+        {
+          "who": "Suhaila",
+          "text": "Last year it was five kilometres. This year somebody chose ten."
+        },
+        {
+          "who": "Tom",
+          "text": "That was me. I thought people wanted a challenge."
+        },
+        {
+          "who": "Wei",
+          "text": "I'd come if I could walk it."
+        },
+        {
+          "who": "Suhaila",
+          "text": "So would half the office. Why don't we offer both? Ten to run, five to walk."
+        },
+        {
+          "who": "Tom",
+          "text": "The shirts all say ten kilometres."
+        },
+        {
+          "who": "Wei",
+          "text": "Then we walkers will look very good in the photos."
+        },
+        {
+          "who": "Tom",
+          "text": "Ha! Fine. I'll change the form this afternoon."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-035-q1",
+          "prompt": "Why have fewer people signed up this year?",
+          "options": [
+            "The date is a bad one.",
+            "It isn't for charity any more.",
+            "The shirts are expensive.",
+            "The distance is longer."
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "It was five kilometres last year, and it is ten this year.",
+            "ja": "去年は 5 キロでしたが、今年は 10 キロです。",
+            "ms": "Tahun lepas lima kilometer, tahun ini sepuluh kilometer."
+          }
+        },
+        {
+          "id": "p3-035-q2",
+          "prompt": "What does Suhaila suggest?",
+          "options": [
+            "Adding a shorter walk",
+            "Asking last year's runners to call",
+            "Printing new shirts",
+            "Moving the run to another day"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "\"Ten to run, five to walk.\"",
+            "ja": "10 キロは走る人、5 キロは歩く人に、と提案しています。",
+            "ms": "Dia mencadangkan sepuluh kilometer untuk berlari dan lima kilometer untuk berjalan."
+          }
+        },
+        {
+          "id": "p3-035-q3",
+          "prompt": "What is Wei joking about?",
+          "options": [
+            "The photos will be taken before anyone arrives.",
+            "Tom will come last in the run.",
+            "Walkers will seem to have done ten kilometres.",
+            "The shirts will be too small."
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The shirts say ten kilometres, but the walkers will only do five.",
+            "ja": "歩く人は 5 キロなのに、シャツには 10 キロと書いてあるからです。",
+            "ms": "Baju tertulis sepuluh kilometer, sedangkan mereka berjalan lima kilometer sahaja."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-036",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "An editor and a writer",
+        "ja": "編集者と書き手",
+        "ms": "Editor dan penulis"
+      },
+      "script": [
+        {
+          "who": "Editor",
+          "text": "I've read the first six chapters. The seventh is where the book begins."
+        },
+        {
+          "who": "Writer",
+          "text": "The seventh? What about my childhood?"
+        },
+        {
+          "who": "Editor",
+          "text": "It's beautifully written. It's also a hundred pages before anything happens."
+        },
+        {
+          "who": "Writer",
+          "text": "My mother's in those pages."
+        },
+        {
+          "who": "Editor",
+          "text": "Then let her walk into chapter seven. She doesn't need a chapter of her own to be noticed."
+        },
+        {
+          "who": "Writer",
+          "text": "You're asking me to throw away a year."
+        },
+        {
+          "who": "Editor",
+          "text": "I'm asking you to put it in a drawer. Some of it will come back when you need it."
+        },
+        {
+          "who": "Writer",
+          "text": "Give me until the end of the month. I can't promise I'll like it."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-036-q1",
+          "prompt": "What does the editor think of the first six chapters?",
+          "options": [
+            "They are well written but start the story too slowly.",
+            "They need more details about the family.",
+            "They are full of mistakes.",
+            "They should become a separate book."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "They are \"beautifully written\", but a hundred pages pass \"before anything happens\".",
+            "ja": "文章は美しいが、100 ページの間、何も起こらないと言っています。",
+            "ms": "Tulisannya indah, tetapi seratus halaman berlalu sebelum apa-apa berlaku."
+          }
+        },
+        {
+          "id": "p3-036-q2",
+          "prompt": "What does the editor suggest about the writer's mother?",
+          "options": [
+            "She should have the first chapter.",
+            "She should appear later in the book.",
+            "She should be left out completely.",
+            "She should read the book first."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"Let her walk into chapter seven.\"",
+            "ja": "第 7 章に登場させればよいと言っています。",
+            "ms": "Editor mencadangkan supaya watak ibu masuk dalam bab tujuh."
+          }
+        },
+        {
+          "id": "p3-036-q3",
+          "prompt": "What will the writer most likely do?",
+          "options": [
+            "Look for another editor",
+            "Give up writing",
+            "Send in the next chapter",
+            "Try to change the book"
+          ],
+          "answer": 3,
+          "skill": "listen-next",
+          "why": {
+            "en": "\"Give me until the end of the month\" shows he will work on it, though unwillingly.",
+            "ja": "気は進まないが、月末までに直してみるつもりです。",
+            "ms": "Dia meminta masa sehingga hujung bulan, jadi dia akan mencuba walaupun berat hati."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-037",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "Two managers talk about meeting times",
+        "ja": "会議の時間について話す管理職二人",
+        "ms": "Dua orang pengurus bercakap tentang waktu mesyuarat"
+      },
+      "script": [
+        {
+          "who": "Priya",
+          "text": "Have you noticed that Osaka never says anything in the Monday call?"
+        },
+        {
+          "who": "Colin",
+          "text": "I assumed they had nothing to add."
+        },
+        {
+          "who": "Priya",
+          "text": "It's seven in the evening there. They've been at work since eight."
+        },
+        {
+          "who": "Colin",
+          "text": "And it's ten in the morning in London, when we're fresh. I'd never thought of it."
+        },
+        {
+          "who": "Priya",
+          "text": "What if we moved it every month? One month it's early for us, the next it's late for them."
+        },
+        {
+          "who": "Colin",
+          "text": "My team won't enjoy six o'clock in the morning."
+        },
+        {
+          "who": "Priya",
+          "text": "Nobody will. That's rather the idea."
+        },
+        {
+          "who": "Colin",
+          "text": "Point taken. Let's start with ours. It'll look better."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-037-q1",
+          "prompt": "What are the speakers mainly discussing?",
+          "options": [
+            "How to make a report shorter",
+            "How to share the trouble of an inconvenient time",
+            "Who should lead the Monday call",
+            "Why the Osaka office is losing money"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "They want to change the time each month so that each side has its turn.",
+            "ja": "時間を毎月変えて、不便さを分け合う相談です。",
+            "ms": "Mereka mahu menukar masa setiap bulan supaya kesulitan dikongsi."
+          }
+        },
+        {
+          "id": "p3-037-q2",
+          "prompt": "Why does Priya think Osaka is quiet?",
+          "options": [
+            "The staff there are tired by then.",
+            "Their English isn't good enough.",
+            "The connection is poor.",
+            "They don't agree with London."
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The call comes after a long working day.",
+            "ja": "朝 8 時から働いたあとの夜 7 時だからです。",
+            "ms": "Panggilan itu dibuat selepas mereka bekerja sepanjang hari."
+          }
+        },
+        {
+          "id": "p3-037-q3",
+          "prompt": "What will probably happen first?",
+          "options": [
+            "The Osaka team will start work later.",
+            "The managers will travel to Osaka.",
+            "The London team will have an early meeting.",
+            "The Monday call will be cancelled."
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "Colin says to start with their own team: \"It'll look better.\"",
+            "ja": "まず自分たちのロンドン側が早朝に合わせると言っています。",
+            "ms": "Colin mahu bermula dengan pasukannya sendiri di London."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-038",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "An engineer calls a client",
+        "ja": "顧客に電話をする技術者",
+        "ms": "Seorang jurutera menelefon pelanggan"
+      },
+      "script": [
+        {
+          "who": "Engineer",
+          "text": "Mr. Rahman, I'd rather you heard this from me. The lift won't be ready on the tenth."
+        },
+        {
+          "who": "Client",
+          "text": "You told me last week that everything was on time."
+        },
+        {
+          "who": "Engineer",
+          "text": "It was. Then we tested it with a full load, and it stopped two centimetres too low."
+        },
+        {
+          "who": "Client",
+          "text": "Two centimetres? Who would even notice?"
+        },
+        {
+          "who": "Engineer",
+          "text": "Someone in a wheelchair. Someone carrying a tray."
+        },
+        {
+          "who": "Client",
+          "text": "The hotel opens on the fifteenth. The minister's coming."
+        },
+        {
+          "who": "Engineer",
+          "text": "The part arrives on Thursday. I need two days to fit it and one to test it again."
+        },
+        {
+          "who": "Client",
+          "text": "So Sunday the thirteenth. All right. But call me every evening, whatever happens."
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-038-q1",
+          "prompt": "Why is the engineer calling?",
+          "options": [
+            "To ask for more money",
+            "To change the opening date",
+            "To invite the client to a test",
+            "To report a delay"
+          ],
+          "answer": 3,
+          "skill": "listen-main",
+          "why": {
+            "en": "The lift won't be ready on the tenth as planned.",
+            "ja": "エレベーターが予定の 10 日に間に合わないと伝えています。",
+            "ms": "Lif itu tidak akan siap pada sepuluh hari bulan seperti yang dirancang."
+          }
+        },
+        {
+          "id": "p3-038-q2",
+          "prompt": "Why does the engineer mention a wheelchair and a tray?",
+          "options": [
+            "To show why a small gap matters",
+            "To explain how the test was done",
+            "To describe the hotel's guests",
+            "To complain about the hotel staff"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "Two centimetres could stop a wheelchair or make someone trip.",
+            "ja": "2 センチでも、車いすの人や物を運ぶ人には問題になると説明しています。",
+            "ms": "Beza dua sentimeter pun boleh menyusahkan atau membahayakan orang."
+          }
+        },
+        {
+          "id": "p3-038-q3",
+          "prompt": "What can be said about the new plan?",
+          "options": [
+            "It makes the opening a week later.",
+            "It leaves little time before the opening.",
+            "It saves the client money.",
+            "It depends on the minister."
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The lift should be ready on the thirteenth and the hotel opens on the fifteenth.",
+            "ja": "13 日に完成し、15 日に開業なので、余裕は 2 日しかありません。",
+            "ms": "Lif siap pada tiga belas hari bulan dan hotel dibuka pada lima belas hari bulan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-039",
+      "part": 3,
+      "band": 4,
+      "scene": {
+        "en": "An experienced manager and a new one",
+        "ja": "経験のある管理職と新任の管理職",
+        "ms": "Pengurus berpengalaman dan pengurus baharu"
+      },
+      "script": [
+        {
+          "who": "Dana",
+          "text": "You look worn out. How's the first month been?"
+        },
+        {
+          "who": "Faiz",
+          "text": "I rewrote four of my team's reports last night."
+        },
+        {
+          "who": "Dana",
+          "text": "Were they bad?"
+        },
+        {
+          "who": "Faiz",
+          "text": "Not bad. Just not how I'd have done them."
+        },
+        {
+          "who": "Dana",
+          "text": "And what did your team learn from that?"
+        },
+        {
+          "who": "Faiz",
+          "text": "That I stay late, I suppose."
+        },
+        {
+          "who": "Dana",
+          "text": "That they needn't finish anything, because you will. When I started, I kept a red pen in a locked drawer. By the time I'd found the key, I'd usually changed my mind."
+        },
+        {
+          "who": "Faiz",
+          "text": "Can I borrow the drawer?"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p3-039-q1",
+          "prompt": "What does Dana think is wrong with Faiz's way of working?",
+          "options": [
+            "It costs the company too much.",
+            "It makes his reports too long.",
+            "It is slower than using a computer.",
+            "It teaches his team to depend on him."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"They needn't finish anything, because you will.\"",
+            "ja": "上司が仕上げてくれるなら、部下は最後までやらなくなると言っています。",
+            "ms": "Pasukannya akan belajar bahawa mereka tidak perlu menyiapkan apa-apa kerana dia akan membuatnya."
+          }
+        },
+        {
+          "id": "p3-039-q2",
+          "prompt": "Why did Dana lock up her red pen?",
+          "options": [
+            "To save money on pens",
+            "To stop others from using it",
+            "To give herself time to think",
+            "To hide old reports"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "By the time she had found the key, she no longer wanted to correct the work.",
+            "ja": "鍵を探す間に、直したい気持ちがなくなるからです。",
+            "ms": "Semasa mencari kunci, dia sempat berfikir dan biasanya tidak jadi membetulkannya."
+          }
+        },
+        {
+          "id": "p3-039-q3",
+          "prompt": "What does Faiz suggest at the end?",
+          "options": [
+            "He needs a new desk.",
+            "He wants Dana to read the reports.",
+            "He has lost his key.",
+            "He will try to follow the advice."
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "\"Can I borrow the drawer?\" is a joking way to say she is right.",
+            "ja": "「その引き出し、貸して」は、助言に従うという冗談です。",
+            "ms": "Dia bergurau, maksudnya dia akan mengikut nasihat itu."
+          }
+        }
+      ]
     }
   ]
 }

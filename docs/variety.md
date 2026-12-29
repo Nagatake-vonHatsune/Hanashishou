@@ -14,12 +14,12 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Focus grammar packs and trouble spots | 2286 | 206 | 6 | 0 (0) |
 | Lesson items | 1340 | 27 | 20 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
-| Exam practice (reading and listening) | 1437 | 77 | 6 | 0 (0) |
+| Exam practice (reading and listening) | 1727 | 77 | 6 | 0 (0) |
 | Level Check | 360 | 45 | 8 | 0 (0) |
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **6169** | **624** | | |
+| **All** | **6459** | **624** | | |
 
 ## Allowlist
 
@@ -295,9 +295,9 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `exam:agreement` | English | 11 |
 | `exam:comparison` | English | 8 |
 | `exam:conjunction` | English | 15 |
-| `exam:cross-reference` | English | 24 |
-| `exam:detail` | English | 25 |
-| `exam:inference` | English | 23 |
+| `exam:cross-reference` | English | 38 |
+| `exam:detail` | English | 34 |
+| `exam:inference` | English | 37 |
 | `exam:insert` | English | 13 |
 | `exam:ja:classifier` | Japanese | 6 |
 | `exam:ja:comparison` | Japanese | 6 |
@@ -324,48 +324,48 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `exam:ja:synonym` | Japanese | 12 |
 | `exam:ja:verb-form` | Japanese | 26 |
 | `exam:ja:vocabulary` | Japanese | 25 |
-| `exam:listen-detail` | English | 44 |
-| `exam:listen-inference` | English | 39 |
-| `exam:listen-main` | English | 26 |
-| `exam:listen-next` | English | 29 |
-| `exam:main-idea` | English | 8 |
+| `exam:listen-detail` | English | 63 |
+| `exam:listen-inference` | English | 69 |
+| `exam:listen-main` | English | 38 |
+| `exam:listen-next` | English | 37 |
+| `exam:main-idea` | English | 12 |
 | `exam:ms:affix` | Malay | 24 |
 | `exam:ms:aspect` | Malay | 8 |
 | `exam:ms:classifier` | Malay | 10 |
 | `exam:ms:comparison` | Malay | 6 |
 | `exam:ms:conjunction` | Malay | 18 |
-| `exam:ms:cross-reference` | Malay | 22 |
-| `exam:ms:detail` | Malay | 24 |
-| `exam:ms:inference` | Malay | 28 |
+| `exam:ms:cross-reference` | Malay | 36 |
+| `exam:ms:detail` | Malay | 32 |
+| `exam:ms:inference` | Malay | 43 |
 | `exam:ms:insert` | Malay | 13 |
-| `exam:ms:listen-detail` | Malay | 45 |
-| `exam:ms:listen-inference` | Malay | 44 |
-| `exam:ms:listen-main` | Malay | 25 |
-| `exam:ms:listen-next` | Malay | 24 |
-| `exam:ms:main-idea` | Malay | 9 |
+| `exam:ms:listen-detail` | Malay | 68 |
+| `exam:ms:listen-inference` | Malay | 70 |
+| `exam:ms:listen-main` | Malay | 37 |
+| `exam:ms:listen-next` | Malay | 32 |
+| `exam:ms:main-idea` | Malay | 11 |
 | `exam:ms:negation` | Malay | 8 |
-| `exam:ms:not-true` | Malay | 11 |
+| `exam:ms:not-true` | Malay | 12 |
 | `exam:ms:passive` | Malay | 14 |
 | `exam:ms:photo-people` | Malay | 14 |
 | `exam:ms:photo-things` | Malay | 10 |
 | `exam:ms:preposition` | Malay | 16 |
 | `exam:ms:pronoun` | Malay | 6 |
-| `exam:ms:purpose` | Malay | 8 |
+| `exam:ms:purpose` | Malay | 12 |
 | `exam:ms:quantity` | Malay | 8 |
-| `exam:ms:respond` | Malay | 50 |
-| `exam:ms:synonym` | Malay | 12 |
+| `exam:ms:respond` | Malay | 75 |
+| `exam:ms:synonym` | Malay | 16 |
 | `exam:ms:vocabulary` | Malay | 25 |
 | `exam:negation` | English | 8 |
-| `exam:not-true` | English | 8 |
+| `exam:not-true` | English | 11 |
 | `exam:passive` | English | 8 |
 | `exam:photo-people` | English | 14 |
 | `exam:photo-things` | English | 10 |
 | `exam:preposition` | English | 15 |
 | `exam:pronoun` | English | 10 |
-| `exam:purpose` | English | 9 |
+| `exam:purpose` | English | 12 |
 | `exam:quantity` | English | 8 |
-| `exam:respond` | English | 50 |
-| `exam:synonym` | English | 11 |
+| `exam:respond` | English | 75 |
+| `exam:synonym` | English | 18 |
 | `exam:tense` | English | 16 |
 | `exam:vocabulary` | English | 21 |
 | `exam:word-form` | English | 23 |

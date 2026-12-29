@@ -1,5 +1,5 @@
-// The full mock (src/exam/mock.ts): the shape of the test, choosing sets that add up, two whole mocks with no question in
-// common in every language, the same test when it is picked up again, its results, and what it leaves on the device.
+// The full mock (src/exam/mock.ts): the shape of the test, choosing sets that add up, three whole mocks with no question in
+// common, the same test when it is picked up again, its results, and what it leaves on the device.
 
 import { beforeEach, describe, expect, it } from 'vitest';
 import fs from 'node:fs';
@@ -65,6 +65,19 @@ describe.each(['en', 'ms', 'ja'])('mocks from the bank: %s', (lang) => {
       const second = pickMock(bank, seen, rngOf(i * 977));
       expect(count(second)).toBe(200);
       expect(second.filter((s) => seen[s.id]).map((s) => s.id), `run ${i}`).toEqual([]);
+    }
+  });
+
+  // Japanese joins when its questions are in (docs/EXAM.md, "Full mock").
+  it.runIf(lang !== 'ja')('gives three mocks in a row with no question in common', () => {
+    for (let i = 1; i <= 25; i++) {
+      const seen: Record<string, number> = {};
+      for (let k = 1; k <= 3; k++) {
+        const sets = pickMock(bank, seen, rngOf(i * 131 + k));
+        expect(count(sets)).toBe(200);
+        expect(sets.filter((s) => seen[s.id]).map((s) => s.id), `run ${i}, mock ${k}`).toEqual([]);
+        for (const s of sets) seen[s.id] = k * 1000;
+      }
     }
   });
 
