@@ -1709,5 +1709,211 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mds-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "The wrong drink arrives",
+   "options": [
+    {
+     "text": "Maaf, saya rasa ada kekeliruan. Saya pesan teh ais tadi.",
+     "meaning": {
+      "en": "kekeliruan = a mix-up; no one is blamed.",
+      "ja": "kekeliruan ＝ 取り違え。だれも責めない。",
+      "ja_en": "kekeliruan = a mix-up. Nobody is blamed."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Saya tak pesan ini. Awak dengar tak tadi?",
+     "meaning": {
+      "en": "Awak dengar tak tadi = were you listening; it attacks the waiter.",
+      "ja": "Awak dengar tak tadi ＝ 聞いていたの？店員を攻撃している。",
+      "ja_en": "Awak dengar tak tadi = were you listening. It attacks the waiter."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but rude. Name the mistake, not the person.",
+      "ja": "マレー語は正しいですが失礼です。人ではなく、まちがいのことを言いましょう。",
+      "ja_en": "Correct Malay but rude. Name the mistake, not the person."
+     },
+     "fix": "Maaf, saya rasa ada kekeliruan. Saya pesan teh ais tadi."
+    }
+   ]
+  },
+  {
+   "id": "mds-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Asking when a parcel will come",
+   "options": [
+    {
+     "text": "Boleh beritahu saya bungkusan itu akan sampai apabila?",
+     "meaning": {
+      "en": "bila = when, in a question; apabila joins two events.",
+      "ja": "bila ＝ いつ（質問）。apabila は「〜する時」。",
+      "ja_en": "bila = when, in a question. Apabila joins two events."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "In a question use bila and put it before the parcel: bila bungkusan itu akan sampai.",
+      "ja": "質問では bila を使い、荷物の前に置きます：bila bungkusan itu akan sampai。",
+      "ja_en": "In a question use bila before the parcel: bila bungkusan itu akan sampai."
+     },
+     "fix": "Boleh beritahu saya bila bungkusan itu akan sampai?"
+    },
+    {
+     "text": "Bila bungkusan saya akan sampai?",
+     "meaning": {
+      "en": "bila = when?",
+      "ja": "bila ＝ いつ？",
+      "ja_en": "bila = when?"
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Boleh beritahu saya bila bungkusan itu dijangka sampai?",
+     "meaning": {
+      "en": "dijangka = is expected to.",
+      "ja": "dijangka ＝ 〜する見込みだ。",
+      "ja_en": "dijangka = is expected to."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mds-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Ending a call to a phone company",
+   "prompt": "Ayat mana yang membantu anda mendapat butiran?",
+   "options": [
+    {
+     "text": "Boleh saya dapatkan nombor rujukan?",
+     "meaning": {
+      "en": "nombor rujukan = the reference number.",
+      "ja": "nombor rujukan ＝ 受付番号。",
+      "ja_en": "nombor rujukan = the reference number."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Untuk kepastian, bayaran balik itu akan masuk dalam lima hari, betul?",
+     "meaning": {
+      "en": "untuk kepastian = to be sure.",
+      "ja": "untuk kepastian ＝ 念のため。",
+      "ja_en": "untuk kepastian = to be sure."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Boleh saya tahu nama pegawai yang percakapan dengan saya tadi?",
+     "meaning": {
+      "en": "bercakap = spoke; percakapan is the noun 'conversation'.",
+      "ja": "bercakap ＝ 話した。percakapan は「会話」という名詞。",
+      "ja_en": "bercakap = spoke. Percakapan is the noun conversation."
+     },
+     "verdict": "wrong",
+     "error": "affix",
+     "note": {
+      "en": "After yang you need the verb: yang bercakap dengan saya.",
+      "ja": "yang の後には動詞が必要です：yang bercakap dengan saya。",
+      "ja_en": "After yang use the verb: yang bercakap dengan saya."
+     },
+     "fix": "Boleh saya tahu nama pegawai yang bercakap dengan saya tadi?"
+    }
+   ]
+  },
+  {
+   "id": "mds-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki explains a problem at a shop",
+   "options": [
+    {
+     "text": "Saya beli kipas ini di sini dua hari lepas.",
+     "meaning": {
+      "en": "dua hari lepas = two days ago.",
+      "ja": "dua hari lepas ＝ 2日前。",
+      "ja_en": "dua hari lepas = two days ago."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Kipas ini membunyi pelik apabila dihidupkan.",
+     "meaning": {
+      "en": "berbunyi = make a sound; bunyi takes ber-.",
+      "ja": "berbunyi ＝ 音がする。bunyi には ber-。",
+      "ja_en": "berbunyi = make a sound. Bunyi takes ber-."
+     },
+     "verdict": "wrong",
+     "error": "affix",
+     "note": {
+      "en": "The fan makes a sound by itself: berbunyi, with ber-.",
+      "ja": "扇風機が自分で音を出すので ber- です：berbunyi。",
+      "ja_en": "The fan makes the sound itself: berbunyi, with ber-."
+     },
+     "fix": "Kipas ini berbunyi pelik apabila dihidupkan."
+    },
+    {
+     "text": "Saya masih simpan resitnya. Boleh saya tukar dengan yang baharu?",
+     "meaning": {
+      "en": "tukar dengan yang baharu = exchange it for a new one.",
+      "ja": "tukar dengan yang baharu ＝ 新しい物と交換する。",
+      "ja_en": "tukar dengan yang baharu = exchange for a new one."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese says 音がする with が, or 音を出す with を. Malay shows the first with ber-, not with meN-.",
+    "ja": "日本語の「音がする」にあたるのは ber- の形で、meN- ではありません。",
+    "ja_en": "What Japanese says as oto ga suru takes ber- in Malay, not meN-."
+   }
+  },
+  {
+   "id": "mds-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "The clerk says no refund is possible",
+   "options": [
+    {
+     "text": "Saya faham ini bukan keputusan Cik. Ada sesiapa lain yang boleh saya hubungi?",
+     "meaning": {
+      "en": "bukan keputusan Cik = not your decision.",
+      "ja": "bukan keputusan Cik ＝ あなたの決定ではない。",
+      "ja_en": "bukan keputusan Cik = not your decision."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Cik tak membantu langsung. Panggil pengurus.",
+     "meaning": {
+      "en": "tak membantu langsung = no help at all; it insults the clerk.",
+      "ja": "tak membantu langsung ＝ 全然役に立たない。店員への侮辱。",
+      "ja_en": "tak membantu langsung = no help at all. An insult."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but an insult. Ask for the manager without judging the clerk.",
+      "ja": "マレー語は正しいですが、侮辱です。店員を責めずに、責任者をお願いしましょう。",
+      "ja_en": "Correct Malay but an insult. Ask for the manager without judging."
+     },
+     "fix": "Boleh saya bercakap dengan pengurus tentang hal ini?"
+    }
+   ]
+  }
  ]
 }

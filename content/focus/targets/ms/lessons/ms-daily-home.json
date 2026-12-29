@@ -1677,5 +1677,212 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mdh-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Calling the office about the car park lights",
+   "options": [
+    {
+     "text": "Lampu di tempat letak kereta sudah padam sejak hari Jumaat.",
+     "meaning": {
+      "en": "sudah padam sejak = has been off since.",
+      "ja": "sudah padam sejak ＝ 〜から消えている。",
+      "ja_en": "sudah padam sejak = has been off since."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Lampu di tempat letak kereta akan padam sejak hari Jumaat.",
+     "meaning": {
+      "en": "akan = will; it can't go with sejak hari Jumaat.",
+      "ja": "akan ＝ これから〜する。sejak hari Jumaat とは使えない。",
+      "ja_en": "akan = will. Can't go with sejak hari Jumaat."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "Sejak looks back, so use sudah: sudah padam.",
+      "ja": "sejak は過去からのことなので sudah を使います：sudah padam。",
+      "ja_en": "Sejak looks back, so sudah: sudah padam."
+     },
+     "fix": "Lampu di tempat letak kereta sudah padam sejak hari Jumaat."
+    }
+   ]
+  },
+  {
+   "id": "mdh-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Your neighbour's plants block the corridor",
+   "options": [
+    {
+     "text": "Alihkan pokok awak. Saya tak boleh lalu.",
+     "meaning": {
+      "en": "Alihkan pokok awak = move your plants; a bare order.",
+      "ja": "Alihkan pokok awak ＝ 鉢植えをどけて。むき出しの命令。",
+      "ja_en": "Alihkan pokok awak = move your plants. A bare order."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it can start a quarrel. Say maaf, ask, and give the reason.",
+      "ja": "マレー語は正しいですが、けんかになりかねません。maaf と言い、理由をそえて頼みましょう。",
+      "ja_en": "Correct Malay but could start a quarrel. Say maaf, ask and give the reason."
+     },
+     "fix": "Maaf mengganggu. Boleh alihkan pokok ini sedikit? Agak susah untuk lalu."
+    },
+    {
+     "text": "Maaf, boleh alihkan pokok ini sedikit?",
+     "meaning": {
+      "en": "sedikit = a little; it makes the request small.",
+      "ja": "sedikit ＝ 少し。お願いを小さくする。",
+      "ja_en": "sedikit = a little. It makes the request small."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Cantik pokok-pokok ini! Boleh beri ruang sedikit lagi untuk orang lalu?",
+     "meaning": {
+      "en": "beri ruang = leave some space.",
+      "ja": "beri ruang ＝ 場所をあける。",
+      "ja_en": "beri ruang = leave space."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mdh-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "A plumber wants to come when you are at work",
+   "prompt": "Jawapan mana yang sesuai?",
+   "options": [
+    {
+     "text": "Waktu itu saya bekerja. Boleh datang selepas pukul enam?",
+     "meaning": {
+      "en": "selepas pukul enam = after six.",
+      "ja": "selepas pukul enam ＝ 6時より後に。",
+      "ja_en": "selepas pukul enam = after six."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Waktu itu agak susah bagi saya. Encik ada masa pada pagi Sabtu?",
+     "meaning": {
+      "en": "agak susah bagi saya = rather difficult for me; a soft no.",
+      "ja": "agak susah bagi saya ＝ 私には少し難しい。やわらかい断り方。",
+      "ja_en": "agak susah bagi saya = rather difficult for me. A soft no."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Waktu itu saya pernah bekerja. Boleh datang selepas pukul enam esok?",
+     "meaning": {
+      "en": "pernah bekerja = have worked before; it isn't about tomorrow.",
+      "ja": "pernah bekerja ＝ 働いたことがある。明日のことではない。",
+      "ja_en": "pernah bekerja = have worked before. Not about tomorrow."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "Pernah is for past experience. For a plan, use the plain verb: saya bekerja.",
+      "ja": "pernah は過去の経験です。予定には動詞だけを使います：saya bekerja。",
+      "ja_en": "Pernah is past experience. For a plan use the plain verb: saya bekerja."
+     },
+     "fix": "Waktu itu saya bekerja. Boleh datang selepas pukul enam esok?"
+    }
+   ]
+  },
+  {
+   "id": "mdh-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Kenji texts his landlord",
+   "options": [
+    {
+     "text": "Salam sejahtera, Encik Rahim. Paip di dapur menitis.",
+     "meaning": {
+      "en": "menitis = drip.",
+      "ja": "menitis ＝ ぽたぽた落ちる。",
+      "ja_en": "menitis = drip."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Saya letak dua buah baldi di bawah itu paip.",
+     "meaning": {
+      "en": "paip itu = that tap; itu comes after the noun.",
+      "ja": "paip itu ＝ その蛇口。itu は名詞の後。",
+      "ja_en": "paip itu = that tap. Itu comes after the noun."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "Itu and ini follow the noun: paip itu.",
+      "ja": "itu と ini は名詞の後ろです：paip itu。",
+      "ja_en": "Itu and ini follow the noun: paip itu."
+     },
+     "fix": "Saya letak dua buah baldi di bawah paip itu."
+    },
+    {
+     "text": "Boleh minta seseorang datang tengok minggu ini?",
+     "meaning": {
+      "en": "datang tengok = come and have a look.",
+      "ja": "datang tengok ＝ 見に来る。",
+      "ja_en": "datang tengok = come and look."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese says その蛇口, with その in front, so itu slips in front of the noun.",
+    "ja": "日本語は「その蛇口」と「その」が前なので、itu も名詞の前に置きがちです。",
+    "ja_en": "Japanese puts sono in front, so itu slips in front of the noun."
+   }
+  },
+  {
+   "id": "mdh-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Asking what a repair will cost",
+   "options": [
+    {
+     "text": "Lebih kurang berapa kos untuk menukar pam itu?",
+     "meaning": {
+      "en": "menukar pam = replace the pump.",
+      "ja": "menukar pam ＝ ポンプを交換する。",
+      "ja_en": "menukar pam = replace the pump."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Lebih kurang berapa kos untuk bertukar pam itu?",
+     "meaning": {
+      "en": "bertukar = be changed; with an object you need menukar.",
+      "ja": "bertukar ＝ 変わる。目的語があるときは menukar。",
+      "ja_en": "bertukar = be changed. With an object use menukar."
+     },
+     "verdict": "wrong",
+     "error": "affix",
+     "note": {
+      "en": "Pam itu is the object, so use meN-: menukar pam itu.",
+      "ja": "pam itu が目的語なので meN- を使います：menukar pam itu。",
+      "ja_en": "Pam itu is the object, so use meN-: menukar pam itu."
+     },
+     "fix": "Lebih kurang berapa kos untuk menukar pam itu?"
+    }
+   ]
+  }
  ]
 }

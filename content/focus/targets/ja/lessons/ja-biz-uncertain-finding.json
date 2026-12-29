@@ -1603,5 +1603,193 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jbu-s1",
+   "kind": "pair",
+   "band": 3,
+   "context": "Saying what the data doesn't show",
+   "options": [
+    {
+     "text": "費用が主な理由かどうかは、まだ分かりません。",
+     "meaning": {
+      "en": "〜かどうか = whether or not; it joins a question to a sentence.",
+      "ms": "〜かどうか = sama ada; menyambung soalan ke dalam ayat."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "費用が主な理由だかどうかは、まだ分かりません。",
+     "meaning": {
+      "en": "理由かどうか = no だ before かどうか after a noun.",
+      "ms": "理由かどうか = tiada だ sebelum かどうか selepas kata nama."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "After a noun, かどうか joins straight on: 理由かどうか.",
+      "ms": "Selepas kata nama, かどうか disambung terus: 理由かどうか."
+     },
+     "fix": "費用が主な理由かどうかは、まだ分かりません。"
+    }
+   ]
+  },
+  {
+   "id": "jbu-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Reporting what a colleague told you",
+   "options": [
+    {
+     "text": "山田さんによると、来月もう一度調査をするのそうです。",
+     "meaning": {
+      "en": "するそうです = I hear they will; the plain form goes straight before そうです.",
+      "ms": "するそうです = khabarnya akan; bentuk biasa terus sebelum そうです."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "Hearsay is plain form + そうです, with no の: するそうです.",
+      "ms": "Khabar angin ialah bentuk biasa + そうです, tanpa の: するそうです."
+     },
+     "fix": "山田さんによると、来月もう一度調査をするそうです。"
+    },
+    {
+     "text": "山田さんによると、来月もう一度調査をするそうです。",
+     "meaning": {
+      "en": "によると = according to; そうです = I heard.",
+      "ms": "によると = menurut; そうです = khabarnya."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "来月もう一度調査を行うと、山田さんから聞いています。",
+     "meaning": {
+      "en": "〜と聞いています = I have been told that.",
+      "ms": "〜と聞いています = saya dimaklumkan bahawa."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jbu-s3",
+   "kind": "choice",
+   "band": 4,
+   "context": "Reporting a weak link between two things",
+   "prompt": "データより強く言わない言い方はどれですか。",
+   "options": [
+    {
+     "text": "家が遠い人のほうが、早く辞めているようです。",
+     "meaning": {
+      "en": "〜ようです = it seems so from what you saw.",
+      "ms": "〜ようです = nampaknya begitu daripada apa yang dilihat."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "件数は少ないものの、通勤距離と関係がある可能性があります。",
+     "meaning": {
+      "en": "〜ものの = although; the limit comes first.",
+      "ms": "〜ものの = walaupun; hadnya disebut dahulu."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "家が遠いことが、離職の関係があるかもしれません。",
+     "meaning": {
+      "en": "〜と関係がある = be linked with; the partner takes と.",
+      "ms": "〜と関係がある = berkaitan dengan; pasangannya mengambil と."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "What it is linked with takes と: 離職と関係がある.",
+      "ms": "Perkara yang berkaitan mengambil と: 離職と関係がある."
+     },
+     "fix": "家が遠いことが、離職と関係があるかもしれません。"
+    }
+   ]
+  },
+  {
+   "id": "jbu-s4",
+   "kind": "slip",
+   "band": 4,
+   "context": "Hafiz writes the limits section of a report",
+   "options": [
+    {
+     "text": "この結果は、1か所で集めた40件の回答に基づいています。",
+     "meaning": {
+      "en": "に基づいています = is based on.",
+      "ms": "に基づいています = berdasarkan."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "ほかの職場のデータを、まだ集まっていません。",
+     "meaning": {
+      "en": "集める = collect something; it takes を.",
+      "ms": "集める = mengumpulkan sesuatu; ia mengambil を."
+     },
+     "verdict": "wrong",
+     "error": "transitivity",
+     "note": {
+      "en": "With を, use 集める: データを集めていません. 集まる goes with が.",
+      "ms": "Dengan を, gunakan 集める: データを集めていません. 集まる digunakan dengan が."
+     },
+     "fix": "ほかの職場のデータを、まだ集めていません。"
+    },
+    {
+     "text": "今後、対象を広げて調べる必要があります。",
+     "meaning": {
+      "en": "対象を広げる = include more people or places.",
+      "ms": "対象を広げる = meluaskan orang atau tempat yang dikaji."
+     },
+     "verdict": "correct",
+     "band": 4
+    }
+   ],
+   "l1": {
+    "en": "Malay shows this with affixes (terkumpul, mengumpulkan). Japanese uses two verbs that look almost the same: 集まる, 集める.",
+    "ms": "Bahasa Melayu menunjukkannya dengan imbuhan (terkumpul, mengumpulkan). Bahasa Jepun menggunakan dua kata kerja yang hampir serupa: 集まる, 集める."
+   }
+  },
+  {
+   "id": "jbu-s5",
+   "kind": "pair",
+   "band": 4,
+   "context": "A manager wants a stronger headline",
+   "options": [
+    {
+     "text": "分かりやすい見出しは大切だと思います。ただ、「示している」より「示唆している」のほうが安全かもしれません。",
+     "meaning": {
+      "en": "示唆している = suggests; weaker than 示している, shows.",
+      "ms": "示唆している = mencadangkan; lebih lemah daripada 示している, menunjukkan."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "その見出しは言いすぎです。使えません。",
+     "meaning": {
+      "en": "言いすぎです = you go too far; it judges the manager.",
+      "ms": "言いすぎです = keterlaluan; menilai pengurus itu."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but too strong to a manager. Accept the aim, then offer a wording.",
+      "ms": "Bahasa Jepun yang betul, tetapi terlalu keras untuk pengurus. Terima tujuannya, kemudian cadangkan ayat."
+     },
+     "fix": "見出しを少し弱めてはいかがでしょうか。"
+    }
+   ]
+  }
  ]
 }

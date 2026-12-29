@@ -1831,5 +1831,230 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "soc-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Answering a question about your weekend",
+   "options": [
+    {
+     "text": "I went to Penang with some friends. How about you?",
+     "meaning": {
+      "en": "How about you = gives the question back and keeps the chat going.",
+      "ja": "How about you ＝ 質問を返して会話を続ける。",
+      "ja_en": "How about you = returns the question and keeps the chat going.",
+      "ms": "How about you = memulangkan soalan supaya perbualan berterusan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "I went to Penang to some friends. How about you?",
+     "meaning": {
+      "en": "with some friends = together; 'to' would mean you visited them.",
+      "ja": "with some friends ＝ いっしょに。to では友だちのところへ行く意味。",
+      "ja_en": "with some friends = together. To would mean going to their place.",
+      "ms": "with some friends = bersama; 'to' bermaksud pergi kepada mereka."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Use \"with\" for the people you go together with.",
+      "ja": "いっしょに行く人には with を使います。",
+      "ja_en": "Use with for people you go together with.",
+      "ms": "Gunakan \"with\" untuk orang yang pergi bersama anda."
+     },
+     "fix": "I went to Penang with some friends. How about you?"
+    }
+   ]
+  },
+  {
+   "id": "soc-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "A friend invites you to dinner, but you are busy",
+   "options": [
+    {
+     "text": "I can't come.",
+     "meaning": {
+      "en": "I can't come = true, but it closes the door on the friend.",
+      "ja": "I can't come ＝ 事実だが、そこで話が終わってしまう。",
+      "ja_en": "I can't come = true, but it ends the conversation.",
+      "ms": "I can't come = benar, tetapi menutup peluang."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but cold alone. Add thanks and another time.",
+      "ja": "英語は正しいですが、これだけだと冷たいです。お礼と次の約束をそえましょう。",
+      "ja_en": "Correct English but cold on its own. Add thanks and another time.",
+      "ms": "Bahasa Inggeris yang betul, tetapi dingin jika sendirian. Tambah terima kasih dan masa lain."
+     },
+     "fix": "Thanks so much for asking. I can't this time, but let's meet soon."
+    },
+    {
+     "text": "Thanks for asking! I'm busy tonight, but how about Friday?",
+     "meaning": {
+      "en": "how about Friday = offers another day.",
+      "ja": "how about Friday ＝ 別の日を提案する。",
+      "ja_en": "how about Friday = suggests another day.",
+      "ms": "how about Friday = mencadangkan hari lain."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "I'd have loved to, but I've already got plans. Can I take a rain check?",
+     "meaning": {
+      "en": "take a rain check = do it another time.",
+      "ja": "take a rain check ＝ また今度にする。",
+      "ja_en": "take a rain check = do it another time.",
+      "ms": "take a rain check = lakukan pada masa lain."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "soc-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "A colleague shows you photos of a trip",
+   "prompt": "Which replies keep the chat going?",
+   "options": [
+    {
+     "text": "Wow, that beach looks beautiful! Where is it?",
+     "meaning": {
+      "en": "Where is it = a question that invites more.",
+      "ja": "Where is it ＝ 話を続けてもらう質問。",
+      "ja_en": "Where is it = a question that invites more.",
+      "ms": "Where is it = soalan yang mengajak bercerita lagi."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "It looks like you had perfect weather. Would you go back?",
+     "meaning": {
+      "en": "Would you go back = asks for an opinion, not only a fact.",
+      "ja": "Would you go back ＝ 事実だけでなく感想を聞く。",
+      "ja_en": "Would you go back = asks for an opinion, not just a fact.",
+      "ms": "Would you go back = meminta pendapat, bukan sekadar fakta."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "It looks amazing! How long you stayed there?",
+     "meaning": {
+      "en": "did you stay = a past question needs 'did' before 'you'.",
+      "ja": "did you stay ＝ 過去の質問には you の前に did が必要。",
+      "ja_en": "did you stay = past questions need did before you.",
+      "ms": "did you stay = soalan lampau memerlukan 'did' sebelum 'you'."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "Past questions need \"did\": \"How long did you stay there?\"",
+      "ja": "過去の質問には did が必要です：How long did you stay there?",
+      "ja_en": "Past questions need did: How long did you stay there?",
+      "ms": "Soalan lampau memerlukan \"did\": \"How long did you stay there?\""
+     },
+     "fix": "It looks amazing! How long did you stay there?"
+    }
+   ]
+  },
+  {
+   "id": "soc-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Kenji messages a friend about a new hobby",
+   "options": [
+    {
+     "text": "I've just started learning the ukulele.",
+     "meaning": {
+      "en": "I've just started = a very short time ago.",
+      "ja": "I've just started ＝ ごく最近始めた。",
+      "ja_en": "I've just started = very recently.",
+      "ms": "I've just started = baru sahaja bermula."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "My teacher is very nice and has a high level.",
+     "meaning": {
+      "en": "plays really well = natural English for レベルが高い.",
+      "ja": "plays really well ＝ 「レベルが高い」の自然な英語。",
+      "ja_en": "plays really well = natural English for having a high level.",
+      "ms": "plays really well = bahasa Inggeris semula jadi untuk レベルが高い."
+     },
+     "verdict": "wrong",
+     "error": "false_friend",
+     "note": {
+      "en": "レベルが高い isn't \"has a high level\" for a person. Say what they do well.",
+      "ja": "人について「レベルが高い」は has a high level とは言いません。何が上手かを言いましょう。",
+      "ja_en": "For a person, don't say has a high level. Say what they do well.",
+      "ms": "レベルが高い untuk orang bukan \"has a high level\". Sebut perkara yang dia mahir."
+     },
+     "fix": "My teacher is very nice and plays really well."
+    },
+    {
+     "text": "Come round one day and I'll play you something!",
+     "meaning": {
+      "en": "Come round = visit me at home.",
+      "ja": "Come round ＝ 家に遊びに来る。",
+      "ja_en": "Come round = visit my home.",
+      "ms": "Come round = datang ke rumah saya."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "レベル is an everyday word for skill in Japanese (レベルが高い人), but English uses \"level\" for a stage or a course.",
+    "ja": "日本語では「レベルが高い人」と言えますが、英語の level は段階やコースに使います。",
+    "ja_en": "Japanese can say a high-level person, but English uses level for a stage or course.",
+    "ms": "レベル biasa untuk kemahiran dalam bahasa Jepun, tetapi \"level\" dalam bahasa Inggeris untuk peringkat atau kursus."
+   }
+  },
+  {
+   "id": "soc-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Someone asks why you don't drink",
+   "options": [
+    {
+     "text": "I just don't fancy it these days, but I'm happy with my tea!",
+     "meaning": {
+      "en": "I don't fancy it = I don't feel like it (British, friendly).",
+      "ja": "I don't fancy it ＝ そういう気分ではない（イギリス英語、気さく）。",
+      "ja_en": "I don't fancy it = I don't feel like it (British, friendly).",
+      "ms": "I don't fancy it = saya tidak teringin (British, mesra)."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "That's private. Don't ask me.",
+     "meaning": {
+      "en": "Don't ask me = shuts the other person down.",
+      "ja": "Don't ask me ＝ 相手をぴしゃりと止める。",
+      "ja_en": "Don't ask me = shuts the other person down.",
+      "ms": "Don't ask me = menutup mulut orang itu."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it kills the mood. Give a light answer and move on.",
+      "ja": "英語は正しいですが、場がしらけます。軽く答えて話題を変えましょう。",
+      "ja_en": "Correct English but spoils the mood. Answer lightly and move on.",
+      "ms": "Bahasa Inggeris yang betul, tetapi merosakkan suasana. Jawab ringkas dan teruskan."
+     },
+     "fix": "Oh, no big reason. I'm happy with my tea!"
+    }
+   ]
+  }
  ]
 }

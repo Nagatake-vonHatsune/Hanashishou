@@ -94,6 +94,8 @@ export interface SentenceBuilderData {
   direction?: 'front';
   target: string;
   distractors?: string[];
+  /** A dictation (Focus): the screen around the game says what to do and plays the sentence, so the game leaves out its own title and line. */
+  dictation?: boolean;
 }
 
 export const CHUNK_ROLES = ['opener', 'request', 'reason', 'softener', 'detail', 'time', 'condition', 'check'] as const;

@@ -1678,5 +1678,213 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "msa-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Your manager asks if the parts have come",
+   "options": [
+    {
+     "text": "Belum, puan. Mungkin petang ini.",
+     "meaning": {
+      "en": "belum = not yet; you still expect it to happen.",
+      "ja": "belum ＝ まだ。これから起こると思っている。",
+      "ja_en": "belum = not yet. You expect it to happen."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Bukan, puan. Mungkin petang ini.",
+     "meaning": {
+      "en": "bukan = no, not that thing; it can't mean 'not yet'.",
+      "ja": "bukan ＝ 「それではない」。「まだ」の意味にはならない。",
+      "ja_en": "bukan = not that thing. It can't mean not yet."
+     },
+     "verdict": "wrong",
+     "error": "negation",
+     "note": {
+      "en": "To answer \"Has it come?\" with \"not yet\", say belum. Bukan is for nouns.",
+      "ja": "「来ましたか」に「まだです」と答えるのは belum です。bukan は名詞に使います。",
+      "ja_en": "To answer not yet, use belum. Bukan is for nouns."
+     },
+     "fix": "Belum, puan. Mungkin petang ini."
+    }
+   ]
+  },
+  {
+   "id": "msa-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Telling a client the order has just left",
+   "options": [
+    {
+     "text": "Pesanan puan sahaja baru keluar dari gudang.",
+     "meaning": {
+      "en": "baru sahaja = only just now; the two words stay in this order.",
+      "ja": "baru sahaja ＝ たった今。この2語の順番は決まっている。",
+      "ja_en": "baru sahaja = just now. The order of the two words is fixed."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "\"Only just\" is baru sahaja, before the verb: baru sahaja keluar.",
+      "ja": "「たった今〜した」は動詞の前に baru sahaja です：baru sahaja keluar。",
+      "ja_en": "Only just is baru sahaja before the verb: baru sahaja keluar."
+     },
+     "fix": "Pesanan puan baru sahaja keluar dari gudang."
+    },
+    {
+     "text": "Pesanan puan baru keluar dari gudang.",
+     "meaning": {
+      "en": "baru + verb = did it a short time ago.",
+      "ja": "baru ＋ 動詞 ＝ 少し前に〜した。",
+      "ja_en": "baru + verb = did it a short time ago."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Pesanan puan baru sahaja keluar dari gudang sebentar tadi.",
+     "meaning": {
+      "en": "sebentar tadi = a moment ago.",
+      "ja": "sebentar tadi ＝ ついさっき。",
+      "ja_en": "sebentar tadi = a moment ago."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "msa-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Your manager asks what you are doing about a problem",
+   "prompt": "Ayat mana yang sesuai?",
+   "options": [
+    {
+     "text": "Saya sedang semak data itu sekarang.",
+     "meaning": {
+      "en": "sedang semak = am checking now.",
+      "ja": "sedang semak ＝ 今確認している。",
+      "ja_en": "sedang semak = am checking now."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Data itu masih disemak. Saya akan maklumkan puan sebelum tengah hari.",
+     "meaning": {
+      "en": "masih disemak = still being checked; then the next step.",
+      "ja": "masih disemak ＝ まだ確認中。その後に次の予定。",
+      "ja_en": "masih disemak = still being checked. Then the next step."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Saya pernah semak data itu sekarang.",
+     "meaning": {
+      "en": "pernah = have ever done it; it can't go with sekarang.",
+      "ja": "pernah ＝ 〜したことがある。sekarang とは使えない。",
+      "ja_en": "pernah = have ever done. Can't go with sekarang."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "For something going on now, use sedang: sedang semak.",
+      "ja": "今していることには sedang を使います：sedang semak。",
+      "ja_en": "For something going on now use sedang: sedang semak."
+     },
+     "fix": "Saya sedang semak data itu sekarang."
+    }
+   ]
+  },
+  {
+   "id": "msa-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki's update to the team",
+   "options": [
+    {
+     "text": "Kami sudah terima 200 kotak pagi tadi.",
+     "meaning": {
+      "en": "pagi tadi = this morning, already past.",
+      "ja": "pagi tadi ＝ 今朝（もう過ぎた）。",
+      "ja_en": "pagi tadi = this morning, already past."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Mesin nombor dua sudah masih rosak.",
+     "meaning": {
+      "en": "masih rosak = still broken; sudah (already) can't stand with masih.",
+      "ja": "masih rosak ＝ まだ壊れている。sudah（もう）は masih といっしょに使えない。",
+      "ja_en": "masih rosak = still broken. Sudah (already) can't go with masih."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "Choose one: masih rosak (still broken) or sudah rosak (has broken down).",
+      "ja": "どちらか1つを選びます：masih rosak（まだ壊れている）か sudah rosak（壊れた）。",
+      "ja_en": "Choose one: masih rosak (still broken) or sudah rosak (has broken)."
+     },
+     "fix": "Mesin nombor dua masih rosak."
+    },
+    {
+     "text": "Juruteknik akan datang semula esok.",
+     "meaning": {
+      "en": "akan datang semula = will come back.",
+      "ja": "akan datang semula ＝ また来る予定。",
+      "ja_en": "akan datang semula = will come again."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Sudah looks like the Japanese past 〜た, so learners add it to any state that began in the past. Masih already says it.",
+    "ja": "sudah が日本語の「〜た」に見えるので、前に始まった状態すべてにつけがちです。masih だけで伝わります。",
+    "ja_en": "Sudah looks like the Japanese past, so learners add it to any state that began earlier. Masih alone is enough."
+   }
+  },
+  {
+   "id": "msa-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Someone asks whether you have used the old system",
+   "options": [
+    {
+     "text": "Saya tidak pernah menggunakan sistem lama itu.",
+     "meaning": {
+      "en": "tidak pernah = never.",
+      "ja": "tidak pernah ＝ 一度も〜ない。",
+      "ja_en": "tidak pernah = never."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Saya pernah tidak menggunakan sistem lama itu sama sekali.",
+     "meaning": {
+      "en": "pernah tidak = there was a time I didn't; not 'never'.",
+      "ja": "pernah tidak ＝ しない時があった。「一度もない」ではない。",
+      "ja_en": "pernah tidak = there was a time I didn't. Not never."
+     },
+     "verdict": "wrong",
+     "error": "negation",
+     "note": {
+      "en": "\"Never\" is tidak pernah, with tidak first.",
+      "ja": "「一度も〜ない」は tidak が先の tidak pernah です。",
+      "ja_en": "Never is tidak pernah, tidak first."
+     },
+     "fix": "Saya tidak pernah menggunakan sistem lama itu."
+    }
+   ]
+  }
  ]
 }

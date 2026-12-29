@@ -1831,5 +1831,230 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "svc-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "The wrong drink arrives",
+   "options": [
+    {
+     "text": "Excuse me, I think there's been a mix-up. I ordered iced tea.",
+     "meaning": {
+      "en": "a mix-up = a small mistake; no one is blamed.",
+      "ja": "a mix-up ＝ ちょっとした取り違え。だれも責めない。",
+      "ja_en": "a mix-up = a small mistake. Nobody is blamed.",
+      "ms": "a mix-up = kekeliruan kecil; tiada sesiapa disalahkan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "I didn't order this. Are you listening?",
+     "meaning": {
+      "en": "Are you listening = an attack on the waiter.",
+      "ja": "Are you listening ＝ 店員への攻撃。",
+      "ja_en": "Are you listening = an attack on the waiter.",
+      "ms": "Are you listening = menyerang pelayan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but rude. Name the mistake, not the person.",
+      "ja": "英語は正しいですが失礼です。人ではなく、まちがいのことを言いましょう。",
+      "ja_en": "Correct English but rude. Talk about the mistake, not the person.",
+      "ms": "Bahasa Inggeris yang betul, tetapi kurang sopan. Sebut kesilapan itu, bukan orangnya."
+     },
+     "fix": "Excuse me, I think there's been a mix-up. I ordered iced tea."
+    }
+   ]
+  },
+  {
+   "id": "svc-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Asking when a parcel will come",
+   "options": [
+    {
+     "text": "Can you tell me when will my parcel arrive?",
+     "meaning": {
+      "en": "when my parcel will arrive = after 'Can you tell me', statement order.",
+      "ja": "when my parcel will arrive ＝ Can you tell me の後は普通の語順。",
+      "ja_en": "when my parcel will arrive = normal order after Can you tell me.",
+      "ms": "when my parcel will arrive = selepas 'Can you tell me', susunan ayat biasa."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "After \"Can you tell me\", keep subject then verb: \"when my parcel will arrive\".",
+      "ja": "Can you tell me の後は「主語＋動詞」です：when my parcel will arrive。",
+      "ja_en": "After Can you tell me, subject then verb: when my parcel will arrive.",
+      "ms": "Selepas \"Can you tell me\", subjek dahulu, kemudian kata kerja: \"when my parcel will arrive\"."
+     },
+     "fix": "Can you tell me when my parcel will arrive?"
+    },
+    {
+     "text": "When will my parcel arrive?",
+     "meaning": {
+      "en": "When will my parcel arrive = a direct question, so 'will' goes first.",
+      "ja": "When will my parcel arrive ＝ 直接の質問なので will が先。",
+      "ja_en": "When will my parcel arrive = a direct question, so will comes first.",
+      "ms": "When will my parcel arrive = soalan terus, jadi 'will' di depan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Could you let me know when I can expect my parcel?",
+     "meaning": {
+      "en": "expect my parcel = the time it is likely to come.",
+      "ja": "expect my parcel ＝ 届きそうな時間。",
+      "ja_en": "expect my parcel = when it's likely to arrive.",
+      "ms": "expect my parcel = masa ia dijangka tiba."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "svc-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Ending a call to a phone company",
+   "prompt": "Which sentences help you get the details?",
+   "options": [
+    {
+     "text": "Can I have a reference number, please?",
+     "meaning": {
+      "en": "a reference number = the number of your case, for next time.",
+      "ja": "a reference number ＝ 次に電話するときのための受付番号。",
+      "ja_en": "a reference number = your case number for next time.",
+      "ms": "a reference number = nombor kes anda untuk lain kali."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Just so I'm clear, the refund will show up within five days?",
+     "meaning": {
+      "en": "show up = appear in your account.",
+      "ja": "show up ＝ 口座に反映される。",
+      "ja_en": "show up = appear in your account.",
+      "ms": "show up = muncul dalam akaun anda."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Can I have name of the person I spoke to?",
+     "meaning": {
+      "en": "the name of = one particular person's name, so 'the'.",
+      "ja": "the name of ＝ 特定の人の名前なので the が必要。",
+      "ja_en": "the name of = a particular person's name, so the.",
+      "ms": "the name of = nama orang tertentu, jadi 'the'."
+     },
+     "verdict": "wrong",
+     "error": "article",
+     "note": {
+      "en": "\"Name of...\" points to one name, so say \"the name of the person\".",
+      "ja": "1つの名前を指すので、the name of the person と言います。",
+      "ja_en": "It points to one name, so say the name of the person.",
+      "ms": "Ia merujuk satu nama, jadi sebut \"the name of the person\"."
+     },
+     "fix": "Can I have the name of the person I spoke to?"
+    }
+   ]
+  },
+  {
+   "id": "svc-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki explains a problem at a shop",
+   "options": [
+    {
+     "text": "Hi, I bought this fan here two days ago.",
+     "meaning": {
+      "en": "two days ago = counts back from now.",
+      "ja": "two days ago ＝ 今から数えて2日前。",
+      "ja_en": "two days ago = counting back from now.",
+      "ms": "two days ago = dikira ke belakang dari sekarang."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "It make a strange noise when it's on.",
+     "meaning": {
+      "en": "It makes = one thing, so the verb takes '-s'.",
+      "ja": "It makes ＝ 1つの物なので -s が必要。",
+      "ja_en": "It makes = one thing, so -s.",
+      "ms": "It makes = satu benda, jadi kata kerja mengambil '-s'."
+     },
+     "verdict": "wrong",
+     "error": "agreement",
+     "note": {
+      "en": "\"It\" takes \"-s\": \"It makes a strange noise\".",
+      "ja": "it の後は -s です：It makes a strange noise。",
+      "ja_en": "It takes -s: It makes a strange noise.",
+      "ms": "\"It\" mengambil \"-s\": \"It makes a strange noise\"."
+     },
+     "fix": "It makes a strange noise when it's on."
+    },
+    {
+     "text": "I still have the receipt. Would an exchange be possible?",
+     "meaning": {
+      "en": "an exchange = the same thing, a new one.",
+      "ja": "an exchange ＝ 新しい物との交換。",
+      "ja_en": "an exchange = swapping it for a new one.",
+      "ms": "an exchange = tukar dengan yang baharu."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese verbs don't change with the subject (する for me, you or it), so the \"-s\" has no match in Japanese.",
+    "ja": "日本語の動詞は主語で形が変わらないので、三単現の -s にあたるものがありません。",
+    "ja_en": "Japanese verbs don't change with the subject, so nothing matches the -s.",
+    "ms": "Kata kerja Jepun tidak berubah mengikut subjek, jadi \"-s\" tiada padanannya."
+   }
+  },
+  {
+   "id": "svc-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "The clerk says the shop can't refund you",
+   "options": [
+    {
+     "text": "I understand it's not your decision. Is there someone else I could talk to?",
+     "meaning": {
+      "en": "not your decision = you don't blame the clerk.",
+      "ja": "not your decision ＝ 店員を責めない言い方。",
+      "ja_en": "not your decision = doesn't blame the clerk.",
+      "ms": "not your decision = tidak menyalahkan kerani itu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "You're useless. Get your manager.",
+     "meaning": {
+      "en": "You're useless = an insult; it makes help less likely.",
+      "ja": "You're useless ＝ 侮辱。助けてもらいにくくなる。",
+      "ja_en": "You're useless = an insult. Makes help less likely.",
+      "ms": "You're useless = penghinaan; bantuan menjadi lebih sukar."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but an insult. Ask for the manager without judging the clerk.",
+      "ja": "英語は正しいですが、侮辱です。店員を責めずに、責任者をお願いしましょう。",
+      "ja_en": "Correct English but an insult. Ask for the manager without judging the clerk.",
+      "ms": "Bahasa Inggeris yang betul, tetapi menghina. Minta pengurus tanpa menilai kerani itu."
+     },
+     "fix": "Could I speak to a manager about this, please?"
+    }
+   ]
+  }
  ]
 }

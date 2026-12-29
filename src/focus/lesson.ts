@@ -76,25 +76,102 @@ export function flatten(lesson: Lesson): FlatStep[] {
   return out;
 }
 
+// ---------- a lesson done before ----------
+
+/** One item of a repeat run: which item, and the format it is asked in when that is not its own. */
+export interface PlanStep {
+  id: string;
+  as?: LessonFormat;
+}
+/** The items of a repeat run, part by part, in order. Kept with the learner's place, so a reload shows the same run. */
+export type LessonPlan = Partial<Record<StageId, PlanStep[]>>;
+
+/** Every item of a lesson: the plan's own and the spare exit check. */
+export const allItems = (lesson: Lesson) => [...lessonItems(lesson), ...(lesson.spare ?? []).map((item) => ({ stage: 'wrapup' as StageId, item }))];
+
+const words = (s: string) => new Set((/[\u3040-\u30ff\u4e00-\u9fff]/.test(s) ? [...s] : s.toLowerCase().split(/\s+/)).filter(Boolean));
+/** How much of two sentences is the same (0 to 1), to find the nearest miss. */
+function overlap(a: string, b: string): number {
+  const [x, y] = [words(a), words(b)];
+  return [...x].filter((w) => y.has(w)).length / Math.max(1, new Set([...x, ...y]).size);
+}
+
 /**
- * A lesson for a repeat run ("Again" on the summary, self-paced): the items of the controlled-practice part in a new
- * order. Model cards and talk steps keep their places, and the other parts stay as written, so the lesson still
- * builds the same way; only the drill order changes (Sam, 12 Dec 2026). The first run always follows the lesson plan.
+ * The other formats an item's own options can be asked in. A choice item holds a near-miss pair and a sentence to spot;
+ * a pair can be spotted; a sentence to spot can be a pair, or a choice when it has right answers at two levels. A slip is
+ * one line of a message, so it stays as it is.
  */
-export function reorderPractice(lesson: Lesson, rng: () => number = Math.random): Lesson {
+export function recastFormats(item: LessonItem): LessonFormat[] {
+  if (item.kind === 'choice') return ['pair', 'spot'];
+  if (item.kind === 'pair') return ['spot'];
+  if (item.kind === 'spot') return new Set(item.options.filter((o) => !notRight(o)).map((o) => o.band)).size >= 2 ? ['pair', 'choice'] : ['pair'];
+  return [];
+}
+
+/** The item asked in another format, with its own options, notes and id (so the answer counts for the same question). */
+export function recast(item: LessonItem, as: LessonFormat): LessonItem {
+  if (as === item.kind || !recastFormats(item).includes(as)) return item;
+  const right = item.options.filter((o) => !notRight(o));
+  const pairs = right.flatMap((r) => item.options.filter(notRight).map((w) => ({ r, w, near: overlap(r.text, w.text) })));
+  const near = pairs.reduce((best, p) => (p.near > best.near ? p : best));
+  if (as === 'choice') return { ...item, kind: 'choice' };
+  const { prompt: _prompt, ...rest } = item;
+  if (as === 'pair') return { ...rest, kind: 'pair', options: [near.r, near.w] };
+  return { ...rest, kind: 'spot', options: [near.w, ...right] };
+}
+
+/**
+ * A lesson done before (Again on the summary, or a lesson finished on another day; self-paced). The parts, model cards and
+ * talk steps stay as written; the questions don't come back the same (Sam, 12 and 29 Dec 2026):
+ *   - the exit check draws from its own items and the spare ones, never met first, then the longest ago;
+ *   - controlled practice comes in a new order;
+ *   - about half of the items met before are asked in another format.
+ * The first run always follows the lesson plan.
+ */
+export function planAgain(lesson: Lesson, last: (id: string) => number, rng: () => number = Math.random): LessonPlan {
+  const mix = <T,>(list: T[]) => {
+    const a = [...list];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  };
+  const step = (item: LessonItem): PlanStep => {
+    const others = last(item.id) ? recastFormats(item) : [];
+    return others.length && rng() < 0.5 ? { id: item.id, as: others[Math.floor(rng() * others.length)] } : { id: item.id };
+  };
+  const plan: LessonPlan = {};
+  for (const st of lesson.stages) {
+    const own = st.steps.filter(isItem);
+    if (!own.length) continue;
+    if (st.id === 'wrapup') {
+      const pool = mix([...own, ...(lesson.spare ?? [])]).sort((a, b) => last(a.id) - last(b.id));
+      plan[st.id] = mix(pool.slice(0, own.length)).map(step);
+    } else plan[st.id] = (st.id === 'controlled' ? mix(own) : own).map(step);
+  }
+  return plan;
+}
+
+/** The lesson as a plan has it. A plan that no longer fits the lesson (an update changed it) is dropped. */
+export function applyPlan(lesson: Lesson, plan: LessonPlan | undefined): Lesson {
+  if (!plan) return lesson;
+  const byId = new Map(allItems(lesson).map(({ item }) => [item.id, item]));
+  const fits = lesson.stages.every((st) => {
+    const steps = plan[st.id];
+    return (steps?.length ?? 0) === st.steps.filter(isItem).length && (steps ?? []).every((p) => byId.has(p.id));
+  });
+  if (!fits) return lesson;
   return {
     ...lesson,
     stages: lesson.stages.map((st) => {
-      if (st.id !== 'controlled') return st;
-      const slots = st.steps.map((s, i) => (isItem(s) ? i : -1)).filter((i) => i >= 0);
-      const picked = slots.map((i) => st.steps[i]);
-      for (let i = picked.length - 1; i > 0; i--) {
-        const j = Math.floor(rng() * (i + 1));
-        [picked[i], picked[j]] = [picked[j], picked[i]];
-      }
-      const steps = [...st.steps];
-      slots.forEach((slot, n) => (steps[slot] = picked[n]));
-      return { ...st, steps };
+      const queue = [...(plan[st.id] ?? [])];
+      return { ...st, steps: st.steps.map((s) => {
+        if (!isItem(s)) return s;
+        const p = queue.shift()!;
+        const item = byId.get(p.id)!;
+        return p.as ? recast(item, p.as) : item;
+      }) };
     }),
   };
 }
@@ -270,6 +347,17 @@ export function checkLesson(lesson: Lesson, opts: CheckOpts = {}): { errors: str
       }
     }
   }
+
+  // The spare exit check: whole items, by the same rules, for a lesson done again.
+  for (const item of lesson.spare ?? []) {
+    const w = `${L} spare ${item.id ?? '?'}`;
+    if (!item.id) err(w, 'an item has no id');
+    if (ids.has(item.id)) err(w, 'duplicate id');
+    ids.add(item.id);
+    if (isItem(item)) checkItem(item, 'wrapup', w);
+    else err(w, 'only question items can be spare');
+  }
+  if (lesson.spare && lesson.spare.length < exitCheck(lesson).length) err(L, `the spare exit check needs as many items as the exit check (${exitCheck(lesson).length}; has ${lesson.spare.length})`);
 
   function checkItem(item: LessonItem, stage: StageId, w: string) {
     if (!(FOCUS_BANDS as number[]).includes(item.band)) err(w, `band must be 2, 3 or 4 (got ${String(item.band)})`);

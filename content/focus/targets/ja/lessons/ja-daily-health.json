@@ -1516,5 +1516,193 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jdc-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Telling the doctor about your stomach",
+   "options": [
+    {
+     "text": "おとといから、おなかの調子が悪いです。",
+     "meaning": {
+      "en": "おとといから = since the day before yesterday; 調子が悪い = not feeling right.",
+      "ms": "おとといから = sejak kelmarin; 調子が悪い = tidak sedap."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "おとといに、おなかの調子が悪いです。",
+     "meaning": {
+      "en": "から = since; おととい never takes に, and に doesn't say it is going on.",
+      "ms": "から = sejak; おととい tidak mengambil に, dan に tidak menunjukkan ia berterusan."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "For \"since\", use から: おとといから.",
+      "ms": "Untuk \"sejak\", gunakan から: おとといから."
+     },
+     "fix": "おとといから、おなかの調子が悪いです。"
+    }
+   ]
+  },
+  {
+   "id": "jdc-s2",
+   "kind": "spot",
+   "band": 2,
+   "context": "At the pharmacy with your child",
+   "options": [
+    {
+     "text": "子どもには、この薬を1回に1本ですか。",
+     "meaning": {
+      "en": "1錠 = one tablet; 本 is for long things like bottles.",
+      "ms": "1錠 = satu tablet; 本 untuk benda panjang seperti botol."
+     },
+     "verdict": "wrong",
+     "error": "counter",
+     "note": {
+      "en": "Tablets are counted with 錠: 1錠, 2錠.",
+      "ms": "Tablet dikira dengan 錠: 1錠, 2錠."
+     },
+     "fix": "子どもには、この薬を1回に1錠ですか。"
+    },
+    {
+     "text": "子どもには、1回に1錠ですね。",
+     "meaning": {
+      "en": "1回に1錠 = one tablet each time.",
+      "ms": "1回に1錠 = satu tablet setiap kali."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "子どもの場合は、半分の量でよろしいですか。",
+     "meaning": {
+      "en": "半分の量 = half the amount.",
+      "ms": "半分の量 = separuh daripada sukatan."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jdc-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "You want to be sure how to take a medicine",
+   "prompt": "薬の飲み方を確かめます。どの聞き方が使えますか。",
+   "options": [
+    {
+     "text": "食後に飲めばいいですか。",
+     "meaning": {
+      "en": "食後 = after a meal.",
+      "ms": "食後 = selepas makan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "熱が下がっても、最後まで飲んだほうがいいですか。",
+     "meaning": {
+      "en": "下がっても = even if it goes down.",
+      "ms": "下がっても = walaupun demam sudah turun."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "飲む食後にいいですか。",
+     "meaning": {
+      "en": "食後に飲む = the time comes before the verb.",
+      "ms": "食後に飲む = masa datang sebelum kata kerja."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "The verb goes last: 食後に飲めばいいですか.",
+      "ms": "Kata kerja terletak di hujung: 食後に飲めばいいですか."
+     },
+     "fix": "食後に飲めばいいですか。"
+    }
+   ]
+  },
+  {
+   "id": "jdc-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Nadia messages a friend about her foot",
+   "options": [
+    {
+     "text": "昨日、階段で転んでしまいました。",
+     "meaning": {
+      "en": "転んでしまいました = I fell, and it was unlucky.",
+      "ms": "転んでしまいました = saya terjatuh, malangnya."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "今も、足が少しはれます。",
+     "meaning": {
+      "en": "はれています = is swollen now; a state.",
+      "ms": "はれています = bengkak sekarang; satu keadaan."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "A state now needs 〜ている: はれています. はれます means it will swell.",
+      "ms": "Keadaan sekarang memerlukan 〜ている: はれています. はれます bermaksud akan bengkak."
+     },
+     "fix": "今も、足が少しはれています。"
+    },
+    {
+     "text": "お医者さんには、2週間は運動しないように言われました。",
+     "meaning": {
+      "en": "〜ないように言われました = I was told not to.",
+      "ms": "〜ないように言われました = saya dinasihatkan supaya tidak."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malay kaki saya bengkak needs no extra word for \"now\", so 〜ている is easy to forget.",
+    "ms": "Kaki saya bengkak tidak memerlukan kata tambahan untuk \"sekarang\", jadi 〜ている mudah terlupa."
+   }
+  },
+  {
+   "id": "jdc-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Asking the price before a test",
+   "options": [
+    {
+     "text": "検査の前に、だいたいの費用を教えていただけますか。",
+     "meaning": {
+      "en": "だいたいの費用 = the rough cost.",
+      "ms": "だいたいの費用 = kos anggaran."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "いくらですか。高いなら受けません。",
+     "meaning": {
+      "en": "高いなら受けません = I refuse if it's expensive; it sounds like a threat.",
+      "ms": "高いなら受けません = jika mahal saya tidak mahu; kedengaran seperti ugutan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it sounds aggressive. Ask for the rough cost first.",
+      "ms": "Bahasa Jepun yang betul, tetapi kedengaran agresif. Tanya kos anggaran dahulu."
+     },
+     "fix": "検査の前に、だいたいの費用を教えていただけますか。"
+    }
+   ]
+  }
  ]
 }

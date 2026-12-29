@@ -406,6 +406,11 @@ concept at least 6 different questions; `tests/unit/variety.test.ts` fails below
 | `listen` | `options` (2 to 4, a minimal set), optional `frame` with one `___` | Practice packs only. The device voice says one option, drawn at random each showing (inside `frame` if given); the learner taps the one they heard. Every option is a real word with a `meaning`, and its `why` is the tip on making its sound. Not in the length-bias check. |
 | `say` | `text`, `focus` (the words with the sound, each in `text`) | Practice packs only. Listen (normal or slow), say it aloud, then rate it (clear, nearly, needs more practice: 1, 0.5, 0). Nothing is recorded or uploaded; the `rule` is the tip. |
 
+**A question that comes back is asked another way** (Sam, 29 Dec 2026; `src/focus/forms.ts`): once a learner has met an item, it may come
+back as "Does this sentence work here?" (the sentence, right or with one of the item's own wrong answers in it) or as a dictation (hear the
+right sentence, build it from tiles). Nothing extra is written for these, so the `context` line must be enough to say why a wrong answer
+is wrong when it stands in the sentence alone.
+
 **Trouble spots for Japanese speakers** (`group: "trouble"`; Sam, 12 Dec 2026): a pack may set `group`, and Focus
 home then lists it under that group's heading after the other packs. The trouble-spot packs are ordinary grammar packs
 on the English that Japanese speakers most often get wrong: `articles` (a, an, the, no article), `countables`
@@ -556,6 +561,12 @@ words or fewer, written `key = what it means here; why` (`≠` is fine too). Exa
 the briefing'.` · `Send them today = a bare order; good English, but too blunt for an important supplier.` After an
 answer, the screen shows the meaning and the explanation of every option, whatever the learner picked, in all four
 formats, the grammar packs and the emails. Malay drafts of every meaning were added on 11 Dec 2026 (key phrase kept in English, grammar terms in English as in the notes); they need a native check like the rest of the Malay.
+
+**A second exit check** (`spare`, Sam, 29 Dec 2026): items for a lesson done again, in the same four formats and by the same rules, at
+least as many as the exit check. The first run always follows the lesson as written. When a learner does the lesson again on their own
+(Again, or on another day), the exit check draws the items met longest ago or never, controlled practice comes in a new order, and about
+half of the items met before are asked in another format from their own options (`planAgain`, `recast` in `src/focus/lesson.ts`). So write
+every option to stand alone: a choice item's wrong option may be shown by itself, or next to the nearest right one.
 
 **Rules the build checks:** at least 30 items per lesson, all four formats present, at least 25% of all options wrong or
 blunt, every wrong option with an error type and a note, every blunt option with a note and a softer fix, every correct

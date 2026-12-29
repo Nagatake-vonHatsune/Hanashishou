@@ -1941,5 +1941,230 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "wks-s1",
+   "kind": "pair",
+   "band": 3,
+   "context": "Telling people the plan stays",
+   "options": [
+    {
+     "text": "The workshop will go ahead even if it rains.",
+     "meaning": {
+      "en": "even if = rain won't change the plan.",
+      "ja": "even if ＝ 雨でも計画は変わらない。",
+      "ja_en": "even if = rain doesn't change the plan.",
+      "ms": "even if = hujan tidak mengubah rancangan."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "The workshop will go ahead even if it will rain.",
+     "meaning": {
+      "en": "even if it rains = present after 'even if', like after 'if'.",
+      "ja": "even if it rains ＝ even if の後は if と同じく現在形。",
+      "ja_en": "even if it rains = present after even if, as after if.",
+      "ms": "even if it rains = present selepas 'even if', seperti selepas 'if'."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "No \"will\" after \"even if\": \"even if it rains\".",
+      "ja": "even if の後に will は使いません：even if it rains。",
+      "ja_en": "No will after even if: even if it rains.",
+      "ms": "Tiada \"will\" selepas \"even if\": \"even if it rains\"."
+     },
+     "fix": "The workshop will go ahead even if it rains."
+    }
+   ]
+  },
+  {
+   "id": "wks-s2",
+   "kind": "spot",
+   "band": 2,
+   "context": "Telling people about a new room",
+   "options": [
+    {
+     "text": "There are two change to today's plan.",
+     "meaning": {
+      "en": "two changes = more than one, so '-s'.",
+      "ja": "two changes ＝ 2つなので -s が必要。",
+      "ja_en": "two changes = more than one, so -s.",
+      "ms": "two changes = lebih daripada satu, jadi '-s'."
+     },
+     "verdict": "wrong",
+     "error": "plural",
+     "note": {
+      "en": "After \"two\", the noun takes \"-s\": \"two changes\".",
+      "ja": "two の後の名詞には -s をつけます：two changes。",
+      "ja_en": "After two, the noun takes -s: two changes.",
+      "ms": "Selepas \"two\", kata nama mengambil \"-s\": \"two changes\"."
+     },
+     "fix": "There are two changes to today's plan."
+    },
+    {
+     "text": "There are two changes to today's plan.",
+     "meaning": {
+      "en": "changes to = what is different in the plan.",
+      "ja": "changes to ＝ 計画の変わったところ。",
+      "ja_en": "changes to = what's different in the plan.",
+      "ms": "changes to = perkara yang berbeza dalam rancangan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "I have two quick updates on today's plan.",
+     "meaning": {
+      "en": "updates on = new information about something.",
+      "ja": "updates on ＝ 〜についての新しい情報。",
+      "ja_en": "updates on = new information about something.",
+      "ms": "updates on = maklumat baharu tentang sesuatu."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "wks-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Someone can't use the stairs",
+   "prompt": "Which replies help?",
+   "options": [
+    {
+     "text": "Thanks for telling us. We'll use the room on the ground floor.",
+     "meaning": {
+      "en": "on the ground floor = no stairs needed.",
+      "ja": "on the ground floor ＝ 階段を使わずにすむ。",
+      "ja_en": "on the ground floor = no stairs needed.",
+      "ms": "on the ground floor = tidak perlu tangga."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Is there anything else that would make the day easier for you?",
+     "meaning": {
+      "en": "anything else that would make = lets the person decide what to say.",
+      "ja": "anything else that would make ＝ 何を言うか本人にまかせる。",
+      "ja_en": "anything else that would make = lets the person decide what to tell you.",
+      "ms": "anything else that would make = orang itu yang memilih apa hendak diberitahu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Why can't you use the stairs?",
+     "meaning": {
+      "en": "Why can't you = asks for private health details nobody needs.",
+      "ja": "Why can't you ＝ 必要のない体の事情を聞いている。",
+      "ja_en": "Why can't you = asks for private health details nobody needs.",
+      "ms": "Why can't you = bertanya butiran kesihatan peribadi yang tidak diperlukan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but too personal. Ask what would help, not what is wrong.",
+      "ja": "英語は正しいですが、立ち入りすぎです。理由ではなく、必要なことを聞きましょう。",
+      "ja_en": "Correct English but too personal. Ask what's needed, not why.",
+      "ms": "Bahasa Inggeris yang betul, tetapi terlalu peribadi. Tanya apa yang membantu, bukan apa masalahnya."
+     },
+     "fix": "Would step-free access help you?"
+    }
+   ]
+  },
+  {
+   "id": "wks-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki emails the participants",
+   "options": [
+    {
+     "text": "Thank you for signing up for Friday's workshop.",
+     "meaning": {
+      "en": "signing up for = putting your name down to join.",
+      "ja": "signing up for ＝ 参加を申し込む。",
+      "ja_en": "signing up for = registering to join.",
+      "ms": "signing up for = mendaftar untuk menyertai."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Unfortunately, has to move to another building.",
+     "meaning": {
+      "en": "it has to move = 'it' is the workshop; English needs the subject.",
+      "ja": "it has to move ＝ it はワークショップ。英語には主語が必要。",
+      "ja_en": "it has to move = it is the workshop. English needs a subject.",
+      "ms": "it has to move = 'it' ialah bengkel; bahasa Inggeris perlukan subjek."
+     },
+     "verdict": "wrong",
+     "error": "dropped_subject",
+     "note": {
+      "en": "Keep the subject: \"it has to move\".",
+      "ja": "主語を入れます：it has to move。",
+      "ja_en": "Keep the subject: it has to move.",
+      "ms": "Kekalkan subjek: \"it has to move\"."
+     },
+     "fix": "Unfortunately, it has to move to another building."
+    },
+    {
+     "text": "We'll confirm the room by five o'clock today.",
+     "meaning": {
+      "en": "by five o'clock = not later than five.",
+      "ja": "by five o'clock ＝ 5時までに。",
+      "ja_en": "by five o'clock = no later than five.",
+      "ms": "by five o'clock = selewat-lewatnya pukul lima."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "In Japanese the topic was already named (ワークショップ), so the next sentence can leave it out. English needs \"it\".",
+    "ja": "日本語では前の文で「ワークショップ」と言っていれば次の文で省けますが、英語では it が必要です。",
+    "ja_en": "In Japanese a topic already mentioned can be left out, but English needs it.",
+    "ms": "Dalam bahasa Jepun, topik yang sudah disebut boleh digugurkan. Bahasa Inggeris perlukan \"it\"."
+   }
+  },
+  {
+   "id": "wks-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Two people want the same place in the morning group",
+   "options": [
+    {
+     "text": "There's one place left in the morning. Would either of you be happy with the afternoon?",
+     "meaning": {
+      "en": "either of you = one or the other; no one is singled out.",
+      "ja": "either of you ＝ どちらか1人。だれも名指ししない。",
+      "ja_en": "either of you = one or the other. Nobody is singled out.",
+      "ms": "either of you = salah seorang; tiada sesiapa ditunjuk."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Only one of you can come in the morning. You decide.",
+     "meaning": {
+      "en": "You decide = leaves the problem with them, with no help.",
+      "ja": "You decide ＝ 助けずに問題を押しつけている。",
+      "ja_en": "You decide = leaves them the problem with no help.",
+      "ms": "You decide = menyerahkan masalah kepada mereka tanpa bantuan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it sounds as if you don't care. Give the fact, then ask kindly.",
+      "ja": "英語は正しいですが、冷たく聞こえます。事実を伝えてから、やさしくたずねましょう。",
+      "ja_en": "Correct English but sounds uncaring. Give the fact, then ask kindly.",
+      "ms": "Bahasa Inggeris yang betul, tetapi seperti tidak peduli. Beri fakta, kemudian tanya dengan mesra."
+     },
+     "fix": "There's one morning place left. How would you like to share it?"
+    }
+   ]
+  }
  ]
 }

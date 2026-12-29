@@ -1793,5 +1793,211 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mbw-s1",
+   "kind": "pair",
+   "band": 3,
+   "context": "The workshop goes ahead in any weather",
+   "options": [
+    {
+     "text": "Bengkel itu tetap diadakan walaupun hujan.",
+     "meaning": {
+      "en": "tetap = still, no change; walaupun = even if.",
+      "ja": "tetap ＝ 変わらず。walaupun ＝ たとえ〜でも。",
+      "ja_en": "tetap = still, no change. Walaupun = even if."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Bengkel itu tetap mengadakan walaupun hujan.",
+     "meaning": {
+      "en": "diadakan = be held; the workshop doesn't hold itself.",
+      "ja": "diadakan ＝ 開かれる。ワークショップが自分で開くのではない。",
+      "ja_en": "diadakan = be held. The workshop doesn't hold itself."
+     },
+     "verdict": "wrong",
+     "error": "passive",
+     "note": {
+      "en": "The workshop is held by people, so di-: diadakan.",
+      "ja": "ワークショップは人が開くので di- です：diadakan。",
+      "ja_en": "People hold the workshop, so di-: diadakan."
+     },
+     "fix": "Bengkel itu tetap diadakan walaupun hujan."
+    }
+   ]
+  },
+  {
+   "id": "mbw-s2",
+   "kind": "spot",
+   "band": 2,
+   "context": "Telling people about a new room",
+   "options": [
+    {
+     "text": "Ada dua perubahan-perubahan dalam rancangan hari ini.",
+     "meaning": {
+      "en": "dua perubahan = two changes; no doubling after a number.",
+      "ja": "dua perubahan ＝ 2つの変更。数の後はくり返さない。",
+      "ja_en": "dua perubahan = two changes. No doubling after a number."
+     },
+     "verdict": "wrong",
+     "error": "plural",
+     "note": {
+      "en": "The number already shows more than one: dua perubahan.",
+      "ja": "数があるので、くり返しは不要です：dua perubahan。",
+      "ja_en": "The number already shows plural: dua perubahan."
+     },
+     "fix": "Ada dua perubahan dalam rancangan hari ini."
+    },
+    {
+     "text": "Ada dua perubahan dalam rancangan hari ini.",
+     "meaning": {
+      "en": "perubahan = a change, from ubah.",
+      "ja": "perubahan ＝ 変更。ubah からできた名詞。",
+      "ja_en": "perubahan = a change, from ubah."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Ada dua perkara baharu yang perlu saya maklumkan tentang rancangan hari ini.",
+     "meaning": {
+      "en": "maklumkan = let people know.",
+      "ja": "maklumkan ＝ お知らせする。",
+      "ja_en": "maklumkan = let people know."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mbw-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Someone writes that they can't use the stairs",
+   "prompt": "Jawapan mana yang membantu?",
+   "options": [
+    {
+     "text": "Terima kasih kerana memaklumkan. Kami akan guna bilik di tingkat bawah.",
+     "meaning": {
+      "en": "terima kasih kerana = thank you for doing.",
+      "ja": "terima kasih kerana ＝ 〜してくれてありがとう。",
+      "ja_en": "terima kasih kerana = thank you for doing."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Ada apa-apa lagi yang boleh memudahkan anda pada hari itu?",
+     "meaning": {
+      "en": "memudahkan = make easier.",
+      "ja": "memudahkan ＝ 楽にする。",
+      "ja_en": "memudahkan = make easier."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Kenapa anda tidak boleh naik tangga?",
+     "meaning": {
+      "en": "Kenapa = why; it asks for private health details.",
+      "ja": "Kenapa ＝ なぜ。体の事情を聞くことになる。",
+      "ja_en": "Kenapa = why. It asks for private health details."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but too personal. Ask what helps, not why.",
+      "ja": "マレー語は正しいですが、立ち入りすぎです。理由ではなく、必要なことを聞きましょう。",
+      "ja_en": "Correct Malay but too personal. Ask what helps, not why."
+     },
+     "fix": "Adakah bilik di tingkat bawah sesuai untuk anda?"
+    }
+   ]
+  },
+  {
+   "id": "mbw-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki emails the participants",
+   "options": [
+    {
+     "text": "Terima kasih kerana mendaftar untuk bengkel hari Jumaat.",
+     "meaning": {
+      "en": "mendaftar = sign up.",
+      "ja": "mendaftar ＝ 申し込む。",
+      "ja_en": "mendaftar = sign up."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Bengkel itu telah dipindahkan di Bangunan C.",
+     "meaning": {
+      "en": "dipindahkan ke = moved to; a move needs ke.",
+      "ja": "dipindahkan ke ＝ 〜に移された。移動には ke。",
+      "ja_en": "dipindahkan ke = moved to. A move needs ke."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Moving goes to a place, so ke: dipindahkan ke Bangunan C.",
+      "ja": "移動先には ke を使います：dipindahkan ke Bangunan C。",
+      "ja_en": "A move goes to a place, so ke: dipindahkan ke Bangunan C."
+     },
+     "fix": "Bengkel itu telah dipindahkan ke Bangunan C."
+    },
+    {
+     "text": "Kami akan mengesahkan nombor bilik sebelum pukul lima petang ini.",
+     "meaning": {
+      "en": "mengesahkan = confirm.",
+      "ja": "mengesahkan ＝ 確定して知らせる。",
+      "ja_en": "mengesahkan = confirm."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese に marks both \"in\" (C棟にある) and \"to\" (C棟に移す), so di and ke get mixed.",
+    "ja": "日本語の「に」は「C棟にある」にも「C棟に移す」にも使うので、di と ke を混同しやすくなります。",
+    "ja_en": "Japanese ni marks both being in and moving to, so di and ke get mixed."
+   }
+  },
+  {
+   "id": "mbw-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Only one place is left in the morning group",
+   "options": [
+    {
+     "text": "Tinggal satu tempat sahaja untuk sesi pagi. Ada sesiapa yang selesa dengan sesi petang?",
+     "meaning": {
+      "en": "tinggal ... sahaja = only ... left.",
+      "ja": "tinggal ... sahaja ＝ 残りは〜だけ。",
+      "ja_en": "tinggal ... sahaja = only ... left."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Seorang sahaja boleh masuk sesi pagi. Tentukan sendiri.",
+     "meaning": {
+      "en": "Tentukan sendiri = decide it yourselves; it sounds uncaring.",
+      "ja": "Tentukan sendiri ＝ 自分たちで決めて。投げやりに聞こえる。",
+      "ja_en": "Tentukan sendiri = decide yourselves. Sounds uncaring."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it leaves them the problem. Give the fact, then ask kindly.",
+      "ja": "マレー語は正しいですが、問題を押しつけています。事実を伝えてから、やさしく聞きましょう。",
+      "ja_en": "Correct Malay but leaves them the problem. Give the fact, then ask kindly."
+     },
+     "fix": "Tinggal satu tempat untuk sesi pagi. Bagaimana kita boleh bahagikan?"
+    }
+   ]
+  }
  ]
 }

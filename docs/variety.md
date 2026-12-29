@@ -12,14 +12,14 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Kind | Questions | Concepts | Fewest per concept | Below 6 (allowlisted) |
 |---|---:|---:|---:|---:|
 | Focus grammar packs and trouble spots | 2286 | 206 | 6 | 0 (0) |
-| Lesson items | 1340 | 27 | 20 | 0 (0) |
+| Lesson items | 1550 | 27 | 23 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
 | Exam practice (reading and listening) | 1872 | 77 | 6 | 0 (0) |
 | Level Check | 1080 | 60 | 16 | 0 (0) |
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **7324** | **639** | | |
+| **All** | **7534** | **639** | | |
 
 ## Allowlist
 
@@ -240,33 +240,33 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Concept | Learnt language | Questions |
 |---|---|---:|
-| `slip:en:agreement` | English | 32 |
-| `slip:en:article` | English | 45 |
-| `slip:en:dropped_subject` | English | 31 |
-| `slip:en:false_friend` | English | 43 |
-| `slip:en:plural` | English | 39 |
-| `slip:en:preposition` | English | 88 |
-| `slip:en:register` | English | 72 |
-| `slip:en:tense` | English | 59 |
-| `slip:en:word_order` | English | 38 |
-| `slip:ja:aspect` | Japanese | 44 |
-| `slip:ja:conjugation` | Japanese | 60 |
-| `slip:ja:counter` | Japanese | 25 |
-| `slip:ja:false_friend` | Japanese | 40 |
-| `slip:ja:keigo` | Japanese | 43 |
-| `slip:ja:particle` | Japanese | 96 |
-| `slip:ja:register` | Japanese | 74 |
-| `slip:ja:transitivity` | Japanese | 44 |
-| `slip:ja:word_order` | Japanese | 20 |
-| `slip:ms:affix` | Malay | 41 |
-| `slip:ms:aspect` | Malay | 39 |
-| `slip:ms:false_friend` | Malay | 48 |
-| `slip:ms:negation` | Malay | 39 |
-| `slip:ms:passive` | Malay | 32 |
-| `slip:ms:plural` | Malay | 37 |
-| `slip:ms:preposition` | Malay | 86 |
-| `slip:ms:register` | Malay | 75 |
-| `slip:ms:word_order` | Malay | 50 |
+| `slip:en:agreement` | English | 37 |
+| `slip:en:article` | English | 49 |
+| `slip:en:dropped_subject` | English | 34 |
+| `slip:en:false_friend` | English | 45 |
+| `slip:en:plural` | English | 44 |
+| `slip:en:preposition` | English | 100 |
+| `slip:en:register` | English | 93 |
+| `slip:en:tense` | English | 69 |
+| `slip:en:word_order` | English | 46 |
+| `slip:ja:aspect` | Japanese | 51 |
+| `slip:ja:conjugation` | Japanese | 71 |
+| `slip:ja:counter` | Japanese | 27 |
+| `slip:ja:false_friend` | Japanese | 41 |
+| `slip:ja:keigo` | Japanese | 47 |
+| `slip:ja:particle` | Japanese | 111 |
+| `slip:ja:register` | Japanese | 94 |
+| `slip:ja:transitivity` | Japanese | 51 |
+| `slip:ja:word_order` | Japanese | 23 |
+| `slip:ms:affix` | Malay | 50 |
+| `slip:ms:aspect` | Malay | 44 |
+| `slip:ms:false_friend` | Malay | 50 |
+| `slip:ms:negation` | Malay | 44 |
+| `slip:ms:passive` | Malay | 35 |
+| `slip:ms:plural` | Malay | 39 |
+| `slip:ms:preposition` | Malay | 98 |
+| `slip:ms:register` | Malay | 95 |
+| `slip:ms:word_order` | Malay | 62 |
 
 ## Finish the email: gaps
 

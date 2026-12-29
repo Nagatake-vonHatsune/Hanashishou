@@ -2,6 +2,8 @@
 // Redo my mistakes; the end card lists the rules worth a second look.
 
 import { useMemo, useState } from 'preact/hooks';
+import { currentVoice } from '../app/say';
+import { pickForm } from './forms';
 import { href, useProfile } from '../app/hooks';
 import { t } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
@@ -23,7 +25,14 @@ export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; m
   // &topic= from a link narrows the round to one topic; an unknown topic is ignored (and said so below).
   const topicKnown = !!topic && Object.prototype.hasOwnProperty.call(pack.topics, topic);
   const pool = useMemo(() => (topicKnown ? pack.items.filter((i) => i.topic === topic) : pack.items), [pack, topic]);
-  const items = useMemo(() => pickRound(pool, band, mode, (u) => unitRecord(pack.id, u.id)), [round]);
+  // An item met before (on this device, or in an earlier round on this screen) may be asked another way: see forms.ts.
+  const [met] = useState(() => new Set<string>());
+  const { items, forms } = useMemo(() => {
+    const items = pickRound(pool, band, mode, (u) => unitRecord(pack.id, u.id));
+    const forms = items.map((it) => pickForm(it, met.has(it.id) || !!unitRecord(pack.id, it.id), { voice: !pack.practice && !!currentVoice() }));
+    items.forEach((it) => met.add(it.id));
+    return { items, forms };
+  }, [round]);
   const [i, setI] = useState(0);
   const [scores, setScores] = useState<number[]>([]);
   const [levelUp, setLevelUp] = useState<number | undefined>();
@@ -90,7 +99,7 @@ export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; m
       <p class="muted small" aria-live="polite">{modeLabel} · {t('games.progress', { n: i + 1, total: items.length })}</p>
       <progress class="focus-progress" max={items.length} value={i} />
       {levelUp && <LevelUp band={levelUp} />}
-      <GrammarItemView key={`${round}-${items[i].id}`} item={items[i]} pack={pack} onDone={done} review={i < scores.length} />
+      <GrammarItemView key={`${round}-${items[i].id}`} item={items[i]} pack={pack} onDone={done} review={i < scores.length} form={forms[i]} />
     </div>
   );
 }

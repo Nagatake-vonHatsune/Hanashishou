@@ -1730,5 +1730,211 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "msl-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Asking a client to sign a form",
+   "options": [
+    {
+     "text": "Boleh Puan tandatangan di sini?",
+     "meaning": {
+      "en": "Boleh Puan = could you, with her title.",
+      "ja": "Boleh Puan ＝ 敬称をつけた頼み方。",
+      "ja_en": "Boleh Puan = could you, with the title."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Tandatangan di sini.",
+     "meaning": {
+      "en": "Tandatangan di sini = sign here; fine on a form, an order in speech.",
+      "ja": "Tandatangan di sini ＝ ここに署名。書類ならよいが、口で言うと命令。",
+      "ja_en": "Tandatangan di sini = sign here. Fine on a form, an order in speech."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay on paper, but an order in speech. Ask with Boleh Puan.",
+      "ja": "書類ならよいですが、口で言うと命令です。Boleh Puan で頼みましょう。",
+      "ja_en": "Fine on paper, but an order in speech. Ask with Boleh Puan."
+     },
+     "fix": "Boleh Puan tandatangan di sini?"
+    }
+   ]
+  },
+  {
+   "id": "msl-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Asking whether a date can change",
+   "options": [
+    {
+     "text": "Bolehkah kami mengubahkan tarikh mesyuarat itu, Puan?",
+     "meaning": {
+      "en": "mengubah = change something; it already takes an object, so no -kan.",
+      "ja": "mengubah ＝ 〜を変える。目的語を取れるので -kan は不要。",
+      "ja_en": "mengubah = change something. It already takes an object, so no -kan."
+     },
+     "verdict": "wrong",
+     "error": "affix",
+     "note": {
+      "en": "Ubah takes meN- alone: mengubah tarikh.",
+      "ja": "ubah には meN- だけをつけます：mengubah tarikh。",
+      "ja_en": "Ubah takes meN- alone: mengubah tarikh."
+     },
+     "fix": "Bolehkah kami mengubah tarikh mesyuarat itu, Puan?"
+    },
+    {
+     "text": "Boleh kita ubah tarikh mesyuarat itu, Puan?",
+     "meaning": {
+      "en": "ubah = change; the root is fine in speech.",
+      "ja": "ubah ＝ 変える。話し言葉では語根でよい。",
+      "ja_en": "ubah = change. The root is fine in speech."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Sekiranya Puan tidak keberatan, bolehkah tarikh mesyuarat itu diubah?",
+     "meaning": {
+      "en": "sekiranya Puan tidak keberatan = if you don't mind.",
+      "ja": "sekiranya Puan tidak keberatan ＝ もしよろしければ。",
+      "ja_en": "sekiranya Puan tidak keberatan = if you don't mind."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "msl-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "A client asks for something you can't do on Monday",
+   "prompt": "Jawapan mana yang sopan?",
+   "options": [
+    {
+     "text": "Maaf, Puan, hari Isnin agak sukar bagi kami.",
+     "meaning": {
+      "en": "agak sukar bagi kami = rather hard for us; a soft no.",
+      "ja": "agak sukar bagi kami ＝ 私どもには少し難しい。やわらかい断り方。",
+      "ja_en": "agak sukar bagi kami = rather hard for us. A soft no."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Mohon maaf, Puan. Hari Isnin kami tidak dapat, tetapi hari Selasa boleh kami uruskan.",
+     "meaning": {
+      "en": "boleh kami uruskan = we can take care of it.",
+      "ja": "boleh kami uruskan ＝ こちらで手配できる。",
+      "ja_en": "boleh kami uruskan = we can take care of it."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Maaf, Puan. Hari Selasa boleh diuruskan oleh kami.",
+     "meaning": {
+      "en": "kami uruskan = with kami, the passive uses the root, not di-.",
+      "ja": "kami uruskan ＝ kami のときの受け身は di- ではなく語根。",
+      "ja_en": "kami uruskan = with kami the passive uses the root, not di-."
+     },
+     "verdict": "wrong",
+     "error": "passive",
+     "note": {
+      "en": "For saya and kami, put them before the root: boleh kami uruskan.",
+      "ja": "saya と kami は語根の前に置きます：boleh kami uruskan。",
+      "ja_en": "For saya and kami put them before the root: boleh kami uruskan."
+     },
+     "fix": "Maaf, Puan. Hari Selasa boleh kami uruskan."
+    }
+   ]
+  },
+  {
+   "id": "msl-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki emails a client about a visit",
+   "options": [
+    {
+     "text": "Selamat sejahtera, Puan Lim.",
+     "meaning": {
+      "en": "Selamat sejahtera = a formal greeting for any time.",
+      "ja": "Selamat sejahtera ＝ いつでも使える改まったあいさつ。",
+      "ja_en": "Selamat sejahtera = a formal greeting for any time."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Kami akan datang melawat ke Puan pada pukul 10 pagi esok.",
+     "meaning": {
+      "en": "melawat Puan = visit you; the person comes straight after melawat.",
+      "ja": "melawat Puan ＝ お訪ねする。melawat のすぐ後に人。",
+      "ja_en": "melawat Puan = visit you. The person follows melawat directly."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Melawat takes the person or place directly, with no ke.",
+      "ja": "melawat は ke なしで人や場所を直接置きます。",
+      "ja_en": "Melawat takes the person or place directly, no ke."
+     },
+     "fix": "Kami akan datang melawat Puan pada pukul 10 pagi esok."
+    },
+    {
+     "text": "Jika waktu ini kurang sesuai, mohon maklumkan kepada kami.",
+     "meaning": {
+      "en": "mohon maklumkan = please let us know; formal.",
+      "ja": "mohon maklumkan ＝ お知らせください（改まった言い方）。",
+      "ja_en": "mohon maklumkan = please let us know. Formal."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese marks the person you visit with に or を (お客様を訪問する), so an extra ke feels needed.",
+    "ja": "日本語は「お客様のところに行く」と「に」を使うので、ke を入れたくなります。",
+    "ja_en": "Japanese uses ni for going to a client, so learners want to add ke."
+   }
+  },
+  {
+   "id": "msl-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Your client asks for something you don't offer",
+   "options": [
+    {
+     "text": "Mohon maaf, perkhidmatan itu tidak kami sediakan, tetapi kami boleh cadangkan pilihan lain.",
+     "meaning": {
+      "en": "tidak kami sediakan = we don't provide it; formal passive.",
+      "ja": "tidak kami sediakan ＝ ご用意していない。改まった受け身。",
+      "ja_en": "tidak kami sediakan = we don't provide it. Formal passive."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Kami tak buat itu.",
+     "meaning": {
+      "en": "Kami tak buat itu = we don't do that; no apology and no other way.",
+      "ja": "Kami tak buat itu ＝ それはやっていない。おわびも代案もない。",
+      "ja_en": "Kami tak buat itu = we don't do that. No apology, no alternative."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay between friends, but it closes the door on a client.",
+      "ja": "友だちならよいですが、お客様には突き放した言い方です。",
+      "ja_en": "Fine between friends, but it closes the door on a client."
+     },
+     "fix": "Mohon maaf, perkhidmatan itu tidak kami sediakan."
+    }
+   ]
+  }
  ]
 }

@@ -1771,5 +1771,211 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mbt-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Fixing the order of speakers",
+   "options": [
+    {
+     "text": "Ravi bercakap dahulu, kemudian giliran saya.",
+     "meaning": {
+      "en": "giliran saya = my turn.",
+      "ja": "giliran saya ＝ 私の番。",
+      "ja_en": "giliran saya = my turn."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Ravi mencakap dahulu, kemudian giliran saya.",
+     "meaning": {
+      "en": "bercakap = speak; cakap takes ber-, not meN-.",
+      "ja": "bercakap ＝ 話す。cakap には meN- ではなく ber-。",
+      "ja_en": "bercakap = speak. Cakap takes ber-, not meN-."
+     },
+     "verdict": "wrong",
+     "error": "affix",
+     "note": {
+      "en": "Speaking has no object, so the verb is bercakap.",
+      "ja": "「話す」は目的語がないので bercakap です。",
+      "ja_en": "Speaking has no object, so bercakap."
+     },
+     "fix": "Ravi bercakap dahulu, kemudian giliran saya."
+    }
+   ]
+  },
+  {
+   "id": "mbt-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "A teammate's slides are late",
+   "options": [
+    {
+     "text": "Mana slaid awak? Semua orang tunggu.",
+     "meaning": {
+      "en": "Mana slaid awak = where are your slides; it sounds angry.",
+      "ja": "Mana slaid awak ＝ スライドはどこ？怒って聞こえる。",
+      "ja_en": "Mana slaid awak = where are your slides. Sounds angry."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it blames Ken in front of everyone. Ask how it is going.",
+      "ja": "マレー語は正しいですが、皆の前で責めています。進み具合を聞きましょう。",
+      "ja_en": "Correct Malay but blames Ken publicly. Ask how it's going."
+     },
+     "fix": "Hai Ken, macam mana dengan slaid itu? Perlu bantuan?"
+    },
+    {
+     "text": "Hai Ken, boleh hantar slaid itu sebelum pukul tiga?",
+     "meaning": {
+      "en": "sebelum pukul tiga = before three; a clear deadline.",
+      "ja": "sebelum pukul tiga ＝ 3時までに。はっきりした期限。",
+      "ja_en": "sebelum pukul tiga = before three. A clear deadline."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Hai Ken, macam mana dengan slaid itu? Kalau perlu bantuan, beritahu saya, ya.",
+     "meaning": {
+      "en": "macam mana dengan = how is it going with.",
+      "ja": "macam mana dengan ＝ 〜はどうなっていますか。",
+      "ja_en": "macam mana dengan = how is it going with."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mbt-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "One teammate can't come on the day",
+   "prompt": "Rancangan mana yang sesuai?",
+   "options": [
+    {
+     "text": "Kalau Ken tidak dapat datang, saya akan bentangkan bahagiannya.",
+     "meaning": {
+      "en": "bahagiannya = his part; -nya points back to Ken.",
+      "ja": "bahagiannya ＝ ケンの担当。-nya がケンを指す。",
+      "ja_en": "bahagiannya = his part. -nya points to Ken."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Sekiranya Ken ada hal lain, Yuki boleh mengambil alih.",
+     "meaning": {
+      "en": "mengambil alih = take over.",
+      "ja": "mengambil alih ＝ 引き継ぐ。",
+      "ja_en": "mengambil alih = take over."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Kalau datang Ken tidak dapat, saya akan bentangkan bahagiannya.",
+     "meaning": {
+      "en": "Ken tidak dapat datang = person, tidak dapat, then the verb.",
+      "ja": "Ken tidak dapat datang ＝ 人、tidak dapat、動詞の順。",
+      "ja_en": "Ken tidak dapat datang = person, tidak dapat, then verb."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "After kalau, keep the normal order: Ken tidak dapat datang.",
+      "ja": "kalau の後も普通の語順です：Ken tidak dapat datang。",
+      "ja_en": "After kalau keep normal order: Ken tidak dapat datang."
+     },
+     "fix": "Kalau Ken tidak dapat datang, saya akan bentangkan bahagiannya."
+    }
+   ]
+  },
+  {
+   "id": "mbt-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki writes the plan in the group chat",
+   "options": [
+    {
+     "text": "Hai semua, ini rancangan untuk hari Khamis.",
+     "meaning": {
+      "en": "ini = here is; it shows the plan.",
+      "ja": "ini ＝ これが〜です。予定を示す。",
+      "ja_en": "ini = here is. It shows the plan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Kita akan berlatih dua kali dari mula hingga akhir.",
+     "meaning": {
+      "en": "dari mula hingga akhir = from start to end.",
+      "ja": "dari mula hingga akhir ＝ 最初から最後まで。",
+      "ja_en": "dari mula hingga akhir = from start to end."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Selepas itu, setiap orang boleh beri advice.",
+     "meaning": {
+      "en": "cadangan or nasihat = the Malay words; advice is only English.",
+      "ja": "cadangan、nasihat ＝ マレー語の言葉。advice は英語のまま。",
+      "ja_en": "cadangan, nasihat = the Malay words. Advice is English."
+     },
+     "verdict": "wrong",
+     "error": "false_friend",
+     "note": {
+      "en": "アドバイス is a loanword in Japanese, not in Malay. Say cadangan or nasihat.",
+      "ja": "「アドバイス」は日本語では外来語ですが、マレー語にはありません。cadangan か nasihat です。",
+      "ja_en": "Adobaisu is a loanword in Japanese but not in Malay. Say cadangan or nasihat."
+     },
+     "fix": "Selepas itu, setiap orang boleh beri cadangan."
+    }
+   ],
+   "l1": {
+    "en": "アドバイス is everyday Japanese, so it feels as if every language would know it.",
+    "ja": "「アドバイス」は日本語で毎日使うので、どの言語でも通じる気がします。",
+    "ja_en": "Adobaisu is everyday Japanese, so it feels known in every language."
+   }
+  },
+  {
+   "id": "mbt-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Suggesting a change to a teammate's slide",
+   "options": [
+    {
+     "text": "Carta ini menarik. Mungkin lebih jelas kalau warnanya dikurangkan sedikit.",
+     "meaning": {
+      "en": "mungkin lebih jelas kalau = it might be clearer if.",
+      "ja": "mungkin lebih jelas kalau ＝ 〜したらもっと分かりやすいかも。",
+      "ja_en": "mungkin lebih jelas kalau = it might be clearer if."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Warna terlalu banyak. Betulkan.",
+     "meaning": {
+      "en": "Betulkan = fix it; an order to a teammate.",
+      "ja": "Betulkan ＝ 直して。仲間への命令。",
+      "ja_en": "Betulkan = fix it. An order to a teammate."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it sounds like a boss. Say one good thing, then suggest.",
+      "ja": "マレー語は正しいですが、上司のようです。よい点を1つ言ってから提案しましょう。",
+      "ja_en": "Correct Malay but sounds like a boss. Praise one thing, then suggest."
+     },
+     "fix": "Carta ini menarik. Boleh kita kurangkan warnanya sedikit?"
+    }
+   ]
+  }
  ]
 }
