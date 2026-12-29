@@ -2,6 +2,9 @@
 // Rounds draw from every pack in the language being learnt, near the student's level. Results only tune the
 // quiz-mode weighting; they do not add words to the spaced-repetition deck or move the level.
 
+import { classAnswer } from '../classlog';
+import { ui3, useClassActivity } from '../classlog/screens';
+import { plain } from '../i18n/text';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex, loadPack } from '../content/loader';
@@ -143,6 +146,7 @@ function Score({ right, total, onAgain }: { right: number; total: number; onAgai
 function QuizRun({ mode, packs, band, allLevels }: { mode: ModeChoice; packs: PackData[]; band: Band; allLevels: boolean }) {
   const profile = useProfile();
   const pool = useMemo(() => quizPool(packs, mode, band, allLevels), [packs, mode, band, allLevels]);
+  useClassActivity({ kind: 'words', ref: `game:${mode}`, title: ui3(`vocab.mode.${mode}`) });
   const all = useMemo(() => Object.assign({}, ...packs.map((p) => p.vocab)) as Record<string, VocabCard>, [packs]);
   const [round, setRound] = useState(0);
   const items = useMemo(() => shuffled(pool).slice(0, ROUND), [pool, round]);
@@ -167,6 +171,7 @@ function QuizRun({ mode, packs, band, allLevels }: { mode: ModeChoice; packs: Pa
 function TileRun({ type, packs }: { type: TileGame; packs: PackData[] }) {
   const profile = useProfile();
   const pool = useMemo(() => shuffled(tilePool(packs, type)), [packs, type]);
+  useClassActivity({ kind: 'patterns', ref: `game:${type}`, title: ui3(minigames[type].title) });
   const [i, setI] = useState(0);
   const [inRound, setInRound] = useState<MinigameResult[]>([]);
   const perRound = Math.min(5, pool.length);
@@ -187,6 +192,7 @@ function TileRun({ type, packs }: { type: TileGame; packs: PackData[] }) {
             data={item.data}
             hint={bi(`game.${item.id}.hint`, profile.settings.supportLang, item.packId)}
             onDone={(r: MinigameResult) => {
+              if ('target' in item.data) classAnswer({ id: `game:${item.packId}/${item.id}`, ok: !r.mistakes.length, text: plain(item.data.target) });
               setInRound([...inRound, r]);
               setI(i + 1);
             }}
@@ -236,6 +242,7 @@ function PhraseRun({ packs }: { packs: PackData[] }) {
   const pool = useMemo(() => shuffled(phrasesFor(target).filter((p) => phrasePuzzle(p))), [target]);
   const [i, setI] = useState(0);
   const [inRound, setInRound] = useState<MinigameResult[]>([]);
+  useClassActivity(pool.length ? { kind: 'patterns', ref: 'game:phrases', title: ui3('games.phrases') } : null);
   const Game = minigames.sentence_builder.component;
   if (!pool.length) return <EmptyRound title={`${ICON.phrases} ${t('games.phrases')}`} text={t('games.phrases.none')} />;
   const perRound = Math.min(PER_ROUND, pool.length);
@@ -275,6 +282,7 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
   const [round] = useState(() => dueMistakesFor(target).filter((m) => m.kind !== 'game' || m.concept || packs.find((p) => p.id === m.packId)?.minigames[m.gameId]).slice(0, PER_ROUND));
   const [i, setI] = useState(0);
   const [right, setRight] = useState(0);
+  useClassActivity(round.length ? { kind: 'review', ref: 'game:mistakes', title: ui3('games.mistakes') } : null);
   if (!round.length) return <EmptyRound title={`${ICON.mistakes} ${t('games.mistakes')}`} text={t('games.mistakes.none')} />;
   const done = i >= round.length;
   const m = round[Math.min(i, round.length - 1)];

@@ -1,6 +1,7 @@
 // Warm-up game (Home): six friendly gap-fill questions from the vocabulary cards, starting one band below the
 // student's level and climbing gently (src/warmup). Builds confidence and gives a feel for the game.
 
+import { ui3, useClassActivity } from '../classlog/screens';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex, loadPack } from '../content/loader';
@@ -30,6 +31,7 @@ export function WarmupGame() {
 
 function WarmupRun({ packs, level, onAgain }: { packs: PackData[]; level: Band; onAgain: () => void }) {
   const profile = useProfile();
+  useClassActivity({ kind: 'game', ref: 'warmup', title: ui3('warmup.title') });
   const pool = useMemo(
     () => packs.flatMap((p) => Object.entries(p.vocab).filter(([, c]) => availableModes(c).includes('best_word')).map(([word, card]) => ({ word, packId: p.id, card }))),
     [packs],

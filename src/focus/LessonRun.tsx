@@ -17,6 +17,8 @@ import { DEFAULT_TIMER, TALK_TIMERS, tx, txIn } from './logic';
 import { exitCheck, flatten, isItem, lessonItems, notRight, reorderPractice, stageStarts } from './lesson';
 import { lessonConcept } from '../concepts';
 import { clearLessonPos, lessonPos, recordScored, recordTalk, saveLessonPos } from './record';
+import { classFocus } from '../classlog/items';
+import { useClassActivity } from '../classlog/screens';
 import { useFocusKeys } from './keys';
 import { BandChips, FocusHeader, LevelUp, useFocusView } from './ui';
 import { cefr, ErrorChip, LessonItemView, Say } from './LessonItem';
@@ -249,13 +251,14 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
   const go = (n: number) => { setI(Math.max(0, Math.min(flat.length, n))); window.scrollTo(0, 0); };
   const next = () => go(i + 1);
   /** An item or talk step finished. Recorded once (going back shows it answered and does not record again). */
-  const finish = (id: string, band: number, score: number) => {
+  const finish = (id: string, band: number, score: number, said?: string | null) => {
     if (scores[id] === undefined) {
       // Lesson items feed the level as minigame accuracy, and one that did not go perfectly (a wrong or a blunt pick)
       // goes to Redo my mistakes. After a reload, an item recorded before it is scored again but not recorded twice.
       if (!recorded.includes(id)) {
         const item = lessonItems(lesson).find((x) => x.item.id === id)?.item;
         const r = recordScored(lesson.id, id, band as never, score, { record, lesson: true, ...(item ? { concept: lessonConcept(currentTarget(), item) } : {}) });
+        if (item) classFocus({ pack: lesson.id, item, score, said, record, concept: lessonConcept(currentTarget(), item), lesson: true });
         if (r.levelUp) setLevelUp(r.levelUp);
         setRecorded([...recorded, id]);
       }
@@ -275,6 +278,7 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
   });
 
   const title = `${lesson.icon} ${txIn(lesson.title, ui)}`;
+  useClassActivity({ kind: 'grammar', ref: `lesson:${lesson.id}`, title: lesson.title }, [{ id: `lesson:${lesson.id}`, type: 'point', text: txIn(lesson.title, 'en'), meaning: lesson.goal }]);
   const back = lesson.pack ? href.focus(lesson.pack) : href.focus();
   const elapsed = cur ? Math.max(0, (now - (opened[cur.stage] ?? now)) / 1000) : 0;
   const items = lesson.stages.flatMap((s) => s.steps.filter(isItem));
@@ -313,7 +317,7 @@ export function LessonRun({ lesson, meta }: { lesson: Lesson; meta: LessonMeta }
         />
       ) : (
         isItem(step as never) && (
-          <LessonItemView key={`${run}-${i}`} item={step as never} review={scores[step!.id] !== undefined} onDone={(s) => finish(step!.id, (step as { band: number }).band, s)} />
+          <LessonItemView key={`${run}-${i}`} item={step as never} review={scores[step!.id] !== undefined} onDone={(s, said) => finish(step!.id, (step as { band: number }).band, s, said)} />
         )
       )}
       {!done && (

@@ -3,12 +3,15 @@
 import { getProfile, MAX_EXAM_RUNS, update, type ExamRun } from '../store';
 import { missExam, missFocus, rightOnConcept } from '../mistakes';
 import { examConcept } from '../concepts';
+import { classResult } from '../classlog';
+import { classExam, classMixed } from '../classlog/items';
 import type { ExamSet } from './types';
 import type { MixedQuestion } from './mixed';
 import { mockSeconds, scoreMock, type MockState } from './mock';
 import type { TargetLang } from '../content/types';
 
 export function saveRun(run: ExamRun, setIds: string[]) {
+  classResult({ right: run.right, total: run.total });
   update('exam', (e) => {
     const seen = { ...(e?.seen ?? {}) };
     for (const id of setIds) seen[id] = run.at;
@@ -26,6 +29,7 @@ export const examSeen = () => getProfile().exam?.seen ?? {};
  * Questions left unanswered (a timed run that ran out) are not counted either way.
  */
 export function recordExamAnswers(sets: ExamSet[], answers: Record<string, number>, target: TargetLang = 'en') {
+  classExam(sets, answers);
   for (const set of sets)
     for (const q of set.questions) {
       const a = answers[q.id];
@@ -95,6 +99,7 @@ export function saveMixedTest(questions: MixedQuestion[], answers: Record<string
   } catch {
     /* storage blocked: the profile's copy (if any) still applies */
   }
+  classMixed(questions, answers, run, opts.record);
   if (!opts.record) return;
   const target = opts.target ?? 'en';
   update('exam', (e) => ({ ...e, runs: [run, ...(e?.runs ?? [])].slice(0, MAX_EXAM_RUNS), seen: e?.seen ?? {}, lastMixed: ids }));

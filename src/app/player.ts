@@ -8,6 +8,8 @@ import { TagSet, parseGame, parseNote, type NoteTag } from '../engine/tags';
 import { choiceValue, SPEAK_VALUES, type Signal, type SpeakRating } from '../level';
 import { applySignal } from './signals';
 import { checkRecall, words, type Note, type RecallCheck } from '../notepad';
+import { classAnswer, classCover } from '../classlog';
+import { plain } from '../i18n/text';
 import { evaluate, type EvalResult, type SessionRecord } from '../evaluator';
 import { canSpeakAloud, currentTarget, getProfile, sceneKey, update } from '../store';
 import { addToDeck } from '../vocab/deck';
@@ -288,6 +290,8 @@ export class Player {
       const correct = choice.tags.has('correct');
       this.signal({ kind: 'recall', value: correct ? 1 : 0 });
       const label = this.lastTags.get('recall') ?? '';
+      const right = this.interaction.choices.find((c) => c.tags.has('correct'))?.text;
+      classAnswer({ id: `recall:${this.o.packId}/${this.o.episode.id}/${label}`, ok: correct, text: this.lastText, answer: choice.text, ...(right ? { right } : {}) });
       this.items.push({ id: uid(), kind: 'recall-result', correct, label });
       const where = { target: currentTarget(), packId: this.o.packId, episodeId: this.o.episode.id, sceneId: this.scene.id, label };
       // A right answer clears an earlier miss once some time has passed (not the retry straight after a miss).
@@ -298,6 +302,7 @@ export class Player {
       }
     } else if (lvl) {
       this.signal({ kind: 'choice', value: Math.max(0, choiceValue(lvl, band) - (late ? Player.LATE_PENALTY : 0)), lvl, stretch });
+      classCover({ id: `line:${choice.text}`, type: 'pattern', text: choice.text });
       this.session.picks.push({ sceneId: this.scene.id, text: choice.text, ladder: choice.tags.get('ladder'), lvl, tone: choice.tags.get('tone'), stretch });
     }
     const who = this.lastSpeaker();
@@ -351,6 +356,7 @@ export class Player {
     // Concept: the minigame type (scene-game:<lang>:<type>); Redo asks another game of that type.
     const data = this.o.pack.minigames[gameId];
     const concept = data ? sceneGameConcept(currentTarget(), data) : undefined;
+    if (data && 'target' in data && typeof data.target === 'string') classAnswer({ id: `game:${this.o.packId}/${gameId}`, ok: !result.mistakes.length, text: plain(data.target) });
     if (result.mistakes.length) missGame({ target: currentTarget(), packId: this.o.packId, episodeId: this.o.episode.id, gameId, ...(concept ? { concept } : {}) });
     else if (concept) rightOnConcept(currentTarget(), concept, `${this.o.packId}/${gameId}`);
     this.items.push({ id: uid(), kind: 'game-result', score: result.score, mistakes: result.mistakes.length });

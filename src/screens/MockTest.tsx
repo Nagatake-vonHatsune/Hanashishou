@@ -2,6 +2,7 @@
 // clock. It can be paused, or left and finished another day: every answer is saved on the device as it is given. No answers
 // until the end; then results by part and by idea, weakest first, and a review of every miss. Never a test-score number.
 
+import { ui3, useClassActivity } from '../classlog/screens';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { stopAll } from '../app/say';
@@ -110,6 +111,7 @@ function MockPaused({ state, sets, onResume, onEnd, onDrop }: { state: MockState
 function MockRun({ state, sets, onChange, onPause, onFinish }: { state: MockState; sets: ExamSet[]; onChange: (s: MockState) => void; onPause: (s: MockState) => void; onFinish: (s: MockState) => void }) {
   const section = state.section;
   const mine = useMemo(() => sectionSets(sets, section), [sets, section]);
+  useClassActivity({ kind: 'exam', ref: 'exam:mock', title: ui3('exam.kind.mock') });
   const [left, setLeft] = useState(state.left[section]);
   const now = useRef({ state, left }); // what the clock and the page's own events read
   now.current.state = state;

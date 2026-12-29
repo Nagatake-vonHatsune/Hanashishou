@@ -14,6 +14,8 @@ import type { SpeakRating } from '../level';
 import type { BuyTimePhrase } from '../content/types';
 import { DEFAULT_TIMER, TALK_TIMERS, txIn, type RoundMode } from './logic';
 import { recordTalk } from './record';
+import { classCover } from '../classlog';
+import { useClassActivity } from '../classlog/screens';
 import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, nextUnitHref, useFocusView } from './ui';
 import { FOCUS_BANDS, type FocusPackMeta, type TalkCard, type TalkPack } from './types';
@@ -35,6 +37,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
   const sl = profile.settings.supportLang;
   const ui = profile.settings.uiLang;
   const timer = useTimer();
+  useClassActivity({ kind: 'talk', ref: `focus:${pack.id}/${card.id}`, title: card.topic });
   const [step, setStep] = useState<Step>('prepare');
   const [left, setLeft] = useState(0);
   const [rated, setRated] = useState<SpeakRating | null>(null);
@@ -66,6 +69,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
     if (!rated) {
       // Class view saves no attempt for the device's learner unless the Record switch is on.
       const res = recordTalk(pack.id, card.id, card.band, r, { record });
+      classCover({ id: `talk:${card.id}`, type: 'text', text: txIn(card.topic, 'en'), meaning: card.topic });
       if (res.levelUp) setLevelUp(res.levelUp);
     }
     setRated(r);

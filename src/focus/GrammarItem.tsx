@@ -59,7 +59,8 @@ function AllWhys({ options, label }: { options: Option[]; label: (o: Option) => 
 export interface ItemProps<I> {
   item: I;
   pack?: GrammarPack;
-  onDone: (score: number) => void;
+  /** `said`: the first answer given, for the class record (src/classlog); null: the answer was shown without one; left out: not in words. */
+  onDone: (score: number, said?: string | null) => void;
   /** Stepping back to an item already done: shown with the answer, scored by nobody. */
   review?: boolean;
 }
@@ -80,7 +81,7 @@ function Choose({ item, onDone, review }: ItemProps<TaskOf<'choose'>>) {
     setTried([...tried, i]);
   };
   const last = tried[tried.length - 1];
-  const finish = () => solved && onDone(itemScore(item, { firstTry: tried[0] === 0 && !revealed }));
+  const finish = () => solved && onDone(itemScore(item, { firstTry: tried[0] === 0 && !revealed }), tried.length ? plain(item.options[tried[0]].text) : null);
   const [before, after] = item.prompt.split('___');
   useFocusKeys({
     choose: (n) => order[n] !== undefined && pick(order[n]),
@@ -144,7 +145,7 @@ function Fix({ item, onDone, review }: ItemProps<TaskOf<'fix'>>) {
   const label = (o: Option) => (o.text === '' ? t('focus.fix.delete', { word: parts.tokens[parts.wrong] }) : o.text);
   const tap = (i: number) => !found && !taps.includes(i) && setTaps([...taps, i]);
   const pick = (i: number) => found && !solved && !tried.includes(i) && setTried([...tried, i]);
-  const finish = () => solved && onDone(itemScore(item, { foundFirst: taps[0] === parts.wrong, fixedFirst: tried[0] === 0 && !revealed }));
+  const finish = () => solved && onDone(itemScore(item, { foundFirst: taps[0] === parts.wrong, fixedFirst: tried[0] === 0 && !revealed }), tried.length ? plain(label(item.options[tried[0]])) : taps.length ? plain(parts.tokens[taps[0]]) : null);
   useFocusKeys({
     choose: (n) => (found ? order[n] !== undefined && pick(order[n]) : undefined),
     enter: finish,
@@ -225,9 +226,9 @@ function Build({ item, onDone, review }: ItemProps<TaskOf<'build'>>) {
     setScore(0);
   };
   useFocusKeys({
-    enter: () => score !== null && onDone(score),
+    enter: () => score !== null && onDone(score, revealed ? null : undefined),
     reveal,
-    next: () => (score !== null ? onDone(score) : reveal()),
+    next: () => (score !== null ? onDone(score, revealed ? null : undefined) : reveal()),
     play: () => void (score !== null && say(plain(item.target))),
   });
   return score === null ? (
@@ -237,7 +238,7 @@ function Build({ item, onDone, review }: ItemProps<TaskOf<'build'>>) {
       {revealed && <span class="verdict">👁 {t('focus.revealed')}</span>}
       <p class="focus-full" lang={currentTarget()}><Furi text={plain(item.target)} /> <SpeakButtons text={plain(item.target)} /></p>
       <Rule item={item} />
-      <button type="button" class="btn primary" onClick={() => onDone(score)} data-testid="focus-next">{t('focus.next')}</button>
+      <button type="button" class="btn primary" onClick={() => onDone(score, revealed ? null : undefined)} data-testid="focus-next">{t('focus.next')}</button>
     </div>
   );
 }
@@ -263,7 +264,7 @@ function Listen({ item, onDone, review }: ItemProps<TaskOf<'listen'>>) {
     setTried([...tried, i]);
   };
   const last = tried[tried.length - 1];
-  const finish = () => solved && onDone(itemScore(item, { firstTry: tried[0] === target && !revealed }));
+  const finish = () => solved && onDone(itemScore(item, { firstTry: tried[0] === target && !revealed }), tried.length ? plain(item.options[tried[0]].text) : null);
   useFocusKeys({
     choose: (n) => order[n] !== undefined && pick(order[n]),
     enter: finish,

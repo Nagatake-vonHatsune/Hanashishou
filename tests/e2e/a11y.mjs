@@ -63,6 +63,9 @@ const SCREENS = [
   ['arena-prompt', '#/arena/prompt'],
   ['settings', '#/settings'],
   ['voice', '#/voice'],
+  ['students', '#/students'],
+  ['student', '#/students/me'],
+  ['class-report', '#/students/me/a11y-1'],
 ];
 
 // Screens only learners of Japanese or Malay see.
@@ -129,6 +132,31 @@ const putSettings = (page, patch) =>
     patch,
   );
 
+/** A class kept for the device's learner, so the students screens have something to show. */
+const CLASSES = [{
+  id: 'a11y-1', v: 1, app: 'hanashishou', lang: 'en', sid: 'p-a11y', startedAt: '2026-12-26T02:00:00.000Z', endedAt: '2026-12-26T02:45:00.000Z', minutes: 45, note: 'A note.', next: 'The next scene.',
+  activities: [{
+    kind: 'grammar', ref: 'focus:tenses', title: { en: 'Tenses', ja: '時制', ms: 'Kala' }, at: '2026-12-26T02:00:00.000Z', seconds: 600, asked: 4, right: 3,
+    covered: [{ id: 'w', type: 'word', text: 'keen', meaning: { en: 'eager', ja: '熱心な', ms: 'berminat' } }, { id: 'p', type: 'pattern', text: 'I went home.' }],
+    mistakes: [{ id: 'p', text: 'I went home.', answers: ['goed', null], right: 'went', times: 2 }],
+  }],
+}];
+const putClasses = (page) =>
+  page.evaluate(
+    (cs) =>
+      new Promise((resolve, reject) => {
+        const open = indexedDB.open('hanashishou-students');
+        open.onupgradeneeded = () => open.result.createObjectStore('kv');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const put = open.result.transaction('kv', 'readwrite').objectStore('kv').put(cs, 'classes:me');
+          put.onsuccess = () => (open.result.close(), resolve());
+          put.onerror = () => reject(put.error);
+        };
+      }),
+    CLASSES,
+  );
+
 async function reach(page, hash, how) {
   await page.evaluate((h) => (location.hash = h), hash);
   await page.waitForTimeout(600);
@@ -192,6 +220,7 @@ try {
     await page.goto(URL);
     await page.getByTestId('comfort').waitFor({ timeout: 10000 });
     await putSettings(page, { firstRunDone: true, theme: cfg.theme, uiLang: cfg.uiLang, contrast: cfg.contrast, ...(cfg.targetLang ? { targetLang: cfg.targetLang } : {}) });
+    await putClasses(page);
     await page.reload();
     await page.waitForTimeout(800);
     const screens = cfg.screens ?? SCREENS;

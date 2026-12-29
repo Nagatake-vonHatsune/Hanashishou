@@ -1,6 +1,7 @@
 // Vocabulary Trainer, standalone mode (SPEC 8.1): short daily reviews with spaced repetition, all quiz modes,
 // starter decks per setting and band, and a card view for every word.
 
+import { ui3, useClassActivity } from '../classlog/screens';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex, loadPack } from '../content/loader';
@@ -49,6 +50,7 @@ export function Vocabulary() {
     if (items.length) setView({ name: 'quiz', items });
   };
 
+  useClassActivity(view.name === 'quiz' ? { kind: 'words', ref: 'vocab', title: ui3('home.vocab') } : null);
   if (view.name === 'quiz') {
     return (
       <div class="screen vocab">

@@ -2,6 +2,8 @@
 // from both (src/kana/logic.ts). Phone or class view with the Focus keys. Practice only: the best score is kept with the
 // First steps chapters, nothing goes to the level or to Redo my mistakes. The list of sets is on First steps (Primer.tsx).
 
+import { classAnswer } from '../classlog';
+import { useClassActivity } from '../classlog/screens';
 import { useEffect, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { say, stopAll } from '../app/say';
@@ -96,6 +98,7 @@ function KanaSetRun({ bank, set }: { bank: KanaBank; set: KanaSet }) {
     window.scrollTo(0, 0);
   };
   useFocusKeys({ ...(round ? {} : { next: start }) });
+  useClassActivity({ kind: 'words', ref: `kana:${set.id}`, title: set.title }, set.words.map((w) => ({ id: `kana:${w.t}`, type: 'word' as const, text: w.t, ...(w.en ? { meaning: { en: w.en, ...(w.ms ? { ms: w.ms } : {}) } } : {}) })));
   const title = txIn(set.title, profile.settings.uiLang);
   return (
     <div class={cls} data-testid="kana-run">
@@ -217,7 +220,11 @@ function Ask({ q, onDone }: { q: KanaQuestion; onDone: (ok: boolean) => void }) 
   // Without a voice the sound is shown in letters, so the question can still be answered.
   const play = (slow = false) => setNoVoice(!say(q.target.t, slow));
   const pick = (n: number) => !solved && q.options[n] && !tried.includes(n) && setTried([...tried, n]);
-  const finish = () => solved && onDone(tried[0] === right && !revealed);
+  const finish = () => {
+    if (!solved) return;
+    if (tried.length) classAnswer({ id: `kana:${q.target.t}`, ok: tried[0] === right, text: `${q.target.t} (${q.target.r})`, ...(q.target.en ? { meaning: { en: q.target.en, ...(q.target.ms ? { ms: q.target.ms } : {}) } } : {}), answer: face(q.options[tried[0]], q.show), right: face(q.target, q.show) });
+    onDone(tried[0] === right && !revealed);
+  };
   useFocusKeys({
     choose: pick,
     enter: finish,

@@ -4,6 +4,8 @@
 // plays each recording once and gives feedback at the end. Listening is read by the device's voice (none: the words show).
 // Results stay on the device. Nothing here is an official score, and the screen says so.
 
+import { inEvery, useClassActivity } from '../classlog/screens';
+import { tIn } from '../i18n';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { currentVoice, sayTurns, stopAll } from '../app/say';
@@ -137,6 +139,7 @@ function MockCard({ bank }: { bank: ExamBank }) {
 function ExamRunScreen({ bank, kind, mode, onAgain }: { bank: ExamBank; kind: ExamKind; mode: ExamMode; onAgain: () => void }) {
   const sets = useMemo(() => shuffleSessionOptions(pickSession(bank, kind, examSeen())), [bank, kind]);
   const limit = timeLimit(sets);
+  useClassActivity({ kind: 'exam', ref: `exam:${kind}`, title: inEvery((l) => `${tIn(l, 'exam.title')} · ${tIn(l, `exam.kind.${kind}`)}`) });
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [started] = useState(() => Date.now());

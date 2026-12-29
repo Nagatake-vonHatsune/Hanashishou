@@ -36,12 +36,19 @@ import { loadVoices } from '../speech';
 import { t } from '../i18n';
 import { watchForPauses } from '../nudge/steps';
 import { ClassLessonScreen, loadClassPlace } from '../screens/ClassLesson';
+import { ClassIn, RecBar, Students, takeClassLink } from '../screens/Students';
+import { loadClass } from '../classlog';
+import { loadStudents } from '../store/students';
+
+/** Screens a link may open before the first-run steps: an episode, the import from Kata-Kata, and a teacher's students. */
+const SKIPS_ONBOARDING = new Set(['play', 'katakata', 'students', 'classin']);
 
 export function App() {
   const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const route = useRoute();
   const profile = useProfile();
+  if (route.name === 'classin') takeClassLink();
 
   const target = profile.settings.targetLang ?? 'en';
   const [loadedTarget, setLoadedTarget] = useState<string | null>(null);
@@ -50,6 +57,8 @@ export function App() {
     (async () => {
       try {
         await loadProfile();
+        await loadStudents();
+        await loadClass();
         void loadVoices();
         setReady(true);
       } catch (e) {
@@ -118,7 +127,7 @@ export function App() {
 
   let screen;
   // Arriving from Kata-Kata skips ahead to the import, so onboarding then starts with Malay already set.
-  if (!profile.settings.firstRunDone && route.name !== 'play' && route.name !== 'katakata') screen = <VoiceCheck onboarding />;
+  if (!profile.settings.firstRunDone && !SKIPS_ONBOARDING.has(route.name)) screen = <VoiceCheck onboarding />;
   else if (askTarget) screen = <TargetConfirm to={askTarget} current={target} onConfirm={() => confirmTarget(askTarget)} onCancel={cancelTarget} />;
   else
     switch (route.name) {
@@ -191,15 +200,22 @@ export function App() {
       case 'class':
         screen = <ClassLessonScreen id={route.id} print={route.print} key={`${route.id ?? 'list'}/${route.print ?? ''}`} />;
         break;
+      case 'students':
+        screen = <Students id={route.id} cls={route.cls} key={`${route.id ?? ''}/${route.cls ?? ''}`} />;
+        break;
+      case 'classin':
+        screen = <ClassIn />;
+        break;
       default:
         screen = <Home />;
     }
-  const onboarding = !profile.settings.firstRunDone && route.name !== 'play' && route.name !== 'katakata';
+  const onboarding = !profile.settings.firstRunDone && !SKIPS_ONBOARDING.has(route.name);
   const chipUrl = chip && !onboarding ? chipHref(chip.chip) : null;
   // A step opened from a class lesson: a chip back to the lesson (the place lives in the tab's session storage).
   const classPlace = !onboarding && route.name !== 'class' && route.name !== 'home' ? loadClassPlace() : null;
   return (
     <>
+      <RecBar />
       {chipUrl && chip && (
         <nav class="return-chip-bar">
           <a class="return-chip" href={chipUrl} rel="noopener" aria-label={t('link.back.aria')} data-testid="return-chip" data-concept={chip.chip.concept}>{t('link.back.katakata')}</a>

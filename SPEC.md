@@ -363,6 +363,10 @@ Use the browser's built-in Web Speech API (speech synthesis). Implementation req
 
 # 12. Technical architecture
 
+## 8.10 Students, class records and reports (Sam's request of 29 December 2026)
+
+Several students on one device, each with their own progress; a record of every class (what was done, covered and got wrong); a progress report and a class report, brief or detailed, in the three interface languages, as PDF or Excel. Routes `#/students`, `#/students/<id>`, `#/students/<id>/<class>`, `#/class-in`. No server: records leave the device only in a file or link the teacher makes. How it works, what counts and the files: docs/CLASS-REPORTS.md.
+
 ## 12.1 Stack (constraints for Claude Code)
 
 - **Static Progressive Web App:** HTML, CSS and JavaScript. Installable to the home screen. A service worker caches the app and all content packs for offline play. A file missing during a release answers 404 (`wrangler.jsonc`), so a half-updated copy is never kept; a page whose script or style fails drops the kept copies and opens again (`index.html`, `tests/e2e/half-update.mjs`).

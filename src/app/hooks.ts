@@ -38,7 +38,10 @@ export type Route =
   | { name: 'arena'; place?: string; partner?: string; from?: string }
   /** Class lessons: #/class, or #/class/<pack>/<chapter>/<part> (src/classlesson/plan.ts); …/print[/<kind>[-v]] is its booklet
    *  (src/screens/ClassPrint.tsx; print is '' for the default student copy). */
-  | { name: 'class'; id?: string; print?: string };
+  | { name: 'class'; id?: string; print?: string }
+  /** Students: #/students, #/students/<id>, #/students/<id>/<class>; a class sent from Kata-Kata: #/class-in?d=… (src/screens/Students.tsx). */
+  | { name: 'students'; id?: string; cls?: string }
+  | { name: 'classin' };
 
 /** The query string of a hash route (after the first "?"). */
 const hashQuery = (hash: string) => {
@@ -100,6 +103,10 @@ export function parseRoute(hash: string): Route {
       return { name: 'arena', place: parts[1], partner: parts[2], from: q.get('from') ?? undefined };
     case 'class':
       return { name: 'class', id: parts.length >= 4 ? parts.slice(1, 4).join('/') : undefined, ...(parts.length >= 5 && parts[4] === 'print' ? { print: parts[5] ?? '' } : {}) };
+    case 'students':
+      return { name: 'students', id: parts[1], cls: parts[2] };
+    case 'class-in':
+      return { name: 'classin' };
     case 'focus':
       {
       const link = parseLink(hash);
@@ -111,6 +118,7 @@ export function parseRoute(hash: string): Route {
 
 export const href = {
   home: () => '#/',
+  students: () => '#/students',
   browse: (pack?: string) => `#/browse${pack ? `?pack=${encodeURIComponent(pack)}` : ''}`,
   play: (packId: string, episodeId: string, opts: { sceneId?: string; resume?: boolean; pair?: boolean; up?: boolean } = {}) => {
     const q = new URLSearchParams();

@@ -3,6 +3,9 @@
 // Kata-Kata, which is the beginner course for Malay. A chapter goes phrases → patterns → dialogue → practice → your turn → where next. Phone or
 // class view (the Focus switch and keys); practice only, so no level signal and nothing for Redo my mistakes.
 
+import { classFocus } from '../classlog/items';
+import { useClassActivity } from '../classlog/screens';
+import { plain } from '../i18n/text';
 import { useEffect, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadPrimerChapter, loadPrimerIndex } from '../content/loader';
@@ -166,8 +169,9 @@ function ChapterRun({ ch, number, nextId }: { ch: PrimerChapterOut; number: numb
     window.scrollTo(0, 0);
   };
   const right = scores.filter((s) => s >= 1).length;
-  const done = (score: number) => {
+  const done = (score: number, said?: string | null) => {
     window.scrollTo(0, 0);
+    if (task >= scores.length) classFocus({ pack: `primer:${ch.id}`, item: ch.practice[task], score, said });
     if (task < scores.length) return setTask(task + 1); // a task stepped back to is not scored twice
     const next = [...scores, score];
     setScores(next);
@@ -182,6 +186,10 @@ function ChapterRun({ ch, number, nextId }: { ch: PrimerChapterOut; number: numb
     ...(practising ? { back: () => task > 0 && setTask(task - 1) } : { next: () => go(step + 1), back: () => go(step - 1) }),
   });
   const title = `${ch.icon} ${txIn(ch.title, ui)}`;
+  useClassActivity({ kind: 'words', ref: `primer:${currentTarget()}:${ch.id}`, title: ch.title }, [
+    ...ch.phrases.map((p) => ({ id: `primer:${p.text}`, type: 'word' as const, text: plain(p.text), meaning: p.gloss })),
+    ...ch.patterns.map((p) => ({ id: `primer:${p.frame}`, type: 'pattern' as const, text: plain(p.frame), meaning: p.note })),
+  ]);
   const ruby = useRuby(ch);
   return (
     <RubyContext.Provider value={ruby}>

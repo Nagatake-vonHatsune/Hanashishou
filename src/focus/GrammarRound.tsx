@@ -8,6 +8,8 @@ import { BilingualText } from '../nodes/BilingualText';
 import { pickRound, tx, txIn, type RoundMode } from './logic';
 import { recordScored, unitRecord } from './record';
 import { grammarConcept } from '../concepts';
+import { classFocus } from '../classlog/items';
+import { useClassActivity } from '../classlog/screens';
 import { GrammarItemView } from './GrammarItem';
 import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, useFocusView } from './ui';
@@ -28,6 +30,7 @@ export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; m
   const [levelUp, setLevelUp] = useState<number | undefined>();
   const ui = profile.settings.uiLang;
   const title = `${meta.icon} ${txIn(meta.title, ui)}`;
+  useClassActivity({ kind: 'grammar', ref: `focus:${pack.id}`, title: meta.title }, topicKnown ? [{ id: `focus:${pack.id}:${topic}`, type: 'point', text: txIn(pack.topics[topic!], 'en'), meaning: pack.topics[topic!] }] : []);
   const modeLabel = mode === 'mix' ? t('focus.mix') : bandLabel(mode);
   const topicNote = topic ? (
     topicKnown ? (
@@ -37,13 +40,14 @@ export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; m
     )
   ) : null;
 
-  const done = (score: number) => {
+  const done = (score: number, said?: string | null) => {
     window.scrollTo(0, 0);
     // An item stepped back to (← in class view) is shown again with its answer and is not recorded twice.
     if (i < scores.length) return setI(i + 1);
     const item = items[i];
     // Class view records nothing for the device's learner unless the Record switch is on.
     const r = recordScored(pack.id, item.id, item.band, score, { record, concept: grammarConcept(pack.id, item), ...(pack.practice ? { signal: false } : {}) });
+    classFocus({ pack: pack.id, item, score, said, record, concept: grammarConcept(pack.id, item) });
     if (r.levelUp) setLevelUp(r.levelUp);
     setScores([...scores, score]);
     setI(i + 1);

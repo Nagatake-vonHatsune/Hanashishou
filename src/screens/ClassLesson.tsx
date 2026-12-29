@@ -4,6 +4,7 @@
 // The plan is src/classlesson/plan.ts. The teacher's place is kept in the tab's session storage, never in the profile. Opening a
 // lesson turns class view on, so the Focus steps record nothing; episodes and the exam check still count for this device's learner.
 // …/print is the lesson's booklet on A4 (src/screens/ClassPrint.tsx).
+import { classAutoStart } from '../classlog';
 import { useEffect, useLayoutEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { CLASS_FIT, classLessons, goStage, parsePlace, placeFor, stepHref, type ClassLesson, type ClassPlace, type ClassStep } from '../classlesson/plan';
@@ -143,6 +144,7 @@ function LessonRun({ lesson, labels, uiLang, classView }: { lesson: ClassLesson;
   useEffect(() => {
     // Class view for the Focus steps: big text, and nothing recorded unless the Record switch is on.
     if (!classView) update('settings', (s) => ({ ...s, focusView: 'class' }));
+    classAutoStart(); // a student's class goes into their record
   }, []);
   useEffect(() => {
     const id = setInterval(() => setNow(Date.now()), 1000);
