@@ -1321,3 +1321,7 @@ mark.focus-sound { font-weight: 700; }
 .flag-fab:hover, .flag-fab:focus-visible { opacity: 1; }
 .flag-fab:focus-visible { outline: 3px solid var(--accent-3); outline-offset: 2px; }
 @media print { .flag-fab { display: none; } }
+
+/* «What's next» on an end screen (src/next). */
+.next-card { border-color: var(--accent); display: flex; flex-direction: column; gap: 8px; text-align: start; }
+.next-card > p { margin: 0; }

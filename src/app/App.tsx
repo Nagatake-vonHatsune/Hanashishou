@@ -75,11 +75,11 @@ export function App() {
   }, [ready, target]);
 
   // Return chip from Kata-Kata: set by a link that carries from/back, kept while the learner stays in that screen
-  // (any route of the same kind, e.g. Focus pack to round), dropped as soon as they leave it.
+  // (any route of the same kind, e.g. Focus pack to round), dropped as soon as they leave it. An episode's results are still the episode.
   const [chip, setChip] = useState<{ chip: ReturnChip; scope: string } | null>(null);
   useEffect(() => {
     const link = parseLink(location.hash);
-    setChip((cur) => (link.chip ? { chip: link.chip, scope: route.name } : cur && cur.scope === route.name ? cur : null));
+    setChip((cur) => (link.chip ? { chip: link.chip, scope: route.name } : cur && (cur.scope === route.name || (cur.scope === 'play' && route.name === 'results')) ? cur : null));
   }, [route]);
 
   const { uiLang, theme, textSize, contrast } = profile.settings;

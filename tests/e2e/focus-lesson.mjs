@@ -205,6 +205,8 @@ async function solo(browser) {
   check(stages.size >= 5, `all five parts visited (${[...stages].join(', ')})`);
   const exit = await page.getByTestId('lesson-exit-score').innerText();
   check(/5 of 5/.test(exit), `the exit check is scored (${exit})`);
+  await page.getByTestId('next-go').waitFor({ timeout: 5000 }).catch(() => undefined);
+  check((await page.locator('.lesson-summary .btn.primary').count()) === 1 && (await vis(page.getByTestId('next-go'))) && (await vis(page.getByTestId('end-home'))), 'the summary leads on to a related exercise, with Home beside it');
   const data = JSON.parse(await learnerData(page));
   const saved = Object.keys(data.focus?.units ?? {}).filter((k) => k.startsWith('tenses-lesson/'));
   check(saved.length >= 30, `the solo run saved the learner's results (${saved.length} units)`);
@@ -271,6 +273,7 @@ async function classView(browser, lessonId) {
     await key('ArrowRight'); // intro, model, talk (start → stop → models → next)
   }
   check(await vis(page.getByTestId('lesson-summary')), `the clicker reaches the summary (${presses} presses)`);
+  check(!(await vis(page.getByTestId('next-card'))), 'class view stays quiet: no next exercise is pushed');
   check(items >= 30, `the clicker went through every item (${items})`);
   check(revealedBeforeMove === items, `Next revealed each item before moving on (${revealedBeforeMove} of ${items})`);
   check(overflow === 0, `nothing wider than the screen (${overflow} screens overflowed)`);
