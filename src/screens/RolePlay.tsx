@@ -15,6 +15,7 @@ import { tx, txIn } from '../focus/logic';
 import type { Text3 } from '../focus/types';
 import { FocusHeader, toggleSupport, useFocusView, useWakeLock, ViewToggle } from '../focus/ui';
 import { cl, t } from '../i18n';
+import { HomeLink, NextCard, useNext } from '../next/NextCard';
 import { BilingualText } from '../nodes/BilingualText';
 import { rubyNodes } from '../nodes/Furigana';
 import { SceneImage } from '../nodes/SceneImage';
@@ -114,6 +115,7 @@ function Run({ rp, pack, packId, episodeId, nextId }: { rp: RolePlay; pack: Pack
   const [picked, setPicked] = useState<number | null>(null);
   const [went, setWent] = useState<'well' | 'hard' | null>(null);
   const [result, setResult] = useState<Aid>(aid);
+  const onward = useNext(phase === 'done' ? { kind: 'roleplay', id: `roleplay:${packId}/${episodeId}`, packId, episodeId } : null, isClass);
   const used = useRef<Aid | undefined>(undefined);
   const here = useRef<HTMLDivElement>(null);
   const options = useMemo(() => rp.catch.options.map((text, i) => ({ text, i })).sort(() => Math.random() - 0.5), [rp, phase === 'setup']);
@@ -357,10 +359,13 @@ function Run({ rp, pack, packId, episodeId, nextId }: { rp: RolePlay; pack: Pack
             <button type="button" class={`btn${went === 'hard' ? ' primary' : ''}`} aria-pressed={went === 'hard'} onClick={() => setWent('hard')} data-testid="rp-hard">😅 {t('roleplay.hard')}</button>
           </div>
           {went && <NextTry went={went} aid={result} onStart={start} />}
+          {/* The next try is the main button once the learner says how it went. */}
+          <NextCard next={onward} quiet={went === 'hard' || (went === 'well' && lessAid(result) !== result)} />
           <div class="row">
             <button type="button" class="btn" onClick={() => setPhase('setup')} data-testid="rp-again">🔁 {t('roleplay.again')}</button>
             {nextId && <a class="btn" href={href.rolePlay(packId, nextId)} data-testid="rp-next">{t('roleplay.next')} ▶</a>}
             <a class="btn" href={href.play(packId, episodeId)}>{t('roleplay.toScene')}</a>
+            <HomeLink />
           </div>
         </section>
       )}

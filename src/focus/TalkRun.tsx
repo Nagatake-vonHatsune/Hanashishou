@@ -18,6 +18,7 @@ import { classCover } from '../classlog';
 import { useClassActivity } from '../classlog/screens';
 import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, nextUnitHref, useFocusView } from './ui';
+import { HomeLink } from '../next/NextCard';
 import { FOCUS_BANDS, type FocusPackMeta, type TalkCard, type TalkPack } from './types';
 
 type Step = 'prepare' | 'speaking' | 'rate' | 'models';
@@ -208,6 +209,7 @@ export function TalkRun({ pack, meta, card, mode }: { pack: TalkPack; meta: Focu
           <div class="row">
             <button type="button" class="btn" onClick={() => setStep('speaking')} data-testid="talk-again">🔁 {t('focus.talk.again')}</button>
             <a class="btn primary" href={nextUnitHref(meta, pack, card.id, mode, profile.level.band)} data-testid="focus-next-unit">{t('focus.talk.next')}</a>
+            <HomeLink />
           </div>
           <p class="muted small">{t('focus.talk.tryAgainNote')}</p>
         </section>

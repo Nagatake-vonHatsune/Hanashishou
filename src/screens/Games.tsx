@@ -9,6 +9,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex, loadPack } from '../content/loader';
 import { bi, t } from '../i18n';
+import { HomeLink, NextCard, passOn, useNext } from '../next/NextCard';
 import { say } from '../app/say';
 import { update } from '../store';
 import { availableModes, QUIZ_MODES, type ModeChoice, type QuizMode } from '../vocab/quiz';
@@ -132,12 +133,16 @@ function Header({ title }: { title: string }) {
 }
 
 function Score({ right, total, onAgain }: { right: number; total: number; onAgain: () => void }) {
+  const onward = useNext({ kind: 'game' });
+  const good = passOn(right, total);
   return (
     <div class="card game-score" data-testid="game-score">
       <p class="big">{t('games.score', { right, total })}</p>
+      <NextCard next={onward} quiet={!good} />
       <div class="row">
-        <button type="button" class="btn primary" onClick={onAgain} data-testid="game-again">🔁 {t('games.again')}</button>
+        <button type="button" class={`btn${onward && good ? '' : ' primary'}`} onClick={onAgain} data-testid="game-again">🔁 {t('games.again')}</button>
         <a class="btn" href={href.games()}>{t('games.other')}</a>
+        <HomeLink />
       </div>
     </div>
   );
@@ -283,8 +288,9 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
   const [i, setI] = useState(0);
   const [right, setRight] = useState(0);
   useClassActivity(round.length ? { kind: 'review', ref: 'game:mistakes', title: ui3('games.mistakes') } : null);
+  const done = round.length > 0 && i >= round.length;
+  const onward = useNext(done ? { kind: 'redo', id: 'redo' } : null);
   if (!round.length) return <EmptyRound title={`${ICON.mistakes} ${t('games.mistakes')}`} text={t('games.mistakes.none')} />;
-  const done = i >= round.length;
   const m = round[Math.min(i, round.length - 1)];
   const next = (clean: boolean) => {
     if (clean) {
@@ -301,7 +307,11 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
         <div class="card game-score" data-testid="game-score">
           <p class="big">{t('games.score', { right, total: round.length })}</p>
           <p class="muted small">{t('games.mistakes.left', { n: dueMistakesFor(target, profile.mistakes).length })}</p>
-          <a class="btn" href={href.games()}>{t('games.other')}</a>
+          <NextCard next={onward} />
+          <div class="row">
+            <a class="btn" href={href.games()}>{t('games.other')}</a>
+            <HomeLink />
+          </div>
           <OneList />
         </div>
       ) : (

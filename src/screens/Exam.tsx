@@ -12,6 +12,7 @@ import { currentVoice, sayTurns, stopAll } from '../app/say';
 import { useVoices } from '../speech/useVoices';
 import { loadExamBank } from '../content/loader';
 import { t } from '../i18n';
+import { HomeLink, NextCard, passOn, useNext } from '../next/NextCard';
 import { currentTarget, type ExamRun } from '../store';
 import { tx, txIn } from '../focus/logic';
 import { BilingualText } from '../nodes/BilingualText';
@@ -392,6 +393,8 @@ function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { s
     if (answers[q.id] !== q.answer) misses.push({ n, set, q });
   }
   const guide = guideFor(pct);
+  const onward = useNext({ kind: 'exam', id: `exam:${kind}` });
+  const good = passOn(score.right, score.total);
   return (
     <div class="screen" data-testid="exam-results">
       <Head title={`📝 ${kindName(kind)}`} back={href.exam()} />
@@ -414,9 +417,11 @@ function ExamResults({ sets, answers, score, seconds, kind, mode, onAgain }: { s
           {misses.map((m) => <Miss key={m.q.id} {...m} answers={answers} />)}
         </section>
       )}
+      <NextCard next={onward} quiet={!good} />
       <div class="row">
         <a class="btn ghost" href={href.exam()} data-testid="exam-home-link">{t('exam.home')}</a>
-        <button type="button" class="btn primary" onClick={onAgain} data-testid="exam-again">{t('exam.again')}</button>
+        <button type="button" class={`btn${onward && good ? '' : ' primary'}`} onClick={onAgain} data-testid="exam-again">{t('exam.again')}</button>
+        <HomeLink />
       </div>
       <p class="muted small">{examText('exam.disclaimer')} {mode === 'timed' ? '' : t('exam.tryTimed')}</p>
     </div>

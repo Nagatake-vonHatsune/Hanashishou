@@ -13,11 +13,12 @@ import { useClassActivity } from '../classlog/screens';
 import { GrammarItemView } from './GrammarItem';
 import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, useFocusView } from './ui';
+import { HomeLink, NextCard, passOn, useNext } from '../next/NextCard';
 import type { FocusPackMeta, GrammarItem, GrammarPack } from './types';
 
 export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; meta: FocusPackMeta; mode: RoundMode; topic?: string }) {
   const profile = useProfile();
-  const { cls, record } = useFocusView();
+  const { cls, record, view } = useFocusView();
   const [round, setRound] = useState(0);
   // The learner's band when the round started: a level-up mid-round does not reshuffle the items.
   const [band] = useState(profile.level.band);
@@ -59,10 +60,13 @@ export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; m
     ...(items.length && i >= items.length ? { next: again, enter: again } : {}),
   });
 
+  const over = items.length > 0 && i >= items.length;
+  const onward = useNext(over ? { kind: 'grammar', id: `grammar:${pack.id}`, pack: pack.id } : null, view === 'class');
   if (!items.length) return <div class={cls}><FocusHeader title={title} back={href.focus(pack.id)} />{topicNote}<p class="card muted">{t('focus.empty')}</p></div>;
   if (i >= items.length) {
     const right = scores.filter((s) => s >= 1).length;
     const review = items.filter((_, n) => scores[n] < 1);
+    const good = passOn(right, items.length);
     return (
       <div class={cls}>
         <FocusHeader title={title} back={href.focus(pack.id)} />
@@ -71,10 +75,12 @@ export function GrammarRound({ pack, meta, mode, topic }: { pack: GrammarPack; m
           <p class="muted small">{t('focus.score.note')}</p>
           <LevelUp band={levelUp} />
           {review.length > 0 && <RuleReview items={review} pack={pack} />}
+          <NextCard next={onward} quiet={!good} />
           <div class="row">
-            <button type="button" class="btn primary" data-testid="focus-again" onClick={again}>🔁 {t('focus.again')}</button>
+            <button type="button" class={`btn${onward && good ? '' : ' primary'}`} data-testid="focus-again" onClick={again}>🔁 {t('focus.again')}</button>
             <a class="btn" href={href.focus(pack.id)}>{t('focus.otherMode')}</a>
             <a class="btn ghost" href={href.focus()}>{t('focus.allPacks')}</a>
+            <HomeLink />
           </div>
         </div>
       </div>

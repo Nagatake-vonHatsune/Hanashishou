@@ -21,6 +21,7 @@ import { classFocus } from '../classlog/items';
 import { useClassActivity } from '../classlog/screens';
 import { useFocusKeys } from './keys';
 import { BandChips, FocusHeader, LevelUp, useFocusView } from './ui';
+import { HomeLink, NextCard, passOn, useNext } from '../next/NextCard';
 import { cefr, ErrorChip, LessonItemView, Say } from './LessonItem';
 import { errorKey, FOCUS_BANDS, type Lesson, type LessonMeta, type ModelStep, type TalkStep } from './types';
 
@@ -337,6 +338,10 @@ function Summary({ lesson, meta, scores, items, exit, onAgain }: { lesson: Lesso
   // The error types in items that did not go perfectly: what to watch next time.
   // A blunt option shows as "Too blunt" (amber), not as an error type.
   const watch = [...new Set(items.filter((it) => scores[it.id] !== undefined && scores[it.id] < 1).flatMap((it) => it.options.filter(notRight).map((o) => (o.verdict === 'blunt' ? 'blunt' : o.error!))))].filter(Boolean);
+  const { view } = useFocusView();
+  const onward = useNext({ kind: 'lesson', id: `lesson:${lesson.id}`, pack: lesson.pack }, view === 'class');
+  // How the exit questions went (the whole lesson where it has none).
+  const good = exit.length ? passOn(exitRight, exit.length) : passOn(right, items.length);
   return (
     <section class="card game-score lesson-summary" data-testid="lesson-summary">
       <p class="big">🦁 {t('lesson.done')}</p>
@@ -351,10 +356,12 @@ function Summary({ lesson, meta, scores, items, exit, onAgain }: { lesson: Lesso
           </ul>
         </div>
       )}
+      <NextCard next={onward} quiet={!good} />
       <div class="row">
-        <button type="button" class="btn primary" onClick={onAgain} data-testid="lesson-again">🔁 {t('lesson.again')}</button>
+        <button type="button" class={`btn${onward && good ? '' : ' primary'}`} onClick={onAgain} data-testid="lesson-again">🔁 {t('lesson.again')}</button>
         {lesson.pack && <a class="btn" href={href.focus(lesson.pack)}>{t('lesson.toPack')}</a>}
         <a class="btn ghost" href={href.focus()}>{t('focus.allPacks')}</a>
+        <HomeLink />
       </div>
     </section>
   );

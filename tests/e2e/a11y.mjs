@@ -69,6 +69,7 @@ const SCREENS = [
   ['arena-setup', '#/arena/mamak/staff'],
   ['arena-talk', '#/arena/mamak/staff', 'arena'],
   ['arena-prompt', '#/arena/prompt'],
+  ['results', '#/results/a11y'], // an episode's results, with «What's next»
   ['settings', '#/settings'],
   ['voice', '#/voice'],
   ['students', '#/students'],
@@ -132,6 +133,7 @@ const putSettings = (page, patch) =>
         open.onerror = () => reject(open.error);
         open.onsuccess = () => {
           const store = open.result.transaction('profile', 'readwrite').objectStore('profile');
+          store.put([{ id: 'a11y', target: 'en', packId: 'daily-life', episodeId: 'mamak_order', at: Date.now(), sessionBand: 2, overallBand: 2, provisional: false, signalCount: 9, stretched: false, endedEarly: false, samples: [], nextStep: { features: [] } }], 'history');
           const get = store.get('settings');
           get.onsuccess = () => {
             const put = store.put({ ...(get.result ?? {}), ...patch }, 'settings');

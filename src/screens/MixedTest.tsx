@@ -7,6 +7,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadFocusIndex, loadFocusPack } from '../content/loader';
 import { t } from '../i18n';
+import { HomeLink, NextCard, passOn, useNext } from '../next/NextCard';
 import { currentTarget, type ExamRun } from '../store';
 import { tx, txIn, parseFix } from '../focus/logic';
 import { recordsFor } from '../focus/record';
@@ -198,6 +199,8 @@ function MixedResults(props: {
   const ui = settings.uiLang;
   const pct = percent(score);
   const misses = questions.map((q, i) => ({ q, n: i + 1 })).filter(({ q }) => answers[q.id] !== q.answer);
+  const onward = useNext({ kind: 'exam', id: 'exam:mixed' });
+  const good = passOn(score.right, score.total);
   return (
     <div class="screen" data-testid="exam-results">
       <Head title={title} />
@@ -266,9 +269,11 @@ function MixedResults(props: {
           })}
         </section>
       )}
+      <NextCard next={onward} quiet={!good} />
       <div class="row">
         <a class="btn ghost" href={href.exam()} data-testid="exam-home-link">{t('exam.home')}</a>
-        <button type="button" class="btn primary" onClick={onAgain} data-testid="exam-again">{t('exam.mixed.again')}</button>
+        <button type="button" class={`btn${onward && good ? '' : ' primary'}`} onClick={onAgain} data-testid="exam-again">{t('exam.mixed.again')}</button>
+        <HomeLink />
       </div>
       <p class="muted small">{examText('exam.disclaimer')}</p>
     </div>
