@@ -3,6 +3,7 @@
 // new order) and asks it. The missed question comes back only when its concept has no other (flagged "repeat").
 // A clean answer clears the concept (in this round at once); a miss adds the new question to the record's `missed`.
 
+import { classFocus } from '../classlog/items';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { bi, t } from '../i18n';
@@ -104,7 +105,8 @@ function LessonRedo({ m, onDone }: { m: Of<'focus'>; onDone: Done }) {
       <LessonItemView
         key={item.id}
         item={item}
-        onDone={(score) => {
+        onDone={(score, said) => {
+          classFocus({ pack: lesson.id, item, score, said });
           recordScored(lesson.id, item.id, item.band, score, { signal: false, lesson: true, mistakes: false });
           settle(m, pick.concept, `${lesson.id}/${item.id}`, isClean(score), pick.repeat);
           onDone(isClean(score));
@@ -146,7 +148,8 @@ function GrammarRedo({ m, pack, onDone }: { m: Of<'focus'>; pack: GrammarPack; o
         item={item}
         pack={pack}
         form={pick.form}
-        onDone={(score) => {
+        onDone={(score, said) => {
+          classFocus({ pack: pack.id, item, score, said });
           recordScored(pack.id, item.id, item.band, score, { signal: false, mistakes: false });
           settle(m, pick.concept, `${pack.id}/${item.id}`, isClean(score), pick.repeat);
           onDone(isClean(score));

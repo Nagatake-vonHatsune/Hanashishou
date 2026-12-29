@@ -1,3 +1,4 @@
+import { content3, useClassActivity } from '../classlog/screens';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Player } from '../app/player';
 import { go, href, useProfile, type Route } from '../app/hooks';
@@ -88,6 +89,7 @@ export function Play({ route }: { route: PlayRoute }) {
   }, [route.packId, route.episodeId, route.sceneId, route.resume, route.pair, route.up]);
 
   const itemCount = player?.items.length ?? 0;
+  useClassActivity(player && { kind: 'episode', ref: `play:${route.packId}/${route.episodeId}`, title: content3(`episode.${route.episodeId}.title`, route.packId), topic: content3('pack.title', route.packId) });
   const interactionKind = player?.interaction.kind;
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });

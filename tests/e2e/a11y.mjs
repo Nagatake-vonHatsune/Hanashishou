@@ -23,6 +23,14 @@ await new Promise((resolve, reject) => {
   setTimeout(() => reject(new Error('preview did not start')), 20000);
 });
 
+/** A homework set of one question, packed as src/classrecord/link.ts does without compression. */
+const QS = [
+  { k: 'choose', ask: 'I ____ home.', options: ['goed', 'went'], right: 1, whole: 'I went home.' },
+  { k: 'order', ask: 'A plan', tiles: ['go', 'Let’s', 'now.'], right: 'Let’s go now.' },
+  { k: 'recall', how: 'fix', ask: 'I goed home.', right: 'I went home.', hint: 'go, went' },
+];
+const HOMEWORK = (i) => 'j' + Buffer.from(JSON.stringify({ kind: 'homework', v: 1, lang: 'en', ui: 'en', made: '2026-12-26T02:00:00.000Z', qs: [QS[i]] })).toString('base64url');
+
 /** [name, hash, how to reach the state]. 'choice' plays on until the first choice point. */
 const SCREENS = [
   ['home', '#/'],
@@ -66,6 +74,12 @@ const SCREENS = [
   ['results', '#/results/a11y'], // an episode's results, with «What's next»
   ['settings', '#/settings'],
   ['voice', '#/voice'],
+  ['students', '#/students'],
+  ['student', '#/students/me'],
+  ['class-report', '#/students/me/a11y-1'],
+  ['homework-choose', `#/homework?d=${HOMEWORK(0)}`],
+  ['homework-order', `#/homework?d=${HOMEWORK(1)}`],
+  ['homework-recall', `#/homework?d=${HOMEWORK(2)}`],
   ['quick', '#/quick'],
   ['quick-plan', '#/quick', 'quick-plan'],
   ['quick-run', '#/quick/plan', 'quick-run'],
@@ -135,6 +149,31 @@ const putSettings = (page, patch) =>
         };
       }),
     patch,
+  );
+
+/** A class kept for the device's learner, so the students screens have something to show. */
+const CLASSES = [{
+  id: 'a11y-1', v: 1, app: 'hanashishou', lang: 'en', sid: 'p-a11y', startedAt: '2026-12-26T02:00:00.000Z', endedAt: '2026-12-26T02:45:00.000Z', minutes: 45, note: 'A note.', next: 'The next scene.',
+  activities: [{
+    kind: 'grammar', ref: 'focus:tenses', title: { en: 'Tenses', ja: '時制', ms: 'Kala' }, at: '2026-12-26T02:00:00.000Z', seconds: 600, asked: 4, right: 3,
+    covered: [{ id: 'w', type: 'word', text: 'keen', meaning: { en: 'eager', ja: '熱心な', ms: 'berminat' } }, { id: 'p', type: 'pattern', text: 'I went home.' }],
+    mistakes: [{ id: 'p', text: 'I went home.', answers: ['goed', null], right: 'went', times: 2 }],
+  }],
+}];
+const putClasses = (page) =>
+  page.evaluate(
+    (cs) =>
+      new Promise((resolve, reject) => {
+        const open = indexedDB.open('hanashishou-students');
+        open.onupgradeneeded = () => open.result.createObjectStore('kv');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const put = open.result.transaction('kv', 'readwrite').objectStore('kv').put(cs, 'classes:me');
+          put.onsuccess = () => (open.result.close(), resolve());
+          put.onerror = () => reject(put.error);
+        };
+      }),
+    CLASSES,
   );
 
 async function reach(page, hash, how) {
@@ -235,6 +274,7 @@ try {
     await page.goto(URL);
     await page.getByTestId('comfort').waitFor({ timeout: 10000 });
     await putSettings(page, { firstRunDone: true, theme: cfg.theme, uiLang: cfg.uiLang, contrast: cfg.contrast, ...(cfg.targetLang ? { targetLang: cfg.targetLang } : {}) });
+    await putClasses(page);
     await page.reload();
     await page.waitForTimeout(800);
     const screens = cfg.screens ?? SCREENS;

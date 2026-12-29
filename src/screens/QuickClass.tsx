@@ -9,6 +9,8 @@ import { useEffect, useLayoutEffect, useMemo, useState } from 'preact/hooks';
 import { go, href, useProfile } from '../app/hooks';
 import { withReadings } from '../app/readings';
 import { say, stopAll } from '../app/say';
+import { classAnswer, classAutoStart, classCover } from '../classlog';
+import { content3, ui3, useClass, useClassActivity } from '../classlog/screens';
 import { BANDS, type Band } from '../content/types';
 import { useFocusKeyListener, useFocusKeys } from '../focus/keys';
 import { txIn } from '../focus/logic';
@@ -200,6 +202,7 @@ function Plan({ now, save, content }: Props) {
     if (!running) {
       const wasPersonal = getProfile().settings.focusView !== 'class';
       if (wasPersonal) update('settings', (s) => ({ ...s, focusView: 'class' }));
+      classAutoStart(); // with a student in use, the class goes into their record
       saveHistory(remember(plan, quickHistory()));
       save({ ...goPart(now, 0, Date.now()), ...(wasPersonal ? { wasPersonal: true as const } : {}) });
     }
@@ -409,6 +412,17 @@ function CardBody({ task, card, content, open }: { task: TaskId; card: QuickCard
   return <p class="quick-plain" aria-hidden="true">{TASK_ICON[task]}</p>;
 }
 
+/** A card in the class record: gone through, or with the teacher's mark. A mark on several words says nothing of one of them. */
+function classCard(card: QuickCard, content: QuickContent, ok?: boolean): void {
+  const items = (card.words ?? []).map((id) => ({ id: `vocab:${cut(id)[1]}`, type: 'word' as const, text: cut(id)[1], meaning: content3(`vocab.${cut(id)[1]}.meaning`, cut(id)[0]) }));
+  const line = card.ladder ? cardText(card, content) : '';
+  if (ok === undefined) {
+    items.forEach(classCover);
+    if (line) classCover({ id: `ladder:${card.ladder}`, type: 'pattern', text: line });
+  } else if (items.length === 1) classAnswer({ id: items[0].id, ok, text: items[0].text, meaning: items[0].meaning });
+  else if (line) classAnswer({ id: `ladder:${card.ladder}`, ok, text: line });
+}
+
 function Cards({ now, save, content, step: stepIndex }: Props & { step: number }) {
   const step = now.plan.parts[now.part].steps[stepIndex];
   const cards = step?.kind === 'cards' ? step.cards : [];
@@ -431,10 +445,14 @@ function Cards({ now, save, content, step: stepIndex }: Props & { step: number }
   const next = () => (at + 1 < cards.length ? show(at + 1) : go(href.quick('now')));
   const key = `${now.part}:${stepIndex}:${at}`;
   const mark = (ok: boolean) => {
+    if (now.marks[key] === undefined) classCard(card, content, ok);
     save({ ...now, marks: { ...now.marks, [key]: ok } });
     next();
   };
   const card = cards[at] ?? {};
+  useClassActivity(wrong ? null : { kind: 'talk', ref: `quick:${task}`, title: ui3(`quick.talk.${task}`) });
+  const on = !!useClass();
+  useEffect(() => void (on && !wrong && classCard(card, content)), [on, key]);
   const answer = HAS_ANSWER.includes(task);
   const plain = !card.words && !card.ladder && !card.episode;
   const secret = task === 'explain' && !seen;

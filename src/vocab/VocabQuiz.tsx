@@ -1,5 +1,6 @@
 // One run of vocabulary questions. Used by the Vocabulary screen (daily review) and the in-scene minigame.
 
+import { classAnswer } from '../classlog';
 import { useMemo, useState } from 'preact/hooks';
 import { bi, packOfKey, t } from '../i18n';
 import { BilingualText } from '../nodes/BilingualText';
@@ -64,6 +65,7 @@ export function VocabQuiz({
     const a: QuizAnswer = { word: item.word, packId: item.packId, mode: q.mode, correct: k === q.answer };
     setAnswers((prev) => [...prev, a]);
     onAnswer(a);
+    classAnswer({ id: `vocab:${item.word}`, ok: a.correct, text: item.word, answer: q.options[k], ...(q.options[q.answer] !== item.word ? { right: q.options[q.answer] } : {}) });
   };
   const next = () => {
     if (i + 1 >= items.length) {

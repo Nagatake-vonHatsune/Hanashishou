@@ -94,6 +94,12 @@ export function cl(key: string, packId?: string): string {
   return (packId && s[`${packId}:${key}`]) || s[key] || cs(key, packId);
 }
 
+/** A content label in a given language, falling back to English (a class record keeps its titles in all three). */
+export function clIn(lang: string, key: string, packId?: string): string {
+  const s = content[lang] ?? {};
+  return (packId && s[`${packId}:${key}`]) || s[key] || cs(key, packId);
+}
+
 export interface Bilingual {
   en: string;
   lang: string; // support language code, for the lang attribute

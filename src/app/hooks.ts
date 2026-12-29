@@ -39,6 +39,11 @@ export type Route =
   /** Class lessons: #/class, or #/class/<pack>/<chapter>/<part> (src/classlesson/plan.ts); …/print[/<kind>[-v]] is its booklet
    *  (src/screens/ClassPrint.tsx; print is '' for the default student copy). */
   | { name: 'class'; id?: string; print?: string }
+  /** Students: #/students, #/students/<id>, #/students/<id>/<class>; a class sent from Kata-Kata: #/class-in?d=… (src/screens/Students.tsx). */
+  | { name: 'students'; id?: string; cls?: string }
+  | { name: 'classin' }
+  /** A homework set a teacher sent: #/homework?d=… (src/classrecord/homework.ts). */
+  | { name: 'homework'; set: string }
   /** The quick class: #/quick, then …/plan, …/now, …/cards/<step> and …/done (src/screens/QuickClass.tsx). */
   | { name: 'quick'; view?: string; step?: number };
 
@@ -102,6 +107,12 @@ export function parseRoute(hash: string): Route {
       return { name: 'arena', place: parts[1], partner: parts[2], from: q.get('from') ?? undefined };
     case 'class':
       return { name: 'class', id: parts.length >= 4 ? parts.slice(1, 4).join('/') : undefined, ...(parts.length >= 5 && parts[4] === 'print' ? { print: parts[5] ?? '' } : {}) };
+    case 'students':
+      return { name: 'students', id: parts[1], cls: parts[2] };
+    case 'homework':
+      return { name: 'homework', set: q.get('d') ?? '' };
+    case 'class-in':
+      return { name: 'classin' };
     case 'quick':
       return { name: 'quick', view: parts[1], ...(parts[1] === 'cards' ? { step: Number(parts[2]) || 0 } : {}) };
     case 'focus':
@@ -115,6 +126,7 @@ export function parseRoute(hash: string): Route {
 
 export const href = {
   home: () => '#/',
+  students: () => '#/students',
   browse: (pack?: string) => `#/browse${pack ? `?pack=${encodeURIComponent(pack)}` : ''}`,
   play: (packId: string, episodeId: string, opts: { sceneId?: string; resume?: boolean; pair?: boolean; up?: boolean } = {}) => {
     const q = new URLSearchParams();

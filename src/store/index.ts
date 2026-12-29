@@ -377,10 +377,29 @@ export function parseBackup(text: string): Backup {
   return b;
 }
 
-/** Replace everything on this device with the backup's contents. */
+/** Everything kept of the learner in use (what a backup holds). */
+export type ProfileData = Omit<Profile, 'level'>;
+export function profileData(): ProfileData {
+  const { level: _derived, ...data } = profile;
+  void _derived;
+  return data;
+}
+/** A learner who has done nothing yet. */
+export function freshData(): ProfileData {
+  const { level: _derived, ...data } = fresh();
+  void _derived;
+  return data;
+}
+
+/** Replace everything of the learner in use with the backup's contents (the other students on the device stay, src/store/students.ts). */
 export async function importBackup(b: Backup): Promise<void> {
+  await replaceProfile({ ...b.data, settings: { ...b.data.settings, firstRunDone: true } });
+}
+
+/** Put another learner in the place of the one in use. */
+export async function replaceProfile(data: ProfileData): Promise<void> {
   const base = fresh();
-  const merged: Profile = { ...base, ...b.data, settings: { ...defaultSettings, ...b.data.settings, firstRunDone: true } } as Profile;
+  const merged: Profile = { ...base, ...data, settings: { ...defaultSettings, ...data.settings } } as Profile;
   if (!merged.levels) merged.levels = {};
   if (!merged.levelChecks) merged.levelChecks = [];
   if (!merged.memory) merged.memory = {};

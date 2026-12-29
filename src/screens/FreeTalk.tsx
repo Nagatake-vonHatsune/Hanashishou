@@ -2,6 +2,7 @@
 // talk and runs it; #/arena/prompt builds a prompt for the learner's own AI app (FreeTalkPrompt.tsx). The learner says
 // their line aloud and taps the idea, or types their own words. The partner (src/freetalk) works offline.
 
+import { ui3, useClassActivity } from '../classlog/screens';
 import type { ComponentChildren } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
@@ -159,6 +160,7 @@ function Arena({ place, partner, cls }: { place: Place; partner: Partner; cls: s
     if (phase === 'done') window.scrollTo(0, 0);
   }, [items.length, phase]);
 
+  useClassActivity({ kind: 'talk', ref: `arena:${place.id}/${partner.id}`, title: ui3('arena.title') });
   let now = aid;
   for (let i = 0; i < extra; i++) now = moreAid(now);
   const shows = aidShows(now);

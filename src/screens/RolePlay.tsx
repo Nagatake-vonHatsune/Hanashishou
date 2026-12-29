@@ -2,6 +2,7 @@
 // and who plays the other person; then the talk turn by turn (hear them, say your part aloud, compare); one listening question;
 // then what to try next. Solo on a phone, or guided in class view with the Focus keys (→ shows a line, then moves on; P plays the
 // other person again; 1 to 3 answer). A class run records nothing unless the Record switch is on. Rules: src/roleplay, src/aid.
+import { content3, useClassActivity } from '../classlog/screens';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { say, stopAll, currentVoice } from '../app/say';
@@ -119,6 +120,7 @@ function Run({ rp, pack, packId, episodeId, nextId }: { rp: RolePlay; pack: Pack
   const here = useRef<HTMLDivElement>(null);
   const options = useMemo(() => rp.catch.options.map((text, i) => ({ text, i })).sort(() => Math.random() - 0.5), [rp, phase === 'setup']);
 
+  useClassActivity({ kind: 'roleplay', ref: `roleplay:${packId}/${episodeId}`, title: content3(`episode.${episodeId}.title`, packId), topic: content3('pack.title', packId) });
   const silent = person || !currentVoice(); // nobody speaks for the app: the words are written
   let now = aid;
   for (let i = 0; i < extra; i++) now = moreAid(now);

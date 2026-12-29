@@ -2,6 +2,7 @@
 // packs and its reading bank (src/exam/mixed.ts), then results by idea (concept), weakest first, and a
 // review of every miss. No feedback during the test; time up ends it. Never a test-score number (SPEC 8.3).
 
+import { ui3, useClassActivity } from '../classlog/screens';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadFocusIndex, loadFocusPack } from '../content/loader';
@@ -67,6 +68,7 @@ function MixedRun({ bank, packs, size, onAgain }: { bank: ExamBank; packs: Gramm
     return buildMixedTest(pool, MIXED_SIZES[size].questions, { pending, last: mixedLast() });
   }, [packs, bank, size]);
   const limit = MIXED_SIZES[size].seconds;
+  useClassActivity({ kind: 'exam', ref: 'exam:mixed', title: ui3('exam.kind.mixed') });
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [started] = useState(() => Date.now());

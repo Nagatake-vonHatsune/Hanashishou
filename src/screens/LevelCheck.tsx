@@ -5,13 +5,16 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadCheckBank } from '../content/loader';
 import { t } from '../i18n';
+import { tIn } from '../i18n';
+import { classAnswer, classResult } from '../classlog';
+import { inEvery, ui3, useClassActivity } from '../classlog/screens';
 import { Mascot } from '../mascot/Mascot';
 import { currentVoice, say, sayTurns, stopAll } from '../app/say';
 import { useVoices } from '../speech/useVoices';
 import { isFallbackVoice } from '../speech';
 import { canListen, currentTarget, getProfile, update } from '../store';
 import {
-  answer, CHECK_LENGTHS, currentSkill, dropSkill, isFinished, newCheck, newCheckpoint, nextItem, orderCorrect, orderTiles, progressOf, recentIds, resumeCheck, saveCheck,
+  answer, CHECK_LENGTHS, currentSkill, dropSkill, isFinished, levelName, newCheck, newCheckpoint, nextItem, orderCorrect, orderTiles, progressOf, recentIds, resumeCheck, saveCheck,
   shuffleOptions, skillsFor, START_LEVEL, stopSkill, warmupStart, type CheckLength, type CheckPurpose, type CheckState,
 } from '../levelcheck';
 import { gaps, levelRecords, recordOf } from '../levelcheck/diagnose';
@@ -58,6 +61,7 @@ function CheckRun() {
     });
   }, [target]);
   useEffect(() => stopAll, []);
+  useClassActivity(state ? { kind: 'check', ref: `level:${target}`, title: ui3('lc.title') } : null);
 
   // What the start screen has chosen.
   useVoices();
@@ -98,6 +102,7 @@ function CheckRun() {
       }
       const rec = recordOf(next, target, next.skills.includes('listening'));
       update('levelChecks', (list) => [...(list ?? []), rec].slice(-50));
+      classResult({ right: rec.correct, total: rec.asked, label: rec.verdict ? inEvery((l) => `${levelName(rec.aim ?? rec.overall) ?? 'A1'}: ${tIn(l, `lc.verdict.${rec.verdict}`)}`) : `≈ ${levelName(rec.overall) ?? '< A1'}` });
       location.hash = href.check({ resultId: rec.id });
       return;
     }
@@ -216,8 +221,17 @@ function CheckRun() {
   const pct = Math.round(progressOf(state) * 100);
   const done = state.answers.filter((a) => a.skill === skill).length;
   // Picking an answer asks how sure the student is (not in a checkpoint); "Not sure" counts as wrong straight away.
+  // For a class record: the question with its answer, and what was picked (null: «Not sure»).
+  const note = (right: boolean, said: string | null) => {
+    const best = item.kind === 'order' ? item.order![0] : item.options[0];
+    const text = item.prompt.includes('___') ? item.prompt.replace('___', best) : item.prompt || best;
+    classAnswer({ id: `level:${item.id}`, ok: right, text, answer: said, ...(text === best ? {} : { right: best }) });
+  };
   const mark = (right: boolean) => (checkpoint ? advance(answer(state, item, right)) : setPending(right));
-  const choose = (i: number | null) => (i === null ? advance(answer(state, item, false, false)) : mark(i === shuffled.answer));
+  const choose = (i: number | null) => {
+    note(i === shuffled.answer, i === null ? null : shuffled.options[i]);
+    return i === null ? advance(answer(state, item, false, false)) : mark(i === shuffled.answer);
+  };
   const rate = (sure: boolean) => advance(answer(state, item, !!pending, sure));
   const form = item.form && item.form !== 'gap' ? item.form : undefined;
 
@@ -274,7 +288,7 @@ function CheckRun() {
           </div>
         </div>
       ) : item.kind === 'order' ? (
-        <OrderQuestion key={item.id} tiles={tiles} lang={target} onDone={(placed) => mark(orderCorrect(item, placed))} onUnsure={() => choose(null)} />
+        <OrderQuestion key={item.id} tiles={tiles} lang={target} onDone={(placed) => { const ok = orderCorrect(item, placed); note(ok, placed.join(' ')); mark(ok); }} onUnsure={() => choose(null)} />
       ) : (
         <div class="lc-options" lang={target}>
           {shuffled.options.map((o, i) => (

@@ -12,6 +12,7 @@ import { say } from '../app/say';
 import { useProfile } from '../app/hooks';
 import { BilingualText } from '../nodes/BilingualText';
 import { ActionLine } from '../nudge/ActionLine';
+import { plain } from '../i18n/text';
 import { tx } from './logic';
 import { choiceScore, notRight, SPOT_VALUES, type SpotRating } from './lesson';
 import { useFocusKeys } from './keys';
@@ -92,7 +93,8 @@ function usePlayer(texts: string[]) {
 
 export interface LessonItemProps {
   item: LessonItem;
-  onDone: (score: number) => void;
+  /** `said`: as for a grammar item (GrammarItem.tsx). */
+  onDone: (score: number, said?: string | null) => void;
   /** Stepping back to an item already done: shown answered, scored by nobody. */
   review?: boolean;
 }
@@ -121,7 +123,7 @@ function Choice({ item, onDone, review }: LessonItemProps) {
   const [revealed, setRevealed] = useState(!!review);
   const toggle = (i: number) => !checked && setSel(sel.includes(i) ? sel.filter((x) => x !== i) : [...sel, i]);
   const score = revealed ? 0 : choiceScore(item, sel);
-  const finish = () => checked && onDone(score);
+  const finish = () => checked && onDone(score, revealed ? null : sel.map((i) => plain(item.options[i].text)).join(' / '));
   const reveal = () => { if (!checked) { setRevealed(true); setChecked(true); } };
   const play = usePlayer(byBand(item.options).map((o) => o.text));
   useFocusKeys({
@@ -176,7 +178,7 @@ function Pair({ item, onDone, review }: LessonItemProps) {
   const done = pick !== null || revealed;
   const good = pick !== null && item.options[pick].verdict === 'correct' && !revealed;
   const blunt = pick !== null && item.options[pick].verdict === 'blunt' && !revealed;
-  const finish = () => done && onDone(good ? 1 : 0);
+  const finish = () => done && onDone(good ? 1 : 0, pick === null ? null : plain(item.options[pick].text));
   const play = usePlayer(byBand(item.options).map((o) => o.text));
   useFocusKeys({
     choose: (n) => !done && order[n] !== undefined && setPick(order[n]),
@@ -229,7 +231,7 @@ function Spot({ item, onDone, review }: LessonItemProps) {
     choose: (n) => (shown && SPOT_RATINGS[n] ? rate(SPOT_RATINGS[n]) : undefined),
     reveal: () => setShown(true),
     // In class, Next shows the answer, then moves on without a rating (a revealed answer scores 0).
-    next: () => (shown ? onDone(0) : setShown(true)),
+    next: () => (shown ? onDone(0, null) : setShown(true)),
     enter: () => (shown ? undefined : setShown(true)),
     play: () => shown && play(),
   });
@@ -279,7 +281,7 @@ function Slip({ item, onDone, review }: LessonItemProps) {
   const [revealed, setRevealed] = useState(!!review);
   const found = taps.includes(wrongAt) || revealed;
   const tap = (i: number) => !found && !taps.includes(i) && setTaps([...taps, i]);
-  const finish = () => found && onDone(!revealed && taps[0] === wrongAt ? 1 : 0);
+  const finish = () => found && onDone(!revealed && taps[0] === wrongAt ? 1 : 0, taps.length ? plain(item.options[taps[0]].text) : null);
   const fixed = item.options.map((o) => (notRight(o) ? (o.fix ?? '') : o.text)).join(' ');
   useFocusKeys({
     choose: (n) => n < item.options.length && tap(n),

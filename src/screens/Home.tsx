@@ -13,6 +13,8 @@ import type { ContentIndex } from '../content/types';
 import { lastCheckLabel } from '../levelcheck/label';
 import { loadFocusIndex } from '../content/loader';
 import { txIn } from '../focus/logic';
+import { tr } from '../classrecord/strings';
+import { StudentChip } from './Students';
 import type { FocusIndex } from '../focus/types';
 
 export function Home() {
@@ -49,6 +51,7 @@ export function Home() {
         <h1>Hanashishou</h1>
         <p class="tagline">{t('app.tagline')}</p>
       </header>
+      <StudentChip />
       <Mascot line={save ? t('mascot.welcomeBack') : t('mascot.welcome')} />
 
       <section class="home-sec" aria-labelledby="home-talk">
@@ -157,6 +160,7 @@ export function Home() {
             📏 {t('lc.title')} <span class="sub">{lastCheck ? lastCheckLabel(lastCheck) : t('lc.home.sub.new')}</span>
           </a>
           <a class="btn tile" href={href.level()}>📈 {t('home.level')} <span class="sub">{cl(`band.${profile.level.band}`)}</span></a>
+          <a class="btn tile" href={href.students()} data-testid="home-students">👥 {tr(profile.settings.uiLang, 's.title')} <span class="sub">{tr(profile.settings.uiLang, 's.records')}</span></a>
           <a class="btn tile" href={href.progress()} data-testid="home-progress">📊 {t('prog.title')}</a>
           <a class="btn tile" href={href.frameworks()} data-testid="home-frameworks">🧩 {t('home.frameworks')}</a>
           <a class="btn tile" href={href.settings()}>⚙️ {t('home.settings')}</a>

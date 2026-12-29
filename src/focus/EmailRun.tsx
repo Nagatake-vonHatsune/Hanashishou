@@ -12,6 +12,8 @@ import { ActionLine } from '../nudge/ActionLine';
 import { tx, txIn, type RoundMode } from './logic';
 import { draftFor, recordGap, recordScored, saveDraft } from './record';
 import { emailGapConcept, emailGapId } from '../concepts';
+import { classGap } from '../classlog/items';
+import { useClassActivity } from '../classlog/screens';
 import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, Meaning, nextUnitHref, useFocusView } from './ui';
 import { HomeLink } from '../next/NextCard';
@@ -47,6 +49,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
   const [tries, setTries] = useState<Record<string, number[]>>({});
   const [levelUp, setLevelUp] = useState<number | undefined>();
   const active = gapOrder.find((g) => filled[g.id] === undefined);
+  useClassActivity({ kind: 'practice', ref: `focus:${pack.id}/${email.id}`, title: email.topic }, [{ id: `email:${email.id}`, type: 'text', text: email.subject, meaning: email.topic }]);
   // Class view without Record: the learner's saved draft is neither shown on the screen nor changed.
   const [draft, setDraft] = useState(() => draftFor(email.id, { record }));
   const [ticks, setTicks] = useState<boolean[]>(() => selfCheck.map(() => false));
@@ -75,6 +78,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
       // Each gap is a question of its concept (email:<lang>:<part>): a slipped one goes to Redo my mistakes, where a gap
       // of the same part from another email is asked. A clean email also clears a record saved before concepts.
       const r = recordScored(pack.id, email.id, email.band, score, { record, mistakes: score >= 1 });
+      for (const g of gapOrder) classGap(pack.id, email.id, g, nextTries[g.id]?.[0], { record, concept: emailGapConcept(currentTarget(), g) });
       for (const g of gapOrder) recordGap(pack.id, emailGapId(email.id, g.id), emailGapConcept(currentTarget(), g), clean(g), { record });
       if (r.levelUp) setLevelUp(r.levelUp);
     }
