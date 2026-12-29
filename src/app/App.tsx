@@ -38,7 +38,8 @@ import { watchForPauses } from '../nudge/steps';
 import { ClassLessonScreen, loadClassPlace } from '../screens/ClassLesson';
 import { ClassIn, HomeworkScreen, RecBar, Students, takeClassLink } from '../screens/Students';
 import { loadClass } from '../classlog';
-import { loadStudents } from '../store/students';
+import { loadStudents, onStudents } from '../store/students';
+import { forgetDone } from '../next';
 
 /** Screens a link may open before the first-run steps: an episode, the import from Kata-Kata, homework, and a teacher's students. */
 const SKIPS_ONBOARDING = new Set(['play', 'katakata', 'students', 'classin', 'homework']);
@@ -59,6 +60,7 @@ export function App() {
         await loadProfile();
         await loadStudents();
         await loadClass();
+        onStudents(forgetDone); // «done just now» is the learner's who did it
         void loadVoices();
         setReady(true);
       } catch (e) {
