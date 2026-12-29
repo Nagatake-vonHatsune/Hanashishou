@@ -46,6 +46,41 @@ describe('readings outside the scenes', () => {
     expect(of('お腹が空いた', '空')).toEqual(['す']);
   });
 
+  it('reads these words with their own sound wherever they appear, in every file', () => {
+    // word -> how the whole word is read. The tokenizer or the exam's word look-up gave each of these a sound the word never has.
+    const WORDS: Record<string, string> = {
+      取り皿: 'とりざら', 焼き魚: 'やきざかな', ごみ箱: 'ごみばこ', 落ち葉: 'おちば', 怒鳴り声: 'どなりごえ', 入り口: 'いりぐち', 海沿い: 'うみぞい',
+      目覚まし時計: 'めざましどけい', 航空会社: 'こうくうがいしゃ', 杏仁豆腐: 'あんにんどうふ', 届け物: 'とどけもの', 木の実: 'きのみ', 食パン: 'しょくパン',
+      負け組: 'まけぐみ', ネタ切れ: 'ネタぎれ', 立ち入り: 'たちいり', 割引き: 'わりびき', 先立ち: 'さきだち', 差し支え: 'さしつかえ', 一方ならぬ: 'ひとかたならぬ',
+      何千人: 'なんぜんにん', 何百: 'なんびゃく', 何歳: 'なんさい', か国: 'かこく', 二月一日: 'にがつついたち', 手伝: 'てつだ',
+      回って: 'まわって', 別れ: 'わかれ', 逆さま: 'さかさま', 放して: 'はなして', 報われ: 'むくわれ', 倒れ: 'たおれ', 点け: 'つけ', 食う: 'くう', 好み: 'このみ', 混ざ: 'まざ',
+      語り: 'かたり', 教わ: 'おそわ', 重ね: 'かさね', 光ら: 'ひから', 数え: 'かぞえ', 次いで: 'ついで', 停まっ: 'とまっ', 役立っ: 'やくだっ', 変な: 'へんな',
+    };
+    const files = ['content/targets/ja', 'content/exam/ja', ...fs.readdirSync(path.join(root, 'content/packs')).map((p) => `content/packs/${p}/targets/ja`)]
+      .map((d) => path.join(root, d, 'furigana.json'))
+      .filter((f) => fs.existsSync(f));
+    const wrong: string[] = [];
+    const met = new Set<string>();
+    for (const f of files)
+      for (const [text, spans] of Object.entries(JSON.parse(fs.readFileSync(f, 'utf8')) as Furigana))
+        for (const [word, right] of Object.entries(WORDS))
+          for (let i = text.indexOf(word); i !== -1; i = text.indexOf(word, i + 1)) {
+            const end = i + word.length;
+            // the letters belong to a longer word («大変な» is not «変な»)
+            if (spans.some(([s, e]) => (s < i && e > i) || (s < end && e > end))) continue;
+            let read = '';
+            for (let at = i; at < end; ) {
+              const span = spans.find(([s]) => s === at);
+              read += span ? span[2] : text[at];
+              at = span ? span[1] : at + 1;
+            }
+            met.add(word);
+            if (read !== right) wrong.push(`${word} ${read}, not ${right}: ${text.slice(0, 60)}`);
+          }
+    expect(wrong, 'fix OVERRIDES in scripts/furigana.mjs, or scripts/exam-readings.json for the exam').toEqual([]);
+    expect(met.size).toBe(Object.keys(WORDS).length);
+  });
+
   it('puts each reading over kanji, inside the text, in order', () => {
     for (const [text, spans] of Object.entries(map)) {
       let at = 0;
