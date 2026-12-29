@@ -22,6 +22,7 @@ describe('safeBack (the return-chip allowlist)', () => {
     '#/main',
     '#/main/cari',
     '#/jambatan',
+    '#/semak',
     '#/en/sedia/5',
     '#/en/bacaan/5',
     '#/en/latihan/c05/a',
@@ -31,6 +32,7 @@ describe('safeBack (the return-chip allowlist)', () => {
   ])('accepts %s', (v) => expect(safeBack(v)).toBe(v));
 
   it.each([
+    ['a list inside the way back', '#/semak?hs=en.tenses.pp_ps'],
     ['other host', 'https://evil.example/'],
     ['protocol-relative', '//evil.example/'],
     ['hash with host', '#//evil.example/kala'],

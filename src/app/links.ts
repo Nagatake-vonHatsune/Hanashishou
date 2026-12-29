@@ -24,6 +24,7 @@ const BACK_PATTERNS: RegExp[] = [
   new RegExp(`^#/konsep(/${SEG}){1,2}$`),
   new RegExp(`^#/main(/${SEG}){0,1}$`),
   /^#\/jambatan$/,
+  /^#\/semak$/, // «Practise again», which lists what waits in both apps (src/bridge/weak.ts)
   // Kata-Kata's English and Japanese courses: a chapter, its reading or its drill (Sam, 22 and 23 Dec 2026).
   new RegExp(`^#/(en|ja)/(sedia|bacaan|latihan)(/${SEG}){1,2}$`),
 ];
