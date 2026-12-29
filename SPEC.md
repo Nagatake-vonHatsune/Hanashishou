@@ -142,6 +142,13 @@ Runs automatically at the end of a session, or whenever the student taps **End a
 - Results save locally and feed the My Level history screen (a simple trend over recent sessions).
 - The results screen is designed so it can later be exported or shared for classroom use (Phase 3), without changing its layout.
 
+**What's next** (Sam, 29 December 2026: «say the user me or student finishes chapter the end screen will prompt them to continue with another related exercise»). Every end screen offers one related exercise as its main button, with Home beside it: episode results, role-play, Focus round, lesson, the three kinds of exam practice, games, Redo my mistakes, vocabulary review, free talk and the last kana set (emails and talk cards already had their next one; First steps too).
+- **Which one** (`src/next/index.ts`, pure): straight after an episode its role-play; then Redo my mistakes when something is due, once a visit; a lesson and the round of the same pack lead to each other; then what is still open in the chapter, in the order its class lessons take it (`chapterSteps`, from `src/classlesson/plan.ts`), another kind than the one just done where there is one; then the next chapter of the setting; then an episode for the learner's level (`recommend`). A screen with no chapter goes on in the chapter of the last episode. When every episode of the chapter is done, the card says so.
+- **No circles:** what was finished since the app was opened is not offered again. This is kept in memory only, so nothing new is stored in the profile (`forgetDone` clears it for another learner).
+- **On screen** (`src/next/NextCard.tsx`): under 60 % right (`PASS_ON`) «again» stays the main button and the next exercise waits beside it. Nothing shows in class view or while a class lesson is open: the teacher sets the pace. The tutorial leads to the level check, an episode left half-way to its own Continue.
+- The «← Kata-Kata» chip of an episode stays on its results.
+- Tests: `tests/unit/next.test.ts`, `tests/e2e/next.mjs`. The `next.*` texts in Japanese and Malay are drafts for a native reader (`docs/translation-review.md`).
+
 **Content requirement:** every key choice in a script links to a Level Ladder entry (`#ladder: key`) holding the same intent at all four bands. The Evaluator pulls its below/above sentences from these entries, so writers must supply all four bands for every key choice.
 
 # 7. Notepad

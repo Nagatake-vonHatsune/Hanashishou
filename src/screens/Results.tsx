@@ -11,6 +11,7 @@ import { BilingualText } from '../nodes/BilingualText';
 import { Mascot } from '../mascot/Mascot';
 import type { LadderNeighbour } from '../evaluator';
 import { currentTarget, update } from '../store';
+import { NextCard, useNext } from '../next/NextCard';
 import { TUTORIAL_PACK } from '../random/pick';
 
 export function Results({ id }: { id: string }) {
@@ -29,6 +30,10 @@ export function Results({ id }: { id: string }) {
     if (resPack && resEp) void loadRolePlays(resPack).then((r) => setRolePlay(!!r[resEp]));
   }, [resPack, resEp]);
   const result = profile.history.find((h) => h.id === id);
+  // One related exercise to go on with. The tutorial leads to the level check, and an episode left half-way to its own Continue.
+  const mine = !!result && (result.target ?? 'en') === currentTarget();
+  const resumable = !!result?.endedEarly && !!profile.save && (profile.save.target ?? 'en') === currentTarget() && profile.save.packId === result.packId && profile.save.episodeId === result.episodeId;
+  const onward = useNext(mine && result.packId !== TUTORIAL_PACK && !resumable ? { kind: result.endedEarly ? 'left' : 'episode', id: result.endedEarly ? undefined : `episode:${result.packId}/${result.episodeId}`, packId: result.packId, episodeId: result.episodeId } : null);
   if (!result) {
     return (
       <div class="screen center">
@@ -39,8 +44,7 @@ export function Results({ id }: { id: string }) {
   }
   const lang = profile.settings.supportLang;
   const band = (b: number) => cl(`band.${b}`);
-  const save = profile.save;
-  const canContinue = result.endedEarly && save && (save.target ?? 'en') === currentTarget() && save.packId === result.packId && save.episodeId === result.episodeId;
+  const canContinue = resumable;
   const next = result.nextStep;
   // A plain-text results card for a teacher or classmate (no server: the phone's share sheet or clipboard).
   const shareResult = async () => {
@@ -93,11 +97,12 @@ export function Results({ id }: { id: string }) {
         {result.stretched && <p class="framing">🦁 {t('results.stretched')}</p>}
         {result.provisional && <p class="muted small">{t('results.provisional.hint')}</p>}
         <p class="honest">ℹ️ {t('results.honest')}</p>
-        {rolePlay && (result.target ?? 'en') === currentTarget() && (
+        <NextCard next={onward} />
+        {rolePlay && mine && onward?.step.kind !== 'roleplay' && (
           <section class="card rp-invite no-print" data-testid="results-roleplay">
             <h2>🎭 {t('roleplay.results.title')}</h2>
             <p>{t('roleplay.results.text')}</p>
-            <a class="btn primary wide" href={href.rolePlay(result.packId, result.episodeId)}>▶ {t('roleplay.start')}</a>
+            <a class={`btn wide${onward ? '' : ' primary'}`} href={href.rolePlay(result.packId, result.episodeId)}>▶ {t('roleplay.start')}</a>
           </section>
         )}
 
@@ -152,7 +157,7 @@ export function Results({ id }: { id: string }) {
                 </div>
               )}
               {next.scene && (
-                <a class="btn primary" href={href.play(next.scene.packId, next.scene.episodeId, { sceneId: next.scene.sceneId })}>
+                <a class={`btn${onward ? '' : ' primary'}`} href={href.play(next.scene.packId, next.scene.episodeId, { sceneId: next.scene.sceneId })}>
                   ▶ {t('results.practise', { scene: cl(`scene.${next.scene.sceneId}.title`, next.scene.packId) })}
                 </a>
               )}
@@ -181,8 +186,8 @@ export function Results({ id }: { id: string }) {
           })}
         </section>
       )}
-      {!result.endedEarly && result.packId !== TUTORIAL_PACK && (result.target ?? 'en') === currentTarget() && profile.level.band < 4 && (
-        <a class="btn primary wide no-print" href={href.play(result.packId, result.episodeId, { up: true })} data-testid="results-up">
+      {!result.endedEarly && result.packId !== TUTORIAL_PACK && mine && profile.level.band < 4 && (
+        <a class={`btn wide no-print${onward ? '' : ' primary'}`} href={href.play(result.packId, result.episodeId, { up: true })} data-testid="results-up">
           ⬆ {t('results.up')}
           <span class="sub">{t('results.up.hint', { band: band(profile.level.band + 1) })}</span>
         </a>

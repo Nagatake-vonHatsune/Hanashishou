@@ -262,7 +262,7 @@ function Tasks({ record }: { record: LevelCheckRecord }) {
   const [skill, setSkill] = useState<TaskMarks['skill']>('speaking');
   const [level, setLevel] = useState<CefrLevel>(CEFR_LEVELS[Math.max(0, record.aim ?? record.overall)]);
   const [task, setTask] = useState(1);
-  const [by, setBy] = useState<TaskMarks['by']>('teacher');
+  const [by, setBy] = useState<TaskMarks['by']>('self');
   const [marks, setMarks] = useState<(number | null)[]>([null, null, null, null]);
   const [text, setText] = useState('');
   const clear = () => { setMarks([null, null, null, null]); setText(''); };
@@ -318,7 +318,7 @@ function Tasks({ record }: { record: LevelCheckRecord }) {
           <div class="option-row">
             <div class="option-label">{t('lc.prod.who')}</div>
             <div class="segmented">
-              {(['teacher', 'self'] as const).map((w) => (
+              {(['self', 'teacher'] as const).map((w) => (
                 <button key={w} type="button" class={`btn small${by === w ? ' primary' : ''}`} aria-pressed={by === w} onClick={() => setBy(w)}>{t(`lc.prod.${w}`)}</button>
               ))}
             </div>

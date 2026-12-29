@@ -1798,6 +1798,19 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `classlesson.tip.check.ja` | Ten sentence questions from the Japanese practice. Everyone writes an answer before you reveal; note what to go over next time. | 日本語の試験対策から、文の問題10問。全員が答えを書いてから表示し、次回復習することをメモします。 |  | Sepuluh soalan ayat daripada latihan bahasa Jepun. Semua orang menulis jawapan sebelum anda mendedahkannya; catat apa yang perlu diulang kali seterusnya. |
 | `classprint.kana.on` | Small kana over the kanji: on | 漢字のふりがな：あり |  | Kana kecil di atas kanji: ada |
 | `classprint.kana.off` | Small kana over the kanji: off | 漢字のふりがな：なし |  | Kana kecil di atas kanji: tiada |
+| `next.title` | What's next | 次にすること | Things to do next | Seterusnya |
+| `next.roleplay` | Role-play: {name} | ロールプレイ：{name} | Role-play: {name} | Main peranan: {name} |
+| `next.lesson` | Lesson: {name} | レッスン：{name} | Lesson: {name} | Pelajaran: {name} |
+| `next.round` | Quick round: {name} | 短い練習：{name} | Short practice: {name} | Pusingan ringkas: {name} |
+| `next.talk` | Talk card: speak for a minute | トークカード：1分間話す | Talk card: speak for one minute | Kad cakap: bercakap selama seminit |
+| `next.why.redo` | What went wrong comes first: {n} waiting, with new questions. | 間違えたところから始めます。{n}件あり、問題は新しくなります。 | We start from the places you got wrong. There are {n}, and the questions become new. | Yang tersilap didahulukan: {n} menunggu, dengan soalan baharu. |
+| `next.why.roleplay` | The same kind of situation again, spoken. | 同じような場面を、今度は声に出して練習します。 | Practise a similar scene, this time out loud. | Situasi yang serupa sekali lagi, kali ini secara lisan. |
+| `next.why.lesson` | A short lesson that goes with this chapter. | この章に合う短いレッスンです。 | A short lesson that fits this chapter. | Pelajaran ringkas yang sesuai dengan bab ini. |
+| `next.why.grammar` | Ten quick questions on a point that often goes wrong. | 間違えやすいポイントの短い問題が10問あります。 | There are 10 short questions on a point that is easy to get wrong. | Sepuluh soalan ringkas tentang perkara yang selalu tersilap. |
+| `next.why.talk` | Say it in your own words, on a topic that goes with this chapter. | この章に合う話題を、自分の言葉で話します。 | Talk about a topic that fits this chapter in your own words. | Cakap dengan kata-kata sendiri tentang topik yang sesuai dengan bab ini. |
+| `next.why.episode` | Go on with this chapter: {name}. | この章を続けます：{name} | Continue this chapter: {name} | Teruskan bab ini: {name}. |
+| `next.why.chapter` | From another chapter: {name}. | 別の章から：{name} | From a different chapter: {name} | Daripada bab lain: {name}. |
+| `next.complete` | Chapter complete: {name}! | この章は完了です：{name} | This chapter is complete: {name} | Bab selesai: {name}! |
 
 ## shared
 

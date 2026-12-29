@@ -14,6 +14,7 @@ import { draftFor, recordGap, recordScored, saveDraft } from './record';
 import { emailGapConcept, emailGapId } from '../concepts';
 import { useFocusKeys } from './keys';
 import { bandLabel, FocusHeader, LevelUp, Meaning, nextUnitHref, useFocusView } from './ui';
+import { HomeLink } from '../next/NextCard';
 import { newSalt, shuffledIdx } from './shuffle';
 import { FOCUS_BANDS, type Email, type EmailPack, type FocusPackMeta, type Text3 } from './types';
 
@@ -303,6 +304,7 @@ export function EmailRun({ pack, meta, email, selfCheck, mode }: { pack: EmailPa
             <div class="row">
               <a class="btn primary" href={nextUnitHref(meta, pack, email.id, mode, profile.level.band)} data-testid="focus-next-unit">{t('focus.email.next')}</a>
               <a class="btn" href={back}>{t('focus.allEmails')}</a>
+              <HomeLink />
             </div>
           </section>
         </>

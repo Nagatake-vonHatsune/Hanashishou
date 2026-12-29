@@ -17,6 +17,7 @@ import { recordTalkWith, talkRecord } from '../freetalk/record';
 import { keyWords, parts, spoken } from '../freetalk/words';
 import { PARTNER_KINDS, type FreeTalkIndex, type Line, type Move, type Options, type Partner, type PartnerKind, type Place, type Say, type Situation, type Turn } from '../freetalk/types';
 import { t } from '../i18n';
+import { HomeLink, NextCard, useNext } from '../next/NextCard';
 import { BilingualText } from '../nodes/BilingualText';
 import { currentTarget, getProfile, update } from '../store';
 import { useVoices } from '../speech/useVoices';
@@ -431,6 +432,7 @@ function After({ talk, partner, situation, place, header, cls, onAgain }: { talk
   const next = nextSkill(used);
   const goals = useMemo(() => goalsFor(partner, situation).map((g) => ({ ...g, done: goalDone(partner, g, talk.log) })), [talk]);
   const others = place.partners.filter((p) => p.id !== partner.id);
+  const onward = useNext({ kind: 'arena', id: `arena:${place.id}/${partner.id}` }, s.focusView === 'class');
   return (
     <div class={`${cls} arena`} data-testid="arena-done">
       {header}
@@ -477,7 +479,8 @@ function After({ talk, partner, situation, place, header, cls, onAgain }: { talk
           </ul>
         </section>
       )}
-      <button type="button" class="btn primary wide" onClick={onAgain} data-testid="arena-again">🔁 {t('arena.again')}</button>
+      <NextCard next={onward} />
+      <button type="button" class={`btn wide${onward ? '' : ' primary'}`} onClick={onAgain} data-testid="arena-again">🔁 {t('arena.again')}</button>
       <section class="card">
         <h2 class="card-kicker">{t('arena.samePlace')}</h2>
         <div class="tiles">
@@ -489,6 +492,7 @@ function After({ talk, partner, situation, place, header, cls, onAgain }: { talk
       <div class="row">
         <a class="btn" href={href.arena()}>{t('arena.all')}</a>
         <a class="btn" href={href.arenaPrompt(`${place.id}/${partner.id}`)} data-testid="arena-done-prompt">🤖 {t('arena.prompt.this')}</a>
+        <HomeLink />
       </div>
     </div>
   );

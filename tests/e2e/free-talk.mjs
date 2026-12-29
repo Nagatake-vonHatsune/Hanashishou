@@ -116,6 +116,8 @@ try {
     await page.waitForTimeout(100);
   }
   check(await vis(page.getByTestId('arena-done')), 'saying goodbye ends the talk');
+  await page.getByTestId('next-go').waitFor({ timeout: 5000 }).catch(() => undefined);
+  check((await vis(page.getByTestId('next-go'))) && (await vis(page.getByTestId('end-home'))), 'the end leads on to a related exercise, with Home still there');
   check((await page.locator('[data-testid=arena-goals-after] li').count()) >= 1, 'the end shows which things to try were done');
   check((await page.getByTestId('arena-skill').count()) >= 2, 'the end shows what the learner did to keep it going');
   await shot('after');
