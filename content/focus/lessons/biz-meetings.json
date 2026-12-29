@@ -1880,5 +1880,230 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mtg-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "A colleague suggests moving the deadline",
+   "options": [
+    {
+     "text": "I agree with Aisyah. We need another week.",
+     "meaning": {
+      "en": "agree with + person = think the same as that person.",
+      "ja": "agree with ＋ 人 ＝ その人と同じ意見。",
+      "ja_en": "agree with + person = have the same opinion as them.",
+      "ms": "agree with + orang = sependapat dengan orang itu."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "I agree with Aisyah. The team needs more time, and so do she.",
+     "meaning": {
+      "en": "so does she = 'she' takes 'does', not 'do'.",
+      "ja": "so does she ＝ she には do ではなく does。",
+      "ja_en": "so does she = with she, does, not do.",
+      "ms": "so does she = 'she' menggunakan 'does', bukan 'do'."
+     },
+     "verdict": "wrong",
+     "error": "agreement",
+     "note": {
+      "en": "With \"she\", use \"does\": \"and so does she\".",
+      "ja": "she のときは does を使います：and so does she。",
+      "ja_en": "With she, use does: and so does she.",
+      "ms": "Dengan \"she\", gunakan \"does\": \"and so does she\"."
+     },
+     "fix": "I agree with Aisyah. The team needs more time, and so does she."
+    }
+   ]
+  },
+  {
+   "id": "mtg-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "You want to hear from someone who has been quiet",
+   "options": [
+    {
+     "text": "Kenji, you haven't said anything. Speak.",
+     "meaning": {
+      "en": "Speak = a bare order; it puts Kenji on the spot.",
+      "ja": "Speak ＝ むき出しの命令。相手を困らせる。",
+      "ja_en": "Speak = a bare order. It embarrasses him.",
+      "ms": "Speak = arahan terus; memalukan Kenji di depan orang."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it sounds like a teacher telling a child off. Invite him with a question.",
+      "ja": "英語は正しいですが、叱っているように聞こえます。質問で意見を誘いましょう。",
+      "ja_en": "Correct English, but it sounds like scolding. Invite an opinion with a question.",
+      "ms": "Bahasa Inggeris yang betul, tetapi seperti memarahi. Jemput dengan soalan."
+     },
+     "fix": "Kenji, we haven't heard from you yet. What's your view?"
+    },
+    {
+     "text": "Kenji, what do you think?",
+     "meaning": {
+      "en": "what do you think = the simple way to ask for a view.",
+      "ja": "what do you think ＝ 意見を聞く簡単な言い方。",
+      "ja_en": "what do you think = the simple way to ask for an opinion.",
+      "ms": "what do you think = cara mudah meminta pandangan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Kenji, I'd be interested to hear your view on this.",
+     "meaning": {
+      "en": "I'd be interested to hear = a warm invitation, not an order.",
+      "ja": "I'd be interested to hear ＝ 命令ではなく、あたたかい誘い。",
+      "ja_en": "I'd be interested to hear = a warm invitation, not an order.",
+      "ms": "I'd be interested to hear = jemputan yang mesra, bukan arahan."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mtg-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "The meeting is running late",
+   "prompt": "Which sentences move the meeting on politely?",
+   "options": [
+    {
+     "text": "We're running out of time. Shall we go to the next point?",
+     "meaning": {
+      "en": "running out of time = little time is left; 'shall we' suggests, not orders.",
+      "ja": "running out of time ＝ 時間が残り少ない。shall we は提案。",
+      "ja_en": "running out of time = little time left. Shall we is a suggestion.",
+      "ms": "running out of time = masa hampir habis; 'shall we' ialah cadangan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "In the interests of time, could we come back to this offline?",
+     "meaning": {
+      "en": "come back to this offline = talk about it later, outside the meeting.",
+      "ja": "come back to this offline ＝ あとで会議の外で話す。",
+      "ja_en": "come back to this offline = talk about it later outside the meeting.",
+      "ms": "come back to this offline = bincang kemudian di luar mesyuarat."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "We should stop here, because we already spend forty minutes on this.",
+     "meaning": {
+      "en": "we've already spent = from the start until now, so present perfect.",
+      "ja": "we've already spent ＝ 始めから今までなので現在完了形。",
+      "ja_en": "we've already spent = from the start until now, so present perfect.",
+      "ms": "we've already spent = dari mula hingga sekarang, jadi present perfect."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "\"Already\" with time up to now takes the present perfect: \"we've already spent\".",
+      "ja": "今までの時間に already を使うときは現在完了形です：we've already spent。",
+      "ja_en": "With already for time up to now, use the present perfect: we've already spent.",
+      "ms": "\"Already\" untuk masa hingga kini memerlukan present perfect: \"we've already spent\"."
+     },
+     "fix": "We should stop here, because we've already spent forty minutes on this."
+    }
+   ]
+  },
+  {
+   "id": "mtg-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Kenji sums up at the end of a meeting",
+   "options": [
+    {
+     "text": "Let me go over what we've agreed.",
+     "meaning": {
+      "en": "go over = say the main points again.",
+      "ja": "go over ＝ 要点をもう一度確認する。",
+      "ja_en": "go over = go through the main points again.",
+      "ms": "go over = ulang perkara penting."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Mei Ling will finish the report until Friday.",
+     "meaning": {
+      "en": "by Friday = not later than Friday; a deadline.",
+      "ja": "by Friday ＝ 金曜日までに。期限。",
+      "ja_en": "by Friday = not later than Friday. A deadline.",
+      "ms": "by Friday = selewat-lewatnya Jumaat; tarikh akhir."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Finishing happens once, before a deadline, so use \"by\", not \"until\".",
+      "ja": "終えるのは期限までに一度なので、until ではなく by です。",
+      "ja_en": "Finishing happens once before the deadline, so by, not until.",
+      "ms": "Menyiapkan berlaku sekali sebelum tarikh akhir, jadi \"by\", bukan \"until\"."
+     },
+     "fix": "Mei Ling will finish the report by Friday."
+    },
+    {
+     "text": "Aiman will check whether the budget covers it.",
+     "meaning": {
+      "en": "check whether = find out if it is so.",
+      "ja": "check whether ＝ そうかどうか確かめる。",
+      "ja_en": "check whether = find out if it is so.",
+      "ms": "check whether = semak sama ada begitu."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "「までに」 (deadline) and 「まで」 (up to) look nearly the same, so \"until\" slips in where English needs \"by\".",
+    "ja": "「までに」と「まで」は形が似ているので、by を使うところに until が出やすくなります。",
+    "ja_en": "Made ni and made look alike, so until appears where by is needed.",
+    "ms": "「までに」 dan 「まで」 hampir serupa, jadi \"until\" mudah digunakan di tempat \"by\"."
+   }
+  },
+  {
+   "id": "mtg-s5",
+   "kind": "pair",
+   "band": 4,
+   "context": "Disagreeing with a senior manager's plan",
+   "options": [
+    {
+     "text": "I take your point on cost, but I'm not convinced the timing works.",
+     "meaning": {
+      "en": "I take your point = I accept that part of what you said.",
+      "ja": "I take your point ＝ その点は認める、という言い方。",
+      "ja_en": "I take your point = I accept that part.",
+      "ms": "I take your point = saya terima bahagian itu daripada hujah anda."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "The timing is bad. This plan is a mistake.",
+     "meaning": {
+      "en": "This plan is a mistake = a flat judgement; it leaves no room to talk.",
+      "ja": "This plan is a mistake ＝ 断定的で、話し合う余地がない。",
+      "ja_en": "This plan is a mistake = a flat verdict that leaves no room to discuss.",
+      "ms": "This plan is a mistake = penilaian muktamad; tiada ruang berbincang."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but too hard for a senior manager. Accept one point, then raise the doubt.",
+      "ja": "英語は正しいですが、上司にはきつすぎます。1点認めてから疑問を出しましょう。",
+      "ja_en": "Correct English, but too harsh for a senior. Accept one point, then raise your doubt.",
+      "ms": "Bahasa Inggeris yang betul, tetapi terlalu keras untuk pengurus kanan. Terima satu perkara dahulu, kemudian nyatakan keraguan."
+     },
+     "fix": "I'm not sure the timing works. Could we look at it again?"
+    }
+   ]
+  }
  ]
 }

@@ -303,6 +303,8 @@ export interface Lesson {
   summary: Text3;
   goal: Text3;
   stages: LessonStage[];
+  /** A second exit check: items for a lesson done again (src/focus/lesson.ts, planAgain). */
+  spare?: LessonItem[];
 }
 
 /** One entry in index.json's lessons. */

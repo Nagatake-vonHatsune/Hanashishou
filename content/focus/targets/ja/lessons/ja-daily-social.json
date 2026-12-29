@@ -1531,5 +1531,192 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jdx-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Answering a question about your weekend",
+   "options": [
+    {
+     "text": "友達とペナンに行きました。佐々木さんは？",
+     "meaning": {
+      "en": "友達と = with friends; then ask back.",
+      "ms": "友達と = bersama kawan; kemudian tanya semula."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "友達にペナンに行きました。佐々木さんは？",
+     "meaning": {
+      "en": "友達と = together with friends; に marks the place you go to.",
+      "ms": "友達と = bersama kawan; に menandakan tempat yang dituju."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "The person you go with takes と: 友達と行きました.",
+      "ms": "Orang yang pergi bersama mengambil と: 友達と行きました."
+     },
+     "fix": "友達とペナンに行きました。佐々木さんは？"
+    }
+   ]
+  },
+  {
+   "id": "jdx-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "A friend invites you to dinner, but you are busy",
+   "options": [
+    {
+     "text": "今日は無理。",
+     "meaning": {
+      "en": "無理 = impossible; alone it sounds cold.",
+      "ms": "無理 = mustahil; jika sendirian kedengaran dingin."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but cold. Thank them, use ちょっと, and leave the door open.",
+      "ms": "Bahasa Jepun yang betul, tetapi dingin. Ucapkan terima kasih, guna ちょっと, dan buka peluang lain."
+     },
+     "fix": "誘ってくれてありがとう。今日はちょっと…。また誘ってください。"
+    },
+    {
+     "text": "ありがとうございます。今日はちょっと…。金曜日はどうですか。",
+     "meaning": {
+      "en": "ちょっと… = a soft no; then you offer Friday.",
+      "ms": "ちょっと… = penolakan lembut; kemudian tawarkan Jumaat."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "せっかくですが、今日は先約がありまして。また誘ってください。",
+     "meaning": {
+      "en": "先約 = an earlier promise; せっかくですが = it's kind of you, but.",
+      "ms": "先約 = janji terdahulu; せっかくですが = baik hati anda, tetapi."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jdx-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "A colleague shows you holiday photos",
+   "prompt": "旅行の写真を見せてもらいました。どの返事が会話を続けますか。",
+   "options": [
+    {
+     "text": "きれいですね。どこですか。",
+     "meaning": {
+      "en": "どこですか = a question that invites more.",
+      "ms": "どこですか = soalan yang mengajak bercerita lagi."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "天気もよさそうですね。また行きたいですか。",
+     "meaning": {
+      "en": "よさそう = looks good; the special form of いい.",
+      "ms": "よさそう = nampak baik; bentuk khas いい."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "天気もいそうですね。どこですか。",
+     "meaning": {
+      "en": "よさそう = いい becomes よさ before そう.",
+      "ms": "よさそう = いい menjadi よさ sebelum そう."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "いい + そう is よさそう, not いそう.",
+      "ms": "いい + そう ialah よさそう, bukan いそう."
+     },
+     "fix": "天気もよさそうですね。どこですか。"
+    }
+   ]
+  },
+  {
+   "id": "jdx-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Nadia messages a friend about a new hobby",
+   "options": [
+    {
+     "text": "最近、料理教室に通っています。",
+     "meaning": {
+      "en": "通っています = go regularly.",
+      "ms": "通っています = pergi secara tetap."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "先生がとても親切で、毎週を楽しみです。",
+     "meaning": {
+      "en": "〜が楽しみです = look forward to; the thing takes が.",
+      "ms": "〜が楽しみです = menantikan; perkara itu mengambil が."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "楽しみです is not a verb, so the thing takes が: 毎週が楽しみです.",
+      "ms": "楽しみです bukan kata kerja, jadi perkara itu mengambil が: 毎週が楽しみです."
+     },
+     "fix": "先生がとても親切で、毎週が楽しみです。"
+    },
+    {
+     "text": "今度、作ったお菓子を持っていきますね。",
+     "meaning": {
+      "en": "持っていく = take it along to you.",
+      "ms": "持っていく = membawanya kepada anda."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malay menantikan takes an object, so を feels right. In Japanese 楽しみです describes, so it takes が.",
+    "ms": "Menantikan mengambil objek, jadi を terasa betul. Dalam bahasa Jepun, 楽しみです menerangkan, jadi mengambil が."
+   }
+  },
+  {
+   "id": "jdx-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Someone offers you beer, and you don't drink",
+   "options": [
+    {
+     "text": "ありがとうございます。お酒は飲まないので、お茶をいただきます。",
+     "meaning": {
+      "en": "いただきます = I'll have; you say what you would like instead.",
+      "ms": "いただきます = saya ambil; anda sebut apa yang anda mahu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "飲みません。もう聞かないでください。",
+     "meaning": {
+      "en": "もう聞かないでください = don't ask me again; it shuts the person down.",
+      "ms": "もう聞かないでください = jangan tanya lagi; menutup mulut orang itu."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it kills the mood. Thank them and choose another drink.",
+      "ms": "Bahasa Jepun yang betul, tetapi merosakkan suasana. Ucapkan terima kasih dan pilih minuman lain."
+     },
+     "fix": "ありがとうございます。お茶をいただいてもいいですか。"
+    }
+   ]
+  }
  ]
 }

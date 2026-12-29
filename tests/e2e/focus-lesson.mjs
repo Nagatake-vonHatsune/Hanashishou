@@ -27,7 +27,7 @@ const LESSONS = path.resolve(import.meta.dirname, '../../content/focus/lessons')
 const wrongTexts = new Set();
 for (const f of fs.readdirSync(LESSONS).filter((x) => x.endsWith('.json'))) {
   const l = JSON.parse(fs.readFileSync(path.join(LESSONS, f), 'utf8'));
-  for (const st of l.stages) for (const s of st.steps) for (const o of s.options ?? []) if (o.verdict === 'wrong' || o.verdict === 'blunt') wrongTexts.add(o.text);
+  for (const st of [...l.stages, { steps: l.spare ?? [] }]) for (const s of st.steps) for (const o of s.options ?? []) if (o.verdict === 'wrong' || o.verdict === 'blunt') wrongTexts.add(o.text);
 }
 
 // Played through by keys in class view: the Focus lesson from PR #5, then every Business and every Daily life lesson.

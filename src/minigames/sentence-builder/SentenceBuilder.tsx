@@ -27,8 +27,8 @@ function SentenceBuilder({ data, hint, onDone, say }: MinigameProps<SentenceBuil
 
   return (
     <div class="game sentence-builder">
-      <div class="game-title">{t('game.sentence_builder')}</div>
-      {!s.solved && <ActionLine kind="build" />}
+      {!data.dictation && <div class="game-title">{t('game.sentence_builder')}</div>}
+      {!s.solved && !data.dictation && <ActionLine kind="build" />}
       {hint && <BilingualText value={hint} class="game-hint" />}
       <div class={`sb-answer${s.solved ? ' done' : ''}`} aria-live="polite" data-testid="sb-answer">
         {s.slots.map((id, i) =>

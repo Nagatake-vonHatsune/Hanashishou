@@ -1757,5 +1757,211 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mbc-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Asking a colleague to pass on a message",
+   "options": [
+    {
+     "text": "Boleh beritahu Encik Lim bahawa saya telefon tadi?",
+     "meaning": {
+      "en": "beritahu + person = tell someone; no kepada needed.",
+      "ja": "beritahu ＋ 人 ＝ 人に伝える。kepada は不要。",
+      "ja_en": "beritahu + person = tell someone. No kepada needed."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Boleh Encik Lim beritahu bahawa saya telefon tadi?",
+     "meaning": {
+      "en": "Boleh Encik Lim beritahu = could Mr Lim tell; the wrong person speaks.",
+      "ja": "Boleh Encik Lim beritahu ＝ リムさんが伝える側になってしまう。",
+      "ja_en": "Boleh Encik Lim beritahu = Mr Lim becomes the one who tells."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "The person who gets the message comes after beritahu: beritahu Encik Lim.",
+      "ja": "伝える相手は beritahu の後です：beritahu Encik Lim。",
+      "ja_en": "The person told comes after beritahu: beritahu Encik Lim."
+     },
+     "fix": "Boleh beritahu Encik Lim bahawa saya telefon tadi?"
+    }
+   ]
+  },
+  {
+   "id": "mbc-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Checking a number you wrote down",
+   "options": [
+    {
+     "text": "Jadi, nombornya tidak 15, tetapi 50?",
+     "meaning": {
+      "en": "bukan 15, tetapi 50 = not 15 but 50; numbers take bukan.",
+      "ja": "bukan 15, tetapi 50 ＝ 15ではなく50。数には bukan。",
+      "ja_en": "bukan 15, tetapi 50 = not 15 but 50. Numbers take bukan."
+     },
+     "verdict": "wrong",
+     "error": "negation",
+     "note": {
+      "en": "Say bukan with nouns and numbers: bukan 15, tetapi 50.",
+      "ja": "名詞や数の否定は bukan です：bukan 15, tetapi 50。",
+      "ja_en": "Nouns and numbers take bukan: bukan 15, tetapi 50."
+     },
+     "fix": "Jadi, nombornya bukan 15, tetapi 50?"
+    },
+    {
+     "text": "Jadi, 50, bukan 15?",
+     "meaning": {
+      "en": "bukan 15 = not 15; short and clear.",
+      "ja": "bukan 15 ＝ 15ではない。短くて分かりやすい。",
+      "ja_en": "bukan 15 = not 15. Short and clear."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Boleh saya ulang nombor itu? Lima puluh, bukan lima belas, betul?",
+     "meaning": {
+      "en": "ulang = repeat; say both numbers in words.",
+      "ja": "ulang ＝ くり返す。2つの数を言葉で言う。",
+      "ja_en": "ulang = repeat. Say both numbers in words."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mbc-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "You must end a call because a visitor has arrived",
+   "prompt": "Ayat mana yang sesuai?",
+   "options": [
+    {
+     "text": "Maaf, tetamu saya sudah sampai. Boleh saya telefon semula pukul tiga?",
+     "meaning": {
+      "en": "telefon semula = call back.",
+      "ja": "telefon semula ＝ かけ直す。",
+      "ja_en": "telefon semula = call back."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Maaf, saya terpaksa berhenti di sini dahulu. Kita sambung petang nanti, boleh?",
+     "meaning": {
+      "en": "terpaksa = have to, though I don't want to.",
+      "ja": "terpaksa ＝ したくないが、しなければならない。",
+      "ja_en": "terpaksa = have to, though unwilling."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Saya ada tetamu. Saya letak telefon.",
+     "meaning": {
+      "en": "Saya letak telefon = I'm hanging up; it cuts the person off.",
+      "ja": "Saya letak telefon ＝ 切ります。相手を突き放している。",
+      "ja_en": "Saya letak telefon = I'm hanging up. It cuts the person off."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it shuts the door. Say maaf and offer another time.",
+      "ja": "マレー語は正しいですが、突き放した感じです。maaf と言って別の時間を提案しましょう。",
+      "ja_en": "Correct Malay but abrupt. Say maaf and offer another time."
+     },
+     "fix": "Maaf, tetamu saya sudah sampai. Saya telefon semula nanti, ya."
+    }
+   ]
+  },
+  {
+   "id": "mbc-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki calls a hotel about a room for a visitor",
+   "options": [
+    {
+     "text": "Selamat pagi. Saya menelefon tentang tempahan bilik.",
+     "meaning": {
+      "en": "tempahan bilik = a room booking.",
+      "ja": "tempahan bilik ＝ 部屋の予約。",
+      "ja_en": "tempahan bilik = a room booking."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Tetamu kami akan menginap dari hari Isnin kepada hari Khamis.",
+     "meaning": {
+      "en": "hingga = until, for time; kepada is for people.",
+      "ja": "hingga ＝ 〜まで（時）。kepada は人に使う。",
+      "ja_en": "hingga = until, for time. Kepada is for people."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "With time, \"to\" is hingga or sampai: dari hari Isnin hingga hari Khamis.",
+      "ja": "時の「〜まで」は hingga か sampai です：dari hari Isnin hingga hari Khamis。",
+      "ja_en": "For time, to is hingga or sampai: dari hari Isnin hingga hari Khamis."
+     },
+     "fix": "Tetamu kami akan menginap dari hari Isnin hingga hari Khamis."
+    },
+    {
+     "text": "Boleh sahkan harga untuk satu malam?",
+     "meaning": {
+      "en": "sahkan = confirm.",
+      "ja": "sahkan ＝ 確認する、確定する。",
+      "ja_en": "sahkan = confirm."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "\"To\" in a dictionary gives kepada, ke and hingga. Japanese 〜から〜まで matches dari... hingga for time.",
+    "ja": "辞書で「to」を引くと kepada、ke、hingga が出ます。時の「〜から〜まで」は dari ... hingga です。",
+    "ja_en": "A dictionary gives kepada, ke and hingga for to. For time, kara ... made is dari ... hingga."
+   }
+  },
+  {
+   "id": "mbc-s5",
+   "kind": "pair",
+   "band": 2,
+   "context": "A call comes to the wrong desk",
+   "options": [
+    {
+     "text": "Maaf, ini bahagian jualan. Saya sambungkan Puan ke bahagian akaun, ya.",
+     "meaning": {
+      "en": "sambungkan = put a call through.",
+      "ja": "sambungkan ＝ 電話をつなぐ。",
+      "ja_en": "sambungkan = put a call through."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Salah jabatan. Telefon bahagian akaun.",
+     "meaning": {
+      "en": "Salah jabatan = wrong department; it blames the caller.",
+      "ja": "Salah jabatan ＝ 部署が違う。相手を責めている。",
+      "ja_en": "Salah jabatan = wrong department. It blames the caller."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but cold. Say where they are and offer to connect them.",
+      "ja": "マレー語は正しいですが冷たいです。部署名を伝え、つなぐと言いましょう。",
+      "ja_en": "Correct Malay but cold. Say which department and offer to connect."
+     },
+     "fix": "Maaf, ini bahagian jualan. Saya sambungkan Puan ke bahagian akaun."
+    }
+   ]
+  }
  ]
 }

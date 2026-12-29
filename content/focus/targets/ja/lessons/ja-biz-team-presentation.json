@@ -1601,5 +1601,192 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jbt-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Choosing a place to practise",
+   "options": [
+    {
+     "text": "食堂の隣の部屋で練習しましょう。",
+     "meaning": {
+      "en": "部屋で練習する = practise in the room; an action takes で.",
+      "ms": "部屋で練習する = berlatih di bilik itu; perbuatan mengambil で."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "隣の食堂の部屋で練習しましょう。食堂の中ではありません。",
+     "meaning": {
+      "en": "食堂の隣 = next to the canteen; the place you start from comes first.",
+      "ms": "食堂の隣 = sebelah kantin; tempat rujukan datang dahulu."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "\"Next to the canteen\" is 食堂の隣, not 隣の食堂 (\"the canteen next door\").",
+      "ms": "\"Sebelah kantin\" ialah 食堂の隣, bukan 隣の食堂 (\"kantin di sebelah\")."
+     },
+     "fix": "食堂の隣の部屋で練習しましょう。食堂の中ではありません。"
+    }
+   ]
+  },
+  {
+   "id": "jbt-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "A teammate's slides are late",
+   "options": [
+    {
+     "text": "スライドはまだですか。みんな待っています。",
+     "meaning": {
+      "en": "まだですか = not yet?; it sounds impatient.",
+      "ms": "まだですか = belum lagi?; kedengaran tidak sabar."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it presses the person. Ask how it is going and offer help.",
+      "ms": "Bahasa Jepun yang betul, tetapi menekan. Tanya perkembangannya dan tawarkan bantuan."
+     },
+     "fix": "スライドの進み具合はいかがですか。お手伝いしましょうか。"
+    },
+    {
+     "text": "スライドは、3時までに送ってもらえますか。",
+     "meaning": {
+      "en": "3時までに = by three; a clear, polite deadline.",
+      "ms": "3時までに = selewat-lewatnya pukul tiga; tarikh akhir yang jelas dan sopan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "スライドの進み具合はいかがですか。何かお手伝いしましょうか。",
+     "meaning": {
+      "en": "進み具合 = how far it has got.",
+      "ms": "進み具合 = sejauh mana perkembangannya."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jbt-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "One teammate may not be able to come",
+   "prompt": "ケンさんが来られないかもしれません。どの言い方が使えますか。",
+   "options": [
+    {
+     "text": "ケンさんが来られなかったら、私が代わりに話します。",
+     "meaning": {
+      "en": "来られなかったら = if he can't come; 代わりに = in his place.",
+      "ms": "来られなかったら = jika dia tidak dapat datang; 代わりに = sebagai ganti."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "万が一のために、ケンさんのパートも練習しておきます。",
+     "meaning": {
+      "en": "万が一 = just in case; 練習しておく = practise in advance.",
+      "ms": "万が一 = sekiranya berlaku; 練習しておく = berlatih lebih awal."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "ケンさんが来られないだったら、私が代わりに話します。",
+     "meaning": {
+      "en": "来られなかったら = 〜ない becomes 〜なかったら.",
+      "ms": "来られなかったら = 〜ない menjadi 〜なかったら."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "〜ない changes like an い-adjective: 来られなかったら, not ないだったら.",
+      "ms": "〜ない berubah seperti kata sifat い: 来られなかったら, bukan ないだったら."
+     },
+     "fix": "ケンさんが来られなかったら、私が代わりに話します。"
+    }
+   ]
+  },
+  {
+   "id": "jbt-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Hafiz writes the plan in the group chat",
+   "options": [
+    {
+     "text": "木曜日の予定です。確認をお願いします。",
+     "meaning": {
+      "en": "確認をお願いします = please check this.",
+      "ms": "確認をお願いします = sila semak."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "全体を通して2回練習し、間に休憩を入れます。",
+     "meaning": {
+      "en": "通して = from start to end, without stopping.",
+      "ms": "通して = dari mula hingga akhir tanpa berhenti."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "7時ちょうどに始めるので、少し早めに集めてください。",
+     "meaning": {
+      "en": "集まる = people gather; 集める = you collect things or people.",
+      "ms": "集まる = orang berkumpul; 集める = mengumpulkan sesuatu."
+     },
+     "verdict": "wrong",
+     "error": "transitivity",
+     "note": {
+      "en": "People gather by themselves: 集まってください. 集める needs を.",
+      "ms": "Orang berkumpul sendiri: 集まってください. 集める memerlukan を."
+     },
+     "fix": "7時ちょうどに始めるので、少し早めに集まってください。"
+    }
+   ],
+   "l1": {
+    "en": "Malay marks this with prefixes (berkumpul, mengumpulkan). Japanese changes the verb itself: 集まる, 集める.",
+    "ms": "Bahasa Melayu menandakannya dengan imbuhan (berkumpul, mengumpulkan). Bahasa Jepun menukar kata kerja itu sendiri: 集まる, 集める."
+   }
+  },
+  {
+   "id": "jbt-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Suggesting a change to a teammate's slide",
+   "options": [
+    {
+     "text": "見やすいですね。色をもう少し減らすと、もっと伝わると思います。",
+     "meaning": {
+      "en": "〜すると、もっと伝わる = praise, then a reason for the change.",
+      "ms": "〜すると、もっと伝わる = pujian, kemudian sebab untuk perubahan."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "色が多すぎます。直してください。",
+     "meaning": {
+      "en": "直してください = fix it; it sounds like a boss.",
+      "ms": "直してください = betulkan; kedengaran seperti majikan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but hard on a teammate. Say one good thing, then suggest.",
+      "ms": "Bahasa Jepun yang betul, tetapi keras untuk rakan. Puji satu perkara, kemudian cadangkan."
+     },
+     "fix": "見やすいですね。色をもう少し減らしてみませんか。"
+    }
+   ]
+  }
  ]
 }

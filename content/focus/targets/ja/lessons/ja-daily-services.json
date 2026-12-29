@@ -1519,5 +1519,192 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jds-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "The wrong drink arrives",
+   "options": [
+    {
+     "text": "すみません、頼んだものと違うみたいなんですが。",
+     "meaning": {
+      "en": "頼んだものと違う = different from what I ordered.",
+      "ms": "頼んだものと違う = berbeza daripada pesanan saya."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "頼んでいません。ちゃんと聞いていましたか。",
+     "meaning": {
+      "en": "ちゃんと聞いていましたか = were you listening; an attack on the staff.",
+      "ms": "ちゃんと聞いていましたか = awak dengar tak tadi; menyerang pekerja."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but rude. Talk about the drink, not the person.",
+      "ms": "Bahasa Jepun yang betul, tetapi kurang sopan. Sebut tentang minuman, bukan orangnya."
+     },
+     "fix": "すみません、頼んだものと違うみたいなんですが。"
+    }
+   ]
+  },
+  {
+   "id": "jds-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Asking when a parcel will come",
+   "options": [
+    {
+     "text": "荷物がいつ届きますか教えてください。",
+     "meaning": {
+      "en": "いつ届くか = inside a sentence, plain form + か.",
+      "ms": "いつ届くか = di dalam ayat, bentuk biasa + か."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "A question inside a sentence uses the plain form: いつ届くか.",
+      "ms": "Soalan di dalam ayat menggunakan bentuk biasa: いつ届くか."
+     },
+     "fix": "荷物がいつ届くか教えてください。"
+    },
+    {
+     "text": "荷物は、いつ届きますか。",
+     "meaning": {
+      "en": "いつ届きますか = a direct question, so ます is fine.",
+      "ms": "いつ届きますか = soalan terus, jadi ます sesuai."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "荷物がいつごろ届くか、教えていただけますか。",
+     "meaning": {
+      "en": "いつごろ = about when.",
+      "ms": "いつごろ = lebih kurang bila."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jds-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Ending a call to a phone company",
+   "prompt": "電話を切る前に確認します。どの言い方が使えますか。",
+   "options": [
+    {
+     "text": "受付番号を教えていただけますか。",
+     "meaning": {
+      "en": "受付番号 = the reference number for your case.",
+      "ms": "受付番号 = nombor rujukan kes anda."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "念のため、ご担当の方のお名前を伺ってもよろしいですか。",
+     "meaning": {
+      "en": "伺う = ask, humbly; ご担当の方 = the person in charge.",
+      "ms": "伺う = bertanya dengan rendah diri; ご担当の方 = orang yang bertugas."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "念のため、私のお名前をおっしゃいます。",
+     "meaning": {
+      "en": "申し上げます = I say, humbly; おっしゃる is only for others.",
+      "ms": "申し上げます = saya menyebut, rendah diri; おっしゃる hanya untuk orang lain."
+     },
+     "verdict": "wrong",
+     "error": "keigo",
+     "note": {
+      "en": "Your own name is 名前, and you 申し上げる. お名前 and おっしゃる are for them.",
+      "ms": "Nama sendiri ialah 名前, dan anda 申し上げる. お名前 dan おっしゃる untuk mereka."
+     },
+     "fix": "念のため、私の名前を申し上げます。"
+    }
+   ]
+  },
+  {
+   "id": "jds-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Nadia explains a problem at a shop",
+   "options": [
+    {
+     "text": "二日前に、こちらで扇風機を買いました。",
+     "meaning": {
+      "en": "二日前に = two days ago.",
+      "ms": "二日前に = dua hari lepas."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "変な音がつけるとします。",
+     "meaning": {
+      "en": "つけると = when I turn it on; the condition comes first.",
+      "ms": "つけると = apabila saya hidupkan; syarat datang dahulu."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "Say when first, then what happens: つけると、変な音がします.",
+      "ms": "Sebut bila dahulu, kemudian apa yang berlaku: つけると、変な音がします."
+     },
+     "fix": "つけると、変な音がします。"
+    },
+    {
+     "text": "レシートはありますので、交換していただけませんか。",
+     "meaning": {
+      "en": "交換 = swap it for a new one.",
+      "ms": "交換 = tukar dengan yang baharu."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malay can say berbunyi pelik apabila dihidupkan, with \"when\" at the end. Japanese puts it first.",
+    "ms": "Bahasa Melayu boleh meletakkan apabila di hujung: berbunyi pelik apabila dihidupkan. Bahasa Jepun meletakkannya di depan."
+   }
+  },
+  {
+   "id": "jds-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "The clerk says no refund is possible",
+   "options": [
+    {
+     "text": "そうですか。どなたか、ほかにご相談できる方はいらっしゃいますか。",
+     "meaning": {
+      "en": "ほかにご相談できる方 = someone else I could ask.",
+      "ms": "ほかにご相談できる方 = orang lain yang boleh saya rujuk."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "あなたでは話になりません。店長を呼んで。",
+     "meaning": {
+      "en": "話になりません = you're no use to talk to; an insult.",
+      "ms": "話になりません = tiada guna bercakap dengan awak; satu penghinaan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but an insult. Ask for the manager without judging the clerk.",
+      "ms": "Bahasa Jepun yang betul, tetapi menghina. Minta pengurus tanpa menilai kerani itu."
+     },
+     "fix": "恐れ入りますが、店長さんとお話しできますか。"
+    }
+   ]
+  }
  ]
 }

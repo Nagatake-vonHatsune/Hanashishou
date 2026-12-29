@@ -1792,5 +1792,211 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mbg-s1",
+   "kind": "pair",
+   "band": 3,
+   "context": "Setting a condition for a lower price",
+   "options": [
+    {
+     "text": "Kami boleh turunkan harga, dengan syarat pihak Encik buat pesanan sebelum bulan Jun.",
+     "meaning": {
+      "en": "dengan syarat = on condition that.",
+      "ja": "dengan syarat ＝ 〜という条件で。",
+      "ja_en": "dengan syarat = on condition that."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Kami boleh turunkan harga, dengan syarat pihak Encik pesanan sebelum bulan Jun.",
+     "meaning": {
+      "en": "pesanan = an order, a noun; the sentence needs a verb.",
+      "ja": "pesanan ＝ 注文（名詞）。文には動詞が必要。",
+      "ja_en": "pesanan = an order (noun). The sentence needs a verb."
+     },
+     "verdict": "wrong",
+     "error": "affix",
+     "note": {
+      "en": "Pesanan is a noun. Say buat pesanan or memesan.",
+      "ja": "pesanan は名詞です。buat pesanan か memesan と言います。",
+      "ja_en": "Pesanan is a noun. Say buat pesanan or memesan."
+     },
+     "fix": "Kami boleh turunkan harga, dengan syarat pihak Encik buat pesanan sebelum bulan Jun."
+    }
+   ]
+  },
+  {
+   "id": "mbg-s2",
+   "kind": "spot",
+   "band": 2,
+   "context": "The other side asks for a discount you can't give",
+   "options": [
+    {
+     "text": "Tiada diskaun.",
+     "meaning": {
+      "en": "Tiada diskaun = no discount; like a sign in a shop.",
+      "ja": "Tiada diskaun ＝ 値引きなし。店の張り紙のよう。",
+      "ja_en": "Tiada diskaun = no discount. Like a shop sign."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay on a sign, but blunt in talks. Use maaf and tidak dapat.",
+      "ja": "張り紙ならよいですが、交渉ではぶっきらぼうです。maaf と tidak dapat を使いましょう。",
+      "ja_en": "Fine on a sign but blunt in talks. Use maaf and tidak dapat."
+     },
+     "fix": "Maaf, kami tidak dapat memberi diskaun untuk pesanan ini."
+    },
+    {
+     "text": "Maaf, kami tidak dapat memberi diskaun kali ini.",
+     "meaning": {
+      "en": "tidak dapat = can't, said gently; kali ini = this time.",
+      "ja": "tidak dapat ＝ できない（やわらかい）。kali ini ＝ 今回は。",
+      "ja_en": "tidak dapat = can't, gently. Kali ini = this time."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Harga ini sukar kami ubah, tetapi kami boleh sertakan penghantaran percuma.",
+     "meaning": {
+      "en": "sertakan = include; the no comes with an offer.",
+      "ja": "sertakan ＝ 含める。断りに代案がついている。",
+      "ja_en": "sertakan = include. The no comes with an offer."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mbg-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "You need time before you answer an offer",
+   "prompt": "Jawapan mana yang sesuai?",
+   "options": [
+    {
+     "text": "Boleh kami fikirkan dahulu? Saya akan telefon Encik pada hari Isnin.",
+     "meaning": {
+      "en": "fikirkan dahulu = think about it first.",
+      "ja": "fikirkan dahulu ＝ まず考える。",
+      "ja_en": "fikirkan dahulu = think about it first."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Tawaran ini menarik. Saya perlu berbincang dengan pengurus saya terlebih dahulu.",
+     "meaning": {
+      "en": "terlebih dahulu = first, before anything else.",
+      "ja": "terlebih dahulu ＝ まず先に。",
+      "ja_en": "terlebih dahulu = first of all."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Tawaran ini menarik, tetapi saya bukan boleh jawab sekarang.",
+     "meaning": {
+      "en": "tidak boleh = cannot; boleh takes tidak.",
+      "ja": "tidak boleh ＝ できない。boleh の否定は tidak。",
+      "ja_en": "tidak boleh = cannot. Boleh takes tidak."
+     },
+     "verdict": "wrong",
+     "error": "negation",
+     "note": {
+      "en": "Boleh is negated with tidak, never with bukan alone: tidak boleh jawab.",
+      "ja": "boleh の否定は bukan ではなく tidak です：tidak boleh jawab。",
+      "ja_en": "Boleh is negated with tidak, not bukan: tidak boleh jawab."
+     },
+     "fix": "Tawaran ini menarik, tetapi saya tidak boleh jawab sekarang."
+    }
+   ]
+  },
+  {
+   "id": "mbg-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki writes down the deal after a call",
+   "options": [
+    {
+     "text": "Terima kasih atas masa Encik pagi tadi.",
+     "meaning": {
+      "en": "terima kasih atas = thank you for.",
+      "ja": "terima kasih atas ＝ 〜をありがとうございます。",
+      "ja_en": "terima kasih atas = thank you for."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Kita bersetuju dengan sepuluh minggu tempoh penghantaran.",
+     "meaning": {
+      "en": "tempoh penghantaran sepuluh minggu = a ten-week delivery time; the noun comes first.",
+      "ja": "tempoh penghantaran sepuluh minggu ＝ 10週間の納期。名詞が先。",
+      "ja_en": "tempoh penghantaran sepuluh minggu = ten-week delivery time. Noun first."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "The main noun comes first and the length after it: tempoh... sepuluh minggu.",
+      "ja": "中心の名詞が先、長さは後です：tempoh ... sepuluh minggu。",
+      "ja_en": "Main noun first, length after: tempoh ... sepuluh minggu."
+     },
+     "fix": "Kita bersetuju dengan tempoh penghantaran sepuluh minggu."
+    },
+    {
+     "text": "Harga kekal sama selagi jumlah pesanan tidak berubah.",
+     "meaning": {
+      "en": "selagi = as long as.",
+      "ja": "selagi ＝ 〜するかぎり。",
+      "ja_en": "selagi = as long as."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese says 10週間の納期, with the length first, so the same order slips into Malay.",
+    "ja": "日本語は「10週間の納期」と長さが先なので、同じ語順がマレー語にも出やすくなります。",
+    "ja_en": "Japanese puts the length first, so the same order slips into Malay."
+   }
+  },
+  {
+   "id": "mbg-s5",
+   "kind": "pair",
+   "band": 4,
+   "context": "The other side gives a little on price",
+   "options": [
+    {
+     "text": "Kami amat menghargai pelarasan harga itu. Bolehkah kita berbincang pula tentang tempoh bayaran?",
+     "meaning": {
+      "en": "pelarasan harga = an adjustment in the price.",
+      "ja": "pelarasan harga ＝ 価格の調整。",
+      "ja_en": "pelarasan harga = price adjustment."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "Masih mahal. Bagi kami 45 hari juga.",
+     "meaning": {
+      "en": "Masih mahal = still expensive; it ignores what they gave.",
+      "ja": "Masih mahal ＝ まだ高い。相手の譲歩を無視している。",
+      "ja_en": "Masih mahal = still expensive. It ignores their concession."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it sounds greedy. Thank them for the move first, then ask.",
+      "ja": "マレー語は正しいですが、欲ばりに聞こえます。まず譲歩に感謝してから頼みましょう。",
+      "ja_en": "Correct Malay but sounds greedy. Thank them first, then ask."
+     },
+     "fix": "Terima kasih. Boleh kita bincang tempoh bayaran 45 hari juga?"
+    }
+   ]
+  }
  ]
 }

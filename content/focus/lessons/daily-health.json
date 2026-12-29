@@ -1822,5 +1822,231 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "hlt-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Telling the clinic how long you have had a rash",
+   "options": [
+    {
+     "text": "I've had this rash for a week.",
+     "meaning": {
+      "en": "for a week = the length of time; 'have had' because it is still there.",
+      "ja": "for a week ＝ 期間。まだ続いているので have had。",
+      "ja_en": "for a week = length of time. Have had because it's still there.",
+      "ms": "for a week = tempoh; 'have had' kerana ia masih ada."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "I've had this rash since a week.",
+     "meaning": {
+      "en": "for = a length of time; 'since' needs a starting point.",
+      "ja": "for ＝ 期間。since には始まりの時点が必要。",
+      "ja_en": "for = length of time. Since needs a starting point.",
+      "ms": "for = tempoh; 'since' memerlukan titik mula."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Use \"for\" with a length (\"a week\") and \"since\" with a start (\"Monday\").",
+      "ja": "期間（a week）には for、始まり（Monday）には since を使います。",
+      "ja_en": "Use for with a length (a week), since with a start (Monday).",
+      "ms": "Gunakan \"for\" untuk tempoh (\"a week\") dan \"since\" untuk titik mula (\"Monday\")."
+     },
+     "fix": "I've had this rash for a week."
+    }
+   ]
+  },
+  {
+   "id": "hlt-s2",
+   "kind": "spot",
+   "band": 2,
+   "context": "Your son at the clinic",
+   "options": [
+    {
+     "text": "My son don't want to eat anything.",
+     "meaning": {
+      "en": "doesn't = 'my son' is one person, so not 'don't'.",
+      "ja": "doesn't ＝ my son は1人なので don't ではない。",
+      "ja_en": "doesn't = my son is one person, so not don't.",
+      "ms": "doesn't = 'my son' seorang, jadi bukan 'don't'."
+     },
+     "verdict": "wrong",
+     "error": "agreement",
+     "note": {
+      "en": "One person takes \"doesn't\": \"My son doesn't want...\".",
+      "ja": "1人の場合は doesn't です：My son doesn't want...。",
+      "ja_en": "One person takes doesn't: My son doesn't want...",
+      "ms": "Seorang mengambil \"doesn't\": \"My son doesn't want...\"."
+     },
+     "fix": "My son doesn't want to eat anything."
+    },
+    {
+     "text": "My son doesn't want to eat anything.",
+     "meaning": {
+      "en": "doesn't want to eat anything = has no appetite at all.",
+      "ja": "doesn't want to eat anything ＝ まったく食欲がない。",
+      "ja_en": "doesn't want to eat anything = no appetite at all.",
+      "ms": "doesn't want to eat anything = langsung tiada selera."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "My son has been off his food since yesterday.",
+     "meaning": {
+      "en": "off his food = not wanting to eat, said naturally.",
+      "ja": "off his food ＝ 食欲がない、の自然な言い方。",
+      "ja_en": "off his food = a natural way to say no appetite.",
+      "ms": "off his food = cara semula jadi mengatakan tiada selera."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "hlt-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "The pharmacist explains quickly, and you want to be sure",
+   "prompt": "Which ways of checking work?",
+   "options": [
+    {
+     "text": "So that's one tablet, three times a day, after food?",
+     "meaning": {
+      "en": "So that's ... = you repeat it and let them correct you.",
+      "ja": "So that's ... ＝ くり返して、相手に確認してもらう。",
+      "ja_en": "So that's ... = repeat it so they can correct you.",
+      "ms": "So that's ... = anda ulang supaya mereka boleh membetulkan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Can I just check, should I finish the whole strip even if I feel better?",
+     "meaning": {
+      "en": "finish the whole strip = take every tablet in the pack.",
+      "ja": "finish the whole strip ＝ シートの薬を全部飲みきる。",
+      "ja_en": "finish the whole strip = take every tablet on the sheet.",
+      "ms": "finish the whole strip = makan semua tablet dalam papan itu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "How long I should take these?",
+     "meaning": {
+      "en": "How long should I = question order: helper verb before 'I'.",
+      "ja": "How long should I ＝ 疑問文なので should が I の前。",
+      "ja_en": "How long should I = question order, should before I.",
+      "ms": "How long should I = susunan soalan: 'should' sebelum 'I'."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "In a question, \"should\" comes before \"I\": \"How long should I...?\"",
+      "ja": "疑問文では should を I の前に置きます：How long should I...?",
+      "ja_en": "In a question should goes before I: How long should I...?",
+      "ms": "Dalam soalan, \"should\" terletak sebelum \"I\": \"How long should I...?\""
+     },
+     "fix": "How long should I take these?"
+    }
+   ]
+  },
+  {
+   "id": "hlt-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Mei Ling tells a colleague about her knee",
+   "options": [
+    {
+     "text": "I hurt my knee playing badminton.",
+     "meaning": {
+      "en": "hurt my knee = past simple; 'hurt' stays the same in the past.",
+      "ja": "hurt my knee ＝ 過去形。hurt は過去でも同じ形。",
+      "ja_en": "hurt my knee = past simple. Hurt keeps the same form.",
+      "ms": "hurt my knee = past simple; bentuk 'hurt' kekal sama."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Doctor says I need to rest it for two weeks.",
+     "meaning": {
+      "en": "The doctor = the one I saw, so it needs 'the'.",
+      "ja": "The doctor ＝ 診てもらった医師なので the が必要。",
+      "ja_en": "The doctor = the one I saw, so the.",
+      "ms": "The doctor = doktor yang saya jumpa, jadi perlu 'the'."
+     },
+     "verdict": "wrong",
+     "error": "article",
+     "note": {
+      "en": "Use \"the doctor\" for the one you saw. \"Doctor\" alone is only for calling someone.",
+      "ja": "診てもらった医師は the doctor です。Doctor だけは呼びかけのときに使います。",
+      "ja_en": "The one you saw is the doctor. Doctor alone is for calling someone.",
+      "ms": "Doktor yang anda jumpa ialah \"the doctor\". \"Doctor\" sahaja untuk memanggil seseorang."
+     },
+     "fix": "The doctor says I need to rest it for two weeks."
+    },
+    {
+     "text": "I should be back on court by next month.",
+     "meaning": {
+      "en": "back on court = able to play again.",
+      "ja": "back on court ＝ またプレーできる。",
+      "ja_en": "back on court = able to play again.",
+      "ms": "back on court = boleh bermain semula."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "医者 has no article in Japanese, so \"doctor\" on its own feels complete.",
+    "ja": "日本語の「医者」には冠詞がないので、doctor だけで足りる気がします。",
+    "ja_en": "The Japanese word has no article, so doctor alone feels complete.",
+    "ms": "医者 tiada artikel dalam bahasa Jepun, jadi \"doctor\" sahaja terasa lengkap."
+   }
+  },
+  {
+   "id": "hlt-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Asking about the cost before a test",
+   "options": [
+    {
+     "text": "Before we go ahead, could you tell me roughly how much the test costs?",
+     "meaning": {
+      "en": "roughly how much = you want an idea, not an exact price.",
+      "ja": "roughly how much ＝ だいたいの金額を聞く。",
+      "ja_en": "roughly how much = asks for an approximate price.",
+      "ms": "roughly how much = meminta anggaran, bukan harga tepat."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "How much? I'm not paying a lot.",
+     "meaning": {
+      "en": "I'm not paying a lot = sounds like an argument before you know the price.",
+      "ja": "I'm not paying a lot ＝ 金額を聞く前からけんか腰に聞こえる。",
+      "ja_en": "I'm not paying a lot = sounds like an argument before knowing the price.",
+      "ms": "I'm not paying a lot = seperti bertengkar sebelum tahu harganya."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it sounds aggressive. Ask for the cost first, politely.",
+      "ja": "英語は正しいですが、攻撃的に聞こえます。まず費用をていねいに聞きましょう。",
+      "ja_en": "Correct English but sounds aggressive. Ask the cost politely first.",
+      "ms": "Bahasa Inggeris yang betul, tetapi kedengaran agresif. Tanya kosnya dahulu dengan sopan."
+     },
+     "fix": "Could you tell me the cost before we go ahead?"
+    }
+   ]
+  }
  ]
 }

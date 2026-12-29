@@ -1568,5 +1568,194 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jaa-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Your manager asks if the report is finished",
+   "options": [
+    {
+     "text": "いいえ、まだ終わっていません。",
+     "meaning": {
+      "en": "まだ終わっていません = not finished yet; the state up to now.",
+      "ms": "まだ終わっていません = belum siap; keadaan hingga sekarang."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "いいえ、まだ終わりませんでした。",
+     "meaning": {
+      "en": "終わりませんでした = did not finish; it sounds like a closed past event.",
+      "ms": "終わりませんでした = tidak siap; kedengaran seperti kejadian lampau yang sudah tamat."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "\"Not yet\" is まだ + 〜ていません: まだ終わっていません.",
+      "ms": "\"Belum\" ialah まだ + 〜ていません: まだ終わっていません."
+     },
+     "fix": "いいえ、まだ終わっていません。"
+    }
+   ]
+  },
+  {
+   "id": "jaa-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Telling a visitor the lights are ready",
+   "options": [
+    {
+     "text": "会議室の電気はもうついてあります。",
+     "meaning": {
+      "en": "つけてある = someone turned it on and it is on; てある needs つける.",
+      "ms": "つけてある = seseorang sudah menghidupkannya; てある memerlukan つける."
+     },
+     "verdict": "wrong",
+     "error": "transitivity",
+     "note": {
+      "en": "〜てある follows the verb for what a person does: つける → つけてあります.",
+      "ms": "〜てある mengikut kata kerja perbuatan orang: つける → つけてあります."
+     },
+     "fix": "会議室の電気はもうつけてあります。"
+    },
+    {
+     "text": "会議室の電気はもうついています。",
+     "meaning": {
+      "en": "ついている = the light is on; you only describe the state.",
+      "ms": "ついている = lampu menyala; anda hanya menerangkan keadaan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "会議室の電気はもうつけてあります。",
+     "meaning": {
+      "en": "つけてある = it is on because someone prepared it.",
+      "ms": "つけてある = menyala kerana seseorang sudah menyediakannya."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jaa-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "A guest is coming at three, and your manager asks about the room",
+   "prompt": "準備について、どの答え方が使えますか。",
+   "options": [
+    {
+     "text": "はい、もう準備しました。",
+     "meaning": {
+      "en": "もう準備しました = already done, said simply.",
+      "ms": "もう準備しました = sudah selesai, disebut dengan ringkas."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "はい、資料もコピーしておきました。",
+     "meaning": {
+      "en": "コピーしておきました = copied in advance, for the meeting.",
+      "ms": "コピーしておきました = disalin lebih awal untuk mesyuarat itu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "はい、今準備するところでした。もう終わりました。",
+     "meaning": {
+      "en": "準備したところ = just finished; するところ is about to start.",
+      "ms": "準備したところ = baru sahaja selesai; するところ bermaksud baru hendak mula."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "Just finished is た-form + ところです: 準備したところです.",
+      "ms": "Baru selesai ialah bentuk た + ところです: 準備したところです."
+     },
+     "fix": "はい、今準備したところです。もう終わりました。"
+    }
+   ]
+  },
+  {
+   "id": "jaa-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Hafiz's morning update to his manager",
+   "options": [
+    {
+     "text": "おはようございます。昨日の件でご報告します。",
+     "meaning": {
+      "en": "ご報告します = I will report; humble, for your own action.",
+      "ms": "ご報告します = saya akan melapor; rendah diri, untuk perbuatan sendiri."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "部品は、まだ税関に止まります。",
+     "meaning": {
+      "en": "止まっています = is stuck there now; a state that goes on.",
+      "ms": "止まっています = tersangkut di situ sekarang; keadaan yang berterusan."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "A state now is 〜ている: 税関で止まっています. 止まります means it will stop.",
+      "ms": "Keadaan sekarang ialah 〜ている: 税関で止まっています. 止まります bermaksud akan berhenti."
+     },
+     "fix": "部品は、まだ税関で止まっています。"
+    },
+    {
+     "text": "午後、もう一度確認して、ご連絡いたします。",
+     "meaning": {
+      "en": "もう一度確認して = check once more, and then contact.",
+      "ms": "もう一度確認して = semak sekali lagi, kemudian hubungi."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malay masih tersangkut has no ending for \"going on now\", so the plain 〜ます form feels enough.",
+    "ms": "Masih tersangkut tiada akhiran untuk \"sedang berlangsung\", jadi bentuk 〜ます biasa terasa cukup."
+   }
+  },
+  {
+   "id": "jaa-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "You sent a file to the wrong person",
+   "options": [
+    {
+     "text": "すみません、ファイルを違う人に送ってしまいました。",
+     "meaning": {
+      "en": "送ってしまいました = sent it by mistake, and you regret it.",
+      "ms": "送ってしまいました = terhantar, dan anda menyesal."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "すみません、ファイルを違う人に送っておきました。",
+     "meaning": {
+      "en": "送っておきました = sent it in advance on purpose; it doesn't fit a mistake.",
+      "ms": "送っておきました = sengaja dihantar lebih awal; tidak sesuai untuk kesilapan."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "For a mistake you regret, use 〜てしまう: 送ってしまいました.",
+      "ms": "Untuk kesilapan yang dikesali, gunakan 〜てしまう: 送ってしまいました."
+     },
+     "fix": "すみません、ファイルを違う人に送ってしまいました。"
+    }
+   ]
+  }
  ]
 }

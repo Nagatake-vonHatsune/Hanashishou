@@ -1,5 +1,6 @@
 // One grammar item: choose the right form, fix the mistake, build the sentence (the Sentence Builder minigame), or, in
 // the sounds pack, hear and pick a word or say a sentence aloud (the device voice; nothing is recorded).
+// An item met before may be asked another way: does this sentence work here, or a dictation (forms.ts).
 // No fail state: a wrong pick shows why and the learner tries again. The score counts the first try only.
 
 import { currentTarget } from '../store';
@@ -13,6 +14,7 @@ import { minigames } from '../minigames/registry';
 import { ActionLine, type ActionKind } from '../nudge/ActionLine';
 import type { MinigameResult } from '../minigames/types';
 import type { PackData, SentenceBuilderData } from '../content/types';
+import { dictateDistractors, rightSentence, sentenceWith, wrongChoices, type ItemForm } from './forms';
 import { fixDisplay, itemScore, parseFix, tx, txIn } from './logic';
 import { plain } from '../i18n/text';
 import { SAY_RATINGS, type GrammarItem, type GrammarPack, type Option, type TaskItem, type TaskOf } from './types';
@@ -243,6 +245,130 @@ function Build({ item, onDone, review }: ItemProps<TaskOf<'build'>>) {
   );
 }
 
+/** How often a judge question shows the right sentence. */
+const JUDGE_RIGHT = 0.4;
+
+/** Does this sentence work here? The item's sentence, right or with one of its own wrong answers in it. When it doesn't
+ *  work, the learner then picks what does: half the score for each, as in Fix. */
+function Judge({ item, onDone, review }: ItemProps<TaskOf<'choose'> | TaskOf<'fix'>>) {
+  const profile = useProfile();
+  const order = useRunOrder(item.options.length, item.id);
+  // Which sentence is shown: 0 is the right one; -1 is a Fix item's own mistake.
+  const [shown] = useState(() => {
+    const wrong = wrongChoices(item);
+    return Math.random() < JUDGE_RIGHT ? 0 : wrong[Math.floor(Math.random() * wrong.length)];
+  });
+  const works = shown === 0;
+  const [said, setSaid] = useState<boolean | null>(null);
+  const [tried, setTried] = useState<number[]>([]);
+  const [revealed, setRevealed] = useState(!!review);
+  const solved = revealed || (said !== null && (works || tried.includes(0)));
+  const choosing = said !== null && !solved;
+  const full = plain(sentenceWith(item, 0));
+  const label = (o: Option) => (o.text === '' ? t('focus.fix.delete', { word: parseFix((item as { sentence: string }).sentence).tokens[parseFix((item as { sentence: string }).sentence).wrong] }) : o.text);
+  const answer = (yes: boolean) => said === null && !revealed && setSaid(yes);
+  const pick = (i: number) => choosing && !tried.includes(i) && i !== shown && setTried([...tried, i]);
+  const good = said === works;
+  const score = revealed ? 0 : works ? (good ? 1 : 0) : (good ? 0.5 : 0) + (tried[0] === 0 ? 0.5 : 0);
+  // For the class record, the first wrong answer in the item's own words: the one picked, or the one taken for right. A right
+  // sentence turned down leaves no words of its own (undefined).
+  const inWords = (k: number) => (k < 0 ? plain(sentenceWith(item, k)) : plain(label(item.options[k])));
+  const answered = said === null ? null : works ? (good ? inWords(0) : undefined) : inWords(tried.length && tried[0] !== 0 ? tried[0] : good ? 0 : shown);
+  const finish = () => solved && onDone(score, answered);
+  useFocusKeys({
+    choose: (n) => (choosing ? order[n] !== undefined && pick(order[n]) : n < 2 && answer(n === 0)),
+    enter: finish,
+    reveal: () => !solved && setRevealed(true),
+    next: () => (solved ? finish() : setRevealed(true)),
+    play: () => void (solved && say(full)),
+  });
+  const lastPick = tried[tried.length - 1];
+  return (
+    <>
+      {choosing ? <ActionLine kind="correct" text={t('focus.judge.choose')} /> : <ActionLine kind="pick" text={t('focus.judge.how')} />}
+      <p class={`focus-prompt focus-judge${solved && !works ? ' lesson-wrong-text' : ''}`} lang={currentTarget()} data-testid="focus-judge" data-works={works ? '1' : '0'}><Furi text={plain(sentenceWith(item, shown))} /></p>
+      {said === null && !solved && (
+        <div class="quiz-options">
+          {[true, false].map((yes, n) => (
+            <button key={n} type="button" class="quiz-option" onClick={() => answer(yes)} data-testid="focus-judge-answer" data-right={yes === works ? '1' : undefined}>
+              <span class="focus-key" aria-hidden="true">{n + 1}</span> {yes ? '✓' : '✗'} {t(yes ? 'focus.judge.yes' : 'focus.judge.no')}
+            </button>
+          ))}
+        </div>
+      )}
+      {choosing && (
+        <>
+          <p class={`quiz-feedback ${good ? 'good' : 'miss'}`} aria-live="polite"><span class="verdict">{good ? `✓ ${t('focus.judge.rightNo')}` : `✗ ${t('focus.judge.missNo')}`}</span></p>
+          <div class="quiz-options" lang={currentTarget()}>
+            {order.map((i, n) => (
+              <button key={i} type="button" class={`quiz-option${tried.includes(i) || i === shown ? ' wrong' : ''}`} disabled={tried.includes(i) || i === shown} onClick={() => pick(i)} data-testid="focus-option" data-right={i === 0 ? '1' : undefined}>
+                <span class="focus-key" aria-hidden="true">{n + 1}</span> <Furi text={label(item.options[i])} />
+              </button>
+            ))}
+          </div>
+          {lastPick !== undefined && (
+            <div class="quiz-feedback miss" aria-live="polite">
+              <span class="verdict">✗ {t('focus.notQuite')}</span>
+              <BilingualText value={tx(item.options[lastPick].why, profile.settings.supportLang)} />
+            </div>
+          )}
+        </>
+      )}
+      {solved && (
+        <div class="quiz-feedback good" aria-live="polite">
+          <span class="verdict">{revealed ? '👁' : works && !good ? '✗' : '✓'} {revealed ? t('focus.revealed') : works ? t(good ? 'focus.judge.rightYes' : 'focus.judge.missYes') : t(verdictKey(score === 1, false))}</span>
+          <p class="focus-full" lang={currentTarget()}><Furi text={full} /> <SpeakButtons text={full} /></p>
+          <AllWhys options={item.options} label={label} />
+          <Rule item={item} />
+          <button type="button" class="btn primary" onClick={finish} data-testid="focus-next">{t('focus.next')}</button>
+        </div>
+      )}
+    </>
+  );
+}
+
+/** Listen and build: the voice says the item's right sentence, and the learner builds it from tiles. With no voice after
+ *  all, the item goes back to its own way of asking. */
+function Dictate({ item, onDone, review, onNoVoice }: ItemProps<TaskItem> & { onNoVoice: () => void }) {
+  const profile = useProfile();
+  const target = rightSentence(item) ?? '';
+  const [score, setScore] = useState<number | null>(review ? 0 : null);
+  const [revealed, setRevealed] = useState(!!review);
+  const [heard, setHeard] = useState(false);
+  const distractors = useMemo(() => dictateDistractors(item), [item]);
+  const Game = minigames.sentence_builder.component;
+  const data: SentenceBuilderData = { type: 'sentence_builder', target, distractors, dictation: true };
+  const play = (slow = false) => (say(plain(target), slow) ? setHeard(true) : onNoVoice());
+  const reveal = () => {
+    if (score !== null) return;
+    setRevealed(true);
+    setScore(0);
+  };
+  useFocusKeys({
+    enter: () => score !== null && onDone(score, revealed ? null : undefined),
+    reveal,
+    next: () => (score !== null ? onDone(score, revealed ? null : undefined) : reveal()),
+    play: () => play(),
+  });
+  return score === null ? (
+    <>
+      <ActionLine kind="build" text={t('focus.dictate.how', { btn: t('focus.listen.play') })} />
+      <div class="row">
+        <button type="button" class="btn primary" onClick={() => play()} data-testid="focus-listen">🔊 {heard ? t('focus.listen.again') : t('focus.listen.play')}</button>
+        <button type="button" class="btn" onClick={() => play(true)} aria-label={t('speech.slow')}>🐢 {t('speech.slow')}</button>
+      </div>
+      <Game data={data} onDone={(r: MinigameResult) => setScore(r.score)} say={(s: string, slow?: boolean) => say(s, slow)} pack={NO_PACK} supportLang={profile.settings.supportLang} />
+    </>
+  ) : (
+    <div class="quiz-feedback good">
+      {revealed && <span class="verdict">👁 {t('focus.revealed')}</span>}
+      <p class="focus-full" lang={currentTarget()}><Furi text={plain(target)} /> <SpeakButtons text={plain(target)} /></p>
+      <Rule item={item} />
+      <button type="button" class="btn primary" onClick={() => onDone(score, revealed ? null : undefined)} data-testid="focus-next">{t('focus.next')}</button>
+    </div>
+  );
+}
+
 /** Hear and pick: the voice says one option (drawn afresh each showing, never shown before the answer). */
 function Listen({ item, onDone, review }: ItemProps<TaskOf<'listen'>>) {
   const profile = useProfile();
@@ -415,18 +541,26 @@ export function GrammarTask({ item, onDone, review }: ItemProps<TaskItem>) {
   );
 }
 
-/** The item card: band, topic and work context, then the task. */
-export function GrammarItemView({ item, pack, onDone, review }: ItemProps<GrammarItem> & { pack: GrammarPack }) {
+/** The item card: band, topic and work context, then the task, asked its own way or (an item met before) another. */
+export function GrammarItemView({ item, pack, onDone, review, form = 'own' }: ItemProps<GrammarItem> & { pack: GrammarPack; form?: ItemForm }) {
+  const [noVoice, setNoVoice] = useState(false);
+  const ask = form === 'dictate' && noVoice ? 'own' : form;
   const profile = useProfile();
   const ui = profile.settings.uiLang;
   return (
-    <article class="card focus-item" data-testid={`focus-item-${item.type}`}>
+    <article class="card focus-item" data-testid={`focus-item-${item.type}`} data-form={ask}>
       <div class="focus-item-head">
         <span class={`focus-band b${item.band}`}>{bandLabel(item.band)}</span>
         <span class="muted small">{txIn(pack.topics[item.topic], ui)}</span>
       </div>
       <p class="focus-context">🏢 {item.context}</p>
-      <GrammarTask item={item} onDone={onDone} review={review} />
+      {ask === 'judge' && (item.type === 'choose' || item.type === 'fix') ? (
+        <Judge item={item} onDone={onDone} review={review} />
+      ) : ask === 'dictate' ? (
+        <Dictate item={item} onDone={onDone} review={review} onNoVoice={() => setNoVoice(true)} />
+      ) : (
+        <GrammarTask item={item} onDone={onDone} review={review} />
+      )}
     </article>
   );
 }

@@ -1527,5 +1527,193 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jdh-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Reporting a broken light in the corridor",
+   "options": [
+    {
+     "text": "廊下の電気が、金曜日から消えています。",
+     "meaning": {
+      "en": "消えています = has been off, and still is.",
+      "ms": "消えています = padam dan masih padam."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "廊下の電気が、金曜日から消えます。",
+     "meaning": {
+      "en": "消えます = goes off, or will go off; not a state since Friday.",
+      "ms": "消えます = akan padam; bukan keadaan sejak Jumaat."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "\"Since Friday\" goes on until now: 消えています.",
+      "ms": "\"Sejak Jumaat\" berterusan hingga kini: 消えています."
+     },
+     "fix": "廊下の電気が、金曜日から消えています。"
+    }
+   ]
+  },
+  {
+   "id": "jdh-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Your neighbour's bicycle blocks your door",
+   "options": [
+    {
+     "text": "自転車が邪魔です。どけてください。",
+     "meaning": {
+      "en": "邪魔です = it's in the way; harsh to a neighbour.",
+      "ms": "邪魔です = menghalang; kasar kepada jiran."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it can start a quarrel. Apologise and use 助かります.",
+      "ms": "Bahasa Jepun yang betul, tetapi boleh mencetuskan pergaduhan. Minta maaf dan gunakan 助かります."
+     },
+     "fix": "すみません、自転車を少し動かしていただけると助かります。"
+    },
+    {
+     "text": "すみません、自転車を少し動かしてもらえますか。",
+     "meaning": {
+      "en": "動かしてもらえますか = could you move it for me.",
+      "ms": "動かしてもらえますか = boleh tolong alihkan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "すみません、ドアが開けにくいので、自転車を少し動かしていただけると助かります。",
+     "meaning": {
+      "en": "助かります = it would help me; a soft request.",
+      "ms": "助かります = itu akan membantu saya; permintaan lembut."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jdh-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "The repair person suggests a time when you are at work",
+   "prompt": "その時間は仕事です。どの返事が使えますか。",
+   "options": [
+    {
+     "text": "その時間は仕事なので、6時以降はどうですか。",
+     "meaning": {
+      "en": "6時以降 = six o'clock or later.",
+      "ms": "6時以降 = pukul enam atau selepasnya."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "平日は難しいのですが、土曜の午前中は空いていますか。",
+     "meaning": {
+      "en": "午前中 = any time in the morning.",
+      "ms": "午前中 = bila-bila masa pada waktu pagi."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "その時間は仕事ので、6時以降はどうですか。",
+     "meaning": {
+      "en": "仕事なので = a noun needs な before ので.",
+      "ms": "仕事なので = kata nama memerlukan な sebelum ので."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "Noun + な + ので: 仕事なので.",
+      "ms": "Kata nama + な + ので: 仕事なので."
+     },
+     "fix": "その時間は仕事なので、6時以降はどうですか。"
+    }
+   ]
+  },
+  {
+   "id": "jdh-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Nadia texts her landlord about a tap",
+   "options": [
+    {
+     "text": "田中さん、こんばんは。台所の蛇口のことなんですが。",
+     "meaning": {
+      "en": "〜のことなんですが = it's about; opens the topic.",
+      "ms": "〜のことなんですが = ini tentang; membuka topik."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "しっかり閉まっても、水が少しずつ出ます。",
+     "meaning": {
+      "en": "閉めても = even if I close it; you do the closing.",
+      "ms": "閉めても = walaupun saya tutup; anda yang menutupnya."
+     },
+     "verdict": "wrong",
+     "error": "transitivity",
+     "note": {
+      "en": "You turn the tap, so use 閉める: 閉めても.",
+      "ms": "Anda yang memusingkan paip, jadi gunakan 閉める: 閉めても."
+     },
+     "fix": "しっかり閉めても、水が少しずつ出ます。"
+    },
+    {
+     "text": "お時間のあるときに、見ていただけますか。",
+     "meaning": {
+      "en": "お時間のあるときに = when you have time.",
+      "ms": "お時間のあるときに = apabila ada masa."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malay tutup covers both \"I close it\" and \"it is closed\". Japanese splits them: 閉める and 閉まる.",
+    "ms": "Tutup merangkumi \"saya tutup\" dan \"ia tertutup\". Bahasa Jepun membezakannya: 閉める dan 閉まる."
+   }
+  },
+  {
+   "id": "jdh-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Asking about a repair price",
+   "options": [
+    {
+     "text": "交換すると、いくらぐらいかかりますか。",
+     "meaning": {
+      "en": "かかる = cost, or take time.",
+      "ms": "かかる = memakan kos atau masa."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "交換すると、いくらぐらいをかかりますか。",
+     "meaning": {
+      "en": "いくらぐらいかかる = an amount goes straight before かかる.",
+      "ms": "いくらぐらいかかる = jumlah terus sebelum かかる."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "An amount takes no particle: いくらぐらいかかりますか.",
+      "ms": "Jumlah tidak mengambil partikel: いくらぐらいかかりますか."
+     },
+     "fix": "交換すると、いくらぐらいかかりますか。"
+    }
+   ]
+  }
  ]
 }

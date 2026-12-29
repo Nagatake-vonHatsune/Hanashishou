@@ -1563,5 +1563,192 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jbm-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Saying what the meeting decided",
+   "options": [
+    {
+     "text": "発売日を6月に延ばすことに決めました。",
+     "meaning": {
+      "en": "〜ことに決めました = we decided to; the choice takes に.",
+      "ms": "〜ことに決めました = kami memutuskan untuk; pilihan mengambil に."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "発売日を6月に延びることに決めました。",
+     "meaning": {
+      "en": "延ばす = put something off; with を you need this verb, not 延びる.",
+      "ms": "延ばす = menangguhkan sesuatu; dengan を, gunakan kata kerja ini, bukan 延びる."
+     },
+     "verdict": "wrong",
+     "error": "transitivity",
+     "note": {
+      "en": "With を, use the verb for what people do: 発売日を延ばす.",
+      "ms": "Dengan を, gunakan kata kerja perbuatan orang: 発売日を延ばす."
+     },
+     "fix": "発売日を6月に延ばすことに決めました。"
+    }
+   ]
+  },
+  {
+   "id": "jbm-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "You want a quiet colleague to speak",
+   "options": [
+    {
+     "text": "佐藤さん、何か言ってください。",
+     "meaning": {
+      "en": "何か言ってください = say something; it sounds like scolding.",
+      "ms": "何か言ってください = cakaplah sesuatu; kedengaran seperti memarahi."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it puts Sato on the spot. Ask for a view: いかがでしょうか.",
+      "ms": "Bahasa Jepun yang betul, tetapi menekan Sato. Minta pandangan: いかがでしょうか."
+     },
+     "fix": "佐藤さん、この点についていかがでしょうか。"
+    },
+    {
+     "text": "佐藤さんは、どう思いますか。",
+     "meaning": {
+      "en": "どう思いますか = what do you think; simple and friendly.",
+      "ms": "どう思いますか = apa pendapat anda; ringkas dan mesra."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "佐藤さん、この点についてご意見をいただけますか。",
+     "meaning": {
+      "en": "ご意見をいただけますか = could you give us your view.",
+      "ms": "ご意見をいただけますか = boleh beri pandangan anda."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jbm-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "The meeting is running over time",
+   "prompt": "時間が過ぎています。どの言い方が使えますか。",
+   "options": [
+    {
+     "text": "時間なので、次の議題に進みませんか。",
+     "meaning": {
+      "en": "進みませんか = shall we go on; a suggestion.",
+      "ms": "進みませんか = mari teruskan; satu cadangan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "お時間が迫っておりますので、続きは次回にいたしましょう。",
+     "meaning": {
+      "en": "お時間が迫っております = time is running short.",
+      "ms": "お時間が迫っております = masa semakin suntuk."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "時間がありませんから、次の議題を進みましょう。",
+     "meaning": {
+      "en": "次に進む = go on to the next one; the goal takes に.",
+      "ms": "次に進む = teruskan ke yang seterusnya; tujuan mengambil に."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "Where you move on to takes に: 次の議題に進む.",
+      "ms": "Tempat yang dituju mengambil に: 次の議題に進む."
+     },
+     "fix": "時間がありませんから、次の議題に進みましょう。"
+    }
+   ]
+  },
+  {
+   "id": "jbm-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Hafiz sums up the meeting in an email",
+   "options": [
+    {
+     "text": "本日はお疲れさまでした。",
+     "meaning": {
+      "en": "お疲れさまでした = thank you for your work today.",
+      "ms": "お疲れさまでした = terima kasih atas usaha anda hari ini."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "決まったことを三つをまとめます。",
+     "meaning": {
+      "en": "三つまとめます = the number comes after を and takes no particle.",
+      "ms": "三つまとめます = nombor terletak selepas を dan tiada partikel."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "A number after を takes no particle: ことを三つまとめます.",
+      "ms": "Nombor selepas を tidak mengambil partikel: ことを三つまとめます."
+     },
+     "fix": "決まったことを三つまとめます。"
+    },
+    {
+     "text": "ご不明な点がありましたら、お知らせください。",
+     "meaning": {
+      "en": "ご不明な点 = anything that isn't clear.",
+      "ms": "ご不明な点 = perkara yang kurang jelas."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malay puts the number before the noun (tiga perkara), so learners aren't sure what to do with a number that follows it.",
+    "ms": "Bahasa Melayu meletakkan nombor sebelum kata nama (tiga perkara), jadi nombor yang terletak selepasnya mengelirukan."
+   }
+  },
+  {
+   "id": "jbm-s5",
+   "kind": "pair",
+   "band": 4,
+   "context": "Raising a doubt about a director's idea",
+   "options": [
+    {
+     "text": "大変よいご提案だと思いますが、費用の面で一点気になることがございます。",
+     "meaning": {
+      "en": "一点気になること = one thing that worries me; small and polite.",
+      "ms": "一点気になること = satu perkara yang merisaukan; kecil dan sopan."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "その提案は費用が考えられていません。",
+     "meaning": {
+      "en": "考えられていません = has not been thought about; it criticises the director.",
+      "ms": "考えられていません = tidak difikirkan; mengkritik pengarah itu."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but too hard for a director. Praise first, then ask about the cost.",
+      "ms": "Bahasa Jepun yang betul, tetapi terlalu keras untuk pengarah. Puji dahulu, kemudian tanya tentang kos."
+     },
+     "fix": "よいご提案だと思いますが、費用の面はいかがでしょうか。"
+    }
+   ]
+  }
  ]
 }

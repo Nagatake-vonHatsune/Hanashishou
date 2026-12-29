@@ -1585,5 +1585,192 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jal-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Asking a client to sign a form",
+   "options": [
+    {
+     "text": "恐れ入りますが、こちらにご署名をお願いいたします。",
+     "meaning": {
+      "en": "ご署名をお願いいたします = could you sign, please; formal.",
+      "ms": "ご署名をお願いいたします = sila tandatangan; formal."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "ここに署名してください。",
+     "meaning": {
+      "en": "署名してください = please sign; an instruction, not a request to a client.",
+      "ms": "署名してください = sila tandatangan; arahan, bukan permintaan kepada pelanggan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but flat for a client. Add 恐れ入りますが and お願いいたします.",
+      "ms": "Bahasa Jepun yang betul, tetapi mendatar untuk pelanggan. Tambah 恐れ入りますが dan お願いいたします."
+     },
+     "fix": "恐れ入りますが、こちらにご署名をお願いいたします。"
+    }
+   ]
+  },
+  {
+   "id": "jal-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Asking whether your director has seen the plan",
+   "options": [
+    {
+     "text": "部長、計画書を拝見になりましたか。",
+     "meaning": {
+      "en": "ご覧になる = see, for others; 拝見する is only for you.",
+      "ms": "ご覧になる = melihat, untuk orang lain; 拝見する hanya untuk diri sendiri."
+     },
+     "verdict": "wrong",
+     "error": "keigo",
+     "note": {
+      "en": "For the director's action use ご覧になる. 拝見する is humble.",
+      "ms": "Untuk perbuatan pengarah, gunakan ご覧になる. 拝見する merendah diri."
+     },
+     "fix": "部長、計画書をご覧になりましたか。"
+    },
+    {
+     "text": "部長、計画書はご覧になりましたか。",
+     "meaning": {
+      "en": "ご覧になりましたか = have you seen it; respectful.",
+      "ms": "ご覧になりましたか = sudahkah tuan melihatnya; hormat."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "部長、計画書にお目通しいただけましたでしょうか。",
+     "meaning": {
+      "en": "お目通しいただく = have someone look through it; very polite.",
+      "ms": "お目通しいただく = meminta seseorang meneliti; sangat sopan."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jal-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "A client asks for something you can't do on Monday",
+   "prompt": "月曜日は対応できません。どの断り方が使えますか。",
+   "options": [
+    {
+     "text": "申し訳ありませんが、月曜日はちょっと難しいです。",
+     "meaning": {
+      "en": "ちょっと難しいです = a soft no.",
+      "ms": "ちょっと難しいです = penolakan lembut."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "あいにく月曜日は対応いたしかねますが、火曜日でしたら承ります。",
+     "meaning": {
+      "en": "いたしかねます = we are unable to; 承ります = we will take it on.",
+      "ms": "いたしかねます = kami tidak dapat; 承ります = kami akan terima."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "申し訳ありませんが、月曜日は対応できるません。",
+     "meaning": {
+      "en": "できません = できる drops る before ません.",
+      "ms": "できません = できる menggugurkan る sebelum ません."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "できる → できます, できません.",
+      "ms": "できる → できます, できません."
+     },
+     "fix": "申し訳ありませんが、月曜日は対応できません。"
+    }
+   ]
+  },
+  {
+   "id": "jal-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Aina emails a client about a visit",
+   "options": [
+    {
+     "text": "いつもお世話になっております。",
+     "meaning": {
+      "en": "お世話になっております = the usual opening to a client.",
+      "ms": "お世話になっております = pembukaan biasa kepada pelanggan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "明日の10時に、部長の山本と御社にいらっしゃいます。",
+     "meaning": {
+      "en": "伺います = I will visit, humbly; いらっしゃる is for others.",
+      "ms": "伺います = saya akan berkunjung, rendah diri; いらっしゃる untuk orang lain."
+     },
+     "verdict": "wrong",
+     "error": "keigo",
+     "note": {
+      "en": "You and your boss are your side: 伺います.",
+      "ms": "Anda dan bos anda ialah pihak sendiri: 伺います."
+     },
+     "fix": "明日の10時に、部長の山本と御社に伺います。"
+    },
+    {
+     "text": "ご都合が悪い場合は、お知らせいただけますと幸いです。",
+     "meaning": {
+      "en": "〜いただけますと幸いです = I would be glad if you could.",
+      "ms": "〜いただけますと幸いです = saya amat berbesar hati jika anda dapat."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malay honours your own boss in front of a client (Tuan Yamamoto). Japanese lowers your whole side.",
+    "ms": "Bahasa Melayu menghormati bos sendiri di depan pelanggan (Tuan Yamamoto). Bahasa Jepun merendahkan seluruh pihak sendiri."
+   }
+  },
+  {
+   "id": "jal-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "A client asks for a free sample you can't give",
+   "options": [
+    {
+     "text": "ご要望に沿えず申し訳ございません。割引でのご提供でしたら可能です。",
+     "meaning": {
+      "en": "ご要望に沿えず = we can't do as you wish; then an offer follows.",
+      "ms": "ご要望に沿えず = tidak dapat memenuhi permintaan; diikuti tawaran."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "サンプルは出していません。",
+     "meaning": {
+      "en": "出していません = we don't give any; no apology, no other way.",
+      "ms": "出していません = kami tidak beri; tiada maaf, tiada pilihan lain."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it closes the door. Apologise and offer something else.",
+      "ms": "Bahasa Jepun yang betul, tetapi menutup peluang. Minta maaf dan tawarkan perkara lain."
+     },
+     "fix": "申し訳ございませんが、サンプルはご用意しておりません。"
+    }
+   ]
+  }
  ]
 }

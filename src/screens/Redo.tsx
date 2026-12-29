@@ -7,7 +7,7 @@ import { classFocus } from '../classlog/items';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { bi, t } from '../i18n';
-import { say } from '../app/say';
+import { currentVoice, say } from '../app/say';
 import { minigames } from '../minigames/registry';
 import type { MinigameResult } from '../minigames/types';
 import type { PackData } from '../content/types';
@@ -16,9 +16,10 @@ import { currentTarget, type Mistake } from '../store';
 import { loadExamBank, loadFocusIndex, loadFocusLesson, loadFocusPack } from '../content/loader';
 import { GrammarItemView } from '../focus/GrammarItem';
 import { LessonItemView } from '../focus/LessonItem';
-import { lessonItems } from '../focus/lesson';
+import { allItems } from '../focus/lesson';
 import { recordScored, unitRecord } from '../focus/record';
 import { useFocusKeyListener } from '../focus/keys';
+import { pickForm } from '../focus/forms';
 import { isClean, tx, txIn } from '../focus/logic';
 import { newSalt, shuffledIdx } from '../focus/shuffle';
 import { BriefList } from '../focus/EmailRun';
@@ -83,7 +84,7 @@ function LessonRedo({ m, onDone }: { m: Of<'focus'>; onDone: Done }) {
   }, [m.id]);
   const pick = useMemo(() => {
     if (!lessons) return undefined;
-    const all = lessons.flatMap((l) => lessonItems(l).map(({ item }) => ({ lesson: l, item })));
+    const all = lessons.flatMap((l) => allItems(l).map(({ item }) => ({ lesson: l, item })));
     const missedItem = all.find((x) => x.lesson.id === m.focusPack && x.item.id === m.unitId)?.item;
     const concept = m.concept ?? (missedItem ? lessonConcept(target, missedItem) : undefined);
     if (!concept) return undefined;
@@ -134,7 +135,8 @@ function GrammarRedo({ m, pack, onDone }: { m: Of<'focus'>; pack: GrammarPack; o
     if (!concept) return undefined;
     const pool = pack.items.filter((x) => grammarConcept(pack.id, x) === concept);
     const fresh = pickFresh(pool, (x) => `${pack.id}/${x.id}`, missedOf(m), { seen: (x) => unitRecord(pack.id, x.id)?.last ?? 0 });
-    return fresh && { ...fresh, concept };
+    // A question met before is asked another way where it can be.
+    return fresh && { ...fresh, concept, form: pickForm(fresh.item, !!unitRecord(pack.id, fresh.item.id), { voice: !!currentVoice() }) };
   }, [pack]);
   if (!pick) return <Gone m={m} onDone={onDone} />;
   const item = pick.item;
@@ -145,6 +147,7 @@ function GrammarRedo({ m, pack, onDone }: { m: Of<'focus'>; pack: GrammarPack; o
         key={item.id}
         item={item}
         pack={pack}
+        form={pick.form}
         onDone={(score, said) => {
           classFocus({ pack: pack.id, item, score, said });
           recordScored(pack.id, item.id, item.band, score, { signal: false, mistakes: false });

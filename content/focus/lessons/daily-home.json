@@ -1805,5 +1805,231 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "hom-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Calling the management office about the lights",
+   "options": [
+    {
+     "text": "The lights in the car park have been off since Friday.",
+     "meaning": {
+      "en": "have been off since Friday = still off now, so present perfect.",
+      "ja": "have been off since Friday ＝ 今も消えているので現在完了形。",
+      "ja_en": "have been off since Friday = still off now, so present perfect.",
+      "ms": "have been off since Friday = masih padam, jadi present perfect."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "The lights in the car park are off since Friday.",
+     "meaning": {
+      "en": "since Friday = from then until now; 'are' only means now.",
+      "ja": "since Friday ＝ その時から今まで。are は今だけ。",
+      "ja_en": "since Friday = from then until now. Are means only now.",
+      "ms": "since Friday = dari ketika itu hingga kini; 'are' hanya bermaksud sekarang."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "With \"since\", use the present perfect: \"have been off since Friday\".",
+      "ja": "since には現在完了形を使います：have been off since Friday。",
+      "ja_en": "With since use the present perfect: have been off since Friday.",
+      "ms": "Dengan \"since\", gunakan present perfect: \"have been off since Friday\"."
+     },
+     "fix": "The lights in the car park have been off since Friday."
+    }
+   ]
+  },
+  {
+   "id": "hom-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Your neighbour's plants block the corridor",
+   "options": [
+    {
+     "text": "Move your plants. I can't walk.",
+     "meaning": {
+      "en": "Move your plants = a bare order to someone you see every day.",
+      "ja": "Move your plants ＝ 毎日会う人へのむき出しの命令。",
+      "ja_en": "Move your plants = a bare order to someone you see every day.",
+      "ms": "Move your plants = arahan terus kepada orang yang anda jumpa setiap hari."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it can start a quarrel. Say sorry, ask, and give the reason.",
+      "ja": "英語は正しいですが、けんかになりかねません。ひと言謝り、理由をそえて頼みましょう。",
+      "ja_en": "Correct English but could start a quarrel. Apologise, ask and give a reason.",
+      "ms": "Bahasa Inggeris yang betul, tetapi boleh mencetuskan pergaduhan. Minta maaf, minta tolong dan beri sebab."
+     },
+     "fix": "Sorry to bother you, but could you move the plants a little? It's hard to get past."
+    },
+    {
+     "text": "Hi, could you move the plants a little, please?",
+     "meaning": {
+      "en": "a little = makes the request small and friendly.",
+      "ja": "a little ＝ お願いを小さく、やわらかくする。",
+      "ja_en": "a little = makes the request small and friendly.",
+      "ms": "a little = menjadikan permintaan kecil dan mesra."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Your plants are lovely. Would it be possible to leave a bit more space to walk?",
+     "meaning": {
+      "en": "Would it be possible = asks without pushing.",
+      "ja": "Would it be possible ＝ 押しつけずに頼む。",
+      "ja_en": "Would it be possible = asks without pushing.",
+      "ms": "Would it be possible = meminta tanpa mendesak."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "hom-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "A plumber wants to come when you are at work",
+   "prompt": "Which replies arrange another time?",
+   "options": [
+    {
+     "text": "I'm at work then. Could you come after six instead?",
+     "meaning": {
+      "en": "instead = in place of the first time.",
+      "ja": "instead ＝ 最初の時間の代わりに。",
+      "ja_en": "instead = in place of the first time.",
+      "ms": "instead = sebagai ganti masa yang pertama."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "That time's difficult for me. Do you have anything on Saturday morning?",
+     "meaning": {
+      "en": "Do you have anything = asks for a free slot.",
+      "ja": "Do you have anything ＝ 空いている時間があるか聞く。",
+      "ja_en": "Do you have anything = asks for a free slot.",
+      "ms": "Do you have anything = bertanya jika ada masa kosong."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "I can't on Thursday be at home.",
+     "meaning": {
+      "en": "be at home = place first, then the time at the end.",
+      "ja": "be at home ＝ 場所が先、時は最後。",
+      "ja_en": "be at home = place first, time at the end.",
+      "ms": "be at home = tempat dahulu, masa di hujung."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "Keep \"can't be\" together and put the day at the end.",
+      "ja": "can't be は離さず、曜日は最後に置きます。",
+      "ja_en": "Keep can't be together and put the day last.",
+      "ms": "Kekalkan \"can't be\" bersama dan letakkan hari di hujung."
+     },
+     "fix": "I can't be at home on Thursday."
+    }
+   ]
+  },
+  {
+   "id": "hom-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Kenji texts his landlord",
+   "options": [
+    {
+     "text": "Hi Encik Rahim, the kitchen tap is dripping.",
+     "meaning": {
+      "en": "dripping = water comes out drop by drop.",
+      "ja": "dripping ＝ 水がぽたぽた落ちている。",
+      "ja_en": "dripping = water falling drop by drop.",
+      "ms": "dripping = air menitis."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "I put two bucket under it for now.",
+     "meaning": {
+      "en": "two buckets = more than one, so '-s'.",
+      "ja": "two buckets ＝ 2つなので -s が必要。",
+      "ja_en": "two buckets = more than one, so -s.",
+      "ms": "two buckets = lebih daripada satu, jadi '-s'."
+     },
+     "verdict": "wrong",
+     "error": "plural",
+     "note": {
+      "en": "After \"two\", add \"-s\": \"two buckets\".",
+      "ja": "two の後は -s をつけます：two buckets。",
+      "ja_en": "After two add -s: two buckets.",
+      "ms": "Selepas \"two\", tambah \"-s\": \"two buckets\"."
+     },
+     "fix": "I put two buckets under it for now."
+    },
+    {
+     "text": "Could someone take a look this week?",
+     "meaning": {
+      "en": "take a look = check it, said casually.",
+      "ja": "take a look ＝ 見てみる（気軽な言い方）。",
+      "ja_en": "take a look = check it, casually.",
+      "ms": "take a look = periksa, secara santai."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "バケツ stays the same for one or two in Japanese, so the \"-s\" is easy to forget after a number.",
+    "ja": "日本語の「バケツ」は1つでも2つでも同じ形なので、数の後の -s を忘れがちです。",
+    "ja_en": "The word is the same for one or two in Japanese, so -s after a number is easily forgotten.",
+    "ms": "バケツ sama sahaja untuk satu atau dua, jadi \"-s\" selepas nombor mudah terlupa."
+   }
+  },
+  {
+   "id": "hom-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Asking what a repair will cost",
+   "options": [
+    {
+     "text": "Roughly how much would it cost to replace the pump?",
+     "meaning": {
+      "en": "would it cost = a price for something you haven't decided on yet.",
+      "ja": "would it cost ＝ まだ決めていないことの値段。",
+      "ja_en": "would it cost = the price of something not yet decided.",
+      "ms": "would it cost = harga bagi perkara yang belum diputuskan."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Roughly how much would cost to replace the pump?",
+     "meaning": {
+      "en": "would it cost = 'it' is the subject; the question needs it.",
+      "ja": "would it cost ＝ it が主語。疑問文にも必要。",
+      "ja_en": "would it cost = it is the subject. The question needs it.",
+      "ms": "would it cost = 'it' ialah subjek; soalan memerlukannya."
+     },
+     "verdict": "wrong",
+     "error": "dropped_subject",
+     "note": {
+      "en": "Keep \"it\" as the subject: \"how much would it cost\".",
+      "ja": "主語の it を入れます：how much would it cost。",
+      "ja_en": "Keep it as the subject: how much would it cost.",
+      "ms": "Kekalkan \"it\" sebagai subjek: \"how much would it cost\"."
+     },
+     "fix": "Roughly how much would it cost to replace the pump?"
+    }
+   ]
+  }
  ]
 }
