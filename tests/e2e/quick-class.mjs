@@ -235,9 +235,10 @@ try {
         await page.getByTestId('quick-run').waitFor();
       }
     }
-    await page.goto(`${URL}#/quick/plan`);
+    // The plan can be looked at during the class; the last part finishes it.
+    await page.getByTestId('quick-see-plan').click();
     await page.getByTestId('quick-start').click();
-    await page.getByTestId('quick-end').click();
+    await page.getByTestId('quick-finish').click();
     await page.getByTestId('quick-close').click();
   }
 
