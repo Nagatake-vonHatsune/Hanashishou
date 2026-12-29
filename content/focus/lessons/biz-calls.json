@@ -1903,5 +1903,230 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "cal-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Asking a colleague's extension to phone you later",
+   "options": [
+    {
+     "text": "Could you ask her to ring me back before four?",
+     "meaning": {
+      "en": "ring me back = phone me again; the pronoun sits in the middle.",
+      "ja": "ring me back ＝ 折り返し電話する。代名詞は真ん中。",
+      "ja_en": "ring me back = return a call. The pronoun goes in the middle.",
+      "ms": "ring me back = telefon saya semula; kata ganti nama di tengah."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Could you ask her to ring back me before four?",
+     "meaning": {
+      "en": "ring me back = the pronoun 'me' can't come after 'back'.",
+      "ja": "ring me back ＝ 代名詞 me は back の後ろに置けない。",
+      "ja_en": "ring me back = the pronoun me can't go after back.",
+      "ms": "ring me back = kata ganti nama 'me' tidak boleh selepas 'back'."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "A pronoun goes between \"ring\" and \"back\": \"ring me back\".",
+      "ja": "代名詞は ring と back の間に入れます：ring me back。",
+      "ja_en": "Put the pronoun between ring and back: ring me back.",
+      "ms": "Kata ganti nama terletak antara \"ring\" dengan \"back\": \"ring me back\"."
+     },
+     "fix": "Could you ask her to ring me back before four?"
+    }
+   ]
+  },
+  {
+   "id": "cal-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "A client gives you an order number",
+   "options": [
+    {
+     "text": "Can I check order number with you?",
+     "meaning": {
+      "en": "the order number = one number you both know, so it needs 'the'.",
+      "ja": "the order number ＝ お互いに分かっている1つの番号なので the が必要。",
+      "ja_en": "the order number = one number both know, so the is needed.",
+      "ms": "the order number = satu nombor yang kedua-dua pihak tahu, jadi perlu 'the'."
+     },
+     "verdict": "wrong",
+     "error": "article",
+     "note": {
+      "en": "You both know which number, so say \"the order number\".",
+      "ja": "どの番号か二人とも分かっているので、the order number と言います。",
+      "ja_en": "Both know which number, so say the order number.",
+      "ms": "Kedua-dua pihak tahu nombor yang mana, jadi sebut \"the order number\"."
+     },
+     "fix": "Can I check the order number with you?"
+    },
+    {
+     "text": "Can I check the order number with you?",
+     "meaning": {
+      "en": "check ... with you = make sure you both have the same thing.",
+      "ja": "check ... with you ＝ 相手と同じか確かめる。",
+      "ja_en": "check ... with you = make sure it's the same as theirs.",
+      "ms": "check ... with you = pastikan kedua-dua pihak ada perkara yang sama."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Could I just read the order number back to you, to be sure?",
+     "meaning": {
+      "en": "read ... back = say it again so the other person can check.",
+      "ja": "read ... back ＝ 復唱して相手に確認してもらう。",
+      "ja_en": "read ... back = repeat it so the other person can check.",
+      "ms": "read ... back = ulang semula supaya orang itu boleh menyemak."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "cal-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "You must end a call because a visitor has arrived",
+   "prompt": "Which ways of ending the call work?",
+   "options": [
+    {
+     "text": "I'm sorry, my visitor is here. Can I call you back at three?",
+     "meaning": {
+      "en": "call you back at three = you end the call but promise the next one.",
+      "ja": "call you back at three ＝ 切るけれど、次の電話を約束している。",
+      "ja_en": "call you back at three = you hang up but promise another call.",
+      "ms": "call you back at three = anda menamatkan panggilan tetapi berjanji menelefon lagi."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "I'm afraid I have to go now, but shall we carry on this afternoon?",
+     "meaning": {
+      "en": "carry on = continue; 'I'm afraid' makes the ending gentle.",
+      "ja": "carry on ＝ 続ける。I'm afraid でやわらかく終える。",
+      "ja_en": "carry on = continue. I'm afraid softens the ending.",
+      "ms": "carry on = sambung; 'I'm afraid' melembutkan penamatan."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "I have a visitor. I'm hanging up.",
+     "meaning": {
+      "en": "hanging up = ending the call; said like this, it cuts the person off.",
+      "ja": "hanging up ＝ 電話を切る。このままだと一方的に切る感じ。",
+      "ja_en": "hanging up = end the call. Like this it sounds one-sided.",
+      "ms": "hanging up = meletakkan telefon; begini, ia memutuskan orang itu."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it shuts the door. Say sorry and offer another time.",
+      "ja": "英語は正しいですが、突き放した感じです。謝って、別の時間を提案しましょう。",
+      "ja_en": "Correct English, but it pushes the person away. Apologise and offer another time.",
+      "ms": "Bahasa Inggeris yang betul, tetapi terlalu mendadak. Minta maaf dan tawarkan masa lain."
+     },
+     "fix": "I'm sorry, I have a visitor, so I'll have to go."
+    }
+   ]
+  },
+  {
+   "id": "cal-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Aisyah calls a hotel about a room for a visitor",
+   "options": [
+    {
+     "text": "Good morning. I'm calling about a booking for next week.",
+     "meaning": {
+      "en": "calling about = gives the subject of the call.",
+      "ja": "calling about ＝ 電話の用件を言う。",
+      "ja_en": "calling about = says what the call is about.",
+      "ms": "calling about = menyatakan tujuan panggilan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Our visitor will stay by Thursday.",
+     "meaning": {
+      "en": "until = up to that day, all the time; 'by' is for a deadline.",
+      "ja": "until ＝ その日までずっと。by は期限。",
+      "ja_en": "until = all the time up to that day. By is a deadline.",
+      "ms": "until = berterusan sehingga hari itu; 'by' untuk tarikh akhir."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Staying goes on all the time up to Thursday, so use \"until\".",
+      "ja": "泊まるのは木曜日までずっと続くので until を使います。",
+      "ja_en": "Staying continues up to Thursday, so use until.",
+      "ms": "Menginap berterusan sehingga Khamis, jadi gunakan \"until\"."
+     },
+     "fix": "Our visitor will stay until Thursday."
+    },
+    {
+     "text": "Could you confirm the rate for me?",
+     "meaning": {
+      "en": "the rate = the price for one night.",
+      "ja": "the rate ＝ 1泊の料金。",
+      "ja_en": "the rate = the price per night.",
+      "ms": "the rate = harga untuk satu malam."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese uses まで for \"until\" and までに for \"by\". The small に is easy to drop, so the two get mixed in English.",
+    "ja": "日本語では until が「まで」、by が「までに」です。小さな「に」の違いなので、英語でも混同しやすくなります。",
+    "ja_en": "In Japanese until is made and by is made ni. The difference is a small ni, so they are easily mixed in English too.",
+    "ms": "Bahasa Jepun menggunakan まで untuk \"until\" dan までに untuk \"by\". Bezanya kecil, jadi mudah tertukar."
+   }
+  },
+  {
+   "id": "cal-s5",
+   "kind": "pair",
+   "band": 2,
+   "context": "Picking up a call that came to the wrong desk",
+   "options": [
+    {
+     "text": "I'll put you through to Accounts. Please hold the line.",
+     "meaning": {
+      "en": "put you through = connect your call to another person.",
+      "ja": "put you through ＝ 電話をほかの人につなぐ。",
+      "ja_en": "put you through = connect the call to someone else.",
+      "ms": "put you through = sambungkan panggilan anda kepada orang lain."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Wrong department. Call Accounts.",
+     "meaning": {
+      "en": "Wrong department = true, but it blames the caller and gives no help.",
+      "ja": "Wrong department ＝ 事実だが、相手を責めていて助けがない。",
+      "ja_en": "Wrong department = true, but it blames the caller and doesn't help.",
+      "ms": "Wrong department = benar, tetapi menyalahkan pemanggil dan tidak membantu."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but cold. Say where they are and offer to connect them.",
+      "ja": "英語は正しいですが冷たい言い方です。部署名を伝え、つなぐと言いましょう。",
+      "ja_en": "Correct English but cold. Say which department this is and offer to connect.",
+      "ms": "Bahasa Inggeris yang betul tetapi dingin. Nyatakan jabatan anda dan tawarkan untuk menyambungkan."
+     },
+     "fix": "I'm sorry, this is Sales. I'll put you through to Accounts."
+    }
+   ]
+  }
  ]
 }

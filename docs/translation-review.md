@@ -937,7 +937,7 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `focus.pickForMe` | Pick one for me | おまかせで選ぶ | Leave the choice to me (choose for me) | Pilihkan untuk saya |
 | `focus.allBands` | All levels | すべてのレベル | All levels | Semua tahap |
 | `focus.topics` | What it covers | 内容 | Contents | Kandungan |
-| `focus.grammar.types` | Three kinds of question: choose the right form, fix the mistake, and build the sentence. Every answer comes with a short rule. | 問題は3種類です。正しい形を選ぶ、まちがいを直す、文を組み立てる。どの答えにも短いルールの説明がつきます。 | There are three kinds of questions: choose the correct form, correct the mistake, and assemble the sentence. Every answer comes with a short explanation of the rule. | Tiga jenis soalan: pilih bentuk yang betul, betulkan kesilapan, dan bina ayat. Setiap jawapan disertakan peraturan ringkas. |
+| `focus.grammar.types` | Three kinds of question: choose the right form, fix the mistake, and build the sentence. When a question comes back, it may ask if a sentence works, or have you build one you hear. Every answer comes with a short rule. | 問題は3種類です。正しい形を選ぶ、まちがいを直す、文を組み立てる。もう一度出るときは、文が使えるかを答えたり、聞いた文を組み立てたりすることもあります。どの答えにも短いルールの説明がつきます。 | There are three kinds of questions: choose the correct form, correct the mistake, and assemble the sentence. Every answer comes with a short explanation of the rule. | Tiga jenis soalan: pilih bentuk yang betul, betulkan kesilapan, dan bina ayat. Apabila soalan muncul semula, anda mungkin perlu menilai sama ada ayat itu sesuai, atau membina ayat yang anda dengar. Setiap jawapan disertakan peraturan ringkas. |
 | `focus.rule` | Rule | ルール | Rule | Peraturan |
 | `focus.notQuite` | Not quite | おしい | Close (not quite) | Belum tepat |
 | `focus.tryAgain` | Try another one. | 別の答えを選んでみましょう。 | Let's try choosing another answer. | Cuba pilihan lain. |
@@ -948,6 +948,15 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `focus.fix.choose` | Now choose the correction. | 次に、正しい直し方を選んでください。 | Next, please choose the correct way to fix it. | Sekarang pilih pembetulannya. |
 | `focus.fix.notThat` | That part is fine. Look again. | そこは正しいです。もう一度見てみましょう。 | That part is correct. Let's look once more. | Bahagian itu betul. Lihat semula. |
 | `focus.fix.delete` | Delete "{word}" | 「{word}」を消す | Delete "{word}" | Buang "{word}" |
+| `focus.judge.how` | Read the sentence. Does it work here? | 文を読んでください。この場面で使えますか。 |  | Baca ayat ini. Adakah ayat ini sesuai di sini? |
+| `focus.judge.yes` | Yes, it works | はい、使えます |  | Ya, sesuai |
+| `focus.judge.no` | No, something is wrong | いいえ、どこかがまちがっています |  | Tidak, ada yang salah |
+| `focus.judge.choose` | Now choose what works in that place. | では、そこに合うものを選んでください。 |  | Sekarang pilih yang sesuai di tempat itu. |
+| `focus.judge.rightNo` | Yes, something is wrong there. | そのとおり、まちがいがあります。 |  | Betul, ada yang salah di situ. |
+| `focus.judge.missNo` | Not quite. Something is wrong in this sentence. | おしい。この文にはまちがいがあります。 |  | Hampir betul. Ada yang salah dalam ayat ini. |
+| `focus.judge.rightYes` | Yes, this sentence works. | そのとおり、この文は使えます。 |  | Betul, ayat ini sesuai. |
+| `focus.judge.missYes` | This sentence is fine as it is. | この文はこのままで正しいです。 |  | Ayat ini sudah betul. |
+| `focus.dictate.how` | Tap "{btn}", then build the sentence you hear. | 「{btn}」をタップして、聞こえた文を組み立ててください。 |  | Ketik "{btn}", kemudian bina ayat yang anda dengar. |
 | `focus.score` | {right} of {total} right first time | {total}問中{right}問、一回で正解 | Out of {total} questions, {right} correct in one go | {right} daripada {total} betul pada kali pertama |
 | `focus.score.note` | Only the first try counts. Items you slipped on wait for you in Redo my mistakes. | 数えるのは最初の答えだけです。まちがえた問題は「ミスをやり直す」で待っています。 | Only the first answer is counted. The questions you got wrong are waiting in "Redo my mistakes". | Hanya cubaan pertama dikira. Soalan yang anda tersilap menunggu dalam Ulang kesilapan saya. |
 | `focus.review` | Rules to look at again ({n}) | もう一度見ておきたいルール（{n}） | Rules worth looking at once more ({n}) | Peraturan untuk dilihat semula ({n}) |
@@ -8626,6 +8635,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `cal-e5.options[3].note` | "Tell" takes the person directly: "please tell me" or "please let me know". | tell は人を直接目的語にとります：please tell me や please let me know。 | tell takes the person directly: please tell me or please let me know. | "Tell" terus diikuti orang: "please tell me" atau "please let me know". |
 | `cal-e5.options[4].meaning` | Speak soon = we will talk again soon. | Speak soon ＝ またすぐ話しましょう。 | Speak soon = let's talk again soon. | Speak soon = kita akan bercakap lagi tidak lama lagi. |
 | `cal-e5.l1` | As with "ask", the に in 私に伝えて feels like "to", so "tell to me" slips out. "Tell" takes the person directly. | ask と同じく、「私に伝えて」の「に」が to のように感じられ、tell to me と言いがちです。tell は人を直接とります。 | Like ask, the ni in 'tell me' feels like to, so people tend to say tell to me. tell takes the person directly. | Sama seperti "ask", に dalam 私に伝えて terasa seperti "to", jadi "tell to me" terkeluar. "Tell" terus diikuti orang. |
+| `cal-s1.options[1].meaning` | ring me back = phone me again; the pronoun sits in the middle. | ring me back ＝ 折り返し電話する。代名詞は真ん中。 | ring me back = return a call. The pronoun goes in the middle. | ring me back = telefon saya semula; kata ganti nama di tengah. |
+| `cal-s1.options[2].meaning` | ring me back = the pronoun 'me' can't come after 'back'. | ring me back ＝ 代名詞 me は back の後ろに置けない。 | ring me back = the pronoun me can't go after back. | ring me back = kata ganti nama 'me' tidak boleh selepas 'back'. |
+| `cal-s1.options[2].note` | A pronoun goes between "ring" and "back": "ring me back". | 代名詞は ring と back の間に入れます：ring me back。 | Put the pronoun between ring and back: ring me back. | Kata ganti nama terletak antara "ring" dengan "back": "ring me back". |
+| `cal-s2.options[1].meaning` | the order number = one number you both know, so it needs 'the'. | the order number ＝ お互いに分かっている1つの番号なので the が必要。 | the order number = one number both know, so the is needed. | the order number = satu nombor yang kedua-dua pihak tahu, jadi perlu 'the'. |
+| `cal-s2.options[1].note` | You both know which number, so say "the order number". | どの番号か二人とも分かっているので、the order number と言います。 | Both know which number, so say the order number. | Kedua-dua pihak tahu nombor yang mana, jadi sebut "the order number". |
+| `cal-s2.options[2].meaning` | check ... with you = make sure you both have the same thing. | check ... with you ＝ 相手と同じか確かめる。 | check ... with you = make sure it's the same as theirs. | check ... with you = pastikan kedua-dua pihak ada perkara yang sama. |
+| `cal-s2.options[3].meaning` | read ... back = say it again so the other person can check. | read ... back ＝ 復唱して相手に確認してもらう。 | read ... back = repeat it so the other person can check. | read ... back = ulang semula supaya orang itu boleh menyemak. |
+| `cal-s3.options[1].meaning` | call you back at three = you end the call but promise the next one. | call you back at three ＝ 切るけれど、次の電話を約束している。 | call you back at three = you hang up but promise another call. | call you back at three = anda menamatkan panggilan tetapi berjanji menelefon lagi. |
+| `cal-s3.options[2].meaning` | carry on = continue; 'I'm afraid' makes the ending gentle. | carry on ＝ 続ける。I'm afraid でやわらかく終える。 | carry on = continue. I'm afraid softens the ending. | carry on = sambung; 'I'm afraid' melembutkan penamatan. |
+| `cal-s3.options[3].meaning` | hanging up = ending the call; said like this, it cuts the person off. | hanging up ＝ 電話を切る。このままだと一方的に切る感じ。 | hanging up = end the call. Like this it sounds one-sided. | hanging up = meletakkan telefon; begini, ia memutuskan orang itu. |
+| `cal-s3.options[3].note` | Good English, but it shuts the door. Say sorry and offer another time. | 英語は正しいですが、突き放した感じです。謝って、別の時間を提案しましょう。 | Correct English, but it pushes the person away. Apologise and offer another time. | Bahasa Inggeris yang betul, tetapi terlalu mendadak. Minta maaf dan tawarkan masa lain. |
+| `cal-s4.options[1].meaning` | calling about = gives the subject of the call. | calling about ＝ 電話の用件を言う。 | calling about = says what the call is about. | calling about = menyatakan tujuan panggilan. |
+| `cal-s4.options[2].meaning` | until = up to that day, all the time; 'by' is for a deadline. | until ＝ その日までずっと。by は期限。 | until = all the time up to that day. By is a deadline. | until = berterusan sehingga hari itu; 'by' untuk tarikh akhir. |
+| `cal-s4.options[2].note` | Staying goes on all the time up to Thursday, so use "until". | 泊まるのは木曜日までずっと続くので until を使います。 | Staying continues up to Thursday, so use until. | Menginap berterusan sehingga Khamis, jadi gunakan "until". |
+| `cal-s4.options[3].meaning` | the rate = the price for one night. | the rate ＝ 1泊の料金。 | the rate = the price per night. | the rate = harga untuk satu malam. |
+| `cal-s4.l1` | Japanese uses まで for "until" and までに for "by". The small に is easy to drop, so the two get mixed in English. | 日本語では until が「まで」、by が「までに」です。小さな「に」の違いなので、英語でも混同しやすくなります。 | In Japanese until is made and by is made ni. The difference is a small ni, so they are easily mixed in English too. | Bahasa Jepun menggunakan まで untuk "until" dan までに untuk "by". Bezanya kecil, jadi mudah tertukar. |
+| `cal-s5.options[1].meaning` | put you through = connect your call to another person. | put you through ＝ 電話をほかの人につなぐ。 | put you through = connect the call to someone else. | put you through = sambungkan panggilan anda kepada orang lain. |
+| `cal-s5.options[2].meaning` | Wrong department = true, but it blames the caller and gives no help. | Wrong department ＝ 事実だが、相手を責めていて助けがない。 | Wrong department = true, but it blames the caller and doesn't help. | Wrong department = benar, tetapi menyalahkan pemanggil dan tidak membantu. |
+| `cal-s5.options[2].note` | Good English, but cold. Say where they are and offer to connect them. | 英語は正しいですが冷たい言い方です。部署名を伝え、つなぐと言いましょう。 | Correct English but cold. Say which department this is and offer to connect. | Bahasa Inggeris yang betul tetapi dingin. Nyatakan jabatan anda dan tawarkan untuk menyambungkan. |
 
 ## focus: lessons/biz-meetings
 
@@ -8793,6 +8821,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `mtg-e5.options[3].note` | English says "the reason for": "The reason for the delay is the new system." | 英語では the reason for と言います：The reason for the delay is the new system. | In English you say the reason for: The reason for the delay is the new system. | Bahasa Inggeris menyebut "the reason for": "The reason for the delay is the new system." |
 | `mtg-e5.options[4].meaning` | to sum up = in short; then who, what and by when. | to sum up ＝ まとめると。そのあと誰が・何を・いつまでに。 | to sum up = to summarise. Then who, what, by when. | to sum up = secara ringkas; kemudian siapa, apa dan bila. |
 | `mtg-e5.l1` | The の in 遅れの理由 is easy to carry over as "of". English says "the reason for". | 「遅れの理由」の「の」を of にしてしまいがちです。英語では the reason for です。 | People tend to make the no in 'reason of the delay' into of. In English it's the reason for. | の dalam 遅れの理由 mudah dibawa sebagai "of". Bahasa Inggeris menyebut "the reason for". |
+| `mtg-s1.options[1].meaning` | agree with + person = think the same as that person. | agree with ＋ 人 ＝ その人と同じ意見。 | agree with + person = have the same opinion as them. | agree with + orang = sependapat dengan orang itu. |
+| `mtg-s1.options[2].meaning` | so does she = 'she' takes 'does', not 'do'. | so does she ＝ she には do ではなく does。 | so does she = with she, does, not do. | so does she = 'she' menggunakan 'does', bukan 'do'. |
+| `mtg-s1.options[2].note` | With "she", use "does": "and so does she". | she のときは does を使います：and so does she。 | With she, use does: and so does she. | Dengan "she", gunakan "does": "and so does she". |
+| `mtg-s2.options[1].meaning` | Speak = a bare order; it puts Kenji on the spot. | Speak ＝ むき出しの命令。相手を困らせる。 | Speak = a bare order. It embarrasses him. | Speak = arahan terus; memalukan Kenji di depan orang. |
+| `mtg-s2.options[1].note` | Good English, but it sounds like a teacher telling a child off. Invite him with a question. | 英語は正しいですが、叱っているように聞こえます。質問で意見を誘いましょう。 | Correct English, but it sounds like scolding. Invite an opinion with a question. | Bahasa Inggeris yang betul, tetapi seperti memarahi. Jemput dengan soalan. |
+| `mtg-s2.options[2].meaning` | what do you think = the simple way to ask for a view. | what do you think ＝ 意見を聞く簡単な言い方。 | what do you think = the simple way to ask for an opinion. | what do you think = cara mudah meminta pandangan. |
+| `mtg-s2.options[3].meaning` | I'd be interested to hear = a warm invitation, not an order. | I'd be interested to hear ＝ 命令ではなく、あたたかい誘い。 | I'd be interested to hear = a warm invitation, not an order. | I'd be interested to hear = jemputan yang mesra, bukan arahan. |
+| `mtg-s3.options[1].meaning` | running out of time = little time is left; 'shall we' suggests, not orders. | running out of time ＝ 時間が残り少ない。shall we は提案。 | running out of time = little time left. Shall we is a suggestion. | running out of time = masa hampir habis; 'shall we' ialah cadangan. |
+| `mtg-s3.options[2].meaning` | come back to this offline = talk about it later, outside the meeting. | come back to this offline ＝ あとで会議の外で話す。 | come back to this offline = talk about it later outside the meeting. | come back to this offline = bincang kemudian di luar mesyuarat. |
+| `mtg-s3.options[3].meaning` | we've already spent = from the start until now, so present perfect. | we've already spent ＝ 始めから今までなので現在完了形。 | we've already spent = from the start until now, so present perfect. | we've already spent = dari mula hingga sekarang, jadi present perfect. |
+| `mtg-s3.options[3].note` | "Already" with time up to now takes the present perfect: "we've already spent". | 今までの時間に already を使うときは現在完了形です：we've already spent。 | With already for time up to now, use the present perfect: we've already spent. | "Already" untuk masa hingga kini memerlukan present perfect: "we've already spent". |
+| `mtg-s4.options[1].meaning` | go over = say the main points again. | go over ＝ 要点をもう一度確認する。 | go over = go through the main points again. | go over = ulang perkara penting. |
+| `mtg-s4.options[2].meaning` | by Friday = not later than Friday; a deadline. | by Friday ＝ 金曜日までに。期限。 | by Friday = not later than Friday. A deadline. | by Friday = selewat-lewatnya Jumaat; tarikh akhir. |
+| `mtg-s4.options[2].note` | Finishing happens once, before a deadline, so use "by", not "until". | 終えるのは期限までに一度なので、until ではなく by です。 | Finishing happens once before the deadline, so by, not until. | Menyiapkan berlaku sekali sebelum tarikh akhir, jadi "by", bukan "until". |
+| `mtg-s4.options[3].meaning` | check whether = find out if it is so. | check whether ＝ そうかどうか確かめる。 | check whether = find out if it is so. | check whether = semak sama ada begitu. |
+| `mtg-s4.l1` | 「までに」 (deadline) and 「まで」 (up to) look nearly the same, so "until" slips in where English needs "by". | 「までに」と「まで」は形が似ているので、by を使うところに until が出やすくなります。 | Made ni and made look alike, so until appears where by is needed. | 「までに」 dan 「まで」 hampir serupa, jadi "until" mudah digunakan di tempat "by". |
+| `mtg-s5.options[1].meaning` | I take your point = I accept that part of what you said. | I take your point ＝ その点は認める、という言い方。 | I take your point = I accept that part. | I take your point = saya terima bahagian itu daripada hujah anda. |
+| `mtg-s5.options[2].meaning` | This plan is a mistake = a flat judgement; it leaves no room to talk. | This plan is a mistake ＝ 断定的で、話し合う余地がない。 | This plan is a mistake = a flat verdict that leaves no room to discuss. | This plan is a mistake = penilaian muktamad; tiada ruang berbincang. |
+| `mtg-s5.options[2].note` | Good English, but too hard for a senior manager. Accept one point, then raise the doubt. | 英語は正しいですが、上司にはきつすぎます。1点認めてから疑問を出しましょう。 | Correct English, but too harsh for a senior. Accept one point, then raise your doubt. | Bahasa Inggeris yang betul, tetapi terlalu keras untuk pengurus kanan. Terima satu perkara dahulu, kemudian nyatakan keraguan. |
 
 ## focus: lessons/biz-negotiating
 
@@ -8961,6 +9008,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `neg-e5.options[3].note` | No "on" before "this", "next" or "last": "We'll send you the contract this Friday." | this・next・last の前に on はつけません：We'll send you the contract this Friday. | Don't put on before this, next, last: We'll send you the contract this Friday. | Tiada "on" sebelum "this", "next" atau "last": "We'll send you the contract this Friday." |
 | `neg-e5.options[4].meaning` | flexibility = being willing to change your position. | flexibility ＝ 立場を変える柔軟さ。 | flexibility = willingness to change your position. | flexibility = kesediaan untuk mengubah pendirian anda. |
 | `neg-e5.l1` | 今週の金曜日に has に, which turns into "on". No preposition before "this", "next" or "last". | 「今週の金曜日に」の「に」が on になりがちです。this・next・last の前に前置詞はつけません。 | The ni in 'on Friday this week' tends to become on. No preposition before this, next, last. | 今週の金曜日に ada に, yang menjadi "on". Tiada kata sendi sebelum "this", "next" atau "last". |
+| `neg-s1.options[1].meaning` | provided = only if; the verb after it stays in the present. | provided ＝ 〜という条件で。後ろは現在形。 | provided = on condition that. The present follows. | provided = dengan syarat; kata kerja selepasnya kekal present. |
+| `neg-s1.options[2].meaning` | provided = a condition word like 'if', so no 'will' after it. | provided ＝ if と同じ条件の語。後ろに will は使わない。 | provided = a condition word like if, so no will. | provided = kata syarat seperti 'if', jadi tiada 'will' selepasnya. |
+| `neg-s1.options[2].note` | After a condition word, use the present: "provided you order". | 条件の語の後ろは現在形です：provided you order。 | After a condition word use the present: provided you order. | Selepas kata syarat, gunakan present: "provided you order". |
+| `neg-s2.options[1].meaning` | No discount = a flat refusal; it sounds like a sign on a wall. | No discount ＝ ただの拒否。張り紙のように聞こえる。 | No discount = a flat refusal. Sounds like a notice on a wall. | No discount = penolakan terus; seperti papan tanda. |
+| `neg-s2.options[1].note` | Good English on a sign, but too blunt across a table. Soften it, and offer something else if you can. | 張り紙ならよいですが、交渉ではぶっきらぼうです。やわらげて、できれば代案を出しましょう。 | Fine on a sign, but blunt in a negotiation. Soften it and offer an alternative if possible. | Sesuai pada papan tanda, tetapi kasar dalam rundingan. Lembutkan dan tawarkan pilihan lain. |
+| `neg-s2.options[2].meaning` | I'm afraid = a soft start for bad news. | I'm afraid ＝ 悪い知らせをやわらげる始め方。 | I'm afraid = a soft start for bad news. | I'm afraid = permulaan lembut untuk berita tidak baik. |
+| `neg-s2.options[3].meaning` | can't move on = can't change; then you offer something else. | can't move on ＝ 変えられない。その後で代案を出している。 | can't move on = can't change. Then an alternative is offered. | can't move on = tidak boleh ubah; kemudian tawarkan perkara lain. |
+| `neg-s3.options[1].meaning` | think about it = you don't say yes or no yet, and you give a day. | think about it ＝ まだ返事はせず、日を伝えている。 | think about it = no answer yet, but you give a day. | think about it = belum ya atau tidak, tetapi anda beri hari. |
+| `neg-s3.options[2].meaning` | run it past = show it to someone to get their view. | run it past ＝ 人に見せて意見をもらう。 | run it past = show it to someone for their view. | run it past = tunjukkan kepada seseorang untuk pandangannya. |
+| `neg-s3.options[3].meaning` | an answer = one reply, a countable noun, so it needs 'an'. | an answer ＝ 1つの返事。数えられるので an が必要。 | an answer = one reply. Countable, so an is needed. | an answer = satu jawapan, kata nama boleh dikira, jadi perlu 'an'. |
+| `neg-s3.options[3].note` | "Answer" is countable here: "I need an answer". | ここの answer は数えられます：I need an answer。 | Answer is countable here: I need an answer. | "Answer" boleh dikira di sini: "I need an answer". |
+| `neg-s4.options[1].meaning` | your time = a polite thank-you for the meeting. | your time ＝ 時間を取ってくれたことへのお礼。 | your time = thanks for giving time. | your time = ucapan terima kasih yang sopan untuk perjumpaan itu. |
+| `neg-s4.options[2].meaning` | ten-week = number + noun before another noun: no '-s'. | ten-week ＝ 名詞の前の「数＋名詞」には -s をつけない。 | ten-week = number + noun before a noun: no -s. | ten-week = nombor + kata nama sebelum kata nama lain: tiada '-s'. |
+| `neg-s4.options[2].note` | Before a noun, the number phrase has no "-s": "a ten-week delivery time". | 名詞の前では -s をつけません：a ten-week delivery time。 | Before a noun there is no -s: a ten-week delivery time. | Sebelum kata nama, frasa nombor tiada "-s": "a ten-week delivery time". |
+| `neg-s4.options[3].meaning` | as long as = only while that is true. | as long as ＝ 〜であるかぎり。 | as long as = only while that is true. | as long as = selagi perkara itu benar. |
+| `neg-s4.l1` | Japanese has no plural "-s", so learners add it carefully everywhere, even in "a ten-week plan", where English leaves it out. | 日本語には複数の -s がないため、気をつけて全部につけがちですが、a ten-week plan のような形ではつけません。 | Japanese has no plural -s, so learners tend to add it everywhere, but forms like a ten-week plan have none. | Bahasa Jepun tiada "-s" jamak, jadi pelajar menambahnya di semua tempat, walaupun "a ten-week plan" tidak memerlukannya. |
+| `neg-s5.options[1].meaning` | Would you be open to = asks for the next step without pushing. | Would you be open to ＝ 押しつけずに次の条件をたずねる。 | Would you be open to = asks about the next term without pushing. | Would you be open to = meminta langkah seterusnya tanpa mendesak. |
+| `neg-s5.options[2].meaning` | Give us 45 days too = a demand; it ignores what they just gave you. | Give us 45 days too ＝ 要求。相手の譲歩を無視している。 | Give us 45 days too = a demand that ignores their concession. | Give us 45 days too = tuntutan; mengabaikan apa yang baru diberikan. |
+| `neg-s5.options[2].note` | Good English, but it sounds greedy. Thank them for the move first, then ask. | 英語は正しいですが、欲ばりに聞こえます。まず譲歩に感謝してから頼みましょう。 | Correct English but sounds greedy. Thank them for the concession first, then ask. | Bahasa Inggeris yang betul, tetapi kedengaran tamak. Ucapkan terima kasih dahulu, kemudian minta. |
 
 ## focus: lessons/biz-numbers
 
@@ -9129,6 +9195,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `num-e5.options[3].note` | "Drop" here is one countable thing: "There was a big drop in returns." | ここでの drop は数えられる1つのものです：There was a big drop in returns. | Here drop is one countable thing: There was a big drop in returns. | "Drop" di sini satu benda boleh dikira: "There was a big drop in returns." |
 | `num-e5.options[4].meaning` | Overall = looking at everything together. | Overall ＝ 全体として。 | Overall = taken as a whole. | Overall = melihat semuanya secara keseluruhan. |
 | `num-e5.l1` | Japanese has no "a", so it is easy to drop before a phrase like "big drop". A single countable noun needs "a" or "the". | 日本語には a がないので、「大きな減少」 のような語句の前で落としがちです。単数の可算名詞には a か the が必要です。 | Japanese has no a, so it tends to be dropped before phrases like big drop. A singular countable noun needs a or the. | Bahasa Jepun tiada "a", jadi ia mudah tertinggal sebelum frasa seperti "big drop". Kata nama tunggal boleh dikira memerlukan "a" atau "the". |
+| `num-s1.options[1].meaning` | fell to = the new level after the change. | fell to ＝ 変化した後の水準。 | fell to = the level after the change. | fell to = paras baharu selepas perubahan. |
+| `num-s1.options[2].meaning` | by = how much it changed; 'with' can't show the change. | by ＝ どれだけ変わったか。with では表せない。 | by = how much it changed. With can't show that. | by = berapa banyak perubahannya; 'with' tidak boleh. |
+| `num-s1.options[2].note` | Use "by" for the size of the change: "fell by RM2 million". | 変化の大きさには by を使います：fell by RM2 million。 | Use by for the size of a change: fell by RM2 million. | Gunakan "by" untuk saiz perubahan: "fell by RM2 million". |
+| `num-s2.options[1].meaning` | almost = goes just before the number it softens. | almost ＝ ぼかす数字のすぐ前に置く。 | almost = goes right before the number. | almost = terletak tepat sebelum nombor. |
+| `num-s2.options[1].note` | "Almost" goes before the number: "almost three times". | almost は数字の前に置きます：almost three times。 | Almost goes before the number: almost three times. | "Almost" terletak sebelum nombor: "almost three times". |
+| `num-s2.options[2].meaning` | almost three times = a little under three times. | almost three times ＝ 3倍弱。 | almost three times = a little under three times. | almost three times = kurang sedikit daripada tiga kali. |
+| `num-s2.options[3].meaning` | that of = saves saying 'output' twice. | that of ＝ output のくり返しを避ける。 | that of = avoids repeating output. | that of = mengelakkan ulangan 'output'. |
+| `num-s3.options[1].meaning` | about 40% = near 40, and you say you will check. | about 40% ＝ 40くらい。確認すると伝えている。 | about 40% = around 40, and you'll check. | about 40% = lebih kurang 40, dan anda akan semak. |
+| `num-s3.options[2].meaning` | Off the top of my head = without checking. | Off the top of my head ＝ 確認せずに、ぱっと言うと。 | Off the top of my head = without checking. | Off the top of my head = tanpa menyemak. |
+| `num-s3.options[3].meaning` | percent = never takes '-s' after a number. | percent ＝ 数字の後でも -s はつかない。 | percent = never takes -s after a number. | percent = tidak sekali-kali mengambil '-s' selepas nombor. |
+| `num-s3.options[3].note` | "Percent" has no plural "-s": "40 percent". | percent に複数の -s はつきません：40 percent。 | Percent has no plural -s: 40 percent. | "Percent" tiada "-s" jamak: "40 percent". |
+| `num-s4.options[1].meaning` | from April to September = both ends of the period. | from April to September ＝ 期間の始めと終わり。 | from April to September = both ends of the period. | from April to September = kedua-dua hujung tempoh itu. |
+| `num-s4.options[2].meaning` | have fallen = from June until now, so present perfect. | have fallen ＝ 6月から今までなので現在完了形。 | have fallen = from June until now, so present perfect. | have fallen = dari Jun hingga sekarang, jadi present perfect. |
+| `num-s4.options[2].note` | "Since June" runs up to now, so use the present perfect: "have fallen". | since June は今まで続くので現在完了形です：have fallen。 | Since June continues to now, so present perfect: have fallen. | "Since June" berterusan hingga kini, jadi present perfect: "have fallen". |
+| `num-s4.options[3].meaning` | level off = stop falling and stay the same. | level off ＝ 下がるのが止まって横ばいになる。 | level off = stop falling and stay flat. | level off = berhenti turun dan kekal sama. |
+| `num-s4.l1` | Japanese can say 6月から減りました with a plain past form, so the past simple feels natural after "since". | 日本語では「6月から減りました」と過去形で言えるので、since の後も過去形にしがちです。 | Japanese can say it with a past form, so learners use the past after since too. | Bahasa Jepun boleh menyebut 6月から減りました dengan bentuk lampau, jadi past simple terasa biasa selepas "since". |
+| `num-s5.options[1].meaning` | seasonal = happens at the same time every year. | seasonal ＝ 毎年同じ時期に起こる。 | seasonal = happens at the same time every year. | seasonal = berlaku pada masa yang sama setiap tahun. |
+| `num-s5.options[2].meaning` | Everyone knows = says the manager should have known. | Everyone knows ＝ 「知っていて当然」と相手に言っている。 | Everyone knows = tells the manager they should have known. | Everyone knows = seolah-olah pengurus patut sudah tahu. |
+| `num-s5.options[2].note` | Good English, but it makes the question sound silly. Just give the reason. | 英語は正しいですが、質問をばかにしたように聞こえます。理由だけを伝えましょう。 | Correct English, but it makes the question sound silly. Just give the reason. | Bahasa Inggeris yang betul, tetapi seolah-olah soalan itu bodoh. Beri sebabnya sahaja. |
 
 ## focus: lessons/biz-team-presentation
 
@@ -9298,6 +9383,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `pres-e5.options[3].note` | We "have" or "hold" a rehearsal; we do not "make" one. Japanese "する" becomes "make" by mistake. | リハーサルは have や hold で言い、make はしません。日本語の「する」を make にしがちです。 | We have or hold a rehearsal; we don't make one. Japanese する often becomes make by mistake. | Kita "have" atau "hold" latihan, bukan "make". Perkataan Jepun する sering menjadi "make" secara silap. |
 | `pres-e5.options[4].meaning` | thank you for + noun = thanking someone for what they did. | thank you for + 名詞 ＝ してくれたことへのお礼。 | thank you for + noun = thanking someone for what they did. | thank you for + noun = berterima kasih kepada seseorang atas apa yang dilakukannya. |
 | `pres-e5.l1` | 日本語の「リハーサルをする」の「する」は、英語に直すと make にしがちです。英語では have や hold を使います。 | 日本語の「リハーサルをする」の「する」は、英語に直すと make にしがちです。英語では have や hold を使います。 | The する in 'do a rehearsal' tends to become make in English. English uses have or hold. | "する" dalam "buat latihan" sering diterjemah sebagai "make". Bahasa Inggeris menggunakan "have" atau "hold". |
+| `pres-s1.options[1].meaning` | my turn = the time for me to speak. | my turn ＝ 自分が話す番。 | my turn = my time to speak. | my turn = giliran saya bercakap. |
+| `pres-s1.options[2].meaning` | speaks = one person, so the verb needs '-s'. | speaks ＝ 主語が1人なので -s が必要。 | speaks = one person, so -s is needed. | speaks = seorang, jadi kata kerja perlu '-s'. |
+| `pres-s1.options[2].note` | "Ravi" is one person: "Ravi speaks". | Ravi は1人なので Ravi speaks です。 | Ravi is one person: Ravi speaks. | "Ravi" seorang: "Ravi speaks". |
+| `pres-s2.options[1].meaning` | We're all waiting = puts the blame on one person in front of everyone. | We're all waiting ＝ 皆の前で1人を責めている。 | We're all waiting = blames one person in front of everyone. | We're all waiting = menyalahkan seorang di depan semua. |
+| `pres-s2.options[1].note` | Good English, but it sounds angry. Ask how it is going and give a time. | 英語は正しいですが、怒って聞こえます。進み具合をたずね、いつまでかを伝えましょう。 | Correct English but sounds angry. Ask how it's going and give a time. | Bahasa Inggeris yang betul, tetapi kedengaran marah. Tanya perkembangannya dan beri masa. |
+| `pres-s2.options[2].meaning` | by three = the deadline, in a polite question. | by three ＝ 期限をていねいな質問で伝える。 | by three = the deadline in a polite question. | by three = tarikh akhir dalam soalan yang sopan. |
+| `pres-s2.options[3].meaning` | coming along = making progress; you offer help too. | coming along ＝ 進んでいる。手伝いも申し出ている。 | coming along = progressing. You offer help too. | coming along = perkembangannya; anda turut menawarkan bantuan. |
+| `pres-s3.options[1].meaning` | If Ken can't come = present after 'if', then 'will' for the plan. | If Ken can't come ＝ if の後は現在形、計画は will。 | If Ken can't come = present after if, will for the plan. | If Ken can't come = present selepas 'if', kemudian 'will' untuk rancangan. |
+| `pres-s3.options[2].meaning` | step in for = do someone's job when they can't. | step in for ＝ 人の代わりをする。 | step in for = do someone's job in their place. | step in for = mengambil alih tugas seseorang. |
+| `pres-s3.options[3].meaning` | instead of = needs 'of' before a person or thing. | instead of ＝ 人や物の前には of が必要。 | instead of = needs of before a person or thing. | instead of = perlu 'of' sebelum orang atau benda. |
+| `pres-s3.options[3].note` | Say "instead of him". "Instead" alone goes at the end: "present instead". | instead of him と言います。of なしなら文の最後に：present instead。 | Say instead of him. Without of, instead goes at the end: present instead. | Sebut "instead of him". "Instead" sahaja terletak di hujung: "present instead". |
+| `pres-s4.options[1].meaning` | here's = shows something you are giving. | here's ＝ 渡すものを示す。 | here's = shows what you're giving. | here's = menunjukkan sesuatu yang anda beri. |
+| `pres-s4.options[2].meaning` | run through = practise from start to end. | run through ＝ 最初から最後まで通して練習する。 | run through = practise from start to finish. | run through = berlatih dari mula hingga akhir. |
+| `pres-s4.options[3].meaning` | feedback = comments; it never takes '-s'. | feedback ＝ 意見。-s はつかない。 | feedback = comments. It never takes -s. | feedback = maklum balas; tidak mengambil '-s'. |
+| `pres-s4.options[3].note` | "Feedback" can't be counted: "some feedback". | feedback は数えられません：some feedback。 | Feedback can't be counted: some feedback. | "Feedback" tidak boleh dikira: "some feedback". |
+| `pres-s4.l1` | フィードバック counts easily in Japanese (3つのフィードバック), so the English word feels as if it should take "-s". | 日本語では「フィードバックを3つ」と数えられるので、英語でも -s をつけたくなります。 | In Japanese you can count feedback, so learners want to add -s in English. | フィードバック boleh dikira dalam bahasa Jepun, jadi pelajar terasa mahu menambah "-s". |
+| `pres-s5.options[1].meaning` | Would it be clearer = a suggestion as a question. | Would it be clearer ＝ 質問の形の提案。 | Would it be clearer = a suggestion in question form. | Would it be clearer = cadangan dalam bentuk soalan. |
+| `pres-s5.options[2].meaning` | Fix it = an order to someone on your own team. | Fix it ＝ 同じチームの人への命令。 | Fix it = an order to a teammate. | Fix it = arahan kepada rakan sepasukan. |
+| `pres-s5.options[2].note` | Good English, but it sounds like a boss. Say one good thing, then ask. | 英語は正しいですが、上司のようです。よい点を1つ言ってから頼みましょう。 | Correct English but sounds like a boss. Say one good thing, then ask. | Bahasa Inggeris yang betul, tetapi seperti majikan. Puji satu perkara dahulu, kemudian minta. |
 
 ## focus: lessons/biz-uncertain-finding
 
@@ -9467,6 +9571,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `unc-e5.options[3].meaning` | reservation = a doubt or concern; recording it keeps the minority view visible. | reservation ＝ 疑問や懸念。記録に残すと少数意見が見える。 | reservation = a doubt or concern. Recording it keeps the minority view visible. | reservation = keraguan atau kebimbangan; mencatatnya memastikan pandangan minoriti kekal kelihatan. |
 | `unc-e5.options[4].meaning` | careful reading of the evidence = thanks them for being cautious; a courteous close. | careful reading of the evidence ＝ 慎重に証拠を読んだことへの感謝。礼儀正しい締め。 | careful reading of the evidence = thanks them for being cautious. A courteous close. | careful reading of the evidence = berterima kasih kerana mereka berhati-hati; penutup yang sopan. |
 | `unc-e5.l1` | Japanese 「フィードバック」 is used as a plain noun and can be counted with 「いくつかの」, so "feedbacks" feels natural. English "feedback" is uncountable, like "advice". | 日本語の「フィードバック」は「いくつかのフィードバック」とも言えるので、feedbacks と言いがちです。英語の feedback は advice と同じ不可算名詞です。 | The Japanese feedback can be said as 'several feedbacks', so feedbacks comes naturally. English feedback is uncountable, like advice. | "フィードバック" dalam bahasa Jepun boleh disebut "beberapa フィードバック", jadi "feedbacks" mudah terkeluar. "Feedback" dalam bahasa Inggeris tidak boleh dikira, seperti "advice". |
+| `unc-s1.options[1].meaning` | whether cost is = statement order inside the sentence. | whether cost is ＝ 文の中では普通の語順。 | whether cost is = normal word order inside the sentence. | whether cost is = susunan ayat biasa di dalam ayat. |
+| `unc-s1.options[2].meaning` | whether = joins the question to the sentence; no question order. | whether ＝ 疑問を文につなぐ語。疑問文の語順にはしない。 | whether = links the question into the sentence. No question order. | whether = menyambung soalan ke dalam ayat; bukan susunan soalan. |
+| `unc-s1.options[2].note` | Inside another sentence, use "whether" and statement order: "whether cost is...". | 文の中では whether と普通の語順を使います：whether cost is...。 | Inside a sentence use whether and normal order: whether cost is... | Dalam ayat lain, gunakan "whether" dan susunan biasa: "whether cost is...". |
+| `unc-s2.options[1].meaning` | How confident are you = asks how sure someone is. | How confident are you ＝ どのくらい確かかを聞く。 | How confident are you = asks how sure someone is. | How confident are you = bertanya sejauh mana seseorang pasti. |
+| `unc-s2.options[1].note` | 自信 is a noun, but English asks with the adjective: "How confident are you...?" | 「自信」は名詞ですが、英語は形容詞で聞きます：How confident are you...? | Jishin is a noun, but English asks with the adjective: How confident are you...? | 自信 ialah kata nama, tetapi bahasa Inggeris bertanya dengan adjektif: "How confident are you...?" |
+| `unc-s2.options[2].meaning` | sure = certain; the everyday word. | sure ＝ 確信がある。日常的な語。 | sure = certain. The everyday word. | sure = pasti; perkataan harian. |
+| `unc-s2.options[3].meaning` | confident in = a more formal way to say 'sure about'. | confident in ＝ sure about より改まった言い方。 | confident in = more formal than sure about. | confident in = lebih formal daripada 'sure about'. |
+| `unc-s3.options[1].meaning` | seem to = it looks so, but you are not sure. | seem to ＝ そう見えるが、確かではない。 | seem to = it looks so, but isn't certain. | seem to = kelihatan begitu, tetapi belum pasti. |
+| `unc-s3.options[2].meaning` | There may be a link = possible, with the limit stated. | There may be a link ＝ 可能性と限界を両方伝える。 | There may be a link = possibility and limit together. | There may be a link = mungkin ada kaitan, dengan had dinyatakan. |
+| `unc-s3.options[3].meaning` | There seem to be = 'two reasons' is plural, so 'seem'. | There seem to be ＝ two reasons が複数なので seem。 | There seem to be = two reasons is plural, so seem. | There seem to be = 'two reasons' jamak, jadi 'seem'. |
+| `unc-s3.options[3].note` | The verb follows "two reasons": "There seem to be two reasons". | 動詞は two reasons に合わせます：There seem to be two reasons。 | The verb agrees with two reasons: There seem to be two reasons. | Kata kerja mengikut "two reasons": "There seem to be two reasons". |
+| `unc-s4.options[1].meaning` | is based on = this is where the finding comes from. | is based on ＝ 結果のもとになっているもの。 | is based on = where the finding comes from. | is based on = asal dapatan itu. |
+| `unc-s4.options[2].meaning` | generalise to = say it is true in other places too. | generalise to ＝ ほかの場所にも当てはまると言う。 | generalise to = say it holds elsewhere too. | generalise to = mengatakan ia benar di tempat lain juga. |
+| `unc-s4.options[2].note` | "Generalise" takes "to": "generalise it to other sites". | generalise には to を使います：generalise it to other sites。 | Generalise takes to: generalise it to other sites. | "Generalise" mengambil "to": "generalise it to other sites". |
+| `unc-s4.options[3].meaning` | Had more staff replied = 'If more staff had replied', more formally. | Had more staff replied ＝ If more staff had replied の改まった形。 | Had more staff replied = a formal If more staff had replied. | Had more staff replied = 'If more staff had replied' yang lebih formal. |
+| `unc-s4.l1` | に covers "to", "for", "at" and "in", so the choice of English preposition after a verb has to be learnt with the verb. | 「に」は to、for、at、in のどれにもなるので、前置詞は動詞といっしょに覚える必要があります。 | Ni can be to, for, at or in, so learn the preposition together with the verb. | に boleh bermaksud "to", "for", "at" dan "in", jadi preposisi perlu dipelajari bersama kata kerja. |
+| `unc-s5.options[1].meaning` | suggests rather than proves = keeps the claim as strong as the data. | suggests rather than proves ＝ データに合った強さにする。 | suggests rather than proves = keeps the claim as strong as the data. | suggests rather than proves = kekuatan dakwaan sepadan dengan data. |
+| `unc-s5.options[2].meaning` | a lie = accuses the person of doing it on purpose. | a lie ＝ わざとうそをついたと責めている。 | a lie = accuses the person of lying on purpose. | a lie = menuduh orang itu sengaja menipu. |
+| `unc-s5.options[2].note` | Good English, but it attacks the person. Talk about the data, and offer a wording. | 英語は正しいですが、相手を攻撃しています。データの話にして、代わりの言葉を出しましょう。 | Correct English but attacks the person. Talk about the data and offer wording. | Bahasa Inggeris yang betul, tetapi menyerang orang itu. Bincangkan data dan cadangkan ayat lain. |
 
 ## focus: lessons/biz-workshop-change
 
@@ -9637,6 +9760,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `wks-e5.options[3].note` | "Participate" needs "in": "participate in the session". Or simply use "join the session". | participate には in が必要：participate in the session。または join the session。 | participate needs in: participate in the session. Or simply use join the session. | "Participate" memerlukan "in": "participate in the session". Atau guna "join the session". |
 | `wks-e5.options[4].meaning` | once everyone has replied = after all answers are in; present perfect after 'once'. | once everyone has replied ＝ 全員の返事が揃ったら。once のあとは現在完了。 | once everyone has replied = after all the answers are in. Present perfect after once. | once everyone has replied = selepas semua jawapan diterima; present perfect selepas 'once'. |
 | `wks-e5.l1` | Japanese says "研修に参加する" with a particle, so learners drop the preposition: "participate the session". English "participate" needs "in". | 「参加する」は「研修に参加する」と助詞で言うので、英語でも前置詞を落として participate the session と言いがちです。participate には in が必要です。 | In Japanese you say 'participate in the training' with a particle, so people drop the preposition in English and say participate the session. participate needs in. | Dalam bahasa Jepun, "menyertai sesi ini" ada partikel objek biasa, jadi "participate the session" mudah terkeluar. "Participate" dalam bahasa Inggeris memerlukan "in". |
+| `wks-s1.options[1].meaning` | even if = rain won't change the plan. | even if ＝ 雨でも計画は変わらない。 | even if = rain doesn't change the plan. | even if = hujan tidak mengubah rancangan. |
+| `wks-s1.options[2].meaning` | even if it rains = present after 'even if', like after 'if'. | even if it rains ＝ even if の後は if と同じく現在形。 | even if it rains = present after even if, as after if. | even if it rains = present selepas 'even if', seperti selepas 'if'. |
+| `wks-s1.options[2].note` | No "will" after "even if": "even if it rains". | even if の後に will は使いません：even if it rains。 | No will after even if: even if it rains. | Tiada "will" selepas "even if": "even if it rains". |
+| `wks-s2.options[1].meaning` | two changes = more than one, so '-s'. | two changes ＝ 2つなので -s が必要。 | two changes = more than one, so -s. | two changes = lebih daripada satu, jadi '-s'. |
+| `wks-s2.options[1].note` | After "two", the noun takes "-s": "two changes". | two の後の名詞には -s をつけます：two changes。 | After two, the noun takes -s: two changes. | Selepas "two", kata nama mengambil "-s": "two changes". |
+| `wks-s2.options[2].meaning` | changes to = what is different in the plan. | changes to ＝ 計画の変わったところ。 | changes to = what's different in the plan. | changes to = perkara yang berbeza dalam rancangan. |
+| `wks-s2.options[3].meaning` | updates on = new information about something. | updates on ＝ 〜についての新しい情報。 | updates on = new information about something. | updates on = maklumat baharu tentang sesuatu. |
+| `wks-s3.options[1].meaning` | on the ground floor = no stairs needed. | on the ground floor ＝ 階段を使わずにすむ。 | on the ground floor = no stairs needed. | on the ground floor = tidak perlu tangga. |
+| `wks-s3.options[2].meaning` | anything else that would make = lets the person decide what to say. | anything else that would make ＝ 何を言うか本人にまかせる。 | anything else that would make = lets the person decide what to tell you. | anything else that would make = orang itu yang memilih apa hendak diberitahu. |
+| `wks-s3.options[3].meaning` | Why can't you = asks for private health details nobody needs. | Why can't you ＝ 必要のない体の事情を聞いている。 | Why can't you = asks for private health details nobody needs. | Why can't you = bertanya butiran kesihatan peribadi yang tidak diperlukan. |
+| `wks-s3.options[3].note` | Good English, but too personal. Ask what would help, not what is wrong. | 英語は正しいですが、立ち入りすぎです。理由ではなく、必要なことを聞きましょう。 | Correct English but too personal. Ask what's needed, not why. | Bahasa Inggeris yang betul, tetapi terlalu peribadi. Tanya apa yang membantu, bukan apa masalahnya. |
+| `wks-s4.options[1].meaning` | signing up for = putting your name down to join. | signing up for ＝ 参加を申し込む。 | signing up for = registering to join. | signing up for = mendaftar untuk menyertai. |
+| `wks-s4.options[2].meaning` | it has to move = 'it' is the workshop; English needs the subject. | it has to move ＝ it はワークショップ。英語には主語が必要。 | it has to move = it is the workshop. English needs a subject. | it has to move = 'it' ialah bengkel; bahasa Inggeris perlukan subjek. |
+| `wks-s4.options[2].note` | Keep the subject: "it has to move". | 主語を入れます：it has to move。 | Keep the subject: it has to move. | Kekalkan subjek: "it has to move". |
+| `wks-s4.options[3].meaning` | by five o'clock = not later than five. | by five o'clock ＝ 5時までに。 | by five o'clock = no later than five. | by five o'clock = selewat-lewatnya pukul lima. |
+| `wks-s4.l1` | In Japanese the topic was already named (ワークショップ), so the next sentence can leave it out. English needs "it". | 日本語では前の文で「ワークショップ」と言っていれば次の文で省けますが、英語では it が必要です。 | In Japanese a topic already mentioned can be left out, but English needs it. | Dalam bahasa Jepun, topik yang sudah disebut boleh digugurkan. Bahasa Inggeris perlukan "it". |
+| `wks-s5.options[1].meaning` | either of you = one or the other; no one is singled out. | either of you ＝ どちらか1人。だれも名指ししない。 | either of you = one or the other. Nobody is singled out. | either of you = salah seorang; tiada sesiapa ditunjuk. |
+| `wks-s5.options[2].meaning` | You decide = leaves the problem with them, with no help. | You decide ＝ 助けずに問題を押しつけている。 | You decide = leaves them the problem with no help. | You decide = menyerahkan masalah kepada mereka tanpa bantuan. |
+| `wks-s5.options[2].note` | Good English, but it sounds as if you don't care. Give the fact, then ask kindly. | 英語は正しいですが、冷たく聞こえます。事実を伝えてから、やさしくたずねましょう。 | Correct English but sounds uncaring. Give the fact, then ask kindly. | Bahasa Inggeris yang betul, tetapi seperti tidak peduli. Beri fakta, kemudian tanya dengan mesra. |
 
 ## focus: lessons/daily-health
 
@@ -9798,6 +9940,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `hlt-e5.options[3].note` | Add "it": "It's my first time here." | it を入れましょう：It's my first time here. | Put in it: It's my first time here. | Tambah "it": "It's my first time here." |
 | `hlt-e5.options[4].meaning` | Here's = handing something to someone. | Here's ＝ 物を渡すときの言い方。 | Here's = said when handing something over. | Here's = semasa menyerahkan sesuatu kepada seseorang. |
 | `hlt-e5.l1` | Japanese 初めてです needs no subject. English needs "it": "It's my first time." | 日本語の「初めてです」に主語はいりませんが、英語では it が必要です：It's my first time. | Japanese 'hajimete desu' needs no subject, but English needs it: It's my first time. | Bahasa Jepun 初めてです tidak memerlukan subjek. Bahasa Inggeris memerlukan "it": "It's my first time." |
+| `hlt-s1.options[1].meaning` | for a week = the length of time; 'have had' because it is still there. | for a week ＝ 期間。まだ続いているので have had。 | for a week = length of time. Have had because it's still there. | for a week = tempoh; 'have had' kerana ia masih ada. |
+| `hlt-s1.options[2].meaning` | for = a length of time; 'since' needs a starting point. | for ＝ 期間。since には始まりの時点が必要。 | for = length of time. Since needs a starting point. | for = tempoh; 'since' memerlukan titik mula. |
+| `hlt-s1.options[2].note` | Use "for" with a length ("a week") and "since" with a start ("Monday"). | 期間（a week）には for、始まり（Monday）には since を使います。 | Use for with a length (a week), since with a start (Monday). | Gunakan "for" untuk tempoh ("a week") dan "since" untuk titik mula ("Monday"). |
+| `hlt-s2.options[1].meaning` | doesn't = 'my son' is one person, so not 'don't'. | doesn't ＝ my son は1人なので don't ではない。 | doesn't = my son is one person, so not don't. | doesn't = 'my son' seorang, jadi bukan 'don't'. |
+| `hlt-s2.options[1].note` | One person takes "doesn't": "My son doesn't want...". | 1人の場合は doesn't です：My son doesn't want...。 | One person takes doesn't: My son doesn't want... | Seorang mengambil "doesn't": "My son doesn't want...". |
+| `hlt-s2.options[2].meaning` | doesn't want to eat anything = has no appetite at all. | doesn't want to eat anything ＝ まったく食欲がない。 | doesn't want to eat anything = no appetite at all. | doesn't want to eat anything = langsung tiada selera. |
+| `hlt-s2.options[3].meaning` | off his food = not wanting to eat, said naturally. | off his food ＝ 食欲がない、の自然な言い方。 | off his food = a natural way to say no appetite. | off his food = cara semula jadi mengatakan tiada selera. |
+| `hlt-s3.options[1].meaning` | So that's ... = you repeat it and let them correct you. | So that's ... ＝ くり返して、相手に確認してもらう。 | So that's ... = repeat it so they can correct you. | So that's ... = anda ulang supaya mereka boleh membetulkan. |
+| `hlt-s3.options[2].meaning` | finish the whole strip = take every tablet in the pack. | finish the whole strip ＝ シートの薬を全部飲みきる。 | finish the whole strip = take every tablet on the sheet. | finish the whole strip = makan semua tablet dalam papan itu. |
+| `hlt-s3.options[3].meaning` | How long should I = question order: helper verb before 'I'. | How long should I ＝ 疑問文なので should が I の前。 | How long should I = question order, should before I. | How long should I = susunan soalan: 'should' sebelum 'I'. |
+| `hlt-s3.options[3].note` | In a question, "should" comes before "I": "How long should I...?" | 疑問文では should を I の前に置きます：How long should I...? | In a question should goes before I: How long should I...? | Dalam soalan, "should" terletak sebelum "I": "How long should I...?" |
+| `hlt-s4.options[1].meaning` | hurt my knee = past simple; 'hurt' stays the same in the past. | hurt my knee ＝ 過去形。hurt は過去でも同じ形。 | hurt my knee = past simple. Hurt keeps the same form. | hurt my knee = past simple; bentuk 'hurt' kekal sama. |
+| `hlt-s4.options[2].meaning` | The doctor = the one I saw, so it needs 'the'. | The doctor ＝ 診てもらった医師なので the が必要。 | The doctor = the one I saw, so the. | The doctor = doktor yang saya jumpa, jadi perlu 'the'. |
+| `hlt-s4.options[2].note` | Use "the doctor" for the one you saw. "Doctor" alone is only for calling someone. | 診てもらった医師は the doctor です。Doctor だけは呼びかけのときに使います。 | The one you saw is the doctor. Doctor alone is for calling someone. | Doktor yang anda jumpa ialah "the doctor". "Doctor" sahaja untuk memanggil seseorang. |
+| `hlt-s4.options[3].meaning` | back on court = able to play again. | back on court ＝ またプレーできる。 | back on court = able to play again. | back on court = boleh bermain semula. |
+| `hlt-s4.l1` | 医者 has no article in Japanese, so "doctor" on its own feels complete. | 日本語の「医者」には冠詞がないので、doctor だけで足りる気がします。 | The Japanese word has no article, so doctor alone feels complete. | 医者 tiada artikel dalam bahasa Jepun, jadi "doctor" sahaja terasa lengkap. |
+| `hlt-s5.options[1].meaning` | roughly how much = you want an idea, not an exact price. | roughly how much ＝ だいたいの金額を聞く。 | roughly how much = asks for an approximate price. | roughly how much = meminta anggaran, bukan harga tepat. |
+| `hlt-s5.options[2].meaning` | I'm not paying a lot = sounds like an argument before you know the price. | I'm not paying a lot ＝ 金額を聞く前からけんか腰に聞こえる。 | I'm not paying a lot = sounds like an argument before knowing the price. | I'm not paying a lot = seperti bertengkar sebelum tahu harganya. |
+| `hlt-s5.options[2].note` | Good English, but it sounds aggressive. Ask for the cost first, politely. | 英語は正しいですが、攻撃的に聞こえます。まず費用をていねいに聞きましょう。 | Correct English but sounds aggressive. Ask the cost politely first. | Bahasa Inggeris yang betul, tetapi kedengaran agresif. Tanya kosnya dahulu dengan sopan. |
 
 ## focus: lessons/daily-home
 
@@ -9957,6 +10118,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `hom-e5.options[3].meaning` | service lift = the lift for moving furniture and goods. | service lift ＝ 家具や荷物を運ぶためのエレベーター。 | service lift = the lift for moving furniture and goods. | service lift = lif untuk mengangkut perabot dan barang. |
 | `hom-e5.options[4].meaning` | Thanks very much = a warm, short thank-you. | Thanks very much ＝ 短く温かいお礼。 | Thanks very much = a short, warm thank-you. | Thanks very much = ucapan terima kasih yang mesra dan ringkas. |
 | `hom-e5.l1` | Japanese has no "a" or "the", so sentences often start with a bare noun. A new, single thing in English needs "a". | 日本語には a も the もないので、文を名詞だけで始めがちです。英語では初めて出る1つのものに a が必要です。 | Japanese has neither a nor the, so sentences tend to start with just a noun. In English, a single thing that appears for the first time needs a. | Bahasa Jepun tiada "a" atau "the", jadi ayat sering bermula dengan kata nama sahaja. Benda tunggal yang baharu dalam bahasa Inggeris memerlukan "a". |
+| `hom-s1.options[1].meaning` | have been off since Friday = still off now, so present perfect. | have been off since Friday ＝ 今も消えているので現在完了形。 | have been off since Friday = still off now, so present perfect. | have been off since Friday = masih padam, jadi present perfect. |
+| `hom-s1.options[2].meaning` | since Friday = from then until now; 'are' only means now. | since Friday ＝ その時から今まで。are は今だけ。 | since Friday = from then until now. Are means only now. | since Friday = dari ketika itu hingga kini; 'are' hanya bermaksud sekarang. |
+| `hom-s1.options[2].note` | With "since", use the present perfect: "have been off since Friday". | since には現在完了形を使います：have been off since Friday。 | With since use the present perfect: have been off since Friday. | Dengan "since", gunakan present perfect: "have been off since Friday". |
+| `hom-s2.options[1].meaning` | Move your plants = a bare order to someone you see every day. | Move your plants ＝ 毎日会う人へのむき出しの命令。 | Move your plants = a bare order to someone you see every day. | Move your plants = arahan terus kepada orang yang anda jumpa setiap hari. |
+| `hom-s2.options[1].note` | Good English, but it can start a quarrel. Say sorry, ask, and give the reason. | 英語は正しいですが、けんかになりかねません。ひと言謝り、理由をそえて頼みましょう。 | Correct English but could start a quarrel. Apologise, ask and give a reason. | Bahasa Inggeris yang betul, tetapi boleh mencetuskan pergaduhan. Minta maaf, minta tolong dan beri sebab. |
+| `hom-s2.options[2].meaning` | a little = makes the request small and friendly. | a little ＝ お願いを小さく、やわらかくする。 | a little = makes the request small and friendly. | a little = menjadikan permintaan kecil dan mesra. |
+| `hom-s2.options[3].meaning` | Would it be possible = asks without pushing. | Would it be possible ＝ 押しつけずに頼む。 | Would it be possible = asks without pushing. | Would it be possible = meminta tanpa mendesak. |
+| `hom-s3.options[1].meaning` | instead = in place of the first time. | instead ＝ 最初の時間の代わりに。 | instead = in place of the first time. | instead = sebagai ganti masa yang pertama. |
+| `hom-s3.options[2].meaning` | Do you have anything = asks for a free slot. | Do you have anything ＝ 空いている時間があるか聞く。 | Do you have anything = asks for a free slot. | Do you have anything = bertanya jika ada masa kosong. |
+| `hom-s3.options[3].meaning` | be at home = place first, then the time at the end. | be at home ＝ 場所が先、時は最後。 | be at home = place first, time at the end. | be at home = tempat dahulu, masa di hujung. |
+| `hom-s3.options[3].note` | Keep "can't be" together and put the day at the end. | can't be は離さず、曜日は最後に置きます。 | Keep can't be together and put the day last. | Kekalkan "can't be" bersama dan letakkan hari di hujung. |
+| `hom-s4.options[1].meaning` | dripping = water comes out drop by drop. | dripping ＝ 水がぽたぽた落ちている。 | dripping = water falling drop by drop. | dripping = air menitis. |
+| `hom-s4.options[2].meaning` | two buckets = more than one, so '-s'. | two buckets ＝ 2つなので -s が必要。 | two buckets = more than one, so -s. | two buckets = lebih daripada satu, jadi '-s'. |
+| `hom-s4.options[2].note` | After "two", add "-s": "two buckets". | two の後は -s をつけます：two buckets。 | After two add -s: two buckets. | Selepas "two", tambah "-s": "two buckets". |
+| `hom-s4.options[3].meaning` | take a look = check it, said casually. | take a look ＝ 見てみる（気軽な言い方）。 | take a look = check it, casually. | take a look = periksa, secara santai. |
+| `hom-s4.l1` | バケツ stays the same for one or two in Japanese, so the "-s" is easy to forget after a number. | 日本語の「バケツ」は1つでも2つでも同じ形なので、数の後の -s を忘れがちです。 | The word is the same for one or two in Japanese, so -s after a number is easily forgotten. | バケツ sama sahaja untuk satu atau dua, jadi "-s" selepas nombor mudah terlupa. |
+| `hom-s5.options[1].meaning` | would it cost = a price for something you haven't decided on yet. | would it cost ＝ まだ決めていないことの値段。 | would it cost = the price of something not yet decided. | would it cost = harga bagi perkara yang belum diputuskan. |
+| `hom-s5.options[2].meaning` | would it cost = 'it' is the subject; the question needs it. | would it cost ＝ it が主語。疑問文にも必要。 | would it cost = it is the subject. The question needs it. | would it cost = 'it' ialah subjek; soalan memerlukannya. |
+| `hom-s5.options[2].note` | Keep "it" as the subject: "how much would it cost". | 主語の it を入れます：how much would it cost。 | Keep it as the subject: how much would it cost. | Kekalkan "it" sebagai subjek: "how much would it cost". |
 
 ## focus: lessons/daily-services
 
@@ -10119,6 +10299,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `svc-e5.options[3].note` | Say what is not here: "Our food is still not here" or "It's still not here". | 何が来ていないかを言いましょう：Our food is still not here か It's still not here。 | Say what hasn't come: Our food is still not here or It's still not here. | Sebut apa yang belum sampai: "Our food is still not here" atau "It's still not here". |
 | `svc-e5.options[4].meaning` | check on = find out how something is going. | check on ＝ 状況を確かめる。 | check on = find out how it's going. | check on = mengetahui perkembangan sesuatu. |
 | `svc-e5.l1` | Japanese まだ来ていません needs no subject. English needs one: "Our food is still not here." | 日本語の「まだ来ていません」に主語はいりませんが、英語では必要です：Our food is still not here. | Japanese '(It) hasn't come yet' needs no subject, but English does: Our food is still not here. | Bahasa Jepun まだ来ていません tidak memerlukan subjek. Bahasa Inggeris memerlukannya: "Our food is still not here." |
+| `svc-s1.options[1].meaning` | a mix-up = a small mistake; no one is blamed. | a mix-up ＝ ちょっとした取り違え。だれも責めない。 | a mix-up = a small mistake. Nobody is blamed. | a mix-up = kekeliruan kecil; tiada sesiapa disalahkan. |
+| `svc-s1.options[2].meaning` | Are you listening = an attack on the waiter. | Are you listening ＝ 店員への攻撃。 | Are you listening = an attack on the waiter. | Are you listening = menyerang pelayan. |
+| `svc-s1.options[2].note` | Good English, but rude. Name the mistake, not the person. | 英語は正しいですが失礼です。人ではなく、まちがいのことを言いましょう。 | Correct English but rude. Talk about the mistake, not the person. | Bahasa Inggeris yang betul, tetapi kurang sopan. Sebut kesilapan itu, bukan orangnya. |
+| `svc-s2.options[1].meaning` | when my parcel will arrive = after 'Can you tell me', statement order. | when my parcel will arrive ＝ Can you tell me の後は普通の語順。 | when my parcel will arrive = normal order after Can you tell me. | when my parcel will arrive = selepas 'Can you tell me', susunan ayat biasa. |
+| `svc-s2.options[1].note` | After "Can you tell me", keep subject then verb: "when my parcel will arrive". | Can you tell me の後は「主語＋動詞」です：when my parcel will arrive。 | After Can you tell me, subject then verb: when my parcel will arrive. | Selepas "Can you tell me", subjek dahulu, kemudian kata kerja: "when my parcel will arrive". |
+| `svc-s2.options[2].meaning` | When will my parcel arrive = a direct question, so 'will' goes first. | When will my parcel arrive ＝ 直接の質問なので will が先。 | When will my parcel arrive = a direct question, so will comes first. | When will my parcel arrive = soalan terus, jadi 'will' di depan. |
+| `svc-s2.options[3].meaning` | expect my parcel = the time it is likely to come. | expect my parcel ＝ 届きそうな時間。 | expect my parcel = when it's likely to arrive. | expect my parcel = masa ia dijangka tiba. |
+| `svc-s3.options[1].meaning` | a reference number = the number of your case, for next time. | a reference number ＝ 次に電話するときのための受付番号。 | a reference number = your case number for next time. | a reference number = nombor kes anda untuk lain kali. |
+| `svc-s3.options[2].meaning` | show up = appear in your account. | show up ＝ 口座に反映される。 | show up = appear in your account. | show up = muncul dalam akaun anda. |
+| `svc-s3.options[3].meaning` | the name of = one particular person's name, so 'the'. | the name of ＝ 特定の人の名前なので the が必要。 | the name of = a particular person's name, so the. | the name of = nama orang tertentu, jadi 'the'. |
+| `svc-s3.options[3].note` | "Name of..." points to one name, so say "the name of the person". | 1つの名前を指すので、the name of the person と言います。 | It points to one name, so say the name of the person. | Ia merujuk satu nama, jadi sebut "the name of the person". |
+| `svc-s4.options[1].meaning` | two days ago = counts back from now. | two days ago ＝ 今から数えて2日前。 | two days ago = counting back from now. | two days ago = dikira ke belakang dari sekarang. |
+| `svc-s4.options[2].meaning` | It makes = one thing, so the verb takes '-s'. | It makes ＝ 1つの物なので -s が必要。 | It makes = one thing, so -s. | It makes = satu benda, jadi kata kerja mengambil '-s'. |
+| `svc-s4.options[2].note` | "It" takes "-s": "It makes a strange noise". | it の後は -s です：It makes a strange noise。 | It takes -s: It makes a strange noise. | "It" mengambil "-s": "It makes a strange noise". |
+| `svc-s4.options[3].meaning` | an exchange = the same thing, a new one. | an exchange ＝ 新しい物との交換。 | an exchange = swapping it for a new one. | an exchange = tukar dengan yang baharu. |
+| `svc-s4.l1` | Japanese verbs don't change with the subject (する for me, you or it), so the "-s" has no match in Japanese. | 日本語の動詞は主語で形が変わらないので、三単現の -s にあたるものがありません。 | Japanese verbs don't change with the subject, so nothing matches the -s. | Kata kerja Jepun tidak berubah mengikut subjek, jadi "-s" tiada padanannya. |
+| `svc-s5.options[1].meaning` | not your decision = you don't blame the clerk. | not your decision ＝ 店員を責めない言い方。 | not your decision = doesn't blame the clerk. | not your decision = tidak menyalahkan kerani itu. |
+| `svc-s5.options[2].meaning` | You're useless = an insult; it makes help less likely. | You're useless ＝ 侮辱。助けてもらいにくくなる。 | You're useless = an insult. Makes help less likely. | You're useless = penghinaan; bantuan menjadi lebih sukar. |
+| `svc-s5.options[2].note` | Good English, but an insult. Ask for the manager without judging the clerk. | 英語は正しいですが、侮辱です。店員を責めずに、責任者をお願いしましょう。 | Correct English but an insult. Ask for the manager without judging the clerk. | Bahasa Inggeris yang betul, tetapi menghina. Minta pengurus tanpa menilai kerani itu. |
 
 ## focus: lessons/daily-social
 
@@ -10281,6 +10480,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `soc-e5.options[3].note` | "The restaurant" is singular, so add -s: "The restaurant opens at ten." | the restaurant は単数なので -s をつけます：The restaurant opens at ten. | the restaurant is singular, so add -s: The restaurant opens at ten. | "The restaurant" tunggal, jadi tambah -s: "The restaurant opens at ten." |
 | `soc-e5.options[4].meaning` | Let me know = tell me your answer. | Let me know ＝ 返事を教えて。 | Let me know = tell me your answer. | Let me know = beritahu saya jawapan anda. |
 | `soc-e5.l1` | Japanese 開きます is the same for one shop or many. In English, one restaurant "opens"; two restaurants "open". | 日本語の「開きます」は店が1つでも複数でも同じです。英語では1軒なら opens、2軒なら open です。 | Japanese 'hirakimasu' is the same for one shop or many. In English, one restaurant opens, two restaurants open. | 開きます dalam bahasa Jepun sama untuk satu kedai atau banyak. Dalam bahasa Inggeris, satu restoran "opens"; dua restoran "open". |
+| `soc-s1.options[1].meaning` | How about you = gives the question back and keeps the chat going. | How about you ＝ 質問を返して会話を続ける。 | How about you = returns the question and keeps the chat going. | How about you = memulangkan soalan supaya perbualan berterusan. |
+| `soc-s1.options[2].meaning` | with some friends = together; 'to' would mean you visited them. | with some friends ＝ いっしょに。to では友だちのところへ行く意味。 | with some friends = together. To would mean going to their place. | with some friends = bersama; 'to' bermaksud pergi kepada mereka. |
+| `soc-s1.options[2].note` | Use "with" for the people you go together with. | いっしょに行く人には with を使います。 | Use with for people you go together with. | Gunakan "with" untuk orang yang pergi bersama anda. |
+| `soc-s2.options[1].meaning` | I can't come = true, but it closes the door on the friend. | I can't come ＝ 事実だが、そこで話が終わってしまう。 | I can't come = true, but it ends the conversation. | I can't come = benar, tetapi menutup peluang. |
+| `soc-s2.options[1].note` | Good English, but cold alone. Add thanks and another time. | 英語は正しいですが、これだけだと冷たいです。お礼と次の約束をそえましょう。 | Correct English but cold on its own. Add thanks and another time. | Bahasa Inggeris yang betul, tetapi dingin jika sendirian. Tambah terima kasih dan masa lain. |
+| `soc-s2.options[2].meaning` | how about Friday = offers another day. | how about Friday ＝ 別の日を提案する。 | how about Friday = suggests another day. | how about Friday = mencadangkan hari lain. |
+| `soc-s2.options[3].meaning` | take a rain check = do it another time. | take a rain check ＝ また今度にする。 | take a rain check = do it another time. | take a rain check = lakukan pada masa lain. |
+| `soc-s3.options[1].meaning` | Where is it = a question that invites more. | Where is it ＝ 話を続けてもらう質問。 | Where is it = a question that invites more. | Where is it = soalan yang mengajak bercerita lagi. |
+| `soc-s3.options[2].meaning` | Would you go back = asks for an opinion, not only a fact. | Would you go back ＝ 事実だけでなく感想を聞く。 | Would you go back = asks for an opinion, not just a fact. | Would you go back = meminta pendapat, bukan sekadar fakta. |
+| `soc-s3.options[3].meaning` | did you stay = a past question needs 'did' before 'you'. | did you stay ＝ 過去の質問には you の前に did が必要。 | did you stay = past questions need did before you. | did you stay = soalan lampau memerlukan 'did' sebelum 'you'. |
+| `soc-s3.options[3].note` | Past questions need "did": "How long did you stay there?" | 過去の質問には did が必要です：How long did you stay there? | Past questions need did: How long did you stay there? | Soalan lampau memerlukan "did": "How long did you stay there?" |
+| `soc-s4.options[1].meaning` | I've just started = a very short time ago. | I've just started ＝ ごく最近始めた。 | I've just started = very recently. | I've just started = baru sahaja bermula. |
+| `soc-s4.options[2].meaning` | plays really well = natural English for レベルが高い. | plays really well ＝ 「レベルが高い」の自然な英語。 | plays really well = natural English for having a high level. | plays really well = bahasa Inggeris semula jadi untuk レベルが高い. |
+| `soc-s4.options[2].note` | レベルが高い isn't "has a high level" for a person. Say what they do well. | 人について「レベルが高い」は has a high level とは言いません。何が上手かを言いましょう。 | For a person, don't say has a high level. Say what they do well. | レベルが高い untuk orang bukan "has a high level". Sebut perkara yang dia mahir. |
+| `soc-s4.options[3].meaning` | Come round = visit me at home. | Come round ＝ 家に遊びに来る。 | Come round = visit my home. | Come round = datang ke rumah saya. |
+| `soc-s4.l1` | レベル is an everyday word for skill in Japanese (レベルが高い人), but English uses "level" for a stage or a course. | 日本語では「レベルが高い人」と言えますが、英語の level は段階やコースに使います。 | Japanese can say a high-level person, but English uses level for a stage or course. | レベル biasa untuk kemahiran dalam bahasa Jepun, tetapi "level" dalam bahasa Inggeris untuk peringkat atau kursus. |
+| `soc-s5.options[1].meaning` | I don't fancy it = I don't feel like it (British, friendly). | I don't fancy it ＝ そういう気分ではない（イギリス英語、気さく）。 | I don't fancy it = I don't feel like it (British, friendly). | I don't fancy it = saya tidak teringin (British, mesra). |
+| `soc-s5.options[2].meaning` | Don't ask me = shuts the other person down. | Don't ask me ＝ 相手をぴしゃりと止める。 | Don't ask me = shuts the other person down. | Don't ask me = menutup mulut orang itu. |
+| `soc-s5.options[2].note` | Good English, but it kills the mood. Give a light answer and move on. | 英語は正しいですが、場がしらけます。軽く答えて話題を変えましょう。 | Correct English but spoils the mood. Answer lightly and move on. | Bahasa Inggeris yang betul, tetapi merosakkan suasana. Jawab ringkas dan teruskan. |
 
 ## focus: lessons/prepositions-lesson
 
@@ -10448,6 +10666,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `pre-e5.options[3].note` | "During" goes before a noun ("during the repairs"). Before a subject and verb, use "while". | during は名詞の前に置きます（during the repairs）。主語と動詞の前には while を使います。 | during is placed before a noun (during the repairs). Before a subject and verb, use while. | "During" diletakkan sebelum kata nama ("during the repairs"). Sebelum subjek dan kata kerja, gunakan "while". |
 | `pre-e5.options[4].meaning` | in the canteen = inside the staff dining room; 'at one' gives the time. | in the canteen ＝ 社員食堂で。at one で時間を示す。 | in the canteen = in the staff cafeteria. at one shows the time. | in the canteen = di dalam ruang makan kakitangan; 'at one' memberi masa. |
 | `pre-e5.l1` | 〜の間 can be "during" or "while" in English: "during" + a noun, "while" + a subject and verb. | 「〜の間」は英語で during にも while にもなります。during＋名詞、while＋主語と動詞です。 | '-no aida' can become both during and while in English. during + noun, while + subject and verb. | 〜の間 boleh menjadi "during" atau "while" dalam bahasa Inggeris: "during" + kata nama, "while" + subjek dan kata kerja. |
+| `pre-s1.options[1].meaning` | on Wednesday at ten = 'on' for the day, 'at' for the clock. | on Wednesday at ten ＝ 曜日は on、時刻は at。 | on Wednesday at ten = on for the day, at for the clock. | on Wednesday at ten = 'on' untuk hari, 'at' untuk jam. |
+| `pre-s1.options[2].meaning` | at Wednesday on ten = the two prepositions have changed places. | at Wednesday on ten ＝ 2つの前置詞が入れかわっている。 | at Wednesday on ten = the two prepositions are swapped. | at Wednesday on ten = kedua-dua preposisi tertukar. |
+| `pre-s1.options[2].note` | Days take "on" and clock times take "at". | 曜日には on、時刻には at を使います。 | Days take on, clock times take at. | Hari mengambil "on", waktu jam mengambil "at". |
+| `pre-s2.options[1].meaning` | in front of = always three words before a place. | in front of ＝ 場所の前では必ず3語。 | in front of = always three words before a place. | in front of = sentiasa tiga perkataan sebelum tempat. |
+| `pre-s2.options[1].note` | "In front" needs "of" before a place: "in front of the main building". | 場所の前では of が必要です：in front of the main building。 | Before a place, of is needed: in front of the main building. | Sebelum tempat, "of" diperlukan: "in front of the main building". |
+| `pre-s2.options[2].meaning` | in front of = on the side you see first. | in front of ＝ 正面側に。 | in front of = on the front side. | in front of = di bahagian hadapan. |
+| `pre-s2.options[3].meaning` | opposite = facing it, across the road; no 'of'. | opposite ＝ 向かい側。of は不要。 | opposite = facing it. No of. | opposite = bertentangan; tanpa 'of'. |
+| `pre-s3.options[1].meaning` | during = inside that period; a noun follows. | during ＝ その期間中。後ろは名詞。 | during = within that period. A noun follows. | during = dalam tempoh itu; diikuti kata nama. |
+| `pre-s3.options[2].meaning` | from ... to = the first day and the last day. | from ... to ＝ 最初の日と最後の日。 | from ... to = first day and last day. | from ... to = hari pertama dan hari terakhir. |
+| `pre-s3.options[3].meaning` | during = goes with a noun; 'while' needs a subject and a verb. | during ＝ 名詞といっしょに使う。while の後は主語＋動詞。 | during = goes with a noun. While needs subject and verb. | during = digunakan dengan kata nama; 'while' perlu subjek dan kata kerja. |
+| `pre-s3.options[3].note` | "While" needs a verb after it ("while we are closed"). Before a noun, use "during". | while の後には動詞が必要です（while we are closed）。名詞の前は during です。 | While needs a verb after it. Before a noun use during. | "While" perlu kata kerja selepasnya. Sebelum kata nama, gunakan "during". |
+| `pre-s4.options[1].meaning` | arrive at = for a building or a point. | arrive at ＝ 建物や地点に着く。 | arrive at = for a building or point. | arrive at = untuk bangunan atau titik tempat. |
+| `pre-s4.options[2].meaning` | pick them up = the pronoun goes between 'pick' and 'up'. | pick them up ＝ 代名詞は pick と up の間。 | pick them up = the pronoun goes between pick and up. | pick them up = kata ganti nama terletak antara 'pick' dengan 'up'. |
+| `pre-s4.options[2].note` | With a pronoun, split the verb: "pick them up". | 代名詞のときは動詞を分けます：pick them up。 | With a pronoun, split the verb: pick them up. | Dengan kata ganti nama, pisahkan kata kerja: "pick them up". |
+| `pre-s4.options[3].meaning` | go straight to = without stopping anywhere. | go straight to ＝ どこにも寄らずに行く。 | go straight to = without stopping anywhere. | go straight to = pergi terus tanpa berhenti. |
+| `pre-s4.l1` | 迎える is one word in Japanese, so "pick up" also feels like one word that shouldn't be split. | 日本語の「迎える」は1語なので、pick up も分けられない1語のように感じます。 | Mukaeru is one word in Japanese, so pick up also feels like one word that can't be split. | 迎える ialah satu perkataan dalam bahasa Jepun, jadi "pick up" juga terasa seperti satu perkataan yang tidak boleh dipisahkan. |
+| `pre-s5.options[1].meaning` | because of = before a noun ('an accident'). | because of ＝ 名詞（an accident）の前。 | because of = before a noun (an accident). | because of = sebelum kata nama ('an accident'). |
+| `pre-s5.options[2].meaning` | because = before a subject and a verb ('there was'). | because ＝ 主語＋動詞（there was）の前。 | because = before subject and verb (there was). | because = sebelum subjek dan kata kerja ('there was'). |
+| `pre-s5.options[2].note` | "Because of" takes a noun. Before "there was", use "because" alone. | because of の後は名詞です。there was の前は because だけです。 | Because of takes a noun. Before there was, use because alone. | "Because of" mengambil kata nama. Sebelum "there was", gunakan "because" sahaja. |
 
 ## focus: lessons/softening-lesson
 
@@ -10613,6 +10850,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `sof-e5.options[3].note` | The verb "contact" takes the person directly: "contact me", with no "with". | 動詞の contact は相手を直接とります：contact me。with はつけません。 | The verb contact takes the other person directly: contact me. Don't add with. | Kata kerja "contact" mengambil orang secara terus: "contact me", tanpa "with". |
 | `sof-e5.options[4].meaning` | look forward to hearing = wait happily for your reply; -ing after 'to'. | look forward to hearing ＝ お返事を楽しみにしています。to の後は -ing。 | look forward to hearing = I'm looking forward to your reply. -ing after to. | look forward to hearing = menanti balasan anda dengan gembira; -ing selepas 'to'. |
 | `sof-e5.l1` | 〜と連絡を取る uses と ("with"), so "contact with" feels natural. The English verb takes the person directly. | 「〜と連絡を取る」は「と」（with）を使うので、contact with が自然に感じられます。英語の動詞 contact は相手を直接とります。 | Since '-to renraku wo toru' uses to (with), contact with feels natural. The English verb contact takes the other person directly. | 〜と連絡を取る menggunakan と ("with"), jadi "contact with" terasa biasa. Kata kerja Inggeris mengambil orang secara terus. |
+| `sof-s1.options[1].meaning` | Could you = asks, and leaves them free to answer. | Could you ＝ 頼む形で、相手が答えられる。 | Could you = a request that leaves them free to answer. | Could you = meminta dan memberi ruang untuk menjawab. |
+| `sof-s1.options[2].meaning` | Sign here = fine on a form, but an order when you say it to a client. | Sign here ＝ 書類の文字ならよいが、口で言うと命令。 | Sign here = fine on a form, but an order when spoken. | Sign here = sesuai pada borang, tetapi arahan apabila disebut. |
+| `sof-s1.options[2].note` | Good English on paper, but an order from your mouth. Ask with "Could you". | 書類ならよいですが、口で言うと命令です。Could you で頼みましょう。 | Fine on paper, but spoken it's an order. Ask with Could you. | Sesuai di atas kertas, tetapi arahan jika disebut. Minta dengan "Could you". |
+| `sof-s2.options[1].meaning` | if it would be possible = 'it' stands for 'to move the date'. | if it would be possible ＝ it は to move the date のこと。 | if it would be possible = it stands for to move the date. | if it would be possible = 'it' merujuk 'to move the date'. |
+| `sof-s2.options[1].note` | Keep "it" after "if": "if it would be possible". | if の後に it を入れます：if it would be possible。 | Keep it after if: if it would be possible. | Kekalkan "it" selepas "if": "if it would be possible". |
+| `sof-s2.options[2].meaning` | Could we = a short, polite request. | Could we ＝ 短くてていねいな頼み方。 | Could we = a short polite request. | Could we = permintaan ringkas dan sopan. |
+| `sof-s2.options[3].meaning` | I was wondering if = a very soft way to begin a request. | I was wondering if ＝ とてもやわらかい頼み方の始まり。 | I was wondering if = a very soft start to a request. | I was wondering if = permulaan yang sangat lembut untuk permintaan. |
+| `sof-s3.options[1].meaning` | If you can ... we'll = present after 'if', then 'will'. | If you can ... we'll ＝ if の後は現在形、その後 will。 | If you can ... we'll = present after if, then will. | If you can ... we'll = present selepas 'if', kemudian 'will'. |
+| `sof-s3.options[2].meaning` | Were you to = 'If you delivered', in formal English. | Were you to ＝ If you delivered の改まった言い方。 | Were you to = formal for If you delivered. | Were you to = 'If you delivered' dalam bahasa formal. |
+| `sof-s3.options[3].meaning` | If you delivered = past form after 'if', then 'would'. | If you delivered ＝ if の後は過去形、その後 would。 | If you delivered = past form after if, then would. | If you delivered = bentuk lampau selepas 'if', kemudian 'would'. |
+| `sof-s3.options[3].note` | "Would" goes in the other half: "If you delivered..., we'd pay early." | would はもう一方に置きます：If you delivered..., we'd pay early。 | Would goes in the other half: If you delivered..., we'd pay early. | "Would" di bahagian yang satu lagi: "If you delivered..., we'd pay early." |
+| `sof-s4.options[1].meaning` | so quickly = a thank-you with a detail. | so quickly ＝ 具体的なことを入れたお礼。 | so quickly = thanks with a detail. | so quickly = ucapan terima kasih dengan butiran. |
+| `sof-s4.options[2].meaning` | slightly = makes the problem sound small. | slightly ＝ 問題をやわらかく伝える。 | slightly = makes the problem sound small. | slightly = menjadikan masalah kedengaran kecil. |
+| `sof-s4.options[3].meaning` | Would you mind sending = '-ing' after 'mind', never 'to'. | Would you mind sending ＝ mind の後は to ではなく -ing。 | Would you mind sending = -ing after mind, never to. | Would you mind sending = '-ing' selepas 'mind', bukan 'to'. |
+| `sof-s4.options[3].note` | After "Would you mind", use "-ing": "sending us". | Would you mind の後は -ing です：sending us。 | After Would you mind use -ing: sending us. | Selepas "Would you mind", gunakan "-ing": "sending us". |
+| `sof-s4.l1` | Japanese has one form, 送ること, for both "to send" and "sending", so learners often pick "to" for every verb. | 日本語では to send も sending も「送ること」なので、いつも to を選びがちです。 | Japanese has one form for both to send and sending, so learners often pick to. | Bahasa Jepun ada satu bentuk, 送ること, untuk "to send" dan "sending", jadi "to" sering dipilih. |
+| `sof-s5.options[1].meaning` | here's what we can offer = the 'no' comes with help. | here's what we can offer ＝ 断った後に代案を出す。 | here's what we can offer = the no comes with help. | here's what we can offer = penolakan disertai bantuan. |
+| `sof-s5.options[2].meaning` | We don't do that = a closed door with no reason or choice. | We don't do that ＝ 理由も代案もなく断っている。 | We don't do that = refuses with no reason or alternative. | We don't do that = menolak tanpa sebab atau pilihan. |
+| `sof-s5.options[2].note` | Good English, but it ends the talk. Start with "I'm afraid" and offer something. | 英語は正しいですが、話が終わります。I'm afraid で始め、代案を出しましょう。 | Correct English but ends the talk. Start with I'm afraid and offer something. | Bahasa Inggeris yang betul, tetapi menamatkan perbincangan. Mulakan dengan "I'm afraid" dan tawarkan sesuatu. |
 
 ## focus: lessons/tenses-lesson
 
@@ -10776,6 +11032,25 @@ English learners only (content/focus/). The English sentences learners practise 
 | `ten-e5.options[3].note` | With "since", use the present perfect continuous: "We've been processing your order since Monday." | since があるときは現在完了進行形：We've been processing your order since Monday. | When there is since, the present perfect continuous: We've been processing your order since Monday. | Dengan "since", gunakan present perfect continuous: "We've been processing your order since Monday." |
 | `ten-e5.options[4].meaning` | by Thursday = no later than Thursday; a clear deadline for the client. | by Thursday ＝ 遅くとも木曜までに。顧客にとって明確な期限。 | by Thursday = by Thursday at the latest. A clear deadline for the customer. | by Thursday = tidak lewat daripada hari Khamis; tarikh akhir yang jelas untuk pelanggan. |
 | `ten-e5.l1` | 〜している can mean "have been doing". With "since", English needs the present perfect continuous, not "are doing". | 「〜している」は have been doing の意味にもなります。since があれば、英語では are doing ではなく現在完了進行形です。 | -shite iru can also mean have been doing. If there is since, in English it's the present perfect continuous, not are doing. | 〜している boleh bermaksud "have been doing". Dengan "since", bahasa Inggeris memerlukan present perfect continuous, bukan "are doing". |
+| `ten-s1.options[1].meaning` | arrived yesterday = a finished time, so past simple. | arrived yesterday ＝ 終わった時なので過去形。 | arrived yesterday = finished time, so past simple. | arrived yesterday = masa yang sudah tamat, jadi past simple. |
+| `ten-s1.options[2].meaning` | has arrived = no finished time can follow it. | has arrived ＝ 終わった時を表す語とは使えない。 | has arrived = can't go with a finished time. | has arrived = tidak boleh digunakan dengan masa yang sudah tamat. |
+| `ten-s1.options[2].note` | "Yesterday" is finished, so use the past simple: "arrived yesterday". | yesterday は終わった時なので過去形です：arrived yesterday。 | Yesterday is finished, so past simple: arrived yesterday. | "Yesterday" sudah tamat, jadi past simple: "arrived yesterday". |
+| `ten-s2.options[1].meaning` | were testing = the longer action that was cut off. | were testing ＝ 途中で止められた長い動作。 | were testing = the longer action that was interrupted. | were testing = perbuatan panjang yang terganggu. |
+| `ten-s2.options[1].note` | The longer action takes the past continuous: "while we were testing". | 長い動作は過去進行形にします：while we were testing。 | The longer action takes the past continuous: while we were testing. | Perbuatan yang panjang mengambil past continuous: "while we were testing". |
+| `ten-s2.options[2].meaning` | went off = the short event in the middle. | went off ＝ 途中で起きた短い出来事。 | went off = the short event in the middle. | went off = kejadian ringkas di tengah-tengah. |
+| `ten-s2.options[3].meaning` | We'd been testing = how long it went on before that. | We'd been testing ＝ それまでどのくらい続いていたか。 | We'd been testing = how long it had gone on before. | We'd been testing = berapa lama ia berjalan sebelum itu. |
+| `ten-s3.options[1].meaning` | As soon as the parts arrive = present after 'as soon as'. | As soon as the parts arrive ＝ as soon as の後は現在形。 | As soon as the parts arrive = present after as soon as. | As soon as the parts arrive = present selepas 'as soon as'. |
+| `ten-s3.options[2].meaning` | in a position to = able to, because you have what you need. | in a position to ＝ 必要なものがそろって、できる状態。 | in a position to = able to, because you have what you need. | in a position to = mampu, kerana sudah ada apa yang perlu. |
+| `ten-s3.options[3].meaning` | will arrive = 'will' can't follow 'as soon as'. | will arrive ＝ as soon as の後に will は使えない。 | will arrive = will can't follow as soon as. | will arrive = 'will' tidak boleh selepas 'as soon as'. |
+| `ten-s3.options[3].note` | No "will" after "as soon as": "as soon as the parts arrive". | as soon as の後に will は使いません：as soon as the parts arrive。 | No will after as soon as: as soon as the parts arrive. | Tiada "will" selepas "as soon as": "as soon as the parts arrive". |
+| `ten-s4.options[1].meaning` | finished ... on Tuesday = done, on a finished day. | finished ... on Tuesday ＝ 終わった日に完了した。 | finished ... on Tuesday = done on a finished day. | finished ... on Tuesday = selesai pada hari yang sudah berlalu. |
+| `ten-s4.options[2].meaning` | haven't found = 'so far' means up to now, so present perfect. | haven't found ＝ so far は今までなので現在完了形。 | haven't found = so far means up to now, so present perfect. | haven't found = 'so far' bermaksud hingga kini, jadi present perfect. |
+| `ten-s4.options[2].note` | "So far" goes with the present perfect: "we haven't found any problems". | so far には現在完了形を使います：we haven't found any problems。 | So far goes with the present perfect: we haven't found any problems. | "So far" digunakan dengan present perfect: "we haven't found any problems". |
+| `ten-s4.options[3].meaning` | we'll have tested = finished before that time. | we'll have tested ＝ その時までに終わっている。 | we'll have tested = finished before that time. | we'll have tested = selesai sebelum masa itu. |
+| `ten-s4.l1` | 今のところ見つかっていません uses 〜ていません, which looks like a present form, so "don't" feels right. | 「見つかっていません」は現在の形に見えるので、don't を使いたくなります。 | The Japanese form looks like a present, so don't feels right. | 見つかっていません kelihatan seperti bentuk kini, jadi "don't" terasa betul. |
+| `ten-s5.options[1].meaning` | by the end of the week = Friday at the latest. | by the end of the week ＝ 遅くとも金曜日に。 | by the end of the week = Friday at the latest. | by the end of the week = selewat-lewatnya Jumaat. |
+| `ten-s5.options[2].meaning` | when it's ready = gives no date and sounds as if you don't care. | when it's ready ＝ 日にちがなく、投げやりに聞こえる。 | when it's ready = no date and sounds careless. | when it's ready = tiada tarikh dan kedengaran tidak peduli. |
+| `ten-s5.options[2].note` | Good English, but it sounds annoyed. Say what is left and give a date. | 英語は正しいですが、いら立って聞こえます。残りの作業と日にちを伝えましょう。 | Correct English but sounds annoyed. Say what is left and give a date. | Bahasa Inggeris yang betul, tetapi kedengaran jengkel. Nyatakan apa yang tinggal dan beri tarikh. |
 
 # Focus for Malay learners
 
@@ -14563,6 +14838,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `msa-e5.options[3].meaning` | dijangka sampai = expected to arrive; a careful forecast, not a promise. | dijangka sampai＝到着する見込み。約束ではなく慎重な見通し。 | dijangka sampai = expected to arrive. A careful forecast, not a promise. |  |
 | `msa-e5.options[4].meaning` | sila hubungi = please contact; a standard polite closing. | sila hubungi＝ご連絡ください。決まった丁寧な結び。 | sila hubungi = please contact us. A standard polite closing. |  |
 | `msa-e5.l1` | Japanese says ご注文は昨日送りました: the order is the topic and the verb stays active. In Malay, with the order as subject, the verb needs di-. | 日本語では「ご注文は昨日送りました」と、注文を主題にしたまま動詞は能動形です。マレー語で注文を主語にするなら、動詞に di- が必要です。 | In Japanese you say 'go-chuumon wa kinou okurimashita', keeping the order as topic with an active verb. In Malay, if the order is the subject, the verb needs di-. |  |
+| `msa-s1.options[1].meaning` | belum = not yet; you still expect it to happen. | belum ＝ まだ。これから起こると思っている。 | belum = not yet. You expect it to happen. |  |
+| `msa-s1.options[2].meaning` | bukan = no, not that thing; it can't mean 'not yet'. | bukan ＝ 「それではない」。「まだ」の意味にはならない。 | bukan = not that thing. It can't mean not yet. |  |
+| `msa-s1.options[2].note` | To answer "Has it come?" with "not yet", say belum. Bukan is for nouns. | 「来ましたか」に「まだです」と答えるのは belum です。bukan は名詞に使います。 | To answer not yet, use belum. Bukan is for nouns. |  |
+| `msa-s2.options[1].meaning` | baru sahaja = only just now; the two words stay in this order. | baru sahaja ＝ たった今。この2語の順番は決まっている。 | baru sahaja = just now. The order of the two words is fixed. |  |
+| `msa-s2.options[1].note` | "Only just" is baru sahaja, before the verb: baru sahaja keluar. | 「たった今〜した」は動詞の前に baru sahaja です：baru sahaja keluar。 | Only just is baru sahaja before the verb: baru sahaja keluar. |  |
+| `msa-s2.options[2].meaning` | baru + verb = did it a short time ago. | baru ＋ 動詞 ＝ 少し前に〜した。 | baru + verb = did it a short time ago. |  |
+| `msa-s2.options[3].meaning` | sebentar tadi = a moment ago. | sebentar tadi ＝ ついさっき。 | sebentar tadi = a moment ago. |  |
+| `msa-s3.options[1].meaning` | sedang semak = am checking now. | sedang semak ＝ 今確認している。 | sedang semak = am checking now. |  |
+| `msa-s3.options[2].meaning` | masih disemak = still being checked; then the next step. | masih disemak ＝ まだ確認中。その後に次の予定。 | masih disemak = still being checked. Then the next step. |  |
+| `msa-s3.options[3].meaning` | pernah = have ever done it; it can't go with sekarang. | pernah ＝ 〜したことがある。sekarang とは使えない。 | pernah = have ever done. Can't go with sekarang. |  |
+| `msa-s3.options[3].note` | For something going on now, use sedang: sedang semak. | 今していることには sedang を使います：sedang semak。 | For something going on now use sedang: sedang semak. |  |
+| `msa-s4.options[1].meaning` | pagi tadi = this morning, already past. | pagi tadi ＝ 今朝（もう過ぎた）。 | pagi tadi = this morning, already past. |  |
+| `msa-s4.options[2].meaning` | masih rosak = still broken; sudah (already) can't stand with masih. | masih rosak ＝ まだ壊れている。sudah（もう）は masih といっしょに使えない。 | masih rosak = still broken. Sudah (already) can't go with masih. |  |
+| `msa-s4.options[2].note` | Choose one: masih rosak (still broken) or sudah rosak (has broken down). | どちらか1つを選びます：masih rosak（まだ壊れている）か sudah rosak（壊れた）。 | Choose one: masih rosak (still broken) or sudah rosak (has broken). |  |
+| `msa-s4.options[3].meaning` | akan datang semula = will come back. | akan datang semula ＝ また来る予定。 | akan datang semula = will come again. |  |
+| `msa-s4.l1` | Sudah looks like the Japanese past 〜た, so learners add it to any state that began in the past. Masih already says it. | sudah が日本語の「〜た」に見えるので、前に始まった状態すべてにつけがちです。masih だけで伝わります。 | Sudah looks like the Japanese past, so learners add it to any state that began earlier. Masih alone is enough. |  |
+| `msa-s5.options[1].meaning` | tidak pernah = never. | tidak pernah ＝ 一度も〜ない。 | tidak pernah = never. |  |
+| `msa-s5.options[2].meaning` | pernah tidak = there was a time I didn't; not 'never'. | pernah tidak ＝ しない時があった。「一度もない」ではない。 | pernah tidak = there was a time I didn't. Not never. |  |
+| `msa-s5.options[2].note` | "Never" is tidak pernah, with tidak first. | 「一度も〜ない」は tidak が先の tidak pernah です。 | Never is tidak pernah, tidak first. |  |
 
 ## focus (ms): lessons/ms-biz-calls
 
@@ -14733,6 +15027,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mbc-e5.options[3].note` | Hubungi takes the person directly: "sila hubungi saya". | hubungi は人を直接とります：sila hubungi saya。 | hubungi takes the person directly: sila hubungi saya. |  |
 | `mbc-e5.options[4].meaning` | jumpa lagi = see you again; a friendly goodbye on the phone. | jumpa lagi ＝ ではまた。電話での親しみのある別れのあいさつ。 | jumpa lagi = see you again. A friendly goodbye on the phone. |  |
 | `mbc-e5.l1` | に in 私に連絡してください feels like kepada, so it slips in after hubungi. The -i ending already does that job. | 「私に連絡してください」の「に」が kepada のように感じられ、hubungi の後に入りがちです。語尾の -i がすでにその役目をしています。 | The ni in 'please contact me' feels like kepada, so it gets put after hubungi. The -i ending already does that job. |  |
+| `mbc-s1.options[1].meaning` | beritahu + person = tell someone; no kepada needed. | beritahu ＋ 人 ＝ 人に伝える。kepada は不要。 | beritahu + person = tell someone. No kepada needed. |  |
+| `mbc-s1.options[2].meaning` | Boleh Encik Lim beritahu = could Mr Lim tell; the wrong person speaks. | Boleh Encik Lim beritahu ＝ リムさんが伝える側になってしまう。 | Boleh Encik Lim beritahu = Mr Lim becomes the one who tells. |  |
+| `mbc-s1.options[2].note` | The person who gets the message comes after beritahu: beritahu Encik Lim. | 伝える相手は beritahu の後です：beritahu Encik Lim。 | The person told comes after beritahu: beritahu Encik Lim. |  |
+| `mbc-s2.options[1].meaning` | bukan 15, tetapi 50 = not 15 but 50; numbers take bukan. | bukan 15, tetapi 50 ＝ 15ではなく50。数には bukan。 | bukan 15, tetapi 50 = not 15 but 50. Numbers take bukan. |  |
+| `mbc-s2.options[1].note` | Say bukan with nouns and numbers: bukan 15, tetapi 50. | 名詞や数の否定は bukan です：bukan 15, tetapi 50。 | Nouns and numbers take bukan: bukan 15, tetapi 50. |  |
+| `mbc-s2.options[2].meaning` | bukan 15 = not 15; short and clear. | bukan 15 ＝ 15ではない。短くて分かりやすい。 | bukan 15 = not 15. Short and clear. |  |
+| `mbc-s2.options[3].meaning` | ulang = repeat; say both numbers in words. | ulang ＝ くり返す。2つの数を言葉で言う。 | ulang = repeat. Say both numbers in words. |  |
+| `mbc-s3.options[1].meaning` | telefon semula = call back. | telefon semula ＝ かけ直す。 | telefon semula = call back. |  |
+| `mbc-s3.options[2].meaning` | terpaksa = have to, though I don't want to. | terpaksa ＝ したくないが、しなければならない。 | terpaksa = have to, though unwilling. |  |
+| `mbc-s3.options[3].meaning` | Saya letak telefon = I'm hanging up; it cuts the person off. | Saya letak telefon ＝ 切ります。相手を突き放している。 | Saya letak telefon = I'm hanging up. It cuts the person off. |  |
+| `mbc-s3.options[3].note` | Good Malay, but it shuts the door. Say maaf and offer another time. | マレー語は正しいですが、突き放した感じです。maaf と言って別の時間を提案しましょう。 | Correct Malay but abrupt. Say maaf and offer another time. |  |
+| `mbc-s4.options[1].meaning` | tempahan bilik = a room booking. | tempahan bilik ＝ 部屋の予約。 | tempahan bilik = a room booking. |  |
+| `mbc-s4.options[2].meaning` | hingga = until, for time; kepada is for people. | hingga ＝ 〜まで（時）。kepada は人に使う。 | hingga = until, for time. Kepada is for people. |  |
+| `mbc-s4.options[2].note` | With time, "to" is hingga or sampai: dari hari Isnin hingga hari Khamis. | 時の「〜まで」は hingga か sampai です：dari hari Isnin hingga hari Khamis。 | For time, to is hingga or sampai: dari hari Isnin hingga hari Khamis. |  |
+| `mbc-s4.options[3].meaning` | sahkan = confirm. | sahkan ＝ 確認する、確定する。 | sahkan = confirm. |  |
+| `mbc-s4.l1` | "To" in a dictionary gives kepada, ke and hingga. Japanese 〜から〜まで matches dari... hingga for time. | 辞書で「to」を引くと kepada、ke、hingga が出ます。時の「〜から〜まで」は dari ... hingga です。 | A dictionary gives kepada, ke and hingga for to. For time, kara ... made is dari ... hingga. |  |
+| `mbc-s5.options[1].meaning` | sambungkan = put a call through. | sambungkan ＝ 電話をつなぐ。 | sambungkan = put a call through. |  |
+| `mbc-s5.options[2].meaning` | Salah jabatan = wrong department; it blames the caller. | Salah jabatan ＝ 部署が違う。相手を責めている。 | Salah jabatan = wrong department. It blames the caller. |  |
+| `mbc-s5.options[2].note` | Good Malay, but cold. Say where they are and offer to connect them. | マレー語は正しいですが冷たいです。部署名を伝え、つなぐと言いましょう。 | Correct Malay but cold. Say which department and offer to connect. |  |
 
 ## focus (ms): lessons/ms-biz-meetings
 
@@ -14901,6 +15214,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mbm-e5.options[3].note` | Cadangan is a noun. After ingin you need the verb: "Saya ingin mencadangkan supaya..." | cadangan は名詞です。ingin の後には動詞が必要です：Saya ingin mencadangkan supaya... | cadangan is a noun. After ingin, a verb is needed: Saya ingin mencadangkan supaya... |  |
 | `mbm-e5.options[4].meaning` | menyemak = check; who, what and by when to close the meeting. | menyemak＝確認する。誰が、何を、いつまでにで会議を締める。 | menyemak = check. Close the meeting with who, what and by when. |  |
 | `mbm-e5.l1` | Japanese 提案 is a noun that becomes a verb with する. Malay changes the word itself: cadangan (noun), mencadangkan (verb). | 日本語の「提案」は「する」を付ければ動詞になります。マレー語は語そのものが変わります：cadangan（名詞）、mencadangkan（動詞）。 | Japanese 'teian' becomes a verb by adding 'suru'. In Malay the word itself changes: cadangan (noun), mencadangkan (verb). |  |
+| `mbm-s1.options[1].meaning` | cadangan Cik Aisyah = Aisyah's suggestion; the owner comes second. | cadangan Cik Aisyah ＝ アイシャさんの提案。持ち主は後ろ。 | cadangan Cik Aisyah = Aisyah's suggestion. The owner comes second. |  |
+| `mbm-s1.options[2].meaning` | cadangan Cik Aisyah = thing first, then the owner. | cadangan Cik Aisyah ＝ 物が先、持ち主が後。 | cadangan Cik Aisyah = thing first, owner after. |  |
+| `mbm-s1.options[2].note` | The owner follows the thing: cadangan Cik Aisyah. | 持ち主は物の後ろに置きます：cadangan Cik Aisyah。 | The owner follows the thing: cadangan Cik Aisyah. |  |
+| `mbm-s2.options[1].meaning` | kenapa diam = why are you silent; it embarrasses him. | kenapa diam ＝ なぜ黙っているのか。相手に恥をかかせる。 | kenapa diam = why so silent. It embarrasses him. |  |
+| `mbm-s2.options[1].note` | Good Malay, but it puts Kenji on the spot. Invite his view with a question. | マレー語は正しいですが、相手を困らせます。質問で意見を聞きましょう。 | Correct Malay but embarrassing. Invite the view with a question. |  |
+| `mbm-s2.options[2].meaning` | pendapat = opinion. | pendapat ＝ 意見。 | pendapat = opinion. |  |
+| `mbm-s2.options[3].meaning` | ingin mendengar = would like to hear; warm and polite. | ingin mendengar ＝ お聞きしたい。あたたかく丁寧。 | ingin mendengar = would like to hear. Warm and polite. |  |
+| `mbm-s3.options[1].meaning` | tinggal sedikit = only a little is left. | tinggal sedikit ＝ 残りが少ない。 | tinggal sedikit = only a little left. |  |
+| `mbm-s3.options[2].meaning` | masa terhad = time is limited. | masa terhad ＝ 時間が限られている。 | masa terhad = time is limited. |  |
+| `mbm-s3.options[3].meaning` | sudah = done up to now; akan points to the future. | sudah ＝ 今までにした。akan はこれから。 | sudah = done up to now. Akan is for the future. |  |
+| `mbm-s3.options[3].note` | Time already spent needs sudah: sudah membincangkan. | すでに使った時間には sudah です：sudah membincangkan。 | Time already spent needs sudah: sudah membincangkan. |  |
+| `mbm-s4.options[1].meaning` | ulang = go over again. | ulang ＝ もう一度確認する。 | ulang = go over again. |  |
+| `mbm-s4.options[2].meaning` | menyiapkan = finish something; siap = be finished. | menyiapkan ＝ 〜を仕上げる。siap ＝ できあがっている。 | menyiapkan = finish something. Siap = be finished. |  |
+| `mbm-s4.options[2].note` | With an object, use menyiapkan (speech: siapkan): menyiapkan laporan. | 目的語があるときは menyiapkan（話し言葉は siapkan）です：menyiapkan laporan。 | With an object use menyiapkan (speech: siapkan): menyiapkan laporan. |  |
+| `mbm-s4.options[3].meaning` | sama ada = whether; pula = and for his part. | sama ada ＝ 〜かどうか。pula ＝ 一方で。 | sama ada = whether. Pula = for his part. |  |
+| `mbm-s4.l1` | Japanese splits this as できる and 仕上げる, two different words. Malay keeps the root siap and adds meN-...-kan. | 日本語では「できる」と「仕上げる」のように別の語ですが、マレー語は語根 siap に meN-...-kan をつけます。 | Japanese uses two different words, dekiru and shiageru. Malay adds meN-...-kan to the root siap. |  |
+| `mbm-s5.options[1].meaning` | cuma = only; it brings in one doubt gently. | cuma ＝ ただ。疑問を1つだけ、やわらかく出す。 | cuma = only. It brings in one doubt gently. |  |
+| `mbm-s5.options[2].meaning` | tak akan jadi = it won't work; a flat verdict. | tak akan jadi ＝ うまくいかない。断定的。 | tak akan jadi = it won't work. A flat verdict. |  |
+| `mbm-s5.options[2].note` | Good Malay, but too hard for a Datuk. Accept one point, then give the doubt. | マレー語は正しいですが、目上の人にはきつすぎます。1点認めてから疑問を出しましょう。 | Correct Malay but too harsh for a senior. Accept one point, then the doubt. |  |
 
 ## focus (ms): lessons/ms-biz-negotiating
 
@@ -15074,6 +15406,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mbg-e5.options[3].note` | Days and times take pada: "pada hari Jumaat ini". Keep di for places. | 曜日や時間には pada を使います：pada hari Jumaat ini。di は場所に。 | Days and times take pada: pada hari Jumaat ini. Keep di for places. |  |
 | `mbg-e5.options[4].meaning` | tolak ansur = flexibility, give and take; a warm thank-you to close. | tolak ansur＝歩み寄り、柔軟さ。温かいお礼で締める。 | tolak ansur = flexibility, give and take. A warm thank-you to close. |  |
 | `mbg-e5.l1` | Japanese に marks both a place and a time, so learners reach for di. Standard Malay splits them: di for places, pada for days and times. | 日本語の「に」は場所にも時にも使うので、di を使いがちです。標準マレー語では分けます：場所は di、曜日や時間は pada。 | Japanese ni is used for both place and time, so learners tend to use di. Standard Malay separates them: di for places, pada for days and times. |  |
+| `mbg-s1.options[1].meaning` | dengan syarat = on condition that. | dengan syarat ＝ 〜という条件で。 | dengan syarat = on condition that. |  |
+| `mbg-s1.options[2].meaning` | pesanan = an order, a noun; the sentence needs a verb. | pesanan ＝ 注文（名詞）。文には動詞が必要。 | pesanan = an order (noun). The sentence needs a verb. |  |
+| `mbg-s1.options[2].note` | Pesanan is a noun. Say buat pesanan or memesan. | pesanan は名詞です。buat pesanan か memesan と言います。 | Pesanan is a noun. Say buat pesanan or memesan. |  |
+| `mbg-s2.options[1].meaning` | Tiada diskaun = no discount; like a sign in a shop. | Tiada diskaun ＝ 値引きなし。店の張り紙のよう。 | Tiada diskaun = no discount. Like a shop sign. |  |
+| `mbg-s2.options[1].note` | Good Malay on a sign, but blunt in talks. Use maaf and tidak dapat. | 張り紙ならよいですが、交渉ではぶっきらぼうです。maaf と tidak dapat を使いましょう。 | Fine on a sign but blunt in talks. Use maaf and tidak dapat. |  |
+| `mbg-s2.options[2].meaning` | tidak dapat = can't, said gently; kali ini = this time. | tidak dapat ＝ できない（やわらかい）。kali ini ＝ 今回は。 | tidak dapat = can't, gently. Kali ini = this time. |  |
+| `mbg-s2.options[3].meaning` | sertakan = include; the no comes with an offer. | sertakan ＝ 含める。断りに代案がついている。 | sertakan = include. The no comes with an offer. |  |
+| `mbg-s3.options[1].meaning` | fikirkan dahulu = think about it first. | fikirkan dahulu ＝ まず考える。 | fikirkan dahulu = think about it first. |  |
+| `mbg-s3.options[2].meaning` | terlebih dahulu = first, before anything else. | terlebih dahulu ＝ まず先に。 | terlebih dahulu = first of all. |  |
+| `mbg-s3.options[3].meaning` | tidak boleh = cannot; boleh takes tidak. | tidak boleh ＝ できない。boleh の否定は tidak。 | tidak boleh = cannot. Boleh takes tidak. |  |
+| `mbg-s3.options[3].note` | Boleh is negated with tidak, never with bukan alone: tidak boleh jawab. | boleh の否定は bukan ではなく tidak です：tidak boleh jawab。 | Boleh is negated with tidak, not bukan: tidak boleh jawab. |  |
+| `mbg-s4.options[1].meaning` | terima kasih atas = thank you for. | terima kasih atas ＝ 〜をありがとうございます。 | terima kasih atas = thank you for. |  |
+| `mbg-s4.options[2].meaning` | tempoh penghantaran sepuluh minggu = a ten-week delivery time; the noun comes first. | tempoh penghantaran sepuluh minggu ＝ 10週間の納期。名詞が先。 | tempoh penghantaran sepuluh minggu = ten-week delivery time. Noun first. |  |
+| `mbg-s4.options[2].note` | The main noun comes first and the length after it: tempoh... sepuluh minggu. | 中心の名詞が先、長さは後です：tempoh ... sepuluh minggu。 | Main noun first, length after: tempoh ... sepuluh minggu. |  |
+| `mbg-s4.options[3].meaning` | selagi = as long as. | selagi ＝ 〜するかぎり。 | selagi = as long as. |  |
+| `mbg-s4.l1` | Japanese says 10週間の納期, with the length first, so the same order slips into Malay. | 日本語は「10週間の納期」と長さが先なので、同じ語順がマレー語にも出やすくなります。 | Japanese puts the length first, so the same order slips into Malay. |  |
+| `mbg-s5.options[1].meaning` | pelarasan harga = an adjustment in the price. | pelarasan harga ＝ 価格の調整。 | pelarasan harga = price adjustment. |  |
+| `mbg-s5.options[2].meaning` | Masih mahal = still expensive; it ignores what they gave. | Masih mahal ＝ まだ高い。相手の譲歩を無視している。 | Masih mahal = still expensive. It ignores their concession. |  |
+| `mbg-s5.options[2].note` | Good Malay, but it sounds greedy. Thank them for the move first, then ask. | マレー語は正しいですが、欲ばりに聞こえます。まず譲歩に感謝してから頼みましょう。 | Correct Malay but sounds greedy. Thank them first, then ask. |  |
 
 ## focus (ms): lessons/ms-biz-numbers
 
@@ -15243,6 +15594,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mbn-e5.options[3].note` | After ada you need a noun: turun becomes penurunan. "Ada penurunan yang besar." | ada のあとには名詞が必要です。turun は penurunan になります：Ada penurunan yang besar。 | After ada a noun is needed. turun becomes penurunan: Ada penurunan yang besar. |  |
 | `mbn-e5.options[4].meaning` | Secara keseluruhan = overall; sums up the month. | Secara keseluruhan＝全体として。月をまとめる。 | Secara keseluruhan = overall. Sums up the month. |  |
 | `mbn-e5.l1` | Japanese 減少 is a noun and, with する, a verb, so turun slips in as a noun. Malay makes the noun with an affix: penurunan. | 日本語の「減少」は名詞にも「減少する」で動詞にもなるので、turun を名詞として使いがちです。マレー語では接辞で名詞を作ります：penurunan。 | Japanese 'genshou' is a noun and a verb with 'suru', so turun tends to be used as a noun. Malay makes the noun with an affix: penurunan. |  |
+| `mbn-s1.options[1].meaning` | turun kepada = fall to a new level. | turun kepada ＝ 〜まで下がる（新しい水準）。 | turun kepada = fall to a new level. |  |
+| `mbn-s1.options[2].meaning` | di = a place; the new level needs kepada. | di ＝ 場所。新しい水準には kepada。 | di = a place. The new level needs kepada. |  |
+| `mbn-s1.options[2].note` | The level after a change takes kepada: turun kepada RM3 juta. | 変化後の水準には kepada を使います：turun kepada RM3 juta。 | The level after a change takes kepada: turun kepada RM3 juta. |  |
+| `mbn-s2.options[1].meaning` | hampir tiga kali ganda = almost three times; hampir comes before the number. | hampir tiga kali ganda ＝ ほぼ3倍。hampir は数の前。 | hampir tiga kali ganda = almost three times. Hampir before the number. |  |
+| `mbn-s2.options[1].note` | Rounding words come before the number: hampir tiga kali ganda. | ぼかす語は数の前に置きます：hampir tiga kali ganda。 | Rounding words come before the number: hampir tiga kali ganda. |  |
+| `mbn-s2.options[2].meaning` | tiga kali ganda = three times as much. | tiga kali ganda ＝ 3倍。 | tiga kali ganda = three times as much. |  |
+| `mbn-s2.options[3].meaning` | pengeluaran = output, the noun from keluar. | pengeluaran ＝ 生産（量）。keluar からできた名詞。 | pengeluaran = output. The noun from keluar. |  |
+| `mbn-s3.options[1].meaning` | lebih kurang = about. | lebih kurang ＝ だいたい。 | lebih kurang = about. |  |
+| `mbn-s3.options[2].meaning` | kalau tidak silap saya = if I'm not mistaken. | kalau tidak silap saya ＝ 私の記憶ちがいでなければ。 | kalau tidak silap saya = if I'm not mistaken. |  |
+| `mbn-s3.options[3].meaning` | lebih kurang 40 peratus = the rounding words go before the number. | lebih kurang 40 peratus ＝ ぼかす語は数の前。 | lebih kurang 40 peratus = rounding words before the number. |  |
+| `mbn-s3.options[3].note` | Lebih kurang goes before the number and never splits it from peratus. | lebih kurang は数の前に置き、数と peratus の間には入れません。 | Lebih kurang goes before the number, never between it and peratus. |  |
+| `mbn-s4.options[1].meaning` | dari ... hingga = from ... to, for time. | dari ... hingga ＝ 〜から〜まで（時）。 | dari ... hingga = from ... to, for time. |  |
+| `mbn-s4.options[2].meaning` | setiap bulan = every month; never doubled after setiap. | setiap bulan ＝ 毎月。setiap の後はくり返さない。 | setiap bulan = every month. Never doubled after setiap. |  |
+| `mbn-s4.options[2].note` | Setiap already means each one, so no doubling: setiap bulan. | setiap は「それぞれ」なので、くり返しません：setiap bulan。 | Setiap already means each, so no doubling: setiap bulan. |  |
+| `mbn-s4.options[3].meaning` | menjelang = by, getting close to. | menjelang ＝ 〜までには、〜が近づくころ。 | menjelang = by, getting close to. |  |
+| `mbn-s4.l1` | 日々 and 月々 are doubled in Japanese, so bulan-bulan can feel like "every month". | 日本語の「日々」「月々」はくり返す形なので、bulan-bulan が「毎月」に見えます。 | Japanese doubles in hibi and tsukizuki, so bulan-bulan can look like every month. |  |
+| `mbn-s5.options[1].meaning` | dalam jangkaan = as expected. | dalam jangkaan ＝ 予想どおり。 | dalam jangkaan = as expected. |  |
+| `mbn-s5.options[2].meaning` | Semua orang tahu = everyone knows; so why don't you? | Semua orang tahu ＝ 皆知っている（なぜ知らないの？）。 | Semua orang tahu = everyone knows, so why don't you? |  |
+| `mbn-s5.options[2].note` | Good Malay, but it makes the question sound silly. Just give the reason. | マレー語は正しいですが、質問をばかにして聞こえます。理由だけを伝えましょう。 | Correct Malay but makes the question sound silly. Just give the reason. |  |
 
 ## focus (ms): lessons/ms-biz-team-presentation
 
@@ -15413,6 +15783,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mbt-e5.options[3].note` | Presentasi is the Indonesian word. Standard Malay builds it from bentang: "pembentangan". | presentasi はインドネシア語です。標準マレー語では bentang から作ります：pembentangan。 | presentasi is Indonesian. In standard Malay it is built from bentang: pembentangan. |  |
 | `mbt-e5.options[4].meaning` | terima kasih atas = thank you for; atas comes before the thing you thank for. | terima kasih atas＝〜をありがとう。感謝する物の前に atas。 | terima kasih atas = thank you for ... atas comes before the thing you're thanking for. |  |
 | `mbt-e5.l1` | Japanese プレゼン comes from English, so learners reach for presentasi, the form they meet in Indonesian. Malay uses pembentangan, from bentang. | 「プレゼン」は英語から来ているので、インドネシア語で見かける presentasi を使いがちです。マレー語では bentang から作った pembentangan を使います。 | Since 'purezen' comes from English, people tend to use presentasi, seen in Indonesian. Malay uses pembentangan, made from bentang. |  |
+| `mbt-s1.options[1].meaning` | giliran saya = my turn. | giliran saya ＝ 私の番。 | giliran saya = my turn. |  |
+| `mbt-s1.options[2].meaning` | bercakap = speak; cakap takes ber-, not meN-. | bercakap ＝ 話す。cakap には meN- ではなく ber-。 | bercakap = speak. Cakap takes ber-, not meN-. |  |
+| `mbt-s1.options[2].note` | Speaking has no object, so the verb is bercakap. | 「話す」は目的語がないので bercakap です。 | Speaking has no object, so bercakap. |  |
+| `mbt-s2.options[1].meaning` | Mana slaid awak = where are your slides; it sounds angry. | Mana slaid awak ＝ スライドはどこ？怒って聞こえる。 | Mana slaid awak = where are your slides. Sounds angry. |  |
+| `mbt-s2.options[1].note` | Good Malay, but it blames Ken in front of everyone. Ask how it is going. | マレー語は正しいですが、皆の前で責めています。進み具合を聞きましょう。 | Correct Malay but blames Ken publicly. Ask how it's going. |  |
+| `mbt-s2.options[2].meaning` | sebelum pukul tiga = before three; a clear deadline. | sebelum pukul tiga ＝ 3時までに。はっきりした期限。 | sebelum pukul tiga = before three. A clear deadline. |  |
+| `mbt-s2.options[3].meaning` | macam mana dengan = how is it going with. | macam mana dengan ＝ 〜はどうなっていますか。 | macam mana dengan = how is it going with. |  |
+| `mbt-s3.options[1].meaning` | bahagiannya = his part; -nya points back to Ken. | bahagiannya ＝ ケンの担当。-nya がケンを指す。 | bahagiannya = his part. -nya points to Ken. |  |
+| `mbt-s3.options[2].meaning` | mengambil alih = take over. | mengambil alih ＝ 引き継ぐ。 | mengambil alih = take over. |  |
+| `mbt-s3.options[3].meaning` | Ken tidak dapat datang = person, tidak dapat, then the verb. | Ken tidak dapat datang ＝ 人、tidak dapat、動詞の順。 | Ken tidak dapat datang = person, tidak dapat, then verb. |  |
+| `mbt-s3.options[3].note` | After kalau, keep the normal order: Ken tidak dapat datang. | kalau の後も普通の語順です：Ken tidak dapat datang。 | After kalau keep normal order: Ken tidak dapat datang. |  |
+| `mbt-s4.options[1].meaning` | ini = here is; it shows the plan. | ini ＝ これが〜です。予定を示す。 | ini = here is. It shows the plan. |  |
+| `mbt-s4.options[2].meaning` | dari mula hingga akhir = from start to end. | dari mula hingga akhir ＝ 最初から最後まで。 | dari mula hingga akhir = from start to end. |  |
+| `mbt-s4.options[3].meaning` | cadangan or nasihat = the Malay words; advice is only English. | cadangan、nasihat ＝ マレー語の言葉。advice は英語のまま。 | cadangan, nasihat = the Malay words. Advice is English. |  |
+| `mbt-s4.options[3].note` | アドバイス is a loanword in Japanese, not in Malay. Say cadangan or nasihat. | 「アドバイス」は日本語では外来語ですが、マレー語にはありません。cadangan か nasihat です。 | Adobaisu is a loanword in Japanese but not in Malay. Say cadangan or nasihat. |  |
+| `mbt-s4.l1` | アドバイス is everyday Japanese, so it feels as if every language would know it. | 「アドバイス」は日本語で毎日使うので、どの言語でも通じる気がします。 | Adobaisu is everyday Japanese, so it feels known in every language. |  |
+| `mbt-s5.options[1].meaning` | mungkin lebih jelas kalau = it might be clearer if. | mungkin lebih jelas kalau ＝ 〜したらもっと分かりやすいかも。 | mungkin lebih jelas kalau = it might be clearer if. |  |
+| `mbt-s5.options[2].meaning` | Betulkan = fix it; an order to a teammate. | Betulkan ＝ 直して。仲間への命令。 | Betulkan = fix it. An order to a teammate. |  |
+| `mbt-s5.options[2].note` | Good Malay, but it sounds like a boss. Say one good thing, then suggest. | マレー語は正しいですが、上司のようです。よい点を1つ言ってから提案しましょう。 | Correct Malay but sounds like a boss. Praise one thing, then suggest. |  |
 
 ## focus (ms): lessons/ms-biz-uncertain-finding
 
@@ -15582,6 +15971,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mbu-e5.options[3].meaning` | keraguan = reservation, doubt; direkodkan shows it is on record. | keraguan＝疑念、留保。direkodkan で記録済みだと示す。 | keraguan = doubt, reservation. direkodkan shows it is on record. |  |
 | `mbu-e5.options[4].meaning` | penelitian yang rapi = careful study; a courteous close that thanks everyone. | penelitian yang rapi＝丁寧な検討。全員に感謝する丁寧な締めくくり。 | penelitian yang rapi = careful examination. A courteous close that thanks everyone. |  |
 | `mbu-e5.l1` | Japanese 明らかではない ends in ではない, which learners match with bukan. With an adjective such as jelas, Malay uses tidak. | 「明らかではない」は「ではない」で終わるので、bukan を当てがちです。jelas のような形容詞には、マレー語では tidak を使います。 | 'Not clear' in Japanese ends in 'dewa nai', which learners match with bukan. With an adjective like jelas, Malay uses tidak. |  |
+| `mbu-s1.options[1].meaning` | sama ada = whether. | sama ada ＝ 〜かどうか。 | sama ada = whether. |  |
+| `mbu-s1.options[2].meaning` | sama ada kos ialah = whether cost is; sama ada comes first. | sama ada kos ialah ＝ 費用が〜かどうか。sama ada が先。 | sama ada kos ialah = whether cost is. Sama ada comes first. |  |
+| `mbu-s1.options[2].note` | Sama ada opens the clause, before its subject. | sama ada は節の始め、主語の前に置きます。 | Sama ada opens the clause, before the subject. |  |
+| `mbu-s2.options[1].meaning` | yakin = sure, confident; keyakinan is the noun. | yakin ＝ 自信がある、確かだ。keyakinan は名詞。 | yakin = sure, confident. Keyakinan is the noun. |  |
+| `mbu-s2.options[1].note` | After Encik you need the adjective yakin, not the noun keyakinan. | Encik の後には名詞 keyakinan ではなく形容詞 yakin が必要です。 | After Encik use the adjective yakin, not the noun keyakinan. |  |
+| `mbu-s2.options[2].meaning` | pasti = certain; short and friendly. | pasti ＝ 確かだ。短くて気さく。 | pasti = certain. Short and friendly. |  |
+| `mbu-s2.options[3].meaning` | sejauh mana = how far, to what degree. | sejauh mana ＝ どの程度。 | sejauh mana = to what degree. |  |
+| `mbu-s3.options[1].meaning` | nampaknya = it seems. | nampaknya ＝ 〜のようだ。 | nampaknya = it seems. |  |
+| `mbu-s3.options[2].meaning` | antara ... dengan = between ... and. | antara ... dengan ＝ 〜と〜の間。 | antara ... dengan = between ... and. |  |
+| `mbu-s3.options[3].meaning` | antara ... dengan = the pair; kepada doesn't join two things. | antara ... dengan ＝ 決まった組み合わせ。kepada では結べない。 | antara ... dengan = a fixed pair. Kepada can't join them. |  |
+| `mbu-s3.options[3].note` | Antara goes with dengan: antara jarak dengan kadar... | antara は dengan と組みます：antara jarak dengan kadar... | Antara pairs with dengan: antara jarak dengan kadar... |  |
+| `mbu-s4.options[1].meaning` | berdasarkan = based on. | berdasarkan ＝ 〜に基づいて。 | berdasarkan = based on. |  |
+| `mbu-s4.options[2].meaning` | digunakan = be used; the finding doesn't use anything. | digunakan ＝ 使われる。結果が何かを使うのではない。 | digunakan = be used. The finding doesn't use anything. |  |
+| `mbu-s4.options[2].note` | The finding is used by people, so di-: belum boleh digunakan. | 結果は人に使われるので di- です：belum boleh digunakan。 | The finding is used by people, so di-: belum boleh digunakan. |  |
+| `mbu-s4.options[3].meaning` | tinjauan susulan = a follow-up survey. | tinjauan susulan ＝ 追加の調査。 | tinjauan susulan = a follow-up survey. |  |
+| `mbu-s4.l1` | Japanese can leave the doer out: この結果はまだ使えません. The finding looks like the one that acts. | 日本語は「この結果はまだ使えません」と、使う人を言いません。そのため結果が主語で能動に見えます。 | Japanese leaves the user out, so the finding looks like the one that acts. |  |
+| `mbu-s5.options[1].meaning` | membayangkan = suggest; membuktikan = prove. | membayangkan ＝ 示唆する。membuktikan ＝ 証明する。 | membayangkan = suggest. Membuktikan = prove. |  |
+| `mbu-s5.options[2].meaning` | menipu = cheat, lie; it accuses the person. | menipu ＝ だます、うそをつく。相手を責めている。 | menipu = cheat, lie. It accuses the person. |  |
+| `mbu-s5.options[2].note` | Good Malay, but it attacks the manager. Talk about the data and offer a word. | マレー語は正しいですが、相手を攻撃しています。データの話にして言葉を提案しましょう。 | Correct Malay but attacks the manager. Talk about the data and offer a word. |  |
 
 ## focus (ms): lessons/ms-biz-workshop-change
 
@@ -15752,6 +16160,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mbw-e5.options[3].note` | "Menyertai" takes the event directly: "menyertai sesi petang", with no ke. | menyertai は行事を直接目的語にとります：menyertai sesi petang。ke は不要です。 | menyertai takes the event directly as object: menyertai sesi petang. No ke needed. |  |
 | `mbw-e5.options[4].meaning` | akan kami hantar = we will send; the formal passive with kami. | akan kami hantar＝私たちがお送りします。kami を使った改まった受け身。 | akan kami hantar = we will send. A formal passive using kami. |  |
 | `mbw-e5.l1` | "研修に参加する" marks the event with に, so learners add ke. Menyertai already includes 'take part in': menyertai sesi. | 「研修に参加する」は「に」で行事を示すので、ke を付けがちです。menyertai はそれだけで「〜に参加する」の意味です：menyertai sesi。 | 'Participate in the training' marks the event with ni, so learners tend to add ke. menyertai alone means 'participate in': menyertai sesi. |  |
+| `mbw-s1.options[1].meaning` | tetap = still, no change; walaupun = even if. | tetap ＝ 変わらず。walaupun ＝ たとえ〜でも。 | tetap = still, no change. Walaupun = even if. |  |
+| `mbw-s1.options[2].meaning` | diadakan = be held; the workshop doesn't hold itself. | diadakan ＝ 開かれる。ワークショップが自分で開くのではない。 | diadakan = be held. The workshop doesn't hold itself. |  |
+| `mbw-s1.options[2].note` | The workshop is held by people, so di-: diadakan. | ワークショップは人が開くので di- です：diadakan。 | People hold the workshop, so di-: diadakan. |  |
+| `mbw-s2.options[1].meaning` | dua perubahan = two changes; no doubling after a number. | dua perubahan ＝ 2つの変更。数の後はくり返さない。 | dua perubahan = two changes. No doubling after a number. |  |
+| `mbw-s2.options[1].note` | The number already shows more than one: dua perubahan. | 数があるので、くり返しは不要です：dua perubahan。 | The number already shows plural: dua perubahan. |  |
+| `mbw-s2.options[2].meaning` | perubahan = a change, from ubah. | perubahan ＝ 変更。ubah からできた名詞。 | perubahan = a change, from ubah. |  |
+| `mbw-s2.options[3].meaning` | maklumkan = let people know. | maklumkan ＝ お知らせする。 | maklumkan = let people know. |  |
+| `mbw-s3.options[1].meaning` | terima kasih kerana = thank you for doing. | terima kasih kerana ＝ 〜してくれてありがとう。 | terima kasih kerana = thank you for doing. |  |
+| `mbw-s3.options[2].meaning` | memudahkan = make easier. | memudahkan ＝ 楽にする。 | memudahkan = make easier. |  |
+| `mbw-s3.options[3].meaning` | Kenapa = why; it asks for private health details. | Kenapa ＝ なぜ。体の事情を聞くことになる。 | Kenapa = why. It asks for private health details. |  |
+| `mbw-s3.options[3].note` | Good Malay, but too personal. Ask what helps, not why. | マレー語は正しいですが、立ち入りすぎです。理由ではなく、必要なことを聞きましょう。 | Correct Malay but too personal. Ask what helps, not why. |  |
+| `mbw-s4.options[1].meaning` | mendaftar = sign up. | mendaftar ＝ 申し込む。 | mendaftar = sign up. |  |
+| `mbw-s4.options[2].meaning` | dipindahkan ke = moved to; a move needs ke. | dipindahkan ke ＝ 〜に移された。移動には ke。 | dipindahkan ke = moved to. A move needs ke. |  |
+| `mbw-s4.options[2].note` | Moving goes to a place, so ke: dipindahkan ke Bangunan C. | 移動先には ke を使います：dipindahkan ke Bangunan C。 | A move goes to a place, so ke: dipindahkan ke Bangunan C. |  |
+| `mbw-s4.options[3].meaning` | mengesahkan = confirm. | mengesahkan ＝ 確定して知らせる。 | mengesahkan = confirm. |  |
+| `mbw-s4.l1` | Japanese に marks both "in" (C棟にある) and "to" (C棟に移す), so di and ke get mixed. | 日本語の「に」は「C棟にある」にも「C棟に移す」にも使うので、di と ke を混同しやすくなります。 | Japanese ni marks both being in and moving to, so di and ke get mixed. |  |
+| `mbw-s5.options[1].meaning` | tinggal ... sahaja = only ... left. | tinggal ... sahaja ＝ 残りは〜だけ。 | tinggal ... sahaja = only ... left. |  |
+| `mbw-s5.options[2].meaning` | Tentukan sendiri = decide it yourselves; it sounds uncaring. | Tentukan sendiri ＝ 自分たちで決めて。投げやりに聞こえる。 | Tentukan sendiri = decide yourselves. Sounds uncaring. |  |
+| `mbw-s5.options[2].note` | Good Malay, but it leaves them the problem. Give the fact, then ask kindly. | マレー語は正しいですが、問題を押しつけています。事実を伝えてから、やさしく聞きましょう。 | Correct Malay but leaves them the problem. Give the fact, then ask kindly. |  |
 
 ## focus (ms): lessons/ms-daily-health
 
@@ -15913,6 +16340,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mdc-e5.options[3].meaning` | datang ke = come to; ke marks where you arrive, di where you are. | datang ke＝〜に来る。ke は来る先、di はいる場所。 | datang ke = come to. ke marks where you arrive, di where you are. |  |
 | `mdc-e5.options[3].note` | Coming to a place takes "ke": "Ini kali pertama saya datang ke klinik ini." | 場所に来るときは ke：Ini kali pertama saya datang ke klinik ini. | Coming to a place takes ke: Ini kali pertama saya datang ke klinik ini. |  |
 | `mdc-e5.options[4].meaning` | kad insurans saya = my insurance card; saya follows the noun. | kad insurans saya＝私の保険カード。saya は名詞の後。 | kad insurans saya = my insurance card. saya follows the noun. |  |
+| `mdc-s1.options[1].meaning` | sudah seminggu = it has lasted a week. | sudah seminggu ＝ もう1週間続いている。 | sudah seminggu = it has lasted a week. |  |
+| `mdc-s1.options[2].meaning` | sejak = since a point in time; seminggu is a length. | sejak ＝ ある時点から。seminggu は期間。 | sejak = since a point in time. Seminggu is a length. |  |
+| `mdc-s1.options[2].note` | Use sudah with a length (sudah seminggu) and sejak with a start (sejak Isnin). | 期間には sudah（sudah seminggu）、始まりには sejak（sejak Isnin）です。 | Sudah with a length (sudah seminggu), sejak with a start (sejak Isnin). |  |
+| `mdc-s2.options[1].meaning` | tidak mahu = doesn't want to; mahu takes tidak. | tidak mahu ＝ したがらない。mahu の否定は tidak。 | tidak mahu = doesn't want to. Mahu takes tidak. |  |
+| `mdc-s2.options[1].note` | Mahu is negated with tidak: tidak mahu makan. | mahu の否定は tidak です：tidak mahu makan。 | Mahu is negated with tidak: tidak mahu makan. |  |
+| `mdc-s2.options[2].meaning` | apa-apa = anything at all. | apa-apa ＝ 何も（否定文で）。 | apa-apa = anything at all. |  |
+| `mdc-s2.options[3].meaning` | tiada selera makan = no appetite. | tiada selera makan ＝ 食欲がない。 | tiada selera makan = no appetite. |  |
+| `mdc-s3.options[1].meaning` | sebiji = one tablet. | sebiji ＝ 1錠。 | sebiji = one tablet. |  |
+| `mdc-s3.options[2].meaning` | habiskan = finish it all. | habiskan ＝ 全部飲みきる。 | habiskan = finish it all. |  |
+| `mdc-s3.options[3].meaning` | tiga kali sehari = three times a day; number, kali, then sehari. | tiga kali sehari ＝ 1日3回。数、kali、sehari の順。 | tiga kali sehari = three times a day. Number, kali, then sehari. |  |
+| `mdc-s3.options[3].note` | Malay says the times first, then the day: tiga kali sehari. | マレー語は回数が先、日が後です：tiga kali sehari。 | Malay says the times first, then the day: tiga kali sehari. |  |
+| `mdc-s4.options[1].meaning` | cedera = hurt, injured. | cedera ＝ けがをする。 | cedera = injured. |  |
+| `mdc-s4.options[2].meaning` | berehat = rest; rehatkan needs something to rest. | berehat ＝ 休む。rehatkan は休ませる物が必要。 | berehat = rest. Rehatkan needs an object. |  |
+| `mdc-s4.options[2].note` | You rest yourself: berehat. With -kan, name the thing: rehatkan lutut. | 自分が休むのは berehat です。-kan なら目的語が必要です：rehatkan lutut。 | You rest: berehat. With -kan name the thing: rehatkan lutut. |  |
+| `mdc-s4.options[3].meaning` | harap-harap = hopefully. | harap-harap ＝ 〜だといいな。 | harap-harap = hopefully. |  |
+| `mdc-s4.l1` | Japanese has one verb, 休む, for resting. In Malay the affix shows whether you rest or rest something. | 日本語は「休む」の1語ですが、マレー語は接辞で「休む」と「休ませる」を区別します。 | Japanese has one verb, yasumu. In Malay the affix separates resting from resting something. |  |
+| `mdc-s5.options[1].meaning` | anggaran kos = a rough cost. | anggaran kos ＝ だいたいの費用。 | anggaran kos = rough cost. |  |
+| `mdc-s5.options[2].meaning` | Kalau mahal, saya tak mahu = if it's expensive, no; it sounds like a threat. | Kalau mahal, saya tak mahu ＝ 高いならいらない。けんか腰に聞こえる。 | Kalau mahal, saya tak mahu = if expensive, no. Sounds like a threat. |  |
+| `mdc-s5.options[2].note` | Good Malay, but it sounds aggressive. Ask for the rough cost first. | マレー語は正しいですが、攻撃的に聞こえます。まずだいたいの費用を聞きましょう。 | Correct Malay but sounds aggressive. Ask the rough cost first. |  |
 
 ## focus (ms): lessons/ms-daily-home
 
@@ -16074,6 +16520,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mdh-e5.options[3].meaning` | lif barang = the goods lift, used for furniture and deliveries. | lif barang＝荷物用エレベーター。家具や配達に使う。 | lif barang = freight elevator. Used for furniture and deliveries. |  |
 | `mdh-e5.options[4].meaning` | banyak-banyak = very much; a warm thank-you in messages. | banyak-banyak＝本当に。メッセージでの心のこもったお礼。 | banyak-banyak = very much. A heartfelt thanks in messages. |  |
 | `mdh-e5.l1` | Japanese puts the describing noun first: 家具のトラック. Malay puts the main noun first: lori perabot. | 日本語は説明する名詞が先です：家具のトラック。マレー語は主な名詞が先です：lori perabot。 | Japanese puts the describing noun first: 'kagu no torakku'. Malay puts the main noun first: lori perabot. |  |
+| `mdh-s1.options[1].meaning` | sudah padam sejak = has been off since. | sudah padam sejak ＝ 〜から消えている。 | sudah padam sejak = has been off since. |  |
+| `mdh-s1.options[2].meaning` | akan = will; it can't go with sejak hari Jumaat. | akan ＝ これから〜する。sejak hari Jumaat とは使えない。 | akan = will. Can't go with sejak hari Jumaat. |  |
+| `mdh-s1.options[2].note` | Sejak looks back, so use sudah: sudah padam. | sejak は過去からのことなので sudah を使います：sudah padam。 | Sejak looks back, so sudah: sudah padam. |  |
+| `mdh-s2.options[1].meaning` | Alihkan pokok awak = move your plants; a bare order. | Alihkan pokok awak ＝ 鉢植えをどけて。むき出しの命令。 | Alihkan pokok awak = move your plants. A bare order. |  |
+| `mdh-s2.options[1].note` | Good Malay, but it can start a quarrel. Say maaf, ask, and give the reason. | マレー語は正しいですが、けんかになりかねません。maaf と言い、理由をそえて頼みましょう。 | Correct Malay but could start a quarrel. Say maaf, ask and give the reason. |  |
+| `mdh-s2.options[2].meaning` | sedikit = a little; it makes the request small. | sedikit ＝ 少し。お願いを小さくする。 | sedikit = a little. It makes the request small. |  |
+| `mdh-s2.options[3].meaning` | beri ruang = leave some space. | beri ruang ＝ 場所をあける。 | beri ruang = leave space. |  |
+| `mdh-s3.options[1].meaning` | selepas pukul enam = after six. | selepas pukul enam ＝ 6時より後に。 | selepas pukul enam = after six. |  |
+| `mdh-s3.options[2].meaning` | agak susah bagi saya = rather difficult for me; a soft no. | agak susah bagi saya ＝ 私には少し難しい。やわらかい断り方。 | agak susah bagi saya = rather difficult for me. A soft no. |  |
+| `mdh-s3.options[3].meaning` | pernah bekerja = have worked before; it isn't about tomorrow. | pernah bekerja ＝ 働いたことがある。明日のことではない。 | pernah bekerja = have worked before. Not about tomorrow. |  |
+| `mdh-s3.options[3].note` | Pernah is for past experience. For a plan, use the plain verb: saya bekerja. | pernah は過去の経験です。予定には動詞だけを使います：saya bekerja。 | Pernah is past experience. For a plan use the plain verb: saya bekerja. |  |
+| `mdh-s4.options[1].meaning` | menitis = drip. | menitis ＝ ぽたぽた落ちる。 | menitis = drip. |  |
+| `mdh-s4.options[2].meaning` | paip itu = that tap; itu comes after the noun. | paip itu ＝ その蛇口。itu は名詞の後。 | paip itu = that tap. Itu comes after the noun. |  |
+| `mdh-s4.options[2].note` | Itu and ini follow the noun: paip itu. | itu と ini は名詞の後ろです：paip itu。 | Itu and ini follow the noun: paip itu. |  |
+| `mdh-s4.options[3].meaning` | datang tengok = come and have a look. | datang tengok ＝ 見に来る。 | datang tengok = come and look. |  |
+| `mdh-s4.l1` | Japanese says その蛇口, with その in front, so itu slips in front of the noun. | 日本語は「その蛇口」と「その」が前なので、itu も名詞の前に置きがちです。 | Japanese puts sono in front, so itu slips in front of the noun. |  |
+| `mdh-s5.options[1].meaning` | menukar pam = replace the pump. | menukar pam ＝ ポンプを交換する。 | menukar pam = replace the pump. |  |
+| `mdh-s5.options[2].meaning` | bertukar = be changed; with an object you need menukar. | bertukar ＝ 変わる。目的語があるときは menukar。 | bertukar = be changed. With an object use menukar. |  |
+| `mdh-s5.options[2].note` | Pam itu is the object, so use meN-: menukar pam itu. | pam itu が目的語なので meN- を使います：menukar pam itu。 | Pam itu is the object, so use meN-: menukar pam itu. |  |
 
 ## focus (ms): lessons/ms-daily-services
 
@@ -16240,6 +16705,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mds-e5.options[3].note` | For 'not yet', say "belum": "Makanan kami belum sampai lagi." | 「まだ〜ない」は belum を使います：Makanan kami belum sampai lagi. | For 'not yet', use belum: Makanan kami belum sampai lagi. |  |
 | `mds-e5.options[4].meaning` | boleh tolong semak = could you check; a polite request. | boleh tolong semak＝確認していただけますか。ていねいな頼み方。 | boleh tolong semak = could you please check. A polite request. |  |
 | `mds-e5.l1` | Japanese まだ来ていない uses one ない. Malay has its own word for 'not yet', belum, and bukan never goes with a verb. | 日本語の「まだ来ていない」は「ない」一つです。マレー語には「まだ〜ない」専用の belum があり、bukan は動詞と使いません。 | Japanese 'mada kite inai' uses a single 'nai'. Malay has belum just for 'not yet', and bukan is not used with verbs. |  |
+| `mds-s1.options[1].meaning` | kekeliruan = a mix-up; no one is blamed. | kekeliruan ＝ 取り違え。だれも責めない。 | kekeliruan = a mix-up. Nobody is blamed. |  |
+| `mds-s1.options[2].meaning` | Awak dengar tak tadi = were you listening; it attacks the waiter. | Awak dengar tak tadi ＝ 聞いていたの？店員を攻撃している。 | Awak dengar tak tadi = were you listening. It attacks the waiter. |  |
+| `mds-s1.options[2].note` | Good Malay, but rude. Name the mistake, not the person. | マレー語は正しいですが失礼です。人ではなく、まちがいのことを言いましょう。 | Correct Malay but rude. Name the mistake, not the person. |  |
+| `mds-s2.options[1].meaning` | bila = when, in a question; apabila joins two events. | bila ＝ いつ（質問）。apabila は「〜する時」。 | bila = when, in a question. Apabila joins two events. |  |
+| `mds-s2.options[1].note` | In a question use bila and put it before the parcel: bila bungkusan itu akan sampai. | 質問では bila を使い、荷物の前に置きます：bila bungkusan itu akan sampai。 | In a question use bila before the parcel: bila bungkusan itu akan sampai. |  |
+| `mds-s2.options[2].meaning` | bila = when? | bila ＝ いつ？ | bila = when? |  |
+| `mds-s2.options[3].meaning` | dijangka = is expected to. | dijangka ＝ 〜する見込みだ。 | dijangka = is expected to. |  |
+| `mds-s3.options[1].meaning` | nombor rujukan = the reference number. | nombor rujukan ＝ 受付番号。 | nombor rujukan = the reference number. |  |
+| `mds-s3.options[2].meaning` | untuk kepastian = to be sure. | untuk kepastian ＝ 念のため。 | untuk kepastian = to be sure. |  |
+| `mds-s3.options[3].meaning` | bercakap = spoke; percakapan is the noun 'conversation'. | bercakap ＝ 話した。percakapan は「会話」という名詞。 | bercakap = spoke. Percakapan is the noun conversation. |  |
+| `mds-s3.options[3].note` | After yang you need the verb: yang bercakap dengan saya. | yang の後には動詞が必要です：yang bercakap dengan saya。 | After yang use the verb: yang bercakap dengan saya. |  |
+| `mds-s4.options[1].meaning` | dua hari lepas = two days ago. | dua hari lepas ＝ 2日前。 | dua hari lepas = two days ago. |  |
+| `mds-s4.options[2].meaning` | berbunyi = make a sound; bunyi takes ber-. | berbunyi ＝ 音がする。bunyi には ber-。 | berbunyi = make a sound. Bunyi takes ber-. |  |
+| `mds-s4.options[2].note` | The fan makes a sound by itself: berbunyi, with ber-. | 扇風機が自分で音を出すので ber- です：berbunyi。 | The fan makes the sound itself: berbunyi, with ber-. |  |
+| `mds-s4.options[3].meaning` | tukar dengan yang baharu = exchange it for a new one. | tukar dengan yang baharu ＝ 新しい物と交換する。 | tukar dengan yang baharu = exchange for a new one. |  |
+| `mds-s4.l1` | Japanese says 音がする with が, or 音を出す with を. Malay shows the first with ber-, not with meN-. | 日本語の「音がする」にあたるのは ber- の形で、meN- ではありません。 | What Japanese says as oto ga suru takes ber- in Malay, not meN-. |  |
+| `mds-s5.options[1].meaning` | bukan keputusan Cik = not your decision. | bukan keputusan Cik ＝ あなたの決定ではない。 | bukan keputusan Cik = not your decision. |  |
+| `mds-s5.options[2].meaning` | tak membantu langsung = no help at all; it insults the clerk. | tak membantu langsung ＝ 全然役に立たない。店員への侮辱。 | tak membantu langsung = no help at all. An insult. |  |
+| `mds-s5.options[2].note` | Good Malay, but an insult. Ask for the manager without judging the clerk. | マレー語は正しいですが、侮辱です。店員を責めずに、責任者をお願いしましょう。 | Correct Malay but an insult. Ask for the manager without judging. |  |
 
 ## focus (ms): lessons/ms-daily-social
 
@@ -16404,6 +16888,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `mdx-e5.options[3].note` | Use pada for a time: "buka pada pukul sepuluh". Di is for a place. | 時間には pada を使います：buka pada pukul sepuluh。di は場所に使います。 | Use pada for time: buka pada pukul sepuluh. di is used for places. |  |
 | `mdx-e5.options[4].meaning` | Beritahu saya = let me know; ya at the end makes it friendly. | Beritahu saya＝知らせてね。文末の ya で親しみが出る。 | Beritahu saya = let me know. ya at the end adds friendliness. |  |
 | `mdx-e5.l1` | Japanese 10時に and 店に both use に. Malay splits them: pada for a time, di for a place. | 日本語は「10時に」も「店に」も「に」です。マレー語は分けます：時間は pada、場所は di。 | Japanese uses 'ni' for both '10-ji ni' and 'mise ni'. Malay separates them: pada for time, di for place. |  |
+| `mdx-s1.options[1].meaning` | dengan kawan-kawan = with friends; then ask back. | dengan kawan-kawan ＝ 友だちと。その後で聞き返す。 | dengan kawan-kawan = with friends. Then ask back. |  |
+| `mdx-s1.options[2].meaning` | kepada = to a person; for going together use dengan. | kepada ＝ 人に。いっしょに行くときは dengan。 | kepada = to a person. Going together takes dengan. |  |
+| `mdx-s1.options[2].note` | People you go together with take dengan. | いっしょに行く人には dengan を使います。 | People you go with take dengan. |  |
+| `mdx-s2.options[1].meaning` | Tak dapat = can't; alone it sounds cold. | Tak dapat ＝ 行けない。これだけだと冷たい。 | Tak dapat = can't. Alone it sounds cold. |  |
+| `mdx-s2.options[1].note` | Good Malay, but cold alone. Add thanks and lain kali. | マレー語は正しいですが、これだけだと冷たいです。お礼と lain kali をそえましょう。 | Correct Malay but cold alone. Add thanks and lain kali. |  |
+| `mdx-s2.options[2].meaning` | hari Jumaat boleh = is Friday OK; it offers another day. | hari Jumaat boleh ＝ 金曜日はどう？別の日の提案。 | hari Jumaat boleh = is Friday OK. Offers another day. |  |
+| `mdx-s2.options[3].meaning` | sayangnya = it's a pity. | sayangnya ＝ 残念ながら。 | sayangnya = it's a pity. |  |
+| `mdx-s3.options[1].meaning` | cantiknya = how beautiful; -nya shows feeling. | cantiknya ＝ なんてきれい！-nya が気持ちを表す。 | cantiknya = how beautiful. -nya shows feeling. |  |
+| `mdx-s3.options[2].meaning` | seronok betul = really fun. | seronok betul ＝ 本当に楽しそう。 | seronok betul = really fun. |  |
+| `mdx-s3.options[3].meaning` | cantiknya pantai itu = the feeling comes first, then the thing. | cantiknya pantai itu ＝ 気持ちの語が先、物が後。 | cantiknya pantai itu = feeling first, then the thing. |  |
+| `mdx-s3.options[3].note` | In an exclamation the -nya word comes first, and itu goes last. | 感嘆文では -nya の語が最初、itu は最後です。 | In an exclamation the -nya word is first and itu last. |  |
+| `mdx-s4.options[1].meaning` | baru mula = have just started. | baru mula ＝ 始めたばかり。 | baru mula = have just started. |  |
+| `mdx-s4.options[2].meaning` | mahir = skilled; Malay doesn't say level for a person. | mahir ＝ 上手な、熟練した。人に level とは言わない。 | mahir = skilled. Malay doesn't use level for a person. |  |
+| `mdx-s4.options[2].note` | レベルが高い is mahir or pandai in Malay. | 「レベルが高い」はマレー語では mahir か pandai です。 | A high level is mahir or pandai in Malay. |  |
+| `mdx-s4.options[3].meaning` | datanglah = do come; -lah makes it warm. | datanglah ＝ ぜひ来てね。-lah であたたかくなる。 | datanglah = do come. -lah makes it warm. |  |
+| `mdx-s4.l1` | レベル is an everyday word for skill in Japanese, so it feels natural to keep it in Malay. | 「レベル」は日本語で実力を表すふだんの言葉なので、そのまま使いたくなります。 | Reberu is an everyday word for skill in Japanese, so learners keep it. |  |
+| `mdx-s5.options[1].meaning` | tak ada sebab besar = no big reason; a light answer. | tak ada sebab besar ＝ 大した理由はない。軽い答え。 | tak ada sebab besar = no big reason. A light answer. |  |
+| `mdx-s5.options[2].meaning` | Jangan tanya = don't ask; it shuts the person down. | Jangan tanya ＝ 聞かないで。相手をぴしゃりと止める。 | Jangan tanya = don't ask. It shuts them down. |  |
+| `mdx-s5.options[2].note` | Good Malay, but it kills the mood. Give a light answer and move on. | マレー語は正しいですが、場がしらけます。軽く答えて話題を変えましょう。 | Correct Malay but spoils the mood. Answer lightly and move on. |  |
 
 ## focus (ms): lessons/ms-polite-lesson
 
@@ -16571,6 +17074,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `msl-e5.options[3].note` | "Bapak" + name is Indonesian. In Malaysia, a man at work is "Encik" + name. | Bapak＋名前はインドネシア語です。マレーシアの職場では男性は Encik＋名前です。 | Bapak + name is Indonesian. At Malaysian workplaces, a man is Encik + name. |  |
 | `msl-e5.options[4].meaning` | sekian, terima kasih = that is all, thank you; the standard formal close. | sekian, terima kasih＝以上です、ありがとうございました。標準的な正式な結び。 | sekian, terima kasih = that's all, thank you. The standard formal close. |  |
 | `msl-e5.l1` | Many Japanese learners start with Indonesian books or apps, where Bapak and Ibu are the usual titles. | 日本人学習者の多くはインドネシア語の本やアプリから始めます。そこでは Bapak と Ibu が普通の敬称です。 | Many Japanese learners start from Indonesian books and apps. There Bapak and Ibu are the usual honorifics. |  |
+| `msl-s1.options[1].meaning` | Boleh Puan = could you, with her title. | Boleh Puan ＝ 敬称をつけた頼み方。 | Boleh Puan = could you, with the title. |  |
+| `msl-s1.options[2].meaning` | Tandatangan di sini = sign here; fine on a form, an order in speech. | Tandatangan di sini ＝ ここに署名。書類ならよいが、口で言うと命令。 | Tandatangan di sini = sign here. Fine on a form, an order in speech. |  |
+| `msl-s1.options[2].note` | Good Malay on paper, but an order in speech. Ask with Boleh Puan. | 書類ならよいですが、口で言うと命令です。Boleh Puan で頼みましょう。 | Fine on paper, but an order in speech. Ask with Boleh Puan. |  |
+| `msl-s2.options[1].meaning` | mengubah = change something; it already takes an object, so no -kan. | mengubah ＝ 〜を変える。目的語を取れるので -kan は不要。 | mengubah = change something. It already takes an object, so no -kan. |  |
+| `msl-s2.options[1].note` | Ubah takes meN- alone: mengubah tarikh. | ubah には meN- だけをつけます：mengubah tarikh。 | Ubah takes meN- alone: mengubah tarikh. |  |
+| `msl-s2.options[2].meaning` | ubah = change; the root is fine in speech. | ubah ＝ 変える。話し言葉では語根でよい。 | ubah = change. The root is fine in speech. |  |
+| `msl-s2.options[3].meaning` | sekiranya Puan tidak keberatan = if you don't mind. | sekiranya Puan tidak keberatan ＝ もしよろしければ。 | sekiranya Puan tidak keberatan = if you don't mind. |  |
+| `msl-s3.options[1].meaning` | agak sukar bagi kami = rather hard for us; a soft no. | agak sukar bagi kami ＝ 私どもには少し難しい。やわらかい断り方。 | agak sukar bagi kami = rather hard for us. A soft no. |  |
+| `msl-s3.options[2].meaning` | boleh kami uruskan = we can take care of it. | boleh kami uruskan ＝ こちらで手配できる。 | boleh kami uruskan = we can take care of it. |  |
+| `msl-s3.options[3].meaning` | kami uruskan = with kami, the passive uses the root, not di-. | kami uruskan ＝ kami のときの受け身は di- ではなく語根。 | kami uruskan = with kami the passive uses the root, not di-. |  |
+| `msl-s3.options[3].note` | For saya and kami, put them before the root: boleh kami uruskan. | saya と kami は語根の前に置きます：boleh kami uruskan。 | For saya and kami put them before the root: boleh kami uruskan. |  |
+| `msl-s4.options[1].meaning` | Selamat sejahtera = a formal greeting for any time. | Selamat sejahtera ＝ いつでも使える改まったあいさつ。 | Selamat sejahtera = a formal greeting for any time. |  |
+| `msl-s4.options[2].meaning` | melawat Puan = visit you; the person comes straight after melawat. | melawat Puan ＝ お訪ねする。melawat のすぐ後に人。 | melawat Puan = visit you. The person follows melawat directly. |  |
+| `msl-s4.options[2].note` | Melawat takes the person or place directly, with no ke. | melawat は ke なしで人や場所を直接置きます。 | Melawat takes the person or place directly, no ke. |  |
+| `msl-s4.options[3].meaning` | mohon maklumkan = please let us know; formal. | mohon maklumkan ＝ お知らせください（改まった言い方）。 | mohon maklumkan = please let us know. Formal. |  |
+| `msl-s4.l1` | Japanese marks the person you visit with に or を (お客様を訪問する), so an extra ke feels needed. | 日本語は「お客様のところに行く」と「に」を使うので、ke を入れたくなります。 | Japanese uses ni for going to a client, so learners want to add ke. |  |
+| `msl-s5.options[1].meaning` | tidak kami sediakan = we don't provide it; formal passive. | tidak kami sediakan ＝ ご用意していない。改まった受け身。 | tidak kami sediakan = we don't provide it. Formal passive. |  |
+| `msl-s5.options[2].meaning` | Kami tak buat itu = we don't do that; no apology and no other way. | Kami tak buat itu ＝ それはやっていない。おわびも代案もない。 | Kami tak buat itu = we don't do that. No apology, no alternative. |  |
+| `msl-s5.options[2].note` | Good Malay between friends, but it closes the door on a client. | 友だちならよいですが、お客様には突き放した言い方です。 | Fine between friends, but it closes the door on a client. |  |
 
 ## focus (ms): lessons/ms-prepositions-lesson
 
@@ -16735,6 +17257,25 @@ content/focus/targets/ms/. Drafts for native review.
 | `msp-x5.options[4].meaning` | di bulan depan = 'in' next month, but di is for places; a time takes pada. | di bulan depan＝来月に（のつもり）。di は場所用で、時には pada。 | di bulan depan = (intended as) next month. di is for places; for time, pada. |  |
 | `msp-x5.options[4].note` | Di is only for places. A time takes pada: pada bulan depan. | di は場所だけに使います。時には pada：pada bulan depan。 | di is used only for places. For time, pada. |  |
 | `msp-x5.l1` | Japanese に marks both places and times, and learners often map に to di. Malay times take pada: pada bulan depan. | 日本語の「に」は場所にも時にも使うので、学習者は「に」を di に置き換えがちです。マレー語の時には pada：pada bulan depan。 | Japanese 'ni' is used for both places and times, so learners tend to replace 'ni' with di. For time in Malay, pada. |  |
+| `msp-s1.options[1].meaning` | pada hari Rabu = on Wednesday. | pada hari Rabu ＝ 水曜日に。 | pada hari Rabu = on Wednesday. |  |
+| `msp-s1.options[2].meaning` | ke = to a place; a day takes pada. | ke ＝ 場所へ。曜日には pada。 | ke = to a place. A day takes pada. |  |
+| `msp-s1.options[2].note` | Days take pada: pada hari Rabu. | 曜日には pada を使います：pada hari Rabu。 | Days take pada: pada hari Rabu. |  |
+| `msp-s2.options[1].meaning` | di hadapan = in front of; the car stays there, so di. | di hadapan ＝ 〜の前に。車はそこにあるので di。 | di hadapan = in front of. The car stays there, so di. |  |
+| `msp-s2.options[1].note` | Parking is being in a place, so di: di hadapan bangunan utama. | 駐車は「そこに置く」ので di です：di hadapan bangunan utama。 | Parking is being in a place, so di: di hadapan bangunan utama. |  |
+| `msp-s2.options[2].meaning` | letak kereta = park the car. | letak kereta ＝ 駐車する。 | letak kereta = park the car. |  |
+| `msp-s2.options[3].meaning` | bertentangan dengan = opposite. | bertentangan dengan ＝ 〜の向かい側に。 | bertentangan dengan = opposite. |  |
+| `msp-s3.options[1].meaning` | pada cuti = at the time of the holiday. | pada cuti ＝ 休みの時に。 | pada cuti = at the time of the holiday. |  |
+| `msp-s3.options[2].meaning` | dari ... hingga = from ... to, for dates. | dari ... hingga ＝ 〜から〜まで（日付）。 | dari ... hingga = from ... to, for dates. |  |
+| `msp-s3.options[3].meaning` | di = in a place; a start date takes dari. | di ＝ 場所に。始まりの日には dari。 | di = in a place. A start date takes dari. |  |
+| `msp-s3.options[3].note` | Di is only for places. A stretch of days is dari... hingga. | di は場所だけに使います。期間は dari ... hingga です。 | Di is only for places. A stretch of days is dari ... hingga. |  |
+| `msp-s4.options[1].meaning` | tiba di = arrive at. | tiba di ＝ 〜に着く。 | tiba di = arrive at. |  |
+| `msp-s4.options[2].meaning` | menyambut mereka = welcome them; the person follows directly. | menyambut mereka ＝ 彼らを出迎える。すぐ後に人。 | menyambut mereka = welcome them. The person follows directly. |  |
+| `msp-s4.options[2].note` | Menyambut takes the person directly, with no kepada. | menyambut は kepada なしで人を直接置きます。 | Menyambut takes the person directly, no kepada. |  |
+| `msp-s4.options[3].meaning` | terus ke = go straight to. | terus ke ＝ まっすぐ〜へ行く。 | terus ke = go straight to. |  |
+| `msp-s4.l1` | The guests are the ones who receive the welcome, so kepada (to) feels logical, as in 〜に会う. | 「お客様に会う」のように「に」を使うので、kepada を入れたくなります。 | Japanese uses ni as in meeting someone, so kepada feels logical. |  |
+| `msp-s5.options[1].meaning` | kerana = because of; it takes a noun or a sentence. | kerana ＝ 〜のために。名詞も文も置ける。 | kerana = because of. Takes a noun or a sentence. |  |
+| `msp-s5.options[2].meaning` | dari = from a place or time; a reason takes kerana. | dari ＝ 場所や時から。理由には kerana。 | dari = from a place or time. A reason takes kerana. |  |
+| `msp-s5.options[2].note` | A reason takes kerana, not dari: kerana kemalangan. | 理由には dari ではなく kerana です：kerana kemalangan。 | A reason takes kerana, not dari: kerana kemalangan. |  |
 
 # Focus for Japanese learners
 
@@ -22223,6 +22764,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jaa-e5.options[3].note` | You switched it off on purpose, so use transitive 消す with ておく. 消える is the thing going off by itself. |  |  | Anda memadamkannya dengan sengaja, jadi gunakan 消す yang transitif dengan ておく. 消える bermaksud ia padam sendiri. |
 | `jaa-e5.options[4].meaning` | 行く予定です = am scheduled to go; 予定 for a fixed plan. |  |  | 行く予定です = dijadualkan pergi; 予定 untuk rancangan tetap. |
 | `jaa-e5.l1` | Malay 'padam' means both 'switch off' and 'go off', so learners mix up transitive 消す and intransitive 消える. |  |  | 'Padam' boleh bermaksud 'memadamkan' dan 'terpadam', jadi pelajar keliru antara 消す yang transitif dan 消える yang tak transitif. |
+| `jaa-s1.options[1].meaning` | まだ終わっていません = not finished yet; the state up to now. |  |  | まだ終わっていません = belum siap; keadaan hingga sekarang. |
+| `jaa-s1.options[2].meaning` | 終わりませんでした = did not finish; it sounds like a closed past event. |  |  | 終わりませんでした = tidak siap; kedengaran seperti kejadian lampau yang sudah tamat. |
+| `jaa-s1.options[2].note` | "Not yet" is まだ + 〜ていません: まだ終わっていません. |  |  | "Belum" ialah まだ + 〜ていません: まだ終わっていません. |
+| `jaa-s2.options[1].meaning` | つけてある = someone turned it on and it is on; てある needs つける. |  |  | つけてある = seseorang sudah menghidupkannya; てある memerlukan つける. |
+| `jaa-s2.options[1].note` | 〜てある follows the verb for what a person does: つける → つけてあります. |  |  | 〜てある mengikut kata kerja perbuatan orang: つける → つけてあります. |
+| `jaa-s2.options[2].meaning` | ついている = the light is on; you only describe the state. |  |  | ついている = lampu menyala; anda hanya menerangkan keadaan. |
+| `jaa-s2.options[3].meaning` | つけてある = it is on because someone prepared it. |  |  | つけてある = menyala kerana seseorang sudah menyediakannya. |
+| `jaa-s3.options[1].meaning` | もう準備しました = already done, said simply. |  |  | もう準備しました = sudah selesai, disebut dengan ringkas. |
+| `jaa-s3.options[2].meaning` | コピーしておきました = copied in advance, for the meeting. |  |  | コピーしておきました = disalin lebih awal untuk mesyuarat itu. |
+| `jaa-s3.options[3].meaning` | 準備したところ = just finished; するところ is about to start. |  |  | 準備したところ = baru sahaja selesai; するところ bermaksud baru hendak mula. |
+| `jaa-s3.options[3].note` | Just finished is た-form + ところです: 準備したところです. |  |  | Baru selesai ialah bentuk た + ところです: 準備したところです. |
+| `jaa-s4.options[1].meaning` | ご報告します = I will report; humble, for your own action. |  |  | ご報告します = saya akan melapor; rendah diri, untuk perbuatan sendiri. |
+| `jaa-s4.options[2].meaning` | 止まっています = is stuck there now; a state that goes on. |  |  | 止まっています = tersangkut di situ sekarang; keadaan yang berterusan. |
+| `jaa-s4.options[2].note` | A state now is 〜ている: 税関で止まっています. 止まります means it will stop. |  |  | Keadaan sekarang ialah 〜ている: 税関で止まっています. 止まります bermaksud akan berhenti. |
+| `jaa-s4.options[3].meaning` | もう一度確認して = check once more, and then contact. |  |  | もう一度確認して = semak sekali lagi, kemudian hubungi. |
+| `jaa-s4.l1` | Malay masih tersangkut has no ending for "going on now", so the plain 〜ます form feels enough. |  |  | Masih tersangkut tiada akhiran untuk "sedang berlangsung", jadi bentuk 〜ます biasa terasa cukup. |
+| `jaa-s5.options[1].meaning` | 送ってしまいました = sent it by mistake, and you regret it. |  |  | 送ってしまいました = terhantar, dan anda menyesal. |
+| `jaa-s5.options[2].meaning` | 送っておきました = sent it in advance on purpose; it doesn't fit a mistake. |  |  | 送っておきました = sengaja dihantar lebih awal; tidak sesuai untuk kesilapan. |
+| `jaa-s5.options[2].note` | For a mistake you regret, use 〜てしまう: 送ってしまいました. |  |  | Untuk kesilapan yang dikesali, gunakan 〜てしまう: 送ってしまいました. |
 
 ## focus (ja): lessons/ja-biz-calls
 
@@ -22391,6 +22951,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jbc-e5.options[3].note` | The way you send or tell takes で: メールでお知らせください. メールに sounds as if you tell the email. |  |  | Cara menghantar atau memberitahu menggunakan で: メールでお知らせください. メールに seolah-olah anda memberitahu e-mel itu. |
 | `jbc-e5.options[4].meaning` | 失礼いたします = goodbye (humble); the usual last words on a work call. |  |  | 失礼いたします = selamat tinggal (merendah diri); kata-kata terakhir yang lazim dalam panggilan kerja. |
 | `jbc-e5.l1` | Malay says beritahu dalam e-mel, and に feels like dalam or ke. Japanese marks the means with で: メールで. |  |  | Bahasa Melayu menyebut beritahu dalam e-mel, dan に terasa seperti dalam atau ke. Bahasa Jepun menandakan cara dengan で: メールで. |
+| `jbc-s1.options[1].meaning` | 出ております = is on the phone now; humble, for your own side. |  |  | 出ております = sedang di talian; rendah diri, untuk pihak sendiri. |
+| `jbc-s1.options[2].meaning` | 出ていらっしゃいます = respectful; never for your own colleague to an outsider. |  |  | 出ていらっしゃいます = bentuk hormat; bukan untuk rakan sendiri kepada orang luar. |
+| `jbc-s1.options[2].note` | To a caller, your colleague is your side: 鈴木は…出ております, with no さん. |  |  | Kepada pemanggil, rakan anda ialah pihak anda: 鈴木は…出ております, tanpa さん. |
+| `jbc-s2.options[1].meaning` | 電話して = a bare request, for close friends only. |  |  | 電話して = permintaan terus, untuk kawan rapat sahaja. |
+| `jbc-s2.options[1].note` | Good Japanese between friends, but too casual at work. Use いただけますか. |  |  | Betul antara kawan, tetapi terlalu santai di tempat kerja. Gunakan いただけますか. |
+| `jbc-s2.options[2].meaning` | お電話をいただけますか = could you call me; polite and simple. |  |  | お電話をいただけますか = boleh telefon saya; sopan dan ringkas. |
+| `jbc-s2.options[3].meaning` | お手すきのときに = when you have a free moment. |  |  | お手すきのときに = apabila ada masa lapang. |
+| `jbc-s3.options[1].meaning` | 退職いたしました = left the company; いたす keeps your side humble. |  |  | 退職いたしました = telah berhenti kerja; いたす merendahkan pihak sendiri. |
+| `jbc-s3.options[2].meaning` | 後任の者 = the person who took over the job. |  |  | 後任の者 = orang yang mengambil alih tugas itu. |
+| `jbc-s3.options[3].meaning` | 会社を辞める = leave a company; what you leave takes を. |  |  | 会社を辞める = berhenti dari syarikat; tempat yang ditinggalkan mengambil を. |
+| `jbc-s3.options[3].note` | The place you leave takes を: 会社を辞める. |  |  | Tempat yang ditinggalkan mengambil を: 会社を辞める. |
+| `jbc-s4.options[1].meaning` | と申します = my name is; humble, for an outsider. |  |  | と申します = nama saya; rendah diri, untuk orang luar. |
+| `jbc-s4.options[2].meaning` | 〜の件で = about this matter. |  |  | 〜の件で = tentang perkara ini. |
+| `jbc-s4.options[3].meaning` | 変わる = change by itself; it goes with が. |  |  | 変わる = berubah sendiri; digunakan dengan が. |
+| `jbc-s4.options[3].note` | With が, use 変わる: 一部が変わりました. 変える needs を. |  |  | Dengan が, gunakan 変わる: 一部が変わりました. 変える memerlukan を. |
+| `jbc-s4.l1` | Malay often uses one word, ubah or tukar, in casual speech for both. Japanese keeps 変わる and 変える apart. |  |  | Dalam pertuturan santai, tukar digunakan untuk kedua-duanya. Bahasa Jepun membezakan 変わる dengan 変える. |
+| `jbc-s5.options[1].meaning` | お声が遠い = I can't hear you well; it doesn't blame the person. |  |  | お声が遠い = suara kurang jelas; tidak menyalahkan orang itu. |
+| `jbc-s5.options[2].meaning` | 声が小さい = your voice is small; it sounds like a complaint. |  |  | 声が小さい = suara awak perlahan; kedengaran seperti rungutan. |
+| `jbc-s5.options[2].note` | Good Japanese, but it blames the caller. Blame the line: お声が遠いようです. |  |  | Bahasa Jepun yang betul, tetapi menyalahkan pemanggil. Salahkan talian: お声が遠いようです. |
 
 ## focus (ja): lessons/ja-biz-meetings
 
@@ -22558,6 +23137,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jbm-e5.options[3].note` | The person you meet takes に with 会う: 木村様に会って. |  |  | Orang yang ditemui mengambil に dengan 会う: 木村様に会って. |
 | `jbm-e5.options[4].meaning` | まとめますと = to sum up; then the action and its deadline. |  |  | まとめますと = sebagai rumusan; kemudian tindakan dan tarikh akhirnya. |
 | `jbm-e5.l1` | Malay 'jumpa' takes the person straight after it, with no word between, so を slips in. Japanese 会う takes に. |  |  | 'Jumpa' dalam bahasa Melayu terus diikuti orang tanpa perkataan di antaranya, jadi を tergelincir masuk. 会う dalam bahasa Jepun mengambil に. |
+| `jbm-s1.options[1].meaning` | 〜ことに決めました = we decided to; the choice takes に. |  |  | 〜ことに決めました = kami memutuskan untuk; pilihan mengambil に. |
+| `jbm-s1.options[2].meaning` | 延ばす = put something off; with を you need this verb, not 延びる. |  |  | 延ばす = menangguhkan sesuatu; dengan を, gunakan kata kerja ini, bukan 延びる. |
+| `jbm-s1.options[2].note` | With を, use the verb for what people do: 発売日を延ばす. |  |  | Dengan を, gunakan kata kerja perbuatan orang: 発売日を延ばす. |
+| `jbm-s2.options[1].meaning` | 何か言ってください = say something; it sounds like scolding. |  |  | 何か言ってください = cakaplah sesuatu; kedengaran seperti memarahi. |
+| `jbm-s2.options[1].note` | Good Japanese, but it puts Sato on the spot. Ask for a view: いかがでしょうか. |  |  | Bahasa Jepun yang betul, tetapi menekan Sato. Minta pandangan: いかがでしょうか. |
+| `jbm-s2.options[2].meaning` | どう思いますか = what do you think; simple and friendly. |  |  | どう思いますか = apa pendapat anda; ringkas dan mesra. |
+| `jbm-s2.options[3].meaning` | ご意見をいただけますか = could you give us your view. |  |  | ご意見をいただけますか = boleh beri pandangan anda. |
+| `jbm-s3.options[1].meaning` | 進みませんか = shall we go on; a suggestion. |  |  | 進みませんか = mari teruskan; satu cadangan. |
+| `jbm-s3.options[2].meaning` | お時間が迫っております = time is running short. |  |  | お時間が迫っております = masa semakin suntuk. |
+| `jbm-s3.options[3].meaning` | 次に進む = go on to the next one; the goal takes に. |  |  | 次に進む = teruskan ke yang seterusnya; tujuan mengambil に. |
+| `jbm-s3.options[3].note` | Where you move on to takes に: 次の議題に進む. |  |  | Tempat yang dituju mengambil に: 次の議題に進む. |
+| `jbm-s4.options[1].meaning` | お疲れさまでした = thank you for your work today. |  |  | お疲れさまでした = terima kasih atas usaha anda hari ini. |
+| `jbm-s4.options[2].meaning` | 三つまとめます = the number comes after を and takes no particle. |  |  | 三つまとめます = nombor terletak selepas を dan tiada partikel. |
+| `jbm-s4.options[2].note` | A number after を takes no particle: ことを三つまとめます. |  |  | Nombor selepas を tidak mengambil partikel: ことを三つまとめます. |
+| `jbm-s4.options[3].meaning` | ご不明な点 = anything that isn't clear. |  |  | ご不明な点 = perkara yang kurang jelas. |
+| `jbm-s4.l1` | Malay puts the number before the noun (tiga perkara), so learners aren't sure what to do with a number that follows it. |  |  | Bahasa Melayu meletakkan nombor sebelum kata nama (tiga perkara), jadi nombor yang terletak selepasnya mengelirukan. |
+| `jbm-s5.options[1].meaning` | 一点気になること = one thing that worries me; small and polite. |  |  | 一点気になること = satu perkara yang merisaukan; kecil dan sopan. |
+| `jbm-s5.options[2].meaning` | 考えられていません = has not been thought about; it criticises the director. |  |  | 考えられていません = tidak difikirkan; mengkritik pengarah itu. |
+| `jbm-s5.options[2].note` | Good Japanese, but too hard for a director. Praise first, then ask about the cost. |  |  | Bahasa Jepun yang betul, tetapi terlalu keras untuk pengarah. Puji dahulu, kemudian tanya tentang kos. |
 
 ## focus (ja): lessons/ja-biz-negotiating
 
@@ -22726,6 +23324,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jbg-e5.options[3].note` | For your own action, use the humble お〜する: こちらからお送りします. お〜になる raises the doer. |  |  | Untuk perbuatan sendiri, gunakan bentuk merendah diri お〜する: こちらからお送りします. お〜になる meninggikan pelaku. |
 | `jbg-e5.options[4].meaning` | ご対応いただき = for dealing with us; thanks them for meeting you halfway. |  |  | ご対応いただき = atas layanan anda; berterima kasih kerana sanggup bertolak ansur. |
 | `jbg-e5.l1` | Malay marks respect with titles and polite words, not verb forms. Japanese splits polite verbs: お〜になる for the client, お〜する for yourself. |  |  | Bahasa Melayu menunjukkan hormat dengan gelaran dan perkataan sopan, bukan bentuk kata kerja. Bahasa Jepun membahagikan kata kerja sopan: お〜になる untuk pelanggan, お〜する untuk diri sendiri. |
+| `jbg-s1.options[1].meaning` | 増やしていただければ = if you increase it for us; polite condition. |  |  | 増やしていただければ = jika anda menambahnya; syarat yang sopan. |
+| `jbg-s1.options[2].meaning` | 増やす = make more; with を you can't use 増える. |  |  | 増やす = menambah; dengan を, 増える tidak boleh digunakan. |
+| `jbg-s1.options[2].note` | With を, use 増やす: 数を増やしていただければ. |  |  | Dengan を, gunakan 増やす: 数を増やしていただければ. |
+| `jbg-s2.options[1].meaning` | 困ります = that is a problem for me; it sounds annoyed. |  |  | 困ります = itu menyusahkan saya; kedengaran jengkel. |
+| `jbg-s2.options[1].note` | Good Japanese, but it sounds annoyed. Soften with 少し難しいです. |  |  | Bahasa Jepun yang betul, tetapi kedengaran jengkel. Lembutkan dengan 少し難しいです. |
+| `jbg-s2.options[2].meaning` | 少し難しいです = a soft way to say no. |  |  | 少し難しいです = cara lembut untuk menolak. |
+| `jbg-s2.options[3].meaning` | 〜でしたら = if it is; you offer another day. |  |  | 〜でしたら = jika; anda tawarkan hari lain. |
+| `jbg-s3.options[1].meaning` | 確認してから = after I check; it buys time politely. |  |  | 確認してから = selepas saya semak; meminta masa dengan sopan. |
+| `jbg-s3.options[2].meaning` | 検討させていただけますか = may we think it over. |  |  | 検討させていただけますか = bolehkah kami pertimbangkan dahulu. |
+| `jbg-s3.options[3].meaning` | 確認してから = after checking; するから means "because I check". |  |  | 確認してから = selepas menyemak; するから bermaksud "kerana saya semak". |
+| `jbg-s3.options[3].note` | "After doing" is て-form + から: 確認してから. |  |  | "Selepas" ialah bentuk て + から: 確認してから. |
+| `jbg-s4.options[1].meaning` | 本日 = today, in formal writing. |  |  | 本日 = hari ini, dalam tulisan formal. |
+| `jbg-s4.options[2].meaning` | 2週間 = for two weeks; a length of time needs 間. |  |  | 2週間 = selama dua minggu; tempoh masa memerlukan 間. |
+| `jbg-s4.options[2].note` | A length of weeks takes 週間: 2週間. |  |  | Tempoh minggu mengambil 週間: 2週間. |
+| `jbg-s4.options[3].meaning` | 明日までに = by tomorrow. |  |  | 明日までに = selewat-lewatnya esok. |
+| `jbg-s4.l1` | Malay says dua minggu for both a date and a length, so 間 is easy to leave out. |  |  | Dua minggu digunakan untuk tarikh dan tempoh, jadi 間 mudah tertinggal. |
+| `jbg-s5.options[1].meaning` | ご配慮いただき = thank you for the thought you gave it. |  |  | ご配慮いただき = terima kasih atas pertimbangan anda. |
+| `jbg-s5.options[2].meaning` | まだ高いです = still expensive; it ignores what they just gave. |  |  | まだ高いです = masih mahal; mengabaikan apa yang baru diberikan. |
+| `jbg-s5.options[2].note` | Good Japanese, but it sounds greedy. Thank them first, then ask. |  |  | Bahasa Jepun yang betul, tetapi kedengaran tamak. Ucapkan terima kasih dahulu, kemudian minta. |
 
 ## focus (ja): lessons/ja-biz-numbers
 
@@ -22895,6 +23512,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jbn-e5.options[3].note` | The number fell by itself, so use 減る: 返品の数が大きく減りました. 減らす needs a doer. |  |  | Bilangan itu turun dengan sendiri, jadi gunakan 減る: 返品の数が大きく減りました. 減らす memerlukan pelaku. |
 | `jbn-e5.options[4].meaning` | 全体として = overall; sums up the whole month. |  |  | 全体として = secara keseluruhan; merumuskan sebulan itu. |
 | `jbn-e5.l1` | Malay turun and menurunkan share one root, so 減る and 減らす are easy to swap. With が and no doer, use 減る. |  |  | Bahasa Melayu turun dan menurunkan berkongsi satu kata dasar, jadi 減る dan 減らす mudah tertukar. Dengan が dan tanpa pelaku, gunakan 減る. |
+| `jbn-s1.options[1].meaning` | 300万リンギットに = down to this level; the result takes に. |  |  | 300万リンギットに = turun kepada paras ini; hasilnya mengambil に. |
+| `jbn-s1.options[2].meaning` | に下がる = fall to a level; を can't mark the new level. |  |  | に下がる = turun kepada satu paras; を tidak boleh menandakan paras baharu. |
+| `jbn-s1.options[2].note` | The new level takes に: 300万リンギットに下がりました. |  |  | Paras baharu mengambil に: 300万リンギットに下がりました. |
+| `jbn-s2.options[1].meaning` | 低かったです = was lower; い-adjectives carry the past themselves. |  |  | 低かったです = lebih rendah; kata sifat い membawa bentuk lampau sendiri. |
+| `jbn-s2.options[1].note` | The past of 低い is 低かったです, not 低いでした. |  |  | Bentuk lampau 低い ialah 低かったです, bukan 低いでした. |
+| `jbn-s2.options[2].meaning` | 低かったです = was lower; the past of an い-adjective. |  |  | 低かったです = lebih rendah; bentuk lampau kata sifat い. |
+| `jbn-s2.options[3].meaning` | に比べて = compared with; やや = slightly. |  |  | に比べて = berbanding; やや = sedikit. |
+| `jbn-s3.options[1].meaning` | 40%ぐらい = about 40%, with a promise to check. |  |  | 40%ぐらい = lebih kurang 40%, dengan janji untuk menyemak. |
+| `jbn-s3.options[2].meaning` | おおよそ4割 = roughly 40%; 割 is ten percent. |  |  | おおよそ4割 = lebih kurang 40%; 割 ialah sepuluh peratus. |
+| `jbn-s3.options[3].meaning` | 〜だと思います = I think it is; a noun or number needs だ. |  |  | 〜だと思います = saya rasa ia; kata nama atau nombor memerlukan だ. |
+| `jbn-s3.options[3].note` | After a number, add だ: 40%ぐらいだと思います. |  |  | Selepas nombor, tambah だ: 40%ぐらいだと思います. |
+| `jbn-s4.options[1].meaning` | 4月から9月まで = from April to September. |  |  | 4月から9月まで = dari April hingga September. |
+| `jbn-s4.options[2].meaning` | 減っています = has been falling up to now. |  |  | 減っています = berterusan menurun hingga sekarang. |
+| `jbn-s4.options[2].note` | From June up to now needs 〜ている: 減っています. |  |  | Dari Jun hingga kini memerlukan 〜ている: 減っています. |
+| `jbn-s4.options[3].meaning` | 横ばいになる = stop falling and stay flat. |  |  | 横ばいになる = berhenti turun dan mendatar. |
+| `jbn-s4.l1` | Malay sejak Jun, pesanan menurun uses one form for the past, now and the future, so 減ります feels natural. |  |  | Sejak Jun, pesanan menurun menggunakan satu bentuk untuk semua masa, jadi 減ります terasa biasa. |
+| `jbn-s5.options[1].meaning` | 〜でして = a soft way to give the reason. |  |  | 〜でして = cara lembut memberi sebab. |
+| `jbn-s5.options[2].meaning` | 当たり前です = it's obvious; it says the manager should know. |  |  | 当たり前です = sudah tentu; seolah-olah pengurus patut tahu. |
+| `jbn-s5.options[2].note` | Good Japanese, but it makes the question sound silly. Just give the reason. |  |  | Bahasa Jepun yang betul, tetapi menjadikan soalan itu kedengaran bodoh. Beri sebabnya sahaja. |
 
 ## focus (ja): lessons/ja-biz-team-presentation
 
@@ -23065,6 +23701,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jbt-e5.options[3].note` | You do a rehearsal: リハーサルをしましょう. 作る is for making things, such as slides. |  |  | Latihan diadakan dengan する: リハーサルをしましょう. 作る untuk membuat benda, seperti slaid. |
 | `jbt-e5.options[4].meaning` | 録画をありがとう = thank you for the recording; を names what you thank for. |  |  | 録画をありがとう = terima kasih atas rakaman; を menamakan perkara yang disyukuri. |
 | `jbt-e5.l1` | Malay buat covers both make and do (buat latihan), so 作る feels right. Japanese does a rehearsal: リハーサルをする. |  |  | Buat dalam bahasa Melayu merangkumi make dan do (buat latihan), jadi 作る terasa betul. Bahasa Jepun menggunakan する: リハーサルをする. |
+| `jbt-s1.options[1].meaning` | 部屋で練習する = practise in the room; an action takes で. |  |  | 部屋で練習する = berlatih di bilik itu; perbuatan mengambil で. |
+| `jbt-s1.options[2].meaning` | 食堂の隣 = next to the canteen; the place you start from comes first. |  |  | 食堂の隣 = sebelah kantin; tempat rujukan datang dahulu. |
+| `jbt-s1.options[2].note` | "Next to the canteen" is 食堂の隣, not 隣の食堂 ("the canteen next door"). |  |  | "Sebelah kantin" ialah 食堂の隣, bukan 隣の食堂 ("kantin di sebelah"). |
+| `jbt-s2.options[1].meaning` | まだですか = not yet?; it sounds impatient. |  |  | まだですか = belum lagi?; kedengaran tidak sabar. |
+| `jbt-s2.options[1].note` | Good Japanese, but it presses the person. Ask how it is going and offer help. |  |  | Bahasa Jepun yang betul, tetapi menekan. Tanya perkembangannya dan tawarkan bantuan. |
+| `jbt-s2.options[2].meaning` | 3時までに = by three; a clear, polite deadline. |  |  | 3時までに = selewat-lewatnya pukul tiga; tarikh akhir yang jelas dan sopan. |
+| `jbt-s2.options[3].meaning` | 進み具合 = how far it has got. |  |  | 進み具合 = sejauh mana perkembangannya. |
+| `jbt-s3.options[1].meaning` | 来られなかったら = if he can't come; 代わりに = in his place. |  |  | 来られなかったら = jika dia tidak dapat datang; 代わりに = sebagai ganti. |
+| `jbt-s3.options[2].meaning` | 万が一 = just in case; 練習しておく = practise in advance. |  |  | 万が一 = sekiranya berlaku; 練習しておく = berlatih lebih awal. |
+| `jbt-s3.options[3].meaning` | 来られなかったら = 〜ない becomes 〜なかったら. |  |  | 来られなかったら = 〜ない menjadi 〜なかったら. |
+| `jbt-s3.options[3].note` | 〜ない changes like an い-adjective: 来られなかったら, not ないだったら. |  |  | 〜ない berubah seperti kata sifat い: 来られなかったら, bukan ないだったら. |
+| `jbt-s4.options[1].meaning` | 確認をお願いします = please check this. |  |  | 確認をお願いします = sila semak. |
+| `jbt-s4.options[2].meaning` | 通して = from start to end, without stopping. |  |  | 通して = dari mula hingga akhir tanpa berhenti. |
+| `jbt-s4.options[3].meaning` | 集まる = people gather; 集める = you collect things or people. |  |  | 集まる = orang berkumpul; 集める = mengumpulkan sesuatu. |
+| `jbt-s4.options[3].note` | People gather by themselves: 集まってください. 集める needs を. |  |  | Orang berkumpul sendiri: 集まってください. 集める memerlukan を. |
+| `jbt-s4.l1` | Malay marks this with prefixes (berkumpul, mengumpulkan). Japanese changes the verb itself: 集まる, 集める. |  |  | Bahasa Melayu menandakannya dengan imbuhan (berkumpul, mengumpulkan). Bahasa Jepun menukar kata kerja itu sendiri: 集まる, 集める. |
+| `jbt-s5.options[1].meaning` | 〜すると、もっと伝わる = praise, then a reason for the change. |  |  | 〜すると、もっと伝わる = pujian, kemudian sebab untuk perubahan. |
+| `jbt-s5.options[2].meaning` | 直してください = fix it; it sounds like a boss. |  |  | 直してください = betulkan; kedengaran seperti majikan. |
+| `jbt-s5.options[2].note` | Good Japanese, but hard on a teammate. Say one good thing, then suggest. |  |  | Bahasa Jepun yang betul, tetapi keras untuk rakan. Puji satu perkara, kemudian cadangkan. |
 
 ## focus (ja): lessons/ja-biz-uncertain-finding
 
@@ -23234,6 +23889,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jbu-e5.options[3].meaning` | 記録しました = has been recorded; the minority view is kept on file. |  |  | 記録しました = telah direkodkan; pandangan minoriti disimpan dalam rekod. |
 | `jbu-e5.options[4].meaning` | 読んでいただき = for reading (humble request form); a polite closing thanks. |  |  | 読んでいただき = kerana membaca (bentuk sopan); ucapan terima kasih penutup yang sopan. |
 | `jbu-e5.l1` | Malay counts most things with one general word like 'buah', or none, so the general 個 seems safe. Japanese counts replies and cases with 件. |  |  | Bahasa Melayu mengira kebanyakan benda dengan satu penjodoh umum seperti 'buah', atau tanpa penjodoh, jadi 個 yang umum nampak selamat. Bahasa Jepun mengira jawapan dan kes dengan 件. |
+| `jbu-s1.options[1].meaning` | 〜かどうか = whether or not; it joins a question to a sentence. |  |  | 〜かどうか = sama ada; menyambung soalan ke dalam ayat. |
+| `jbu-s1.options[2].meaning` | 理由かどうか = no だ before かどうか after a noun. |  |  | 理由かどうか = tiada だ sebelum かどうか selepas kata nama. |
+| `jbu-s1.options[2].note` | After a noun, かどうか joins straight on: 理由かどうか. |  |  | Selepas kata nama, かどうか disambung terus: 理由かどうか. |
+| `jbu-s2.options[1].meaning` | するそうです = I hear they will; the plain form goes straight before そうです. |  |  | するそうです = khabarnya akan; bentuk biasa terus sebelum そうです. |
+| `jbu-s2.options[1].note` | Hearsay is plain form + そうです, with no の: するそうです. |  |  | Khabar angin ialah bentuk biasa + そうです, tanpa の: するそうです. |
+| `jbu-s2.options[2].meaning` | によると = according to; そうです = I heard. |  |  | によると = menurut; そうです = khabarnya. |
+| `jbu-s2.options[3].meaning` | 〜と聞いています = I have been told that. |  |  | 〜と聞いています = saya dimaklumkan bahawa. |
+| `jbu-s3.options[1].meaning` | 〜ようです = it seems so from what you saw. |  |  | 〜ようです = nampaknya begitu daripada apa yang dilihat. |
+| `jbu-s3.options[2].meaning` | 〜ものの = although; the limit comes first. |  |  | 〜ものの = walaupun; hadnya disebut dahulu. |
+| `jbu-s3.options[3].meaning` | 〜と関係がある = be linked with; the partner takes と. |  |  | 〜と関係がある = berkaitan dengan; pasangannya mengambil と. |
+| `jbu-s3.options[3].note` | What it is linked with takes と: 離職と関係がある. |  |  | Perkara yang berkaitan mengambil と: 離職と関係がある. |
+| `jbu-s4.options[1].meaning` | に基づいています = is based on. |  |  | に基づいています = berdasarkan. |
+| `jbu-s4.options[2].meaning` | 集める = collect something; it takes を. |  |  | 集める = mengumpulkan sesuatu; ia mengambil を. |
+| `jbu-s4.options[2].note` | With を, use 集める: データを集めていません. 集まる goes with が. |  |  | Dengan を, gunakan 集める: データを集めていません. 集まる digunakan dengan が. |
+| `jbu-s4.options[3].meaning` | 対象を広げる = include more people or places. |  |  | 対象を広げる = meluaskan orang atau tempat yang dikaji. |
+| `jbu-s4.l1` | Malay shows this with affixes (terkumpul, mengumpulkan). Japanese uses two verbs that look almost the same: 集まる, 集める. |  |  | Bahasa Melayu menunjukkannya dengan imbuhan (terkumpul, mengumpulkan). Bahasa Jepun menggunakan dua kata kerja yang hampir serupa: 集まる, 集める. |
+| `jbu-s5.options[1].meaning` | 示唆している = suggests; weaker than 示している, shows. |  |  | 示唆している = mencadangkan; lebih lemah daripada 示している, menunjukkan. |
+| `jbu-s5.options[2].meaning` | 言いすぎです = you go too far; it judges the manager. |  |  | 言いすぎです = keterlaluan; menilai pengurus itu. |
+| `jbu-s5.options[2].note` | Good Japanese, but too strong to a manager. Accept the aim, then offer a wording. |  |  | Bahasa Jepun yang betul, tetapi terlalu keras untuk pengurus. Terima tujuannya, kemudian cadangkan ayat. |
 
 ## focus (ja): lessons/ja-biz-workshop-change
 
@@ -23404,6 +24078,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jbw-e5.options[3].note` | 参加する marks the event with に: 午後の回に参加したい方は. を is not used. |  |  | 参加する menanda acara dengan に: 午後の回に参加したい方は. を tidak digunakan. |
 | `jbw-e5.options[4].meaning` | 来たら = once the replies come; then the next step follows. |  |  | 来たら = sebaik sahaja jawapan sampai; kemudian langkah seterusnya. |
 | `jbw-e5.l1` | Malay 'menyertai sesi petang' takes a direct object, so を feels right. Japanese 参加する marks the event with に. |  |  | 'Menyertai sesi petang' dalam bahasa Melayu mengambil objek terus, jadi を terasa betul. Dalam bahasa Jepun, 参加する menanda acara dengan に. |
+| `jbw-s1.options[1].meaning` | 降っても = even if it rains; the plan stays. |  |  | 降っても = walaupun hujan; rancangan kekal. |
+| `jbw-s1.options[2].meaning` | 降って = the て-form of 降る (rain falls). |  |  | 降って = bentuk て bagi 降る (hujan turun). |
+| `jbw-s1.options[2].note` | 降る is a う-verb: 降って, 降っても. 降りる (get off) makes 降りて. |  |  | 降る ialah kata kerja う: 降って, 降っても. 降りる (turun) menjadi 降りて. |
+| `jbw-s2.options[1].meaning` | 2階に変わる = change to the second floor; the result takes に. |  |  | 2階に変わる = bertukar ke tingkat dua; hasilnya mengambil に. |
+| `jbw-s2.options[1].note` | What it changes to takes に: 2階に変わりました. |  |  | Hasil perubahan mengambil に: 2階に変わりました. |
+| `jbw-s2.options[2].meaning` | 変わりました = has changed; it states the fact. |  |  | 変わりました = telah berubah; menyatakan fakta. |
+| `jbw-s2.options[3].meaning` | お間違えのないよう = please take care not to go to the wrong place. |  |  | お間違えのないよう = sila berhati-hati supaya tidak tersilap tempat. |
+| `jbw-s3.options[1].meaning` | ご用意します = I will prepare it for you. |  |  | ご用意します = saya akan sediakan untuk anda. |
+| `jbw-s3.options[2].meaning` | ほかにも必要なこと = anything else you need; they choose what to say. |  |  | ほかにも必要なこと = apa-apa lagi yang diperlukan; mereka yang memilih apa hendak diberitahu. |
+| `jbw-s3.options[3].meaning` | どうして = why; it asks for private health details. |  |  | どうして = mengapa; meminta butiran kesihatan peribadi. |
+| `jbw-s3.options[3].note` | Good Japanese, but too personal. Ask what helps, not why. |  |  | Bahasa Jepun yang betul, tetapi terlalu peribadi. Tanya apa yang membantu, bukan sebabnya. |
+| `jbw-s4.options[1].meaning` | お申し込みいただき = thank you for signing up. |  |  | お申し込みいただき = terima kasih kerana mendaftar. |
+| `jbw-s4.options[2].meaning` | ノート = a notebook for writing; ノートブック can sound like a laptop. |  |  | ノート = buku nota; ノートブック boleh difahami sebagai komputer riba. |
+| `jbw-s4.options[2].note` | The paper kind is ノート. ノートブック is easily taken for a laptop. |  |  | Yang kertas ialah ノート. ノートブック mudah disangka komputer riba. |
+| `jbw-s4.options[3].meaning` | 確定いたします = will be fixed for certain. |  |  | 確定いたします = akan ditetapkan dengan pasti. |
+| `jbw-s4.l1` | Malaysian English says notebook for both paper and laptop, so the full word feels safe in katakana. |  |  | Bahasa Inggeris Malaysia menggunakan notebook untuk kertas dan komputer riba, jadi perkataan penuh terasa selamat dalam katakana. |
+| `jbw-s5.options[1].meaning` | 午後でもよい方 = anyone who is fine with the afternoon. |  |  | 午後でもよい方 = sesiapa yang tidak kisah sesi petang. |
+| `jbw-s5.options[2].meaning` | 早く決めてください = decide quickly; it pushes people. |  |  | 早く決めてください = cepat buat keputusan; mendesak orang. |
+| `jbw-s5.options[2].note` | Good Japanese, but it pushes. Give the fact, then ask gently. |  |  | Bahasa Jepun yang betul, tetapi mendesak. Beri fakta, kemudian tanya dengan lembut. |
 
 ## focus (ja): lessons/ja-daily-health
 
@@ -23565,6 +24258,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jdc-e5.options[3].note` | おる lowers the person, so it is for you or your own side. For the doctor, use いらっしゃる: 林先生は今日いらっしゃいますか. |  |  | おる merendahkan orang itu, jadi ia untuk anda atau pihak sendiri. Untuk doktor, gunakan いらっしゃる: 林先生は今日いらっしゃいますか. |
 | `jdc-e5.options[4].meaning` | 保険証 = health insurance card; hand it over at the desk. |  |  | 保険証 = kad insurans kesihatan; serahkan di kaunter. |
 | `jdc-e5.l1` | Malay shows respect with titles like Doktor, and ada stays the same. Japanese changes the verb: the doctor いらっしゃる, you おる. |  |  | Bahasa Melayu menunjukkan hormat dengan gelaran seperti Doktor, dan ada tidak berubah. Bahasa Jepun menukar kata kerja: doktor いらっしゃる, anda おる. |
+| `jdc-s1.options[1].meaning` | おとといから = since the day before yesterday; 調子が悪い = not feeling right. |  |  | おとといから = sejak kelmarin; 調子が悪い = tidak sedap. |
+| `jdc-s1.options[2].meaning` | から = since; おととい never takes に, and に doesn't say it is going on. |  |  | から = sejak; おととい tidak mengambil に, dan に tidak menunjukkan ia berterusan. |
+| `jdc-s1.options[2].note` | For "since", use から: おとといから. |  |  | Untuk "sejak", gunakan から: おとといから. |
+| `jdc-s2.options[1].meaning` | 1錠 = one tablet; 本 is for long things like bottles. |  |  | 1錠 = satu tablet; 本 untuk benda panjang seperti botol. |
+| `jdc-s2.options[1].note` | Tablets are counted with 錠: 1錠, 2錠. |  |  | Tablet dikira dengan 錠: 1錠, 2錠. |
+| `jdc-s2.options[2].meaning` | 1回に1錠 = one tablet each time. |  |  | 1回に1錠 = satu tablet setiap kali. |
+| `jdc-s2.options[3].meaning` | 半分の量 = half the amount. |  |  | 半分の量 = separuh daripada sukatan. |
+| `jdc-s3.options[1].meaning` | 食後 = after a meal. |  |  | 食後 = selepas makan. |
+| `jdc-s3.options[2].meaning` | 下がっても = even if it goes down. |  |  | 下がっても = walaupun demam sudah turun. |
+| `jdc-s3.options[3].meaning` | 食後に飲む = the time comes before the verb. |  |  | 食後に飲む = masa datang sebelum kata kerja. |
+| `jdc-s3.options[3].note` | The verb goes last: 食後に飲めばいいですか. |  |  | Kata kerja terletak di hujung: 食後に飲めばいいですか. |
+| `jdc-s4.options[1].meaning` | 転んでしまいました = I fell, and it was unlucky. |  |  | 転んでしまいました = saya terjatuh, malangnya. |
+| `jdc-s4.options[2].meaning` | はれています = is swollen now; a state. |  |  | はれています = bengkak sekarang; satu keadaan. |
+| `jdc-s4.options[2].note` | A state now needs 〜ている: はれています. はれます means it will swell. |  |  | Keadaan sekarang memerlukan 〜ている: はれています. はれます bermaksud akan bengkak. |
+| `jdc-s4.options[3].meaning` | 〜ないように言われました = I was told not to. |  |  | 〜ないように言われました = saya dinasihatkan supaya tidak. |
+| `jdc-s4.l1` | Malay kaki saya bengkak needs no extra word for "now", so 〜ている is easy to forget. |  |  | Kaki saya bengkak tidak memerlukan kata tambahan untuk "sekarang", jadi 〜ている mudah terlupa. |
+| `jdc-s5.options[1].meaning` | だいたいの費用 = the rough cost. |  |  | だいたいの費用 = kos anggaran. |
+| `jdc-s5.options[2].meaning` | 高いなら受けません = I refuse if it's expensive; it sounds like a threat. |  |  | 高いなら受けません = jika mahal saya tidak mahu; kedengaran seperti ugutan. |
+| `jdc-s5.options[2].note` | Good Japanese, but it sounds aggressive. Ask for the rough cost first. |  |  | Bahasa Jepun yang betul, tetapi kedengaran agresif. Tanya kos anggaran dahulu. |
 
 ## focus (ja): lessons/ja-daily-home
 
@@ -23727,6 +24439,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jdh-e5.options[3].meaning` | 使わせていただいても = may I be allowed to use; very polite for asking permission. |  |  | 使わせていただいても = bolehkah saya dibenarkan menggunakan; sangat sopan untuk meminta izin. |
 | `jdh-e5.options[4].meaning` | よろしくお願いします = thank you in advance; the usual closing line. |  |  | よろしくお願いします = terima kasih terlebih dahulu; baris penutup yang lazim. |
 | `jdh-e5.l1` | Malay puts the describing word after the noun: mesin basuh baharu. Japanese puts it before: 新しい洗濯機. |  |  | Bahasa Melayu meletakkan kata yang menerangkan selepas kata nama: mesin basuh baharu. Bahasa Jepun meletakkannya sebelum: 新しい洗濯機. |
+| `jdh-s1.options[1].meaning` | 消えています = has been off, and still is. |  |  | 消えています = padam dan masih padam. |
+| `jdh-s1.options[2].meaning` | 消えます = goes off, or will go off; not a state since Friday. |  |  | 消えます = akan padam; bukan keadaan sejak Jumaat. |
+| `jdh-s1.options[2].note` | "Since Friday" goes on until now: 消えています. |  |  | "Sejak Jumaat" berterusan hingga kini: 消えています. |
+| `jdh-s2.options[1].meaning` | 邪魔です = it's in the way; harsh to a neighbour. |  |  | 邪魔です = menghalang; kasar kepada jiran. |
+| `jdh-s2.options[1].note` | Good Japanese, but it can start a quarrel. Apologise and use 助かります. |  |  | Bahasa Jepun yang betul, tetapi boleh mencetuskan pergaduhan. Minta maaf dan gunakan 助かります. |
+| `jdh-s2.options[2].meaning` | 動かしてもらえますか = could you move it for me. |  |  | 動かしてもらえますか = boleh tolong alihkan. |
+| `jdh-s2.options[3].meaning` | 助かります = it would help me; a soft request. |  |  | 助かります = itu akan membantu saya; permintaan lembut. |
+| `jdh-s3.options[1].meaning` | 6時以降 = six o'clock or later. |  |  | 6時以降 = pukul enam atau selepasnya. |
+| `jdh-s3.options[2].meaning` | 午前中 = any time in the morning. |  |  | 午前中 = bila-bila masa pada waktu pagi. |
+| `jdh-s3.options[3].meaning` | 仕事なので = a noun needs な before ので. |  |  | 仕事なので = kata nama memerlukan な sebelum ので. |
+| `jdh-s3.options[3].note` | Noun + な + ので: 仕事なので. |  |  | Kata nama + な + ので: 仕事なので. |
+| `jdh-s4.options[1].meaning` | 〜のことなんですが = it's about; opens the topic. |  |  | 〜のことなんですが = ini tentang; membuka topik. |
+| `jdh-s4.options[2].meaning` | 閉めても = even if I close it; you do the closing. |  |  | 閉めても = walaupun saya tutup; anda yang menutupnya. |
+| `jdh-s4.options[2].note` | You turn the tap, so use 閉める: 閉めても. |  |  | Anda yang memusingkan paip, jadi gunakan 閉める: 閉めても. |
+| `jdh-s4.options[3].meaning` | お時間のあるときに = when you have time. |  |  | お時間のあるときに = apabila ada masa. |
+| `jdh-s4.l1` | Malay tutup covers both "I close it" and "it is closed". Japanese splits them: 閉める and 閉まる. |  |  | Tutup merangkumi "saya tutup" dan "ia tertutup". Bahasa Jepun membezakannya: 閉める dan 閉まる. |
+| `jdh-s5.options[1].meaning` | かかる = cost, or take time. |  |  | かかる = memakan kos atau masa. |
+| `jdh-s5.options[2].meaning` | いくらぐらいかかる = an amount goes straight before かかる. |  |  | いくらぐらいかかる = jumlah terus sebelum かかる. |
+| `jdh-s5.options[2].note` | An amount takes no particle: いくらぐらいかかりますか. |  |  | Jumlah tidak mengambil partikel: いくらぐらいかかりますか. |
 
 ## focus (ja): lessons/ja-daily-services
 
@@ -23889,6 +24620,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jds-e5.options[3].note` | 来る has no object, so the food takes が: 料理が、まだ来ていません. を marks what someone acts on. |  |  | 来る tiada objek, jadi makanan menggunakan が: 料理が、まだ来ていません. を menandakan benda yang dikenakan perbuatan. |
 | `jds-e5.options[4].meaning` | 確認していただけますか = could you check; polite, not pushy. |  |  | 確認していただけますか = bolehkah anda semak; sopan, tidak mendesak. |
 | `jds-e5.l1` | Malay has no particles: makanan belum sampai. Learners often add を to the first noun, but 来る takes が. |  |  | Bahasa Melayu tiada partikel: makanan belum sampai. Pelajar sering menambah を pada kata nama pertama, tetapi 来る menggunakan が. |
+| `jds-s1.options[1].meaning` | 頼んだものと違う = different from what I ordered. |  |  | 頼んだものと違う = berbeza daripada pesanan saya. |
+| `jds-s1.options[2].meaning` | ちゃんと聞いていましたか = were you listening; an attack on the staff. |  |  | ちゃんと聞いていましたか = awak dengar tak tadi; menyerang pekerja. |
+| `jds-s1.options[2].note` | Good Japanese, but rude. Talk about the drink, not the person. |  |  | Bahasa Jepun yang betul, tetapi kurang sopan. Sebut tentang minuman, bukan orangnya. |
+| `jds-s2.options[1].meaning` | いつ届くか = inside a sentence, plain form + か. |  |  | いつ届くか = di dalam ayat, bentuk biasa + か. |
+| `jds-s2.options[1].note` | A question inside a sentence uses the plain form: いつ届くか. |  |  | Soalan di dalam ayat menggunakan bentuk biasa: いつ届くか. |
+| `jds-s2.options[2].meaning` | いつ届きますか = a direct question, so ます is fine. |  |  | いつ届きますか = soalan terus, jadi ます sesuai. |
+| `jds-s2.options[3].meaning` | いつごろ = about when. |  |  | いつごろ = lebih kurang bila. |
+| `jds-s3.options[1].meaning` | 受付番号 = the reference number for your case. |  |  | 受付番号 = nombor rujukan kes anda. |
+| `jds-s3.options[2].meaning` | 伺う = ask, humbly; ご担当の方 = the person in charge. |  |  | 伺う = bertanya dengan rendah diri; ご担当の方 = orang yang bertugas. |
+| `jds-s3.options[3].meaning` | 申し上げます = I say, humbly; おっしゃる is only for others. |  |  | 申し上げます = saya menyebut, rendah diri; おっしゃる hanya untuk orang lain. |
+| `jds-s3.options[3].note` | Your own name is 名前, and you 申し上げる. お名前 and おっしゃる are for them. |  |  | Nama sendiri ialah 名前, dan anda 申し上げる. お名前 dan おっしゃる untuk mereka. |
+| `jds-s4.options[1].meaning` | 二日前に = two days ago. |  |  | 二日前に = dua hari lepas. |
+| `jds-s4.options[2].meaning` | つけると = when I turn it on; the condition comes first. |  |  | つけると = apabila saya hidupkan; syarat datang dahulu. |
+| `jds-s4.options[2].note` | Say when first, then what happens: つけると、変な音がします. |  |  | Sebut bila dahulu, kemudian apa yang berlaku: つけると、変な音がします. |
+| `jds-s4.options[3].meaning` | 交換 = swap it for a new one. |  |  | 交換 = tukar dengan yang baharu. |
+| `jds-s4.l1` | Malay can say berbunyi pelik apabila dihidupkan, with "when" at the end. Japanese puts it first. |  |  | Bahasa Melayu boleh meletakkan apabila di hujung: berbunyi pelik apabila dihidupkan. Bahasa Jepun meletakkannya di depan. |
+| `jds-s5.options[1].meaning` | ほかにご相談できる方 = someone else I could ask. |  |  | ほかにご相談できる方 = orang lain yang boleh saya rujuk. |
+| `jds-s5.options[2].meaning` | 話になりません = you're no use to talk to; an insult. |  |  | 話になりません = tiada guna bercakap dengan awak; satu penghinaan. |
+| `jds-s5.options[2].note` | Good Japanese, but an insult. Ask for the manager without judging the clerk. |  |  | Bahasa Jepun yang betul, tetapi menghina. Minta pengurus tanpa menilai kerani itu. |
 
 ## focus (ja): lessons/ja-daily-social
 
@@ -24052,6 +24802,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jdx-e5.options[3].note` | The shop opens by itself here, so use 開く with が: お店が11時に開きます. |  |  | Di sini kedai itu dibuka, jadi gunakan 開く dengan が: お店が11時に開きます. |
 | `jdx-e5.options[4].meaning` | 一緒にどうですか = would you like to join; a light, friendly invitation. |  |  | 一緒にどうですか = mahu ikut sekali; jemputan ringan dan mesra. |
 | `jdx-e5.l1` | Malay uses one root: buka and dibuka (or kedai buka pukul 11). Japanese has two verbs: 開ける (open something) and 開く (open by itself). |  |  | Bahasa Melayu menggunakan satu kata dasar: buka dan dibuka (atau kedai buka pukul 11). Bahasa Jepun ada dua kata kerja: 開ける (membuka sesuatu) dan 開く (terbuka sendiri). |
+| `jdx-s1.options[1].meaning` | 友達と = with friends; then ask back. |  |  | 友達と = bersama kawan; kemudian tanya semula. |
+| `jdx-s1.options[2].meaning` | 友達と = together with friends; に marks the place you go to. |  |  | 友達と = bersama kawan; に menandakan tempat yang dituju. |
+| `jdx-s1.options[2].note` | The person you go with takes と: 友達と行きました. |  |  | Orang yang pergi bersama mengambil と: 友達と行きました. |
+| `jdx-s2.options[1].meaning` | 無理 = impossible; alone it sounds cold. |  |  | 無理 = mustahil; jika sendirian kedengaran dingin. |
+| `jdx-s2.options[1].note` | Good Japanese, but cold. Thank them, use ちょっと, and leave the door open. |  |  | Bahasa Jepun yang betul, tetapi dingin. Ucapkan terima kasih, guna ちょっと, dan buka peluang lain. |
+| `jdx-s2.options[2].meaning` | ちょっと… = a soft no; then you offer Friday. |  |  | ちょっと… = penolakan lembut; kemudian tawarkan Jumaat. |
+| `jdx-s2.options[3].meaning` | 先約 = an earlier promise; せっかくですが = it's kind of you, but. |  |  | 先約 = janji terdahulu; せっかくですが = baik hati anda, tetapi. |
+| `jdx-s3.options[1].meaning` | どこですか = a question that invites more. |  |  | どこですか = soalan yang mengajak bercerita lagi. |
+| `jdx-s3.options[2].meaning` | よさそう = looks good; the special form of いい. |  |  | よさそう = nampak baik; bentuk khas いい. |
+| `jdx-s3.options[3].meaning` | よさそう = いい becomes よさ before そう. |  |  | よさそう = いい menjadi よさ sebelum そう. |
+| `jdx-s3.options[3].note` | いい + そう is よさそう, not いそう. |  |  | いい + そう ialah よさそう, bukan いそう. |
+| `jdx-s4.options[1].meaning` | 通っています = go regularly. |  |  | 通っています = pergi secara tetap. |
+| `jdx-s4.options[2].meaning` | 〜が楽しみです = look forward to; the thing takes が. |  |  | 〜が楽しみです = menantikan; perkara itu mengambil が. |
+| `jdx-s4.options[2].note` | 楽しみです is not a verb, so the thing takes が: 毎週が楽しみです. |  |  | 楽しみです bukan kata kerja, jadi perkara itu mengambil が: 毎週が楽しみです. |
+| `jdx-s4.options[3].meaning` | 持っていく = take it along to you. |  |  | 持っていく = membawanya kepada anda. |
+| `jdx-s4.l1` | Malay menantikan takes an object, so を feels right. In Japanese 楽しみです describes, so it takes が. |  |  | Menantikan mengambil objek, jadi を terasa betul. Dalam bahasa Jepun, 楽しみです menerangkan, jadi mengambil が. |
+| `jdx-s5.options[1].meaning` | いただきます = I'll have; you say what you would like instead. |  |  | いただきます = saya ambil; anda sebut apa yang anda mahu. |
+| `jdx-s5.options[2].meaning` | もう聞かないでください = don't ask me again; it shuts the person down. |  |  | もう聞かないでください = jangan tanya lagi; menutup mulut orang itu. |
+| `jdx-s5.options[2].note` | Good Japanese, but it kills the mood. Thank them and choose another drink. |  |  | Bahasa Jepun yang betul, tetapi merosakkan suasana. Ucapkan terima kasih dan pilih minuman lain. |
 
 ## focus (ja): lessons/ja-particles-lesson
 
@@ -24216,6 +24985,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jap-e5.options[3].note` | The route you pass along takes を: 緑色の通路を通ってください. |  |  | Laluan yang dilalui menggunakan を: 緑色の通路を通ってください. |
 | `jap-e5.options[4].meaning` | 会議室に戻ります = go back to the meeting room; the place you return to takes に. |  |  | 会議室に戻ります = kembali ke bilik mesyuarat; tempat yang dituju menggunakan に. |
 | `jap-e5.l1` | Malay 'lalu di laluan hijau' uses 'di', so で comes to mind. With 通る, the route takes を. |  |  | 'Lalu di laluan hijau' menggunakan 'di', jadi で terlintas di fikiran. Dengan 通る, laluan menggunakan を. |
+| `jap-s1.options[1].meaning` | 前から出る = leave from the front; から marks the start. |  |  | 前から出る = bertolak dari depan; から menandakan titik mula. |
+| `jap-s1.options[2].meaning` | 前へ = towards the front; that is where it goes, not where it starts. |  |  | 前へ = ke arah depan; itu tempat tujuan, bukan tempat mula. |
+| `jap-s1.options[2].note` | The place a bus leaves from takes から: 正門の前から出ます. |  |  | Tempat bas bertolak mengambil から: 正門の前から出ます. |
+| `jap-s2.options[1].meaning` | 駅で乗る = get on at the station; an action takes で. |  |  | 駅で乗る = naik di stesen; perbuatan mengambil で. |
+| `jap-s2.options[1].note` | Where you do something takes で: 駅でバスに乗ります. |  |  | Tempat perbuatan mengambil で: 駅でバスに乗ります. |
+| `jap-s2.options[2].meaning` | バスに乗る = get on a bus. |  |  | バスに乗る = menaiki bas. |
+| `jap-s2.options[3].meaning` | 電車からバスに乗り換える = change from train to bus. |  |  | 電車からバスに乗り換える = bertukar dari kereta api ke bas. |
+| `jap-s3.options[1].meaning` | 〜の間 = all through that time. |  |  | 〜の間 = sepanjang masa itu. |
+| `jap-s3.options[2].meaning` | 休業いたします = we will be closed; formal. |  |  | 休業いたします = kami akan tutup; formal. |
+| `jap-s3.options[3].meaning` | まで = until, for something that goes on. |  |  | まで = sehingga, untuk perkara yang berterusan. |
+| `jap-s3.options[3].note` | Being closed goes on, so use まで. までに is a deadline. |  |  | Penutupan berterusan, jadi gunakan まで. までに ialah tarikh akhir. |
+| `jap-s4.options[1].meaning` | 空港に着く = arrive at the airport. |  |  | 空港に着く = tiba di lapangan terbang. |
+| `jap-s4.options[2].meaning` | お客様を迎える = meet the guests; they take を. |  |  | お客様を迎える = menyambut tetamu; mereka mengambil を. |
+| `jap-s4.options[2].note` | The person you go to meet takes を: お客様を迎えに行く. |  |  | Orang yang disambut mengambil を: お客様を迎えに行く. |
+| `jap-s4.options[3].meaning` | そのまま = straight on, without a stop. |  |  | そのまま = terus, tanpa berhenti. |
+| `jap-s4.l1` | The person feels like the goal of going, so learners choose に. In Japanese the person belongs to 迎える, which takes を. |  |  | Orang itu terasa seperti tujuan pergi, jadi pelajar memilih に. Dalam bahasa Jepun, orang itu objek 迎える, yang mengambil を. |
+| `jap-s5.options[1].meaning` | 高速道路で事故がある = an event takes で, not に. |  |  | 高速道路で事故がある = kejadian mengambil で, bukan に. |
+| `jap-s5.options[2].meaning` | に…ある = a thing is there; an accident is an event. |  |  | に…ある = benda ada di situ; kemalangan ialah kejadian. |
+| `jap-s5.options[2].note` | With ある, a thing takes に but an event takes で: 高速道路で事故があった. |  |  | Dengan ある, benda mengambil に tetapi kejadian mengambil で: 高速道路で事故があった. |
 
 ## focus (ja): lessons/ja-polite-lesson
 
@@ -24386,6 +25174,25 @@ content/focus/targets/ja/. Drafts for native review.
 | `jal-e5.options[3].note` | 会う takes に for the person you meet: 木村様にお会いする, not 木村様をお会いする. |  |  | 会う mengambil に untuk orang yang ditemui: 木村様にお会いする, bukan 木村様をお会いする. |
 | `jal-e5.options[4].meaning` | 変更させていただけないでしょうか = could you let me change it; humbly asks permission. |  |  | 変更させていただけないでしょうか = bolehkah saya mengubahnya; meminta izin dengan rendah diri. |
 | `jal-e5.l1` | Malay 'jumpa pelanggan' takes a direct object, so を feels natural. Japanese 会う marks the person with に. |  |  | Dalam bahasa Melayu, 'jumpa pelanggan' mengambil objek terus, jadi を terasa betul. Dalam bahasa Jepun, 会う menandakan orang itu dengan に. |
+| `jal-s1.options[1].meaning` | ご署名をお願いいたします = could you sign, please; formal. |  |  | ご署名をお願いいたします = sila tandatangan; formal. |
+| `jal-s1.options[2].meaning` | 署名してください = please sign; an instruction, not a request to a client. |  |  | 署名してください = sila tandatangan; arahan, bukan permintaan kepada pelanggan. |
+| `jal-s1.options[2].note` | Good Japanese, but flat for a client. Add 恐れ入りますが and お願いいたします. |  |  | Bahasa Jepun yang betul, tetapi mendatar untuk pelanggan. Tambah 恐れ入りますが dan お願いいたします. |
+| `jal-s2.options[1].meaning` | ご覧になる = see, for others; 拝見する is only for you. |  |  | ご覧になる = melihat, untuk orang lain; 拝見する hanya untuk diri sendiri. |
+| `jal-s2.options[1].note` | For the director's action use ご覧になる. 拝見する is humble. |  |  | Untuk perbuatan pengarah, gunakan ご覧になる. 拝見する merendah diri. |
+| `jal-s2.options[2].meaning` | ご覧になりましたか = have you seen it; respectful. |  |  | ご覧になりましたか = sudahkah tuan melihatnya; hormat. |
+| `jal-s2.options[3].meaning` | お目通しいただく = have someone look through it; very polite. |  |  | お目通しいただく = meminta seseorang meneliti; sangat sopan. |
+| `jal-s3.options[1].meaning` | ちょっと難しいです = a soft no. |  |  | ちょっと難しいです = penolakan lembut. |
+| `jal-s3.options[2].meaning` | いたしかねます = we are unable to; 承ります = we will take it on. |  |  | いたしかねます = kami tidak dapat; 承ります = kami akan terima. |
+| `jal-s3.options[3].meaning` | できません = できる drops る before ません. |  |  | できません = できる menggugurkan る sebelum ません. |
+| `jal-s3.options[3].note` | できる → できます, できません. |  |  | できる → できます, できません. |
+| `jal-s4.options[1].meaning` | お世話になっております = the usual opening to a client. |  |  | お世話になっております = pembukaan biasa kepada pelanggan. |
+| `jal-s4.options[2].meaning` | 伺います = I will visit, humbly; いらっしゃる is for others. |  |  | 伺います = saya akan berkunjung, rendah diri; いらっしゃる untuk orang lain. |
+| `jal-s4.options[2].note` | You and your boss are your side: 伺います. |  |  | Anda dan bos anda ialah pihak sendiri: 伺います. |
+| `jal-s4.options[3].meaning` | 〜いただけますと幸いです = I would be glad if you could. |  |  | 〜いただけますと幸いです = saya amat berbesar hati jika anda dapat. |
+| `jal-s4.l1` | Malay honours your own boss in front of a client (Tuan Yamamoto). Japanese lowers your whole side. |  |  | Bahasa Melayu menghormati bos sendiri di depan pelanggan (Tuan Yamamoto). Bahasa Jepun merendahkan seluruh pihak sendiri. |
+| `jal-s5.options[1].meaning` | ご要望に沿えず = we can't do as you wish; then an offer follows. |  |  | ご要望に沿えず = tidak dapat memenuhi permintaan; diikuti tawaran. |
+| `jal-s5.options[2].meaning` | 出していません = we don't give any; no apology, no other way. |  |  | 出していません = kami tidak beri; tiada maaf, tiada pilihan lain. |
+| `jal-s5.options[2].note` | Good Japanese, but it closes the door. Apologise and offer something else. |  |  | Bahasa Jepun yang betul, tetapi menutup peluang. Minta maaf dan tawarkan perkara lain. |
 
 # English primer
 
@@ -37155,7 +37962,7 @@ Framework examples (in Japanese):
 
 ## ja: daily-life
 
-Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/wrong_order.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`, `content/packs/daily-life/targets/ja/story/ask_directions.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/shoe_size.ink`
+Stories: `content/packs/daily-life/targets/ja/story/airport_checkin.ink`, `content/packs/daily-life/targets/ja/story/ask_directions.ink`, `content/packs/daily-life/targets/ja/story/card_blocked.ink`, `content/packs/daily-life/targets/ja/story/food_allergy.ink`, `content/packs/daily-life/targets/ja/story/grab_pickup.ink`, `content/packs/daily-life/targets/ja/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ja/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ja/story/lost_wallet.ink`, `content/packs/daily-life/targets/ja/story/mamak_order.ink`, `content/packs/daily-life/targets/ja/story/missed_bus.ink`, `content/packs/daily-life/targets/ja/story/phone_plan.ink`, `content/packs/daily-life/targets/ja/story/post_parcel.ink`, `content/packs/daily-life/targets/ja/story/price_haggle.ink`, `content/packs/daily-life/targets/ja/story/return_item.ink`, `content/packs/daily-life/targets/ja/story/shoe_size.ink`, `content/packs/daily-life/targets/ja/story/wrong_order.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -37602,7 +38409,7 @@ Wrong replies (Japanese; meant to be wrong, please check that each is wrong for 
 
 ## ja: health
 
-Stories: `content/packs/health/targets/ja/story/gym_membership.ink`, `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/pharmacy_advice.ink`, `content/packs/health/targets/ja/story/blood_test.ink`, `content/packs/health/targets/ja/story/clinic_registration.ink`, `content/packs/health/targets/ja/story/physio_session.ink`
+Stories: `content/packs/health/targets/ja/story/blood_test.ink`, `content/packs/health/targets/ja/story/clinic_registration.ink`, `content/packs/health/targets/ja/story/clinic_visit.ink`, `content/packs/health/targets/ja/story/dentist_booking.ink`, `content/packs/health/targets/ja/story/gym_membership.ink`, `content/packs/health/targets/ja/story/pharmacy_advice.ink`, `content/packs/health/targets/ja/story/physio_session.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -37816,7 +38623,7 @@ Wrong replies (Japanese; meant to be wrong, please check that each is wrong for 
 
 ## ja: home-condo
 
-Stories: `content/packs/home-condo/targets/ja/story/visitor_parking.ink`, `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/barking_dog.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/bbq_booking.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/wifi_down.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/guardhouse_parcel.ink`
+Stories: `content/packs/home-condo/targets/ja/story/aircon_repair.ink`, `content/packs/home-condo/targets/ja/story/barking_dog.ink`, `content/packs/home-condo/targets/ja/story/bbq_booking.ink`, `content/packs/home-condo/targets/ja/story/blocked_car.ink`, `content/packs/home-condo/targets/ja/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ja/story/guardhouse_parcel.ink`, `content/packs/home-condo/targets/ja/story/lift_chat.ink`, `content/packs/home-condo/targets/ja/story/moving_out.ink`, `content/packs/home-condo/targets/ja/story/new_neighbour.ink`, `content/packs/home-condo/targets/ja/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ja/story/visitor_parking.ink`, `content/packs/home-condo/targets/ja/story/wifi_down.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -38142,7 +38949,7 @@ Wrong replies (Japanese; meant to be wrong, please check that each is wrong for 
 
 ## ja: office
 
-Stories: `content/packs/office/targets/ja/story/handover_notes.ink`, `content/packs/office/targets/ja/story/pantry_banter.ink`, `content/packs/office/targets/ja/story/chair_coffee.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/meeting_room.ink`, `content/packs/office/targets/ja/story/town_hall.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/annual_leave.ink`
+Stories: `content/packs/office/targets/ja/story/annual_leave.ink`, `content/packs/office/targets/ja/story/chair_coffee.ink`, `content/packs/office/targets/ja/story/chatty_colleague.ink`, `content/packs/office/targets/ja/story/extra_task.ink`, `content/packs/office/targets/ja/story/feedback_junior.ink`, `content/packs/office/targets/ja/story/handover_notes.ink`, `content/packs/office/targets/ja/story/meeting_disagree.ink`, `content/packs/office/targets/ja/story/meeting_room.ink`, `content/packs/office/targets/ja/story/new_joiner.ink`, `content/packs/office/targets/ja/story/pantry_banter.ink`, `content/packs/office/targets/ja/story/report_deadline.ink`, `content/packs/office/targets/ja/story/sick_day.ink`, `content/packs/office/targets/ja/story/standup_update.ink`, `content/packs/office/targets/ja/story/team_dinner.ink`, `content/packs/office/targets/ja/story/town_hall.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -38535,7 +39342,7 @@ Wrong replies (Japanese; meant to be wrong, please check that each is wrong for 
 
 ## ja: social
 
-Stories: `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/bike_shop.ink`, `content/packs/social/targets/ja/story/drinks_run.ink`, `content/packs/social/targets/ja/story/board_game_cafe.ink`, `content/packs/social/targets/ja/story/group_project.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`, `content/packs/social/targets/ja/story/wedding_invite.ink`, `content/packs/social/targets/ja/story/late_parts.ink`, `content/packs/social/targets/ja/story/client_dinner.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/chair_speech.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/rooftop_fireworks.ink`, `content/packs/social/targets/ja/story/mamak_lepak.ink`, `content/packs/social/targets/ja/story/concert_encore.ink`, `content/packs/social/targets/ja/story/quiet_library.ink`, `content/packs/social/targets/ja/story/hotpot_market.ink`, `content/packs/social/targets/ja/story/karaoke_night.ink`, `content/packs/social/targets/ja/story/demo_day.ink`, `content/packs/social/targets/ja/story/sore_throat.ink`, `content/packs/social/targets/ja/story/mock_interview.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`
+Stories: `content/packs/social/targets/ja/story/bike_shop.ink`, `content/packs/social/targets/ja/story/board_game_cafe.ink`, `content/packs/social/targets/ja/story/borrowed_money.ink`, `content/packs/social/targets/ja/story/chair_speech.ink`, `content/packs/social/targets/ja/story/client_dinner.ink`, `content/packs/social/targets/ja/story/concert_encore.ink`, `content/packs/social/targets/ja/story/demo_day.ink`, `content/packs/social/targets/ja/story/drinks_run.ink`, `content/packs/social/targets/ja/story/family_dinner.ink`, `content/packs/social/targets/ja/story/group_project.ink`, `content/packs/social/targets/ja/story/hotpot_market.ink`, `content/packs/social/targets/ja/story/karaoke_night.ink`, `content/packs/social/targets/ja/story/late_parts.ink`, `content/packs/social/targets/ja/story/mamak_lepak.ink`, `content/packs/social/targets/ja/story/mock_interview.ink`, `content/packs/social/targets/ja/story/monday_catchup.ink`, `content/packs/social/targets/ja/story/quiet_library.ink`, `content/packs/social/targets/ja/story/rooftop_fireworks.ink`, `content/packs/social/targets/ja/story/sore_throat.ink`, `content/packs/social/targets/ja/story/trio_movie_night.ink`, `content/packs/social/targets/ja/story/trio_road_trip.ink`, `content/packs/social/targets/ja/story/trio_surprise_party.ink`, `content/packs/social/targets/ja/story/wedding_invite.ink`, `content/packs/social/targets/ja/story/weekend_plans.ink`
 
 | Key | English | Bahasa Melayu |
 |---|---|---|
@@ -39220,7 +40027,7 @@ Framework examples (in Malay):
 
 ## ms: daily-life
 
-Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/wrong_order.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`, `content/packs/daily-life/targets/ms/story/ask_directions.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/shoe_size.ink`
+Stories: `content/packs/daily-life/targets/ms/story/airport_checkin.ink`, `content/packs/daily-life/targets/ms/story/ask_directions.ink`, `content/packs/daily-life/targets/ms/story/card_blocked.ink`, `content/packs/daily-life/targets/ms/story/food_allergy.ink`, `content/packs/daily-life/targets/ms/story/grab_pickup.ink`, `content/packs/daily-life/targets/ms/story/grab_ride_chat.ink`, `content/packs/daily-life/targets/ms/story/hotel_checkin.ink`, `content/packs/daily-life/targets/ms/story/lost_wallet.ink`, `content/packs/daily-life/targets/ms/story/mamak_order.ink`, `content/packs/daily-life/targets/ms/story/missed_bus.ink`, `content/packs/daily-life/targets/ms/story/phone_plan.ink`, `content/packs/daily-life/targets/ms/story/post_parcel.ink`, `content/packs/daily-life/targets/ms/story/price_haggle.ink`, `content/packs/daily-life/targets/ms/story/return_item.ink`, `content/packs/daily-life/targets/ms/story/shoe_size.ink`, `content/packs/daily-life/targets/ms/story/wrong_order.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -39664,7 +40471,7 @@ Wrong replies (Malay; meant to be wrong, please check that each is wrong for the
 
 ## ms: health
 
-Stories: `content/packs/health/targets/ms/story/gym_membership.ink`, `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/pharmacy_advice.ink`, `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/health/targets/ms/story/clinic_registration.ink`, `content/packs/health/targets/ms/story/physio_session.ink`
+Stories: `content/packs/health/targets/ms/story/blood_test.ink`, `content/packs/health/targets/ms/story/clinic_registration.ink`, `content/packs/health/targets/ms/story/clinic_visit.ink`, `content/packs/health/targets/ms/story/dentist_booking.ink`, `content/packs/health/targets/ms/story/gym_membership.ink`, `content/packs/health/targets/ms/story/pharmacy_advice.ink`, `content/packs/health/targets/ms/story/physio_session.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -39883,7 +40690,7 @@ Wrong replies (Malay; meant to be wrong, please check that each is wrong for the
 
 ## ms: home-condo
 
-Stories: `content/packs/home-condo/targets/ms/story/visitor_parking.ink`, `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/barking_dog.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/bbq_booking.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/wifi_down.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/guardhouse_parcel.ink`
+Stories: `content/packs/home-condo/targets/ms/story/aircon_repair.ink`, `content/packs/home-condo/targets/ms/story/barking_dog.ink`, `content/packs/home-condo/targets/ms/story/bbq_booking.ink`, `content/packs/home-condo/targets/ms/story/blocked_car.ink`, `content/packs/home-condo/targets/ms/story/ceiling_leak.ink`, `content/packs/home-condo/targets/ms/story/guardhouse_parcel.ink`, `content/packs/home-condo/targets/ms/story/lift_chat.ink`, `content/packs/home-condo/targets/ms/story/moving_out.ink`, `content/packs/home-condo/targets/ms/story/new_neighbour.ink`, `content/packs/home-condo/targets/ms/story/noisy_renovation.ink`, `content/packs/home-condo/targets/ms/story/visitor_parking.ink`, `content/packs/home-condo/targets/ms/story/wifi_down.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -40198,7 +41005,7 @@ Wrong replies (Malay; meant to be wrong, please check that each is wrong for the
 
 ## ms: office
 
-Stories: `content/packs/office/targets/ms/story/handover_notes.ink`, `content/packs/office/targets/ms/story/pantry_banter.ink`, `content/packs/office/targets/ms/story/chair_coffee.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/meeting_room.ink`, `content/packs/office/targets/ms/story/town_hall.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/annual_leave.ink`
+Stories: `content/packs/office/targets/ms/story/annual_leave.ink`, `content/packs/office/targets/ms/story/chair_coffee.ink`, `content/packs/office/targets/ms/story/chatty_colleague.ink`, `content/packs/office/targets/ms/story/extra_task.ink`, `content/packs/office/targets/ms/story/feedback_junior.ink`, `content/packs/office/targets/ms/story/handover_notes.ink`, `content/packs/office/targets/ms/story/meeting_disagree.ink`, `content/packs/office/targets/ms/story/meeting_room.ink`, `content/packs/office/targets/ms/story/new_joiner.ink`, `content/packs/office/targets/ms/story/pantry_banter.ink`, `content/packs/office/targets/ms/story/report_deadline.ink`, `content/packs/office/targets/ms/story/sick_day.ink`, `content/packs/office/targets/ms/story/standup_update.ink`, `content/packs/office/targets/ms/story/team_dinner.ink`, `content/packs/office/targets/ms/story/town_hall.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|
@@ -40598,7 +41405,7 @@ Wrong replies (Malay; meant to be wrong, please check that each is wrong for the
 
 ## ms: social
 
-Stories: `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/bike_shop.ink`, `content/packs/social/targets/ms/story/drinks_run.ink`, `content/packs/social/targets/ms/story/board_game_cafe.ink`, `content/packs/social/targets/ms/story/group_project.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`, `content/packs/social/targets/ms/story/wedding_invite.ink`, `content/packs/social/targets/ms/story/late_parts.ink`, `content/packs/social/targets/ms/story/client_dinner.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/chair_speech.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/rooftop_fireworks.ink`, `content/packs/social/targets/ms/story/mamak_lepak.ink`, `content/packs/social/targets/ms/story/concert_encore.ink`, `content/packs/social/targets/ms/story/quiet_library.ink`, `content/packs/social/targets/ms/story/hotpot_market.ink`, `content/packs/social/targets/ms/story/karaoke_night.ink`, `content/packs/social/targets/ms/story/demo_day.ink`, `content/packs/social/targets/ms/story/sore_throat.ink`, `content/packs/social/targets/ms/story/mock_interview.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`
+Stories: `content/packs/social/targets/ms/story/bike_shop.ink`, `content/packs/social/targets/ms/story/board_game_cafe.ink`, `content/packs/social/targets/ms/story/borrowed_money.ink`, `content/packs/social/targets/ms/story/chair_speech.ink`, `content/packs/social/targets/ms/story/client_dinner.ink`, `content/packs/social/targets/ms/story/concert_encore.ink`, `content/packs/social/targets/ms/story/demo_day.ink`, `content/packs/social/targets/ms/story/drinks_run.ink`, `content/packs/social/targets/ms/story/family_dinner.ink`, `content/packs/social/targets/ms/story/group_project.ink`, `content/packs/social/targets/ms/story/hotpot_market.ink`, `content/packs/social/targets/ms/story/karaoke_night.ink`, `content/packs/social/targets/ms/story/late_parts.ink`, `content/packs/social/targets/ms/story/mamak_lepak.ink`, `content/packs/social/targets/ms/story/mock_interview.ink`, `content/packs/social/targets/ms/story/monday_catchup.ink`, `content/packs/social/targets/ms/story/quiet_library.ink`, `content/packs/social/targets/ms/story/rooftop_fireworks.ink`, `content/packs/social/targets/ms/story/sore_throat.ink`, `content/packs/social/targets/ms/story/trio_movie_night.ink`, `content/packs/social/targets/ms/story/trio_road_trip.ink`, `content/packs/social/targets/ms/story/trio_surprise_party.ink`, `content/packs/social/targets/ms/story/wedding_invite.ink`, `content/packs/social/targets/ms/story/weekend_plans.ink`
 
 | Key | English | 日本語 | JA → EN |
 |---|---|---|---|

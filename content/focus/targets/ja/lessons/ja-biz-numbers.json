@@ -1590,5 +1590,193 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jbn-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Reading a cost chart",
+   "options": [
+    {
+     "text": "コストは300万リンギットに下がりました。",
+     "meaning": {
+      "en": "300万リンギットに = down to this level; the result takes に.",
+      "ms": "300万リンギットに = turun kepada paras ini; hasilnya mengambil に."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "コストは300万リンギットを下がりました。",
+     "meaning": {
+      "en": "に下がる = fall to a level; を can't mark the new level.",
+      "ms": "に下がる = turun kepada satu paras; を tidak boleh menandakan paras baharu."
+     },
+     "verdict": "wrong",
+     "error": "particle",
+     "note": {
+      "en": "The new level takes に: 300万リンギットに下がりました.",
+      "ms": "Paras baharu mengambil に: 300万リンギットに下がりました."
+     },
+     "fix": "コストは300万リンギットに下がりました。"
+    }
+   ]
+  },
+  {
+   "id": "jbn-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Comparing two years",
+   "options": [
+    {
+     "text": "昨年の売上は、今年より少し低いでした。",
+     "meaning": {
+      "en": "低かったです = was lower; い-adjectives carry the past themselves.",
+      "ms": "低かったです = lebih rendah; kata sifat い membawa bentuk lampau sendiri."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "The past of 低い is 低かったです, not 低いでした.",
+      "ms": "Bentuk lampau 低い ialah 低かったです, bukan 低いでした."
+     },
+     "fix": "昨年の売上は、今年より少し低かったです。"
+    },
+    {
+     "text": "昨年の売上は、今年より少し低かったです。",
+     "meaning": {
+      "en": "低かったです = was lower; the past of an い-adjective.",
+      "ms": "低かったです = lebih rendah; bentuk lampau kata sifat い."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "昨年の売上は、今年に比べてやや低めでした。",
+     "meaning": {
+      "en": "に比べて = compared with; やや = slightly.",
+      "ms": "に比べて = berbanding; やや = sedikit."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jbn-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Your manager asks for a figure you don't remember exactly",
+   "prompt": "正確な数字を覚えていません。どの答え方が使えますか。",
+   "options": [
+    {
+     "text": "40%ぐらいだと思いますが、確認します。",
+     "meaning": {
+      "en": "40%ぐらい = about 40%, with a promise to check.",
+      "ms": "40%ぐらい = lebih kurang 40%, dengan janji untuk menyemak."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "おおよそ4割だったかと存じます。のちほど正確な数字をお送りします。",
+     "meaning": {
+      "en": "おおよそ4割 = roughly 40%; 割 is ten percent.",
+      "ms": "おおよそ4割 = lebih kurang 40%; 割 ialah sepuluh peratus."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "40%ぐらいと思いますが、確認します。",
+     "meaning": {
+      "en": "〜だと思います = I think it is; a noun or number needs だ.",
+      "ms": "〜だと思います = saya rasa ia; kata nama atau nombor memerlukan だ."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "After a number, add だ: 40%ぐらいだと思います.",
+      "ms": "Selepas nombor, tambah だ: 40%ぐらいだと思います."
+     },
+     "fix": "40%ぐらいだと思いますが、確認します。"
+    }
+   ]
+  },
+  {
+   "id": "jbn-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Aina explains a chart to head office",
+   "options": [
+    {
+     "text": "こちらは、4月から9月までの注文数です。",
+     "meaning": {
+      "en": "4月から9月まで = from April to September.",
+      "ms": "4月から9月まで = dari April hingga September."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "6月から、注文が毎月減ります。",
+     "meaning": {
+      "en": "減っています = has been falling up to now.",
+      "ms": "減っています = berterusan menurun hingga sekarang."
+     },
+     "verdict": "wrong",
+     "error": "aspect",
+     "note": {
+      "en": "From June up to now needs 〜ている: 減っています.",
+      "ms": "Dari Jun hingga kini memerlukan 〜ている: 減っています."
+     },
+     "fix": "6月から、注文が毎月減っています。"
+    },
+    {
+     "text": "年末には横ばいになる見込みです。",
+     "meaning": {
+      "en": "横ばいになる = stop falling and stay flat.",
+      "ms": "横ばいになる = berhenti turun dan mendatar."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malay sejak Jun, pesanan menurun uses one form for the past, now and the future, so 減ります feels natural.",
+    "ms": "Sejak Jun, pesanan menurun menggunakan satu bentuk untuk semua masa, jadi 減ります terasa biasa."
+   }
+  },
+  {
+   "id": "jbn-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Your manager is surprised by a drop",
+   "options": [
+    {
+     "text": "毎年1月は注文が少なくなる時期でして、今年も同じ傾向です。",
+     "meaning": {
+      "en": "〜でして = a soft way to give the reason.",
+      "ms": "〜でして = cara lembut memberi sebab."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "1月に減るのは当たり前です。",
+     "meaning": {
+      "en": "当たり前です = it's obvious; it says the manager should know.",
+      "ms": "当たり前です = sudah tentu; seolah-olah pengurus patut tahu."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it makes the question sound silly. Just give the reason.",
+      "ms": "Bahasa Jepun yang betul, tetapi menjadikan soalan itu kedengaran bodoh. Beri sebabnya sahaja."
+     },
+     "fix": "毎年1月は注文が少なくなる時期です。"
+    }
+   ]
+  }
  ]
 }

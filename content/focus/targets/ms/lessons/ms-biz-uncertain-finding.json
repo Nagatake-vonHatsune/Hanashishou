@@ -1772,5 +1772,212 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "mbu-s1",
+   "kind": "pair",
+   "band": 3,
+   "context": "Saying what the survey can't tell you",
+   "options": [
+    {
+     "text": "Kami belum pasti sama ada kos ialah punca utama.",
+     "meaning": {
+      "en": "sama ada = whether.",
+      "ja": "sama ada ＝ 〜かどうか。",
+      "ja_en": "sama ada = whether."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Kami belum pasti kos sama ada ialah punca utama.",
+     "meaning": {
+      "en": "sama ada kos ialah = whether cost is; sama ada comes first.",
+      "ja": "sama ada kos ialah ＝ 費用が〜かどうか。sama ada が先。",
+      "ja_en": "sama ada kos ialah = whether cost is. Sama ada comes first."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "Sama ada opens the clause, before its subject.",
+      "ja": "sama ada は節の始め、主語の前に置きます。",
+      "ja_en": "Sama ada opens the clause, before the subject."
+     },
+     "fix": "Kami belum pasti sama ada kos ialah punca utama."
+    }
+   ]
+  },
+  {
+   "id": "mbu-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Checking how sure a colleague is about a figure",
+   "options": [
+    {
+     "text": "Sejauh mana Encik keyakinan dengan angka ini?",
+     "meaning": {
+      "en": "yakin = sure, confident; keyakinan is the noun.",
+      "ja": "yakin ＝ 自信がある、確かだ。keyakinan は名詞。",
+      "ja_en": "yakin = sure, confident. Keyakinan is the noun."
+     },
+     "verdict": "wrong",
+     "error": "affix",
+     "note": {
+      "en": "After Encik you need the adjective yakin, not the noun keyakinan.",
+      "ja": "Encik の後には名詞 keyakinan ではなく形容詞 yakin が必要です。",
+      "ja_en": "After Encik use the adjective yakin, not the noun keyakinan."
+     },
+     "fix": "Sejauh mana Encik yakin dengan angka ini?"
+    },
+    {
+     "text": "Encik pasti dengan angka ini?",
+     "meaning": {
+      "en": "pasti = certain; short and friendly.",
+      "ja": "pasti ＝ 確かだ。短くて気さく。",
+      "ja_en": "pasti = certain. Short and friendly."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Sejauh mana Encik yakin dengan angka ini?",
+     "meaning": {
+      "en": "sejauh mana = how far, to what degree.",
+      "ja": "sejauh mana ＝ どの程度。",
+      "ja_en": "sejauh mana = to what degree."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "mbu-s3",
+   "kind": "choice",
+   "band": 4,
+   "context": "Reporting a weak link between two things",
+   "prompt": "Ayat mana yang tidak melebihi data?",
+   "options": [
+    {
+     "text": "Nampaknya kakitangan yang tinggal jauh berhenti lebih awal.",
+     "meaning": {
+      "en": "nampaknya = it seems.",
+      "ja": "nampaknya ＝ 〜のようだ。",
+      "ja_en": "nampaknya = it seems."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Mungkin terdapat kaitan antara jarak dengan kadar berhenti kerja, walaupun sampelnya kecil.",
+     "meaning": {
+      "en": "antara ... dengan = between ... and.",
+      "ja": "antara ... dengan ＝ 〜と〜の間。",
+      "ja_en": "antara ... dengan = between ... and."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "Mungkin terdapat kaitan antara jarak kepada kadar berhenti kerja.",
+     "meaning": {
+      "en": "antara ... dengan = the pair; kepada doesn't join two things.",
+      "ja": "antara ... dengan ＝ 決まった組み合わせ。kepada では結べない。",
+      "ja_en": "antara ... dengan = a fixed pair. Kepada can't join them."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Antara goes with dengan: antara jarak dengan kadar...",
+      "ja": "antara は dengan と組みます：antara jarak dengan kadar...",
+      "ja_en": "Antara pairs with dengan: antara jarak dengan kadar..."
+     },
+     "fix": "Mungkin terdapat kaitan antara jarak dengan kadar berhenti kerja."
+    }
+   ]
+  },
+  {
+   "id": "mbu-s4",
+   "kind": "slip",
+   "band": 4,
+   "context": "Yuki writes the limits section of a report",
+   "options": [
+    {
+     "text": "Dapatan ini berdasarkan 40 jawapan dari satu lokasi.",
+     "meaning": {
+      "en": "berdasarkan = based on.",
+      "ja": "berdasarkan ＝ 〜に基づいて。",
+      "ja_en": "berdasarkan = based on."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Dapatan ini belum boleh menggunakan untuk lokasi lain.",
+     "meaning": {
+      "en": "digunakan = be used; the finding doesn't use anything.",
+      "ja": "digunakan ＝ 使われる。結果が何かを使うのではない。",
+      "ja_en": "digunakan = be used. The finding doesn't use anything."
+     },
+     "verdict": "wrong",
+     "error": "passive",
+     "note": {
+      "en": "The finding is used by people, so di-: belum boleh digunakan.",
+      "ja": "結果は人に使われるので di- です：belum boleh digunakan。",
+      "ja_en": "The finding is used by people, so di-: belum boleh digunakan."
+     },
+     "fix": "Dapatan ini belum boleh digunakan untuk lokasi lain."
+    },
+    {
+     "text": "Tinjauan susulan yang lebih luas diperlukan sebelum sebarang keputusan dibuat.",
+     "meaning": {
+      "en": "tinjauan susulan = a follow-up survey.",
+      "ja": "tinjauan susulan ＝ 追加の調査。",
+      "ja_en": "tinjauan susulan = a follow-up survey."
+     },
+     "verdict": "correct",
+     "band": 4
+    }
+   ],
+   "l1": {
+    "en": "Japanese can leave the doer out: この結果はまだ使えません. The finding looks like the one that acts.",
+    "ja": "日本語は「この結果はまだ使えません」と、使う人を言いません。そのため結果が主語で能動に見えます。",
+    "ja_en": "Japanese leaves the user out, so the finding looks like the one that acts."
+   }
+  },
+  {
+   "id": "mbu-s5",
+   "kind": "pair",
+   "band": 4,
+   "context": "A manager wants a stronger headline",
+   "options": [
+    {
+     "text": "Saya faham tajuk yang jelas itu penting. Bagaimana kalau kita guna \"membayangkan\" dan bukan \"membuktikan\"?",
+     "meaning": {
+      "en": "membayangkan = suggest; membuktikan = prove.",
+      "ja": "membayangkan ＝ 示唆する。membuktikan ＝ 証明する。",
+      "ja_en": "membayangkan = suggest. Membuktikan = prove."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "Tajuk itu menipu, Puan. Tak boleh guna.",
+     "meaning": {
+      "en": "menipu = cheat, lie; it accuses the person.",
+      "ja": "menipu ＝ だます、うそをつく。相手を責めている。",
+      "ja_en": "menipu = cheat, lie. It accuses the person."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Malay, but it attacks the manager. Talk about the data and offer a word.",
+      "ja": "マレー語は正しいですが、相手を攻撃しています。データの話にして言葉を提案しましょう。",
+      "ja_en": "Correct Malay but attacks the manager. Talk about the data and offer a word."
+     },
+     "fix": "Saya bimbang tajuk itu melebihi apa yang ditunjukkan oleh data, Puan."
+    }
+   ]
+  }
  ]
 }

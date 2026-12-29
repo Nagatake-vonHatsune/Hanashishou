@@ -1905,5 +1905,231 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "num-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Reading a line chart",
+   "options": [
+    {
+     "text": "Costs fell to RM2 million in May.",
+     "meaning": {
+      "en": "fell to = the new level after the change.",
+      "ja": "fell to ＝ 変化した後の水準。",
+      "ja_en": "fell to = the level after the change.",
+      "ms": "fell to = paras baharu selepas perubahan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Costs fell with RM2 million to RM3 million in May.",
+     "meaning": {
+      "en": "by = how much it changed; 'with' can't show the change.",
+      "ja": "by ＝ どれだけ変わったか。with では表せない。",
+      "ja_en": "by = how much it changed. With can't show that.",
+      "ms": "by = berapa banyak perubahannya; 'with' tidak boleh."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Use \"by\" for the size of the change: \"fell by RM2 million\".",
+      "ja": "変化の大きさには by を使います：fell by RM2 million。",
+      "ja_en": "Use by for the size of a change: fell by RM2 million.",
+      "ms": "Gunakan \"by\" untuk saiz perubahan: \"fell by RM2 million\"."
+     },
+     "fix": "Costs fell by RM2 million to RM3 million in May."
+    }
+   ]
+  },
+  {
+   "id": "num-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Comparing two factories",
+   "options": [
+    {
+     "text": "Johor makes three times more than Penang almost.",
+     "meaning": {
+      "en": "almost = goes just before the number it softens.",
+      "ja": "almost ＝ ぼかす数字のすぐ前に置く。",
+      "ja_en": "almost = goes right before the number.",
+      "ms": "almost = terletak tepat sebelum nombor."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "\"Almost\" goes before the number: \"almost three times\".",
+      "ja": "almost は数字の前に置きます：almost three times。",
+      "ja_en": "Almost goes before the number: almost three times.",
+      "ms": "\"Almost\" terletak sebelum nombor: \"almost three times\"."
+     },
+     "fix": "Johor makes almost three times as much as Penang."
+    },
+    {
+     "text": "Johor makes almost three times as much as Penang.",
+     "meaning": {
+      "en": "almost three times = a little under three times.",
+      "ja": "almost three times ＝ 3倍弱。",
+      "ja_en": "almost three times = a little under three times.",
+      "ms": "almost three times = kurang sedikit daripada tiga kali."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Johor's output is close to triple that of Penang.",
+     "meaning": {
+      "en": "that of = saves saying 'output' twice.",
+      "ja": "that of ＝ output のくり返しを避ける。",
+      "ja_en": "that of = avoids repeating output.",
+      "ms": "that of = mengelakkan ulangan 'output'."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "num-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "You aren't sure about a figure",
+   "prompt": "Which answers work?",
+   "options": [
+    {
+     "text": "I think it's about 40%, but I'll check.",
+     "meaning": {
+      "en": "about 40% = near 40, and you say you will check.",
+      "ja": "about 40% ＝ 40くらい。確認すると伝えている。",
+      "ja_en": "about 40% = around 40, and you'll check.",
+      "ms": "about 40% = lebih kurang 40, dan anda akan semak."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Off the top of my head, it's somewhere around 40%.",
+     "meaning": {
+      "en": "Off the top of my head = without checking.",
+      "ja": "Off the top of my head ＝ 確認せずに、ぱっと言うと。",
+      "ja_en": "Off the top of my head = without checking.",
+      "ms": "Off the top of my head = tanpa menyemak."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "It's about 40 percents, I think.",
+     "meaning": {
+      "en": "percent = never takes '-s' after a number.",
+      "ja": "percent ＝ 数字の後でも -s はつかない。",
+      "ja_en": "percent = never takes -s after a number.",
+      "ms": "percent = tidak sekali-kali mengambil '-s' selepas nombor."
+     },
+     "verdict": "wrong",
+     "error": "plural",
+     "note": {
+      "en": "\"Percent\" has no plural \"-s\": \"40 percent\".",
+      "ja": "percent に複数の -s はつきません：40 percent。",
+      "ja_en": "Percent has no plural -s: 40 percent.",
+      "ms": "\"Percent\" tiada \"-s\" jamak: \"40 percent\"."
+     },
+     "fix": "It's about 40 percent, I think."
+    }
+   ]
+  },
+  {
+   "id": "num-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki explains a chart to head office",
+   "options": [
+    {
+     "text": "This chart shows orders from April to September.",
+     "meaning": {
+      "en": "from April to September = both ends of the period.",
+      "ja": "from April to September ＝ 期間の始めと終わり。",
+      "ja_en": "from April to September = both ends of the period.",
+      "ms": "from April to September = kedua-dua hujung tempoh itu."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Since June, orders fell every month.",
+     "meaning": {
+      "en": "have fallen = from June until now, so present perfect.",
+      "ja": "have fallen ＝ 6月から今までなので現在完了形。",
+      "ja_en": "have fallen = from June until now, so present perfect.",
+      "ms": "have fallen = dari Jun hingga sekarang, jadi present perfect."
+     },
+     "verdict": "wrong",
+     "error": "tense",
+     "note": {
+      "en": "\"Since June\" runs up to now, so use the present perfect: \"have fallen\".",
+      "ja": "since June は今まで続くので現在完了形です：have fallen。",
+      "ja_en": "Since June continues to now, so present perfect: have fallen.",
+      "ms": "\"Since June\" berterusan hingga kini, jadi present perfect: \"have fallen\"."
+     },
+     "fix": "Since June, orders have fallen every month."
+    },
+    {
+     "text": "We expect them to level off by the end of the year.",
+     "meaning": {
+      "en": "level off = stop falling and stay the same.",
+      "ja": "level off ＝ 下がるのが止まって横ばいになる。",
+      "ja_en": "level off = stop falling and stay flat.",
+      "ms": "level off = berhenti turun dan kekal sama."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Japanese can say 6月から減りました with a plain past form, so the past simple feels natural after \"since\".",
+    "ja": "日本語では「6月から減りました」と過去形で言えるので、since の後も過去形にしがちです。",
+    "ja_en": "Japanese can say it with a past form, so learners use the past after since too.",
+    "ms": "Bahasa Jepun boleh menyebut 6月から減りました dengan bentuk lampau, jadi past simple terasa biasa selepas \"since\"."
+   }
+  },
+  {
+   "id": "num-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Your manager questions a drop",
+   "options": [
+    {
+     "text": "The drop is mostly seasonal. Orders usually dip after New Year.",
+     "meaning": {
+      "en": "seasonal = happens at the same time every year.",
+      "ja": "seasonal ＝ 毎年同じ時期に起こる。",
+      "ja_en": "seasonal = happens at the same time every year.",
+      "ms": "seasonal = berlaku pada masa yang sama setiap tahun."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Everyone knows orders drop after New Year.",
+     "meaning": {
+      "en": "Everyone knows = says the manager should have known.",
+      "ja": "Everyone knows ＝ 「知っていて当然」と相手に言っている。",
+      "ja_en": "Everyone knows = tells the manager they should have known.",
+      "ms": "Everyone knows = seolah-olah pengurus patut sudah tahu."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it makes the question sound silly. Just give the reason.",
+      "ja": "英語は正しいですが、質問をばかにしたように聞こえます。理由だけを伝えましょう。",
+      "ja_en": "Correct English, but it makes the question sound silly. Just give the reason.",
+      "ms": "Bahasa Inggeris yang betul, tetapi seolah-olah soalan itu bodoh. Beri sebabnya sahaja."
+     },
+     "fix": "Orders usually drop after New Year, so this is what we expected."
+    }
+   ]
+  }
  ]
 }

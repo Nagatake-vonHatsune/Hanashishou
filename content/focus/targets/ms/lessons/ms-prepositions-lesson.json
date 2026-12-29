@@ -1694,5 +1694,213 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "msp-s1",
+   "kind": "pair",
+   "band": 2,
+   "context": "Fixing the time of a call",
+   "options": [
+    {
+     "text": "Boleh kita bercakap pada hari Rabu, pukul sepuluh?",
+     "meaning": {
+      "en": "pada hari Rabu = on Wednesday.",
+      "ja": "pada hari Rabu ＝ 水曜日に。",
+      "ja_en": "pada hari Rabu = on Wednesday."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Boleh kita bercakap ke hari Rabu, pukul sepuluh?",
+     "meaning": {
+      "en": "ke = to a place; a day takes pada.",
+      "ja": "ke ＝ 場所へ。曜日には pada。",
+      "ja_en": "ke = to a place. A day takes pada."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Days take pada: pada hari Rabu.",
+      "ja": "曜日には pada を使います：pada hari Rabu。",
+      "ja_en": "Days take pada: pada hari Rabu."
+     },
+     "fix": "Boleh kita bercakap pada hari Rabu, pukul sepuluh?"
+    }
+   ]
+  },
+  {
+   "id": "msp-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Telling a visitor where to park",
+   "options": [
+    {
+     "text": "Encik boleh letak kereta ke hadapan bangunan utama.",
+     "meaning": {
+      "en": "di hadapan = in front of; the car stays there, so di.",
+      "ja": "di hadapan ＝ 〜の前に。車はそこにあるので di。",
+      "ja_en": "di hadapan = in front of. The car stays there, so di."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Parking is being in a place, so di: di hadapan bangunan utama.",
+      "ja": "駐車は「そこに置く」ので di です：di hadapan bangunan utama。",
+      "ja_en": "Parking is being in a place, so di: di hadapan bangunan utama."
+     },
+     "fix": "Encik boleh letak kereta di hadapan bangunan utama."
+    },
+    {
+     "text": "Encik boleh letak kereta di hadapan bangunan utama.",
+     "meaning": {
+      "en": "letak kereta = park the car.",
+      "ja": "letak kereta ＝ 駐車する。",
+      "ja_en": "letak kereta = park the car."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Tempat letak kereta pelawat terletak bertentangan dengan bangunan utama.",
+     "meaning": {
+      "en": "bertentangan dengan = opposite.",
+      "ja": "bertentangan dengan ＝ 〜の向かい側に。",
+      "ja_en": "bertentangan dengan = opposite."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "msp-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "Saying when the factory is closed",
+   "prompt": "Ayat mana yang betul?",
+   "options": [
+    {
+     "text": "Kilang tutup pada cuti Hari Raya.",
+     "meaning": {
+      "en": "pada cuti = at the time of the holiday.",
+      "ja": "pada cuti ＝ 休みの時に。",
+      "ja_en": "pada cuti = at the time of the holiday."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Kilang akan ditutup dari 20 hingga 24 haribulan.",
+     "meaning": {
+      "en": "dari ... hingga = from ... to, for dates.",
+      "ja": "dari ... hingga ＝ 〜から〜まで（日付）。",
+      "ja_en": "dari ... hingga = from ... to, for dates."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Kilang akan ditutup di 20 hingga 24 haribulan.",
+     "meaning": {
+      "en": "di = in a place; a start date takes dari.",
+      "ja": "di ＝ 場所に。始まりの日には dari。",
+      "ja_en": "di = in a place. A start date takes dari."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Di is only for places. A stretch of days is dari... hingga.",
+      "ja": "di は場所だけに使います。期間は dari ... hingga です。",
+      "ja_en": "Di is only for places. A stretch of days is dari ... hingga."
+     },
+     "fix": "Kilang akan ditutup dari 20 hingga 24 haribulan."
+    }
+   ]
+  },
+  {
+   "id": "msp-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Yuki explains the plan for a visit",
+   "options": [
+    {
+     "text": "Tetamu kita akan tiba di lapangan terbang pukul dua.",
+     "meaning": {
+      "en": "tiba di = arrive at.",
+      "ja": "tiba di ＝ 〜に着く。",
+      "ja_en": "tiba di = arrive at."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "Encik Aiman akan menyambut kepada mereka di pintu masuk.",
+     "meaning": {
+      "en": "menyambut mereka = welcome them; the person follows directly.",
+      "ja": "menyambut mereka ＝ 彼らを出迎える。すぐ後に人。",
+      "ja_en": "menyambut mereka = welcome them. The person follows directly."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "Menyambut takes the person directly, with no kepada.",
+      "ja": "menyambut は kepada なしで人を直接置きます。",
+      "ja_en": "Menyambut takes the person directly, no kepada."
+     },
+     "fix": "Encik Aiman akan menyambut mereka di pintu masuk."
+    },
+    {
+     "text": "Selepas itu, kita terus ke kilang dan makan tengah hari di sana.",
+     "meaning": {
+      "en": "terus ke = go straight to.",
+      "ja": "terus ke ＝ まっすぐ〜へ行く。",
+      "ja_en": "terus ke = go straight to."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "The guests are the ones who receive the welcome, so kepada (to) feels logical, as in 〜に会う.",
+    "ja": "「お客様に会う」のように「に」を使うので、kepada を入れたくなります。",
+    "ja_en": "Japanese uses ni as in meeting someone, so kepada feels logical."
+   }
+  },
+  {
+   "id": "msp-s5",
+   "kind": "pair",
+   "band": 3,
+   "context": "Explaining why a delivery was late",
+   "options": [
+    {
+     "text": "Lori itu lambat kerana kemalangan di lebuh raya.",
+     "meaning": {
+      "en": "kerana = because of; it takes a noun or a sentence.",
+      "ja": "kerana ＝ 〜のために。名詞も文も置ける。",
+      "ja_en": "kerana = because of. Takes a noun or a sentence."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "Lori itu lambat dari kemalangan di lebuh raya.",
+     "meaning": {
+      "en": "dari = from a place or time; a reason takes kerana.",
+      "ja": "dari ＝ 場所や時から。理由には kerana。",
+      "ja_en": "dari = from a place or time. A reason takes kerana."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "A reason takes kerana, not dari: kerana kemalangan.",
+      "ja": "理由には dari ではなく kerana です：kerana kemalangan。",
+      "ja_en": "A reason takes kerana, not dari: kerana kemalangan."
+     },
+     "fix": "Lori itu lambat kerana kemalangan di lebuh raya."
+    }
+   ]
+  }
  ]
 }

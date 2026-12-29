@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { checkConcept, emailGapConcept, emailGapId, examConcept, grammarConcept, lessonConcept, primerConcept, recallConcept, sceneGameConcept } from '../src/concepts';
-import { isItem } from '../src/focus/lesson';
+import { allItems } from '../src/focus/lesson';
 import type { EmailPack, FocusPack, Lesson } from '../src/focus/types';
 import type { ExamBank } from '../src/exam/types';
 import type { CheckBank, MinigameData } from '../src/content/types';
@@ -55,11 +55,9 @@ function focusQuestions(target: string): Question[] {
   }
   for (const f of jsonFiles(path.join(focusDir(target), 'lessons'))) {
     const lesson = readJson<Lesson>(f);
-    for (const st of lesson.stages)
-      for (const s of st.steps) {
-        if (!isItem(s)) continue;
-        out.push({ kind: 'lesson', target, id: `${lesson.id}/${s.id}`, concept: lessonConcept(target, s), text: norm(`${s.prompt ?? ''} ${s.options.map((o) => o.text).join('|')}`), source: rel(f) });
-      }
+    for (const { item: s } of allItems(lesson)) {
+      out.push({ kind: 'lesson', target, id: `${lesson.id}/${s.id}`, concept: lessonConcept(target, s), text: norm(`${s.prompt ?? ''} ${s.options.map((o) => o.text).join('|')}`), source: rel(f) });
+    }
   }
   return out;
 }

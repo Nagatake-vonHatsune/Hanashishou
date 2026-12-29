@@ -1578,5 +1578,192 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "jbg-s1",
+   "kind": "pair",
+   "band": 3,
+   "context": "Offering a lower price for a bigger order",
+   "options": [
+    {
+     "text": "数を増やしていただければ、単価を下げられます。",
+     "meaning": {
+      "en": "増やしていただければ = if you increase it for us; polite condition.",
+      "ms": "増やしていただければ = jika anda menambahnya; syarat yang sopan."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "数を増えていただければ、単価を下げられます。",
+     "meaning": {
+      "en": "増やす = make more; with を you can't use 増える.",
+      "ms": "増やす = menambah; dengan を, 増える tidak boleh digunakan."
+     },
+     "verdict": "wrong",
+     "error": "transitivity",
+     "note": {
+      "en": "With を, use 増やす: 数を増やしていただければ.",
+      "ms": "Dengan を, gunakan 増やす: 数を増やしていただければ."
+     },
+     "fix": "数を増やしていただければ、単価を下げられます。"
+    }
+   ]
+  },
+  {
+   "id": "jbg-s2",
+   "kind": "spot",
+   "band": 2,
+   "context": "You can't accept the delivery date",
+   "options": [
+    {
+     "text": "その日は困ります。",
+     "meaning": {
+      "en": "困ります = that is a problem for me; it sounds annoyed.",
+      "ms": "困ります = itu menyusahkan saya; kedengaran jengkel."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it sounds annoyed. Soften with 少し難しいです.",
+      "ms": "Bahasa Jepun yang betul, tetapi kedengaran jengkel. Lembutkan dengan 少し難しいです."
+     },
+     "fix": "申し訳ありませんが、その日は少し難しいです。"
+    },
+    {
+     "text": "すみませんが、その日は少し難しいです。",
+     "meaning": {
+      "en": "少し難しいです = a soft way to say no.",
+      "ms": "少し難しいです = cara lembut untuk menolak."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "あいにくその日は難しいのですが、15日でしたらお届けできます。",
+     "meaning": {
+      "en": "〜でしたら = if it is; you offer another day.",
+      "ms": "〜でしたら = jika; anda tawarkan hari lain."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "jbg-s3",
+   "kind": "choice",
+   "band": 3,
+   "context": "You need to ask your manager before you answer",
+   "prompt": "すぐに答えられません。どの言い方が使えますか。",
+   "options": [
+    {
+     "text": "上司に確認してから、お返事してもよろしいですか。",
+     "meaning": {
+      "en": "確認してから = after I check; it buys time politely.",
+      "ms": "確認してから = selepas saya semak; meminta masa dengan sopan."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "一度社内で検討させていただけますか。",
+     "meaning": {
+      "en": "検討させていただけますか = may we think it over.",
+      "ms": "検討させていただけますか = bolehkah kami pertimbangkan dahulu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "上司に確認するから、お返事してもよろしいですか。",
+     "meaning": {
+      "en": "確認してから = after checking; するから means \"because I check\".",
+      "ms": "確認してから = selepas menyemak; するから bermaksud \"kerana saya semak\"."
+     },
+     "verdict": "wrong",
+     "error": "conjugation",
+     "note": {
+      "en": "\"After doing\" is て-form + から: 確認してから.",
+      "ms": "\"Selepas\" ialah bentuk て + から: 確認してから."
+     },
+     "fix": "上司に確認してから、お返事してもよろしいですか。"
+    }
+   ]
+  },
+  {
+   "id": "jbg-s4",
+   "kind": "slip",
+   "band": 3,
+   "context": "Hafiz confirms the deal in writing",
+   "options": [
+    {
+     "text": "本日はありがとうございました。",
+     "meaning": {
+      "en": "本日 = today, in formal writing.",
+      "ms": "本日 = hari ini, dalam tulisan formal."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "ご注文は、部品2,000本、納期は2週でよろしいでしょうか。",
+     "meaning": {
+      "en": "2週間 = for two weeks; a length of time needs 間.",
+      "ms": "2週間 = selama dua minggu; tempoh masa memerlukan 間."
+     },
+     "verdict": "wrong",
+     "error": "counter",
+     "note": {
+      "en": "A length of weeks takes 週間: 2週間.",
+      "ms": "Tempoh minggu mengambil 週間: 2週間."
+     },
+     "fix": "ご注文は、部品2,000本、納期は2週間でよろしいでしょうか。"
+    },
+    {
+     "text": "契約書は、明日までにお送りいたします。",
+     "meaning": {
+      "en": "明日までに = by tomorrow.",
+      "ms": "明日までに = selewat-lewatnya esok."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ],
+   "l1": {
+    "en": "Malay says dua minggu for both a date and a length, so 間 is easy to leave out.",
+    "ms": "Dua minggu digunakan untuk tarikh dan tempoh, jadi 間 mudah tertinggal."
+   }
+  },
+  {
+   "id": "jbg-s5",
+   "kind": "pair",
+   "band": 4,
+   "context": "The other side has lowered the price a little",
+   "options": [
+    {
+     "text": "ご配慮いただき、ありがとうございます。お支払い条件についてもご相談できますでしょうか。",
+     "meaning": {
+      "en": "ご配慮いただき = thank you for the thought you gave it.",
+      "ms": "ご配慮いただき = terima kasih atas pertimbangan anda."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "まだ高いです。支払いも60日にしてください。",
+     "meaning": {
+      "en": "まだ高いです = still expensive; it ignores what they just gave.",
+      "ms": "まだ高いです = masih mahal; mengabaikan apa yang baru diberikan."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good Japanese, but it sounds greedy. Thank them first, then ask.",
+      "ms": "Bahasa Jepun yang betul, tetapi kedengaran tamak. Ucapkan terima kasih dahulu, kemudian minta."
+     },
+     "fix": "ありがとうございます。お支払い条件についてもご相談できますか。"
+    }
+   ]
+  }
  ]
 }

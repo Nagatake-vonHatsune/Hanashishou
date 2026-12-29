@@ -120,7 +120,7 @@ describe('the meaning rule', () => {
     const counts = meaningCounts(CONTENT, res.lessons);
     expect(counts.map((c) => c.where).sort()).toEqual(['amounts (pack)', 'articles (pack)', 'biz-calls', 'biz-meetings', 'biz-negotiating', 'biz-numbers', 'biz-team-presentation', 'biz-uncertain-finding', 'biz-workshop-change', 'countables (pack)', 'daily-health', 'daily-home', 'daily-services', 'daily-social', 'describing (pack)', 'emails (pack)', 'giving (pack)', 'idioms (pack)', 'in-on-at (pack)', 'joining (pack)', 'must-might (pack)', 'negation (pack)', 'passive (pack)', 'people (pack)', 'prepositions (pack)', 'prepositions-lesson', 'present-perfect (pack)', 'softening (pack)', 'softening-lesson', 'sounds (pack)', 'tenses (pack)', 'tenses-lesson', 'word-building (pack)']);
     for (const c of counts) expect(c.withMeaning, c.where).toBe(c.options);
-    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(3480); // 2300, 43 in the variety pass (22 Dec 2026), 1137 in the ten packs of ideas carried over from Malay and Japanese (24 Dec 2026)
+    expect(counts.reduce((n, c) => n + c.options, 0)).toBe(3662); // 182 in the second exit checks (29 Dec 2026), 2300, 43 in the variety pass (22 Dec 2026), 1137 in the ten packs of ideas carried over from Malay and Japanese (24 Dec 2026)
   });
 
   it('the lesson checker fails a right, a wrong or a blunt option without a meaning', () => {

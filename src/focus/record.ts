@@ -8,6 +8,7 @@ import { currentTarget, getProfile, update } from '../store';
 import { feedsLevel, isClean, isStretch } from './logic';
 import type { Band } from '../content/types';
 import type { FocusBand } from './types';
+import type { LessonPlan } from './lesson';
 
 export const unitKey = (pack: string, unit: string) => `${pack}/${unit}`;
 
@@ -105,6 +106,7 @@ export interface LessonPos {
   scores: Record<string, number>; // scores of the parts before it
   recorded: string[]; // item and talk-step ids already recorded in this run (never recorded twice)
   at: number;
+  plan?: LessonPlan; // the questions of a repeat run (planAgain), so a reload shows the same ones
 }
 
 /** A position older than this is a new lesson, not a reload. */
@@ -123,7 +125,7 @@ export function lessonPos(lessonId: string, opts: RecordOpts = {}, now = Date.no
     }
   } else pos = getProfile().focus?.lessons?.[lessonId];
   if (!pos || typeof pos.stage !== 'number' || now - (pos.at ?? 0) > LESSON_POS_MAX_AGE) return undefined;
-  return { stage: pos.stage, scores: pos.scores ?? {}, recorded: pos.recorded ?? [], at: pos.at };
+  return { stage: pos.stage, scores: pos.scores ?? {}, recorded: pos.recorded ?? [], at: pos.at, ...(pos.plan ? { plan: pos.plan } : {}) };
 }
 
 export function saveLessonPos(lessonId: string, pos: Omit<LessonPos, 'at'>, opts: RecordOpts = {}) {

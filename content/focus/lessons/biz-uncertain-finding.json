@@ -1927,5 +1927,231 @@
     }
    ]
   }
+ ],
+ "spare": [
+  {
+   "id": "unc-s1",
+   "kind": "pair",
+   "band": 3,
+   "context": "Saying what a survey can't tell you",
+   "options": [
+    {
+     "text": "We don't know whether cost is the main reason.",
+     "meaning": {
+      "en": "whether cost is = statement order inside the sentence.",
+      "ja": "whether cost is ＝ 文の中では普通の語順。",
+      "ja_en": "whether cost is = normal word order inside the sentence.",
+      "ms": "whether cost is = susunan ayat biasa di dalam ayat."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "We don't know is cost the main reason.",
+     "meaning": {
+      "en": "whether = joins the question to the sentence; no question order.",
+      "ja": "whether ＝ 疑問を文につなぐ語。疑問文の語順にはしない。",
+      "ja_en": "whether = links the question into the sentence. No question order.",
+      "ms": "whether = menyambung soalan ke dalam ayat; bukan susunan soalan."
+     },
+     "verdict": "wrong",
+     "error": "word_order",
+     "note": {
+      "en": "Inside another sentence, use \"whether\" and statement order: \"whether cost is...\".",
+      "ja": "文の中では whether と普通の語順を使います：whether cost is...。",
+      "ja_en": "Inside a sentence use whether and normal order: whether cost is...",
+      "ms": "Dalam ayat lain, gunakan \"whether\" dan susunan biasa: \"whether cost is...\"."
+     },
+     "fix": "We don't know whether cost is the main reason."
+    }
+   ]
+  },
+  {
+   "id": "unc-s2",
+   "kind": "spot",
+   "band": 3,
+   "context": "Checking how sure a colleague is",
+   "options": [
+    {
+     "text": "How is your confidence about this number?",
+     "meaning": {
+      "en": "How confident are you = asks how sure someone is.",
+      "ja": "How confident are you ＝ どのくらい確かかを聞く。",
+      "ja_en": "How confident are you = asks how sure someone is.",
+      "ms": "How confident are you = bertanya sejauh mana seseorang pasti."
+     },
+     "verdict": "wrong",
+     "error": "false_friend",
+     "note": {
+      "en": "自信 is a noun, but English asks with the adjective: \"How confident are you...?\"",
+      "ja": "「自信」は名詞ですが、英語は形容詞で聞きます：How confident are you...?",
+      "ja_en": "Jishin is a noun, but English asks with the adjective: How confident are you...?",
+      "ms": "自信 ialah kata nama, tetapi bahasa Inggeris bertanya dengan adjektif: \"How confident are you...?\""
+     },
+     "fix": "How confident are you about this number?"
+    },
+    {
+     "text": "How sure are you about this number?",
+     "meaning": {
+      "en": "sure = certain; the everyday word.",
+      "ja": "sure ＝ 確信がある。日常的な語。",
+      "ja_en": "sure = certain. The everyday word.",
+      "ms": "sure = pasti; perkataan harian."
+     },
+     "verdict": "correct",
+     "band": 2
+    },
+    {
+     "text": "How confident are you in this figure?",
+     "meaning": {
+      "en": "confident in = a more formal way to say 'sure about'.",
+      "ja": "confident in ＝ sure about より改まった言い方。",
+      "ja_en": "confident in = more formal than sure about.",
+      "ms": "confident in = lebih formal daripada 'sure about'."
+     },
+     "verdict": "correct",
+     "band": 3
+    }
+   ]
+  },
+  {
+   "id": "unc-s3",
+   "kind": "choice",
+   "band": 4,
+   "context": "Reporting a weak link between two things",
+   "prompt": "Which sentences say no more than the data does?",
+   "options": [
+    {
+     "text": "Staff who live further away seem to leave sooner.",
+     "meaning": {
+      "en": "seem to = it looks so, but you are not sure.",
+      "ja": "seem to ＝ そう見えるが、確かではない。",
+      "ja_en": "seem to = it looks so, but isn't certain.",
+      "ms": "seem to = kelihatan begitu, tetapi belum pasti."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "There may be a link between distance and turnover, though the sample is small.",
+     "meaning": {
+      "en": "There may be a link = possible, with the limit stated.",
+      "ja": "There may be a link ＝ 可能性と限界を両方伝える。",
+      "ja_en": "There may be a link = possibility and limit together.",
+      "ms": "There may be a link = mungkin ada kaitan, dengan had dinyatakan."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "There seems to be two reasons for the pattern.",
+     "meaning": {
+      "en": "There seem to be = 'two reasons' is plural, so 'seem'.",
+      "ja": "There seem to be ＝ two reasons が複数なので seem。",
+      "ja_en": "There seem to be = two reasons is plural, so seem.",
+      "ms": "There seem to be = 'two reasons' jamak, jadi 'seem'."
+     },
+     "verdict": "wrong",
+     "error": "agreement",
+     "note": {
+      "en": "The verb follows \"two reasons\": \"There seem to be two reasons\".",
+      "ja": "動詞は two reasons に合わせます：There seem to be two reasons。",
+      "ja_en": "The verb agrees with two reasons: There seem to be two reasons.",
+      "ms": "Kata kerja mengikut \"two reasons\": \"There seem to be two reasons\"."
+     },
+     "fix": "There seem to be two reasons for the pattern."
+    }
+   ]
+  },
+  {
+   "id": "unc-s4",
+   "kind": "slip",
+   "band": 4,
+   "context": "Mei Ling writes the limits section of a report",
+   "options": [
+    {
+     "text": "This finding is based on 40 replies from one site.",
+     "meaning": {
+      "en": "is based on = this is where the finding comes from.",
+      "ja": "is based on ＝ 結果のもとになっているもの。",
+      "ja_en": "is based on = where the finding comes from.",
+      "ms": "is based on = asal dapatan itu."
+     },
+     "verdict": "correct",
+     "band": 3
+    },
+    {
+     "text": "We therefore can't generalise it for other sites.",
+     "meaning": {
+      "en": "generalise to = say it is true in other places too.",
+      "ja": "generalise to ＝ ほかの場所にも当てはまると言う。",
+      "ja_en": "generalise to = say it holds elsewhere too.",
+      "ms": "generalise to = mengatakan ia benar di tempat lain juga."
+     },
+     "verdict": "wrong",
+     "error": "preposition",
+     "note": {
+      "en": "\"Generalise\" takes \"to\": \"generalise it to other sites\".",
+      "ja": "generalise には to を使います：generalise it to other sites。",
+      "ja_en": "Generalise takes to: generalise it to other sites.",
+      "ms": "\"Generalise\" mengambil \"to\": \"generalise it to other sites\"."
+     },
+     "fix": "We therefore can't generalise it to other sites."
+    },
+    {
+     "text": "Had more staff replied, the picture might look different.",
+     "meaning": {
+      "en": "Had more staff replied = 'If more staff had replied', more formally.",
+      "ja": "Had more staff replied ＝ If more staff had replied の改まった形。",
+      "ja_en": "Had more staff replied = a formal If more staff had replied.",
+      "ms": "Had more staff replied = 'If more staff had replied' yang lebih formal."
+     },
+     "verdict": "correct",
+     "band": 4
+    }
+   ],
+   "l1": {
+    "en": "に covers \"to\", \"for\", \"at\" and \"in\", so the choice of English preposition after a verb has to be learnt with the verb.",
+    "ja": "「に」は to、for、at、in のどれにもなるので、前置詞は動詞といっしょに覚える必要があります。",
+    "ja_en": "Ni can be to, for, at or in, so learn the preposition together with the verb.",
+    "ms": "に boleh bermaksud \"to\", \"for\", \"at\" dan \"in\", jadi preposisi perlu dipelajari bersama kata kerja."
+   }
+  },
+  {
+   "id": "unc-s5",
+   "kind": "pair",
+   "band": 4,
+   "context": "A manager wants a firmer headline",
+   "options": [
+    {
+     "text": "I see why a clear headline helps. Could we say \"suggests\" rather than \"proves\"?",
+     "meaning": {
+      "en": "suggests rather than proves = keeps the claim as strong as the data.",
+      "ja": "suggests rather than proves ＝ データに合った強さにする。",
+      "ja_en": "suggests rather than proves = keeps the claim as strong as the data.",
+      "ms": "suggests rather than proves = kekuatan dakwaan sepadan dengan data."
+     },
+     "verdict": "correct",
+     "band": 4
+    },
+    {
+     "text": "That headline is a lie. We can't print it.",
+     "meaning": {
+      "en": "a lie = accuses the person of doing it on purpose.",
+      "ja": "a lie ＝ わざとうそをついたと責めている。",
+      "ja_en": "a lie = accuses the person of lying on purpose.",
+      "ms": "a lie = menuduh orang itu sengaja menipu."
+     },
+     "verdict": "blunt",
+     "note": {
+      "en": "Good English, but it attacks the person. Talk about the data, and offer a wording.",
+      "ja": "英語は正しいですが、相手を攻撃しています。データの話にして、代わりの言葉を出しましょう。",
+      "ja_en": "Correct English but attacks the person. Talk about the data and offer wording.",
+      "ms": "Bahasa Inggeris yang betul, tetapi menyerang orang itu. Bincangkan data dan cadangkan ayat lain."
+     },
+     "fix": "I'm worried the headline goes further than the data."
+    }
+   ]
+  }
  ]
 }
