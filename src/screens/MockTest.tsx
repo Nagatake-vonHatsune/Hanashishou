@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { stopAll } from '../app/say';
 import { t } from '../i18n';
+import { HomeLink, NextCard, passOn, useNext } from '../next/NextCard';
 import { currentTarget } from '../store';
 import { clock, guideFor, percent } from '../exam/logic';
 import { mockSeconds, mockSets, MOCK_SECONDS, newMock, scoreMock, sectionSets, type MockSection, type MockState } from '../exam/mock';
@@ -284,6 +285,8 @@ function MockResults({ state, sets, onAgain }: { state: MockState; sets: ExamSet
   const guide = guideFor(pct);
   let n = 0;
   const misses = sets.flatMap((set) => set.questions.map((q) => ({ n: ++n, set, q }))).filter(({ q }) => state.answers[q.id] !== q.answer);
+  const onward = useNext({ kind: 'exam', id: 'exam:mock' });
+  const good = passOn(score.right, score.total);
   return (
     <div class="screen" data-testid="exam-results">
       <Head title={title()} back={href.exam()} />
@@ -324,9 +327,11 @@ function MockResults({ state, sets, onAgain }: { state: MockState; sets: ExamSet
         </section>
       )}
       <p class="muted small">{t('exam.mock.variety')}</p>
+      <NextCard next={onward} quiet={!good} />
       <div class="row">
         <a class="btn ghost" href={href.exam()} data-testid="exam-home-link">{t('exam.home')}</a>
-        <button type="button" class="btn primary" onClick={onAgain} data-testid="exam-again">{t('exam.mock.again')}</button>
+        <button type="button" class={`btn${onward && good ? '' : ' primary'}`} onClick={onAgain} data-testid="exam-again">{t('exam.mock.again')}</button>
+        <HomeLink />
       </div>
       <p class="muted small">{examText('exam.disclaimer')}</p>
     </div>

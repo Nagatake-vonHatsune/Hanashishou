@@ -152,6 +152,8 @@ try {
     await page.getByTestId('exam-score').waitFor();
     check((await page.getByTestId('exam-miss').count()) === 1 && (await vis(page.locator('[data-testid=exam-miss] [data-testid=exam-photo]'))), `[${lang}] the review shows the picture again`);
     check((await page.locator('.exam-parts li').count()) === 4, `[${lang}] and the four parts`);
+    await page.getByTestId('next-go').waitFor({ timeout: 5000 }).catch(() => undefined);
+    check((await vis(page.getByTestId('next-go'))) && (await page.locator('[data-testid=exam-results] .btn.primary').count()) === 1, `[${lang}] the results lead on with one main button (${await page.getByTestId('next-card').getAttribute('data-id').catch(() => 'none')})`);
     await shot(`exam-${lang}-results`);
 
     // The mixed test, then the slips in Redo
