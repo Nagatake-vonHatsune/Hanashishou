@@ -184,18 +184,25 @@ export type Strings = Record<string, string>;
 
 export const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
 export type CefrLevel = (typeof CEFR_LEVELS)[number];
-export const CHECK_SKILLS = ['words', 'reading', 'situations'] as const;
+export const CHECK_SKILLS = ['words', 'reading', 'listening', 'situations'] as const;
 export type CheckSkill = (typeof CHECK_SKILLS)[number];
+/** What a words-and-grammar question asks for: fill the gap (default), the closest meaning, the sentence that uses the word
+ *  properly, the gap in a short text, or the sentence with a mistake in it. */
+export const CHECK_FORMS = ['gap', 'meaning', 'usage', 'text', 'wrong'] as const;
+export type CheckForm = (typeof CHECK_FORMS)[number];
 
 /** One question. The first option is the correct answer; the screen shuffles them. */
 export interface CheckItem {
   id: string;
   skill: CheckSkill;
   level: CefrLevel;
+  idea: string; // what it tests (src/levelcheck/ideas.ts), for the diagnosis and its practice link
   kind?: 'choice' | 'order'; // default choice: pick one of four options (the first is right)
+  form?: CheckForm; // words and grammar only; absent = gap
   who?: string; // situations: who is speaking
-  passage?: string; // reading: the text to read
-  prompt: string;
+  passage?: string; // reading: the text to read; words "text": the text with the gap
+  script?: { who?: string; text: string }[]; // listening: what the device's voice reads (never shown before the result)
+  prompt: string; // empty only for the form "wrong", where the options are the question
   options: string[]; // choice: four options, right one first; order: unused (empty)
   order?: string[]; // order: accepted sentences, tiles separated by spaces (the first sets the tiles)
 }

@@ -26,7 +26,7 @@ describe('option order', () => {
 });
 
 describe('level check repeats', () => {
-  const items: CheckItem[] = ['a', 'b', 'c', 'd', 'e', 'f'].map((x) => ({ id: `w_a2_${x}`, skill: 'words', level: 'A2', prompt: '?', options: ['1', '2', '3', '4'] }));
+  const items: CheckItem[] = ['a', 'b', 'c', 'd', 'e', 'f'].map((x) => ({ id: `w_a2_${x}`, skill: 'words', level: 'A2', idea: 'vocab', prompt: '?', options: ['1', '2', '3', '4'] }));
   it('questions from the last check come only after the fresh ones', () => {
     const recent = new Set(['w_a2_a', 'w_a2_b', 'w_a2_c', 'w_a2_d']);
     for (let i = 0; i < 20; i++) {
@@ -36,14 +36,15 @@ describe('level check repeats', () => {
     // all recent: still asks something
     expect(nextItem(newCheck(), items, () => 0, new Set(items.map((i) => i.id)))).not.toBeNull();
   });
-  it('remembers the last check in the same language only', () => {
+  it('remembers the last two checks in the same language only', () => {
     const recs = [
+      { target: 'en', ids: ['x0'] },
       { target: 'en', ids: ['x1'] },
       { target: 'ms', ids: ['m1', 'm2'] },
       { target: 'en', ids: ['x2', 'x3'] },
       { target: 'en' },
     ];
-    expect([...recentIds(recs, 'en')]).toEqual(['x2', 'x3']);
+    expect([...recentIds(recs, 'en')]).toEqual(['x1', 'x2', 'x3']);
     expect([...recentIds(recs, 'ms')]).toEqual(['m1', 'm2']);
     expect(recentIds(recs, 'ja').size).toBe(0);
   });

@@ -19,6 +19,7 @@ import { Compiler } from 'inkjs/full';
 import fs from 'node:fs';
 import path from 'node:path';
 import { lengthBias, MAX_LONGEST_SHARE } from '../src/levelcheck';
+import { IDEAS } from '../src/levelcheck/ideas';
 import { buildFocus } from './focus-content';
 import { buildExam } from './exam-content';
 import { checkVisuals } from './visuals-check';
@@ -30,10 +31,13 @@ import { HIGH_KINDS, LOW_KINDS } from '../src/replies/traps';
 import { buildPaper } from './paper-content';
 import { KNOWN_TAGS, TONES, parseGame, parseNote, parseTag, type Tag } from '../src/engine/tags';
 import { isPlaceholder } from '../src/i18n/placeholder';
-import { CHUNK_ROLES, CEFR_LEVELS, CHECK_SKILLS, OPENER_KINDS, type CheckBank } from '../src/content/types';
+import { CHUNK_ROLES, CEFR_LEVELS, CHECK_FORMS, CHECK_SKILLS, OPENER_KINDS, type CheckBank } from '../src/content/types';
 import type {
   Band, ContentIndex, Opener, EpisodeMeta, FrameworkMeta, Ladder, MinigameData, PackData, PackMeta, SceneMeta, Strings, Trap, VocabCard,
 } from '../src/content/types';
+
+/** Level Check questions per skill and level (docs/LEVEL-CHECK.md, "What it asks"). */
+const CHECK_MIN = { words: 20, reading: 16, listening: 20, situations: 16 } as const;
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SRC = path.join(ROOT, 'content');
@@ -468,12 +472,14 @@ for (const target of TARGETS) {
     writeJson(path.join(OUT, target, 'buytime.json'), bt);
   }
 
-  // Level Check: every skill needs at least three questions at every level, each with four different options.
+  // Level Check: enough questions for every skill and level, each with four different options and one known idea
+  // (the plan is docs/LEVEL-CHECK.md).
   const bankFile = path.join(SRC, 'levelcheck', `${target}.json`);
   if (!fs.existsSync(bankFile)) err(`levelcheck/${target}.json`, 'missing (each learnt language needs a Level Check bank)');
   else {
     const bank = readJson<CheckBank>(bankFile);
     const ids = new Set<string>();
+    const bodies = new Map<string, string>();
     for (const it of bank.items) {
       const w = `levelcheck/${target}.json ${it.id}`;
       if (ids.has(it.id)) err(w, 'duplicate id');
@@ -486,11 +492,22 @@ for (const target of TARGETS) {
         if (it.order?.some((a) => tiles(a) !== tiles(it.order![0]))) err(w, 'every accepted order must use the same tiles');
       } else if (it.options.length !== 4 || new Set(it.options).size !== 4) err(w, 'needs four different options');
       if (it.skill === 'reading' && !it.passage) err(w, 'reading questions need a passage');
+      if (it.skill === 'listening' && !it.script?.length) err(w, 'listening questions need a script');
+      if (it.skill !== 'listening' && it.script) err(w, 'only listening questions have a script');
+      if (!(IDEAS[it.skill] as readonly string[] | undefined)?.includes(it.idea)) err(w, `unknown idea "${it.idea}" for ${it.skill} (src/levelcheck/ideas.ts)`);
+      if (it.form && !(CHECK_FORMS as readonly string[]).includes(it.form)) err(w, `unknown form "${it.form}"`);
+      if (!it.prompt && it.form !== 'wrong' && it.kind !== 'order') err(w, 'needs a prompt');
+      // The same question twice would give the answer away the second time.
+      const body = JSON.stringify([it.passage, it.script, it.prompt, it.prompt && it.kind !== 'order' ? '' : [...it.options, ...(it.order ?? [])]]);
+      if (bodies.has(body)) err(w, `the same question as ${bodies.get(body)}`);
+      bodies.set(body, it.id);
     }
     for (const skill of CHECK_SKILLS)
       for (const level of CEFR_LEVELS) {
-        const n = bank.items.filter((i) => i.skill === skill && i.level === level).length;
-        if (n < 8) err(`levelcheck/${target}.json`, `${skill} ${level}: ${n} question(s), needs at least 8 (a level can take four, and the next check avoids the last one's)`);
+        const here = bank.items.filter((i) => i.skill === skill && i.level === level);
+        if (here.length < CHECK_MIN[skill]) err(`levelcheck/${target}.json`, `${skill} ${level}: ${here.length} question(s), needs at least ${CHECK_MIN[skill]}`);
+        const ideas = new Set(here.map((i) => i.idea)).size;
+        if (ideas < 4) err(`levelcheck/${target}.json`, `${skill} ${level}: ${ideas} idea(s), needs at least 4 for a diagnosis`);
       }
     // Warm-up: at least two real words per level (verbs and phrases) and a few made-up ones to catch over-claiming.
     const warm = bank.warmup ?? [];
@@ -505,6 +522,11 @@ for (const target of TARGETS) {
       const b = lengthBias(bank.items.filter((i) => i.skill === skill));
       if (b.total && b.longest / b.total > 0.4) err(`levelcheck/${target}.json`, `${skill}: the right option is the longest in ${b.longest} of ${b.total} questions (max 40% per skill)`);
     }
+    // The other giveaway: replies where only the right one asks a question back.
+    const asks = (o: string) => /[?？]|か。/.test(o);
+    const replies = bank.items.filter((i) => i.skill === 'situations' && i.options.length === 4);
+    const cue = replies.filter((i) => asks(i.options[0]) && !i.options.slice(1).some(asks)).length;
+    if (cue / replies.length > 0.15) err(`levelcheck/${target}.json`, `situations: the right reply is the only one that asks a question in ${cue} of ${replies.length} (max 15%); let a wrong reply ask one too`);
     writeJson(path.join(OUT, target, 'levelcheck.json'), bank);
   }
   packsOut.sort((a, b) => a.order - b.order);

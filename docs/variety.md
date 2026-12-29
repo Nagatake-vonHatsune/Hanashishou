@@ -15,11 +15,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Lesson items | 1550 | 27 | 23 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
 | Exam practice (reading and listening) | 1872 | 77 | 6 | 0 (0) |
-| Level Check | 360 | 45 | 8 | 0 (0) |
+| Level Check | 1080 | 60 | 16 | 0 (0) |
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **6814** | **624** | | |
+| **All** | **7534** | **639** | | |
 
 ## Allowlist
 
@@ -374,51 +374,66 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Concept | Learnt language | Questions |
 |---|---|---:|
-| `levelcheck:en:reading:A1` | English | 8 |
-| `levelcheck:en:reading:A2` | English | 8 |
-| `levelcheck:en:reading:B1` | English | 8 |
-| `levelcheck:en:reading:B2` | English | 8 |
-| `levelcheck:en:reading:C1` | English | 8 |
-| `levelcheck:en:situations:A1` | English | 8 |
-| `levelcheck:en:situations:A2` | English | 8 |
-| `levelcheck:en:situations:B1` | English | 8 |
-| `levelcheck:en:situations:B2` | English | 8 |
-| `levelcheck:en:situations:C1` | English | 8 |
-| `levelcheck:en:words:A1` | English | 8 |
-| `levelcheck:en:words:A2` | English | 8 |
-| `levelcheck:en:words:B1` | English | 8 |
-| `levelcheck:en:words:B2` | English | 8 |
-| `levelcheck:en:words:C1` | English | 8 |
-| `levelcheck:ja:reading:A1` | Japanese | 8 |
-| `levelcheck:ja:reading:A2` | Japanese | 8 |
-| `levelcheck:ja:reading:B1` | Japanese | 8 |
-| `levelcheck:ja:reading:B2` | Japanese | 8 |
-| `levelcheck:ja:reading:C1` | Japanese | 8 |
-| `levelcheck:ja:situations:A1` | Japanese | 8 |
-| `levelcheck:ja:situations:A2` | Japanese | 8 |
-| `levelcheck:ja:situations:B1` | Japanese | 8 |
-| `levelcheck:ja:situations:B2` | Japanese | 8 |
-| `levelcheck:ja:situations:C1` | Japanese | 8 |
-| `levelcheck:ja:words:A1` | Japanese | 8 |
-| `levelcheck:ja:words:A2` | Japanese | 8 |
-| `levelcheck:ja:words:B1` | Japanese | 8 |
-| `levelcheck:ja:words:B2` | Japanese | 8 |
-| `levelcheck:ja:words:C1` | Japanese | 8 |
-| `levelcheck:ms:reading:A1` | Malay | 8 |
-| `levelcheck:ms:reading:A2` | Malay | 8 |
-| `levelcheck:ms:reading:B1` | Malay | 8 |
-| `levelcheck:ms:reading:B2` | Malay | 8 |
-| `levelcheck:ms:reading:C1` | Malay | 8 |
-| `levelcheck:ms:situations:A1` | Malay | 8 |
-| `levelcheck:ms:situations:A2` | Malay | 8 |
-| `levelcheck:ms:situations:B1` | Malay | 8 |
-| `levelcheck:ms:situations:B2` | Malay | 8 |
-| `levelcheck:ms:situations:C1` | Malay | 8 |
-| `levelcheck:ms:words:A1` | Malay | 8 |
-| `levelcheck:ms:words:A2` | Malay | 8 |
-| `levelcheck:ms:words:B1` | Malay | 8 |
-| `levelcheck:ms:words:B2` | Malay | 8 |
-| `levelcheck:ms:words:C1` | Malay | 8 |
+| `levelcheck:en:listening:A1` | English | 20 |
+| `levelcheck:en:listening:A2` | English | 20 |
+| `levelcheck:en:listening:B1` | English | 20 |
+| `levelcheck:en:listening:B2` | English | 20 |
+| `levelcheck:en:listening:C1` | English | 20 |
+| `levelcheck:en:reading:A1` | English | 16 |
+| `levelcheck:en:reading:A2` | English | 16 |
+| `levelcheck:en:reading:B1` | English | 16 |
+| `levelcheck:en:reading:B2` | English | 16 |
+| `levelcheck:en:reading:C1` | English | 16 |
+| `levelcheck:en:situations:A1` | English | 16 |
+| `levelcheck:en:situations:A2` | English | 16 |
+| `levelcheck:en:situations:B1` | English | 16 |
+| `levelcheck:en:situations:B2` | English | 16 |
+| `levelcheck:en:situations:C1` | English | 16 |
+| `levelcheck:en:words:A1` | English | 20 |
+| `levelcheck:en:words:A2` | English | 20 |
+| `levelcheck:en:words:B1` | English | 20 |
+| `levelcheck:en:words:B2` | English | 20 |
+| `levelcheck:en:words:C1` | English | 20 |
+| `levelcheck:ja:listening:A1` | Japanese | 20 |
+| `levelcheck:ja:listening:A2` | Japanese | 20 |
+| `levelcheck:ja:listening:B1` | Japanese | 20 |
+| `levelcheck:ja:listening:B2` | Japanese | 20 |
+| `levelcheck:ja:listening:C1` | Japanese | 20 |
+| `levelcheck:ja:reading:A1` | Japanese | 16 |
+| `levelcheck:ja:reading:A2` | Japanese | 16 |
+| `levelcheck:ja:reading:B1` | Japanese | 16 |
+| `levelcheck:ja:reading:B2` | Japanese | 16 |
+| `levelcheck:ja:reading:C1` | Japanese | 16 |
+| `levelcheck:ja:situations:A1` | Japanese | 16 |
+| `levelcheck:ja:situations:A2` | Japanese | 16 |
+| `levelcheck:ja:situations:B1` | Japanese | 16 |
+| `levelcheck:ja:situations:B2` | Japanese | 16 |
+| `levelcheck:ja:situations:C1` | Japanese | 16 |
+| `levelcheck:ja:words:A1` | Japanese | 20 |
+| `levelcheck:ja:words:A2` | Japanese | 20 |
+| `levelcheck:ja:words:B1` | Japanese | 20 |
+| `levelcheck:ja:words:B2` | Japanese | 20 |
+| `levelcheck:ja:words:C1` | Japanese | 20 |
+| `levelcheck:ms:listening:A1` | Malay | 20 |
+| `levelcheck:ms:listening:A2` | Malay | 20 |
+| `levelcheck:ms:listening:B1` | Malay | 20 |
+| `levelcheck:ms:listening:B2` | Malay | 20 |
+| `levelcheck:ms:listening:C1` | Malay | 20 |
+| `levelcheck:ms:reading:A1` | Malay | 16 |
+| `levelcheck:ms:reading:A2` | Malay | 16 |
+| `levelcheck:ms:reading:B1` | Malay | 16 |
+| `levelcheck:ms:reading:B2` | Malay | 16 |
+| `levelcheck:ms:reading:C1` | Malay | 16 |
+| `levelcheck:ms:situations:A1` | Malay | 16 |
+| `levelcheck:ms:situations:A2` | Malay | 16 |
+| `levelcheck:ms:situations:B1` | Malay | 16 |
+| `levelcheck:ms:situations:B2` | Malay | 16 |
+| `levelcheck:ms:situations:C1` | Malay | 16 |
+| `levelcheck:ms:words:A1` | Malay | 20 |
+| `levelcheck:ms:words:A2` | Malay | 20 |
+| `levelcheck:ms:words:B1` | Malay | 20 |
+| `levelcheck:ms:words:B2` | Malay | 20 |
+| `levelcheck:ms:words:C1` | Malay | 20 |
 
 ## Minigames in scenes
 

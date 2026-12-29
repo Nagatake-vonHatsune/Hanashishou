@@ -106,6 +106,16 @@ describe('parseLinkParams', () => {
     expect(parseRoute(hash)).toEqual({ name: 'primer', chapter: 'ja-food', target: 'ja' });
     expect(parseLink(hash)).toEqual({ target: 'ja', chip: { back: '#/ja/sedia/5' } });
   });
+  it('My record in Kata-Kata opens the Level Check in its language, with a way back', () => {
+    for (const [lang, back] of [['ms', '#/rekod'], ['en', '#/en/rekod'], ['ja', '#/ja/rekod']]) {
+      const hash = `#/check?target=${lang}&from=katakata&back=${encodeURIComponent(back)}`;
+      expect(parseRoute(hash)).toMatchObject({ name: 'check', target: lang });
+      expect(parseLink(hash).chip).toEqual({ back });
+    }
+    expect(parseRoute('#/check/lc-1?target=ja')).not.toHaveProperty('target');
+    expect(safeBack('#/ms/rekod')).toBeNull();
+    expect(safeBack('#/rekod/x')).toBeNull();
+  });
   it('accepts an unencoded back (a second # inside the hash)', () => {
     expect(parseLinkParams(q('from=katakata&back=#/nombor/masa')).chip).toEqual({ back: '#/nombor/masa' });
   });

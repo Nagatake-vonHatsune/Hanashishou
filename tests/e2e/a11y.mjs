@@ -38,6 +38,8 @@ const SCREENS = [
   ['games', '#/games'],
   ['warmup', '#/warmup'],
   ['level-check', '#/check'],
+  ['level-check-result', '#/check', 'check-result'],
+  ['level-check-question', '#/check', 'check'],
   ['progress', '#/progress'],
   ['report', '#/progress/report'],
   ['focus', '#/focus'],
@@ -167,6 +169,23 @@ async function reach(page, hash, how) {
   if (how === 'roleplay') {
     await page.getByTestId('rp-start').click();
     await page.getByTestId('rp-turn').waitFor();
+    return;
+  }
+  if (how === 'check' || how === 'check-result') {
+    if (how === 'check') await page.getByTestId('lc-purpose-checkpoint').click();
+    await page.getByTestId('lc-length-quick').click();
+    await page.getByTestId(how === 'check' ? 'lc-start' : 'lc-skip-warmup').click();
+    await page.getByTestId('lc-question').waitFor();
+    if (how === 'check') return;
+    for (let i = 0; i < 3; i++) await page.getByTestId('lc-unsure').click();
+    for (let i = 0; i < 3; i++) await page.getByTestId('lc-too-hard').click();
+    await page.getByTestId('lc-task-open').click();
+    await page.getByTestId('lc-task-writing').click();
+    // One picture per interface language goes with the report, to look over by eye.
+    const ui = await page.evaluate(() => document.documentElement.lang);
+    const file = `test-results/level-check-${ui}.png`;
+    fs.mkdirSync('test-results', { recursive: true });
+    if (!fs.existsSync(file)) await page.screenshot({ path: file, fullPage: true });
     return;
   }
   if (how === 'mock') {

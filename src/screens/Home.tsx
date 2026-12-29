@@ -10,7 +10,7 @@ import { currentTarget, sceneKey, update, SUPPORT_LANGS } from '../store';
 import { dueReviews } from '../review';
 import { candidates, pickScene, TUTORIAL_PACK, type SceneCandidate } from '../random/pick';
 import type { ContentIndex } from '../content/types';
-import { lastCheckLabel } from './LevelCheck';
+import { lastCheckLabel } from '../levelcheck/label';
 import { loadFocusIndex } from '../content/loader';
 import { txIn } from '../focus/logic';
 import type { FocusIndex } from '../focus/types';

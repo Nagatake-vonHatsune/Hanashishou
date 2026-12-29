@@ -73,23 +73,36 @@ went public; this replaced the earlier character cameos):
 
 ## Level Check questions (`content/levelcheck/<target>.json`)
 
-One bank per learnt language. Each question has an `id`, a `skill` and a `level`:
-- **Skills:** `words`, `reading` or `situations`.
+One bank per learnt language. The plan (what is asked, how marks turn into a level, what the result may claim) is
+`docs/LEVEL-CHECK.md`: read it before you change a question. Each question has an `id`, a `skill`, a `level` and an `idea`:
+- **Skills:** `words`, `reading`, `listening` or `situations`.
 - **Levels:** `A1` to `C1`.
+- **Idea:** what the question tests, from the list in `src/levelcheck/ideas.ts` (its name is `lc.idea.<id>` in the interface
+  files). The result turns missed ideas into "Work on these first", each with a link to practise.
 
 Other fields:
-- `prompt` (required) and exactly four `options`. **The first option is the right answer**; the screen shuffles them.
-- `passage` (required for reading).
-- `who` (optional for situations: who is speaking).
+- `prompt` and exactly four `options`. **The first option is the right answer**; the screen shuffles them.
+- `form` (words only): absent is a gap; `meaning` closest meaning, `usage` the sentence that uses the word properly, `text` a gap in
+  a short text, `wrong` the sentence with a mistake (no prompt: the first option is the one with the mistake).
+- `kind: "order"` with `order`: accepted sentences, tiles separated by spaces, and no options.
+- `passage` (required for reading); `script` (required for listening: lines with an optional `who`, read by the device's voice and
+  never shown); `who` (optional for situations: who is speaking).
 
-The build needs at least eight questions per skill and level (a level can take four, and the next check avoids the last one's). Pitch Japanese questions at JLPT N5 (A1) to N1 (C1) grammar and vocabulary.
+The build needs 20 questions for each level of words and of listening, 16 for reading and for situations, and at least four ideas in
+each. Pitch Japanese questions at JLPT N5 (A1) to N1 (C1) grammar and vocabulary.
 
 Writing good questions:
 - Wrong options should be clearly wrong to someone at that level. In situations, they can be grammatical but rude, off-topic or the wrong register.
 - Avoid options that are substrings of each other where you can.
-- Keep prompts unique within a bank (the e2e test finds questions by prompt).
-- A new check starts with the questions the student did not meet in their last check (Sam, 12 Dec 2026), so the
+- The right answer must not stand out: not the longest or shortest too often, and not the only reply that asks a question back. The build
+  checks all three.
+- Answer the question yourself with the options shuffled and the key hidden. For reading and listening, try it without the text too.
+- A new check starts with the questions the student did not meet in their last two checks (Sam, 12 Dec 2026), so the
   questions at one skill and level must be of matching difficulty: any of them can stand in for another.
+- No screen may say that the check is certified or its levels proven. A unit test looks for such words.
+- After a change to the rules in `src/levelcheck`, run `npx tsx scripts/levelcheck-sim.ts` and update the figures in the plan.
+- `node scripts/furigana.mjs` rewrites readings that were corrected by hand in `content/targets/ja/furigana.json`: keep the old lines and
+  take only the new ones.
 
 ## Emoji strips
 

@@ -21,7 +21,7 @@ export type Route =
   | { name: 'frameworks' }
   | { name: 'settings' }
   | { name: 'voice' }
-  | { name: 'check'; resultId?: string; from?: string }
+  | { name: 'check'; resultId?: string; from?: string; target?: LinkTarget }
   | { name: 'games'; game?: string }
   | { name: 'progress'; report: boolean }
   | { name: 'phrases' }
@@ -87,7 +87,7 @@ export function parseRoute(hash: string): Route {
     case 'games':
       return { name: 'games', game: parts[1] };
     case 'check':
-      return { name: 'check', resultId: parts[1], from: q.get('from') ?? undefined };
+      return { name: 'check', resultId: parts[1], from: q.get('from') ?? undefined, ...(!parts[1] && parseLink(hash).target ? { target: parseLink(hash).target } : {}) };
     case 'katakata':
       return { name: 'katakata', ui: q.get('ui') ?? undefined };
     case 'exam':
