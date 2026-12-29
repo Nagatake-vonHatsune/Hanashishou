@@ -1,6 +1,6 @@
 // Student profiles, the class record and its reports (src/store/students.ts, src/classlog, src/classrecord). Names are invented.
 import { beforeEach, describe, expect, it } from 'vitest';
-import { classAnswer, classActivity, classAutoStart, classCover, classEnd, classesOf, classNow, classPause, classStart, loadClass, resetClass } from '../../src/classlog';
+import { classAnswer, classActivity, classAutoStart, classCover, classEnd, classesOf, classNow, classPause, classResult, classStart, loadClass, resetClass } from '../../src/classlog';
 import { classFocus, classMixed, itemWords } from '../../src/classlog/items';
 import { levelsFor, studentProgress } from '../../src/classlog/report';
 import { readBundle, bundle, packRecords, unpackRecords } from '../../src/classrecord/link';
@@ -188,6 +188,15 @@ describe('to Kata-Kata and the reports', () => {
     expect(text).toContain('B1');
     expect(text).not.toContain('undefined');
     expect(text).not.toContain('Semakan Tahap untuk'); // one check has been done, so the next steps do not ask for a first
+  });
+  it('a Level Check in a class is one line in the record, with its result and without its questions', async () => {
+    classStart(T0);
+    classActivity({ kind: 'check', ref: 'level:en', title: { en: 'Level check', ja: 'レベルチェック', ms: 'Semakan tahap' } });
+    classResult({ right: 14, total: 20, label: '≈ B1' });
+    const out = await classEnd(T0 + 20 * MIN);
+    expect(out?.record.activities).toHaveLength(1);
+    expect(out?.record.activities[0]).toMatchObject({ kind: 'check', mistakes: [], result: { right: 14, total: 20 } });
+    expect(JSON.stringify(classDoc({ record: out!.record, student: 'Student A', lang: 'en', detail: true }))).toContain('≈ B1 · 14/20');
   });
   it('addresses', () => {
     expect(parseRoute('#/students')).toEqual({ name: 'students', id: undefined, cls: undefined });

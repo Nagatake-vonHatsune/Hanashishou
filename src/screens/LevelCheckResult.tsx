@@ -7,7 +7,7 @@ import { t, cl } from '../i18n';
 import { Mascot } from '../mascot/Mascot';
 import { initialLevel } from '../level';
 import { currentTarget, update, type LevelCheckRecord, type TaskMarks } from '../store';
-import { levelName, PASS_SKILL, type LevelIndex } from '../levelcheck';
+import { LENGTHS, levelName, PASS_SKILL, type LevelIndex } from '../levelcheck';
 import { compare, gaps, gapsSince, latestMarks, levelRecords, MAX_GAPS, MAX_NEXT, nextUp, taskShown } from '../levelcheck/diagnose';
 import { practiceFor } from '../levelcheck/ideas';
 import { levelLabel } from '../levelcheck/label';
@@ -28,7 +28,7 @@ export function CheckResult({ record }: { record: LevelCheckRecord }) {
         {checkpoint ? <CheckpointPart record={record} /> : <LevelPart record={record} />}
         {record.ideas && <Ideas record={record} />}
         <Tasks record={record} />
-        <p class="honest" data-testid="lc-honest">ℹ️ {t('lc.honest', { n: record.asked })}{record.heard ? ` ${t('lc.honest.hear')}` : ''}</p>
+        <p class="honest" data-testid="lc-honest">ℹ️ {t('lc.honest', { n: record.asked })}{record.parts?.listening ? ` ${t('lc.honest.hear')}` : ''}</p>
       </article>
       <div class="row actions">
         <a class="btn" href={href.check()}>{t('lc.retake')}</a>
@@ -44,9 +44,12 @@ const Scale = ({ level }: { level: LevelIndex }) => (
   </span>
 );
 
+/** Fewer answers than the shortest check asks (the learner ended it early): the level is little more than a guess. */
+const FEWEST = 3 * LENGTHS.quick.min;
+
 /** Why a skill has no level in this record. */
 const missing = (record: LevelCheckRecord, k: CheckSkill) =>
-  t(k === 'listening' && !record.heard && record.purpose ? 'lc.notHeard' : record.length === 'quick' && (k === 'reading' || k === 'listening') ? 'lc.notInQuick' : k === 'listening' ? 'lc.notHeard' : 'lc.notAnswered');
+  t(k === 'listening' && !record.heard ? 'lc.notHeard' : record.length === 'quick' && record.purpose !== 'checkpoint' && k === (record.heard ? 'reading' : 'listening') ? 'lc.notInQuick' : 'lc.notAnswered');
 
 /** How sure one skill's level is: clear when it stands alone, likely when it leads well, otherwise on the border. */
 function sureness(p: NonNullable<LevelCheckRecord['possible']>[CheckSkill], level: LevelIndex): string {
@@ -80,6 +83,7 @@ function LevelPart({ record }: { record: LevelCheckRecord }) {
           <div class="value" data-testid="lc-overall">{levelLabel(record.overall)}</div>
         </div>
       </section>
+      {record.purpose && record.asked < FEWEST && <p class="framing" data-testid="lc-few">🦁 {t('lc.result.few', { n: record.asked })}</p>}
       <p>{t(`lc.cefr.${name ?? 'pre'}`)}</p>
 
       <section data-testid="lc-profile">
@@ -238,7 +242,7 @@ function Ideas({ record }: { record: LevelCheckRecord }) {
           <ul class="lc-skills">{own.map((id) => row(id, t('lc.ideas.missed', { n: record.ideas![id].m, total: record.ideas![id].n })))}</ul>
         </>
       ) : (
-        <p>{t('lc.ideas.none')}</p>
+        <p>{t(record.verdict && record.verdict !== 'reached' ? 'lc.ideas.parts' : 'lc.ideas.none')}</p>
       )}
       {up.length > 0 && (
         <>

@@ -74,6 +74,9 @@ After a right answer the learner says whether they knew it; a guess counts as ha
 - A skill ends when one level is likely enough (75%, 85% or 92%) and has been shown: at least 2, 3 or 5 questions at that level
   with 60% of the points. Otherwise it ends at the longest number of questions.
 - A level that the answers at that level do not support is never reported; the next one down is.
+- In a class, the class record holds one line for the check: its purpose and its result. The questions stay out of the record, the
+  student's mistakes and the homework, so that they can still measure something next time. A checkpoint appears in a student's report
+  as the level asked about and whether it was reached («A2: not yet»), never as a level found.
 - **Overall** is the middle skill, or the lower of the two in the middle. The profile by skill is shown first-class beside it, because
   a learner is often B1 in one skill and A2 in another.
 

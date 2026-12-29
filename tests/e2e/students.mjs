@@ -129,6 +129,21 @@ try {
     }
     await page.waitForTimeout(100);
   }
+  // A checkpoint in class: one line with its result, and none of its questions.
+  await to(page, '#/check');
+  await page.getByTestId('lc-purpose-checkpoint').click();
+  await page.getByTestId('lc-length-quick').click();
+  await page.getByTestId('lc-aim-A2').click();
+  await page.getByTestId('lc-start').click();
+  for (let i = 0; i < 40; i++) {
+    const q = page.getByTestId('lc-question');
+    await page.locator('[data-testid=lc-question], [data-testid=lc-result]').first().waitFor();
+    if (!(await q.count())) break;
+    const id = await q.getAttribute('data-item');
+    await page.getByTestId('lc-unsure').click();
+    await page.waitForFunction((was) => document.querySelector('[data-testid=lc-result]') || (document.querySelector('[data-testid=lc-question]') && document.querySelector('[data-testid=lc-question]').getAttribute('data-item') !== was), id);
+  }
+  await page.getByTestId('lc-result').waitFor();
   await page.waitForTimeout(500);
   await page.reload();
   await page.getByTestId('rec-bar').waitFor();
@@ -140,6 +155,8 @@ try {
   const round = rec.activities.find((a) => a.ref === 'focus:tenses');
   check(!!round && wrong > 0 && round.asked >= wrong && round.mistakes.length === wrong, `the grammar round is in the record (${round?.right} of ${round?.asked}, ${round?.mistakes.length} mistakes)`);
   check(rec.activities.some((a) => a.kind === 'episode'), 'so is the story');
+  const lc = rec.activities.filter((a) => a.kind === 'check');
+  check(lc.length === 1 && lc[0].result?.label?.en === 'A2: not yet' && lc[0].result.right === 0 && !lc[0].mistakes.length, 'the checkpoint is one line with its result, without its questions');
   check(!JSON.stringify(rec).includes('Student A'), 'the record holds no name');
   // Redo my mistakes keeps one entry for an idea, with the questions missed on it.
   const redo = (await mine(page, 'mistakes')).flatMap((m) => [`${m.focusPack}/${m.unitId}`, ...(m.missed ?? [])]);
