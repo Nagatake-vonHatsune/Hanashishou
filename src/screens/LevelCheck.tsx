@@ -4,9 +4,8 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadCheckBank } from '../content/loader';
-import { t } from '../i18n';
-import { tIn } from '../i18n';
-import { classAnswer, classResult } from '../classlog';
+import { t, tIn } from '../i18n';
+import { classResult } from '../classlog';
 import { inEvery, ui3, useClassActivity } from '../classlog/screens';
 import { Mascot } from '../mascot/Mascot';
 import { currentVoice, say, sayTurns, stopAll } from '../app/say';
@@ -61,6 +60,8 @@ function CheckRun() {
     });
   }, [target]);
   useEffect(() => stopAll, []);
+  // In a class the record says that a check was taken and how it went. Its questions stay out of the mistakes and the homework,
+  // so that they can still measure something next time.
   useClassActivity(state ? { kind: 'check', ref: `level:${target}`, title: ui3('lc.title') } : null);
 
   // What the start screen has chosen.
@@ -138,7 +139,7 @@ function CheckRun() {
           <a class="icon-btn" href={href.home()} aria-label={t('common.home')}>←</a>
           <h1>📏 {t('lc.title')}</h1>
         </header>
-        <Mascot line={t('lc.mascot.intro')} />
+        <Mascot line={t(purpose === 'checkpoint' ? 'lc.mascot.checkpoint' : 'lc.mascot.intro')} />
         {unfinished && (
           <section class="card lc-resume">
             <button type="button" class="btn primary wide" data-testid="lc-resume" onClick={() => advance(unfinished)}>▶ {t('lc.resume')}</button>
@@ -221,17 +222,8 @@ function CheckRun() {
   const pct = Math.round(progressOf(state) * 100);
   const done = state.answers.filter((a) => a.skill === skill).length;
   // Picking an answer asks how sure the student is (not in a checkpoint); "Not sure" counts as wrong straight away.
-  // For a class record: the question with its answer, and what was picked (null: «Not sure»).
-  const note = (right: boolean, said: string | null) => {
-    const best = item.kind === 'order' ? item.order![0] : item.options[0];
-    const text = item.prompt.includes('___') ? item.prompt.replace('___', best) : item.prompt || best;
-    classAnswer({ id: `level:${item.id}`, ok: right, text, answer: said, ...(text === best ? {} : { right: best }) });
-  };
   const mark = (right: boolean) => (checkpoint ? advance(answer(state, item, right)) : setPending(right));
-  const choose = (i: number | null) => {
-    note(i === shuffled.answer, i === null ? null : shuffled.options[i]);
-    return i === null ? advance(answer(state, item, false, false)) : mark(i === shuffled.answer);
-  };
+  const choose = (i: number | null) => (i === null ? advance(answer(state, item, false, false)) : mark(i === shuffled.answer));
   const rate = (sure: boolean) => advance(answer(state, item, !!pending, sure));
   const form = item.form && item.form !== 'gap' ? item.form : undefined;
 
@@ -288,7 +280,7 @@ function CheckRun() {
           </div>
         </div>
       ) : item.kind === 'order' ? (
-        <OrderQuestion key={item.id} tiles={tiles} lang={target} onDone={(placed) => { const ok = orderCorrect(item, placed); note(ok, placed.join(' ')); mark(ok); }} onUnsure={() => choose(null)} />
+        <OrderQuestion key={item.id} tiles={tiles} lang={target} onDone={(placed) => mark(orderCorrect(item, placed))} onUnsure={() => choose(null)} />
       ) : (
         <div class="lc-options" lang={target}>
           {shuffled.options.map((o, i) => (

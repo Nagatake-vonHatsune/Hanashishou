@@ -238,7 +238,7 @@ function Ideas({ record }: { record: LevelCheckRecord }) {
           <ul class="lc-skills">{own.map((id) => row(id, t('lc.ideas.missed', { n: record.ideas![id].m, total: record.ideas![id].n })))}</ul>
         </>
       ) : (
-        <p>{t('lc.ideas.none')}</p>
+        <p>{t(record.verdict && record.verdict !== 'reached' ? 'lc.ideas.parts' : 'lc.ideas.none')}</p>
       )}
       {up.length > 0 && (
         <>
