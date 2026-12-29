@@ -38,7 +38,9 @@ export type Route =
   | { name: 'arena'; place?: string; partner?: string; from?: string }
   /** Class lessons: #/class, or #/class/<pack>/<chapter>/<part> (src/classlesson/plan.ts); …/print[/<kind>[-v]] is its booklet
    *  (src/screens/ClassPrint.tsx; print is '' for the default student copy). */
-  | { name: 'class'; id?: string; print?: string };
+  | { name: 'class'; id?: string; print?: string }
+  /** The quick class: #/quick, then …/plan, …/now, …/cards/<step> and …/done (src/screens/QuickClass.tsx). */
+  | { name: 'quick'; view?: string; step?: number };
 
 /** The query string of a hash route (after the first "?"). */
 const hashQuery = (hash: string) => {
@@ -100,6 +102,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'arena', place: parts[1], partner: parts[2], from: q.get('from') ?? undefined };
     case 'class':
       return { name: 'class', id: parts.length >= 4 ? parts.slice(1, 4).join('/') : undefined, ...(parts.length >= 5 && parts[4] === 'print' ? { print: parts[5] ?? '' } : {}) };
+    case 'quick':
+      return { name: 'quick', view: parts[1], ...(parts[1] === 'cards' ? { step: Number(parts[2]) || 0 } : {}) };
     case 'focus':
       {
       const link = parseLink(hash);
@@ -152,6 +156,8 @@ export const href = {
   /** Class lessons: #/class, or one lesson by its id «<pack>/<chapter>/<part>». */
   classLesson: (id?: string) => `#/class${id ? '/' + id.split('/').map(encodeURIComponent).join('/') : ''}`,
   classPrint: (id: string, arg?: string) => `#/class/${id.split('/').map(encodeURIComponent).join('/')}/print${arg ? '/' + arg : ''}`,
+  /** The quick class: its start page, or one of its screens. */
+  quick: (view?: 'plan' | 'now' | 'done') => `#/quick${view ? `/${view}` : ''}`,
   games: (game?: string) => `#/games${game ? `/${encodeURIComponent(game)}` : ''}`,
   check: (opts: { resultId?: string; from?: string } = {}) =>
     `#/check${opts.resultId ? `/${encodeURIComponent(opts.resultId)}` : ''}${opts.from ? `?from=${encodeURIComponent(opts.from)}` : ''}`,

@@ -1119,6 +1119,32 @@ mark.focus-sound { font-weight: 700; }
 .class-list .class-item { width: 100%; }
 .class-chip { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60; padding: 10px 14px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; box-shadow: 0 2px 10px rgb(0 0 0 / 25%); }
 
+/* The quick class (Sam, 29 Dec 2026; src/screens/QuickClass.tsx). */
+.quick-form { display: grid; gap: 12px; }
+.quick-choice { display: grid; gap: 4px; }
+.quick-choice .chip { min-height: 44px; }
+.quick-parts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.quick-part h2 { font-size: 1.05rem; margin: 0; }
+.quick-part ul { margin: 6px 0; padding-left: 1.2em; }
+.quick-part-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.quick-swap { flex-wrap: wrap; align-items: center; margin-top: 6px; }
+.quick-swap select { font: inherit; max-width: 100%; }
+.quick-whole { text-align: right; margin: 0; }
+.quick-of { margin-left: auto; font-variant-numeric: tabular-nums; }
+.quick-card { min-height: 9em; display: flex; flex-direction: column; justify-content: center; gap: 0.6em; }
+.quick-big { font-size: 1.5em; line-height: 1.4; margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+.quick-front p { font-size: 1.25em; }
+.quick-up { color: var(--accent-text); }
+.quick-example { font-size: 1.1em; }
+.quick-say { font-size: 0.7em; vertical-align: middle; }
+.quick-words { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(9em, 1fr)); gap: 0.6em; }
+.quick-words li { border: 1px solid var(--line); border-radius: 12px; padding: 0.5em 0.8em; }
+.quick-words strong { font-size: 1.25em; overflow-wrap: anywhere; }
+.quick-scenes { margin: 0.4em 0 0; padding-left: 1.4em; }
+.quick-plain { font-size: 4em; text-align: center; margin: 0; }
+.quick-covered { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.quick-covered li { display: flex; flex-direction: column; }
+
 /* role-plays (src/screens/RolePlay.tsx) and the help-level picker (src/aid) */
 .aid-picker { display: grid; gap: 6px; }
 .roleplay .chips { margin: 4px 0; }

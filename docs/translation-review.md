@@ -1811,6 +1811,108 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `next.why.episode` | Go on with this chapter: {name}. | この章を続けます：{name} | Continue this chapter: {name} | Teruskan bab ini: {name}. |
 | `next.why.chapter` | From another chapter: {name}. | 別の章から：{name} | From a different chapter: {name} | Daripada bab lain: {name}. |
 | `next.complete` | Chapter complete: {name}! | この章は完了です：{name} | This chapter is complete: {name} | Bab selesai: {name}! |
+| `quick.title` | Quick class | クイック授業 |  | Kelas kilat |
+| `quick.lead` | Choose the length and the pace. The app puts together a revision class of mixed exercises and speaking tasks, a new one each time. | 時間とペースを選ぶと、復習の授業ができます。いろいろな練習と話す活動を組み合わせ、毎回ちがう内容になります。 | Choose the time and the pace and a revision class is ready. Various exercises and speaking activities are combined, and the content is different every time. | Pilih tempoh dan rentak. Aplikasi menyusun satu kelas ulang kaji dengan latihan campuran dan tugasan bertutur, yang baharu setiap kali. |
+| `quick.minutes` | How long? | 授業の時間 |  | Berapa lama? |
+| `quick.pace` | Pace | ペース |  | Rentak |
+| `quick.pace.gentle` | Gentle | ゆっくり |  | Perlahan |
+| `quick.pace.steady` | Steady | ふつう |  | Sederhana |
+| `quick.pace.brisk` | Brisk | テンポよく |  | Pantas |
+| `quick.paceAbout.gentle` | Fewer parts, with more time for each question and for talking about it. | パートを少なくし、一問ずつ時間をかけて、話し合う時間もとります。 | Fewer parts, with time for each question and also time to discuss. | Kurang bahagian, dengan lebih masa untuk setiap soalan dan untuk berbincang. |
+| `quick.paceAbout.steady` | A new part about every ten minutes. | 10分ほどごとに次のパートへ進みます。 | We go on to the next part about every 10 minutes. | Bahagian baharu kira-kira setiap sepuluh minit. |
+| `quick.paceAbout.brisk` | Many short parts and quick questions, for a class that likes to move. | 短いパートをたくさん、問題もテンポよく。どんどん進みたいクラス向けです。 | Many short parts, and the questions go at a good tempo too. For classes that want to move on quickly. | Banyak bahagian pendek dan soalan pantas, untuk kelas yang suka bergerak laju. |
+| `quick.focus` | More of | 多めにするもの |  | Lebihkan |
+| `quick.focus.balanced` | A bit of everything | バランスよく |  | Sedikit semuanya |
+| `quick.focus.speaking` | Speaking | 話す |  | Bertutur |
+| `quick.focus.grammar` | Grammar | 文法 |  | Tatabahasa |
+| `quick.focus.words` | Words | 単語 |  | Kosa kata |
+| `quick.focus.input` | Reading & listening | 読む・聞く |  | Membaca & mendengar |
+| `quick.make` | Make the class | 授業を作る |  | Susun kelas |
+| `quick.nothing` | There is nothing to put in a class yet. | まだ授業にできる内容がありません。 | There is no content yet that can be made into a class. | Belum ada bahan untuk disusun menjadi kelas. |
+| `quick.start` | Start the class | 授業を始める |  | Mulakan kelas |
+| `quick.back` | Back to the class | 授業に戻る |  | Kembali ke kelas |
+| `quick.planNote` | Swap any part that does not suit, now or during the class. | 合わないパートは、今でも授業中でも入れ替えられます。 | Parts that do not suit can be swapped, now or during the class. | Tukar mana-mana bahagian yang tidak sesuai, sekarang atau semasa kelas. |
+| `quick.another` | Another one | 別のものに |  | Yang lain |
+| `quick.makeOther` | Make a different class | 別の授業を作る |  | Susun kelas yang lain |
+| `quick.whole` | Whole class {a} / {b}:00 | 授業全体 {a} / {b}:00 |  | Seluruh kelas {a} / {b}:00 |
+| `quick.still` | {n} min planned after this part | このパートのあと{n}分の予定 |  | {n} minit dirancang selepas bahagian ini |
+| `quick.seePlan` | See the whole class | 授業全体を見る |  | Lihat seluruh kelas |
+| `quick.endEarly` | End the class here | ここで授業を終える |  | Tamatkan kelas di sini |
+| `quick.finish` | Finish the class | 授業を終える |  | Tamatkan kelas |
+| `quick.done` | Class finished! | 授業おわり！ |  | Kelas tamat! |
+| `quick.covered` | What we did | やったこと |  | Apa yang kita buat |
+| `quick.goOver` | Go over again next time | 次回もう一度 |  | Ulang lagi lain kali |
+| `quick.close` | Close the class | 授業を閉じる |  | Tutup kelas |
+| `quick.new` | Make another class | もう一つ授業を作る |  | Susun satu kelas lagi |
+| `quick.part.warmup` | Warm-up | ウォームアップ |  | Memanaskan badan |
+| `quick.part.recall` | Words again | 単語の復習 |  | Ulang kosa kata |
+| `quick.part.listen` | Listening | 聞く |  | Mendengar |
+| `quick.part.read` | Reading | 読む |  | Membaca |
+| `quick.part.drill` | Grammar drill | 文法ドリル |  | Latih tubi tatabahasa |
+| `quick.part.build` | Build sentences | 文を作る |  | Bina ayat |
+| `quick.part.speak` | Speaking | 話す |  | Bertutur |
+| `quick.part.act` | Act it out | 演じる |  | Lakonan |
+| `quick.part.game` | Game | ゲーム |  | Permainan |
+| `quick.part.break` | Break | 休憩 |  | Rehat |
+| `quick.part.check` | Exit check | 確認テスト |  | Semakan akhir |
+| `quick.tip.listen` | Listen once without the text and ask what they caught. Listen again, then answer. | まず文字を見ないで一度聞き、わかったことを聞きます。もう一度聞いてから答えます。 | First listen once without looking at the text, and ask what they understood. Listen once more, then answer. | Dengar sekali tanpa teks dan tanya apa yang mereka tangkap. Dengar lagi, kemudian jawab. |
+| `quick.tip.read` | Read it silently first, then aloud in turns. Ask for the answer and the line that proves it. | はじめに黙読、次に順番に音読します。答えと、そうわかる行を言ってもらいます。 | First read silently, then read aloud in turn. Have them say the answer and the line that shows it. | Baca senyap dahulu, kemudian kuat-kuat secara bergilir. Minta jawapan dan baris yang membuktikannya. |
+| `quick.tip.drill` | Agree on an answer before you tap it, and ask why. A round is short: play it twice if they are not sure. | 押す前に答えを相談して決め、理由も聞きます。一回は短いので、あやしいところは二回やりましょう。 | Before pressing, discuss and decide the answer, and ask the reason too. One round is short, so do the doubtful ones twice. | Sepakat dahulu sebelum menekan jawapan, dan tanya sebabnya. Satu pusingan pendek: main dua kali jika masih goyah. |
+| `quick.tip.speak` | Let them finish before you correct. Note one good sentence and one to fix, and go over both at the end of the card. | 話し終わるまで直さずに聞きます。よかった文と直したい文を一つずつメモし、カードの最後に取り上げます。 | Listen without correcting until they finish speaking. Note one good sentence and one you want to correct, and take them up at the end of the card. | Biar mereka habis bercakap sebelum membetulkan. Catat satu ayat yang baik dan satu untuk dibaiki, dan bincangkan kedua-duanya pada akhir kad. |
+| `quick.tip.break` | A few minutes off. Press Next part when everybody is back. | 少し休みましょう。みんな戻ったら「次のパート」を押します。 | Let's rest a little. When everyone is back, press «Next part». | Berehat beberapa minit. Tekan Bahagian seterusnya apabila semua sudah kembali. |
+| `quick.talk.hello` | Hello again | こんにちは、また会いましたね | Hello, we meet again | Jumpa lagi |
+| `quick.talk.chain` | Story chain | リレー話 | Relay story | Cerita berantai |
+| `quick.talk.explain` | Explain the word | どんな単語？ | What kind of word? | Terangkan katanya |
+| `quick.talk.truths` | True or not? | 本当？うそ？ | True? A lie? | Betul atau tidak? |
+| `quick.talk.minute` | One minute on … | 1分スピーチ | One-minute speech | Satu minit tentang … |
+| `quick.talk.retell` | Tell the story again | お話をもう一度 | The story once more | Ceritakan semula |
+| `quick.talk.change` | Change one thing | 一つ変えて演じよう | Change one thing and act it out | Ubah satu perkara |
+| `quick.talk.wrap` | One to take home | 今日の一文 | Today's one sentence | Satu untuk dibawa pulang |
+| `quick.how.hello` | Greet each other in {language}. Then ask two questions about the week, and ask one thing more about an answer. | {language}であいさつします。次に、今週のことを二つ質問し、答えについてもう一つ聞きましょう。 | Greet each other in {language}. Next, ask two questions about this week, and ask one more thing about the answer. | Beri salam dalam {language}. Kemudian tanya dua soalan tentang minggu ini, dan tanya satu perkara lagi tentang jawapannya. |
+| `quick.how.chain` | Tell one story together with all of these words. Each person adds one sentence. | この単語を全部使って、一つの話を作ります。一人一文ずつ続けましょう。 | Use all these words and make one story. Continue with one sentence each. | Ceritakan satu cerita bersama-sama dengan semua kata ini. Setiap orang menambah satu ayat. |
+| `quick.how.explain` | One person looks at the word and explains it in {language} without saying it. The others guess. | 一人が単語を見て、その単語を言わずに{language}で説明します。ほかの人が当てます。 | One person looks at the word and explains it in {language} without saying the word. The others guess. | Seorang melihat kata itu dan menerangkannya dalam {language} tanpa menyebutnya. Yang lain meneka. |
+| `quick.how.minute` | Talk about this for one minute in {language}: what you think, one reason, one example. Notes are fine; reading is not. | これについて{language}で1分話します。意見、理由を一つ、例を一つ。メモは見てもいいですが、読み上げないようにします。 | Talk about this for 1 minute in {language}. An opinion, one reason, one example. You may look at notes, but do not read them aloud. | Bercakap tentang ini selama satu minit dalam {language}: pendapat anda, satu sebab, satu contoh. Nota dibenarkan; membaca tidak. |
+| `quick.how.change` | Play this conversation without reading it. Then change one thing (the place, the time, the problem) and play it again. | この会話を、見ないで演じます。次に、場所・時間・困りごとなど一つを変えて、もう一度演じましょう。 | Act out this conversation without looking. Next, change one thing, such as the place, the time or the trouble, and act it out once more. | Lakonkan perbualan ini tanpa membacanya. Kemudian ubah satu perkara (tempat, masa, masalah) dan lakonkan sekali lagi. |
+| `quick.how.wrap` | Everybody says one sentence in {language} that they will use this week, and one thing to practise at home. | 一人ずつ、今週使う{language}の文を一つと、家で練習することを一つ言います。 | Each person says one {language} sentence they will use this week and one thing they will practise at home. | Setiap orang menyebut satu ayat dalam {language} yang akan digunakan minggu ini, dan satu perkara untuk dilatih di rumah. |
+| `quick.showWord` | Show the word to one person | 一人だけに見せる |  | Tunjukkan kata kepada seorang |
+| `quick.showHelp` | Show help | ヒントを見る |  | Tunjukkan bantuan |
+| `quick.hideHelp` | Hide help | ヒントを隠す |  | Sembunyikan bantuan |
+| `quick.scenes` | The scenes of the story | お話の場面 |  | Babak-babak cerita |
+| `quick.listen` | The app cannot hear this one: you are the judge. Mark it, or just go on. | ここはアプリでは採点できません。先生が聞いて、印をつけるか、そのまま進んでください。 | The app cannot mark this part. The teacher listens and puts a mark, or just goes on. | Aplikasi tidak dapat mendengar bahagian ini: anda hakimnya. Tandakan, atau teruskan sahaja. |
+| `quick.mark` | How did it go? | どうでしたか |  | Bagaimana hasilnya? |
+| `quick.good` | Went well | よくできた |  | Berjalan baik |
+| `quick.onceMore` | Go over again | もう一度やる | Do it once more | Ulang lagi |
+| `quick.nextCard` | Next card | 次のカード |  | Kad seterusnya |
+| `quick.cardsN` | {n} cards | カード{n}枚 |  | {n} kad |
+| `quick.home.sub` | A revision class made for you: choose the length and pace | 時間とペースを選ぶだけの復習授業 | A revision class where you only choose the time and the pace | Kelas ulang kaji yang disusun untuk anda: pilih tempoh dan rentak |
+| `quick.level` | Level | レベル |  | Tahap |
+| `quick.topic` | About | 話題 |  | Tentang |
+| `quick.topic.any` | Anything | 何でも |  | Apa-apa sahaja |
+| `quick.topic.everyday` | Everyday life | 毎日の生活 |  | Kehidupan harian |
+| `quick.topic.work` | Work | 仕事 |  | Kerja |
+| `quick.topic.social` | Friends & people | 人とのつきあい |  | Kawan & pergaulan |
+| `quick.freshNote` | What the last two classes used is left out while there is something else to choose. What this learner got wrong, and episodes already played, come up more often. | 前の2回の授業で使ったものは、ほかに選べるものがある間は出ません。この学習者がまちがえたものと、もうプレイしたエピソードは出やすくなります。 | What was used in the last two classes does not come up while there is something else to choose. What this learner got wrong and episodes already played come up more easily. | Bahan daripada dua kelas terakhir tidak digunakan selagi ada pilihan lain. Perkara yang pernah salah dan episod yang sudah dimainkan oleh pelajar ini lebih kerap muncul. |
+| `quick.continue` | Back to the class, part {n} of {total} | 授業に戻る（パート{n}／{total}） |  | Kembali ke kelas, bahagian {n} daripada {total} |
+| `quick.changeKind` | Change what part {n} is | パート{n}の種類を変える |  | Tukar jenis bahagian {n} |
+| `quick.noOther` | There is no other one with these choices. | この条件ではほかのものがありません。 | There is nothing else under these conditions. | Tiada yang lain dengan pilihan ini. |
+| `quick.classNote` | Starting the class turns class view on: big text, and the Focus steps, role-plays and free talk record nothing. The games, the exam practice and the episodes still count for this device's learner. The phone view comes back when the class is closed, if it was on before. | 授業を始めるとクラス表示になります。文字が大きくなり、集中練習・ロールプレイ・フリートークは記録されません。ゲーム・試験対策・エピソードは、この端末の学習者の記録に入ります。もともとスマホ表示だった場合は、授業を閉じると元に戻ります。 | When the class starts, the class view comes on. The text gets bigger, and focus practice, role-play and free talk are not recorded. Games, exam practice and episodes go into the record of the learner on this device. If it was the phone view to begin with, it goes back when the class is closed. | Memulakan kelas menghidupkan paparan kelas: teks besar, dan langkah Fokus, main peranan serta bual bebas tidak merekodkan apa-apa. Permainan, latihan peperiksaan dan episod masih dikira untuk pelajar pada peranti ini. Paparan telefon kembali apabila kelas ditutup, jika itu yang digunakan sebelumnya. |
+| `quick.keys` | Keys: 1 to 4 open a step, → or the clicker moves to the next part. On a card: → or R shows the answer, then → goes on; 1 went well, 2 go over again. | キー：1〜4でステップを開く、→かクリッカーで次のパートへ。カードでは→かRで答えを表示し、→で次へ。1はよくできた、2はもう一度やる。 | Keys: 1 to 4 open a step, → or the clicker goes to the next part. On a card, → or R shows the answer, and → goes on. 1 is done well, 2 is do it again. | Kekunci: 1 hingga 4 membuka langkah, → atau alat klik ke bahagian seterusnya. Pada kad: → atau R menunjukkan jawapan, kemudian → untuk terus; 1 berjalan baik, 2 ulang lagi. |
+| `quick.showAnswer` | Show the answer | 答えを見る |  | Tunjukkan jawapan |
+| `quick.changed` | What changed | 変わったところ |  | Apa yang berubah |
+| `quick.tip.warmup` | Keep it light and quick. Everybody says something in the first two minutes. | 軽く、短く。最初の2分で全員が何か話すようにします。 | Light and short. Make sure everyone says something in the first 2 minutes. | Santai dan cepat. Semua orang bercakap dalam dua minit pertama. |
+| `quick.tip.recall` | Let the class answer aloud before you show it. Come back to a missed word a few cards later: ask for it in a sentence. | 答えを見せる前に、声に出して答えてもらいます。出てこなかった単語は、少しあとで文にして言ってもらいましょう。 | Before showing the answer, have them answer aloud. For words that did not come out, have them say them in a sentence a little later. | Biar kelas menjawab dengan kuat sebelum anda menunjukkannya. Kembali kepada kata yang terlepas selepas beberapa kad: minta satu ayat dengannya. |
+| `quick.tip.build` | The class gives you the order and you tap the pieces. Then someone changes one word and says a new sentence. | クラスが順番を言い、先生がタイルを押します。そのあと、一語変えて新しい文を言ってもらいます。 | The class says the order and the teacher presses the tiles. After that, have someone change one word and say a new sentence. | Kelas memberitahu susunannya dan anda menekan jubinnya. Selepas itu seorang menukar satu kata dan menyebut ayat baharu. |
+| `quick.tip.act` | Go through it once with full help. Then turn the help down, or do it without the screen. With one student, you play the other person. | 一度、ヒントありで通します。次にヒントを減らすか、画面を見ないでやってみます。生徒が一人のときは、先生が相手役をします。 | Go through it once with hints. Next, reduce the hints, or do it without looking at the screen. When there is one student, the teacher plays the other person. | Lalui sekali dengan bantuan penuh. Kemudian kurangkan bantuan, atau buat tanpa melihat skrin. Dengan seorang pelajar, anda menjadi orang yang satu lagi. |
+| `quick.tip.game` | Two teams, or the student against the clock. Winners say one sentence with a word from the game. | 2チーム対抗、または時間との勝負。勝った人は、ゲームに出た単語で文を一つ言います。 | Two teams against each other, or against the clock. The winner says one sentence with a word from the game. | Dua pasukan, atau pelajar melawan masa. Pemenang menyebut satu ayat dengan kata daripada permainan. |
+| `quick.tip.check` | Words and lines from today. Everybody writes the answer before you show it. End with the last card: one sentence each to take home. | 今日の単語と言い方です。答えを見せる前に全員が書きます。最後のカードで、持ち帰る文を一人一つ言って終わります。 | Today's words and ways of saying things. Everyone writes before the answer is shown. End with the last card, with each person saying one sentence to take home. | Kata dan ayat hari ini. Semua orang menulis jawapan sebelum anda menunjukkannya. Akhiri dengan kad terakhir: satu ayat seorang untuk dibawa pulang. |
+| `quick.talk.words` | Say the word | 単語を言おう | Let's say the word | Sebut katanya |
+| `quick.talk.better` | Say it better | もっとよく言おう | Let's say it better | Sebut dengan lebih baik |
+| `quick.talk.today` | Today's words and lines | 今日の単語と言い方 | Today's words and ways of saying things | Kata dan ayat hari ini |
+| `quick.how.words` | Read the meaning. Say the word, then say a sentence with it. | 意味を読んで、その単語を言います。次に、その単語で文を一つ言いましょう。 | Read the meaning and say the word. Next, say one sentence with that word. | Baca maksudnya. Sebut katanya, kemudian sebut satu ayat dengannya. |
+| `quick.how.better` | This line works. Say it in a better way for the same person: more polite, clearer or more natural. Then compare with the next level. | この言い方でも通じます。同じ相手に、もっと丁寧に、はっきりと、または自然に言ってみましょう。そのあと、次のレベルの言い方と比べます。 | This way of saying it is understood too. To the same person, try saying it more politely, more clearly or more naturally. Then compare it with the next level's way of saying it. | Ayat ini boleh digunakan. Sebut dengan cara yang lebih baik kepada orang yang sama: lebih sopan, lebih jelas atau lebih semula jadi. Kemudian bandingkan dengan tahap seterusnya. |
+| `quick.how.truths` | Choose one of these words and say three things about yourself with it: two true, one not. The others ask questions and find the one that is not true. | この中から単語を一つ選び、自分について三つ文を言います。二つは本当、一つはうそ。ほかの人は質問して、うそを見つけます。 | Choose one word from these and say three sentences about yourself. Two are true, one is a lie. The others ask questions and find the lie. | Pilih satu daripada kata ini dan sebut tiga perkara tentang diri anda dengannya: dua betul, satu tidak. Yang lain bertanya dan mencari yang tidak betul. |
+| `quick.how.retell` | Tell this story in your own words: who was there, what went wrong and how it ended. The others add what was left out. | 自分のことばでこの話をします。だれがいて、何が困って、最後はどうなりましたか。ほかの人は、足りないところを足しましょう。 | Tell this story in your own words. Who was there, what was the trouble, and how did it end? The others add what is missing. | Ceritakan kisah ini dengan kata-kata sendiri: siapa yang ada, apa masalahnya dan bagaimana ia berakhir. Yang lain menambah apa yang tertinggal. |
+| `quick.how.today` | Say the word for the meaning, or say the line in a better way. Write it first, then show the answer. | 意味に合う単語を言うか、その文をもっとよく言いましょう。まず書いてから、答えを見ます。 | Say the word that fits the meaning, or say the sentence better. Write first, then look at the answer. | Sebut kata bagi maksud itu, atau sebut ayat itu dengan lebih baik. Tulis dahulu, kemudian tunjukkan jawapan. |
 
 ## shared
 
