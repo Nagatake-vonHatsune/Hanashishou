@@ -40,6 +40,8 @@ Tick each line, and note anything odd with the 💬 feedback code in the app.
 - [ ] Progress report: share it.
 - [ ] Focus class view on a TV over HDMI (or AirPlay): text fills the screen, audio comes through the TV, and a
       presenter clicker (or → and Space) moves through a grammar round, an email and a talk card.
+- [ ] Quick class (Home): make a 30-minute class, run two parts on the TV with a clicker, and come back with the
+      "Back to the class" button each time. The clock and the cards read well from the back of the room.
 - [ ] Phone held sideways for class view: the round fits without scrolling.
 
 ## 6. Links from Kata-Kata

@@ -36,6 +36,8 @@ import { loadVoices } from '../speech';
 import { t } from '../i18n';
 import { watchForPauses } from '../nudge/steps';
 import { ClassLessonScreen, loadClassPlace } from '../screens/ClassLesson';
+import { QuickClass } from '../screens/QuickClass';
+import { quickUnderWay } from '../quickclass/store';
 
 export function App() {
   const [ready, setReady] = useState(false);
@@ -191,13 +193,21 @@ export function App() {
       case 'class':
         screen = <ClassLessonScreen id={route.id} print={route.print} key={`${route.id ?? 'list'}/${route.print ?? ''}`} />;
         break;
+      case 'quick':
+        screen = <QuickClass view={route.view} step={route.step} key={route.view ?? 'setup'} />;
+        break;
       default:
         screen = <Home />;
     }
   const onboarding = !profile.settings.firstRunDone && route.name !== 'play' && route.name !== 'katakata';
   const chipUrl = chip && !onboarding ? chipHref(chip.chip) : null;
   // A step opened from a class lesson: a chip back to the lesson (the place lives in the tab's session storage).
-  const classPlace = !onboarding && route.name !== 'class' && route.name !== 'home' ? loadClassPlace() : null;
+  // A quick class has the same chip; with both in hand, the one opened last keeps it.
+  const inStep = !onboarding && !['class', 'quick', 'home'].includes(route.name);
+  const place = inStep ? loadClassPlace() : null;
+  const quick = inStep ? quickUnderWay() : null;
+  const quickChip = !!quick && (!place || quick.since >= place.since);
+  const classPlace = quickChip ? null : place;
   return (
     <>
       {chipUrl && chip && (
@@ -207,6 +217,9 @@ export function App() {
       )}
       {classPlace && (
         <a class="class-chip" href={href.classLesson(classPlace.id)} data-testid="class-chip">📋 {t('classlesson.back')}</a>
+      )}
+      {quickChip && (
+        <a class="class-chip" href={href.quick('now')} data-testid="quick-chip">⚡ {t('quick.back')}</a>
       )}
       {route.name === 'play' && !askTarget ? screen : <main class="app-main">{screen}</main>}
       {!askTarget && <FlagButton screen={route.name} />}
