@@ -170,6 +170,21 @@ try {
       await shot(`lc-${lang}-progress`);
     }
 
+    // ---------- Ended early: the result says that it is little more than a guess
+    if (lang === 'ms') {
+      await start('place', 'quick');
+      await step(() => false);
+      for (let i = 0; i < 5 && !(await vis(page.getByTestId('lc-result'))); i++) {
+        const was = await page.getByTestId('lc-question').getAttribute('data-item');
+        await page.getByTestId('lc-too-hard').click();
+        await page.waitForFunction((x) => document.querySelector('[data-testid=lc-result]') || document.querySelector('[data-testid=lc-question]')?.getAttribute('data-item') !== x, was);
+      }
+      await page.getByTestId('lc-result').waitFor();
+      check(/only 1 questions?/.test(await page.getByTestId('lc-few').innerText()), 'a check ended early says that its level is little more than a guess');
+      check((await page.locator('[data-skill=listening]').innerText()).includes('Not answered'), 'a part given up reads as not answered');
+      await shot('lc-ended-early');
+    }
+
     // ---------- Checkpoint
     await start('checkpoint', 'quick', 'A2');
     seen.length = 0;
