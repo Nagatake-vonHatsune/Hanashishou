@@ -5,8 +5,9 @@ import { createStore, get, set, clear } from 'idb-keyval';
 import { initialLevel, type LevelState } from '../level';
 import type { EvalResult, SessionRecord } from '../evaluator';
 import type { Note, NotepadMode } from '../notepad';
-import type { Band, CheckSkill, TargetLang } from '../content/types';
-import type { LevelIndex } from '../levelcheck';
+import type { Band, CefrLevel, CheckSkill, TargetLang } from '../content/types';
+import type { CheckOutcome, CheckPurpose, LevelIndex, SavedCheck, Verdict } from '../levelcheck';
+import type { IdeaStat } from '../levelcheck/diagnose';
 import type { SrsState } from '../vocab/scheduler';
 import { migrateIds, RENAMED_EPISODES } from '../content/renamed';
 
@@ -177,6 +178,26 @@ export interface LevelCheckRecord {
   length?: 'quick' | 'standard' | 'thorough';
   start?: number; // the level the climb started at (from the warm-up)
   ids?: string[]; // the questions asked, so the next check starts with others (absent in older records)
+  // From 30 Dec 2026 (src/levelcheck/diagnose.ts); absent in older records.
+  purpose?: CheckPurpose; // absent = place
+  aim?: LevelIndex; // checkpoint: the level checked
+  verdict?: Verdict; // checkpoint only
+  parts?: Partial<Record<CheckSkill, { right: number; total: number }>>;
+  possible?: CheckOutcome['possible']; // the levels each skill could still be
+  ideas?: Record<string, IdeaStat>; // what was asked and missed, by idea
+  heard?: boolean; // false: listening was left out (no voice, or switched off)
+  marks?: TaskMarks[]; // speaking and writing, marked by a person
+}
+
+/** One speaking or writing task, marked against the four statements for its level (2 yes, 1 partly, 0 not yet). */
+export interface TaskMarks {
+  skill: 'speaking' | 'writing';
+  level: CefrLevel;
+  task: number; // 1 or 2 (lc.task.<skill>.<level>.<n>)
+  marks: number[];
+  by: 'teacher' | 'self';
+  at: number;
+  text?: string; // writing only
 }
 
 export interface Profile {
@@ -189,6 +210,7 @@ export interface Profile {
   vocab: Record<string, VocabEntry>;
   vocabStats: Record<string, { right: number; total: number }>; // per quiz mode, for Mixed weighting
   levelChecks: LevelCheckRecord[];
+  checkRun?: SavedCheck | null; // a Level Check left half done, to carry on with
   memory: Partial<Record<TargetLang, Record<string, string>>>; // #remember facts from finished conversations
   phrases: Record<string, SavedPhrase>;
   mistakes: Mistake[];
@@ -248,7 +270,7 @@ const fresh = (): Profile => ({
   exam: { runs: [], seen: {} },
 });
 
-const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks', 'memory', 'phrases', 'mistakes', 'focus', 'exam'] as const;
+const SECTIONS = ['settings', 'levels', 'scenes', 'save', 'history', 'vocab', 'vocabStats', 'levelChecks', 'checkRun', 'memory', 'phrases', 'mistakes', 'focus', 'exam'] as const;
 type Section = (typeof SECTIONS)[number] | 'level';
 
 const db = typeof indexedDB !== 'undefined' ? createStore('hanashishou', 'profile') : null;

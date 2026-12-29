@@ -101,7 +101,7 @@ function checkQuestions(target: string): Question[] {
     target,
     id: it.id,
     concept: checkConcept(target, it),
-    text: norm(`${it.passage ?? ''} ${it.prompt} ${it.options.join('|')} ${(it.order ?? []).join('|')}`),
+    text: norm(`${it.passage ?? ''} ${(it.script ?? []).map((l) => l.text).join(' ')} ${it.prompt} ${it.options.join('|')} ${(it.order ?? []).join('|')}`),
     source: rel(f),
   }));
 }

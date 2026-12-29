@@ -1,1603 +1,385 @@
 {
-  "items": [
-    {
-      "id": "w_a1_1",
-      "skill": "words",
-      "level": "A1",
-      "prompt": "I ___ from Malaysia.",
-      "options": [
-        "am",
-        "is",
-        "are",
-        "be"
-      ]
-    },
-    {
-      "id": "w_a1_2",
-      "skill": "words",
-      "level": "A1",
-      "prompt": "There are seven days in a ___.",
-      "options": [
-        "week",
-        "month",
-        "year",
-        "hour"
-      ]
-    },
-    {
-      "id": "w_a1_3",
-      "skill": "words",
-      "level": "A1",
-      "prompt": "She ___ to work by bus every day.",
-      "options": [
-        "goes",
-        "go",
-        "going",
-        "gone"
-      ]
-    },
-    {
-      "id": "w_a2_1",
-      "skill": "words",
-      "level": "A2",
-      "prompt": "I ___ my keys yesterday, so I couldn't get in.",
-      "options": [
-        "lost",
-        "lose",
-        "have lost",
-        "am losing"
-      ]
-    },
-    {
-      "id": "w_a2_2",
-      "skill": "words",
-      "level": "A2",
-      "prompt": "This bag is too ___. Do you have a bigger one?",
-      "options": [
-        "small",
-        "large",
-        "expensive",
-        "long"
-      ]
-    },
-    {
-      "id": "w_a2_3",
-      "skill": "words",
-      "level": "A2",
-      "prompt": "How ___ does this shirt cost?",
-      "options": [
-        "much",
-        "many",
-        "long",
-        "often"
-      ]
-    },
-    {
-      "id": "w_b1_1",
-      "skill": "words",
-      "level": "B1",
-      "prompt": "If it ___ tomorrow, we'll cancel the hike.",
-      "options": [
-        "rains",
-        "will rain",
-        "rained",
-        "would rain"
-      ]
-    },
-    {
-      "id": "w_b1_2",
-      "skill": "words",
-      "level": "B1",
-      "prompt": "I've lived here ___ 2019.",
-      "options": [
-        "since",
-        "for",
-        "during",
-        "ago"
-      ]
-    },
-    {
-      "id": "w_b1_3",
-      "skill": "words",
-      "level": "B1",
-      "prompt": "She's used to ___ long hours.",
-      "options": [
-        "working",
-        "work",
-        "worked",
-        "works"
-      ]
-    },
-    {
-      "id": "w_b2_1",
-      "skill": "words",
-      "level": "B2",
-      "prompt": "By the time we arrived, the film ___.",
-      "options": [
-        "had already started",
-        "already starts",
-        "has already started",
-        "will already start"
-      ]
-    },
-    {
-      "id": "w_b2_2",
-      "skill": "words",
-      "level": "B2",
-      "prompt": "The manager asked us to ___ the issue with the supplier directly.",
-      "options": [
-        "raise",
-        "rise",
-        "arise",
-        "grow"
-      ]
-    },
-    {
-      "id": "w_b2_3",
-      "skill": "words",
-      "level": "B2",
-      "prompt": "The meeting was postponed ___ the chairman's illness.",
-      "options": [
-        "because of",
-        "because",
-        "although",
-        "so that"
-      ]
-    },
-    {
-      "id": "w_c1_1",
-      "skill": "words",
-      "level": "C1",
-      "prompt": "Not only ___ late, but he also forgot the documents.",
-      "options": [
-        "was he",
-        "he was",
-        "he is",
-        "did he"
-      ]
-    },
-    {
-      "id": "w_c1_2",
-      "skill": "words",
-      "level": "C1",
-      "prompt": "The new findings ___ doubt on the original theory.",
-      "options": [
-        "cast",
-        "made",
-        "gave",
-        "took"
-      ]
-    },
-    {
-      "id": "w_c1_3",
-      "skill": "words",
-      "level": "C1",
-      "prompt": "Had I known about the delay, I ___ an earlier train.",
-      "options": [
-        "would have taken",
-        "would take",
-        "had taken",
-        "will have taken"
-      ]
-    },
-    {
-      "id": "r_a1_1",
-      "skill": "reading",
-      "level": "A1",
-      "passage": "CAFÉ\nOpen: Monday to Friday, 8am to 6pm\nClosed: Saturday and Sunday",
-      "prompt": "When is the café closed?",
-      "options": [
-        "On Saturday and Sunday",
-        "On Monday",
-        "In the morning",
-        "On Friday"
-      ]
-    },
-    {
-      "id": "r_a1_2",
-      "skill": "reading",
-      "level": "A1",
-      "passage": "Hi Ali, I'm at the station. My train is late. I'll be at your house at 7, not 6. Sorry! Mei",
-      "prompt": "What time will Mei arrive?",
-      "options": [
-        "At 7",
-        "At 6",
-        "At 6.30",
-        "Now"
-      ]
-    },
-    {
-      "id": "r_a1_3",
-      "skill": "reading",
-      "level": "A1",
-      "passage": "LOST: small black cat. Name: Tiger. Please call 012-345 6789.",
-      "prompt": "What is the notice about?",
-      "options": [
-        "A lost cat",
-        "A cat for sale",
-        "A new phone",
-        "A pet shop"
-      ]
-    },
-    {
-      "id": "r_a2_1",
-      "skill": "reading",
-      "level": "A2",
-      "passage": "Dear residents, the lift in Block B will be repaired on Tuesday from 9am to 3pm. Please use the lift in Block A. We are sorry for the trouble. Management",
-      "prompt": "What should Block B residents do on Tuesday at 11am?",
-      "options": [
-        "Use the lift in Block A",
-        "Use the lift in Block B",
-        "Call the management",
-        "Stay at home"
-      ]
-    },
-    {
-      "id": "r_a2_2",
-      "skill": "reading",
-      "level": "A2",
-      "passage": "Special offer! Buy two coffees, get one cake free. Only before 11am.",
-      "prompt": "You buy two coffees at 10am. What do you get?",
-      "options": [
-        "A free cake",
-        "A free coffee",
-        "Nothing",
-        "Two free cakes"
-      ]
-    },
-    {
-      "id": "r_a2_3",
-      "skill": "reading",
-      "level": "A2",
-      "passage": "Hi team, tomorrow's meeting is moved from Room 3 to Room 5 because Room 3 has no projector. The time is the same: 10am. Priya",
-      "prompt": "Why did the meeting room change?",
-      "options": [
-        "Room 3 has no projector",
-        "The meeting time changed to the afternoon",
-        "Room 5 is bigger",
-        "Priya is busy"
-      ]
-    },
-    {
-      "id": "r_b1_1",
-      "skill": "reading",
-      "level": "B1",
-      "passage": "Thanks for booking with GreenStay. Check-in is from 3pm. If you arrive after 10pm, please let us know in advance, as the front desk closes at 10pm and we will leave your key in a lockbox.",
-      "prompt": "Your flight lands at 11pm. What should you do?",
-      "options": [
-        "Tell the hotel before you arrive",
-        "Arrive before 3pm",
-        "Wait in the lobby until the front desk opens again",
-        "Book another hotel"
-      ]
-    },
-    {
-      "id": "r_b1_2",
-      "skill": "reading",
-      "level": "B1",
-      "passage": "I used to think working from home would be easy. In fact, I find it harder to stop working in the evening, because my laptop is always there. Now I put it in a drawer at 6pm.",
-      "prompt": "Why does the writer put the laptop in a drawer?",
-      "options": [
-        "To stop working in the evening",
-        "Because it is broken",
-        "To keep it safe from the children",
-        "Because the office closes at 6pm"
-      ]
-    },
-    {
-      "id": "r_b1_3",
-      "skill": "reading",
-      "level": "B1",
-      "passage": "Clinic notice: patients with a fever or cough must wear a mask and wait in the outside area. Other patients may wait inside.",
-      "prompt": "You have a cough. Where should you wait?",
-      "options": [
-        "Outside, wearing a mask",
-        "Inside, wearing a mask",
-        "Inside, without a mask",
-        "At home"
-      ]
-    },
-    {
-      "id": "r_b2_1",
-      "skill": "reading",
-      "level": "B2",
-      "passage": "Although the new app was meant to cut waiting times, many customers say it has done the opposite: the queue has simply moved from the counter to their phones, and those without smartphones now wait longest of all.",
-      "prompt": "What is the writer's main point?",
-      "options": [
-        "The app has not solved the problem and has created a new one",
-        "The app has cut waiting times for every customer, with or without a phone",
-        "Customers prefer queuing at the counter",
-        "Smartphones are too expensive"
-      ]
-    },
-    {
-      "id": "r_b2_2",
-      "skill": "reading",
-      "level": "B2",
-      "passage": "We regret to inform you that, owing to unforeseen circumstances, the workshop scheduled for 12 March has been postponed. Registered participants will be contacted once a new date has been confirmed; no action is required in the meantime.",
-      "prompt": "What should registered participants do now?",
-      "options": [
-        "Nothing: they will be contacted",
-        "Register again",
-        "Contact the organisers for a new date",
-        "Attend on 12 March"
-      ]
-    },
-    {
-      "id": "r_b2_3",
-      "skill": "reading",
-      "level": "B2",
-      "passage": "Critics of the four-day week argue that it simply squeezes five days of work into four. Supporters counter that the real gains come from cutting unnecessary meetings, not from working longer days.",
-      "prompt": "According to supporters, where do the benefits of a four-day week come from?",
-      "options": [
-        "Cutting unnecessary meetings",
-        "Working longer days",
-        "Fitting five days of work into four",
-        "Doing less work overall"
-      ]
-    },
-    {
-      "id": "r_c1_1",
-      "skill": "reading",
-      "level": "C1",
-      "passage": "The report stops short of blaming the contractor outright, but its account of missed inspections and unanswered emails leaves little doubt about where the authors believe responsibility lies.",
-      "prompt": "What does the report suggest?",
-      "options": [
-        "The contractor was responsible, though it does not say so directly",
-        "It clearly blames the contractor",
-        "Nobody was responsible for any of the problems that the report describes",
-        "The inspectors were to blame"
-      ]
-    },
-    {
-      "id": "r_c1_2",
-      "skill": "reading",
-      "level": "C1",
-      "passage": "Far from being a sign of weakness, asking for help early, the author argues, is what allows small problems to be dealt with before they become expensive ones.",
-      "prompt": "What is the author's view of asking for help early?",
-      "options": [
-        "It is sensible because it stops small problems growing",
-        "It is a sign of weakness",
-        "It is expensive",
-        "It is best left until problems have become too serious to handle alone"
-      ]
-    },
-    {
-      "id": "r_c1_3",
-      "skill": "reading",
-      "level": "C1",
-      "passage": "The figures, impressive as they are, need to be read with some caution: the survey was conducted online, during working hours, among people who had already signed up for the newsletter.",
-      "prompt": "Why should the figures be read with caution?",
-      "options": [
-        "The people surveyed may not represent the public",
-        "The figures are not impressive",
-        "The survey was too long",
-        "The newsletter is new"
-      ]
-    },
-    {
-      "id": "s_a1_1",
-      "skill": "situations",
-      "level": "A1",
-      "prompt": "Good morning! How are you?",
-      "options": [
-        "Fine, thanks. And you?",
-        "I'm 25 years old.",
-        "Good night! See you tomorrow morning.",
-        "Yes, I do."
-      ]
-    },
-    {
-      "id": "s_a1_2",
-      "skill": "situations",
-      "level": "A1",
-      "prompt": "What's your name?",
-      "options": [
-        "I'm Aiko. Nice to meet you.",
-        "I'm fine, thank you. And you, how are you?",
-        "It's Monday.",
-        "From Japan."
-      ]
-    },
-    {
-      "id": "s_a1_3",
-      "skill": "situations",
-      "level": "A1",
-      "prompt": "Thank you for your help!",
-      "options": [
-        "You're welcome.",
-        "Yes, please.",
-        "I'm sorry.",
-        "Me too."
-      ]
-    },
-    {
-      "id": "s_a2_1",
-      "skill": "situations",
-      "level": "A2",
-      "who": "Shop assistant",
-      "prompt": "Can I help you?",
-      "options": [
-        "Yes, I'm looking for a jacket.",
-        "No, I can't.",
-        "Yes, you can't.",
-        "I help you with your shopping now, please."
-      ]
-    },
-    {
-      "id": "s_a2_2",
-      "skill": "situations",
-      "level": "A2",
-      "prompt": "Sorry, I'm late!",
-      "options": [
-        "That's OK. We've just started.",
-        "Yes, you are very sorry, and you are late.",
-        "Welcome to my house.",
-        "Good, thank you."
-      ]
-    },
-    {
-      "id": "s_a2_3",
-      "skill": "situations",
-      "level": "A2",
-      "prompt": "Would you like tea or coffee?",
-      "options": [
-        "Coffee, please.",
-        "Yes, I would.",
-        "I like.",
-        "Both are drinks."
-      ]
-    },
-    {
-      "id": "s_b1_1",
-      "skill": "situations",
-      "level": "B1",
-      "who": "Colleague",
-      "prompt": "Could you help me with this report this afternoon?",
-      "options": [
-        "I'm a bit busy now, but I could help after 3. Is that OK?",
-        "No.",
-        "The report is good, and I like the colours you used in it very much.",
-        "Yes, I helped you yesterday."
-      ]
-    },
-    {
-      "id": "s_b1_2",
-      "skill": "situations",
-      "level": "B1",
-      "who": "Friend",
-      "prompt": "I failed my driving test again.",
-      "options": [
-        "Oh no, I'm sorry. I'm sure you'll pass next time.",
-        "Why are you so bad at driving?",
-        "Congratulations!",
-        "I don't have a car."
-      ]
-    },
-    {
-      "id": "s_b1_3",
-      "skill": "situations",
-      "level": "B1",
-      "who": "On the phone",
-      "prompt": "Hello, can I speak to Mr Tan, please?",
-      "options": [
-        "I'm sorry, he's not here right now. Can I take a message?",
-        "No, you can't speak.",
-        "Yes, speak.",
-        "Mr Tan is a man who works in this office, and he is very tall."
-      ]
-    },
-    {
-      "id": "s_b2_1",
-      "skill": "situations",
-      "level": "B2",
-      "who": "Your manager",
-      "prompt": "I know it's short notice, but could you present at tomorrow's meeting?",
-      "options": [
-        "Sure. Could you send me the key points you would like me to cover?",
-        "That's not my job, so I think you should ask someone else to do it instead.",
-        "Tomorrow is Thursday.",
-        "If you had asked earlier, I would."
-      ]
-    },
-    {
-      "id": "s_b2_2",
-      "skill": "situations",
-      "level": "B2",
-      "who": "Customer",
-      "prompt": "This is the second time my order has arrived damaged.",
-      "options": [
-        "I'm really sorry about that. I'll arrange a replacement and look into what went wrong.",
-        "That's the courier's fault, not ours, so you'll need to contact them directly about any damaged parcels.",
-        "OK. Anything else?",
-        "Damaged orders happen sometimes."
-      ]
-    },
-    {
-      "id": "s_b2_3",
-      "skill": "situations",
-      "level": "B2",
-      "who": "Neighbour",
-      "prompt": "Your music was quite loud last night.",
-      "options": [
-        "Oh, I'm sorry. I didn't realise it carried that far. I'll keep it down.",
-        "It wasn't loud.",
-        "Was it? Which song was it? I was playing a really good playlist last night, actually.",
-        "I like loud music."
-      ]
-    },
-    {
-      "id": "s_c1_1",
-      "skill": "situations",
-      "level": "C1",
-      "who": "Senior colleague, in a meeting",
-      "prompt": "I'm not entirely convinced the budget will stretch that far.",
-      "options": [
-        "That's a fair point. Shall I put together a scaled-down option so we can compare?",
-        "You're wrong; it will.",
-        "I'm not convinced either, frankly, so let's just drop the whole idea and move on to the next item.",
-        "The budget is the budget."
-      ]
-    },
-    {
-      "id": "s_c1_2",
-      "skill": "situations",
-      "level": "C1",
-      "who": "Client",
-      "prompt": "We were hoping for something a little more ambitious.",
-      "options": [
-        "I see. Could you tell me which parts felt too cautious, so we can push those further?",
-        "This is honestly the most we can do with the time and budget we've been given, so there isn't much room to move.",
-        "Ambition is risky.",
-        "Fine, we'll make everything bigger."
-      ]
-    },
-    {
-      "id": "s_c1_3",
-      "skill": "situations",
-      "level": "C1",
-      "who": "Interviewer",
-      "prompt": "What would you say is your biggest weakness?",
-      "options": [
-        "I tend to take on too much myself, so I've been learning to delegate earlier in a project.",
-        "I don't have any weaknesses.",
-        "I'm always late.",
-        "That's a hard one. I'd honestly rather not answer it, so could we move on to the next question, please?"
-      ]
-    },
-    {
-      "id": "o_a1_1",
-      "skill": "words",
-      "level": "A1",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "I have two brothers."
-      ]
-    },
-    {
-      "id": "r_a1_4",
-      "skill": "reading",
-      "level": "A1",
-      "passage": "Pool: open 7am–9pm. No food. Children under 12 must come with an adult.",
-      "prompt": "Can a 10-year-old swim alone?",
-      "options": [
-        "No.",
-        "Yes, from 7am to 9pm every day.",
-        "Yes, if they don't bring any food.",
-        "Only at weekends, with a friend."
-      ]
-    },
-    {
-      "id": "s_a1_4",
-      "skill": "situations",
-      "level": "A1",
-      "prompt": "Where are you from?",
-      "options": [
-        "Malaysia.",
-        "I'm from here to there, thank you.",
-        "Yes, I'm from.",
-        "I go to school by bus every day."
-      ]
-    },
-    {
-      "id": "o_a2_1",
-      "skill": "words",
-      "level": "A2",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "Can you tell me where the station is?"
-      ]
-    },
-    {
-      "id": "r_a2_4",
-      "skill": "reading",
-      "level": "A2",
-      "passage": "Hi Sam, the dentist called. Your appointment on Tuesday is now on Thursday, same time (4pm). Mum",
-      "prompt": "When is the appointment now?",
-      "options": [
-        "Thursday, 4pm",
-        "Tuesday, 4pm, the same day as before",
-        "Thursday morning, before school starts",
-        "Tuesday at 4pm, and then Thursday too"
-      ]
-    },
-    {
-      "id": "s_a2_4",
-      "skill": "situations",
-      "level": "A2",
-      "prompt": "Are you ready to order?",
-      "options": [
-        "Not yet, sorry.",
-        "Yes, I am ready to order you now, please.",
-        "Sorry, I'm not hungry for the menu today.",
-        "The order is ready, thank you."
-      ],
-      "who": "Waiter"
-    },
-    {
-      "id": "o_b1_1",
-      "skill": "words",
-      "level": "B1",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "I've been living here since last year."
-      ]
-    },
-    {
-      "id": "r_b1_4",
-      "skill": "reading",
-      "level": "B1",
-      "passage": "Library notice: from 1 March you can borrow up to eight books instead of five, but DVDs must be returned within one week.",
-      "prompt": "What is changing?",
-      "options": [
-        "You can borrow more books.",
-        "You can keep DVDs for longer than one week from March.",
-        "The library will stop lending DVDs after the first of March.",
-        "You must return books within one week."
-      ]
-    },
-    {
-      "id": "s_b1_4",
-      "skill": "situations",
-      "level": "B1",
-      "prompt": "Do you want to come to the cinema on Saturday?",
-      "options": [
-        "I'd love to! What time?",
-        "Yes, I went to the cinema on Saturday with my sister.",
-        "No, I don't want, because the cinema is a place.",
-        "Saturday is the day after Friday."
-      ],
-      "who": "Friend"
-    },
-    {
-      "id": "o_b2_1",
-      "skill": "words",
-      "level": "B2",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "If I had known, I would have called you."
-      ]
-    },
-    {
-      "id": "r_b2_4",
-      "skill": "reading",
-      "level": "B2",
-      "passage": "While the council insists the new bike lanes have made the city centre safer, local shop owners claim the loss of parking has driven customers to out-of-town malls.",
-      "prompt": "What do the shop owners say?",
-      "options": [
-        "They have lost customers.",
-        "The bike lanes have made the city centre safer for everyone, shoppers included.",
-        "The council should build more parking at the out-of-town malls.",
-        "Cyclists spend more money in their shops than drivers do."
-      ]
-    },
-    {
-      "id": "s_b2_4",
-      "skill": "situations",
-      "level": "B2",
-      "prompt": "Would you mind covering my shift on Friday?",
-      "options": [
-        "Not at all. Which hours?",
-        "Yes, I would mind it very much, so I will do it for you on Friday.",
-        "I'd mind, but I don't mind, so maybe yes or maybe no.",
-        "Friday is busy, so you should work longer hours on Friday."
-      ],
-      "who": "Colleague"
-    },
-    {
-      "id": "o_c1_1",
-      "skill": "words",
-      "level": "C1",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "Rarely have I seen such a well-organised event."
-      ]
-    },
-    {
-      "id": "r_c1_4",
-      "skill": "reading",
-      "level": "C1",
-      "passage": "The minister's assurance that the scheme would be 'cost-neutral' has, unsurprisingly, met with scepticism from economists, who point out that similar schemes elsewhere have run well over budget.",
-      "prompt": "How do economists view the minister's claim?",
-      "options": [
-        "With doubt, given past schemes.",
-        "They agree, because similar schemes elsewhere stayed within budget.",
-        "They are surprised that the scheme will cost nothing at all.",
-        "They think the minister should resign over the cost of it."
-      ]
-    },
-    {
-      "id": "s_c1_4",
-      "skill": "situations",
-      "level": "C1",
-      "prompt": "That was... certainly an interesting approach.",
-      "options": [
-        "Thanks. Was there anything you weren't sure about?",
-        "Thank you so much! I'm really glad you loved every part of it.",
-        "Yes, it was interesting, because I made it interesting on purpose.",
-        "I know. It's the best approach anyone in this team has ever presented."
-      ],
-      "who": "A colleague, after your presentation"
-    },
-    {
-      "id": "w_a1_4",
-      "skill": "words",
-      "level": "A1",
-      "prompt": "We ___ lunch at one o'clock every day.",
-      "options": [
-        "have",
-        "has",
-        "having",
-        "to have"
-      ]
-    },
-    {
-      "id": "w_a1_5",
-      "skill": "words",
-      "level": "A1",
-      "prompt": "January is the first ___ of the year.",
-      "options": [
-        "month",
-        "week",
-        "year",
-        "day"
-      ]
-    },
-    {
-      "id": "w_a1_6",
-      "skill": "words",
-      "level": "A1",
-      "prompt": "___ is your office? It's in Bangsar.",
-      "options": [
-        "Where",
-        "Who",
-        "Whose",
-        "When"
-      ]
-    },
-    {
-      "id": "o_a1_2",
-      "skill": "words",
-      "level": "A1",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "She works in Penang."
-      ]
-    },
-    {
-      "id": "w_a2_4",
-      "skill": "words",
-      "level": "A2",
-      "prompt": "We ___ to Langkawi last December for a holiday.",
-      "options": [
-        "went",
-        "go",
-        "have gone",
-        "are going"
-      ]
-    },
-    {
-      "id": "w_a2_5",
-      "skill": "words",
-      "level": "A2",
-      "prompt": "The shop is very ___ today. There are a lot of people.",
-      "options": [
-        "busy",
-        "quiet",
-        "empty",
-        "free"
-      ]
-    },
-    {
-      "id": "w_a2_6",
-      "skill": "words",
-      "level": "A2",
-      "prompt": "We don't have ___ time before the bus leaves, so let's hurry.",
-      "options": [
-        "much",
-        "many",
-        "a few",
-        "lots"
-      ]
-    },
-    {
-      "id": "o_a2_2",
-      "skill": "words",
-      "level": "A2",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "Is there a bank near your office?"
-      ]
-    },
-    {
-      "id": "w_b1_4",
-      "skill": "words",
-      "level": "B1",
-      "prompt": "The colleague ___ car was damaged has gone to the police station.",
-      "options": [
-        "whose",
-        "who",
-        "which",
-        "whom"
-      ]
-    },
-    {
-      "id": "w_b1_5",
-      "skill": "words",
-      "level": "B1",
-      "prompt": "I'm really looking forward ___ you in Penang next month.",
-      "options": [
-        "to seeing",
-        "to see",
-        "for seeing",
-        "seeing"
-      ]
-    },
-    {
-      "id": "w_b1_6",
-      "skill": "words",
-      "level": "B1",
-      "prompt": "The new office ___ in Cyberjaya last year.",
-      "options": [
-        "was built",
-        "built",
-        "has built",
-        "was building"
-      ]
-    },
-    {
-      "id": "o_b1_2",
-      "skill": "words",
-      "level": "B1",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "How long have you lived in Penang?"
-      ]
-    },
-    {
-      "id": "w_b2_4",
-      "skill": "words",
-      "level": "B2",
-      "prompt": "I'd rather you ___ smoke near the office entrance.",
-      "options": [
-        "didn't",
-        "don't",
-        "won't",
-        "not to"
-      ]
-    },
-    {
-      "id": "w_b2_5",
-      "skill": "words",
-      "level": "B2",
-      "prompt": "The new leave policy will ___ effect from 1 July.",
-      "options": [
-        "take",
-        "make",
-        "have",
-        "come"
-      ]
-    },
-    {
-      "id": "w_b2_6",
-      "skill": "words",
-      "level": "B2",
-      "prompt": "___ the heavy traffic, she arrived at the meeting on time.",
-      "options": [
-        "Despite",
-        "Although",
-        "Because of",
-        "However"
-      ]
-    },
-    {
-      "id": "o_b2_2",
-      "skill": "words",
-      "level": "B2",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "I wish I had studied harder at school."
-      ]
-    },
-    {
-      "id": "w_c1_4",
-      "skill": "words",
-      "level": "C1",
-      "prompt": "___ the circumstances, the board had little choice but to accept the offer.",
-      "options": [
-        "Given",
-        "Giving",
-        "Provided",
-        "Owing"
-      ]
-    },
-    {
-      "id": "w_c1_5",
-      "skill": "words",
-      "level": "C1",
-      "prompt": "Her proposal ___ short of what the committee had expected.",
-      "options": [
-        "fell",
-        "came",
-        "went",
-        "ran"
-      ]
-    },
-    {
-      "id": "w_c1_6",
-      "skill": "words",
-      "level": "C1",
-      "prompt": "It's high time we ___ a proper system for tracking expenses.",
-      "options": [
-        "introduced",
-        "introduce",
-        "will introduce",
-        "have introduced"
-      ]
-    },
-    {
-      "id": "o_c1_2",
-      "skill": "words",
-      "level": "C1",
-      "kind": "order",
-      "prompt": "Put the words in order to make a sentence.",
-      "options": [],
-      "order": [
-        "What surprised me most was the delay.",
-        "What most surprised me was the delay."
-      ]
-    },
-    {
-      "id": "r_a1_5",
-      "skill": "reading",
-      "level": "A1",
-      "passage": "Hi Kenji, I'm sick today. I can't come to work. I'm at home. Farah",
-      "prompt": "Where is Farah?",
-      "options": [
-        "At home",
-        "At the office",
-        "At the doctor's",
-        "At the station"
-      ]
-    },
-    {
-      "id": "r_a1_6",
-      "skill": "reading",
-      "level": "A1",
-      "passage": "SUPERMARKET\nOpen every day: 10am to 10pm\nCar park: free for 3 hours",
-      "prompt": "You park for 2 hours. How much do you pay?",
-      "options": [
-        "Nothing",
-        "RM3",
-        "RM10",
-        "RM2 an hour"
-      ]
-    },
-    {
-      "id": "r_a1_7",
-      "skill": "reading",
-      "level": "A1",
-      "passage": "FOR SALE: blue bicycle, 2 years old. RM150. Call Ravi: 016-222 3344.",
-      "prompt": "How old is the bicycle?",
-      "options": [
-        "Two years old",
-        "One year old",
-        "Five years old",
-        "New"
-      ]
-    },
-    {
-      "id": "r_a1_8",
-      "skill": "reading",
-      "level": "A1",
-      "passage": "Dear Yuki, I am in Melaka with my family. The weather is hot and sunny. We go to the beach every day. See you on Sunday! Lina",
-      "prompt": "What is the weather like in Melaka?",
-      "options": [
-        "Hot and sunny",
-        "Cold and rainy",
-        "Hot and rainy",
-        "Cool and windy"
-      ]
-    },
-    {
-      "id": "r_a2_5",
-      "skill": "reading",
-      "level": "A2",
-      "passage": "Hi Hana, I can't drive you to the airport on Friday because my car is at the garage. Can you take a Grab? I'll pay for it. Sorry! Daniel",
-      "prompt": "Why can't Daniel drive Hana to the airport?",
-      "options": [
-        "His car is being repaired",
-        "He is busy on Friday",
-        "He is at the airport",
-        "He doesn't like driving"
-      ]
-    },
-    {
-      "id": "r_a2_6",
-      "skill": "reading",
-      "level": "A2",
-      "passage": "Japanese cooking class: every Wednesday, 7pm to 9pm. RM50 per class or RM180 for four classes. Please bring your own apron.",
-      "prompt": "What must you bring to the class?",
-      "options": [
-        "An apron",
-        "A knife",
-        "Your own food",
-        "A recipe book"
-      ]
-    },
-    {
-      "id": "r_a2_7",
-      "skill": "reading",
-      "level": "A2",
-      "passage": "Hi everyone, the office party is on Friday 20 December at 7pm at Nasi Lemak House, Jalan Ampang. Please tell me by Monday if you can come, so I can book the right number of seats. Wei Ling",
-      "prompt": "Why does Wei Ling need an answer by Monday?",
-      "options": [
-        "To book enough seats",
-        "To choose the food",
-        "To move the party to Monday",
-        "To find a new restaurant"
-      ]
-    },
-    {
-      "id": "r_a2_8",
-      "skill": "reading",
-      "level": "A2",
-      "passage": "Take two tablets after breakfast and two after dinner. Do not take more than four tablets a day. Do not drive after taking this medicine.",
-      "prompt": "What should you NOT do after taking the medicine?",
-      "options": [
-        "Drive a car",
-        "Eat breakfast",
-        "Eat dinner",
-        "Take two tablets"
-      ]
-    },
-    {
-      "id": "r_b1_5",
-      "skill": "reading",
-      "level": "B1",
-      "passage": "Dear Ms Lim, thank you for your application. We would like to invite you to an interview on 5 June at 2pm. Please bring a copy of your degree certificate. If this time is not convenient, reply to this email and we will suggest another.",
-      "prompt": "What should Ms Lim do if she can't come at 2pm?",
-      "options": [
-        "Reply to the email",
-        "Come at another time without telling anyone",
-        "Send her certificate by post",
-        "Call the office on 5 June"
-      ]
-    },
-    {
-      "id": "r_b1_6",
-      "skill": "reading",
-      "level": "B1",
-      "passage": "When I first moved to Kuala Lumpur, I took taxis everywhere because I didn't understand the train map. A colleague spent one lunchtime showing me how the lines connect, and now I hardly ever take a taxi.",
-      "prompt": "Why does the writer rarely take taxis now?",
-      "options": [
-        "A colleague explained the train lines",
-        "Taxis became too expensive",
-        "The writer moved closer to the office",
-        "The trains are faster at lunchtime than taxis"
-      ]
-    },
-    {
-      "id": "r_b1_7",
-      "skill": "reading",
-      "level": "B1",
-      "passage": "Car park notice: from Monday, staff must show their pass at the barrier. Visitors should collect a ticket from reception and return it when they leave. Lost tickets will be charged RM20.",
-      "prompt": "You are visiting the office. What do you need to do?",
-      "options": [
-        "Take a ticket from reception and return it",
-        "Show a staff pass at the barrier",
-        "Pay RM20 at the barrier before you drive in",
-        "Park outside the building"
-      ]
-    },
-    {
-      "id": "r_b1_8",
-      "skill": "reading",
-      "level": "B1",
-      "passage": "A survey of 500 office workers in Penang found that most people drink more coffee on Mondays than on any other day. However, the number of cups falls sharply after lunch, when many switch to tea.",
-      "prompt": "What happens after lunch, according to the survey?",
-      "options": [
-        "Many people drink tea instead of coffee",
-        "People drink more coffee than in the morning",
-        "Most workers stop drinking anything",
-        "Coffee sales go up on Mondays"
-      ]
-    },
-    {
-      "id": "r_b2_5",
-      "skill": "reading",
-      "level": "B2",
-      "passage": "Staff are reminded that, with effect from 1 August, claims for travel expenses must be submitted within 30 days of the trip. Claims received after this period will only be considered in exceptional circumstances and with the written approval of a department head.",
-      "prompt": "Your trip was 45 days ago. What is true about your claim?",
-      "options": [
-        "It will be considered only in exceptional circumstances",
-        "It will be paid as usual, as long as you attach all the receipts",
-        "It cannot be accepted under any circumstances",
-        "It must be submitted before 1 August"
-      ]
-    },
-    {
-      "id": "r_b2_6",
-      "skill": "reading",
-      "level": "B2",
-      "passage": "Open-plan offices are often sold as a way to encourage collaboration, yet several studies suggest the reverse: faced with constant noise and a lack of privacy, employees tend to put on headphones and send messages rather than talk face to face.",
-      "prompt": "What do the studies suggest about open-plan offices?",
-      "options": [
-        "They can actually reduce face-to-face conversation",
-        "They make employees collaborate more than before",
-        "They are cheaper than traditional offices",
-        "They encourage staff to send fewer messages and talk more instead"
-      ]
-    },
-    {
-      "id": "r_b2_7",
-      "skill": "reading",
-      "level": "B2",
-      "passage": "Further to our telephone conversation, I am writing to confirm that we are unable to offer the discount you requested. We would, however, be happy to extend the payment period from 30 to 60 days, should that be of help.",
-      "prompt": "What is the company offering?",
-      "options": [
-        "A longer period in which to pay",
-        "A smaller discount",
-        "A 30-day discount",
-        "Free delivery for 60 days"
-      ]
-    },
-    {
-      "id": "r_b2_8",
-      "skill": "reading",
-      "level": "B2",
-      "passage": "Ridership on the new LRT line has fallen well short of forecasts. Transport officials blame the slow completion of feeder bus routes, arguing that many residents simply have no convenient way to reach the stations.",
-      "prompt": "According to officials, why are fewer people using the line?",
-      "options": [
-        "It is hard for many residents to get to the stations",
-        "The trains are too slow and often late",
-        "The forecasts were deliberately set too high to win approval",
-        "Tickets on the new line are more expensive than the bus"
-      ]
-    },
-    {
-      "id": "r_c1_5",
-      "skill": "reading",
-      "level": "C1",
-      "passage": "Whatever its merits as a cost-saving measure, the decision to close the regional office was communicated so abruptly that it has, by most accounts, done lasting damage to staff morale, a cost that does not appear on any balance sheet.",
-      "prompt": "What is the writer's main criticism?",
-      "options": [
-        "The way the decision was announced harmed morale",
-        "Closing the office will not save any money",
-        "The regional office should have been expanded rather than closed",
-        "The balance sheet was presented inaccurately"
-      ]
-    },
-    {
-      "id": "r_c1_6",
-      "skill": "reading",
-      "level": "C1",
-      "passage": "Few would dispute that the new guidelines are well intentioned. Whether they can be enforced by a department that has lost a third of its inspectors in two years is another matter entirely.",
-      "prompt": "What doubt does the writer raise?",
-      "options": [
-        "Whether there are enough staff to enforce the guidelines",
-        "Whether the guidelines are well intentioned",
-        "Whether inspectors agree with the guidelines",
-        "Whether the department will hire more inspectors over the next two years"
-      ]
-    },
-    {
-      "id": "r_c1_7",
-      "skill": "reading",
-      "level": "C1",
-      "passage": "Hiring managers often claim to value initiative, yet the candidates they shortlist tend to be those whose CVs most closely resemble the job description. The irony is that a genuinely unconventional applicant is likely to be filtered out long before anyone gets to judge their initiative.",
-      "prompt": "What irony does the writer point out?",
-      "options": [
-        "Managers say they want initiative but select conventional candidates",
-        "Unconventional candidates rarely apply for these jobs",
-        "Managers value initiative more than experience",
-        "Candidates with initiative tend to write better and more detailed CVs"
-      ]
-    },
-    {
-      "id": "r_c1_8",
-      "skill": "reading",
-      "level": "C1",
-      "passage": "The council has been quick to take credit for the fall in traffic accidents, though it is worth noting that the decline began a full year before the new speed limits came into force.",
-      "prompt": "What does the writer imply?",
-      "options": [
-        "The speed limits may not explain the fall in accidents",
-        "The council introduced the speed limits too late",
-        "Accidents have increased since the new limits began",
-        "The council deserves full credit for the improvement in road safety"
-      ]
-    },
-    {
-      "id": "s_a1_5",
-      "skill": "situations",
-      "level": "A1",
-      "prompt": "Nice to meet you.",
-      "options": [
-        "Nice to meet you too.",
-        "Yes, I meet you.",
-        "Goodbye, see you yesterday.",
-        "I'm very nice, thank you."
-      ]
-    },
-    {
-      "id": "s_a1_6",
-      "skill": "situations",
-      "level": "A1",
-      "prompt": "What time is it?",
-      "options": [
-        "It's three o'clock.",
-        "It's Tuesday today.",
-        "Yes, it is time.",
-        "I have a new watch, thank you."
-      ]
-    },
-    {
-      "id": "s_a1_7",
-      "skill": "situations",
-      "level": "A1",
-      "who": "Colleague",
-      "prompt": "See you tomorrow!",
-      "options": [
-        "Bye! See you.",
-        "Good morning!",
-        "Yes, I see.",
-        "Tomorrow is Friday, I think."
-      ]
-    },
-    {
-      "id": "s_a1_8",
-      "skill": "situations",
-      "level": "A1",
-      "prompt": "Do you speak English?",
-      "options": [
-        "Yes, a little. I'm learning.",
-        "Yes, I am English speak.",
-        "No, I speak to you.",
-        "English is a language in many countries."
-      ]
-    },
-    {
-      "id": "s_a2_5",
-      "skill": "situations",
-      "level": "A2",
-      "who": "Taxi driver",
-      "prompt": "Where would you like to go?",
-      "options": [
-        "To KL Sentral, please.",
-        "Yes, I would like to go there.",
-        "I'd like a coffee, please.",
-        "I go by taxi every day to my office."
-      ]
-    },
-    {
-      "id": "s_a2_6",
-      "skill": "situations",
-      "level": "A2",
-      "who": "Colleague",
-      "prompt": "Can I borrow your pen?",
-      "options": [
-        "Sure, here you are.",
-        "Yes, I can borrow it.",
-        "No, I don't borrow.",
-        "My pen is blue and very cheap."
-      ]
-    },
-    {
-      "id": "s_a2_7",
-      "skill": "situations",
-      "level": "A2",
-      "who": "Hotel receptionist",
-      "prompt": "How many nights will you stay?",
-      "options": [
-        "Three nights, please. Until Sunday.",
-        "Yes, I will stay.",
-        "I stayed last year.",
-        "It's a very nice hotel."
-      ]
-    },
-    {
-      "id": "s_a2_8",
-      "skill": "situations",
-      "level": "A2",
-      "who": "Friend",
-      "prompt": "I'm going to Japan next week.",
-      "options": [
-        "Really? Have a great trip!",
-        "Yes, you went to Japan.",
-        "Japan is in Asia, near Korea and China.",
-        "Me too, I went yesterday."
-      ]
-    },
-    {
-      "id": "s_b1_5",
-      "skill": "situations",
-      "level": "B1",
-      "who": "Colleague",
-      "prompt": "I'm sorry, I spilled coffee on your desk.",
-      "options": [
-        "Don't worry, it happens. Let me get some tissues.",
-        "Yes, you are very careless with coffee and with everything else.",
-        "I prefer tea, actually.",
-        "Coffee is very expensive here."
-      ]
-    },
-    {
-      "id": "s_b1_6",
-      "skill": "situations",
-      "level": "B1",
-      "who": "Clinic receptionist, on the phone",
-      "prompt": "Dr Lee is fully booked tomorrow. Is Thursday OK?",
-      "options": [
-        "Thursday's fine. Is the morning possible?",
-        "No, I want tomorrow. Tell Dr Lee to see me.",
-        "Yes, tomorrow is good for me.",
-        "Dr Lee is a very good doctor, I think."
-      ]
-    },
-    {
-      "id": "s_b1_7",
-      "skill": "situations",
-      "level": "B1",
-      "who": "Friend",
-      "prompt": "Shall we get some food after work?",
-      "options": [
-        "Good idea. How about the noodle place near the station?",
-        "No, food is bad after work.",
-        "I got some food yesterday.",
-        "Yes, I work every day."
-      ]
-    },
-    {
-      "id": "s_b1_8",
-      "skill": "situations",
-      "level": "B1",
-      "who": "New colleague",
-      "prompt": "Sorry, where's the photocopier?",
-      "options": [
-        "It's just down the corridor, on the left. I'll show you.",
-        "I don't know where anything is, and it isn't my job to know.",
-        "The photocopier is a machine for copying.",
-        "Yes, it is."
-      ]
-    },
-    {
-      "id": "s_b2_5",
-      "skill": "situations",
-      "level": "B2",
-      "who": "Your manager",
-      "prompt": "The client wants the figures by noon. Can you manage that?",
-      "options": [
-        "It'll be tight, but I can send a first draft by noon and the full version by three.",
-        "Noon? That's impossible. They'll just have to wait until tomorrow like everyone else does.",
-        "The client is always in a hurry.",
-        "I managed it last time."
-      ]
-    },
-    {
-      "id": "s_b2_6",
-      "skill": "situations",
-      "level": "B2",
-      "who": "Colleague",
-      "prompt": "I don't think your idea will work with our budget.",
-      "options": [
-        "That's fair. Which part do you think costs too much?",
-        "Well, your ideas never work either, so I don't see why mine should be any different.",
-        "The budget is a list of numbers.",
-        "Budgets are always too small."
-      ]
-    },
-    {
-      "id": "s_b2_7",
-      "skill": "situations",
-      "level": "B2",
-      "who": "Hotel guest",
-      "prompt": "The air conditioning in my room isn't working.",
-      "options": [
-        "I'm sorry to hear that. I'll send someone up straight away.",
-        "Have you tried opening the window? It's not that hot tonight, really.",
-        "Our air conditioning is very new.",
-        "That's not my department."
-      ]
-    },
-    {
-      "id": "s_b2_8",
-      "skill": "situations",
-      "level": "B2",
-      "who": "Friend",
-      "prompt": "I've been offered a job in Singapore, but I'm not sure whether to take it.",
-      "options": [
-        "That's exciting! What's making you hesitate?",
-        "Take it. Singapore pays more than Malaysia, so there's nothing to think about.",
-        "I've never been to Singapore, but I hear it's very clean.",
-        "Congratulations on your new job in Singapore!"
-      ]
-    },
-    {
-      "id": "s_c1_5",
-      "skill": "situations",
-      "level": "C1",
-      "who": "Director, in a meeting",
-      "prompt": "I'd hate for us to rush this and regret it later.",
-      "options": [
-        "Agreed. Could we set a review date so it doesn't stall either?",
-        "Then let's just not do it at all; there's no point taking any risks if you're this worried.",
-        "We won't regret it.",
-        "Rushing is bad."
-      ]
-    },
-    {
-      "id": "s_c1_6",
-      "skill": "situations",
-      "level": "C1",
-      "who": "Colleague from another department",
-      "prompt": "With respect, your team's figures don't quite add up.",
-      "options": [
-        "Thanks for flagging it. Could you show me where you think they're off?",
-        "With respect, our figures are fine; perhaps your department should check its own numbers before criticising ours.",
-        "Numbers are hard.",
-        "I didn't make the figures."
-      ]
-    },
-    {
-      "id": "s_c1_7",
-      "skill": "situations",
-      "level": "C1",
-      "who": "Client, at the end of a call",
-      "prompt": "Let's park that for now and come back to it next week.",
-      "options": [
-        "Of course. I'll send a short note so we can pick it up where we left off.",
-        "Sorry, where would you like me to park? I came by train today.",
-        "No, let's finish it now, because next week I'll have other clients to deal with.",
-        "Fine."
-      ]
-    },
-    {
-      "id": "s_c1_8",
-      "skill": "situations",
-      "level": "C1",
-      "who": "Your manager, at your appraisal",
-      "prompt": "I'd like to see you take more ownership of the client accounts.",
-      "options": [
-        "That's helpful. Could we agree on one or two accounts where I could start leading?",
-        "I do own them already. Nobody else in this team works on the client accounts as hard as I do.",
-        "I'll try.",
-        "Ownership is the manager's responsibility, not mine."
-      ]
-    }
-  ],
-  "warmup": [
-    {
-      "text": "eat",
-      "level": "A1",
-      "kind": "verb"
-    },
-    {
-      "text": "go home",
-      "level": "A1",
-      "kind": "phrase"
-    },
-    {
-      "text": "thank you",
-      "level": "A1",
-      "kind": "phrase"
-    },
-    {
-      "text": "borrow",
-      "level": "A2",
-      "kind": "verb"
-    },
-    {
-      "text": "book a table",
-      "level": "A2",
-      "kind": "phrase"
-    },
-    {
-      "text": "on time",
-      "level": "A2",
-      "kind": "phrase"
-    },
-    {
-      "text": "apologise",
-      "level": "B1",
-      "kind": "verb"
-    },
-    {
-      "text": "put off",
-      "level": "B1",
-      "kind": "phrase"
-    },
-    {
-      "text": "look forward to",
-      "level": "B1",
-      "kind": "phrase"
-    },
-    {
-      "text": "postpone",
-      "level": "B2",
-      "kind": "verb"
-    },
-    {
-      "text": "take into account",
-      "level": "B2",
-      "kind": "phrase"
-    },
-    {
-      "text": "be reluctant to",
-      "level": "B2",
-      "kind": "phrase"
-    },
-    {
-      "text": "scrutinise",
-      "level": "C1",
-      "kind": "verb"
-    },
-    {
-      "text": "mitigate",
-      "level": "C1",
-      "kind": "verb"
-    },
-    {
-      "text": "by and large",
-      "level": "C1",
-      "kind": "phrase"
-    },
-    {
-      "text": "brastle",
-      "level": null,
-      "kind": "verb"
-    },
-    {
-      "text": "plimber",
-      "level": null,
-      "kind": "verb"
-    },
-    {
-      "text": "scrandle up",
-      "level": null,
-      "kind": "phrase"
-    },
-    {
-      "text": "in the trundish",
-      "level": null,
-      "kind": "phrase"
-    }
-  ]
+ "items": [
+  {"id": "w_a1_1", "skill": "words", "level": "A1", "idea": "tense", "prompt": "I ___ from Malaysia.", "options": ["am", "is", "are", "be"]},
+  {"id": "w_a1_2", "skill": "words", "level": "A1", "idea": "vocab", "prompt": "There are seven days in a ___.", "options": ["week", "month", "year", "hour"]},
+  {"id": "w_a1_3", "skill": "words", "level": "A1", "idea": "tense", "prompt": "She ___ to work by bus every day.", "options": ["goes", "go", "going", "gone"]},
+  {"id": "w_a2_1", "skill": "words", "level": "A2", "idea": "tense", "prompt": "I ___ my keys yesterday, so I couldn't get in.", "options": ["lost", "lose", "have lost", "am losing"]},
+  {"id": "w_a2_2", "skill": "words", "level": "A2", "idea": "vocab", "prompt": "This bag is too ___. Do you have a bigger one?", "options": ["small", "large", "expensive", "long"]},
+  {"id": "w_a2_3", "skill": "words", "level": "A2", "idea": "amount", "prompt": "How ___ does this shirt cost?", "options": ["much", "many", "long", "often"]},
+  {"id": "w_b1_1", "skill": "words", "level": "B1", "idea": "cond", "prompt": "If it ___ tomorrow, we'll cancel the hike.", "options": ["rains", "will rain", "rained", "would rain"]},
+  {"id": "w_b1_2", "skill": "words", "level": "B1", "idea": "small", "prompt": "I've lived here ___ 2019.", "options": ["since", "for", "during", "ago"]},
+  {"id": "w_b1_3", "skill": "words", "level": "B1", "idea": "tense", "prompt": "She's used to ___ long hours.", "options": ["working", "work", "worked", "works"]},
+  {"id": "w_b2_1", "skill": "words", "level": "B2", "idea": "tense", "prompt": "By the time we arrived, the film ___.", "options": ["had already started", "already starts", "has already started", "will already start"]},
+  {"id": "w_b2_2", "skill": "words", "level": "B2", "idea": "colloc", "prompt": "The manager asked us to ___ the issue with the supplier directly.", "options": ["raise", "rise", "arise", "grow"]},
+  {"id": "w_b2_3", "skill": "words", "level": "B2", "idea": "join", "prompt": "The meeting was postponed ___ the chairman's illness.", "options": ["because of", "because", "although", "so that"]},
+  {"id": "w_c1_1", "skill": "words", "level": "C1", "idea": "order", "prompt": "Not only ___ late, but he also forgot the documents.", "options": ["was he", "he was", "he is", "did he"]},
+  {"id": "w_c1_2", "skill": "words", "level": "C1", "idea": "colloc", "prompt": "The new findings ___ doubt on the original theory.", "options": ["cast", "made", "gave", "took"]},
+  {"id": "w_c1_3", "skill": "words", "level": "C1", "idea": "cond", "prompt": "Had I known about the delay, I ___ an earlier train.", "options": ["would have taken", "would take", "had taken", "will have taken"]},
+  {"id": "r_a1_1", "skill": "reading", "level": "A1", "idea": "r_detail", "passage": "CAFÉ\nOpen: Monday to Friday, 8am to 6pm\nClosed: Saturday and Sunday", "prompt": "When is the café closed?", "options": ["On Saturday and Sunday", "On Monday", "In the morning", "On Friday"]},
+  {"id": "r_a1_2", "skill": "reading", "level": "A1", "idea": "r_detail", "passage": "Hi Ali, I'm at the station. My train is late. I'll be at your house at 7, not 6. Sorry! Mei", "prompt": "What time will Mei arrive?", "options": ["At 7", "At 6", "At 6.30", "Now"]},
+  {"id": "r_a1_3", "skill": "reading", "level": "A1", "idea": "r_main", "passage": "LOST: small black cat. Name: Tiger. Please call 012-345 6789.", "prompt": "What is the notice about?", "options": ["A lost cat", "A cat for sale", "A new phone", "A pet shop"]},
+  {"id": "r_a2_1", "skill": "reading", "level": "A2", "idea": "r_apply", "passage": "Dear residents, the lift in Block B will be repaired on Tuesday from 9am to 3pm. Please use the lift in Block A. We are sorry for the trouble. Management", "prompt": "What should Block B residents do on Tuesday at 11am?", "options": ["Use the lift in Block A", "Use the lift in Block B", "Call the management", "Stay at home"]},
+  {"id": "r_a2_2", "skill": "reading", "level": "A2", "idea": "r_apply", "passage": "Special offer! Buy two coffees, get one cake free. Only before 11am.", "prompt": "You buy two coffees at 10am. What do you get?", "options": ["A free cake", "A free coffee", "Nothing", "Two free cakes"]},
+  {"id": "r_a2_3", "skill": "reading", "level": "A2", "idea": "r_detail", "passage": "Hi team, tomorrow's meeting is moved from Room 3 to Room 5 because Room 3 has no projector. The time is the same: 10am. Priya", "prompt": "Why did the meeting room change?", "options": ["Room 3 has no projector", "The meeting time changed to the afternoon", "Room 5 is bigger", "Priya is busy"]},
+  {"id": "r_b1_1", "skill": "reading", "level": "B1", "idea": "r_apply", "passage": "Thanks for booking with GreenStay. Check-in is from 3pm. If you arrive after 10pm, please let us know in advance, as the front desk closes at 10pm and we will leave your key in a lockbox.", "prompt": "Your flight lands at 11pm. What should you do?", "options": ["Tell the hotel before you arrive", "Arrive before 3pm", "Wait in the lobby until the front desk opens again", "Book another hotel"]},
+  {"id": "r_b1_2", "skill": "reading", "level": "B1", "idea": "r_detail", "passage": "I used to think working from home would be easy. In fact, I find it harder to stop working in the evening, because my laptop is always there. Now I put it in a drawer at 6pm.", "prompt": "Why does the writer put the laptop in a drawer?", "options": ["To stop working in the evening", "Because it is broken", "To keep it safe from the children", "Because the office closes at 6pm"]},
+  {"id": "r_b1_3", "skill": "reading", "level": "B1", "idea": "r_apply", "passage": "Clinic notice: patients with a fever or cough must wear a mask and wait in the outside area. Other patients may wait inside.", "prompt": "You have a cough. Where should you wait?", "options": ["Outside, wearing a mask", "Inside, wearing a mask", "Inside, without a mask", "At home"]},
+  {"id": "r_b2_1", "skill": "reading", "level": "B2", "idea": "r_main", "passage": "Although the new app was meant to cut waiting times, many customers say it has done the opposite: the queue has simply moved from the counter to their phones, and those without smartphones now wait longest of all.", "prompt": "What is the writer's main point?", "options": ["The app has not solved the problem and has created a new one", "The app has cut waiting times for every customer, with or without a phone", "Customers prefer queuing at the counter", "Smartphones are too expensive"]},
+  {"id": "r_b2_2", "skill": "reading", "level": "B2", "idea": "r_apply", "passage": "We regret to inform you that, owing to unforeseen circumstances, the workshop scheduled for 12 March has been postponed. Registered participants will be contacted once a new date has been confirmed; no action is required in the meantime.", "prompt": "What should registered participants do now?", "options": ["Nothing: they will be contacted", "Register again", "Contact the organisers for a new date", "Attend on 12 March"]},
+  {"id": "r_b2_3", "skill": "reading", "level": "B2", "idea": "r_view", "passage": "Critics of the four-day week argue that it simply squeezes five days of work into four. Supporters counter that the real gains come from cutting unnecessary meetings, not from working longer days.", "prompt": "According to supporters, where do the benefits of a four-day week come from?", "options": ["Cutting unnecessary meetings", "Working longer days", "Fitting five days of work into four", "Doing less work overall"]},
+  {"id": "r_c1_1", "skill": "reading", "level": "C1", "idea": "r_infer", "passage": "The report stops short of blaming the contractor outright, but its account of missed inspections and unanswered emails leaves little doubt about where the authors believe responsibility lies.", "prompt": "What does the report suggest?", "options": ["The contractor was responsible, though it does not say so directly", "It clearly blames the contractor", "Nobody was responsible for any of the problems that the report describes", "The inspectors were to blame"]},
+  {"id": "r_c1_2", "skill": "reading", "level": "C1", "idea": "r_view", "passage": "Far from being a sign of weakness, asking for help early, the author argues, is what allows small problems to be dealt with before they become expensive ones.", "prompt": "What is the author's view of asking for help early?", "options": ["It is sensible because it stops small problems growing", "It is a sign of weakness", "It is expensive", "It is best left until problems have become too serious to handle alone"]},
+  {"id": "r_c1_3", "skill": "reading", "level": "C1", "idea": "r_infer", "passage": "The figures, impressive as they are, need to be read with some caution: the survey was conducted online, during working hours, among people who had already signed up for the newsletter.", "prompt": "Why should the figures be read with caution?", "options": ["The people surveyed may not represent the public", "The figures are not impressive", "The survey was too long", "The newsletter is new"]},
+  {"id": "s_a1_1", "skill": "situations", "level": "A1", "idea": "s_greet", "prompt": "Good morning! How are you?", "options": ["Fine, thanks. And you?", "I'm 25 years old.", "Good night! See you tomorrow morning.", "Yes, I do."]},
+  {"id": "s_a1_2", "skill": "situations", "level": "A1", "idea": "s_greet", "prompt": "What's your name?", "options": ["I'm Aiko. Nice to meet you.", "I'm fine, thank you. And you, how are you?", "It's Monday.", "From Japan."]},
+  {"id": "s_a1_3", "skill": "situations", "level": "A1", "idea": "s_greet", "prompt": "Thank you for your help!", "options": ["You're welcome.", "Yes, please.", "I'm sorry.", "Me too."]},
+  {"id": "s_a2_1", "skill": "situations", "level": "A2", "idea": "s_service", "who": "Shop assistant", "prompt": "Can I help you?", "options": ["Yes, I'm looking for a jacket.", "No, I can't.", "Yes, you can't.", "I help you with your shopping now, please."]},
+  {"id": "s_a2_2", "skill": "situations", "level": "A2", "idea": "s_problem", "prompt": "Sorry, I'm late!", "options": ["That's OK. We've just started.", "Yes, you are very sorry, and you are late.", "Welcome to my house.", "Good, thank you."]},
+  {"id": "s_a2_3", "skill": "situations", "level": "A2", "idea": "s_offer", "prompt": "Would you like tea or coffee?", "options": ["Coffee, please.", "Yes, I would.", "I like.", "Both are drinks."]},
+  {"id": "s_b1_1", "skill": "situations", "level": "B1", "idea": "s_request", "who": "Colleague", "prompt": "Could you help me with this report this afternoon?", "options": ["I'm a bit busy now, but I could help after 3. Is that OK?", "No.", "The report is good, and I like the colours you used in it very much.", "Yes, I helped you yesterday. Do you remember?"]},
+  {"id": "s_b1_2", "skill": "situations", "level": "B1", "idea": "s_news", "who": "Friend", "prompt": "I failed my driving test again.", "options": ["Oh no, I'm sorry. I'm sure you'll pass next time.", "Why are you so bad at driving?", "Congratulations!", "I don't have a car."]},
+  {"id": "s_b1_3", "skill": "situations", "level": "B1", "idea": "s_service", "who": "On the phone", "prompt": "Hello, can I speak to Mr Tan, please?", "options": ["I'm sorry, he's not here right now. Can I take a message?", "No, you can't speak.", "Yes, speak.", "Yes, he can speak. What languages does he need?"]},
+  {"id": "s_b2_1", "skill": "situations", "level": "B2", "idea": "s_request", "who": "Your manager", "prompt": "I know it's short notice, but could you present at tomorrow's meeting?", "options": ["Sure. Could you send me the key points you would like me to cover?", "That's not my job, so I think you should ask someone else to do it instead.", "Tomorrow is Thursday.", "Tomorrow? Why am I always the last to know?"]},
+  {"id": "s_b2_2", "skill": "situations", "level": "B2", "idea": "s_problem", "who": "Customer", "prompt": "This is the second time my order has arrived damaged.", "options": ["I'm really sorry about that. I'll arrange a replacement and look into what went wrong.", "That's the courier's fault, not ours, so you'll need to contact them directly about any damaged parcels.", "OK. Anything else?", "Damaged orders happen sometimes."]},
+  {"id": "s_b2_3", "skill": "situations", "level": "B2", "idea": "s_problem", "who": "Neighbour", "prompt": "Your music was quite loud last night.", "options": ["Oh, I'm sorry. I didn't realise it carried that far. I'll keep it down.", "It wasn't loud.", "Was it? Which song was it? I was playing a really good playlist last night, actually.", "I like loud music."]},
+  {"id": "s_c1_1", "skill": "situations", "level": "C1", "idea": "s_disagree", "who": "Senior colleague, in a meeting", "prompt": "I'm not entirely convinced the budget will stretch that far.", "options": ["That's a fair point. Shall I put together a scaled-down option so we can compare?", "You're wrong; it will.", "I'm not convinced either, frankly, so shall we just drop the whole idea and move on?", "The budget is the budget."]},
+  {"id": "s_c1_2", "skill": "situations", "level": "C1", "idea": "s_hint", "who": "Client", "prompt": "We were hoping for something a little more ambitious.", "options": ["I see. Could you tell me which parts felt too cautious, so we can push those further?", "This is honestly the most we can do with the time and budget we've been given, so there isn't much room to move.", "Ambition is risky.", "Fine, we'll make everything bigger."]},
+  {"id": "s_c1_3", "skill": "situations", "level": "C1", "idea": "s_work", "who": "Interviewer", "prompt": "What would you say is your biggest weakness?", "options": ["I tend to take on too much myself, so I've been learning to delegate earlier in a project.", "I don't have any weaknesses.", "I'm always late.", "That's a hard one. I'd honestly rather not answer it, so could we move on to the next question, please?"]},
+  {"id": "o_a1_1", "skill": "words", "level": "A1", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["I have two brothers."]},
+  {"id": "r_a1_4", "skill": "reading", "level": "A1", "idea": "r_apply", "passage": "Pool: open 7am–9pm. No food. Children under 12 must come with an adult.", "prompt": "Can a 10-year-old swim alone?", "options": ["No.", "Yes, from 7am to 9pm every day.", "Yes, if they don't bring any food.", "Only at weekends, with a friend."]},
+  {"id": "s_a1_4", "skill": "situations", "level": "A1", "idea": "s_greet", "prompt": "Where are you from?", "options": ["Malaysia.", "I'm from here to there, thank you.", "Yes, I'm from.", "I go to school by bus every day."]},
+  {"id": "o_a2_1", "skill": "words", "level": "A2", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["Can you tell me where the station is?"]},
+  {"id": "r_a2_4", "skill": "reading", "level": "A2", "idea": "r_detail", "passage": "Hi Sam, the dentist called. Your appointment on Tuesday is now on Thursday, same time (4pm). Mum", "prompt": "When is the appointment now?", "options": ["Thursday, 4pm", "Tuesday, 4pm, the same day as before", "Thursday morning, before school starts", "Tuesday at 4pm, and then Thursday too"]},
+  {"id": "s_a2_4", "skill": "situations", "level": "A2", "idea": "s_service", "who": "Waiter", "prompt": "Are you ready to order?", "options": ["Not yet, sorry.", "Yes, I am ready to order you now, please.", "Sorry, I'm not hungry for the menu today.", "The order is ready, thank you."]},
+  {"id": "o_b1_1", "skill": "words", "level": "B1", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["I've been living here since last year."]},
+  {"id": "r_b1_4", "skill": "reading", "level": "B1", "idea": "r_main", "passage": "Library notice: from 1 March you can borrow up to eight books instead of five, but DVDs must be returned within one week.", "prompt": "What is changing?", "options": ["You can borrow more books.", "You can keep DVDs for longer than one week from March.", "The library will stop lending DVDs after the first of March.", "You must return books within one week."]},
+  {"id": "s_b1_4", "skill": "situations", "level": "B1", "idea": "s_offer", "who": "Friend", "prompt": "Do you want to come to the cinema on Saturday?", "options": ["I'd love to! What time?", "Yes, I went to the cinema on Saturday with my sister.", "No, I don't want, because the cinema is a place.", "Yes, I went on Saturday. Did you see me?"]},
+  {"id": "o_b2_1", "skill": "words", "level": "B2", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["If I had known, I would have called you."]},
+  {"id": "r_b2_4", "skill": "reading", "level": "B2", "idea": "r_view", "passage": "While the council insists the new bike lanes have made the city centre safer, local shop owners claim the loss of parking has driven customers to out-of-town malls.", "prompt": "What do the shop owners say?", "options": ["They have lost customers.", "The bike lanes have made the city centre safer for everyone, shoppers included.", "The council should build more parking at the out-of-town malls.", "Cyclists spend more money in their shops than drivers do."]},
+  {"id": "s_b2_4", "skill": "situations", "level": "B2", "idea": "s_request", "who": "Colleague", "prompt": "Would you mind covering my shift on Friday?", "options": ["Not at all. Which hours?", "Yes, I would mind it very much, so I will do it for you on Friday.", "I'd mind, but I don't mind. Which would you prefer?", "Friday is busy, so you should work longer hours on Friday."]},
+  {"id": "o_c1_1", "skill": "words", "level": "C1", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["Rarely have I seen such a well-organised event."]},
+  {"id": "r_c1_4", "skill": "reading", "level": "C1", "idea": "r_view", "passage": "The minister's assurance that the scheme would be 'cost-neutral' has, unsurprisingly, met with scepticism from economists, who point out that similar schemes elsewhere have run well over budget.", "prompt": "How do economists view the minister's claim?", "options": ["With doubt, given past schemes.", "They agree, because similar schemes elsewhere stayed within budget.", "They are surprised that the scheme will cost nothing at all.", "They think the minister should resign over the cost of it."]},
+  {"id": "s_c1_4", "skill": "situations", "level": "C1", "idea": "s_hint", "who": "A colleague, after your presentation", "prompt": "That was... certainly an interesting approach.", "options": ["Thanks. Was there anything you weren't sure about?", "Thank you so much! I'm really glad you loved every part of it.", "Yes, it was interesting, because I made it interesting on purpose.", "I know. Has anyone in this team ever presented a better one?"]},
+  {"id": "w_a1_4", "skill": "words", "level": "A1", "idea": "tense", "prompt": "We ___ lunch at one o'clock every day.", "options": ["have", "has", "having", "to have"]},
+  {"id": "w_a1_5", "skill": "words", "level": "A1", "idea": "vocab", "prompt": "January is the first ___ of the year.", "options": ["month", "week", "year", "day"]},
+  {"id": "w_a1_6", "skill": "words", "level": "A1", "idea": "ask", "prompt": "___ is your office? It's in Bangsar.", "options": ["Where", "Who", "Whose", "When"]},
+  {"id": "o_a1_2", "skill": "words", "level": "A1", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["She works in Penang."]},
+  {"id": "w_a2_4", "skill": "words", "level": "A2", "idea": "tense", "prompt": "We ___ to Langkawi last December for a holiday.", "options": ["went", "go", "have gone", "are going"]},
+  {"id": "w_a2_5", "skill": "words", "level": "A2", "idea": "vocab", "prompt": "The shop is very ___ today. There are a lot of people.", "options": ["busy", "quiet", "empty", "free"]},
+  {"id": "w_a2_6", "skill": "words", "level": "A2", "idea": "amount", "prompt": "We don't have ___ time before the bus leaves, so let's hurry.", "options": ["much", "many", "a few", "lots"]},
+  {"id": "o_a2_2", "skill": "words", "level": "A2", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["Is there a bank near your office?"]},
+  {"id": "w_b1_4", "skill": "words", "level": "B1", "idea": "join", "prompt": "The colleague ___ car was damaged has gone to the police station.", "options": ["whose", "who", "which", "whom"]},
+  {"id": "w_b1_5", "skill": "words", "level": "B1", "idea": "small", "prompt": "I'm really looking forward ___ you in Penang next month.", "options": ["to seeing", "to see", "for seeing", "seeing"]},
+  {"id": "w_b1_6", "skill": "words", "level": "B1", "idea": "passive", "prompt": "The new office ___ in Cyberjaya last year.", "options": ["was built", "built", "has built", "was building"]},
+  {"id": "o_b1_2", "skill": "words", "level": "B1", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["How long have you lived in Penang?"]},
+  {"id": "w_b2_4", "skill": "words", "level": "B2", "idea": "cond", "prompt": "I'd rather you ___ smoke near the office entrance.", "options": ["didn't", "don't", "won't", "not to"]},
+  {"id": "w_b2_5", "skill": "words", "level": "B2", "idea": "colloc", "prompt": "The new leave policy will ___ effect from 1 July.", "options": ["take", "make", "have", "come"]},
+  {"id": "w_b2_6", "skill": "words", "level": "B2", "idea": "join", "prompt": "___ the heavy traffic, she arrived at the meeting on time.", "options": ["Despite", "Although", "Because of", "However"]},
+  {"id": "o_b2_2", "skill": "words", "level": "B2", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["I wish I had studied harder at school."]},
+  {"id": "w_c1_4", "skill": "words", "level": "C1", "idea": "join", "prompt": "___ the circumstances, the board had little choice but to accept the offer.", "options": ["Given", "Giving", "Provided", "Owing"]},
+  {"id": "w_c1_5", "skill": "words", "level": "C1", "idea": "colloc", "prompt": "Her proposal ___ short of what the committee had expected.", "options": ["fell", "came", "went", "ran"]},
+  {"id": "w_c1_6", "skill": "words", "level": "C1", "idea": "cond", "prompt": "It's high time we ___ a proper system for tracking expenses.", "options": ["introduced", "introduce", "will introduce", "have introduced"]},
+  {"id": "o_c1_2", "skill": "words", "level": "C1", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["What surprised me most was the delay.", "What most surprised me was the delay."]},
+  {"id": "r_a1_5", "skill": "reading", "level": "A1", "idea": "r_detail", "passage": "Hi Kenji, I'm sick today. I can't come to work. I'm at home. Farah", "prompt": "Where is Farah?", "options": ["At home", "At the office", "At the doctor's", "At the station"]},
+  {"id": "r_a1_6", "skill": "reading", "level": "A1", "idea": "r_apply", "passage": "SUPERMARKET\nOpen every day: 10am to 10pm\nCar park: free for 3 hours", "prompt": "You park for 2 hours. How much do you pay?", "options": ["Nothing", "RM3", "RM10", "RM2 an hour"]},
+  {"id": "r_a1_7", "skill": "reading", "level": "A1", "idea": "r_detail", "passage": "FOR SALE: blue bicycle, 2 years old. RM150. Call Ravi: 016-222 3344.", "prompt": "How old is the bicycle?", "options": ["Two years old", "One year old", "Five years old", "New"]},
+  {"id": "r_a1_8", "skill": "reading", "level": "A1", "idea": "r_detail", "passage": "Dear Yuki, I am in Melaka with my family. The weather is hot and sunny. We go to the beach every day. See you on Sunday! Lina", "prompt": "What is the weather like in Melaka?", "options": ["Hot and sunny", "Cold and rainy", "Hot and rainy", "Cool and windy"]},
+  {"id": "r_a2_5", "skill": "reading", "level": "A2", "idea": "r_detail", "passage": "Hi Hana, I can't drive you to the airport on Friday because my car is at the garage. Can you take a Grab? I'll pay for it. Sorry! Daniel", "prompt": "Why can't Daniel drive Hana to the airport?", "options": ["His car is being repaired", "He is busy on Friday", "He is at the airport", "He doesn't like driving"]},
+  {"id": "r_a2_6", "skill": "reading", "level": "A2", "idea": "r_detail", "passage": "Japanese cooking class: every Wednesday, 7pm to 9pm. RM50 per class or RM180 for four classes. Please bring your own apron.", "prompt": "What must you bring to the class?", "options": ["An apron", "A knife", "Your own food", "A recipe book"]},
+  {"id": "r_a2_7", "skill": "reading", "level": "A2", "idea": "r_purpose", "passage": "Hi everyone, the office party is on Friday 20 December at 7pm at Nasi Lemak House, Jalan Ampang. Please tell me by Monday if you can come, so I can book the right number of seats. Wei Ling", "prompt": "Why does Wei Ling need an answer by Monday?", "options": ["To book enough seats", "To choose the food", "To move the party to Monday", "To find a new restaurant"]},
+  {"id": "r_a2_8", "skill": "reading", "level": "A2", "idea": "r_apply", "passage": "Take two tablets after breakfast and two after dinner. Do not take more than four tablets a day. Do not drive after taking this medicine.", "prompt": "What should you NOT do after taking the medicine?", "options": ["Drive a car", "Eat breakfast", "Eat dinner", "Take two tablets"]},
+  {"id": "r_b1_5", "skill": "reading", "level": "B1", "idea": "r_apply", "passage": "Dear Ms Lim, thank you for your application. We would like to invite you to an interview on 5 June at 2pm. Please bring a copy of your degree certificate. If this time is not convenient, reply to this email and we will suggest another.", "prompt": "What should Ms Lim do if she can't come at 2pm?", "options": ["Reply to the email", "Come at another time without telling anyone", "Send her certificate by post", "Call the office on 5 June"]},
+  {"id": "r_b1_6", "skill": "reading", "level": "B1", "idea": "r_detail", "passage": "When I first moved to Kuala Lumpur, I took taxis everywhere because I didn't understand the train map. A colleague spent one lunchtime showing me how the lines connect, and now I hardly ever take a taxi.", "prompt": "Why does the writer rarely take taxis now?", "options": ["A colleague explained the train lines", "Taxis became too expensive", "The writer moved closer to the office", "The trains are faster at lunchtime than taxis"]},
+  {"id": "r_b1_7", "skill": "reading", "level": "B1", "idea": "r_apply", "passage": "Car park notice: from Monday, staff must show their pass at the barrier. Visitors should collect a ticket from reception and return it when they leave. Lost tickets will be charged RM20.", "prompt": "You are visiting the office. What do you need to do?", "options": ["Take a ticket from reception and return it", "Show a staff pass at the barrier", "Pay RM20 at the barrier before you drive in", "Park outside the building"]},
+  {"id": "r_b1_8", "skill": "reading", "level": "B1", "idea": "r_detail", "passage": "A survey of 500 office workers in Penang found that most people drink more coffee on Mondays than on any other day. However, the number of cups falls sharply after lunch, when many switch to tea.", "prompt": "What happens after lunch, according to the survey?", "options": ["Many people drink tea instead of coffee", "People drink more coffee than in the morning", "Most workers stop drinking anything", "Coffee sales go up on Mondays"]},
+  {"id": "r_b2_5", "skill": "reading", "level": "B2", "idea": "r_apply", "passage": "Staff are reminded that, with effect from 1 August, claims for travel expenses must be submitted within 30 days of the trip. Claims received after this period will only be considered in exceptional circumstances and with the written approval of a department head.", "prompt": "Your trip was 45 days ago. What is true about your claim?", "options": ["It will be considered only in exceptional circumstances", "It will be paid as usual, as long as you attach all the receipts", "It cannot be accepted under any circumstances", "It must be submitted before 1 August"]},
+  {"id": "r_b2_6", "skill": "reading", "level": "B2", "idea": "r_main", "passage": "Open-plan offices are often sold as a way to encourage collaboration, yet several studies suggest the reverse: faced with constant noise and a lack of privacy, employees tend to put on headphones and send messages rather than talk face to face.", "prompt": "What do the studies suggest about open-plan offices?", "options": ["They can actually reduce face-to-face conversation", "They make employees collaborate more than before", "They are cheaper than traditional offices", "They encourage staff to send fewer messages and talk more instead"]},
+  {"id": "r_b2_7", "skill": "reading", "level": "B2", "idea": "r_main", "passage": "Further to our telephone conversation, I am writing to confirm that we are unable to offer the discount you requested. We would, however, be happy to extend the payment period from 30 to 60 days, should that be of help.", "prompt": "What is the company offering?", "options": ["A longer period in which to pay", "A smaller discount", "A 30-day discount", "Free delivery for 60 days"]},
+  {"id": "r_b2_8", "skill": "reading", "level": "B2", "idea": "r_detail", "passage": "Ridership on the new LRT line has fallen well short of forecasts. Transport officials blame the slow completion of feeder bus routes, arguing that many residents simply have no convenient way to reach the stations.", "prompt": "According to officials, why are fewer people using the line?", "options": ["It is hard for many residents to get to the stations", "The trains are too slow and often late", "The forecasts were deliberately set too high to win approval", "Tickets on the new line are more expensive than the bus"]},
+  {"id": "r_c1_5", "skill": "reading", "level": "C1", "idea": "r_main", "passage": "Whatever its merits as a cost-saving measure, the decision to close the regional office was communicated so abruptly that it has, by most accounts, done lasting damage to staff morale, a cost that does not appear on any balance sheet.", "prompt": "What is the writer's main criticism?", "options": ["The way the decision was announced harmed morale", "Closing the office will not save any money", "The regional office should have been expanded rather than closed", "The balance sheet was presented inaccurately"]},
+  {"id": "r_c1_6", "skill": "reading", "level": "C1", "idea": "r_view", "passage": "Few would dispute that the new guidelines are well intentioned. Whether they can be enforced by a department that has lost a third of its inspectors in two years is another matter entirely.", "prompt": "What doubt does the writer raise?", "options": ["Whether there are enough staff to enforce the guidelines", "Whether the guidelines are well intentioned", "Whether inspectors agree with the guidelines", "Whether the department will hire more inspectors over the next two years"]},
+  {"id": "r_c1_7", "skill": "reading", "level": "C1", "idea": "r_main", "passage": "Hiring managers often claim to value initiative, yet the candidates they shortlist tend to be those whose CVs most closely resemble the job description. The irony is that a genuinely unconventional applicant is likely to be filtered out long before anyone gets to judge their initiative.", "prompt": "What irony does the writer point out?", "options": ["Managers say they want initiative but select conventional candidates", "Unconventional candidates rarely apply for these jobs", "Managers value initiative more than experience", "Candidates with initiative tend to write better and more detailed CVs"]},
+  {"id": "r_c1_8", "skill": "reading", "level": "C1", "idea": "r_infer", "passage": "The council has been quick to take credit for the fall in traffic accidents, though it is worth noting that the decline began a full year before the new speed limits came into force.", "prompt": "What does the writer imply?", "options": ["The speed limits may not explain the fall in accidents", "The council introduced the speed limits too late", "Accidents have increased since the new limits began", "The council deserves full credit for the improvement in road safety"]},
+  {"id": "s_a1_5", "skill": "situations", "level": "A1", "idea": "s_greet", "prompt": "Nice to meet you.", "options": ["Nice to meet you too.", "Yes, I meet you.", "Goodbye, see you yesterday.", "I'm very nice, thank you."]},
+  {"id": "s_a1_6", "skill": "situations", "level": "A1", "idea": "s_service", "prompt": "What time is it?", "options": ["It's three o'clock.", "It's Tuesday today.", "Yes, it is time.", "I have a new watch, thank you."]},
+  {"id": "s_a1_7", "skill": "situations", "level": "A1", "idea": "s_greet", "who": "Colleague", "prompt": "See you tomorrow!", "options": ["Bye! See you.", "Good morning!", "Yes, I see.", "Tomorrow is Friday, I think."]},
+  {"id": "s_a1_8", "skill": "situations", "level": "A1", "idea": "s_greet", "prompt": "Do you speak English?", "options": ["Yes, a little. I'm learning.", "Yes, I am English speak.", "No, I speak to you.", "English is a language in many countries."]},
+  {"id": "s_a2_5", "skill": "situations", "level": "A2", "idea": "s_service", "who": "Taxi driver", "prompt": "Where would you like to go?", "options": ["To KL Sentral, please.", "Yes, I would like to go there.", "I'd like a coffee, please.", "I go by taxi every day to my office."]},
+  {"id": "s_a2_6", "skill": "situations", "level": "A2", "idea": "s_request", "who": "Colleague", "prompt": "Can I borrow your pen?", "options": ["Sure, here you are.", "Yes, I can borrow it.", "No, I don't borrow.", "My pen is blue and very cheap."]},
+  {"id": "s_a2_7", "skill": "situations", "level": "A2", "idea": "s_service", "who": "Hotel receptionist", "prompt": "How many nights will you stay?", "options": ["Three nights, please. Until Sunday.", "Yes, I will stay.", "I stayed last year.", "It's a very nice hotel."]},
+  {"id": "s_a2_8", "skill": "situations", "level": "A2", "idea": "s_news", "who": "Friend", "prompt": "I'm going to Japan next week.", "options": ["Really? Have a great trip!", "Yes, you went to Japan.", "Japan is in Asia, near Korea and China.", "Me too! Did you go yesterday?"]},
+  {"id": "s_b1_5", "skill": "situations", "level": "B1", "idea": "s_problem", "who": "Colleague", "prompt": "I'm sorry, I spilled coffee on your desk.", "options": ["Don't worry, it happens. Let me get some tissues.", "Yes, you are very careless with coffee and with everything else.", "I prefer tea, actually.", "Coffee is very expensive here."]},
+  {"id": "s_b1_6", "skill": "situations", "level": "B1", "idea": "s_service", "who": "Clinic receptionist, on the phone", "prompt": "Dr Lee is fully booked tomorrow. Is Thursday OK?", "options": ["Thursday's fine. Is the morning possible?", "No, I want tomorrow. Tell Dr Lee to see me.", "Yes, tomorrow is good for me.", "Dr Lee is a very good doctor. Is he married?"]},
+  {"id": "s_b1_7", "skill": "situations", "level": "B1", "idea": "s_offer", "who": "Friend", "prompt": "Shall we get some food after work?", "options": ["Good idea. How about the noodle place near the station?", "No, food is bad after work.", "I got some food yesterday. Did you want it?", "Yes, I work every day."]},
+  {"id": "s_b1_8", "skill": "situations", "level": "B1", "idea": "s_request", "who": "New colleague", "prompt": "Sorry, where's the photocopier?", "options": ["It's just down the corridor, on the left. I'll show you.", "I don't know where anything is, and it isn't my job to know.", "The photocopier is a machine for copying.", "Yes, it is."]},
+  {"id": "s_b2_5", "skill": "situations", "level": "B2", "idea": "s_request", "who": "Your manager", "prompt": "The client wants the figures by noon. Can you manage that?", "options": ["It'll be tight, but I can send a first draft by noon and the full version by three.", "Noon? That's impossible. They'll just have to wait until tomorrow like everyone else does.", "The client is always in a hurry.", "I managed it last time."]},
+  {"id": "s_b2_6", "skill": "situations", "level": "B2", "idea": "s_disagree", "who": "Colleague", "prompt": "I don't think your idea will work with our budget.", "options": ["That's fair. Which part do you think costs too much?", "Well, your ideas never work either, so I don't see why mine should be any different.", "The budget is a list of numbers.", "Budgets are always too small."]},
+  {"id": "s_b2_7", "skill": "situations", "level": "B2", "idea": "s_problem", "who": "Hotel guest", "prompt": "The air conditioning in my room isn't working.", "options": ["I'm sorry to hear that. I'll send someone up straight away.", "Have you tried opening the window? It's not that hot tonight, really.", "Our air conditioning is very new.", "That's not my department."]},
+  {"id": "s_b2_8", "skill": "situations", "level": "B2", "idea": "s_news", "who": "Friend", "prompt": "I've been offered a job in Singapore, but I'm not sure whether to take it.", "options": ["That's exciting! What's making you hesitate?", "Take it. Singapore pays more than Malaysia, so there's nothing to think about.", "Take it. Singapore pays more, so what is there to think about?", "Congratulations on your new job in Singapore!"]},
+  {"id": "s_c1_5", "skill": "situations", "level": "C1", "idea": "s_hint", "who": "Director, in a meeting", "prompt": "I'd hate for us to rush this and regret it later.", "options": ["Agreed. Could we set a review date so it doesn't stall either?", "Then why don't we just not do it at all, if you're this worried?", "We won't regret it.", "Rushing is bad."]},
+  {"id": "s_c1_6", "skill": "situations", "level": "C1", "idea": "s_disagree", "who": "Colleague from another department", "prompt": "With respect, your team's figures don't quite add up.", "options": ["Thanks for flagging it. Could you show me where you think they're off?", "With respect, our figures are fine. Has your department checked its own numbers lately?", "Numbers are hard.", "I didn't make the figures."]},
+  {"id": "s_c1_7", "skill": "situations", "level": "C1", "idea": "s_hint", "who": "Client, at the end of a call", "prompt": "Let's park that for now and come back to it next week.", "options": ["Of course. I'll send a short note so we can pick it up where we left off.", "Sorry, where would you like me to park? I came by train today.", "No, let's finish it now, because next week I'll have other clients to deal with.", "Fine."]},
+  {"id": "s_c1_8", "skill": "situations", "level": "C1", "idea": "s_work", "who": "Your manager, at your appraisal", "prompt": "I'd like to see you take more ownership of the client accounts.", "options": ["That's helpful. Could we agree on one or two accounts where I could start leading?", "I do own them already. Who else in this team works on the client accounts as hard as I do?", "I'll try.", "Ownership is the manager's responsibility, not mine."]},
+  {"id": "w_a1_7", "skill": "words", "level": "A1", "idea": "small", "prompt": "My birthday is ___ May.", "options": ["in", "on", "at", "to"]},
+  {"id": "w_a1_8", "skill": "words", "level": "A1", "idea": "amount", "prompt": "There ___ two chairs in my room.", "options": ["are", "is", "be", "has"]},
+  {"id": "w_a1_9", "skill": "words", "level": "A1", "idea": "article", "prompt": "Can I have ___ apple, please?", "options": ["an", "a", "some", "two"]},
+  {"id": "w_a1_10", "skill": "words", "level": "A1", "idea": "modal", "prompt": "My baby sister is six months old. She ___ walk.", "options": ["can't", "can", "doesn't", "isn't"]},
+  {"id": "w_a1_11", "skill": "words", "level": "A1", "idea": "vocab", "form": "meaning", "prompt": "The shop is shut.", "options": ["The shop is closed.", "The shop is open.", "The shop is very small.", "The shop is near here."]},
+  {"id": "w_a1_12", "skill": "words", "level": "A1", "idea": "compare", "form": "meaning", "prompt": "Ken is taller than Mei.", "options": ["Mei is shorter than Ken.", "Mei is taller than Ken.", "Ken and Mei are the same height.", "Ken is not very tall."]},
+  {"id": "w_a1_13", "skill": "words", "level": "A1", "idea": "vocab", "form": "usage", "prompt": "hungry", "options": ["I'm hungry. Let's eat.", "I have hungry for some rice.", "This soup is very hungry.", "It's hungry outside today."]},
+  {"id": "w_a1_14", "skill": "words", "level": "A1", "idea": "ask", "form": "usage", "prompt": "how many", "options": ["How many eggs do you need?", "How many is your name?", "How many water do you want?", "How many are you from?"]},
+  {"id": "w_a1_15", "skill": "words", "level": "A1", "idea": "tense", "form": "text", "prompt": "Hello, I'm Aya. I'm from Osaka. I ___ a nurse. I like my job.", "options": ["am", "have", "do", "work"]},
+  {"id": "w_a1_16", "skill": "words", "level": "A1", "idea": "join", "form": "text", "prompt": "It's raining, ___ I have an umbrella. I'm not wet.", "options": ["but", "because", "or", "than"]},
+  {"id": "w_a1_17", "skill": "words", "level": "A1", "idea": "tense", "form": "wrong", "prompt": "", "options": ["He don't like fish.", "I don't like fish.", "We like fish a lot.", "Does he like fish?"]},
+  {"id": "o_a1_3", "skill": "words", "level": "A1", "idea": "negative", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["We don't have a car."]},
+  {"id": "w_a2_7", "skill": "words", "level": "A2", "idea": "compare", "prompt": "This hotel is ___ than the one near the beach.", "options": ["cheaper", "cheap", "cheapest", "more cheap"]},
+  {"id": "w_a2_8", "skill": "words", "level": "A2", "idea": "small", "prompt": "I'm not very good ___ singing.", "options": ["at", "in", "on", "for"]},
+  {"id": "w_a2_9", "skill": "words", "level": "A2", "idea": "modal", "prompt": "You ___ wear a seat belt in the car. It's the law.", "options": ["must", "might", "would", "can"]},
+  {"id": "w_a2_10", "skill": "words", "level": "A2", "idea": "article", "prompt": "I bought a shirt and a hat. ___ shirt was only RM20.", "options": ["The", "A", "An", "Some"]},
+  {"id": "w_a2_11", "skill": "words", "level": "A2", "idea": "vocab", "form": "meaning", "prompt": "The film was boring.", "options": ["The film was not interesting.", "The film was very short.", "The film was really frightening.", "The film was not expensive."]},
+  {"id": "w_a2_12", "skill": "words", "level": "A2", "idea": "tense", "form": "meaning", "prompt": "I'm going to visit my aunt tomorrow.", "options": ["I plan to see my aunt tomorrow.", "I visited my aunt yesterday.", "I visit my aunt every single day.", "My aunt came to see me today."]},
+  {"id": "w_a2_13", "skill": "words", "level": "A2", "idea": "colloc", "form": "usage", "prompt": "make", "options": ["I made a mistake in the test.", "I made my homework last night.", "I made a shower this morning.", "I made a photo of the beach with my phone."]},
+  {"id": "w_a2_14", "skill": "words", "level": "A2", "idea": "giving", "form": "usage", "prompt": "lend", "options": ["Could you lend me your umbrella?", "Could I lend your umbrella from you?", "I'll lend a book from the library.", "He lent me to the station by car."]},
+  {"id": "w_a2_15", "skill": "words", "level": "A2", "idea": "tense", "form": "text", "prompt": "Last night I was watching TV when the phone ___. It was my brother in Tokyo.", "options": ["rang", "rings", "is ringing", "has rung"]},
+  {"id": "w_a2_16", "skill": "words", "level": "A2", "idea": "join", "form": "text", "prompt": "The bus was full, ___ I walked home. It took forty minutes.", "options": ["so", "because", "if", "although"]},
+  {"id": "w_a2_17", "skill": "words", "level": "A2", "idea": "amount", "form": "wrong", "prompt": "", "options": ["She gave me many good advices.", "She gave me some good advice.", "She has a lot of friends here.", "There isn't much milk left."]},
+  {"id": "o_a2_3", "skill": "words", "level": "A2", "idea": "ask", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["What time does the museum open?"]},
+  {"id": "w_b1_7", "skill": "words", "level": "B1", "idea": "passive", "prompt": "English ___ in many countries.", "options": ["is spoken", "speaks", "is speaking", "has spoken"]},
+  {"id": "w_b1_8", "skill": "words", "level": "B1", "idea": "modal", "prompt": "The lights are off. They ___ be at home.", "options": ["can't", "mustn't", "don't have to", "shouldn't to"]},
+  {"id": "w_b1_9", "skill": "words", "level": "B1", "idea": "small", "prompt": "The bus was late, so we were an hour late ___ the wedding.", "options": ["for", "at", "by", "on"]},
+  {"id": "w_b1_10", "skill": "words", "level": "B1", "idea": "compare", "prompt": "The second book isn't ___ interesting as the first one.", "options": ["as", "so much", "more", "than"]},
+  {"id": "w_b1_11", "skill": "words", "level": "B1", "idea": "colloc", "form": "meaning", "prompt": "We ran out of milk this morning.", "options": ["There was no milk left this morning.", "We went out quickly to buy milk.", "The milk fell on the floor.", "We had too much milk in the fridge."]},
+  {"id": "w_b1_12", "skill": "words", "level": "B1", "idea": "negative", "form": "meaning", "prompt": "You don't have to come on Saturday.", "options": ["It's not necessary for you to come.", "You are not allowed to come.", "It's better if you don't come.", "You can't come because we are closed."]},
+  {"id": "w_b1_13", "skill": "words", "level": "B1", "idea": "vocab", "form": "usage", "prompt": "remind", "options": ["Please remind me to call Dad.", "I can't remind his name now.", "This photo reminds to me of my school days.", "I will always remind this beautiful holiday."]},
+  {"id": "w_b1_14", "skill": "words", "level": "B1", "idea": "form", "form": "usage", "prompt": "disappointed", "options": ["We were disappointed with the food.", "The food in that place was disappointed.", "It was a very disappointed evening for us.", "They disappointed when it rained."]},
+  {"id": "w_b1_15", "skill": "words", "level": "B1", "idea": "join", "form": "text", "prompt": "My flat is small and the rent is high. ___, I love living there, because it's five minutes from the sea.", "options": ["However", "Therefore", "For example", "In addition"]},
+  {"id": "w_b1_16", "skill": "words", "level": "B1", "idea": "tense", "form": "text", "prompt": "I've worked here for six years. Before that, I ___ as a waiter in Ipoh.", "options": ["worked", "have worked", "work", "was work"]},
+  {"id": "w_b1_17", "skill": "words", "level": "B1", "idea": "form", "form": "wrong", "prompt": "", "options": ["He drives very careful at night.", "He's a very careful driver.", "She speaks slowly and clearly.", "They arrived safely last night."]},
+  {"id": "o_b1_3", "skill": "words", "level": "B1", "idea": "polite", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["Could you tell me what this word means?"]},
+  {"id": "w_b2_7", "skill": "words", "level": "B2", "idea": "cond", "prompt": "If we ___ the earlier flight, we would be there by now.", "options": ["had taken", "were taking", "have taken", "would take"]},
+  {"id": "w_b2_8", "skill": "words", "level": "B2", "idea": "form", "prompt": "There has been a sharp ___ in the number of complaints since the new manager started.", "options": ["reduction", "reduce", "reducing", "reduced"]},
+  {"id": "w_b2_9", "skill": "words", "level": "B2", "idea": "small", "prompt": "She was accused ___ sharing the report before it was approved.", "options": ["of", "for", "with", "about"]},
+  {"id": "w_b2_10", "skill": "words", "level": "B2", "idea": "passive", "prompt": "The bridge ___ at the moment, so traffic is being sent another way.", "options": ["is being repaired", "is repairing", "has repaired", "was repaired"]},
+  {"id": "w_b2_11", "skill": "words", "level": "B2", "idea": "vocab", "form": "meaning", "prompt": "The talks broke down after two days.", "options": ["The two sides stopped without agreeing.", "The two sides agreed on every point.", "The talks were moved to a different place.", "The talks were shorter than planned but useful."]},
+  {"id": "w_b2_12", "skill": "words", "level": "B2", "idea": "modal", "form": "meaning", "prompt": "He can't have seen the message.", "options": ["I'm sure he didn't see the message.", "He wasn't allowed to see the message.", "He should have looked at the message earlier.", "He didn't want to see the message."]},
+  {"id": "w_b2_13", "skill": "words", "level": "B2", "idea": "colloc", "form": "usage", "prompt": "deadline", "options": ["We'll have to work late to meet the deadline.", "The shop is having a deadline on all its shoes.", "The deadline of the film was really surprising.", "We arrived at the deadline between the two towns."]},
+  {"id": "w_b2_14", "skill": "words", "level": "B2", "idea": "vocab", "form": "usage", "prompt": "reluctant", "options": ["He was reluctant to talk about his health.", "It was reluctant that he talked about his health.", "He talked with a reluctant about his health.", "The weather has been reluctant all this week."]},
+  {"id": "w_b2_15", "skill": "words", "level": "B2", "idea": "join", "form": "text", "prompt": "The new system is faster and cheaper to run. ___, staff will need several weeks of training before they can use it, which will cost time.", "options": ["On the other hand", "As a result", "In other words", "For this reason"]},
+  {"id": "w_b2_16", "skill": "words", "level": "B2", "idea": "negative", "form": "text", "prompt": "The report is ready, but it hasn't been checked. It ___ be sent to the client until Ms Rao has read it.", "options": ["must not", "need not", "does not have to", "would not"]},
+  {"id": "w_b2_17", "skill": "words", "level": "B2", "idea": "tense", "form": "wrong", "prompt": "", "options": ["I look forward to hear from you soon.", "I'm used to getting up early now.", "She suggested meeting a little later.", "He stopped to buy a newspaper on the way."]},
+  {"id": "o_b2_3", "skill": "words", "level": "B2", "idea": "modal", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["You should have told me about the change."]},
+  {"id": "w_c1_7", "skill": "words", "level": "C1", "idea": "modal", "prompt": "You ___ all that food; there was plenty here already.", "options": ["needn't have brought", "mustn't have brought", "couldn't have brought", "hadn't to bring"]},
+  {"id": "w_c1_8", "skill": "words", "level": "C1", "idea": "small", "prompt": "The decision was taken ___ the advice of the company's own lawyers.", "options": ["against", "despite of", "beside", "opposite"]},
+  {"id": "w_c1_9", "skill": "words", "level": "C1", "idea": "form", "prompt": "The minister's comments were widely seen as ___, and he later apologised.", "options": ["insensitive", "insensible", "nonsense", "senseful"]},
+  {"id": "w_c1_10", "skill": "words", "level": "C1", "idea": "join", "prompt": "The fees will rise next year, ___ the board finds another source of income.", "options": ["unless", "otherwise", "without", "except"]},
+  {"id": "w_c1_11", "skill": "words", "level": "C1", "idea": "colloc", "form": "meaning", "prompt": "The plan never really got off the ground.", "options": ["The plan hardly started.", "The plan was carried out in secret.", "The plan worked better than anyone had expected.", "The plan was too expensive to finish."]},
+  {"id": "w_c1_12", "skill": "words", "level": "C1", "idea": "polite", "form": "meaning", "prompt": "I can't help feeling that we've been here before.", "options": ["It seems to me that we're repeating ourselves.", "I'm unable to help you with this old problem.", "I'm sorry that I wasn't here the last time.", "I've visited this place at least once before."]},
+  {"id": "w_c1_13", "skill": "words", "level": "C1", "idea": "vocab", "form": "usage", "prompt": "undermine", "options": ["Constant criticism can undermine a person's confidence.", "The workers undermined a new tunnel through the mountain in record time.", "Please undermine the key words in the text.", "She undermined her coat because the room was hot."]},
+  {"id": "w_c1_14", "skill": "words", "level": "C1", "idea": "colloc", "form": "usage", "prompt": "toll", "options": ["Months of night shifts took their toll on his health.", "The committee took toll of our suggestions.", "He told a long toll about his childhood.", "The new policy has a toll to help small shops."]},
+  {"id": "w_c1_15", "skill": "words", "level": "C1", "idea": "negative", "form": "text", "prompt": "The first trial failed, and so did the second. ___ did the team consider giving up. Each failure, they said, had taught them something.", "options": ["At no point", "At any point", "No matter", "In no doubt"]},
+  {"id": "w_c1_16", "skill": "words", "level": "C1", "idea": "join", "form": "text", "prompt": "The museum attracts few visitors in winter. ___ it stays open all year, largely because the town council sees it as a public service rather than a business.", "options": ["Even so,", "Hence,", "Likewise,", "In short,"]},
+  {"id": "w_c1_17", "skill": "words", "level": "C1", "idea": "cond", "form": "wrong", "prompt": "", "options": ["If you would have asked me, I would have helped.", "Had you asked me, I would have helped you.", "If you were to ask me, I'd say no.", "Should you need help, just ask me."]},
+  {"id": "o_c1_3", "skill": "words", "level": "C1", "idea": "order", "kind": "order", "prompt": "Put the words in order to make a sentence.", "options": [], "order": ["Little did they know what was about to happen."]},
+  {"id": "r_a1_9", "skill": "reading", "level": "A1", "idea": "r_detail", "passage": "Mia's Hair Shop\nTuesday to Sunday\n10am to 7pm\nTel: 03-555 1212", "prompt": "Which day is the shop closed?", "options": ["Monday", "Tuesday", "Saturday", "Sunday"]},
+  {"id": "r_a1_10", "skill": "reading", "level": "A1", "idea": "r_apply", "passage": "BUS 12 to the beach\n9.00\n10.00\n11.00\n12.00", "prompt": "It is 10.15 now. When is the next bus?", "options": ["11.00", "10.00", "9.00", "12.00"]},
+  {"id": "r_a1_11", "skill": "reading", "level": "A1", "idea": "r_main", "passage": "Come to our party! It's Leo's birthday. He is five! Saturday, 3pm, at our house. Please bring your swimming things.", "prompt": "What is this?", "options": ["An invitation", "A letter to a school", "A shop sign", "A timetable"]},
+  {"id": "r_a1_12", "skill": "reading", "level": "A1", "idea": "r_detail", "passage": "My name is Rosa. I'm a teacher. I live in Ipoh with my husband and my two sons. We have a small garden.", "prompt": "Who does Rosa live with?", "options": ["Her husband and her sons", "Her two sisters and her mother", "Her students from school", "Nobody"]},
+  {"id": "r_a1_13", "skill": "reading", "level": "A1", "idea": "r_infer", "passage": "Hi Tom! I'm in front of the cinema. The film starts in five minutes. Where are you? Nina", "prompt": "What does Nina want?", "options": ["She wants Tom to come now.", "She wants to go home early.", "She wants to buy a film.", "She wants Tom to phone the cinema."]},
+  {"id": "r_a1_14", "skill": "reading", "level": "A1", "idea": "r_purpose", "passage": "Dear Mrs Lee, thank you for the flowers. They are beautiful. I'm home from hospital now. Sara", "prompt": "Why does Sara write?", "options": ["To say thank you", "To ask for some flowers", "To say she is in hospital", "To invite Mrs Lee to dinner"]},
+  {"id": "r_a1_15", "skill": "reading", "level": "A1", "idea": "r_apply", "passage": "Swimming pool\nAdults: RM10\nChildren: RM5\nUnder 3: free", "prompt": "One adult and one child of two go to the pool. How much is it?", "options": ["RM10", "RM15", "RM5", "RM20"]},
+  {"id": "r_a1_16", "skill": "reading", "level": "A1", "idea": "r_detail", "passage": "Jun gets up at six. He has coffee and bread. Then he walks to the station. He starts work at eight.", "prompt": "How does Jun go to the station?", "options": ["On foot", "By bus", "By car", "By bicycle"]},
+  {"id": "r_a2_9", "skill": "reading", "level": "A2", "idea": "r_infer", "passage": "Hi Mark, I left my blue jacket at your house last night. I need it for work tomorrow. Are you home this evening after six? Jo", "prompt": "What will Jo probably do this evening?", "options": ["Go to Mark's house", "Buy a new blue jacket", "Work until late at night", "Wait at home for Mark's call"]},
+  {"id": "r_a2_10", "skill": "reading", "level": "A2", "idea": "r_main", "passage": "It's small and quiet, and the staff are very friendly. The breakfast is excellent. Our room was a little dark, but it was clean and the bed was comfortable. We'll go back!", "prompt": "What is the person writing about?", "options": ["A hotel", "A new flat", "A restaurant", "A hospital"]},
+  {"id": "r_a2_11", "skill": "reading", "level": "A2", "idea": "r_view", "passage": "We waited an hour for our food. When it came, it was cold. The waiter was kind and said sorry, but we won't come here again.", "prompt": "What did the writer think?", "options": ["The service was too slow.", "The waiter was not polite.", "The food was good but expensive.", "The restaurant was too noisy."]},
+  {"id": "r_a2_12", "skill": "reading", "level": "A2", "idea": "r_purpose", "passage": "Dear customers, our lift is not working today. Shoes and bags are now on the ground floor until Friday. Please ask our staff if you need help.", "prompt": "Why did the shop write this?", "options": ["To tell customers where to find things", "To sell shoes at a lower price", "To ask for new staff", "To say that the shop is closed until Friday"]},
+  {"id": "r_a2_13", "skill": "reading", "level": "A2", "idea": "r_apply", "passage": "City library card: free for people who live in the city. Bring your ID and one letter with your address on it. Visitors can read in the library but can't take books home.", "prompt": "You are on holiday in the city. What can you do?", "options": ["Read books in the library", "Take two books to your hotel", "Get a free library card today", "Bring a letter from your own country"]},
+  {"id": "r_a2_14", "skill": "reading", "level": "A2", "idea": "r_detail", "passage": "My first job was in a bakery. I started at four in the morning, and I was always tired. But I got free bread every day, and I made two good friends there.", "prompt": "What was difficult about the job?", "options": ["The hours", "The other workers", "The pay", "The heat in the kitchen"]},
+  {"id": "r_a2_15", "skill": "reading", "level": "A2", "idea": "r_detail", "passage": "Lost on Sunday: a small brown bag with a camera inside. I was on the number 7 bus, near the back. If you find it, please call Dina on 012-888 3131.", "prompt": "Where did Dina lose her bag?", "options": ["On a bus", "At a bus stop", "In a camera shop", "In a park on Sunday"]},
+  {"id": "r_a2_16", "skill": "reading", "level": "A2", "idea": "r_infer", "passage": "Hi Ben, thanks for the invitation. I'd love to come, but it's my mother's birthday on the same day, and we're all having dinner together. Have a great time! Eva", "prompt": "What does Eva mean?", "options": ["She can't come.", "She will come later.", "She wants Ben to come to dinner.", "She forgot her mother's birthday."]},
+  {"id": "r_b1_9", "skill": "reading", "level": "B1", "idea": "r_purpose", "passage": "Hi Alex, I know you're busy, but have you had a chance to look at the photos I sent on Monday? The printer needs our choice by Thursday, and I don't want to decide without you. Rika", "prompt": "Why is Rika writing?", "options": ["To get Alex to choose some photos soon", "To send Alex some new photos", "To tell Alex that the printer is late", "To say that Rika has already chosen the photos"]},
+  {"id": "r_b1_10", "skill": "reading", "level": "B1", "idea": "r_view", "passage": "I was sure I'd hate the course. I'd never enjoyed drawing at school, and I only went because my sister had paid for it. By the second week I was arriving early to get a good seat.", "prompt": "How did the writer feel about the course in the end?", "options": ["It was better than expected.", "It was too difficult for a beginner.", "It was a waste of the sister's money.", "It was as bad as drawing at school."]},
+  {"id": "r_b1_11", "skill": "reading", "level": "B1", "idea": "r_infer", "passage": "The gym said I could cancel at any time. What they didn't say was that I had to do it in person, on a weekday, before 5pm, with a printed form. I work until six.", "prompt": "What is the writer's complaint?", "options": ["Cancelling is much harder than it sounded.", "The gym closes too early in the evening.", "The gym would not let new members join.", "The printed form had the wrong price on it."]},
+  {"id": "r_b1_12", "skill": "reading", "level": "B1", "idea": "r_detail", "passage": "Our walking tours start at the old post office at 9am and last about three hours. Wear good shoes and bring water. In heavy rain, the tour moves to the next day; we don't give money back, but you can choose another date within a month.", "prompt": "What happens if it rains hard?", "options": ["You go on another day.", "You get your money back.", "The tour starts at the post office, but later.", "The tour is shorter than three hours."]},
+  {"id": "r_b1_13", "skill": "reading", "level": "B1", "idea": "r_main", "passage": "People often say that they can't cook because they have no time. I timed myself for a week. On average, I spent 25 minutes cooking dinner, and 40 minutes choosing something to watch while I ate it.", "prompt": "What is the writer's point?", "options": ["We have more time to cook than we think.", "Watching TV while eating is bad for you.", "It takes too long to cook dinner every day.", "Most people don't know how to cook well."]},
+  {"id": "r_b1_14", "skill": "reading", "level": "B1", "idea": "r_apply", "passage": "Returning items: you have 30 days from the date of delivery. Items must be unused and in the original box. Sale items can be exchanged but not refunded. We pay for return postage only if the item is faulty.", "prompt": "You bought shoes in the sale. They work fine but are too small. What can you get?", "options": ["A pair in another size", "Your money back", "Free postage and your money back", "Nothing at all, because they were in the sale"]},
+  {"id": "r_b1_15", "skill": "reading", "level": "B1", "idea": "r_detail", "passage": "When the museum reopened in April, visitors noticed two changes. The entrance is now at the back, next to the river, and the old café has become a room for children. Prices have stayed the same.", "prompt": "What is different now?", "options": ["You go in by another door.", "You pay more to go in.", "There is a new café by the river.", "Children can visit for free."]},
+  {"id": "r_b1_16", "skill": "reading", "level": "B1", "idea": "r_infer", "passage": "Sorry for the short message; I'm typing this at the gate. They've just told us it'll be another two hours at least. Please don't wait up for me. The key is under the blue pot, so I'll let myself in. Paul", "prompt": "Where is Paul?", "options": ["At an airport", "At his front door", "At his office", "In a garden shop"]},
+  {"id": "r_b2_9", "skill": "reading", "level": "B2", "idea": "r_infer", "passage": "\"We are always happy to hear suggestions,\" the notice above the box said. The box had no slot. Someone had drawn one on it in pencil, rather neatly, and signed it.", "prompt": "What does the story suggest about the office?", "options": ["It isn't really interested in suggestions.", "It has received more suggestions than it can read.", "It asks its staff to draw and sign their work.", "It has just bought a new box."]},
+  {"id": "r_b2_10", "skill": "reading", "level": "B2", "idea": "r_purpose", "passage": "Thank you for your patience while we looked into this. Our records show that the parcel was delivered to a neighbour at number 14 on 3 June. If you have already checked there without success, please let us know, and we will open a claim on your behalf.", "prompt": "What does the company want the customer to do first?", "options": ["Ask at number 14", "Open a claim with the post office", "Wait until the parcel is delivered on 3 June", "Send the parcel back"]},
+  {"id": "r_b2_11", "skill": "reading", "level": "B2", "idea": "r_view", "passage": "The guide promises \"hidden\" restaurants, yet every one of them has a queue, a souvenir shop and a photo of the author on the wall. As a list of decent places to eat, it's reliable. As a set of secrets, it's about ten years too late.", "prompt": "What does the reviewer think of the guide?", "options": ["It's useful, but not for what it claims.", "It's unreliable and badly out of date in every way.", "It has led to better service in small restaurants.", "It's the best way to find places that nobody knows."]},
+  {"id": "r_b2_12", "skill": "reading", "level": "B2", "idea": "r_main", "passage": "Cities that build more roads to ease congestion often find that the jams return within a few years. Easier driving tempts people to make trips they would once have avoided, or to move further from work, until the new road is as full as the old one.", "prompt": "What does the passage explain?", "options": ["Why new roads don't solve congestion for long", "How to design a road that never becomes full", "Why people prefer to live close to their work", "How cities pay for the roads they build"]},
+  {"id": "r_b2_13", "skill": "reading", "level": "B2", "idea": "r_apply", "passage": "Volunteers must be at least 18. Those working with children also need a police check, which takes up to six weeks, so apply early. First-aid training is provided and is compulsory for everyone, including volunteers who already hold a certificate from elsewhere.", "prompt": "You are 25, have a first-aid certificate, and want to help in the café, not with children. What do you need?", "options": ["First-aid training", "A police check", "A police check and first-aid training", "Nothing more"]},
+  {"id": "r_b2_14", "skill": "reading", "level": "B2", "idea": "r_detail", "passage": "The study followed 900 office workers for a year. Those who took several short breaks reported less back pain than those who took one long one, although both groups rested for the same total time. The researchers warn that the workers described their own pain, which makes the result less certain.", "prompt": "What weakness do the researchers mention?", "options": ["The information came from the workers themselves.", "The two groups rested for different lengths of time.", "The study didn't last long enough.", "Too few office workers took part in the study."]},
+  {"id": "r_b2_15", "skill": "reading", "level": "B2", "idea": "r_view", "passage": "It is tempting to blame the referee. It is also convenient, since it spares us from asking why a team that had led by three goals was defending with ten tired players and no plan.", "prompt": "Who does the writer hold responsible?", "options": ["The team", "The referee", "The supporters", "Nobody, because the team was simply unlucky"]},
+  {"id": "r_b2_16", "skill": "reading", "level": "B2", "idea": "r_infer", "passage": "Applicants are often told to \"be themselves\" at interviews. What this usually means is: be the version of yourself that arrives on time, has read our website, and doesn't mention the salary first.", "prompt": "What is the writer's point?", "options": ["The advice isn't meant literally.", "Applicants should ask about salary early.", "Interviews are the best way to choose staff.", "Being honest always helps applicants."]},
+  {"id": "r_c1_9", "skill": "reading", "level": "C1", "idea": "r_view", "passage": "The exhibition is, by any measure, a triumph of organisation. Two hundred works have been borrowed from eleven countries, lit beautifully and labelled with care. One leaves with sore feet, a heavy catalogue and the nagging sense of having attended a very well-run meeting at which nothing was decided. The curators know everything about their subject; it is a pity that they seem to have had no opinion about it.", "prompt": "What is the reviewer's main criticism?", "options": ["The exhibition lacks a point of view.", "The exhibition is too small to be of interest.", "The works were borrowed from too many countries.", "The labels contain mistakes that the curators should have noticed."]},
+  {"id": "r_c1_10", "skill": "reading", "level": "C1", "idea": "r_infer", "passage": "Asked whether he would stand again, the mayor said that he had always put the city first, that his family had been extraordinarily patient, and that a decision of this kind deserved a proper announcement at a proper time. He then talked for twenty minutes about plans for the next five years.", "prompt": "What does the writer lead us to believe?", "options": ["The mayor intends to stand again.", "The mayor's family has asked him to retire.", "The mayor has made no decision of any kind.", "The mayor is about to leave the city."]},
+  {"id": "r_c1_11", "skill": "reading", "level": "C1", "idea": "r_main", "passage": "We tend to speak of memory as storage, as if the past were a set of files waiting to be opened. The evidence points elsewhere. Each time we recall an event we rebuild it from fragments, filling the gaps with what we have since learned, heard or come to believe. A vivid memory, held with complete confidence, may therefore be no more accurate than a hesitant one. Confidence tells us how often we have told the story, not how well we saw it.", "prompt": "What is the main argument?", "options": ["Remembering is an act of reconstruction, so certainty proves little.", "Memories fade unless we record them carefully soon after the event.", "People who hesitate are usually hiding something about the past.", "The brain stores each event separately and rarely mixes them up."]},
+  {"id": "r_c1_12", "skill": "reading", "level": "C1", "idea": "r_purpose", "passage": "I read with interest your article on falling standards in handwriting. As the letters your reporter quotes as evidence of a \"golden age\" were all written by professional clerks, I wonder whether a fairer comparison might be found. I should be glad to lend him my grandfather's shopping lists.", "prompt": "Why has the reader written to the newspaper?", "options": ["To point out a flaw in its evidence", "To offer historical documents for sale", "To agree that handwriting has become worse", "To complain that the article was badly written"]},
+  {"id": "r_c1_13", "skill": "reading", "level": "C1", "idea": "r_detail", "passage": "Under the revised terms, suppliers will be paid within 45 days rather than 30, though those with fewer than ten employees may opt to remain on the existing schedule, provided that they notify us before the end of the quarter. Suppliers who do nothing will be moved to the new terms automatically.", "prompt": "What must a supplier with six employees do to keep being paid within 30 days?", "options": ["Tell the company before the quarter ends", "Nothing, because small suppliers are exempt", "Reduce its number of employees", "Accept the new terms and then apply for early payment"]},
+  {"id": "r_c1_14", "skill": "reading", "level": "C1", "idea": "r_view", "passage": "Much has been made of the study's finding that people who own dogs live longer. Rather less has been made of the fact that people who are already ill seldom get a dog. The authors, to their credit, say as much on page nine; the press release does not.", "prompt": "Who does the writer criticise?", "options": ["Those who publicised the study", "The authors, for hiding a weakness", "Dog owners who believe the study", "People who are too ill to keep a dog"]},
+  {"id": "r_c1_15", "skill": "reading", "level": "C1", "idea": "r_apply", "passage": "Refunds are payable where a course is cancelled by the college. Where a student withdraws, fees are refundable in full up to 14 days before the start date and at 50% thereafter until the first class, after which no refund is due save on medical grounds, for which written evidence must be supplied.", "prompt": "A student withdraws a week before the course starts because of a new job. What is due?", "options": ["Half of the fee", "The full fee", "Nothing", "The full fee, if there is written evidence of the job"]},
+  {"id": "r_c1_16", "skill": "reading", "level": "C1", "idea": "r_infer", "passage": "My predecessor left me a tidy desk, a list of passwords and a note that read, \"They will tell you the budget is flexible. Ask them which way.\"", "prompt": "What does the note warn the reader about?", "options": ["The budget is likely to be cut.", "The passwords may have been changed.", "Colleagues will ask for a tidier office.", "There is no budget for the coming year."]},
+  {"id": "l_a1_1", "skill": "listening", "level": "A1", "idea": "l_number", "script": [{"who": "A", "text": "How much is this hat?"}, {"who": "B", "text": "It's fifteen ringgit."}], "prompt": "How much is the hat?", "options": ["RM15", "RM50", "RM5", "RM16"]},
+  {"id": "l_a1_2", "skill": "listening", "level": "A1", "idea": "l_number", "script": [{"text": "Good morning. The train to Ipoh is at half past nine."}], "prompt": "When is the train?", "options": ["9.30", "10.30", "9.00", "8.30"]},
+  {"id": "l_a1_3", "skill": "listening", "level": "A1", "idea": "l_detail", "script": [{"who": "A", "text": "Is that your sister?"}, {"who": "B", "text": "No, that's my mother!"}], "prompt": "Who is it?", "options": ["Her mother", "Her sister", "Her daughter", "Her teacher"]},
+  {"id": "l_a1_4", "skill": "listening", "level": "A1", "idea": "l_detail", "script": [{"who": "A", "text": "Would you like some coffee?"}, {"who": "B", "text": "No, thanks. Just water, please."}], "prompt": "What does the second person want?", "options": ["Water", "Coffee", "Tea", "Nothing"]},
+  {"id": "l_a1_5", "skill": "listening", "level": "A1", "idea": "l_main", "script": [{"who": "A", "text": "A table for two, please."}, {"who": "B", "text": "Of course. Here is the menu."}], "prompt": "Where are they?", "options": ["In a restaurant", "In a bank", "On a train", "In a clothes shop"]},
+  {"id": "l_a1_6", "skill": "listening", "level": "A1", "idea": "l_detail", "script": [{"text": "Hello, my name is Hana. I'm from Japan. I'm a doctor, and I live in Penang."}], "prompt": "What is Hana's job?", "options": ["Doctor", "Teacher", "Driver", "Cook"]},
+  {"id": "l_a1_7", "skill": "listening", "level": "A1", "idea": "l_number", "script": [{"text": "My phone number is zero one two, five five six, seven eight nine zero."}], "prompt": "Which number is it?", "options": ["012-556 7890", "012-565 7890", "012-556 7980", "021-556 7890"]},
+  {"id": "l_a1_8", "skill": "listening", "level": "A1", "idea": "l_detail", "script": [{"who": "A", "text": "Where are my glasses?"}, {"who": "B", "text": "They're on the bed."}], "prompt": "Where are the glasses?", "options": ["On the bed", "Under the bed", "On the table", "In the bag"]},
+  {"id": "l_a1_9", "skill": "listening", "level": "A1", "idea": "l_next", "script": [{"who": "A", "text": "It's very hot in here."}, {"who": "B", "text": "Yes. I'll open the window."}], "prompt": "What will the second person do?", "options": ["Open the window", "Close the window", "Go home", "Get some water"]},
+  {"id": "l_a1_10", "skill": "listening", "level": "A1", "idea": "l_detail", "script": [{"text": "On Mondays I play tennis. On Fridays I swim."}], "prompt": "When does the speaker swim?", "options": ["On Fridays", "On Mondays", "Every day", "On Sundays"]},
+  {"id": "l_a1_11", "skill": "listening", "level": "A1", "idea": "l_main", "script": [{"text": "It's sunny today, but it's cold. Take your coat."}], "prompt": "What is the speaker talking about?", "options": ["The weather", "Food", "A shop", "A holiday"]},
+  {"id": "l_a1_12", "skill": "listening", "level": "A1", "idea": "l_detail", "script": [{"who": "A", "text": "Is this your bag? The black one?"}, {"who": "B", "text": "No, mine is red."}], "prompt": "What colour is the second person's bag?", "options": ["Red", "Black", "Blue", "White"]},
+  {"id": "l_a1_13", "skill": "listening", "level": "A1", "idea": "l_number", "script": [{"who": "A", "text": "How many children do you have?"}, {"who": "B", "text": "Three. Two girls and a boy."}], "prompt": "How many girls are there?", "options": ["Two", "Three", "One", "Five"]},
+  {"id": "l_a1_14", "skill": "listening", "level": "A1", "idea": "l_detail", "script": [{"who": "A", "text": "How do you go to work?"}, {"who": "B", "text": "By bus. My wife takes the car."}], "prompt": "How does the second person go to work?", "options": ["By bus", "By car", "By train", "On foot"]},
+  {"id": "l_a1_15", "skill": "listening", "level": "A1", "idea": "l_next", "script": [{"who": "A", "text": "I'm hungry."}, {"who": "B", "text": "Me too. Let's go to the noodle shop."}], "prompt": "What will they do?", "options": ["Eat", "Sleep", "Cook at home", "Go to work"]},
+  {"id": "l_a1_16", "skill": "listening", "level": "A1", "idea": "l_main", "script": [{"text": "Hello, Dr Lim's clinic. Can I help you?"}, {"text": "Yes, I'd like to see the doctor tomorrow, please."}], "prompt": "What does the caller want?", "options": ["To see a doctor", "To buy medicine", "To talk to a friend", "To find a job"]},
+  {"id": "l_a1_17", "skill": "listening", "level": "A1", "idea": "l_number", "script": [{"who": "A", "text": "What's the date today?"}, {"who": "B", "text": "It's the thirteenth of June."}], "prompt": "What is the date?", "options": ["13 June", "30 June", "3 June", "13 July"]},
+  {"id": "l_a1_18", "skill": "listening", "level": "A1", "idea": "l_detail", "script": [{"text": "Turn left at the bank. The post office is next to the park."}], "prompt": "Where is the post office?", "options": ["Next to the park", "Next to the bank", "In the park", "Behind the station"]},
+  {"id": "l_a1_19", "skill": "listening", "level": "A1", "idea": "l_infer", "script": [{"who": "A", "text": "Do you like the soup?"}, {"who": "B", "text": "Yes! Can I have some more?"}], "prompt": "What does the second person think of the soup?", "options": ["It's good.", "It's bad.", "It's cold.", "It's too big."]},
+  {"id": "l_a1_20", "skill": "listening", "level": "A1", "idea": "l_next", "script": [{"text": "Good night, everyone. See you tomorrow."}], "prompt": "What is the speaker doing now?", "options": ["Leaving", "Starting work", "Having lunch", "Coming in"]},
+  {"id": "l_a2_1", "skill": "listening", "level": "A2", "idea": "l_number", "script": [{"who": "A", "text": "The film starts at quarter to eight."}, {"who": "B", "text": "Then let's meet at seven and eat first."}], "prompt": "What time will they meet?", "options": ["7.00", "7.45", "8.15", "6.45"]},
+  {"id": "l_a2_2", "skill": "listening", "level": "A2", "idea": "l_detail", "script": [{"who": "A", "text": "Did you have a good weekend?"}, {"who": "B", "text": "Not really. I wanted to go hiking, but I had a cold, so I stayed in bed."}], "prompt": "What did the second person do at the weekend?", "options": ["Stayed at home", "Went hiking", "Saw a doctor", "Went to work"]},
+  {"id": "l_a2_3", "skill": "listening", "level": "A2", "idea": "l_next", "script": [{"who": "A", "text": "The meeting room is locked."}, {"who": "B", "text": "Oh, Lina has the key. I'll call her."}], "prompt": "What will the second person do next?", "options": ["Phone Lina", "Open the door with a key", "Look for another room", "Wait for the others"]},
+  {"id": "l_a2_4", "skill": "listening", "level": "A2", "idea": "l_main", "script": [{"text": "Attention, please. The four o'clock ferry to the island will leave from gate six, not gate two. Please have your tickets ready."}], "prompt": "What has changed?", "options": ["The gate", "The time", "The price of tickets", "The island"]},
+  {"id": "l_a2_5", "skill": "listening", "level": "A2", "idea": "l_infer", "script": [{"who": "A", "text": "How was the exam?"}, {"who": "B", "text": "Let's talk about something else."}], "prompt": "How was the exam, probably?", "options": ["It went badly.", "It was easy.", "It was cancelled.", "It is tomorrow."]},
+  {"id": "l_a2_6", "skill": "listening", "level": "A2", "idea": "l_detail", "script": [{"who": "A", "text": "I'd like to send this to Japan. How long does it take?"}, {"who": "B", "text": "By air, five days. By sea, about two months."}], "prompt": "How long does it take by air?", "options": ["Five days", "Two months", "Two weeks", "Five weeks"]},
+  {"id": "l_a2_7", "skill": "listening", "level": "A2", "idea": "l_purpose", "script": [{"text": "Hi, it's Mei. I'm calling about dinner on Saturday. Dan is a vegetarian now, so can we go to a different place? Call me back."}], "prompt": "Why is Mei calling?", "options": ["To change the restaurant", "To say she can't come", "To ask for Dan's number", "To move dinner to Sunday"]},
+  {"id": "l_a2_8", "skill": "listening", "level": "A2", "idea": "l_number", "script": [{"text": "These shoes are usually eighty ringgit, but today they're half price."}], "prompt": "How much are the shoes today?", "options": ["RM40", "RM80", "RM18", "RM45"]},
+  {"id": "l_a2_9", "skill": "listening", "level": "A2", "idea": "l_detail", "script": [{"who": "A", "text": "Would you like a bag?"}, {"who": "B", "text": "No, thanks, I've brought my own. But could I have a receipt?"}], "prompt": "What does the customer ask for?", "options": ["A receipt", "A bag", "A smaller size", "A cheaper one"]},
+  {"id": "l_a2_10", "skill": "listening", "level": "A2", "idea": "l_main", "script": [{"text": "First, cut the onions. Then cook them slowly in a little oil. After five minutes, add the rice."}], "prompt": "What is the speaker doing?", "options": ["Explaining how to cook something", "Ordering a meal in a restaurant", "Buying vegetables at a market", "Talking about a favourite café"]},
+  {"id": "l_a2_11", "skill": "listening", "level": "A2", "idea": "l_detail", "script": [{"who": "A", "text": "Is your brother still in Kuantan?"}, {"who": "B", "text": "No, he moved to Seremban last year. He works in a hospital there."}], "prompt": "Where does the brother live now?", "options": ["In Seremban", "In Kuantan", "In Kuala Lumpur", "In a hospital"]},
+  {"id": "l_a2_12", "skill": "listening", "level": "A2", "idea": "l_next", "script": [{"who": "A", "text": "Excuse me, does this bus go to the airport?"}, {"who": "B", "text": "No, you need the blue one. It's over there, but it's leaving now!"}], "prompt": "What will the first person probably do?", "options": ["Run to another bus", "Get on this bus", "Go to the airport by taxi", "Sit down and wait"]},
+  {"id": "l_a2_13", "skill": "listening", "level": "A2", "idea": "l_view", "script": [{"who": "A", "text": "What do you think of my new hair?"}, {"who": "B", "text": "Oh! It's very short. I liked it long, but this is easier to look after."}], "prompt": "What does the second person say?", "options": ["The old hair was nicer.", "The new hair looks too long.", "Short hair is hard to look after.", "The colour is wrong."]},
+  {"id": "l_a2_14", "skill": "listening", "level": "A2", "idea": "l_number", "script": [{"text": "You're listening to City Radio. It's twenty past six, and here's the news."}], "prompt": "What time is it?", "options": ["6.20", "5.40", "6.12", "7.20"]},
+  {"id": "l_a2_15", "skill": "listening", "level": "A2", "idea": "l_detail", "script": [{"who": "A", "text": "Can I pay by card?"}, {"who": "B", "text": "Sorry, the machine isn't working. Cash only today."}], "prompt": "How can the customer pay?", "options": ["With cash", "By card", "By phone", "Tomorrow"]},
+  {"id": "l_a2_16", "skill": "listening", "level": "A2", "idea": "l_infer", "script": [{"who": "A", "text": "Are you coming for a run?"}, {"who": "B", "text": "Look outside! I haven't got an umbrella, and I've just washed my hair."}], "prompt": "Why doesn't the second person want to run?", "options": ["It's raining.", "It's too dark.", "It's too late.", "It's very hot."]},
+  {"id": "l_a2_17", "skill": "listening", "level": "A2", "idea": "l_purpose", "script": [{"text": "Hello, this is a message for Mr Osman. Your car is ready. You can pick it up any time before six. The bill is two hundred and ten ringgit."}], "prompt": "Who is probably calling?", "options": ["A garage", "A taxi driver", "A friend with a new car", "A bank"]},
+  {"id": "l_a2_18", "skill": "listening", "level": "A2", "idea": "l_detail", "script": [{"who": "A", "text": "How do you know Aisha?"}, {"who": "B", "text": "We were at school together. Now our children go to the same school!"}], "prompt": "How did they first meet?", "options": ["At school", "At work", "Through their children", "At a wedding"]},
+  {"id": "l_a2_19", "skill": "listening", "level": "A2", "idea": "l_view", "script": [{"who": "A", "text": "Is your new flat nice?"}, {"who": "B", "text": "The flat's lovely. But the neighbours! They have a party every night."}], "prompt": "What is the problem?", "options": ["It's noisy.", "It's small.", "It's expensive.", "It's far away."]},
+  {"id": "l_a2_20", "skill": "listening", "level": "A2", "idea": "l_next", "script": [{"who": "A", "text": "We need milk and eggs."}, {"who": "B", "text": "There's milk in the fridge. I'll get the eggs on my way home."}], "prompt": "What will the second person buy?", "options": ["Eggs only", "Milk only", "Milk and eggs", "Nothing"]},
+  {"id": "l_b1_1", "skill": "listening", "level": "B1", "idea": "l_purpose", "script": [{"text": "Hello, it's Nadia from the language centre. I'm ringing about your Tuesday class. Your teacher's away next week, so we can either put you in the Thursday group or give you the money back for that lesson. Could you let me know by Friday?"}], "prompt": "What does Nadia need to know?", "options": ["Which option the student prefers", "Whether the student is ill next week", "Which teacher the student likes best", "When the student paid for the lesson"]},
+  {"id": "l_b1_2", "skill": "listening", "level": "B1", "idea": "l_infer", "script": [{"who": "A", "text": "Did you finish the book I lent you?"}, {"who": "B", "text": "Well, I've finished with it. I got to page forty."}], "prompt": "What does the second person mean?", "options": ["They gave up reading it.", "They read the whole book quickly.", "They lost the book.", "They will finish it soon."]},
+  {"id": "l_b1_3", "skill": "listening", "level": "B1", "idea": "l_detail", "script": [{"who": "A", "text": "Why don't we drive?"}, {"who": "B", "text": "Parking's impossible there on Sundays. If we take the train, we have to change once, but at least we can relax."}], "prompt": "Why does the second person prefer the train?", "options": ["Parking is difficult.", "It is faster than driving.", "They don't have to change trains.", "It is cheaper on Sundays."]},
+  {"id": "l_b1_4", "skill": "listening", "level": "B1", "idea": "l_main", "script": [{"text": "I started running because my doctor told me to. For the first month I hated every minute. Then a neighbour joined me, and now it's the part of the day I look forward to, mostly because we never stop talking."}], "prompt": "What changed the speaker's feelings about running?", "options": ["Having company", "Getting faster", "Better weather", "A doctor's advice"]},
+  {"id": "l_b1_5", "skill": "listening", "level": "B1", "idea": "l_next", "script": [{"who": "A", "text": "The projector's dead."}, {"who": "B", "text": "Again? We've got ten minutes. I'll print the slides; you tell people we'll start a little late."}], "prompt": "What will the second person do?", "options": ["Print the slides", "Repair the projector", "Speak to the audience", "Cancel the talk"]},
+  {"id": "l_b1_6", "skill": "listening", "level": "B1", "idea": "l_number", "script": [{"text": "The normal price is a hundred and twenty a month, but if you join before the end of March you'll pay ninety for the first six months. After that it goes back to the normal price."}], "prompt": "What will a new member who joins in February pay in the seventh month?", "options": ["120", "90", "60", "210"]},
+  {"id": "l_b1_7", "skill": "listening", "level": "B1", "idea": "l_view", "script": [{"who": "A", "text": "So, what did you think of the new manager's talk?"}, {"who": "B", "text": "She was clear, I'll give her that. I just wish she'd asked us a few questions instead of telling us everything we already know."}], "prompt": "What did the second person dislike?", "options": ["The manager didn't ask for the staff's views.", "The talk was hard to follow.", "The manager spoke too quietly.", "The talk was too short."]},
+  {"id": "l_b1_8", "skill": "listening", "level": "B1", "idea": "l_detail", "script": [{"text": "Good evening. Because of the storm, the seven-thirty performance will now begin at eight. If you're in the open seats, please move under the roof; there's room for everyone. The café will stay open until the show starts."}], "prompt": "What are some people asked to do?", "options": ["Change their seats", "Go to the café", "Come back tomorrow", "Leave the building"]},
+  {"id": "l_b1_9", "skill": "listening", "level": "B1", "idea": "l_infer", "script": [{"who": "A", "text": "Could you look over my report? It's only fifteen pages."}, {"who": "B", "text": "Only! When do you need it?"}, {"who": "A", "text": "Um, by three?"}, {"who": "B", "text": "It's half past two."}], "prompt": "How does the second person probably feel?", "options": ["That it is too much to ask", "Happy to have something to read", "Sure that the report is very good", "Worried about being late for a meeting"]},
+  {"id": "l_b1_10", "skill": "listening", "level": "B1", "idea": "l_purpose", "script": [{"text": "Hi, Mr Goh, it's Farid from downstairs. I don't want to bother you, but there's water coming through my kitchen ceiling. I think it's from your bathroom. Could you check whether a tap's still running?"}], "prompt": "Why is Farid calling?", "options": ["Water is leaking into his flat.", "His own bathroom tap is broken.", "He wants to borrow a tool.", "He is unhappy about noise at night."]},
+  {"id": "l_b1_11", "skill": "listening", "level": "B1", "idea": "l_main", "script": [{"text": "A lot of people keep bread in the fridge to make it last. In fact, it goes hard faster there than on the kitchen table. If you can't finish a loaf in two or three days, cut it and freeze it."}], "prompt": "What is the advice about?", "options": ["Keeping bread fresh", "Baking bread at home", "Choosing a good fridge", "Eating less bread"]},
+  {"id": "l_b1_12", "skill": "listening", "level": "B1", "idea": "l_detail", "script": [{"who": "A", "text": "I thought you were a vegetarian."}, {"who": "B", "text": "I was, for six years. I started eating fish again when I lived in Japan. Still no meat, though."}], "prompt": "What does the second person eat now?", "options": ["Fish but not meat", "Meat but not fish", "Neither meat nor fish", "Both meat and fish"]},
+  {"id": "l_b1_13", "skill": "listening", "level": "B1", "idea": "l_next", "script": [{"who": "A", "text": "I've been waiting for forty minutes. My number's 52."}, {"who": "B", "text": "I'm so sorry. We called 52 a while ago. Come to the desk and I'll see you now."}], "prompt": "What will happen next?", "options": ["The customer will be helped.", "The customer will take a new number.", "The customer will wait forty minutes more.", "The customer will go home."]},
+  {"id": "l_b1_14", "skill": "listening", "level": "B1", "idea": "l_view", "script": [{"text": "People ask me if I miss the city. I miss my friends, and I miss being able to buy noodles at midnight. But when I open the window in the morning and hear birds instead of lorries, no, I don't."}], "prompt": "What does the speaker feel about leaving the city?", "options": ["Glad, on the whole", "Sorry, most of the time", "Angry with the friends who stayed behind", "Unable to decide"]},
+  {"id": "l_b1_15", "skill": "listening", "level": "B1", "idea": "l_number", "script": [{"who": "A", "text": "How long have you had this cough?"}, {"who": "B", "text": "It started about ten days ago. It got better at the weekend, but it's been worse for the last two days."}], "prompt": "When did the cough start?", "options": ["About ten days ago", "Two days ago", "At the weekend", "Two weeks ago"]},
+  {"id": "l_b1_16", "skill": "listening", "level": "B1", "idea": "l_infer", "script": [{"who": "A", "text": "Is Ken any good at cooking?"}, {"who": "B", "text": "Let's just say we always order in when it's his turn."}], "prompt": "What do we learn about Ken?", "options": ["He cooks badly.", "He cooks every day.", "He works for a restaurant.", "He never orders food."]},
+  {"id": "l_b1_17", "skill": "listening", "level": "B1", "idea": "l_detail", "script": [{"text": "Before we get off the bus, two things. The castle closes at five, so be back here by quarter past. And please leave your big bags on the bus; it's locked, and the driver stays with it."}], "prompt": "What should people do with large bags?", "options": ["Leave them on the bus", "Take them to the castle", "Give them to the guide", "Leave them at the castle entrance"]},
+  {"id": "l_b1_18", "skill": "listening", "level": "B1", "idea": "l_main", "script": [{"who": "A", "text": "They want me to start on the first, but I have to give my boss two months' notice."}, {"who": "B", "text": "Tell them that. If they really want you, they'll wait."}], "prompt": "What are they talking about?", "options": ["Changing jobs", "Buying a house", "Going on holiday", "A late payment"]},
+  {"id": "l_b1_19", "skill": "listening", "level": "B1", "idea": "l_purpose", "script": [{"text": "This is a message for all residents. Tomorrow morning, workers will be testing the fire alarms on every floor between ten and eleven. You don't need to leave the building, but it will be loud, so you may wish to be out at that time."}], "prompt": "Why is this message given?", "options": ["To warn people about noise", "To ask people to leave at once", "To report a fire on one floor", "To look for new workers"]},
+  {"id": "l_b1_20", "skill": "listening", "level": "B1", "idea": "l_view", "script": [{"who": "A", "text": "You should enter the photo competition."}, {"who": "B", "text": "Me? I just point the phone and press the button."}, {"who": "A", "text": "Exactly. And look at what you get!"}], "prompt": "What does the first person think?", "options": ["The other person has a natural talent.", "The other person needs a better camera.", "Competitions are a waste of time.", "Phones can't take good photos."]},
+  {"id": "l_b2_1", "skill": "listening", "level": "B2", "idea": "l_view", "script": [{"who": "A", "text": "The report says staff are \"broadly satisfied\"."}, {"who": "B", "text": "Sixty-one per cent of the forty per cent who answered. I'd want to know why the others didn't bother."}], "prompt": "What does the second person suggest?", "options": ["The result may not show what most staff feel.", "The report has added up the numbers wrongly.", "Staff are happier than the report says.", "The survey should have been shorter."]},
+  {"id": "l_b2_2", "skill": "listening", "level": "B2", "idea": "l_infer", "script": [{"who": "A", "text": "I hear you've had an offer from Singapore."}, {"who": "B", "text": "Who told you that?"}, {"who": "A", "text": "You did. Just now."}], "prompt": "What do we learn?", "options": ["The offer is real.", "The first speaker had seen the offer.", "The second speaker has turned the job down.", "The first speaker also has an offer."]},
+  {"id": "l_b2_3", "skill": "listening", "level": "B2", "idea": "l_main", "script": [{"text": "When we moved the fruit to the front of the canteen, sales went up by a third. We didn't lower the price, and we didn't put up a single poster about health. People eat what they see first, which is worth remembering before you spend money on a campaign."}], "prompt": "What is the speaker's main point?", "options": ["Where food is placed matters more than messages.", "Posters are the best way to change what people eat.", "Fruit sells well only when it is cheap.", "The canteen should stop selling unhealthy food."]},
+  {"id": "l_b2_4", "skill": "listening", "level": "B2", "idea": "l_purpose", "script": [{"text": "Hello, this is Ruth Chan from Harbour Insurance. I've gone through your claim, and everything's in order except the date on the repair bill, which is two days before the accident. I'm sure there's a simple explanation. Could you ring me back when you have a moment?"}], "prompt": "Why does Ruth want the customer to call?", "options": ["To explain a date that doesn't make sense", "To confirm that the claim has been paid", "To report a second accident", "To send a new repair bill at once"]},
+  {"id": "l_b2_5", "skill": "listening", "level": "B2", "idea": "l_next", "script": [{"who": "A", "text": "If we cut the third act, we're under two hours."}, {"who": "B", "text": "And lose the only scene people talk about? Shorten the first act instead."}, {"who": "A", "text": "You're right. I'll go through it tonight."}], "prompt": "What will the first speaker do tonight?", "options": ["Shorten the beginning", "Cut the ending", "Leave the play as it is", "Talk to people who saw it"]},
+  {"id": "l_b2_6", "skill": "listening", "level": "B2", "idea": "l_detail", "script": [{"text": "The bridge will close to cars from the ninth, but cyclists and pedestrians can go on using it until the end of the month, when the main work begins. From then on, a free shuttle bus will run every fifteen minutes."}], "prompt": "Who can use the bridge on the fifteenth?", "options": ["People on foot and on bicycles", "Drivers of small cars only", "Nobody at all", "Shuttle buses"]},
+  {"id": "l_b2_7", "skill": "listening", "level": "B2", "idea": "l_view", "script": [{"text": "I'm often asked whether robots will replace teachers. I think it's the wrong question. A machine can already mark a test better than I can at eleven at night. What it can't do is notice that a boy who always sits at the front has moved to the back."}], "prompt": "What does the speaker believe?", "options": ["Teachers do something machines can't.", "Machines should not be used in schools.", "Robots will soon replace most teachers.", "Marking is the most important part of teaching."]},
+  {"id": "l_b2_8", "skill": "listening", "level": "B2", "idea": "l_infer", "script": [{"who": "A", "text": "How was the hotel?"}, {"who": "B", "text": "The website used the word \"cosy\" four times. I should have known."}], "prompt": "What was the hotel probably like?", "options": ["Very small", "Very expensive", "Hard to find on the internet", "Friendly and warm"]},
+  {"id": "l_b2_9", "skill": "listening", "level": "B2", "idea": "l_number", "script": [{"text": "We had three hundred applications. Half didn't meet the basic requirements, and of the rest, we interviewed one in ten. In the end we took on four people."}], "prompt": "About how many people were interviewed?", "options": ["15", "30", "150", "4"]},
+  {"id": "l_b2_10", "skill": "listening", "level": "B2", "idea": "l_main", "script": [{"who": "A", "text": "I've read your draft. The research is solid."}, {"who": "B", "text": "But?"}, {"who": "A", "text": "But I was on page six before I knew what you were arguing. Put that in the first paragraph and the rest will look after itself."}], "prompt": "What advice is given?", "options": ["State the main argument earlier", "Do more research before writing", "Make the draft six pages long", "Remove the first paragraph"]},
+  {"id": "l_b2_11", "skill": "listening", "level": "B2", "idea": "l_detail", "script": [{"text": "Passengers for flight 208 to Osaka: we're now ready to board, starting with families with young children and anyone who needs extra time. All other passengers, please stay seated until your row is called. Hand luggage larger than the frame at the gate will have to go in the hold."}], "prompt": "What should most passengers do now?", "options": ["Remain in their seats", "Go to the gate with their children", "Put all their bags in the hold", "Ask for more time"]},
+  {"id": "l_b2_12", "skill": "listening", "level": "B2", "idea": "l_view", "script": [{"who": "A", "text": "Everyone's raving about that series."}, {"who": "B", "text": "I gave it three episodes. It's beautifully shot, but if I want to watch people not talking to each other, I can go home."}], "prompt": "What didn't the second person like?", "options": ["The lack of dialogue", "The way it was filmed", "The number of episodes", "The actors' voices"]},
+  {"id": "l_b2_13", "skill": "listening", "level": "B2", "idea": "l_infer", "script": [{"who": "A", "text": "Did Suresh say anything about the budget?"}, {"who": "B", "text": "He said he'd \"look into it\"."}, {"who": "A", "text": "So that's a no, then."}], "prompt": "What does the first person think?", "options": ["Suresh will not do anything.", "Suresh will check the budget carefully.", "Suresh has already agreed to the budget.", "Suresh didn't understand the question."]},
+  {"id": "l_b2_14", "skill": "listening", "level": "B2", "idea": "l_purpose", "script": [{"text": "Before we open the floor, let me say something about the elephant in the room. Yes, the product was late, and yes, that was our fault, not our suppliers'. I'd rather spend the next half hour on what we've changed than on excuses."}], "prompt": "What is the speaker doing?", "options": ["Admitting a mistake before taking questions", "Blaming the suppliers for a delay", "Announcing a new product that is ready early", "Asking the audience to leave"]},
+  {"id": "l_b2_15", "skill": "listening", "level": "B2", "idea": "l_next", "script": [{"who": "A", "text": "The caterers have just cancelled."}, {"who": "B", "text": "For tomorrow? Right. My cousin runs a food truck. It's not what we planned, but he owes me a favour."}, {"who": "A", "text": "Call him before you do anything else."}], "prompt": "What will the second person do first?", "options": ["Contact a relative", "Complain to the caterers", "Cook the food at home", "Cancel the event"]},
+  {"id": "l_b2_16", "skill": "listening", "level": "B2", "idea": "l_detail", "script": [{"who": "A", "text": "So the course is entirely online?"}, {"who": "B", "text": "The lectures are. You'll have to come in for two weekends, one in March and one in June, and the final exam is at a test centre near you."}], "prompt": "What must students do in person?", "options": ["Attend two weekends and take the exam", "Attend the lectures in March and June", "Take only the final exam on campus", "Nothing, because the course is online"]},
+  {"id": "l_b2_17", "skill": "listening", "level": "B2", "idea": "l_main", "script": [{"text": "My grandfather repaired watches for fifty years, and he used to say that the hard part wasn't fixing them. It was telling people that the watch their father had left them wasn't worth the price of the repair, and then watching them pay for it anyway."}], "prompt": "What did the grandfather find difficult?", "options": ["Dealing with what watches mean to people", "Repairing very old and complicated watches", "Getting customers to pay their bills", "Teaching his son the same job"]},
+  {"id": "l_b2_18", "skill": "listening", "level": "B2", "idea": "l_view", "script": [{"who": "A", "text": "Should we translate the site ourselves or pay someone?"}, {"who": "B", "text": "We could do it ourselves. We could also cut our own hair."}], "prompt": "What does the second person recommend?", "options": ["Paying a professional", "Doing the translation themselves", "Leaving the site in one language", "Using a free computer program"]},
+  {"id": "l_b2_19", "skill": "listening", "level": "B2", "idea": "l_infer", "script": [{"text": "I'd like to thank the committee for their feedback, all fourteen pages of it, and for sending it to me the night before the deadline. It certainly kept me awake."}], "prompt": "How does the speaker feel about the committee?", "options": ["Annoyed that the comments came so late", "Grateful for such short and useful comments", "Pleased to have been given more time", "Surprised that they had no comments"]},
+  {"id": "l_b2_20", "skill": "listening", "level": "B2", "idea": "l_number", "script": [{"text": "The survey cost us eight thousand, which was two thousand more than we'd planned. But it showed that we could drop the paper catalogue, and that saves twenty thousand every year."}], "prompt": "How much had they planned to spend on the survey?", "options": ["6,000", "8,000", "10,000", "2,000"]},
+  {"id": "l_c1_1", "skill": "listening", "level": "C1", "idea": "l_infer", "script": [{"who": "A", "text": "So the board has \"every confidence\" in him."}, {"who": "B", "text": "That's what they said about the last one. In March."}, {"who": "A", "text": "And when did he go?"}, {"who": "B", "text": "April."}], "prompt": "What does the second speaker imply?", "options": ["The man may soon lose his job.", "The board has learned from its mistakes.", "The last manager left of his own accord.", "The board changes its members too often."]},
+  {"id": "l_c1_2", "skill": "listening", "level": "C1", "idea": "l_view", "script": [{"text": "I have nothing against open-plan offices, provided one works in advertising, dislikes silence and has never been asked to add up a column of figures. For the rest of us, they are a way of saving on walls and spending the difference on headphones."}], "prompt": "What is the speaker's attitude?", "options": ["Openly sceptical", "Cautiously positive", "Completely neutral", "Mildly curious"]},
+  {"id": "l_c1_3", "skill": "listening", "level": "C1", "idea": "l_main", "script": [{"text": "We talk about \"raising awareness\" as though awareness were the missing ingredient. But ask any smoker whether smoking is harmful, and you'll get the right answer, often through a cloud of smoke. What people lack is seldom information. It's the time, the money, or a neighbour who's doing it too. If a campaign offers none of these, it's really there for the people who run it."}], "prompt": "What is the speaker arguing?", "options": ["Informing people is rarely enough to change what they do.", "Health campaigns should be aimed only at smokers.", "People don't understand the risks they take.", "Neighbours give each other poor advice about health."]},
+  {"id": "l_c1_4", "skill": "listening", "level": "C1", "idea": "l_purpose", "script": [{"text": "Let me stop you there, if I may. I don't doubt the figures for a moment. I'm simply not sure that they're the figures we asked for. We wanted to know why customers leave, and what we've got is a very thorough account of when."}], "prompt": "What is the speaker's objection?", "options": ["The data answers a different question.", "The figures have been made up.", "The presentation is taking too long.", "Customers were not asked when they left."]},
+  {"id": "l_c1_5", "skill": "listening", "level": "C1", "idea": "l_detail", "script": [{"text": "Funding for the archive is guaranteed until the end of next year. Beyond that, the ministry has offered to match whatever we raise ourselves, up to half a million, on condition that the collection is open to the public at least three days a week. At present we manage two."}], "prompt": "What must change for the archive to receive the ministry's money?", "options": ["It has to open to the public more often.", "It has to raise half a million first.", "It must close by the end of next year.", "It must hand its collection to the ministry."]},
+  {"id": "l_c1_6", "skill": "listening", "level": "C1", "idea": "l_infer", "script": [{"who": "A", "text": "Your brother's restaurant got a write-up in the paper."}, {"who": "B", "text": "Yes, he's had it framed."}, {"who": "A", "text": "That good?"}, {"who": "B", "text": "He's hung it in the kitchen. Facing the chef."}], "prompt": "What was the review probably like?", "options": ["Critical of the food", "Full of praise", "About the restaurant's pictures", "Written by the chef"]},
+  {"id": "l_c1_7", "skill": "listening", "level": "C1", "idea": "l_view", "script": [{"who": "A", "text": "You must be proud. Youngest director they've ever had."}, {"who": "B", "text": "Everyone keeps saying that. I'd be prouder if I didn't suspect they couldn't find anyone older who'd say yes."}], "prompt": "What does the second speaker suspect?", "options": ["Others had refused the post.", "The company prefers young people.", "The other directors are jealous.", "The post is not as well paid as before."]},
+  {"id": "l_c1_8", "skill": "listening", "level": "C1", "idea": "l_main", "script": [{"text": "There's a village near where I grew up that banned cars from its main street. The shopkeepers were furious; they said it would finish them. Ten years on, there isn't an empty shop in the place. But here's what nobody mentions: the shopkeepers have changed too. The ones who were right to be afraid aren't there to say so."}], "prompt": "What is the speaker's point?", "options": ["A success story can hide those who lost out.", "Banning cars always destroys small shops.", "Shopkeepers usually complain without reason.", "The village should allow cars back in."]},
+  {"id": "l_c1_9", "skill": "listening", "level": "C1", "idea": "l_next", "script": [{"who": "A", "text": "Legal want another week."}, {"who": "B", "text": "They can have until Thursday, and only because the printers are closed on Wednesday. Tell them that if I don't hear by noon, I'll take it that they're happy."}], "prompt": "What will happen if the lawyers say nothing by noon on Thursday?", "options": ["The text will be treated as approved.", "They will be given another week.", "The printers will be asked to wait.", "The project will be cancelled."]},
+  {"id": "l_c1_10", "skill": "listening", "level": "C1", "idea": "l_infer", "script": [{"text": "When I joined, I was told that my door should always be open. It was some months before I realised that this was because the lock was broken."}], "prompt": "What is the speaker doing?", "options": ["Making a joke about the workplace", "Complaining about too many visitors", "Praising an open style of management", "Asking for more privacy at work"]},
+  {"id": "l_c1_11", "skill": "listening", "level": "C1", "idea": "l_view", "script": [{"text": "The director insists that the film is not about her father. She said so in every interview, without being asked, and she'll say it again tonight. I'd encourage you to watch it with that in mind."}], "prompt": "What does the speaker think?", "options": ["The film probably is about her father.", "The director gives too few interviews.", "The audience should ignore the film's story.", "The director has told the truth about it."]},
+  {"id": "l_c1_12", "skill": "listening", "level": "C1", "idea": "l_detail", "script": [{"text": "The older drug works in about seven patients out of ten. The new one does no better overall, but it does help roughly half of those for whom the older one fails, so the sensible course is to keep it in reserve rather than to switch everyone over."}], "prompt": "When should the new drug be used?", "options": ["When the older drug hasn't worked", "For every patient from now on", "Only for the seven in ten who respond well", "Together with the older drug from the start"]},
+  {"id": "l_c1_13", "skill": "listening", "level": "C1", "idea": "l_purpose", "script": [{"text": "I'm aware that some of you have trains to catch, so I'll skip the next six slides, which you'll be able to read online, and go straight to the part that I suspect you came for: who pays."}], "prompt": "Why does the speaker leave out some slides?", "options": ["To save time for the key issue", "Because the slides contain errors", "Because the audience has already read them", "To avoid talking about money"]},
+  {"id": "l_c1_14", "skill": "listening", "level": "C1", "idea": "l_main", "script": [{"text": "A good interpreter is invisible, or so we were taught. I've come to disagree. When two people don't trust each other, the person in the middle is the only one they have in common. If I pretend not to be there, I'm throwing that away. I don't add anything, and I don't leave anything out, but I do let them see that I'm listening to both."}], "prompt": "What is the speaker's view?", "options": ["Being noticed can help an interpreter build trust.", "Interpreters should correct what speakers say.", "Interpreters should be as invisible as possible.", "Two people who don't trust each other need two interpreters."]},
+  {"id": "l_c1_15", "skill": "listening", "level": "C1", "idea": "l_infer", "script": [{"who": "A", "text": "Did the minister answer the question?"}, {"who": "B", "text": "He answered a question."}], "prompt": "What does the second speaker mean?", "options": ["The minister avoided what he was asked.", "The minister answered only one of several people.", "The minister gave a clear reply.", "The minister refused to speak at all."]},
+  {"id": "l_c1_16", "skill": "listening", "level": "C1", "idea": "l_number", "script": [{"text": "Attendance fell by a fifth in the first year, recovered half of that in the second, and has been flat since. So when the press office tells you numbers are \"up on last year's low\", they're quite right, and it's still ten per cent down on where we began."}], "prompt": "How does attendance now compare with the start?", "options": ["About 10% lower", "About 20% lower", "The same as before", "About 10% higher"]},
+  {"id": "l_c1_17", "skill": "listening", "level": "C1", "idea": "l_view", "script": [{"who": "A", "text": "They've put me on the working group for the working group."}, {"who": "B", "text": "Congratulations. Do you get a badge?"}], "prompt": "How does the second speaker react?", "options": ["With gentle mockery", "With real envy", "With serious concern", "With complete surprise"]},
+  {"id": "l_c1_18", "skill": "listening", "level": "C1", "idea": "l_detail", "script": [{"text": "You're free to quote from the interviews, but not to name anyone who appears in them, and that includes people the speakers mention in passing. If a detail would let a reader work out who somebody is, their job and their town, say, change it and tell the reader that you have."}], "prompt": "What should a writer do if someone could be identified?", "options": ["Alter the detail and say so", "Ask the person for permission in writing", "Leave out the whole interview", "Print the detail but not the town"]},
+  {"id": "l_c1_19", "skill": "listening", "level": "C1", "idea": "l_main", "script": [{"text": "Everyone admires the person who stays until ten to rescue a project. I've started asking a duller question: whose project was it that didn't need rescuing? Nobody claps for those. They finish on time, everybody goes home, and at the end of the year we give the prize to the firefighter."}], "prompt": "What is the speaker criticising?", "options": ["Rewarding rescue rather than good planning", "Staff who go home before their work is finished", "The high cost of fire safety at work", "Projects that finish earlier than expected"]},
+  {"id": "l_c1_20", "skill": "listening", "level": "C1", "idea": "l_next", "script": [{"who": "A", "text": "If I sign this today, when can you start?"}, {"who": "B", "text": "The scaffolding would go up on Monday. But I'd sooner you slept on it. You haven't asked me about the roof yet."}], "prompt": "What does the second speaker want the first to do?", "options": ["Think it over before signing", "Sign at once so that work can begin", "Look for a cheaper builder", "Go up and check the roof personally"]},
+  {"id": "s_a1_9", "skill": "situations", "level": "A1", "idea": "s_offer", "who": "Friend", "prompt": "Would you like some cake?", "options": ["Yes, please!", "Yes, I do cake.", "You're welcome.", "It's a cake shop."]},
+  {"id": "s_a1_10", "skill": "situations", "level": "A1", "idea": "s_service", "who": "Shop assistant", "prompt": "That's twelve ringgit, please.", "options": ["Here you are.", "I'm twelve.", "It's twelve o'clock.", "No, thank you, I'm fine."]},
+  {"id": "s_a1_11", "skill": "situations", "level": "A1", "idea": "s_request", "who": "Colleague", "prompt": "Can you open the door, please?", "options": ["Sure.", "Yes, it's a door.", "The door is brown.", "No, thank you. I don't want a door."]},
+  {"id": "s_a1_12", "skill": "situations", "level": "A1", "idea": "s_problem", "who": "Friend", "prompt": "Ouch! That's my foot!", "options": ["Oh, sorry!", "Thank you!", "That's a nice foot.", "You're welcome."]},
+  {"id": "s_a1_13", "skill": "situations", "level": "A1", "idea": "s_news", "who": "Friend", "prompt": "It's my birthday today!", "options": ["Happy birthday!", "Good night!", "Me too, thanks.", "I'm fine, and you?"]},
+  {"id": "s_a1_14", "skill": "situations", "level": "A1", "idea": "s_offer", "who": "Colleague", "prompt": "Let's have lunch together.", "options": ["OK. Where?", "Yes, I had lunch.", "Lunch is food.", "No, I'm not lunch."]},
+  {"id": "s_a1_15", "skill": "situations", "level": "A1", "idea": "s_service", "who": "Bus driver", "prompt": "Where are you going?", "options": ["To the zoo.", "By bus.", "I'm going, thanks.", "At nine o'clock in the morning."]},
+  {"id": "s_a1_16", "skill": "situations", "level": "A1", "idea": "s_request", "who": "Teacher", "prompt": "Can you write your name here, please?", "options": ["Here? OK.", "Your name is nice.", "No, I'm not here.", "No. Are you here?"]},
+  {"id": "s_a2_9", "skill": "situations", "level": "A2", "idea": "s_problem", "who": "Waiter", "prompt": "Is everything OK with your food?", "options": ["Sorry, but my soup is cold.", "Yes, I'd like to order now, please.", "It was OK yesterday, thank you.", "The food is on the table."]},
+  {"id": "s_a2_10", "skill": "situations", "level": "A2", "idea": "s_request", "who": "Neighbour", "prompt": "Could you turn your music down a little?", "options": ["Of course. Sorry about that.", "Yes, I could, I like it.", "It's my favourite song by that singer.", "No, it's downstairs."]},
+  {"id": "s_a2_11", "skill": "situations", "level": "A2", "idea": "s_news", "who": "Friend", "prompt": "I didn't get the job.", "options": ["Oh, I'm sorry to hear that.", "Congratulations! When do you start?", "It's a good job.", "I have a job, too."]},
+  {"id": "s_a2_12", "skill": "situations", "level": "A2", "idea": "s_offer", "who": "Colleague", "prompt": "Do you want me to help you with those boxes?", "options": ["That would be great, thanks.", "Yes, I want you to. You must help me.", "They are very big boxes.", "I helped you with them last week."]},
+  {"id": "s_a2_13", "skill": "situations", "level": "A2", "idea": "s_disagree", "who": "Friend", "prompt": "I think this film is great!", "options": ["Really? I found it a bit slow.", "You are wrong, and it isn't great.", "I think, too.", "Yes, I think it."]},
+  {"id": "s_a2_14", "skill": "situations", "level": "A2", "idea": "s_greet", "who": "Colleague, on Friday evening", "prompt": "Have a nice weekend!", "options": ["Thanks, you too!", "Yes, I have.", "It was very nice, thank you.", "Weekends are Saturday and Sunday."]},
+  {"id": "s_a2_15", "skill": "situations", "level": "A2", "idea": "s_request", "who": "Friend", "prompt": "Is it OK if I bring my sister to your party?", "options": ["Yes, of course. The more, the better.", "Yes, she brought it.", "My sister is OK, thank you for asking.", "I went to a party."]},
+  {"id": "s_a2_16", "skill": "situations", "level": "A2", "idea": "s_offer", "who": "Colleague", "prompt": "Why don't we take a taxi?", "options": ["Good idea. It's too far to walk.", "Because we don't take it.", "Because taxis are cars.", "I don't know why we don't."]},
+  {"id": "s_b1_9", "skill": "situations", "level": "B1", "idea": "s_disagree", "who": "Colleague", "prompt": "I think we should start the meeting at eight.", "options": ["Eight is early for people with children. How about nine?", "No, that's a stupid time. Who thought of it?", "I agree, but no.", "The meeting is in Room 2, I think."]},
+  {"id": "s_b1_10", "skill": "situations", "level": "B1", "idea": "s_problem", "who": "Shop assistant", "prompt": "I'm afraid we can't take this back without a receipt.", "options": ["I see. Could I exchange it instead?", "Then I'll take a receipt, please.", "You're afraid of my receipt?", "That's all right, I've never been here before."]},
+  {"id": "s_b1_11", "skill": "situations", "level": "B1", "idea": "s_news", "who": "Friend", "prompt": "We're having a baby in June!", "options": ["That's wonderful news! How are you feeling?", "Oh dear. What happened?", "June is always very hot here.", "How old is the baby now?"]},
+  {"id": "s_b1_12", "skill": "situations", "level": "B1", "idea": "s_request", "who": "Neighbour", "prompt": "I've locked myself out. Could I use your phone?", "options": ["Of course, come in. Do you need a locksmith's number?", "I never lock my door during the day, so I've never had that problem.", "Yes, I could use it. Where is it?", "Your phone is outside."]},
+  {"id": "s_b1_13", "skill": "situations", "level": "B1", "idea": "s_hint", "who": "Guest at your house, looking at the clock", "prompt": "Goodness, is that the time?", "options": ["It is late. Shall I call you a taxi?", "Yes, that's a clock. My aunt gave it to me.", "It's a very good clock, thank you for noticing it.", "I don't know what time is."]},
+  {"id": "s_b1_14", "skill": "situations", "level": "B1", "idea": "s_offer", "who": "Colleague", "prompt": "A few of us are going for dinner tonight. Do you want to join us?", "options": ["I'd love to, but I've got a class tonight. Next time?", "No, I don't want to. Why are you asking?", "Yes, you can join us if you want to come.", "Dinner is usually at seven at my house."]},
+  {"id": "s_b1_15", "skill": "situations", "level": "B1", "idea": "s_work", "who": "Your manager", "prompt": "How's the report coming along?", "options": ["Nearly there. I just need the sales figures from Jun.", "It's coming by email.", "Yes, it's a report about our sales in the north.", "I came along with it this morning."]},
+  {"id": "s_b1_16", "skill": "situations", "level": "B1", "idea": "s_service", "who": "Receptionist", "prompt": "Could you spell your surname for me, please?", "options": ["It's O-G-A-W-A.", "Yes, I can spell it very well.", "My surname is my father's name.", "Ogawa, like the river near my house in Nagoya."]},
+  {"id": "s_b2_9", "skill": "situations", "level": "B2", "idea": "s_disagree", "who": "Colleague, in a meeting", "prompt": "If we lower the price, we'll sell more. It's as simple as that.", "options": ["We might, but would we still cover our costs?", "It's obviously not simple. Have you even looked at the numbers?", "Then let's make it free.", "You're right. Prices are numbers."]},
+  {"id": "s_b2_10", "skill": "situations", "level": "B2", "idea": "s_hint", "who": "Host, at the end of a long dinner", "prompt": "Well, some of us have an early start tomorrow.", "options": ["We should be going, too. Thank you for a lovely evening.", "Oh, do you? I'm on holiday tomorrow, so I can stay as long as you like.", "What time does your work start?", "Early starts are good for your health, I've read."]},
+  {"id": "s_b2_11", "skill": "situations", "level": "B2", "idea": "s_request", "who": "Colleague", "prompt": "I hate to ask, but could you finish the slides without me? My son's ill.", "options": ["Go home. I'll finish them and send you a copy.", "If you hate asking, you shouldn't ask.", "I'll do it this time, but this is the third time this year, isn't it?", "Your son should see the slides."]},
+  {"id": "s_b2_12", "skill": "situations", "level": "B2", "idea": "s_offer", "who": "Client", "prompt": "Why don't you stay for the trade fair? We could show you round.", "options": ["That's very kind. Let me check whether I can change my flight.", "Because my flight is tomorrow and tickets can't be changed.", "Trade fairs are all the same once you've seen one or two.", "Yes, why don't I?"]},
+  {"id": "s_b2_13", "skill": "situations", "level": "B2", "idea": "s_problem", "who": "Customer, on the phone", "prompt": "I've been passed to four different people already.", "options": ["I'm sorry about that. Tell me the problem, and I'll stay with it until it's solved.", "I understand. I'll pass you to someone who can help.", "Four isn't unusual on a Monday, to be fair to my colleagues.", "Which four people were they?"]},
+  {"id": "s_b2_14", "skill": "situations", "level": "B2", "idea": "s_news", "who": "Colleague", "prompt": "They've given the promotion to someone else.", "options": ["That must be disappointing, after all the work you put in.", "Well, I heard the other person was very good, so it makes sense.", "Never mind. It's only a job.", "Congratulations to them!"]},
+  {"id": "s_b2_15", "skill": "situations", "level": "B2", "idea": "s_work", "who": "Interviewer", "prompt": "Why did you leave your last job after only a year?", "options": ["The project I was hired for ended early, so I looked for a longer-term role.", "My boss and I didn't agree about anything, so it was better for everybody.", "A year is quite long, if you think about it.", "I'd rather talk about something else, if that's OK with you."]},
+  {"id": "s_b2_16", "skill": "situations", "level": "B2", "idea": "s_service", "who": "Hotel receptionist", "prompt": "I'm afraid the only room left faces the main road.", "options": ["That's fine, as long as it's on a high floor. Is it?", "Roads are important for a hotel.", "Then could you move the other guests to a different room for me?", "I booked a room with a road, I think."]},
+  {"id": "s_c1_9", "skill": "situations", "level": "C1", "idea": "s_hint", "who": "Your manager, reading your proposal", "prompt": "It's certainly thorough.", "options": ["Is it too long? I could bring it down to two pages.", "Thank you! Which part did you like best?", "Yes, I spent three weeks on it, and I think it shows on every page.", "It's a proposal, so it has to be."]},
+  {"id": "s_c1_10", "skill": "situations", "level": "C1", "idea": "s_disagree", "who": "Colleague", "prompt": "Surely we can agree that the old supplier was hopeless?", "options": ["They were slow, certainly. I'm not sure the new one has been tested yet, though.", "Absolutely, they were hopeless, and so was whoever chose them in the first place.", "I never agree with anything on principle.", "We can agree to that, but I don't."]},
+  {"id": "s_c1_11", "skill": "situations", "level": "C1", "idea": "s_problem", "who": "Client", "prompt": "I don't want to make a fuss, but this is the second invoice with the wrong name on it.", "options": ["You're right to raise it. I'll correct it today and find out why it happened twice.", "It's no fuss at all. Names are easy to get wrong, and yours is an unusual one.", "The amount is right, though, and that's what matters.", "Please don't make a fuss, then."]},
+  {"id": "s_c1_12", "skill": "situations", "level": "C1", "idea": "s_work", "who": "Interviewer", "prompt": "Tell me about a decision you got wrong.", "options": ["I once launched too early to please a client. Since then I've agreed the checks before the date.", "I can't think of one, though I'm sure my colleagues could give you several.", "I chose the wrong university, and I've regretted it ever since, to be frank with you.", "It was wrong, but it wasn't my decision."]},
+  {"id": "s_c1_13", "skill": "situations", "level": "C1", "idea": "s_request", "who": "Senior colleague", "prompt": "I don't suppose you'd have a moment to look at this before it goes out?", "options": ["I'm free at two. Is that soon enough?", "No, you don't suppose correctly.", "I have a moment later in the week. Can it wait until after it goes out?", "It looks fine from here."]},
+  {"id": "s_c1_14", "skill": "situations", "level": "C1", "idea": "s_news", "who": "Colleague", "prompt": "Well, they've decided not to renew my contract.", "options": ["I'm so sorry. Do you want to talk, or would you rather have a quiet coffee?", "At least you'll have more time for yourself now. Any plans for the summer?", "I did wonder. There were rumours last week, actually.", "When one door closes, another one opens."]},
+  {"id": "s_c1_15", "skill": "situations", "level": "C1", "idea": "s_hint", "who": "Neighbour", "prompt": "Your dog has quite a voice, doesn't he?", "options": ["He does. I'm sorry; has he been keeping you awake?", "Thank you! He's always been musical. Do you have a dog too?", "He's a beagle, and they're famous for it, so there's nothing to be done.", "He doesn't speak, but he understands a lot of what we say to him."]},
+  {"id": "s_c1_16", "skill": "situations", "level": "C1", "idea": "s_disagree", "who": "Chair of the meeting", "prompt": "If there are no objections, we'll go ahead with option A.", "options": ["Before we do, could we hear from the people who'd have to run it?", "I object to everything about it, and I've objected from the start.", "There are always objections, if you ask enough people.", "Option A? Wasn't option B before it?"]}
+ ],
+ "warmup": [
+  {"text": "eat", "level": "A1", "kind": "verb"},
+  {"text": "go home", "level": "A1", "kind": "phrase"},
+  {"text": "thank you", "level": "A1", "kind": "phrase"},
+  {"text": "borrow", "level": "A2", "kind": "verb"},
+  {"text": "book a table", "level": "A2", "kind": "phrase"},
+  {"text": "on time", "level": "A2", "kind": "phrase"},
+  {"text": "apologise", "level": "B1", "kind": "verb"},
+  {"text": "put off", "level": "B1", "kind": "phrase"},
+  {"text": "look forward to", "level": "B1", "kind": "phrase"},
+  {"text": "postpone", "level": "B2", "kind": "verb"},
+  {"text": "take into account", "level": "B2", "kind": "phrase"},
+  {"text": "be reluctant to", "level": "B2", "kind": "phrase"},
+  {"text": "scrutinise", "level": "C1", "kind": "verb"},
+  {"text": "mitigate", "level": "C1", "kind": "verb"},
+  {"text": "by and large", "level": "C1", "kind": "phrase"},
+  {"text": "brastle", "level": null, "kind": "verb"},
+  {"text": "plimber", "level": null, "kind": "verb"},
+  {"text": "scrandle up", "level": null, "kind": "phrase"},
+  {"text": "in the trundish", "level": null, "kind": "phrase"}
+ ]
 }

@@ -14,7 +14,7 @@ Tick each line, and note anything odd with the 💬 feedback code in the app.
 ## 2. Airplane mode
 
 - [ ] Turn on airplane mode, open from the home screen, and play one episode to the Evaluator.
-- [ ] Still offline: Vocabulary quiz, Random scene, Framework Library, Phrasebook, a game, the Level Check, a Focus round.
+- [ ] Still offline: Vocabulary quiz, Random scene, Framework Library, Phrasebook, a game, the Level Check (with its listening part), a Focus round.
 - [ ] Close the app fully, reopen in airplane mode: progress and settings are still there.
 
 ## 3. Voices (iPhone above all)
