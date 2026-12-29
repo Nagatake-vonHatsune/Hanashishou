@@ -10,6 +10,7 @@ import { useFocusKeyListener, useFocusKeys } from '../focus/keys';
 import { tx, txIn } from '../focus/logic';
 import { FocusHeader, toggleSupport, useFocusView, useWakeLock } from '../focus/ui';
 import { t } from '../i18n';
+import { HomeLink, NextCard, useNext } from '../next/NextCard';
 import { again, kanaKey, kanaRound, setsOf, suggestedSet, type Face, type KanaEntry, type KanaQuestion } from '../kana/logic';
 import { KANA_SCRIPTS, type KanaBank, type KanaSet } from '../kana/types';
 import { BilingualText } from '../nodes/BilingualText';
@@ -149,7 +150,7 @@ function KanaSetRun({ bank, set }: { bank: KanaBank; set: KanaSet }) {
 
 function Round({ qs, set, next, onChart, onAgain }: { qs: KanaQuestion[]; set: KanaSet; next?: KanaSet; onChart: () => void; onAgain: () => void }) {
   const profile = useProfile();
-  const { record } = useFocusView();
+  const { record, view } = useFocusView();
   const [list, setList] = useState(qs);
   const [i, setI] = useState(0);
   const [missed, setMissed] = useState<KanaQuestion[]>([]);
@@ -163,6 +164,8 @@ function Round({ qs, set, next, onChart, onAgain }: { qs: KanaQuestion[]; set: K
     setFirst(true);
   }, [qs]);
   const right = list.length - missed.length;
+  // The next set, once nothing was missed; after the last set, another exercise.
+  const onward = useNext(i >= list.length && list.length > 0 && !next ? { kind: 'kana', id: kanaKey(set.id) } : null, view === 'class');
   const done = (ok: boolean) => {
     const m = ok ? missed : [...missed, list[i]];
     setMissed(m);
@@ -196,10 +199,12 @@ function Round({ qs, set, next, onChart, onAgain }: { qs: KanaQuestion[]; set: K
           <button type="button" class="btn primary" onClick={() => { setList(again(missed)); setI(0); setMissed([]); setFirst(false); }} data-testid="kana-missed-again">🔁 {t('kana.missedAgain')}</button>
         </>
       )}
+      <NextCard next={onward} quiet={missed.length > 0} />
       <div class="row">
         <button type="button" class="btn" onClick={onAgain}>🔁 {t('focus.again')}</button>
         <button type="button" class="btn ghost" onClick={onChart}>{t('kana.backToChart')}</button>
-        {next && <a class="btn" href={href.kana(next.id)} data-testid="kana-next-set">{txIn(next.title, profile.settings.uiLang)} →</a>}
+        {next && <a class={`btn${missed.length ? '' : ' primary'}`} href={href.kana(next.id)} data-testid="kana-next-set">{txIn(next.title, profile.settings.uiLang)} →</a>}
+        <HomeLink />
       </div>
     </div>
   );

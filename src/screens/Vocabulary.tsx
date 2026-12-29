@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { href, useProfile } from '../app/hooks';
 import { loadIndex, loadPack } from '../content/loader';
 import { bi, t, cl } from '../i18n';
+import { HomeLink, NextCard, useNext } from '../next/NextCard';
 import { BilingualText } from '../nodes/BilingualText';
 import { SharedMeanings } from '../vocab/SharedMeanings';
 import { type VocabEntry } from '../store';
@@ -40,6 +41,7 @@ export function Vocabulary() {
   const due = dueToday(deck);
   const band = profile.level.band;
 
+  const onward = useNext(view.name === 'done' ? { kind: 'vocab', id: 'vocab' } : null);
   if (!index || !Object.keys(packs).length) return <div class="screen center">{t('common.loading')}</div>;
 
   const start = (extra = false) => {
@@ -76,7 +78,11 @@ export function Vocabulary() {
         <div class="lion-big" aria-hidden="true">🦁</div>
         <h1>{t('vocab.done', { right, total: view.answers.length })}</h1>
         <p class="muted">{t('vocab.done.hint')}</p>
-        <button type="button" class="btn primary" onClick={() => setView({ name: 'deck' })}>{t('common.continue')}</button>
+        <NextCard next={onward} />
+        <div class="row">
+          <button type="button" class={`btn${onward ? '' : ' primary'}`} onClick={() => setView({ name: 'deck' })}>{t('common.continue')}</button>
+          <HomeLink />
+        </div>
       </div>
     );
   }
