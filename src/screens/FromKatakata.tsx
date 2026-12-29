@@ -84,7 +84,7 @@ export function FromKatakata({ ui }: { ui?: string }) {
         next.supportLang = lib.uiLang === 'ms' ? 'en' : lib.uiLang;
         next.startBand = plan.band;
       }
-      if (next.supportLang === plan.to) next.supportLang = next.uiLang !== plan.to ? next.uiLang : plan.to === 'en' ? 'ja' : 'en';
+      if (next.supportLang === plan.to) next.supportLang = next.uiLang !== plan.to ? next.uiLang : 'en';
       return next;
     });
     if (!getProfile().levels[plan.to]) update('level', () => initialLevel(plan.band));
