@@ -12,7 +12,10 @@ export type Block =
   | { k: 'facts'; rows: Array<[string, Cell]> }
   /** `w`: the share of the width of each column. `sheet`: in the detailed Excel file this table has a sheet of its own. */
   | { k: 'table'; head: string[]; rows: Cell[][]; w: number[]; sheet?: string }
-  | { k: 'list'; items: string[]; numbered?: boolean };
+  /** An item can have lines of its own, after a line break. `start`: the number of the first. */
+  | { k: 'list'; items: string[]; numbered?: boolean; start?: number }
+  /** What follows starts a page of its own on paper. */
+  | { k: 'page' };
 
 export interface ReportDoc {
   title: string;

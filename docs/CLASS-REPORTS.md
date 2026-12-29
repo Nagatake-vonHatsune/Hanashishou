@@ -23,6 +23,20 @@ Records live in the browser of this device. **Save a copy of all students** now 
 - With no class on, nothing is recorded and everything is as before. A class lesson or a quick class starts recording by itself when a student is in use; on the device's own
   profile («Me») nothing is recorded unless you press Start class. A class nobody ended closes itself where it stopped, after 90 minutes; an empty one is not kept.
 
+## Homework sets
+
+Sam, 29 Dec 2026: «And add homework sets».
+
+- On a class's page: a set from that class's mistakes. On the student's page: a set from the mistakes of all their classes. Mistakes put right later in the class are left out;
+  at most 12 mistakes, the most often missed first. One language to a set: the one taught last.
+- Each mistake gives up to two questions: first to recognise it (choose, fill the gap with what was said in class as the other option, or put the words in order), then to
+  produce it (write it from its meaning, or put the class's mistake right).
+- **Worksheet (PDF)**: numbered questions with lines to write on, and the answers on the last page. **Send to the student**: a link that opens the set in the app on the student's own
+  phone, also if they have never opened the app. **Do it here**: the same set on this device.
+- The student sees their score, can do the missed ones again, and can send the result to the teacher as a line of text. Nothing of it is saved or sent by itself.
+- The link holds the questions and answers after the `#`, and no name or student id. The questions are made from the class record alone (`src/classrecord/homework.ts`, drawn by
+  `homeworkscreen.ts`), so a set needs nothing of the teacher's device. Tests: `tests/unit/homework.test.ts` and the students screen test.
+
 ## How it is made
 
 - `src/store/students.ts`: the students. The learner in use is the ordinary profile (`src/store`); the others are kept whole in a second database, `hanashishou-students`, on the

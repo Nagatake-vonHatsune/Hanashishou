@@ -41,7 +41,9 @@ export type Route =
   | { name: 'class'; id?: string; print?: string }
   /** Students: #/students, #/students/<id>, #/students/<id>/<class>; a class sent from Kata-Kata: #/class-in?d=… (src/screens/Students.tsx). */
   | { name: 'students'; id?: string; cls?: string }
-  | { name: 'classin' };
+  | { name: 'classin' }
+  /** A homework set a teacher sent: #/homework?d=… (src/classrecord/homework.ts). */
+  | { name: 'homework'; set: string };
 
 /** The query string of a hash route (after the first "?"). */
 const hashQuery = (hash: string) => {
@@ -105,6 +107,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'class', id: parts.length >= 4 ? parts.slice(1, 4).join('/') : undefined, ...(parts.length >= 5 && parts[4] === 'print' ? { print: parts[5] ?? '' } : {}) };
     case 'students':
       return { name: 'students', id: parts[1], cls: parts[2] };
+    case 'homework':
+      return { name: 'homework', set: q.get('d') ?? '' };
     case 'class-in':
       return { name: 'classin' };
     case 'focus':

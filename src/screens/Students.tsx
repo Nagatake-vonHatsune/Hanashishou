@@ -6,12 +6,16 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { go, href, useProfile } from '../app/hooks';
 import { KATAKATA_URL } from '../bridge/katakata';
 import { addClasses, addFrom, classEnd, classesOf, classNow, classStart, deleteClass, dropClasses, saveClass } from '../classlog';
-import { useClass } from '../classlog/screens';
+import { inEvery, useClass, useClassActivity } from '../classlog/screens';
+import { voiceSetting } from '../app/say';
+import { speak } from '../speech';
 import { studentProgress } from '../classlog/report';
 import { totals, type ClassRecord, type Lang } from '../classrecord/format';
 import { bundle, packRecords, readBundle, unpackRecords } from '../classrecord/link';
 import { classDoc, fmtDay, reportFilename, type ReportDoc } from '../classrecord/report';
 import { reportEl, reportFile } from '../classrecord/screen';
+import { unpackHomework, type HomeworkSet } from '../classrecord/homework';
+import { homeworkEl, homeworkPanel } from '../classrecord/homeworkscreen';
 import { pick, tr, type StringKey } from '../classrecord/strings';
 import { loadIndex } from '../content/loader';
 import type { Band, ContentIndex, TargetLang } from '../content/types';
@@ -265,6 +269,54 @@ function ReportPanel({ make, file, version }: { make: (lang: Lang, detail: boole
   );
 }
 
+// ---------- homework ----------
+
+/** 📝 A homework set from the mistakes of some classes: a worksheet, or a link the student opens on their own phone. */
+function Homework({ x, records, iso }: { x: StudentMeta; records: ClassRecord[]; iso: string }) {
+  const box = useRef<HTMLDivElement>(null);
+  const asked = records.some((r) => totals([r]).asked);
+  useEffect(() => {
+    box.current?.replaceChildren(
+      homeworkPanel({
+        records,
+        student: shownName(x),
+        ui: wanted.lang ?? uiLang(),
+        base: location.origin + location.pathname,
+        file: reportFilename('homework', safe(shownName(x)), iso, 'pdf'),
+        deliver: (name, body, mime) => void deliver(name, body, mime),
+        open: go,
+      }),
+    );
+  }, [records.length, asked, uiLang()]);
+  return asked ? <div class="card stud-noprint" ref={box} data-testid="homework" /> : null;
+}
+
+/** #/homework?d=…: a set on the student's own device. The set stays in the address, so a reload starts it again; it holds no name. */
+export function HomeworkScreen({ packed }: { packed: string }) {
+  const box = useRef<HTMLDivElement>(null);
+  const [set, setSet] = useState<HomeworkSet | null | undefined>(undefined);
+  const [msg, setMsg] = useState('');
+  useClassActivity(set ? { kind: 'review', ref: 'homework', title: inEvery((l) => tr(l as Lang, 'h.title')) } : null);
+  useEffect(() => void unpackHomework(packed).then(setSet), [packed]);
+  useEffect(() => {
+    if (!set) return;
+    const share = (text: string) => {
+      const copy = () => void navigator.clipboard?.writeText(text).then(() => setMsg(tr(set.ui, 'h.copied_text')));
+      if (navigator.share) navigator.share({ text }).catch((e: DOMException) => e.name !== 'AbortError' && copy());
+      else copy();
+    };
+    box.current?.replaceChildren(homeworkEl(set, { say: (text) => void speak(text, { lang: set.lang, voiceURI: voiceSetting(set.lang), rate: getProfile().settings.rate }), share }));
+  }, [set]);
+  if (set === undefined) return <div class="screen center">{t('common.loading')}</div>;
+  return (
+    <div class="screen" data-testid="homework-run">
+      <Head title={tr(set?.ui ?? uiLang(), 'h.title')} back={href.home()} />
+      {set ? <div class="card" ref={box} /> : <p class="card" role="status">{T('h.bad')}</p>}
+      {msg && <p class="muted small" role="status">{msg}</p>}
+    </div>
+  );
+}
+
 // ---------- a student ----------
 
 function StudentPage({ x }: { x: StudentMeta }) {
@@ -319,6 +371,7 @@ function StudentPage({ x }: { x: StudentMeta }) {
           );
         })}
       </ul>
+      {classes && <Homework x={x} records={classes} iso={new Date().toISOString()} />}
       <h2>{T('r.progress')}</h2>
       {data && classes && index && (
         <ReportPanel version={classes.length} make={(lang, detail) => studentProgress({ data, index, name: shownName(x), lang, detail, classes })} file={(ext) => reportFilename('progress-report', safe(shownName(x)), new Date().toISOString(), ext)} />
@@ -375,6 +428,7 @@ function ClassPage({ x, id }: { x: StudentMeta; id: string }) {
       <Head title={`${shownName(x)} · ${fmtDay(r.startedAt, uiLang())}`} back={studentsHref(x.id)} />
       <div class="card stud-form stud-noprint">{area('note', 'r.note', 'c.note_ph')}{area('next', 'r.next', 'c.next_ph')}</div>
       <ReportPanel version={version} make={(lang, detail) => classDoc({ record: r, student: shownName(x), lang, detail })} file={(ext) => reportFilename('class-report', safe(shownName(x)), r.startedAt, ext)} />
+      <Homework x={x} records={[r]} iso={r.startedAt} />
       {r.app === 'hanashishou' && (
         <section class="card stud-noprint">
           <div class="row">

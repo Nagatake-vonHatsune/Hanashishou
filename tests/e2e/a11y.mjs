@@ -23,6 +23,14 @@ await new Promise((resolve, reject) => {
   setTimeout(() => reject(new Error('preview did not start')), 20000);
 });
 
+/** A homework set of one question, packed as src/classrecord/link.ts does without compression. */
+const QS = [
+  { k: 'choose', ask: 'I ____ home.', options: ['goed', 'went'], right: 1, whole: 'I went home.' },
+  { k: 'order', ask: 'A plan', tiles: ['go', 'Let’s', 'now.'], right: 'Let’s go now.' },
+  { k: 'recall', how: 'fix', ask: 'I goed home.', right: 'I went home.', hint: 'go, went' },
+];
+const HOMEWORK = (i) => 'j' + Buffer.from(JSON.stringify({ kind: 'homework', v: 1, lang: 'en', ui: 'en', made: '2026-12-26T02:00:00.000Z', qs: [QS[i]] })).toString('base64url');
+
 /** [name, hash, how to reach the state]. 'choice' plays on until the first choice point. */
 const SCREENS = [
   ['home', '#/'],
@@ -66,6 +74,9 @@ const SCREENS = [
   ['students', '#/students'],
   ['student', '#/students/me'],
   ['class-report', '#/students/me/a11y-1'],
+  ['homework-choose', `#/homework?d=${HOMEWORK(0)}`],
+  ['homework-order', `#/homework?d=${HOMEWORK(1)}`],
+  ['homework-recall', `#/homework?d=${HOMEWORK(2)}`],
 ];
 
 // Screens only learners of Japanese or Malay see.

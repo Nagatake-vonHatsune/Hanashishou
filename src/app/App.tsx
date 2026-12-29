@@ -36,12 +36,12 @@ import { loadVoices } from '../speech';
 import { t } from '../i18n';
 import { watchForPauses } from '../nudge/steps';
 import { ClassLessonScreen, loadClassPlace } from '../screens/ClassLesson';
-import { ClassIn, RecBar, Students, takeClassLink } from '../screens/Students';
+import { ClassIn, HomeworkScreen, RecBar, Students, takeClassLink } from '../screens/Students';
 import { loadClass } from '../classlog';
 import { loadStudents } from '../store/students';
 
-/** Screens a link may open before the first-run steps: an episode, the import from Kata-Kata, and a teacher's students. */
-const SKIPS_ONBOARDING = new Set(['play', 'katakata', 'students', 'classin']);
+/** Screens a link may open before the first-run steps: an episode, the import from Kata-Kata, homework, and a teacher's students. */
+const SKIPS_ONBOARDING = new Set(['play', 'katakata', 'students', 'classin', 'homework']);
 
 export function App() {
   const [ready, setReady] = useState(false);
@@ -202,6 +202,9 @@ export function App() {
         break;
       case 'students':
         screen = <Students id={route.id} cls={route.cls} key={`${route.id ?? ''}/${route.cls ?? ''}`} />;
+        break;
+      case 'homework':
+        screen = <HomeworkScreen packed={route.set} key={route.set} />;
         break;
       case 'classin':
         screen = <ClassIn />;

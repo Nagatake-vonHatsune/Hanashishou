@@ -45,8 +45,8 @@ const read = (page, db, store, key) =>
 const kept = (page, key) => read(page, 'hanashishou-students', 'kv', key);
 const mine = (page, key) => read(page, 'hanashishou', 'profile', key);
 const wide = (page) => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1);
-async function download(page, testid) {
-  const [d] = await Promise.all([page.waitForEvent('download'), page.getByTestId(testid).click()]);
+async function download(page, what) {
+  const [d] = await Promise.all([page.waitForEvent('download'), (typeof what === 'string' ? page.getByTestId(what) : what).click()]);
   const p = path.join(TMP, d.suggestedFilename());
   await d.saveAs(p);
   return p;
@@ -159,6 +159,37 @@ try {
   check(xlsx.subarray(0, 2).toString() === 'PK' && !xlsx.includes('docProps'), 'the Excel file is saved, with no properties in it');
   await page.getByTestId('report-lang-ja').click();
   check((await page.getByTestId('report-view').innerText()).includes('授業') && fs.statSync(await download(page, 'report-pdf')).size > 3000, 'the report can be in Japanese while the app is in English');
+
+  // Homework from what the class got wrong: a worksheet, and the set done on a phone that has never opened the app.
+  const sheet = fs.readFileSync(await download(page, page.locator('.hw-sheet'))).toString('latin1');
+  check(sheet.startsWith('%PDF-') && !/\/(Info|Producer|Creator|Author|Metadata)\b/.test(sheet), 'the homework worksheet is saved, with empty file properties');
+  await page.locator('.hw-here:not([disabled])').click();
+  await page.getByTestId('homework-run').locator('.hw-count').waitFor();
+  const hwUrl = page.url();
+  const student = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 } });
+  const phone = await student.newPage();
+  phone.on('pageerror', (e) => errors.push(e.message));
+  await phone.goto(hwUrl);
+  await phone.getByTestId('homework-run').locator('.hw-count').waitFor();
+  check(!(await phone.locator('body').innerText()).includes('Student A'), 'the homework opens at once on a new phone, and holds no name');
+  await shot(phone, 'homework-390');
+  let n = 0;
+  for (; n < 30 && (await phone.locator('.hw-count').count()); n++) {
+    if (await phone.locator('.hw-option').count()) await phone.locator('.hw-option[data-right]').click();
+    else if (await phone.locator('.hw-check').count()) {
+      while (await phone.locator('.hw-bank .hw-tile').count()) await phone.locator('.hw-bank .hw-tile').first().click();
+      await phone.locator('.hw-check').click();
+    } else {
+      await phone.locator('.hw-show').click();
+      await phone.locator('.hw-yes').click();
+      continue;
+    }
+    await phone.locator('.hw-next').click();
+  }
+  check(n > 0 && (await phone.locator('.hw-score').count()) === 1 && (await wide(phone)), `the set is done to the end (${n} questions), and fits the phone`);
+  await student.close();
+  await page.goBack();
+  await page.getByTestId('class-page').waitFor();
 
   // To Kata-Kata, and classes from there.
   await context.route('https://katakata.vonhatsune.workers.dev/**', (r) => r.fulfill({ status: 200, contentType: 'text/html', body: '<title>x</title>' }));

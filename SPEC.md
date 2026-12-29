@@ -365,7 +365,7 @@ Use the browser's built-in Web Speech API (speech synthesis). Implementation req
 
 ## 8.10 Students, class records and reports (Sam's request of 29 December 2026)
 
-Several students on one device, each with their own progress; a record of every class (what was done, covered and got wrong); a progress report and a class report, brief or detailed, in the three interface languages, as PDF or Excel. Routes `#/students`, `#/students/<id>`, `#/students/<id>/<class>`, `#/class-in`. No server: records leave the device only in a file or link the teacher makes. How it works, what counts and the files: docs/CLASS-REPORTS.md.
+Several students on one device, each with their own progress; a record of every class (what was done, covered and got wrong); a progress report and a class report, brief or detailed, in the three interface languages, as PDF or Excel. Routes `#/students`, `#/students/<id>`, `#/students/<id>/<class>`, `#/class-in`. A homework set from the mistakes of a class or a student, as a worksheet or a link (`#/homework?d=…`). No server: records leave the device only in a file or link the teacher makes. How it works, what counts and the files: docs/CLASS-REPORTS.md.
 
 ## 12.1 Stack (constraints for Claude Code)
 
