@@ -68,8 +68,7 @@ describe.each(['en', 'ms', 'ja'])('mocks from the bank: %s', (lang) => {
     }
   });
 
-  // Japanese joins when its questions are in (docs/EXAM.md, "Full mock").
-  it.runIf(lang !== 'ja')('gives three mocks in a row with no question in common', () => {
+  it('gives three mocks in a row with no question in common', () => {
     for (let i = 1; i <= 25; i++) {
       const seen: Record<string, number> = {};
       for (let k = 1; k <= 3; k++) {

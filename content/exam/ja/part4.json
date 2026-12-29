@@ -250,7 +250,7 @@
           "answer": 1,
           "skill": "listen-inference",
           "why": {
-            "en": "車内でお待ちいただくこともできます.",
+            "en": "車内でお待ちいただくこともできます: you may also wait inside the train.",
             "ms": "車内でお待ちいただくこともできます: boleh menunggu di dalam kereta api."
           }
         }
@@ -1276,6 +1276,646 @@
           "why": {
             "en": "Nobody kept those books close: they moved no one.",
             "ms": "Tiada sesiapa menyimpan buku itu: buku itu tidak menyentuh hati sesiapa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-021",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "An announcement in a supermarket",
+        "ms": "Pengumuman di pasar raya"
+      },
+      "script": [
+        {
+          "text": "いらっしゃいませ。本日は、ご来店ありがとうございます。ただ今から六時まで、パン売り場で、焼きたてのパンを二割引きで販売いたします。お一人様五個まででございます。また、駐車場に、白い車で、ライトがついたままのお客様がいらっしゃいます。お心当たりの方は、お車をご確認ください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-021-q1",
+          "prompt": "六時まで、何が安いですか。",
+          "options": [
+            "牛乳",
+            "野菜",
+            "肉",
+            "パン"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "Fresh bread is twenty percent off until six.",
+            "ms": "Roti yang baru dibakar dijual dengan potongan dua puluh peratus sehingga pukul enam."
+          }
+        },
+        {
+          "id": "ja-p4-021-q2",
+          "prompt": "パンは、一人いくつまで買えますか。",
+          "options": [
+            "六個",
+            "五個",
+            "いくつでも",
+            "二個"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "お一人様五個まで: five for each person.",
+            "ms": "お一人様五個まで: lima biji seorang."
+          }
+        },
+        {
+          "id": "ja-p4-021-q3",
+          "prompt": "白い車の人は、何をしたほうがいいですか。",
+          "options": [
+            "ライトを消しに行く",
+            "店員に鍵を渡す",
+            "車を売る",
+            "パンを買う"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The lights have been left on: ついたまま.",
+            "ms": "Lampu keretanya masih menyala: ついたまま."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-022",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A message from a library",
+        "ms": "Mesej daripada perpustakaan"
+      },
+      "script": [
+        {
+          "text": "もしもし、みどり図書館です。ご予約の本が届きました。来週の日曜日まで、お取り置きします。それから、今お借りになっている二冊ですが、昨日が返す日でした。次にお待ちの方がいますので、早めにお返しください。月曜日はお休みですが、入口の横の箱に、いつでも入れていただけます。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-022-q1",
+          "prompt": "図書館員は、何を伝えていますか。",
+          "options": [
+            "図書館の引っ越し",
+            "本を書いた人の話",
+            "本の受け取りと返却",
+            "新しい本の値段"
+          ],
+          "answer": 2,
+          "skill": "listen-main",
+          "why": {
+            "en": "One book has arrived, and two others must be returned.",
+            "ms": "Sebuah buku sudah sampai, dan dua buah lagi perlu dipulangkan."
+          }
+        },
+        {
+          "id": "ja-p4-022-q2",
+          "prompt": "今借りている本について、正しいものはどれですか。",
+          "options": [
+            "三冊ある。",
+            "ほかに読みたい人はいない。",
+            "来週まで借りられる。",
+            "返す日を過ぎている。"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "昨日が返す日でした: they were due yesterday.",
+            "ms": "昨日が返す日でした: sepatutnya dipulangkan semalam."
+          }
+        },
+        {
+          "id": "ja-p4-022-q3",
+          "prompt": "月曜日に本を返したい人は、どうすればいいですか。",
+          "options": [
+            "火曜日まで待つ",
+            "入口の横の箱に入れる",
+            "電話をかける",
+            "中のカウンターに出す"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The library is closed on Mondays, but the box is always open.",
+            "ms": "Perpustakaan tutup pada hari Isnin, tetapi kotak itu sentiasa boleh digunakan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-023",
+      "part": 4,
+      "band": 2,
+      "scene": {
+        "en": "A weather forecast",
+        "ms": "Ramalan cuaca"
+      },
+      "script": [
+        {
+          "text": "明日の天気です。午前中は晴れますが、お昼過ぎから雲が多くなり、夕方には雨が降るでしょう。洗濯物は、午前中に外に干して、早めに取り込んでください。気温は今日より五度ほど低くなります。お帰りが遅い方は、傘と、上着も一枚あると安心です。あさっては、また一日よく晴れるでしょう。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-023-q1",
+          "prompt": "雨は、いつ降りますか。",
+          "options": [
+            "明日の夕方",
+            "あさって",
+            "明日の朝",
+            "今日の夜"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "夕方には雨が降るでしょう: rain in the evening, tomorrow.",
+            "ms": "夕方には雨が降るでしょう: hujan pada waktu petang esok."
+          }
+        },
+        {
+          "id": "ja-p4-023-q2",
+          "prompt": "明日は、今日と比べてどうですか。",
+          "options": [
+            "暑くなる。",
+            "同じくらいだ。",
+            "寒くなる。",
+            "風が強くなる。"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "It will be about five degrees cooler.",
+            "ms": "Suhu akan turun kira-kira lima darjah."
+          }
+        },
+        {
+          "id": "ja-p4-023-q3",
+          "prompt": "洗濯物について、何と言っていますか。",
+          "options": [
+            "雨の前に家に入れる。",
+            "明日は洗わない。",
+            "夕方に干す。",
+            "一日中外に干す。"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "早めに取り込んでください: bring it in early.",
+            "ms": "早めに取り込んでください: angkat awal sebelum hujan."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-024",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A guide on a factory tour",
+        "ms": "Pemandu lawatan kilang"
+      },
+      "script": [
+        {
+          "text": "こちらは、鉛筆を作っている工場です。一本の鉛筆ができるまでに、十五の作業があります。ほとんどは機械がしますが、最後の検査だけは、人の手でしています。机の上で転がして、音を聞くんです。曲がっていると、音が違うそうです。このあと、皆さんにもやっていただきます。十本のうち、一本だけ曲がっています。見つけた方には、その鉛筆を差し上げます。曲がっていて、すみませんが。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-024-q1",
+          "prompt": "人の手でしている作業は、何ですか。",
+          "options": [
+            "箱に入れること",
+            "色をぬること",
+            "最後の検査",
+            "木を切ること"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "最後の検査だけは、人の手で: only the last check is done by hand.",
+            "ms": "最後の検査だけは、人の手で: hanya pemeriksaan terakhir dibuat oleh manusia."
+          }
+        },
+        {
+          "id": "ja-p4-024-q2",
+          "prompt": "曲がっている鉛筆は、どうやって見つけますか。",
+          "options": [
+            "重さで",
+            "字を書いてみて",
+            "機械で写真を撮って",
+            "転がした音で"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "They roll the pencil and listen.",
+            "ms": "Mereka menggolekkan pensel dan mendengar bunyinya."
+          }
+        },
+        {
+          "id": "ja-p4-024-q3",
+          "prompt": "聞いている人は、このあと何をしますか。",
+          "options": [
+            "機械を動かす",
+            "鉛筆の検査をやってみる",
+            "鉛筆を買いに行く",
+            "工場の人に手紙を書く"
+          ],
+          "answer": 1,
+          "skill": "listen-next",
+          "why": {
+            "en": "皆さんにもやっていただきます: they will try it themselves.",
+            "ms": "皆さんにもやっていただきます: mereka akan mencubanya sendiri."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-025",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A radio report about free umbrellas",
+        "ms": "Laporan radio tentang payung percuma"
+      },
+      "script": [
+        {
+          "text": "青木駅では、五年前から、だれでも無料で使える傘を百本置いています。最初の年は、一か月で全部なくなりました。そこで駅員さんは、傘に番号ではなく、名前を付けました。「さくら」「太郎」「おばあちゃん」。すると、返ってくる傘が急に増えたんです。「おばあちゃんを、家に置いたままにはできませんよね」と、駅員さんは笑います。今年、なくなった傘は、三本だけだそうです。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-025-q1",
+          "prompt": "何についての話ですか。",
+          "options": [
+            "傘が返ってくるようになった工夫",
+            "駅で働くおばあさん",
+            "傘の新しい作り方",
+            "雨の日の電車の事故"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "Giving the umbrellas names made people bring them back.",
+            "ms": "Memberi nama kepada payung membuat orang memulangkannya."
+          }
+        },
+        {
+          "id": "ja-p4-025-q2",
+          "prompt": "最初の年、傘はどうなりましたか。",
+          "options": [
+            "だれも使わなかった。",
+            "番号が消えた。",
+            "全部なくなった。",
+            "三本だけなくなった。"
+          ],
+          "answer": 2,
+          "skill": "listen-detail",
+          "why": {
+            "en": "一か月で全部なくなりました: they were all gone in a month.",
+            "ms": "一か月で全部なくなりました: semuanya hilang dalam sebulan."
+          }
+        },
+        {
+          "id": "ja-p4-025-q3",
+          "prompt": "駅員は、なぜ傘に名前を付けたと考えられますか。",
+          "options": [
+            "数えやすくするため",
+            "自分の傘と間違えないため",
+            "高く売るため",
+            "大切に思ってもらうため"
+          ],
+          "answer": 3,
+          "skill": "listen-inference",
+          "why": {
+            "en": "People find it hard to leave «Grandma» lying at home.",
+            "ms": "Orang berasa bersalah jika membiarkan «Nenek» di rumah."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-026",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "An announcement in an office building",
+        "ms": "Pengumuman di bangunan pejabat"
+      },
+      "script": [
+        {
+          "text": "こちらは防災センターです。本日午後二時から、避難訓練を行います。ベルが鳴りましたら、エレベーターは使わず、階段で一階まで下りてください。今回は、三階の西側の階段が、火事で通れないという設定です。係の者が立っていますので、東側へお回りください。終了は二時半の予定です。お客様とお約束のある方は、前もって事情をお伝えください。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-026-q1",
+          "prompt": "何のお知らせですか。",
+          "options": [
+            "エレベーターの故障",
+            "避難の練習",
+            "階段の工事",
+            "本当の火事"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "避難訓練 is a drill, not a real fire.",
+            "ms": "避難訓練 ialah latihan, bukan kebakaran sebenar."
+          }
+        },
+        {
+          "id": "ja-p4-026-q2",
+          "prompt": "三階の人は、どうすればいいですか。",
+          "options": [
+            "東側の階段を使う",
+            "エレベーターで下りる",
+            "西側の階段を使う",
+            "三階で待つ"
+          ],
+          "answer": 0,
+          "skill": "listen-detail",
+          "why": {
+            "en": "The west stairs are «blocked by fire» in the drill.",
+            "ms": "Dalam latihan ini, tangga sebelah barat dianggap terhalang oleh api."
+          }
+        },
+        {
+          "id": "ja-p4-026-q3",
+          "prompt": "二時十五分に来客がある人は、どうしたほうがいいですか。",
+          "options": [
+            "約束を忘れたことを謝る",
+            "訓練に出ないで待つ",
+            "訓練があることを先に知らせる",
+            "防災センターで会う"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "前もって事情をお伝えください: tell the visitor beforehand.",
+            "ms": "前もって事情をお伝えください: beritahu tetamu lebih awal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-027",
+      "part": 4,
+      "band": 3,
+      "scene": {
+        "en": "A stretching teacher speaks to office workers",
+        "ms": "Guru senaman regangan bercakap dengan pekerja pejabat"
+      },
+      "script": [
+        {
+          "text": "肩がこる、とおっしゃる方に、いつも同じことを聞きます。「画面を見るとき、息をしていますか」。みんな笑います。でも、試しに一分間、横で数えてみると、メールを書いている間、ほとんどの方が息を止めているんです。肩をもむ前に、まず吐いてください。長く、ゆっくり。吸うのは、体が勝手にやってくれます。では、パソコンを開いて、いつもどおりメールを一通書いてみましょう。隣の方は、数えてあげてくださいね。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-027-q1",
+          "prompt": "先生は、肩がこる理由は何だと言っていますか。",
+          "options": [
+            "運動をしすぎること",
+            "息を止めていること",
+            "メールが多すぎること",
+            "椅子が低いこと"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "Most people hold their breath while writing emails.",
+            "ms": "Kebanyakan orang menahan nafas semasa menulis e-mel."
+          }
+        },
+        {
+          "id": "ja-p4-027-q2",
+          "prompt": "まず何をするように言っていますか。",
+          "options": [
+            "画面を明るくする",
+            "大きく息を吸う",
+            "肩を強くもむ",
+            "ゆっくり息を吐く"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "まず吐いてください. Breathing in happens by itself.",
+            "ms": "まず吐いてください: hembus nafas dahulu; menarik nafas berlaku dengan sendirinya."
+          }
+        },
+        {
+          "id": "ja-p4-027-q3",
+          "prompt": "隣の人は、このあと何を数えますか。",
+          "options": [
+            "字の数",
+            "肩を回す回数",
+            "息の回数",
+            "メールの数"
+          ],
+          "answer": 2,
+          "skill": "listen-next",
+          "why": {
+            "en": "As before, the neighbour counts breaths while the other writes.",
+            "ms": "Seperti tadi, orang di sebelah mengira nafas semasa rakannya menulis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-028",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speech at a graduation ceremony",
+        "ms": "Ucapan di majlis konvokesyen"
+      },
+      "script": [
+        {
+          "text": "私は、この学校に三回落ちました。四回目に受かったとき、母は喜ばず、「落ちた三年は何だったの」と聞きました。当時は答えられませんでした。今日、お答えします。一年目は、郵便局で働き、町の道を全部覚えました。二年目は、祖父の世話をして、待つことを覚えました。三年目は、もう一度やめないことを覚えました。ここで習ったことは、全部ノートに書いてあります。でも、その三つは、ノートがなくても忘れません。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-028-q1",
+          "prompt": "この人は、何回目の試験で合格しましたか。",
+          "options": [
+            "二回目",
+            "三回目",
+            "一回目",
+            "四回目"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "三回落ちました and passed on the fourth try.",
+            "ms": "Dia gagal tiga kali dan lulus pada kali keempat."
+          }
+        },
+        {
+          "id": "ja-p4-028-q2",
+          "prompt": "この人は、何を伝えたいのですか。",
+          "options": [
+            "もっと早く受かりたかった。",
+            "落ちた三年間にも価値があった。",
+            "郵便局の仕事は大変だった。",
+            "ノートを取ることは大切だ。"
+          ],
+          "answer": 1,
+          "skill": "listen-main",
+          "why": {
+            "en": "The three years taught lessons that need no notebook.",
+            "ms": "Tiga tahun itu mengajarnya perkara yang tidak perlu dicatat."
+          }
+        },
+        {
+          "id": "ja-p4-028-q3",
+          "prompt": "「待つこと」は、どこで覚えましたか。",
+          "options": [
+            "祖父の世話をしながら",
+            "この学校の授業で",
+            "郵便局で",
+            "試験の会場で"
+          ],
+          "answer": 0,
+          "skill": "listen-inference",
+          "why": {
+            "en": "二年目は、祖父の世話をして、待つことを覚えました: the second year, looking after a grandfather, taught waiting.",
+            "ms": "Pada tahun kedua, dia menjaga datuknya dan belajar bersabar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-029",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "Part of a radio talk about a word",
+        "ms": "Sebahagian ceramah radio tentang satu perkataan"
+      },
+      "script": [
+        {
+          "text": "海外の友人に、「日本人は、なぜ一日中謝っているのか」と聞かれました。店員を呼ぶときも、席を譲ってもらったときも、「すみません」。そこで一週間、自分の「すみません」を数えてみました。九十二回。そのうち、本当に悪いと思っていたのは、四回でした。残りは、「ありがとう」が半分、「ちょっといいですか」が半分です。それで試しに、「ありがとう」の分だけ、言い換えてみたんです。相手の顔が、少し上を向くようになりました。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-029-q1",
+          "prompt": "「すみません」のうち、本当に謝っていたのは何回ですか。",
+          "options": [
+            "四十四回",
+            "一回もなかった",
+            "九十二回",
+            "四回"
+          ],
+          "answer": 3,
+          "skill": "listen-detail",
+          "why": {
+            "en": "本当に悪いと思っていたのは、四回: only four were real apologies.",
+            "ms": "本当に悪いと思っていたのは、四回: hanya empat kali."
+          }
+        },
+        {
+          "id": "ja-p4-029-q2",
+          "prompt": "話し手は、何に気がつきましたか。",
+          "options": [
+            "「すみません」は、謝る以外にもよく使われる。",
+            "日本人は悪いことをよくする。",
+            "店員は謝ってほしいと思っている。",
+            "友人の日本語は間違っている。"
+          ],
+          "answer": 0,
+          "skill": "listen-main",
+          "why": {
+            "en": "Most of them meant thank you or excuse me.",
+            "ms": "Kebanyakannya bermaksud terima kasih atau tumpang tanya."
+          }
+        },
+        {
+          "id": "ja-p4-029-q3",
+          "prompt": "言い換えたあと、どうなりましたか。",
+          "options": [
+            "相手が怒った。",
+            "相手がうれしそうになった。",
+            "店員が来なくなった。",
+            "友人が日本に来た。"
+          ],
+          "answer": 1,
+          "skill": "listen-inference",
+          "why": {
+            "en": "相手の顔が、少し上を向く: people looked up, pleased to be thanked.",
+            "ms": "相手の顔が、少し上を向く: orang mendongak, gembira kerana menerima ucapan terima kasih."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ja-p4-030",
+      "part": 4,
+      "band": 4,
+      "scene": {
+        "en": "A speech by a prize winner",
+        "ms": "Ucapan seorang penerima anugerah"
+      },
+      "script": [
+        {
+          "text": "駅のトイレを掃除して二十六年になります。賞をいただけると聞いて、最初は人違いだと思いました。この仕事は、うまくいけばいくほど、だれも気がつきません。気がつくのは、汚れているときだけです。ところが先月、洗面台に小さな紙が置いてありました。子どもの字で、「いつもピカピカ、だれですか」と。私は二十六年で初めて、返事を書きました。「私です」。今日のこの賞は、その二枚目の紙だと思って、いただきます。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ja-p4-030-q1",
+          "prompt": "この人は、自分の仕事についてどう言っていますか。",
+          "options": [
+            "昔より楽になった。",
+            "子どもには難しい。",
+            "よくできていると、気づかれない。",
+            "毎日お客さんに褒められる。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "People notice only when it is dirty.",
+            "ms": "Orang hanya perasan apabila tempat itu kotor."
+          }
+        },
+        {
+          "id": "ja-p4-030-q2",
+          "prompt": "先月、洗面台に何がありましたか。",
+          "options": [
+            "賞のお知らせ",
+            "子どもが書いた紙",
+            "忘れ物の財布",
+            "きれいな花"
+          ],
+          "answer": 1,
+          "skill": "listen-detail",
+          "why": {
+            "en": "A child asked who keeps it so clean.",
+            "ms": "Seorang kanak-kanak bertanya siapa yang menjadikannya begitu bersih."
+          }
+        },
+        {
+          "id": "ja-p4-030-q3",
+          "prompt": "「二枚目の紙だと思って」とは、どういう意味ですか。",
+          "options": [
+            "賞の紙を二枚もらいたい。",
+            "次は子どもに賞をあげたい。",
+            "賞も、だれかが気づいてくれたしるしだと思う。",
+            "返事をもう一度書くつもりだ。"
+          ],
+          "answer": 2,
+          "skill": "listen-inference",
+          "why": {
+            "en": "The prize, like the child's note, shows that someone noticed.",
+            "ms": "Seperti nota kanak-kanak itu, anugerah ini tanda bahawa ada orang yang perasan."
           }
         }
       ]

@@ -14,12 +14,12 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Focus grammar packs and trouble spots | 2286 | 206 | 6 | 0 (0) |
 | Lesson items | 1340 | 27 | 20 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
-| Exam practice (reading and listening) | 1727 | 77 | 6 | 0 (0) |
+| Exam practice (reading and listening) | 1872 | 77 | 6 | 0 (0) |
 | Level Check | 360 | 45 | 8 | 0 (0) |
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **6459** | **624** | | |
+| **All** | **6604** | **624** | | |
 
 ## Allowlist
 
@@ -302,26 +302,26 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `exam:ja:classifier` | Japanese | 6 |
 | `exam:ja:comparison` | Japanese | 6 |
 | `exam:ja:conjunction` | Japanese | 10 |
-| `exam:ja:cross-reference` | Japanese | 24 |
-| `exam:ja:detail` | Japanese | 27 |
-| `exam:ja:inference` | Japanese | 25 |
+| `exam:ja:cross-reference` | Japanese | 39 |
+| `exam:ja:detail` | Japanese | 38 |
+| `exam:ja:inference` | Japanese | 39 |
 | `exam:ja:insert` | Japanese | 13 |
 | `exam:ja:keigo` | Japanese | 14 |
-| `exam:ja:listen-detail` | Japanese | 47 |
-| `exam:ja:listen-inference` | Japanese | 39 |
-| `exam:ja:listen-main` | Japanese | 22 |
-| `exam:ja:listen-next` | Japanese | 30 |
-| `exam:ja:main-idea` | Japanese | 8 |
-| `exam:ja:not-true` | Japanese | 8 |
+| `exam:ja:listen-detail` | Japanese | 75 |
+| `exam:ja:listen-inference` | Japanese | 61 |
+| `exam:ja:listen-main` | Japanese | 32 |
+| `exam:ja:listen-next` | Japanese | 39 |
+| `exam:ja:main-idea` | Japanese | 10 |
+| `exam:ja:not-true` | Japanese | 10 |
 | `exam:ja:particle` | Japanese | 16 |
 | `exam:ja:passive` | Japanese | 6 |
 | `exam:ja:pattern` | Japanese | 28 |
 | `exam:ja:photo-people` | Japanese | 14 |
 | `exam:ja:photo-things` | Japanese | 10 |
 | `exam:ja:pronoun` | Japanese | 6 |
-| `exam:ja:purpose` | Japanese | 7 |
-| `exam:ja:respond` | Japanese | 50 |
-| `exam:ja:synonym` | Japanese | 12 |
+| `exam:ja:purpose` | Japanese | 10 |
+| `exam:ja:respond` | Japanese | 75 |
+| `exam:ja:synonym` | Japanese | 16 |
 | `exam:ja:verb-form` | Japanese | 26 |
 | `exam:ja:vocabulary` | Japanese | 25 |
 | `exam:listen-detail` | English | 63 |
