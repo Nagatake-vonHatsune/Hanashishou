@@ -10,7 +10,7 @@ import { SharedMeanings } from '../vocab/SharedMeanings';
 import { type VocabEntry } from '../store';
 import { say } from '../app/say';
 import { addStarterDeck, deckFor, recordAnswer } from '../vocab/deck';
-import { buildReview, dueToday, QUIZ_MODES, type ModeChoice } from '../vocab/quiz';
+import { buildReview, dueToday, QUIZ_MODES, type ModeChoice, isMet } from '../vocab/quiz';
 import { VocabQuiz, type QuizAnswer, type QuizItem } from '../vocab/VocabQuiz';
 import { BANDS, type Band, type ContentIndex, type PackData, type VocabCard } from '../content/types';
 
@@ -174,7 +174,7 @@ export function Vocabulary() {
                   <button type="button" class="word-row" onClick={() => setView({ name: 'card', word: e.word })}>
                     <span>{e.word}</span>
                     <span class="muted small">
-                      {cl(`band.${cardOf(e)!.band}`)} · {!e.lastReviewed ? t('vocab.new') : e.srs.due <= Date.now() ? t('vocab.due') : t('vocab.nextIn', { d: Math.max(1, Math.round((e.srs.due - Date.now()) / 86400000)) })}
+                      {cl(`band.${cardOf(e)!.band}`)} · {!isMet(e) ? t('vocab.new') : e.srs.due <= Date.now() ? t('vocab.due') : t('vocab.nextIn', { d: Math.max(1, Math.round((e.srs.due - Date.now()) / 86400000)) })}
                     </span>
                   </button>
                 </li>

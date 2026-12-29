@@ -16,6 +16,7 @@ import type { Band, MinigameData, PackData, VocabCard } from '../content/types';
 import { phrasePuzzle, phrasesFor } from '../phrases';
 import { dueMistakesFor, passMistake, upcomingMistakesFor } from '../mistakes';
 import type { SavedPhrase } from '../store';
+import { weakLink } from '../bridge/weak';
 import { ExamRedo, FocusRedo, GameRedo, RecallRedo } from './Redo';
 import { cl } from '../i18n';
 
@@ -102,7 +103,19 @@ export function Games({ game }: { game?: string }) {
           );
         })}
       </div>
+      <OneList />
     </div>
+  );
+}
+
+/** The way to the one list of weak ideas, in Kata-Kata (src/bridge/weak.ts). */
+function OneList() {
+  const link = weakLink(useProfile().mistakes ?? []);
+  if (!link) return null;
+  return (
+    <p class="small one-list">
+      <a href={link} target="_blank" rel="noopener" data-testid="one-list">{t('games.oneList')} ↗</a>
+    </p>
   );
 }
 
@@ -281,6 +294,7 @@ function MistakeRun({ packs }: { packs: PackData[] }) {
           <p class="big">{t('games.score', { right, total: round.length })}</p>
           <p class="muted small">{t('games.mistakes.left', { n: dueMistakesFor(target, profile.mistakes).length })}</p>
           <a class="btn" href={href.games()}>{t('games.other')}</a>
+          <OneList />
         </div>
       ) : (
         <>
