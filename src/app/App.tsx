@@ -40,6 +40,8 @@ import { ClassIn, HomeworkScreen, RecBar, Students, takeClassLink } from '../scr
 import { loadClass } from '../classlog';
 import { loadStudents, onStudents } from '../store/students';
 import { forgetDone } from '../next';
+import { QuickClass } from '../screens/QuickClass';
+import { quickUnderWay } from '../quickclass/store';
 
 /** Screens a link may open before the first-run steps: an episode, the import from Kata-Kata, homework, and a teacher's students. */
 const SKIPS_ONBOARDING = new Set(['play', 'katakata', 'students', 'classin', 'homework']);
@@ -211,13 +213,21 @@ export function App() {
       case 'classin':
         screen = <ClassIn />;
         break;
+      case 'quick':
+        screen = <QuickClass view={route.view} step={route.step} key={route.view ?? 'setup'} />;
+        break;
       default:
         screen = <Home />;
     }
   const onboarding = !profile.settings.firstRunDone && !SKIPS_ONBOARDING.has(route.name);
   const chipUrl = chip && !onboarding ? chipHref(chip.chip) : null;
   // A step opened from a class lesson: a chip back to the lesson (the place lives in the tab's session storage).
-  const classPlace = !onboarding && route.name !== 'class' && route.name !== 'home' ? loadClassPlace() : null;
+  // A quick class has the same chip; with both in hand, the one opened last keeps it.
+  const inStep = !onboarding && !['class', 'quick', 'home'].includes(route.name);
+  const place = inStep ? loadClassPlace() : null;
+  const quick = inStep ? quickUnderWay() : null;
+  const quickChip = !!quick && (!place || quick.since >= place.since);
+  const classPlace = quickChip ? null : place;
   return (
     <>
       <RecBar />
@@ -228,6 +238,9 @@ export function App() {
       )}
       {classPlace && (
         <a class="class-chip" href={href.classLesson(classPlace.id)} data-testid="class-chip">📋 {t('classlesson.back')}</a>
+      )}
+      {quickChip && (
+        <a class="class-chip" href={href.quick('now')} data-testid="quick-chip">⚡ {t('quick.back')}</a>
       )}
       {route.name === 'play' && !askTarget ? screen : <main class="app-main">{screen}</main>}
       {!askTarget && <FlagButton screen={route.name} />}

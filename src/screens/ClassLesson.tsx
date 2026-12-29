@@ -110,6 +110,7 @@ export function ClassLessonScreen({ id, print }: { id?: string; print?: string }
           <span class="sub">{cl(`chapter.${resume.chapterId}.title`, resume.packId)}</span>
         </a>
       )}
+      <a class="btn wide" href={href.quick()} data-testid="class-quick">⚡ {t('quick.title')}<span class="sub">{t('quick.home.sub')}</span></a>
       <div class="class-list">
         {lessons.map((l) => {
           const head = l.packId !== lastPack;

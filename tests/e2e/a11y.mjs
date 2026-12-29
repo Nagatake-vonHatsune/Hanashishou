@@ -78,11 +78,15 @@ const SCREENS = [
   ['homework-choose', `#/homework?d=${HOMEWORK(0)}`],
   ['homework-order', `#/homework?d=${HOMEWORK(1)}`],
   ['homework-recall', `#/homework?d=${HOMEWORK(2)}`],
+  ['quick', '#/quick'],
+  ['quick-plan', '#/quick', 'quick-plan'],
+  ['quick-run', '#/quick/plan', 'quick-run'],
+  ['quick-card', '#/quick/now', 'quick-card'],
 ];
 
 // Screens only learners of Japanese or Malay see.
-const JA_SCREENS = [['arena-talk', '#/arena/izakaya/staff', 'arena'], ['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/2?mode=practice'], ['exam-reading', '#/exam/7?mode=practice'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print']];
-const MS_SCREENS = [['arena-talk', '#/arena/mamak/staff', 'arena'], ['primer', '#/primer'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/4?mode=practice'], ['focus', '#/focus'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print']];
+const JA_SCREENS = [['arena-talk', '#/arena/izakaya/staff', 'arena'], ['primer', '#/primer'], ['primer-chapter', '#/primer/ja-food'], ['kana-set', '#/kana/h1'], ['kanji-set', '#/kana/j2'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/2?mode=practice'], ['exam-reading', '#/exam/7?mode=practice'], ['focus', '#/focus'], ['sounds', '#/focus/ja-sounds?mode=2'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print'], ['quick-plan', '#/quick', 'quick-plan'], ['quick-run', '#/quick/plan', 'quick-run'], ['quick-card', '#/quick/now', 'quick-card']];
+const MS_SCREENS = [['arena-talk', '#/arena/mamak/staff', 'arena'], ['primer', '#/primer'], ['class', '#/class'], ['exam', '#/exam'], ['exam-listening', '#/exam/4?mode=practice'], ['focus', '#/focus'], ['class-print', '#/class/daily-life/eating-out/1/print/teacher', 'print'], ['quick-plan', '#/quick', 'quick-plan']];
 
 const CONFIGS = [];
 for (const scheme of ['light', 'dark']) for (const theme of ['lion', 'teal', 'neon', 'flame']) CONFIGS.push({ scheme, theme, uiLang: 'en', contrast: 'normal' });
@@ -179,6 +183,24 @@ async function reach(page, hash, how) {
     const lang = await page.locator('.cp-paper').getAttribute('lang');
     fs.mkdirSync('test-results', { recursive: true });
     await page.pdf({ path: `test-results/booklet-${lang}.pdf`, format: 'A4', printBackground: true, margin: { top: '12mm', bottom: '12mm', left: '12mm', right: '12mm' } });
+    return;
+  }
+  if (how === 'quick-plan') {
+    await page.getByTestId('quick-make').click();
+    await page.getByTestId('quick-plan').waitFor();
+    return;
+  }
+  if (how === 'quick-run') {
+    await page.getByTestId('quick-start').click();
+    await page.getByTestId('quick-run').waitFor();
+    return;
+  }
+  if (how === 'quick-card') {
+    // The check at the end always has word cards; open the first one's answer.
+    await page.locator('[data-testid=quick-timeline] button').last().click();
+    await page.locator('[data-testid=quick-step][data-task=today]').click();
+    await page.getByTestId('quick-show').click();
+    await page.getByTestId('quick-answer').first().waitFor();
     return;
   }
   if (how === 'roleplay') {

@@ -43,7 +43,9 @@ export type Route =
   | { name: 'students'; id?: string; cls?: string }
   | { name: 'classin' }
   /** A homework set a teacher sent: #/homework?d=… (src/classrecord/homework.ts). */
-  | { name: 'homework'; set: string };
+  | { name: 'homework'; set: string }
+  /** The quick class: #/quick, then …/plan, …/now, …/cards/<step> and …/done (src/screens/QuickClass.tsx). */
+  | { name: 'quick'; view?: string; step?: number };
 
 /** The query string of a hash route (after the first "?"). */
 const hashQuery = (hash: string) => {
@@ -111,6 +113,8 @@ export function parseRoute(hash: string): Route {
       return { name: 'homework', set: q.get('d') ?? '' };
     case 'class-in':
       return { name: 'classin' };
+    case 'quick':
+      return { name: 'quick', view: parts[1], ...(parts[1] === 'cards' ? { step: Number(parts[2]) || 0 } : {}) };
     case 'focus':
       {
       const link = parseLink(hash);
@@ -164,6 +168,8 @@ export const href = {
   /** Class lessons: #/class, or one lesson by its id «<pack>/<chapter>/<part>». */
   classLesson: (id?: string) => `#/class${id ? '/' + id.split('/').map(encodeURIComponent).join('/') : ''}`,
   classPrint: (id: string, arg?: string) => `#/class/${id.split('/').map(encodeURIComponent).join('/')}/print${arg ? '/' + arg : ''}`,
+  /** The quick class: its start page, or one of its screens. */
+  quick: (view?: 'plan' | 'now' | 'done') => `#/quick${view ? `/${view}` : ''}`,
   games: (game?: string) => `#/games${game ? `/${encodeURIComponent(game)}` : ''}`,
   check: (opts: { resultId?: string; from?: string } = {}) =>
     `#/check${opts.resultId ? `/${encodeURIComponent(opts.resultId)}` : ''}${opts.from ? `?from=${encodeURIComponent(opts.from)}` : ''}`,
