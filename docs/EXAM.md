@@ -63,7 +63,7 @@ Practice one part (Part 5: 10 questions; Part 6: 2 texts; Part 7: 3 sets; Part 1
 200 questions in one sitting (`#/exam/mock`; `src/exam/mock.ts`, `src/screens/MockTest.tsx`, SPEC 8.3; Sam, 24 Dec 2026), for every learnt language. The shape is the one on IIBC's format page (read 24 Dec 2026): listening 6, 25, 39 and 30 questions in Parts 1 to 4 in 45 minutes, then reading 30, 16, 29 (single texts) and 25 (two or three texts) in 75.
 
 - **State:** `exam.mocks[<language>]` in the profile: the set ids, a seed that orders the options, the answers, the recordings heard and the time left in each section. Every answer is saved as it is given, so the test can be paused, or left and finished another day. The clock runs only while a question is on screen. A recording cut off by a pause can be played again.
-- **Which questions:** `pickMock` finds sets that add up to each number exactly, unseen sets first, then the ones seen longest ago, and looks one test ahead. A unit test checks that a second mock shares no question with the first in all three languages, and that three in a row share none in English and Malay (29 Dec 2026; Japanese still holds two). A fourth repeats: Parts 2, 3, 4 and 7 hold exactly three mocks, Parts 5 and 6 a little over three, Part 1 four.
+- **Which questions:** `pickMock` finds sets that add up to each number exactly, unseen sets first, then the ones seen longest ago, and looks one test ahead. A unit test checks that three in a row share no question, in all three languages (Sam, 29 Dec 2026). A fourth repeats: Parts 2, 3, 4 and 7 hold exactly three mocks, Parts 5 and 6 a little over three, Part 1 four.
 - **To make room for one more whole mock** add, per language: 25 Part 2 questions, 13 conversations, 10 talks, 10 Part 5 sentences, 29 single-text questions, and 5 sets of two or three texts. Every set with more than one text has five questions; keep it so, because 25 must come out even. The single texts (sets of two, three or four questions) add up to exactly 87 in each language, three times 29, so whatever the first two mocks take, the third still fits: when you add some, add 29 at a time.
 - **What differs from the real test:** the listening clock is the learner's to use (the device's voice reads each recording when they tap Listen), and no Part 3 or 4 question has a printed chart yet.
 - Results: by section, by part and by idea, weakest first, every miss with its reason, and the line that it is not an official score.
@@ -76,13 +76,13 @@ So that every concept stays usable here, keep each exam skill at 6 or more quest
 
 ## Size of the bank (29 Dec 2026)
 
-1,727 questions in all.
+1,872 questions in all.
 
 | Questions | Part 1 | Part 2 | Part 3 | Part 4 | Part 5 | Part 6 | Part 7 | All |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | English | 24 | 75 | 117 | 90 | 104 | 52 | 162 | 624 |
 | Malay | 24 | 75 | 117 | 90 | 104 | 52 | 162 | 624 |
-| Japanese | 24 | 50 | 78 | 60 | 104 | 52 | 111 | 479 |
+| Japanese | 24 | 75 | 117 | 90 | 104 | 52 | 162 | 624 |
 
 Part 5 sets 81 to 104 (24 Dec 2026) carry ideas that only another language's Part 5 tested: English the passive, quantity and negation; Malay aspect, negation and quantity; Japanese comparison, the passive, counting words and this/that. When a new skill is added in one language, ask whether the other two need it.
 
