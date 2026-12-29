@@ -64,6 +64,7 @@ export interface SaveSlot {
   inkState: string; // ink state at the start of the scene
   session: SessionRecord;
   notes: Note[];
+  up?: boolean; // played one level up (src/app/player.ts)
 }
 
 export interface VocabEntry {

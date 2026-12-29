@@ -181,6 +181,12 @@ export function Results({ id }: { id: string }) {
           })}
         </section>
       )}
+      {!result.endedEarly && result.packId !== TUTORIAL_PACK && (result.target ?? 'en') === currentTarget() && profile.level.band < 4 && (
+        <a class="btn primary wide no-print" href={href.play(result.packId, result.episodeId, { up: true })} data-testid="results-up">
+          ⬆ {t('results.up')}
+          <span class="sub">{t('results.up.hint', { band: band(profile.level.band + 1) })}</span>
+        </a>
+      )}
       <div class="row actions no-print">
         {canContinue && (
           <a class="btn primary" href={href.play(result.packId, result.episodeId, { resume: true })}>{t('home.continue')}</a>

@@ -112,6 +112,8 @@ export interface PlayerOptions {
   say: (text: string) => void; // speak a character line (called synchronously from a tap)
   buyTime?: BuyTimePhrase[]; // phrases for the buy-time quick-time event
   onChange: () => void;
+  /** «Play again, one level up»: the scene offers the replies of the band above the student's. What counts for the level is unchanged. */
+  up?: boolean;
 }
 
 /** The wrong reply on offer, if any. */
@@ -149,9 +151,22 @@ export class Player {
   /** Small scoring cost for answering after the conversation timer ran out (no fail state). */
   static readonly LATE_PENALTY = 0.15;
 
+  /** One above the student's band when the scene was opened (a move up during the scene is not one more on top). */
+  private upBand = Math.min(4, getProfile().level.band + 1) as Band;
+
   constructor(private o: PlayerOptions) {
     this.runner = new StoryRunner(o.storyJson);
     this.session = this.newSession();
+  }
+
+  /** The band the scene is played at. */
+  get band(): Band {
+    const own = getProfile().level.band;
+    return this.o.up && this.upBand > own ? this.upBand : own;
+  }
+
+  get up(): boolean {
+    return !!this.o.up;
   }
 
   get scene() {
@@ -201,8 +216,7 @@ export class Player {
   prepareScene(sceneIndex: number) {
     this.sceneIndex = sceneIndex;
     const inkState = this.runner.saveState();
-    const band = getProfile().level.band;
-    this.runner.startScene(this.scene.id, band, getProfile().memory?.[currentTarget()] ?? {});
+    this.runner.startScene(this.scene.id, this.band, getProfile().memory?.[currentTarget()] ?? {});
     // "Feed up" (Hattie & Timperley, 2007): say what this scene practises before it starts.
     this.items = this.scene.pattern || this.scene.framework ? [{ id: uid(), kind: 'goal', pattern: this.scene.pattern, framework: this.scene.framework }] : [];
     this.prediction = undefined;
@@ -474,7 +488,7 @@ export class Player {
       this.flushWeak();
       const mode = this.lastTags.has('recall') ? 'recall' : this.lastTags.has('predict') ? 'predict' : 'normal';
       const key = mode === 'normal' ? ladderOf(this.choices) : undefined;
-      const trap = key && !this.trapsShown.has(key) ? pickTrap(this.o.pack.traps?.[key], getProfile().level.band) : undefined;
+      const trap = key && !this.trapsShown.has(key) ? pickTrap(this.o.pack.traps?.[key], this.band) : undefined;
       if (key && trap) this.trapsShown.add(key);
       this.interaction = { kind: 'choices', mode, choices: this.choices, stretch: this.lastTags.has('stretch'), ...(trap ? { replies: mixReplies(this.choices, trap) } : {}) };
     } else {
@@ -560,6 +574,7 @@ export class Player {
         inkState,
         session: this.session,
         notes: this.notes,
+        ...(this.o.up ? { up: true } : {}),
       }));
     }
     this.flushWeak();
@@ -582,6 +597,7 @@ export class Player {
       inkState,
       session: this.session,
       notes: this.notes,
+      ...(this.o.up ? { up: true } : {}),
     }));
   }
 }

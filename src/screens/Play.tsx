@@ -53,6 +53,8 @@ export function Play({ route }: { route: PlayRoute }) {
         const packMeta = index.packs.find((p) => p.id === route.packId);
         const episode = packMeta?.chapters.flatMap((c) => c.episodes).find((e) => e.id === route.episodeId);
         if (!packMeta || !episode) throw new Error(t('error.notFound'));
+        const save = getProfile().save;
+        const resume = route.resume && save && save.packId === route.packId && save.episodeId === route.episodeId ? save : null;
         const p = new Player({
           index,
           pack,
@@ -65,10 +67,10 @@ export function Play({ route }: { route: PlayRoute }) {
             if (getProfile().settings.autoRead && !route.pair) say(text);
           },
           onChange: () => setTick((n) => n + 1),
+          up: resume ? resume.up : route.up,
         });
-        const save = getProfile().save;
-        if (route.resume && save && save.packId === route.packId && save.episodeId === route.episodeId) {
-          p.resumeFrom(save.sceneIndex, save.inkState, save.session, save.notes);
+        if (resume) {
+          p.resumeFrom(resume.sceneIndex, resume.inkState, resume.session, resume.notes);
         } else {
           const i = Math.max(0, episode.scenes.findIndex((s) => s.id === route.sceneId));
           p.startAt(i);
@@ -83,7 +85,7 @@ export function Play({ route }: { route: PlayRoute }) {
     return () => {
       cancelled = true;
     };
-  }, [route.packId, route.episodeId, route.sceneId, route.resume, route.pair]);
+  }, [route.packId, route.episodeId, route.sceneId, route.resume, route.pair, route.up]);
 
   const itemCount = player?.items.length ?? 0;
   const interactionKind = player?.interaction.kind;
@@ -151,6 +153,7 @@ export function Play({ route }: { route: PlayRoute }) {
             <h1 class="ep">{episodeTitle}</h1>
             <div class="sc">
               {t('play.sceneOf', { n: player.sceneIndex + 1, total: player.sceneCount })} · {sceneTitle}
+              {player.up && <span data-testid="play-up"> · ⬆ {cl(`band.${player.band}`)}</span>}
               {!canSpeak && <span class="text-only"> · {t('speech.textOnly')}</span>}
             </div>
             <div class="scene-dots" aria-hidden="true">

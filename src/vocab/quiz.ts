@@ -126,6 +126,9 @@ export function questionFor(word: string, card: VocabCard, choice: ModeChoice, a
 
 const distance = (band: Band, cardBand: Band) => (cardBand === band || cardBand === band + 1 ? 0 : Math.abs(cardBand - band) + 1);
 
+/** Learnt already, here or in Kata-Kata (whose words come with a schedule and no review here yet), so not a new card. */
+export const isMet = (e: VocabEntry): boolean => !!e.lastReviewed || e.srs.reps > 0;
+
 /**
  * A short daily review: due cards first (oldest due first), then a few new cards, favouring the student's
  * band and the band above (SPEC 8.1 "link to levels").
@@ -144,7 +147,7 @@ export function buildReview(
     if (!c) return false;
     return !opts.mode || opts.mode === 'mixed' || availableModes(c).includes(opts.mode);
   });
-  const isNew = (e: VocabEntry) => !e.lastReviewed;
+  const isNew = (e: VocabEntry) => !isMet(e);
   const due = entries.filter((e) => !isNew(e) && e.srs.due <= now).sort((a, b) => a.srs.due - b.srs.due);
   const fresh = entries
     .filter(isNew)
@@ -156,7 +159,7 @@ export function buildReview(
 /** Cards to review today: everything due, plus up to `newMax` new cards (matches buildReview). */
 export function dueToday(deck: Record<string, VocabEntry>, now = Date.now(), newMax = 5): number {
   const all = Object.values(deck);
-  const due = all.filter((e) => e.lastReviewed && e.srs.due <= now).length;
-  const fresh = all.filter((e) => !e.lastReviewed).length;
+  const due = all.filter((e) => isMet(e) && e.srs.due <= now).length;
+  const fresh = all.filter((e) => !isMet(e)).length;
   return due + Math.min(fresh, newMax);
 }

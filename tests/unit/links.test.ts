@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { chipHref, KATAKATA_ORIGIN, parseLinkParams, safeBack, withoutTarget } from '../../src/app/links';
-import { parseLink, parseRoute } from '../../src/app/hooks';
+import { href, parseLink, parseRoute } from '../../src/app/hooks';
 
 const q = (s: string) => new URLSearchParams(s);
 
@@ -153,5 +153,14 @@ describe('withoutTarget', () => {
     expect(withoutTarget('#/play/a/b?target=ms&scene=s')).toBe('#/play/a/b?scene=s');
     expect(withoutTarget('#/focus/t?mode=2')).toBe('#/focus/t?mode=2');
     expect(withoutTarget('#/focus/lesson/x?target=en&from=katakata&back=%23%2Fjambatan')).toBe('#/focus/lesson/x?from=katakata&back=%23%2Fjambatan');
+  });
+});
+
+describe('«Play again, one level up» (#/play/…?up=1)', () => {
+  it('goes there and back, and is off for any other link', () => {
+    const at = href.play('office', 'standup_update', { up: true });
+    expect(at).toBe('#/play/office/standup_update?up=1');
+    expect(parseRoute(at)).toMatchObject({ name: 'play', packId: 'office', episodeId: 'standup_update', up: true });
+    expect(parseRoute(href.play('office', 'standup_update'))).not.toHaveProperty('up');
   });
 });
