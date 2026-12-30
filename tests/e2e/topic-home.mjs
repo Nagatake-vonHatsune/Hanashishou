@@ -126,12 +126,14 @@ async function run(browser, ui) {
       await page.locator('[data-testid=focus-option][data-right]').click();
       right++;
       if (n < 3) await shot(`answer-${n}`);
-      await page.getByTestId('focus-next').click();
     }
+    await page.getByTestId('focus-next').click();
+    await page.waitForFunction((k) => document.querySelector('[data-testid=focus-score]') || document.querySelector('progress.focus-progress')?.value === k, n + 1, { timeout: 5000 });
   }
   check(await page.getByTestId('focus-score').isVisible(), `[${ui}] the section's round ends with a score`);
   check((await page.getByTestId('topic-next').getAttribute('href')) === '#/focus/topic/tenses/past-perfect-continuous', `[${ui}] the end offers the next section`);
   await shot('score');
+  await page.waitForTimeout(800); // the profile is saved a moment after an answer
   const units = Object.keys((await db(page)).focus?.units ?? {});
   check(right > 0 && units.some((k) => k.startsWith('tense-forms/')) && units.every((k) => /^(tense-forms|present-perfect)\//.test(k)), `[${ui}] answers are saved under the questions' own packs (${units.join(', ')})`);
 
