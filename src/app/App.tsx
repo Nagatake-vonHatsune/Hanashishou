@@ -182,7 +182,7 @@ export function App() {
         screen = <LevelCheck resultId={route.resultId} key={route.resultId ?? 'new'} />;
         break;
       case 'focus':
-        screen = <Focus pack={route.pack} unit={route.unit} mode={route.mode} topic={route.topic} key={`${route.pack ?? ''}/${route.unit ?? ''}/${route.mode ?? ''}/${route.topic ?? ''}`} />;
+        screen = <Focus pack={route.pack} unit={route.unit} section={route.section} mode={route.mode} topic={route.topic} key={`${route.pack ?? ''}/${route.unit ?? ''}/${route.section ?? ''}/${route.mode ?? ''}/${route.topic ?? ''}`} />;
         break;
       case 'exam':
         screen = <Exam kind={route.kind} mode={route.mode} />;

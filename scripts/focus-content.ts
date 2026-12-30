@@ -8,6 +8,7 @@ import path from 'node:path';
 import { lengthBias, MAX_LONGEST_SHARE } from '../src/levelcheck';
 import { applyFix, parseFix } from '../src/focus/logic';
 import { tiles } from '../src/i18n/text';
+import { buildHomes } from './home-content';
 import { buildLessons } from './lesson-content';
 import { errorTypesFor, VERDICTS } from '../src/focus/types';
 import { meaningProblem } from '../src/focus/lesson';
@@ -28,7 +29,7 @@ const KINDS = ['grammar', 'email', 'talk'];
 /** The other learnt languages, each with its own Focus under content/focus/targets/<lang>/. */
 export const FOCUS_TARGETS = ['ms', 'ja'] as const;
 /** Pack ids that would clash with a route or an output folder. */
-const RESERVED_IDS = ['lesson', 'targets', 'en', ...FOCUS_TARGETS];
+const RESERVED_IDS = ['lesson', 'topic', 'homes', 'targets', 'en', ...FOCUS_TARGETS];
 
 /** Remove reviewer-only fields (ja_en) from every Text3 in the output. */
 function strip(v: unknown): unknown {
@@ -242,7 +243,9 @@ function buildFocusFor(base: Ctx, target: string, dir: string, outDir: string): 
   metas.sort((a, b) => a.order - b.order);
   // Lesson mode: content/focus/lessons/ (checked by the same rules as npm run check:lessons).
   const lessons = buildLessons({ src: ctx.src, out: ctx.out, focusDir: dir, outDir, target, packIds: metas.map((m) => m.id), supportLangs: ctx.supportLangs, err, warn });
-  const index: FocusIndex = { packs: strip(metas) as FocusPackMeta[], selfCheck: strip(selfCheck) as Text3[], lessons: strip(lessons) as never };
+  // Topic homes: content/focus/homes/ (scripts/home-content.ts).
+  const homes = buildHomes({ dir, outDir, text, strip, err });
+  const index: FocusIndex = { packs: strip(metas) as FocusPackMeta[], ...(homes.length ? { homes: strip(homes) as never } : {}), selfCheck: strip(selfCheck) as Text3[], lessons: strip(lessons) as never };
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, 'index.json'), JSON.stringify(index));
   return { packs: metas.length, units, lessons: lessons.length };

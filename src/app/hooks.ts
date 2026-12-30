@@ -28,7 +28,7 @@ export type Route =
   | { name: 'tutorial' }
   | { name: 'warmup' }
   | { name: 'katakata'; ui?: string }
-  | { name: 'focus'; pack?: string; unit?: string; mode?: string; target?: LinkTarget; topic?: string }
+  | { name: 'focus'; pack?: string; unit?: string; section?: string; mode?: string; target?: LinkTarget; topic?: string }
   | { name: 'exam'; kind?: string; mode?: string }
   | { name: 'primer'; chapter?: string; target?: LinkTarget }
   /** Role-plays: #/roleplay, or #/roleplay/<pack>/<episode> (src/roleplay). */
@@ -118,7 +118,7 @@ export function parseRoute(hash: string): Route {
     case 'focus':
       {
       const link = parseLink(hash);
-      return { name: 'focus', pack: parts[1], unit: parts[2], mode: q.get('mode') ?? undefined, target: link.target, topic: link.topic };
+      return { name: 'focus', pack: parts[1], unit: parts[2], ...(parts[1] === 'topic' && parts[3] ? { section: parts[3] } : {}), mode: q.get('mode') ?? undefined, target: link.target, topic: link.topic };
     }
   }
   return { name: 'home' };
@@ -151,6 +151,8 @@ export const href = {
   progress: (report = false) => `#/progress${report ? '/report' : ''}`,
   /** Lesson mode: #/focus/lesson/<id> ("lesson" is a reserved pack id). */
   lesson: (id: string) => `#/focus/lesson/${encodeURIComponent(id)}`,
+  /** A topic home: #/focus/topic/<id>, one of its sections, or a round of it ("topic" is a reserved pack id). */
+  topicHome: (id: string, section?: string, mode?: string) => `#/focus/topic/${encodeURIComponent(id)}${section ? `/${encodeURIComponent(section)}` : ''}${section && mode ? `?mode=${encodeURIComponent(mode)}` : ''}`,
   focus: (pack?: string, opts: { unit?: string; mode?: string } = {}) =>
     `#/focus${pack ? `/${encodeURIComponent(pack)}` : ''}${pack && opts.unit ? `/${encodeURIComponent(opts.unit)}` : ''}${opts.mode ? `?mode=${encodeURIComponent(opts.mode)}` : ''}`,
   /** Exam practice: #/exam, or #/exam/<5|6|7|mini>?mode=practice|timed. */
