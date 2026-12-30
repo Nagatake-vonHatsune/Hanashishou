@@ -1,0 +1,1650 @@
+{
+ "id": "modal-more",
+ "kind": "grammar",
+ "icon": "🗝️",
+ "order": 15.1,
+ "title": {
+  "en": "can, shall and should have",
+  "ja": "can・shall・should have",
+  "ja_en": "can, shall, should have",
+  "ms": "can, shall dan should have"
+ },
+ "summary": {
+  "en": "What you can do, offers, choosing the right one, and looking back with should have.",
+  "ja": "できること、申し出、使い分け、そして should have でふり返る言い方です。",
+  "ja_en": "What you can do, offers, choosing, and looking back with should have.",
+  "ms": "Kebolehan, tawaran, memilih yang betul, dan melihat semula dengan should have."
+ },
+ "topics": {
+  "ability": {
+   "en": "can, could, be able to",
+   "ja": "can, could, be able to",
+   "ja_en": "can, could, be able to",
+   "ms": "can, could, be able to"
+  },
+  "offers": {
+   "en": "Offers and suggestions: Shall I, Would you like",
+   "ja": "申し出と提案：Shall I, Would you like",
+   "ja_en": "Offers and suggestions: Shall I, Would you like",
+   "ms": "Tawaran dan cadangan: Shall I, Would you like"
+  },
+  "which_modal": {
+   "en": "Which one? can, must, might, don't have to",
+   "ja": "どれを使う？ can, must, might, don't have to",
+   "ja_en": "Which to use? can, must, might, don't have to",
+   "ms": "Yang mana? can, must, might, don't have to"
+  },
+  "past_modals": {
+   "en": "should have, must have, might have done",
+   "ja": "should have, must have, might have done",
+   "ja_en": "should have, must have, might have done",
+   "ms": "should have, must have, might have done"
+  }
+ },
+ "items": [
+  {
+   "id": "mm-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "ability",
+   "context": "A colleague's languages",
+   "prompt": "Mr Sato ___ read Malay, but he doesn't speak it well.",
+   "options": [
+    {
+     "text": "can",
+     "meaning": {
+      "en": "can = an ability or a chance now.",
+      "ja": "can ＝ 今できること。",
+      "ja_en": "can = being able to now.",
+      "ms": "can = kebolehan atau peluang sekarang."
+     },
+     "why": {
+      "en": "“but he doesn't speak it well” shows that this is an ability or a chance now, so use “can”.",
+      "ja": "「but he doesn't speak it well」とあるので、今できることだとわかります。「can」を使います。",
+      "ja_en": "As it says \"but he doesn't speak it well\", we know it is being able to now. Use \"can\".",
+      "ms": "“but he doesn't speak it well” menunjukkan kebolehan atau peluang sekarang, jadi gunakan “can”."
+     }
+    },
+    {
+     "text": "cans",
+     "meaning": {
+      "en": "cans = not a fixed English phrase here.",
+      "ja": "cans ＝ 英語の決まった言い方ではない。",
+      "ja_en": "cans = not a set English expression.",
+      "ms": "cans = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "can to",
+     "meaning": {
+      "en": "can to = not a fixed English phrase here.",
+      "ja": "can to ＝ 英語の決まった言い方ではない。",
+      "ja_en": "can to = not a set English expression.",
+      "ms": "can to = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "can: now. could: in general in the past. After will, may, have and to, use be able to. After can and could, the verb is plain.",
+    "ja": "can は今、could は過去の一般的な能力です。will, may, have, to の後では be able to を使います。can と could の後は動詞の原形です。",
+    "ja_en": "can is now, could is general ability in the past. After will, may, have, to, use be able to. After can and could comes the plain verb.",
+    "ms": "can: sekarang. could: secara umum pada masa lampau. Selepas will, may, have dan to, gunakan be able to. Selepas can dan could, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "mm-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "ability",
+   "context": "Remembering childhood",
+   "prompt": "When I was five, I ___ already swim.",
+   "options": [
+    {
+     "text": "could",
+     "meaning": {
+      "en": "could = a general ability in the past.",
+      "ja": "could ＝ 過去にいつもできたこと。",
+      "ja_en": "could = having been generally able to in the past.",
+      "ms": "could = kebolehan umum pada masa lampau."
+     },
+     "why": {
+      "en": "“When I was five” shows that this is a general ability in the past, so use “could”.",
+      "ja": "「When I was five」とあるので、過去にいつもできたことだとわかります。「could」を使います。",
+      "ja_en": "As it says \"When I was five\", we know it is having been generally able to in the past. Use \"could\".",
+      "ms": "“When I was five” menunjukkan kebolehan umum pada masa lampau, jadi gunakan “could”."
+     }
+    },
+    {
+     "text": "can",
+     "meaning": {
+      "en": "can = an ability or a chance now.",
+      "ja": "can ＝ 今できること。",
+      "ja_en": "can = being able to now.",
+      "ms": "can = kebolehan atau peluang sekarang."
+     },
+     "why": {
+      "en": "“can” is for an ability or a chance now. That does not fit “When I was five”.",
+      "ja": "「can」が表すのは今できることです。「When I was five」とは合いません。",
+      "ja_en": "What \"can\" expresses is being able to now. It does not fit \"When I was five\".",
+      "ms": "“can” digunakan untuk kebolehan atau peluang sekarang. Itu tidak sesuai dengan “When I was five”."
+     }
+    },
+    {
+     "text": "was able",
+     "meaning": {
+      "en": "was able = not a fixed English phrase here.",
+      "ja": "was able ＝ 英語の決まった言い方ではない。",
+      "ja_en": "was able = not a set English expression.",
+      "ms": "was able = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "can: now. could: in general in the past. After will, may, have and to, use be able to. After can and could, the verb is plain.",
+    "ja": "can は今、could は過去の一般的な能力です。will, may, have, to の後では be able to を使います。can と could の後は動詞の原形です。",
+    "ja_en": "can is now, could is general ability in the past. After will, may, have, to, use be able to. After can and could comes the plain verb.",
+    "ms": "can: sekarang. could: secara umum pada masa lampau. Selepas will, may, have dan to, gunakan be able to. Selepas can dan could, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "mm-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "ability",
+   "context": "A file that won't open",
+   "sentence": "I'm sorry, but I [can't to] open this file.",
+   "options": [
+    {
+     "text": "can't",
+     "meaning": {
+      "en": "can't = something that is not possible or not allowed.",
+      "ja": "can't ＝ できないこと。",
+      "ja_en": "can't = something that cannot be done.",
+      "ms": "can't = sesuatu yang tidak boleh dibuat."
+     },
+     "why": {
+      "en": "“I'm sorry” shows that this is something that is not possible or not allowed, so use “can't”.",
+      "ja": "「I'm sorry」とあるので、できないことだとわかります。「can't」を使います。",
+      "ja_en": "As it says \"I'm sorry\", we know it is something that cannot be done. Use \"can't\".",
+      "ms": "“I'm sorry” menunjukkan sesuatu yang tidak boleh dibuat, jadi gunakan “can't”."
+     }
+    },
+    {
+     "text": "don't can",
+     "meaning": {
+      "en": "don't can = not a fixed English phrase here.",
+      "ja": "don't can ＝ 英語の決まった言い方ではない。",
+      "ja_en": "don't can = not a set English expression.",
+      "ms": "don't can = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "not can",
+     "meaning": {
+      "en": "not can = not a fixed English phrase here.",
+      "ja": "not can ＝ 英語の決まった言い方ではない。",
+      "ja_en": "not can = not a set English expression.",
+      "ms": "not can = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "I'm sorry, but I can't open this file.",
+   "rule": {
+    "en": "can: now. could: in general in the past. After will, may, have and to, use be able to. After can and could, the verb is plain.",
+    "ja": "can は今、could は過去の一般的な能力です。will, may, have, to の後では be able to を使います。can と could の後は動詞の原形です。",
+    "ja_en": "can is now, could is general ability in the past. After will, may, have, to, use be able to. After can and could comes the plain verb.",
+    "ms": "can: sekarang. could: secara umum pada masa lampau. Selepas will, may, have dan to, gunakan be able to. Selepas can dan could, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "mm-04",
+   "type": "build",
+   "band": 2,
+   "topic": "ability",
+   "context": "Asking a new driver",
+   "target": "Can you drive a lorry?",
+   "distractors": [
+    "to"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "can: now. could: in general in the past. After will, may, have and to, use be able to. After can and could, the verb is plain.",
+    "ja": "can は今、could は過去の一般的な能力です。will, may, have, to の後では be able to を使います。can と could の後は動詞の原形です。",
+    "ja_en": "can is now, could is general ability in the past. After will, may, have, to, use be able to. After can and could comes the plain verb.",
+    "ms": "can: sekarang. could: secara umum pada masa lampau. Selepas will, may, have dan to, gunakan be able to. Selepas can dan could, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "mm-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "ability",
+   "context": "What a course gives you",
+   "prompt": "After this course, you will ___ use the new system.",
+   "options": [
+    {
+     "text": "be able to",
+     "meaning": {
+      "en": "be able to = an ability, after will, may or have.",
+      "ja": "be able to ＝ will, may, have の後の「できる」。",
+      "ja_en": "be able to = \"can\" after will, may, have.",
+      "ms": "be able to = kebolehan, selepas will, may atau have."
+     },
+     "why": {
+      "en": "“will” shows that this is an ability, after will, may or have, so use “be able to”.",
+      "ja": "「will」とあるので、will, may, have の後の「できる」だとわかります。「be able to」を使います。",
+      "ja_en": "As it says \"will\", we know it is \"can\" after will, may, have. Use \"be able to\".",
+      "ms": "“will” menunjukkan kebolehan, selepas will, may atau have, jadi gunakan “be able to”."
+     }
+    },
+    {
+     "text": "can",
+     "meaning": {
+      "en": "can = an ability or a chance now.",
+      "ja": "can ＝ 今できること。",
+      "ja_en": "can = being able to now.",
+      "ms": "can = kebolehan atau peluang sekarang."
+     },
+     "why": {
+      "en": "“can” is for an ability or a chance now. That does not fit “will”.",
+      "ja": "「can」が表すのは今できることです。「will」とは合いません。",
+      "ja_en": "What \"can\" expresses is being able to now. It does not fit \"will\".",
+      "ms": "“can” digunakan untuk kebolehan atau peluang sekarang. Itu tidak sesuai dengan “will”."
+     }
+    },
+    {
+     "text": "to be able to",
+     "meaning": {
+      "en": "to be able to = not a fixed English phrase here.",
+      "ja": "to be able to ＝ 英語の決まった言い方ではない。",
+      "ja_en": "to be able to = not a set English expression.",
+      "ms": "to be able to = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "can: now. could: in general in the past. After will, may, have and to, use be able to. After can and could, the verb is plain.",
+    "ja": "can は今、could は過去の一般的な能力です。will, may, have, to の後では be able to を使います。can と could の後は動詞の原形です。",
+    "ja_en": "can is now, could is general ability in the past. After will, may, have, to, use be able to. After can and could comes the plain verb.",
+    "ms": "can: sekarang. could: secara umum pada masa lampau. Selepas will, may, have dan to, gunakan be able to. Selepas can dan could, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "mm-06",
+   "type": "choose",
+   "band": 4,
+   "topic": "ability",
+   "context": "After a broken arm",
+   "prompt": "I haven't ___ drive since my accident.",
+   "options": [
+    {
+     "text": "been able to",
+     "meaning": {
+      "en": "been able to = an ability, after will, may or have.",
+      "ja": "been able to ＝ will, may, have の後の「できる」。",
+      "ja_en": "been able to = \"can\" after will, may, have.",
+      "ms": "been able to = kebolehan, selepas will, may atau have."
+     },
+     "why": {
+      "en": "“haven't” shows that this is an ability, after will, may or have, so use “been able to”.",
+      "ja": "「haven't」とあるので、will, may, have の後の「できる」だとわかります。「been able to」を使います。",
+      "ja_en": "As it says \"haven't\", we know it is \"can\" after will, may, have. Use \"been able to\".",
+      "ms": "“haven't” menunjukkan kebolehan, selepas will, may atau have, jadi gunakan “been able to”."
+     }
+    },
+    {
+     "text": "could",
+     "meaning": {
+      "en": "could = a general ability in the past.",
+      "ja": "could ＝ 過去にいつもできたこと。",
+      "ja_en": "could = having been generally able to in the past.",
+      "ms": "could = kebolehan umum pada masa lampau."
+     },
+     "why": {
+      "en": "“could” is for a general ability in the past. That does not fit “haven't”.",
+      "ja": "「could」が表すのは過去にいつもできたことです。「haven't」とは合いません。",
+      "ja_en": "What \"could\" expresses is having been generally able to in the past. It does not fit \"haven't\".",
+      "ms": "“could” digunakan untuk kebolehan umum pada masa lampau. Itu tidak sesuai dengan “haven't”."
+     }
+    },
+    {
+     "text": "can",
+     "meaning": {
+      "en": "can = an ability or a chance now.",
+      "ja": "can ＝ 今できること。",
+      "ja_en": "can = being able to now.",
+      "ms": "can = kebolehan atau peluang sekarang."
+     },
+     "why": {
+      "en": "“can” is for an ability or a chance now. That does not fit “haven't”.",
+      "ja": "「can」が表すのは今できることです。「haven't」とは合いません。",
+      "ja_en": "What \"can\" expresses is being able to now. It does not fit \"haven't\".",
+      "ms": "“can” digunakan untuk kebolehan atau peluang sekarang. Itu tidak sesuai dengan “haven't”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "can: now. could: in general in the past. After will, may, have and to, use be able to. After can and could, the verb is plain.",
+    "ja": "can は今、could は過去の一般的な能力です。will, may, have, to の後では be able to を使います。can と could の後は動詞の原形です。",
+    "ja_en": "can is now, could is general ability in the past. After will, may, have, to, use be able to. After can and could comes the plain verb.",
+    "ms": "can: sekarang. could: secara umum pada masa lampau. Selepas will, may, have dan to, gunakan be able to. Selepas can dan could, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "mm-07",
+   "type": "fix",
+   "band": 4,
+   "topic": "ability",
+   "context": "A tight deadline",
+   "sentence": "We may not [can] finish by Friday.",
+   "options": [
+    {
+     "text": "be able to",
+     "meaning": {
+      "en": "be able to = an ability, after will, may or have.",
+      "ja": "be able to ＝ will, may, have の後の「できる」。",
+      "ja_en": "be able to = \"can\" after will, may, have.",
+      "ms": "be able to = kebolehan, selepas will, may atau have."
+     },
+     "why": {
+      "en": "“may not” shows that this is an ability, after will, may or have, so use “be able to”.",
+      "ja": "「may not」とあるので、will, may, have の後の「できる」だとわかります。「be able to」を使います。",
+      "ja_en": "As it says \"may not\", we know it is \"can\" after will, may, have. Use \"be able to\".",
+      "ms": "“may not” menunjukkan kebolehan, selepas will, may atau have, jadi gunakan “be able to”."
+     }
+    },
+    {
+     "text": "could",
+     "meaning": {
+      "en": "could = a general ability in the past.",
+      "ja": "could ＝ 過去にいつもできたこと。",
+      "ja_en": "could = having been generally able to in the past.",
+      "ms": "could = kebolehan umum pada masa lampau."
+     },
+     "why": {
+      "en": "“could” is for a general ability in the past. That does not fit “may not”.",
+      "ja": "「could」が表すのは過去にいつもできたことです。「may not」とは合いません。",
+      "ja_en": "What \"could\" expresses is having been generally able to in the past. It does not fit \"may not\".",
+      "ms": "“could” digunakan untuk kebolehan umum pada masa lampau. Itu tidak sesuai dengan “may not”."
+     }
+    },
+    {
+     "text": "able to",
+     "meaning": {
+      "en": "able to = not a fixed English phrase here.",
+      "ja": "able to ＝ 英語の決まった言い方ではない。",
+      "ja_en": "able to = not a set English expression.",
+      "ms": "able to = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "We may not be able to finish by Friday.",
+   "rule": {
+    "en": "can: now. could: in general in the past. After will, may, have and to, use be able to. After can and could, the verb is plain.",
+    "ja": "can は今、could は過去の一般的な能力です。will, may, have, to の後では be able to を使います。can と could の後は動詞の原形です。",
+    "ja_en": "can is now, could is general ability in the past. After will, may, have, to, use be able to. After can and could comes the plain verb.",
+    "ms": "can: sekarang. could: secara umum pada masa lampau. Selepas will, may, have dan to, gunakan be able to. Selepas can dan could, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "mm-08",
+   "type": "choose",
+   "band": 2,
+   "topic": "offers",
+   "context": "A visitor with heavy bags",
+   "prompt": "___ I carry that for you?",
+   "options": [
+    {
+     "text": "Shall",
+     "meaning": {
+      "en": "Shall = an offer to do something.",
+      "ja": "Shall ＝ 「〜しましょうか」という申し出。",
+      "ja_en": "Shall = an offer, \"shall I ~\".",
+      "ms": "Shall = tawaran untuk melakukan sesuatu."
+     },
+     "why": {
+      "en": "“carry that for you” shows that this is an offer to do something, so use “Shall”.",
+      "ja": "「carry that for you」とあるので、「〜しましょうか」という申し出だとわかります。「Shall」を使います。",
+      "ja_en": "As it says \"carry that for you\", we know it is an offer, \"shall I ~\". Use \"Shall\".",
+      "ms": "“carry that for you” menunjukkan tawaran untuk melakukan sesuatu, jadi gunakan “Shall”."
+     }
+    },
+    {
+     "text": "Have",
+     "meaning": {
+      "en": "Have = not a fixed English phrase here.",
+      "ja": "Have ＝ 英語の決まった言い方ではない。",
+      "ja_en": "Have = not a set English expression.",
+      "ms": "Have = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "Am",
+     "meaning": {
+      "en": "Am = not a fixed English phrase here.",
+      "ja": "Am ＝ 英語の決まった言い方ではない。",
+      "ja_en": "Am = not a set English expression.",
+      "ms": "Am = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Shall I ...? offers. Shall we ...? and Why don't we ...? suggest. Would you like + noun or to do. Would you mind + -ing.",
+    "ja": "Shall I ...? は申し出、Shall we ...? と Why don't we ...? は提案です。Would you like ＋名詞か to do、Would you mind ＋ -ing。",
+    "ja_en": "Shall I ...? is an offer, Shall we ...? and Why don't we ...? are suggestions. Would you like + noun or to do, Would you mind + -ing.",
+    "ms": "Shall I ...? untuk menawarkan. Shall we ...? dan Why don't we ...? untuk mencadangkan. Would you like + kata nama atau to do. Would you mind + -ing."
+   }
+  },
+  {
+   "id": "mm-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "offers",
+   "context": "Offering a drink",
+   "prompt": "___ you like something to drink?",
+   "options": [
+    {
+     "text": "Would",
+     "meaning": {
+      "en": "Would = what goes with “you like”.",
+      "ja": "Would ＝ 「you like」といっしょに使う形。",
+      "ja_en": "Would = the form used together with \"you like\".",
+      "ms": "Would = yang digunakan bersama “you like”."
+     },
+     "why": {
+      "en": "“you like” takes “Would”. Learn the two together.",
+      "ja": "「you like」には「Would」を使います。セットで覚えましょう。",
+      "ja_en": "\"you like\" uses \"Would\". Learn them as a set.",
+      "ms": "“you like” menggunakan “Would”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "Are",
+     "meaning": {
+      "en": "Are = does not go with “you like” here.",
+      "ja": "Are ＝ ここでは「you like」といっしょに使わない。",
+      "ja_en": "Are = not used together with \"you like\" here.",
+      "ms": "Are = tidak digunakan bersama “you like” di sini."
+     },
+     "why": {
+      "en": "“you like” does not take “Are” with this meaning.",
+      "ja": "この意味では「you like」に「Are」を使いません。",
+      "ja_en": "With this meaning \"you like\" does not use \"Are\".",
+      "ms": "“you like” tidak menggunakan “Are” dengan maksud ini."
+     }
+    },
+    {
+     "text": "Will",
+     "meaning": {
+      "en": "Will = does not go with “you like” here.",
+      "ja": "Will ＝ ここでは「you like」といっしょに使わない。",
+      "ja_en": "Will = not used together with \"you like\" here.",
+      "ms": "Will = tidak digunakan bersama “you like” di sini."
+     },
+     "why": {
+      "en": "“you like” does not take “Will” with this meaning.",
+      "ja": "この意味では「you like」に「Will」を使いません。",
+      "ja_en": "With this meaning \"you like\" does not use \"Will\".",
+      "ms": "“you like” tidak menggunakan “Will” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Shall I ...? offers. Shall we ...? and Why don't we ...? suggest. Would you like + noun or to do. Would you mind + -ing.",
+    "ja": "Shall I ...? は申し出、Shall we ...? と Why don't we ...? は提案です。Would you like ＋名詞か to do、Would you mind ＋ -ing。",
+    "ja_en": "Shall I ...? is an offer, Shall we ...? and Why don't we ...? are suggestions. Would you like + noun or to do, Would you mind + -ing.",
+    "ms": "Shall I ...? untuk menawarkan. Shall we ...? dan Why don't we ...? untuk mencadangkan. Would you like + kata nama atau to do. Would you mind + -ing."
+   }
+  },
+  {
+   "id": "mm-10",
+   "type": "fix",
+   "band": 2,
+   "topic": "offers",
+   "context": "Suggesting lunch",
+   "sentence": "It's twelve. [Shall] go for lunch?",
+   "options": [
+    {
+     "text": "Shall we",
+     "meaning": {
+      "en": "Shall we = what goes with “go for lunch”.",
+      "ja": "Shall we ＝ 「go for lunch」といっしょに使う形。",
+      "ja_en": "Shall we = the form used together with \"go for lunch\".",
+      "ms": "Shall we = yang digunakan bersama “go for lunch”."
+     },
+     "why": {
+      "en": "“go for lunch” takes “Shall we”. Learn the two together.",
+      "ja": "「go for lunch」には「Shall we」を使います。セットで覚えましょう。",
+      "ja_en": "\"go for lunch\" uses \"Shall we\". Learn them as a set.",
+      "ms": "“go for lunch” menggunakan “Shall we”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "Shall us",
+     "meaning": {
+      "en": "Shall us = does not go with “go for lunch” here.",
+      "ja": "Shall us ＝ ここでは「go for lunch」といっしょに使わない。",
+      "ja_en": "Shall us = not used together with \"go for lunch\" here.",
+      "ms": "Shall us = tidak digunakan bersama “go for lunch” di sini."
+     },
+     "why": {
+      "en": "“go for lunch” does not take “Shall us” with this meaning.",
+      "ja": "この意味では「go for lunch」に「Shall us」を使いません。",
+      "ja_en": "With this meaning \"go for lunch\" does not use \"Shall us\".",
+      "ms": "“go for lunch” tidak menggunakan “Shall us” dengan maksud ini."
+     }
+    },
+    {
+     "text": "Let's we",
+     "meaning": {
+      "en": "Let's we = does not go with “go for lunch” here.",
+      "ja": "Let's we ＝ ここでは「go for lunch」といっしょに使わない。",
+      "ja_en": "Let's we = not used together with \"go for lunch\" here.",
+      "ms": "Let's we = tidak digunakan bersama “go for lunch” di sini."
+     },
+     "why": {
+      "en": "“go for lunch” does not take “Let's we” with this meaning.",
+      "ja": "この意味では「go for lunch」に「Let's we」を使いません。",
+      "ja_en": "With this meaning \"go for lunch\" does not use \"Let's we\".",
+      "ms": "“go for lunch” tidak menggunakan “Let's we” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "It's twelve. Shall we go for lunch?",
+   "rule": {
+    "en": "Shall I ...? offers. Shall we ...? and Why don't we ...? suggest. Would you like + noun or to do. Would you mind + -ing.",
+    "ja": "Shall I ...? は申し出、Shall we ...? と Why don't we ...? は提案です。Would you like ＋名詞か to do、Would you mind ＋ -ing。",
+    "ja_en": "Shall I ...? is an offer, Shall we ...? and Why don't we ...? are suggestions. Would you like + noun or to do, Would you mind + -ing.",
+    "ms": "Shall I ...? untuk menawarkan. Shall we ...? dan Why don't we ...? untuk mencadangkan. Would you like + kata nama atau to do. Would you mind + -ing."
+   }
+  },
+  {
+   "id": "mm-11",
+   "type": "build",
+   "band": 2,
+   "topic": "offers",
+   "context": "A guest with a form",
+   "target": "Shall I help you with the form?",
+   "distractors": [
+    "me"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Shall I ...? offers. Shall we ...? and Why don't we ...? suggest. Would you like + noun or to do. Would you mind + -ing.",
+    "ja": "Shall I ...? は申し出、Shall we ...? と Why don't we ...? は提案です。Would you like ＋名詞か to do、Would you mind ＋ -ing。",
+    "ja_en": "Shall I ...? is an offer, Shall we ...? and Why don't we ...? are suggestions. Would you like + noun or to do, Would you mind + -ing.",
+    "ms": "Shall I ...? untuk menawarkan. Shall we ...? dan Why don't we ...? untuk mencadangkan. Would you like + kata nama atau to do. Would you mind + -ing."
+   }
+  },
+  {
+   "id": "mm-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "offers",
+   "context": "A warm room",
+   "prompt": "___ mind opening the window?",
+   "options": [
+    {
+     "text": "Would you",
+     "meaning": {
+      "en": "Would you = what goes with “mind”.",
+      "ja": "Would you ＝ 「mind」といっしょに使う形。",
+      "ja_en": "Would you = the form used together with \"mind\".",
+      "ms": "Would you = yang digunakan bersama “mind”."
+     },
+     "why": {
+      "en": "“mind” takes “Would you”. Learn the two together.",
+      "ja": "「mind」には「Would you」を使います。セットで覚えましょう。",
+      "ja_en": "\"mind\" uses \"Would you\". Learn them as a set.",
+      "ms": "“mind” menggunakan “Would you”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "Could you",
+     "meaning": {
+      "en": "Could you = does not go with “mind” here.",
+      "ja": "Could you ＝ ここでは「mind」といっしょに使わない。",
+      "ja_en": "Could you = not used together with \"mind\" here.",
+      "ms": "Could you = tidak digunakan bersama “mind” di sini."
+     },
+     "why": {
+      "en": "“mind” does not take “Could you” with this meaning.",
+      "ja": "この意味では「mind」に「Could you」を使いません。",
+      "ja_en": "With this meaning \"mind\" does not use \"Could you\".",
+      "ms": "“mind” tidak menggunakan “Could you” dengan maksud ini."
+     }
+    },
+    {
+     "text": "Shall you",
+     "meaning": {
+      "en": "Shall you = does not go with “mind” here.",
+      "ja": "Shall you ＝ ここでは「mind」といっしょに使わない。",
+      "ja_en": "Shall you = not used together with \"mind\" here.",
+      "ms": "Shall you = tidak digunakan bersama “mind” di sini."
+     },
+     "why": {
+      "en": "“mind” does not take “Shall you” with this meaning.",
+      "ja": "この意味では「mind」に「Shall you」を使いません。",
+      "ja_en": "With this meaning \"mind\" does not use \"Shall you\".",
+      "ms": "“mind” tidak menggunakan “Shall you” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Shall I ...? offers. Shall we ...? and Why don't we ...? suggest. Would you like + noun or to do. Would you mind + -ing.",
+    "ja": "Shall I ...? は申し出、Shall we ...? と Why don't we ...? は提案です。Would you like ＋名詞か to do、Would you mind ＋ -ing。",
+    "ja_en": "Shall I ...? is an offer, Shall we ...? and Why don't we ...? are suggestions. Would you like + noun or to do, Would you mind + -ing.",
+    "ms": "Shall I ...? untuk menawarkan. Shall we ...? dan Why don't we ...? untuk mencadangkan. Would you like + kata nama atau to do. Would you mind + -ing."
+   }
+  },
+  {
+   "id": "mm-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "offers",
+   "context": "Not sure about the quality",
+   "prompt": "Why ___ ask the supplier for a sample?",
+   "options": [
+    {
+     "text": "don't we",
+     "meaning": {
+      "en": "don't we = what goes with “Why”.",
+      "ja": "don't we ＝ 「Why」といっしょに使う形。",
+      "ja_en": "don't we = the form used together with \"Why\".",
+      "ms": "don't we = yang digunakan bersama “Why”."
+     },
+     "why": {
+      "en": "“Why” takes “don't we”. Learn the two together.",
+      "ja": "「Why」には「don't we」を使います。セットで覚えましょう。",
+      "ja_en": "\"Why\" uses \"don't we\". Learn them as a set.",
+      "ms": "“Why” menggunakan “don't we”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "we don't",
+     "meaning": {
+      "en": "we don't = does not go with “Why” here.",
+      "ja": "we don't ＝ ここでは「Why」といっしょに使わない。",
+      "ja_en": "we don't = not used together with \"Why\" here.",
+      "ms": "we don't = tidak digunakan bersama “Why” di sini."
+     },
+     "why": {
+      "en": "“Why” does not take “we don't” with this meaning.",
+      "ja": "この意味では「Why」に「we don't」を使いません。",
+      "ja_en": "With this meaning \"Why\" does not use \"we don't\".",
+      "ms": "“Why” tidak menggunakan “we don't” dengan maksud ini."
+     }
+    },
+    {
+     "text": "not we",
+     "meaning": {
+      "en": "not we = does not go with “Why” here.",
+      "ja": "not we ＝ ここでは「Why」といっしょに使わない。",
+      "ja_en": "not we = not used together with \"Why\" here.",
+      "ms": "not we = tidak digunakan bersama “Why” di sini."
+     },
+     "why": {
+      "en": "“Why” does not take “not we” with this meaning.",
+      "ja": "この意味では「Why」に「not we」を使いません。",
+      "ja_en": "With this meaning \"Why\" does not use \"not we\".",
+      "ms": "“Why” tidak menggunakan “not we” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Shall I ...? offers. Shall we ...? and Why don't we ...? suggest. Would you like + noun or to do. Would you mind + -ing.",
+    "ja": "Shall I ...? は申し出、Shall we ...? と Why don't we ...? は提案です。Would you like ＋名詞か to do、Would you mind ＋ -ing。",
+    "ja_en": "Shall I ...? is an offer, Shall we ...? and Why don't we ...? are suggestions. Would you like + noun or to do, Would you mind + -ing.",
+    "ms": "Shall I ...? untuk menawarkan. Shall we ...? dan Why don't we ...? untuk mencadangkan. Would you like + kata nama atau to do. Would you mind + -ing."
+   }
+  },
+  {
+   "id": "mm-14",
+   "type": "fix",
+   "band": 3,
+   "topic": "offers",
+   "context": "In a shoe shop",
+   "sentence": "I'd like [check] the size first, please.",
+   "options": [
+    {
+     "text": "to check",
+     "meaning": {
+      "en": "to check = what goes with “I'd like”.",
+      "ja": "to check ＝ 「I'd like」といっしょに使う形。",
+      "ja_en": "to check = the form used together with \"I'd like\".",
+      "ms": "to check = yang digunakan bersama “I'd like”."
+     },
+     "why": {
+      "en": "“I'd like” takes “to check”. Learn the two together.",
+      "ja": "「I'd like」には「to check」を使います。セットで覚えましょう。",
+      "ja_en": "\"I'd like\" uses \"to check\". Learn them as a set.",
+      "ms": "“I'd like” menggunakan “to check”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "checking",
+     "meaning": {
+      "en": "checking = does not go with “I'd like” here.",
+      "ja": "checking ＝ ここでは「I'd like」といっしょに使わない。",
+      "ja_en": "checking = not used together with \"I'd like\" here.",
+      "ms": "checking = tidak digunakan bersama “I'd like” di sini."
+     },
+     "why": {
+      "en": "“I'd like” does not take “checking” with this meaning.",
+      "ja": "この意味では「I'd like」に「checking」を使いません。",
+      "ja_en": "With this meaning \"I'd like\" does not use \"checking\".",
+      "ms": "“I'd like” tidak menggunakan “checking” dengan maksud ini."
+     }
+    },
+    {
+     "text": "checks",
+     "meaning": {
+      "en": "checks = does not go with “I'd like” here.",
+      "ja": "checks ＝ ここでは「I'd like」といっしょに使わない。",
+      "ja_en": "checks = not used together with \"I'd like\" here.",
+      "ms": "checks = tidak digunakan bersama “I'd like” di sini."
+     },
+     "why": {
+      "en": "“I'd like” does not take “checks” with this meaning.",
+      "ja": "この意味では「I'd like」に「checks」を使いません。",
+      "ja_en": "With this meaning \"I'd like\" does not use \"checks\".",
+      "ms": "“I'd like” tidak menggunakan “checks” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "I'd like to check the size first, please.",
+   "rule": {
+    "en": "Shall I ...? offers. Shall we ...? and Why don't we ...? suggest. Would you like + noun or to do. Would you mind + -ing.",
+    "ja": "Shall I ...? は申し出、Shall we ...? と Why don't we ...? は提案です。Would you like ＋名詞か to do、Would you mind ＋ -ing。",
+    "ja_en": "Shall I ...? is an offer, Shall we ...? and Why don't we ...? are suggestions. Would you like + noun or to do, Would you mind + -ing.",
+    "ms": "Shall I ...? untuk menawarkan. Shall we ...? dan Why don't we ...? untuk mencadangkan. Would you like + kata nama atau to do. Would you mind + -ing."
+   }
+  },
+  {
+   "id": "mm-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "which_modal",
+   "context": "A door that wouldn't open",
+   "prompt": "The door was stuck, but in the end we ___ open it.",
+   "options": [
+    {
+     "text": "were able to",
+     "meaning": {
+      "en": "were able to = one success on one occasion.",
+      "ja": "were able to ＝ ある時に1回できたこと。",
+      "ja_en": "were able to = succeeding once at some time.",
+      "ms": "were able to = satu kejayaan pada satu ketika."
+     },
+     "why": {
+      "en": "“in the end” shows that this is one success on one occasion, so use “were able to”.",
+      "ja": "「in the end」とあるので、ある時に1回できたことだとわかります。「were able to」を使います。",
+      "ja_en": "As it says \"in the end\", we know it is succeeding once at some time. Use \"were able to\".",
+      "ms": "“in the end” menunjukkan satu kejayaan pada satu ketika, jadi gunakan “were able to”."
+     }
+    },
+    {
+     "text": "could",
+     "meaning": {
+      "en": "could = a general ability in the past.",
+      "ja": "could ＝ 過去にいつもできたこと。",
+      "ja_en": "could = having been generally able to in the past.",
+      "ms": "could = kebolehan umum pada masa lampau."
+     },
+     "why": {
+      "en": "“could” is for a general ability in the past. That does not fit “in the end”.",
+      "ja": "「could」が表すのは過去にいつもできたことです。「in the end」とは合いません。",
+      "ja_en": "What \"could\" expresses is having been generally able to in the past. It does not fit \"in the end\".",
+      "ms": "“could” digunakan untuk kebolehan umum pada masa lampau. Itu tidak sesuai dengan “in the end”."
+     }
+    },
+    {
+     "text": "can",
+     "meaning": {
+      "en": "can = an ability or a chance now.",
+      "ja": "can ＝ 今できること。",
+      "ja_en": "can = being able to now.",
+      "ms": "can = kebolehan atau peluang sekarang."
+     },
+     "why": {
+      "en": "“can” is for an ability or a chance now. That does not fit “in the end”.",
+      "ja": "「can」が表すのは今できることです。「in the end」とは合いません。",
+      "ja_en": "What \"can\" expresses is being able to now. It does not fit \"in the end\".",
+      "ms": "“can” digunakan untuk kebolehan atau peluang sekarang. Itu tidak sesuai dengan “in the end”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mustn't: not allowed. don't have to: not necessary. might: possible. must be: surely. can't be: surely not. was able to: one success.",
+    "ja": "mustn't：禁止、don't have to：しなくていい、might：かもしれない、must be：きっと、can't be：ちがうはず、was able to：1回できた。",
+    "ja_en": "mustn't: forbidden, don't have to: need not, might: may, must be: surely, can't be: cannot be, was able to: managed once.",
+    "ms": "mustn't: tidak dibenarkan. don't have to: tidak perlu. might: mungkin. must be: pasti. can't be: pasti bukan. was able to: satu kejayaan."
+   }
+  },
+  {
+   "id": "mm-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "which_modal",
+   "context": "Free lunch at a course",
+   "prompt": "You ___ bring any food. Lunch is included.",
+   "options": [
+    {
+     "text": "don't have to",
+     "meaning": {
+      "en": "don't have to = something that is not necessary.",
+      "ja": "don't have to ＝ しなくてもいいこと。",
+      "ja_en": "don't have to = something you do not need to do.",
+      "ms": "don't have to = sesuatu yang tidak perlu."
+     },
+     "why": {
+      "en": "“Lunch is included” shows that this is something that is not necessary, so use “don't have to”.",
+      "ja": "「Lunch is included」とあるので、しなくてもいいことだとわかります。「don't have to」を使います。",
+      "ja_en": "As it says \"Lunch is included\", we know it is something you do not need to do. Use \"don't have to\".",
+      "ms": "“Lunch is included” menunjukkan sesuatu yang tidak perlu, jadi gunakan “don't have to”."
+     }
+    },
+    {
+     "text": "mustn't",
+     "meaning": {
+      "en": "mustn't = something that is not allowed.",
+      "ja": "mustn't ＝ してはいけないこと。",
+      "ja_en": "mustn't = something you must not do.",
+      "ms": "mustn't = sesuatu yang tidak dibenarkan."
+     },
+     "why": {
+      "en": "“mustn't” is for something that is not allowed. That does not fit “Lunch is included”.",
+      "ja": "「mustn't」が表すのはしてはいけないことです。「Lunch is included」とは合いません。",
+      "ja_en": "What \"mustn't\" expresses is something you must not do. It does not fit \"Lunch is included\".",
+      "ms": "“mustn't” digunakan untuk sesuatu yang tidak dibenarkan. Itu tidak sesuai dengan “Lunch is included”."
+     }
+    },
+    {
+     "text": "can't",
+     "meaning": {
+      "en": "can't = something that is not possible or not allowed.",
+      "ja": "can't ＝ できないこと。",
+      "ja_en": "can't = something that cannot be done.",
+      "ms": "can't = sesuatu yang tidak boleh dibuat."
+     },
+     "why": {
+      "en": "“can't” is for something that is not possible or not allowed. That does not fit “Lunch is included”.",
+      "ja": "「can't」が表すのはできないことです。「Lunch is included」とは合いません。",
+      "ja_en": "What \"can't\" expresses is something that cannot be done. It does not fit \"Lunch is included\".",
+      "ms": "“can't” digunakan untuk sesuatu yang tidak boleh dibuat. Itu tidak sesuai dengan “Lunch is included”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mustn't: not allowed. don't have to: not necessary. might: possible. must be: surely. can't be: surely not. was able to: one success.",
+    "ja": "mustn't：禁止、don't have to：しなくていい、might：かもしれない、must be：きっと、can't be：ちがうはず、was able to：1回できた。",
+    "ja_en": "mustn't: forbidden, don't have to: need not, might: may, must be: surely, can't be: cannot be, was able to: managed once.",
+    "ms": "mustn't: tidak dibenarkan. don't have to: tidak perlu. might: mungkin. must be: pasti. can't be: pasti bukan. was able to: satu kejayaan."
+   }
+  },
+  {
+   "id": "mm-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "which_modal",
+   "context": "A rule in a museum",
+   "prompt": "You ___ touch the paintings. An alarm will ring.",
+   "options": [
+    {
+     "text": "mustn't",
+     "meaning": {
+      "en": "mustn't = something that is not allowed.",
+      "ja": "mustn't ＝ してはいけないこと。",
+      "ja_en": "mustn't = something you must not do.",
+      "ms": "mustn't = sesuatu yang tidak dibenarkan."
+     },
+     "why": {
+      "en": "“An alarm will ring” shows that this is something that is not allowed, so use “mustn't”.",
+      "ja": "「An alarm will ring」とあるので、してはいけないことだとわかります。「mustn't」を使います。",
+      "ja_en": "As it says \"An alarm will ring\", we know it is something you must not do. Use \"mustn't\".",
+      "ms": "“An alarm will ring” menunjukkan sesuatu yang tidak dibenarkan, jadi gunakan “mustn't”."
+     }
+    },
+    {
+     "text": "don't have to",
+     "meaning": {
+      "en": "don't have to = something that is not necessary.",
+      "ja": "don't have to ＝ しなくてもいいこと。",
+      "ja_en": "don't have to = something you do not need to do.",
+      "ms": "don't have to = sesuatu yang tidak perlu."
+     },
+     "why": {
+      "en": "“don't have to” is for something that is not necessary. That does not fit “An alarm will ring”.",
+      "ja": "「don't have to」が表すのはしなくてもいいことです。「An alarm will ring」とは合いません。",
+      "ja_en": "What \"don't have to\" expresses is something you do not need to do. It does not fit \"An alarm will ring\".",
+      "ms": "“don't have to” digunakan untuk sesuatu yang tidak perlu. Itu tidak sesuai dengan “An alarm will ring”."
+     }
+    },
+    {
+     "text": "might not",
+     "meaning": {
+      "en": "might not = something that possibly will not happen.",
+      "ja": "might not ＝ そうならないかもしれないこと。",
+      "ja_en": "might not = something that may not happen.",
+      "ms": "might not = sesuatu yang mungkin tidak berlaku."
+     },
+     "why": {
+      "en": "“might not” is for something that possibly will not happen. That does not fit “An alarm will ring”.",
+      "ja": "「might not」が表すのはそうならないかもしれないことです。「An alarm will ring」とは合いません。",
+      "ja_en": "What \"might not\" expresses is something that may not happen. It does not fit \"An alarm will ring\".",
+      "ms": "“might not” digunakan untuk sesuatu yang mungkin tidak berlaku. Itu tidak sesuai dengan “An alarm will ring”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mustn't: not allowed. don't have to: not necessary. might: possible. must be: surely. can't be: surely not. was able to: one success.",
+    "ja": "mustn't：禁止、don't have to：しなくていい、might：かもしれない、must be：きっと、can't be：ちがうはず、was able to：1回できた。",
+    "ja_en": "mustn't: forbidden, don't have to: need not, might: may, must be: surely, can't be: cannot be, was able to: managed once.",
+    "ms": "mustn't: tidak dibenarkan. don't have to: tidak perlu. might: mungkin. must be: pasti. can't be: pasti bukan. was able to: satu kejayaan."
+   }
+  },
+  {
+   "id": "mm-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "which_modal",
+   "context": "Dark clouds",
+   "sentence": "Take an umbrella. It [can] rain later.",
+   "options": [
+    {
+     "text": "might",
+     "meaning": {
+      "en": "might = something possible.",
+      "ja": "might ＝ かもしれないこと。",
+      "ja_en": "might = something that may be.",
+      "ms": "might = sesuatu yang mungkin."
+     },
+     "why": {
+      "en": "“Take an umbrella” shows that this is something possible, so use “might”.",
+      "ja": "「Take an umbrella」とあるので、かもしれないことだとわかります。「might」を使います。",
+      "ja_en": "As it says \"Take an umbrella\", we know it is something that may be. Use \"might\".",
+      "ms": "“Take an umbrella” menunjukkan sesuatu yang mungkin, jadi gunakan “might”."
+     }
+    },
+    {
+     "text": "has to",
+     "meaning": {
+      "en": "has to = something necessary.",
+      "ja": "has to ＝ しなければならないこと。",
+      "ja_en": "has to = something you have to do.",
+      "ms": "has to = sesuatu yang wajib."
+     },
+     "why": {
+      "en": "“has to” is for something necessary. That does not fit “Take an umbrella”.",
+      "ja": "「has to」が表すのはしなければならないことです。「Take an umbrella」とは合いません。",
+      "ja_en": "What \"has to\" expresses is something you have to do. It does not fit \"Take an umbrella\".",
+      "ms": "“has to” digunakan untuk sesuatu yang wajib. Itu tidak sesuai dengan “Take an umbrella”."
+     }
+    },
+    {
+     "text": "might to",
+     "meaning": {
+      "en": "might to = not a fixed English phrase here.",
+      "ja": "might to ＝ 英語の決まった言い方ではない。",
+      "ja_en": "might to = not a set English expression.",
+      "ms": "might to = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "Take an umbrella. It might rain later.",
+   "rule": {
+    "en": "mustn't: not allowed. don't have to: not necessary. might: possible. must be: surely. can't be: surely not. was able to: one success.",
+    "ja": "mustn't：禁止、don't have to：しなくていい、might：かもしれない、must be：きっと、can't be：ちがうはず、was able to：1回できた。",
+    "ja_en": "mustn't: forbidden, don't have to: need not, might: may, must be: surely, can't be: cannot be, was able to: managed once.",
+    "ms": "mustn't: tidak dibenarkan. don't have to: tidak perlu. might: mungkin. must be: pasti. can't be: pasti bukan. was able to: satu kejayaan."
+   }
+  },
+  {
+   "id": "mm-19",
+   "type": "build",
+   "band": 3,
+   "topic": "which_modal",
+   "context": "Advice for a colleague",
+   "target": "You should talk to your manager first.",
+   "distractors": [
+    "tell"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "mustn't: not allowed. don't have to: not necessary. might: possible. must be: surely. can't be: surely not. was able to: one success.",
+    "ja": "mustn't：禁止、don't have to：しなくていい、might：かもしれない、must be：きっと、can't be：ちがうはず、was able to：1回できた。",
+    "ja_en": "mustn't: forbidden, don't have to: need not, might: may, must be: surely, can't be: cannot be, was able to: managed once.",
+    "ms": "mustn't: tidak dibenarkan. don't have to: tidak perlu. might: mungkin. must be: pasti. can't be: pasti bukan. was able to: satu kejayaan."
+   }
+  },
+  {
+   "id": "mm-20",
+   "type": "choose",
+   "band": 4,
+   "topic": "which_modal",
+   "context": "A dark house",
+   "prompt": "All the lights are off. They ___ be at home.",
+   "options": [
+    {
+     "text": "can't",
+     "meaning": {
+      "en": "can't = a strong guess that something is not true.",
+      "ja": "can't ＝ 「ちがうはずだ」という強い推測。",
+      "ja_en": "can't = a strong guess that \"it cannot be\".",
+      "ms": "can't = tekaan kuat bahawa sesuatu tidak benar."
+     },
+     "why": {
+      "en": "“All the lights are off” shows that this is a strong guess that something is not true, so use “can't”.",
+      "ja": "「All the lights are off」とあるので、「ちがうはずだ」という強い推測だとわかります。「can't」を使います。",
+      "ja_en": "As it says \"All the lights are off\", we know it is a strong guess that \"it cannot be\". Use \"can't\".",
+      "ms": "“All the lights are off” menunjukkan tekaan kuat bahawa sesuatu tidak benar, jadi gunakan “can't”."
+     }
+    },
+    {
+     "text": "mustn't",
+     "meaning": {
+      "en": "mustn't = something that is not allowed.",
+      "ja": "mustn't ＝ してはいけないこと。",
+      "ja_en": "mustn't = something you must not do.",
+      "ms": "mustn't = sesuatu yang tidak dibenarkan."
+     },
+     "why": {
+      "en": "“mustn't” is for something that is not allowed. That does not fit “All the lights are off”.",
+      "ja": "「mustn't」が表すのはしてはいけないことです。「All the lights are off」とは合いません。",
+      "ja_en": "What \"mustn't\" expresses is something you must not do. It does not fit \"All the lights are off\".",
+      "ms": "“mustn't” digunakan untuk sesuatu yang tidak dibenarkan. Itu tidak sesuai dengan “All the lights are off”."
+     }
+    },
+    {
+     "text": "don't have to",
+     "meaning": {
+      "en": "don't have to = something that is not necessary.",
+      "ja": "don't have to ＝ しなくてもいいこと。",
+      "ja_en": "don't have to = something you do not need to do.",
+      "ms": "don't have to = sesuatu yang tidak perlu."
+     },
+     "why": {
+      "en": "“don't have to” is for something that is not necessary. That does not fit “All the lights are off”.",
+      "ja": "「don't have to」が表すのはしなくてもいいことです。「All the lights are off」とは合いません。",
+      "ja_en": "What \"don't have to\" expresses is something you do not need to do. It does not fit \"All the lights are off\".",
+      "ms": "“don't have to” digunakan untuk sesuatu yang tidak perlu. Itu tidak sesuai dengan “All the lights are off”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mustn't: not allowed. don't have to: not necessary. might: possible. must be: surely. can't be: surely not. was able to: one success.",
+    "ja": "mustn't：禁止、don't have to：しなくていい、might：かもしれない、must be：きっと、can't be：ちがうはず、was able to：1回できた。",
+    "ja_en": "mustn't: forbidden, don't have to: need not, might: may, must be: surely, can't be: cannot be, was able to: managed once.",
+    "ms": "mustn't: tidak dibenarkan. don't have to: tidak perlu. might: mungkin. must be: pasti. can't be: pasti bukan. was able to: satu kejayaan."
+   }
+  },
+  {
+   "id": "mm-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "which_modal",
+   "context": "A car outside",
+   "prompt": "Her car is here, so she ___ be in the office.",
+   "options": [
+    {
+     "text": "must",
+     "meaning": {
+      "en": "must = a strong guess from what you can see.",
+      "ja": "must ＝ 見たことからの強い推測。",
+      "ja_en": "must = a strong guess from what you saw.",
+      "ms": "must = tekaan kuat daripada apa yang dilihat."
+     },
+     "why": {
+      "en": "“Her car is here” shows that this is a strong guess from what you can see, so use “must”.",
+      "ja": "「Her car is here」とあるので、見たことからの強い推測だとわかります。「must」を使います。",
+      "ja_en": "As it says \"Her car is here\", we know it is a strong guess from what you saw. Use \"must\".",
+      "ms": "“Her car is here” menunjukkan tekaan kuat daripada apa yang dilihat, jadi gunakan “must”."
+     }
+    },
+    {
+     "text": "can",
+     "meaning": {
+      "en": "can = an ability or a chance now.",
+      "ja": "can ＝ 今できること。",
+      "ja_en": "can = being able to now.",
+      "ms": "can = kebolehan atau peluang sekarang."
+     },
+     "why": {
+      "en": "“can” is for an ability or a chance now. That does not fit “Her car is here”.",
+      "ja": "「can」が表すのは今できることです。「Her car is here」とは合いません。",
+      "ja_en": "What \"can\" expresses is being able to now. It does not fit \"Her car is here\".",
+      "ms": "“can” digunakan untuk kebolehan atau peluang sekarang. Itu tidak sesuai dengan “Her car is here”."
+     }
+    },
+    {
+     "text": "must to",
+     "meaning": {
+      "en": "must to = not a fixed English phrase here.",
+      "ja": "must to ＝ 英語の決まった言い方ではない。",
+      "ja_en": "must to = not a set English expression.",
+      "ms": "must to = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "mustn't: not allowed. don't have to: not necessary. might: possible. must be: surely. can't be: surely not. was able to: one success.",
+    "ja": "mustn't：禁止、don't have to：しなくていい、might：かもしれない、must be：きっと、can't be：ちがうはず、was able to：1回できた。",
+    "ja_en": "mustn't: forbidden, don't have to: need not, might: may, must be: surely, can't be: cannot be, was able to: managed once.",
+    "ms": "mustn't: tidak dibenarkan. don't have to: tidak perlu. might: mungkin. must be: pasti. can't be: pasti bukan. was able to: satu kejayaan."
+   }
+  },
+  {
+   "id": "mm-22",
+   "type": "choose",
+   "band": 3,
+   "topic": "past_modals",
+   "context": "Arriving late",
+   "prompt": "We've missed the start. We ___ left earlier.",
+   "options": [
+    {
+     "text": "should have",
+     "meaning": {
+      "en": "should have = a good idea that did not happen.",
+      "ja": "should have ＝ したほうがよかったのに、しなかったこと。",
+      "ja_en": "should have = something better done but not done.",
+      "ms": "should have = perkara yang sepatutnya dibuat tetapi tidak dibuat."
+     },
+     "why": {
+      "en": "“We've missed the start” shows that this is a good idea that did not happen, so use “should have”.",
+      "ja": "「We've missed the start」とあるので、したほうがよかったのに、しなかったことだとわかります。「should have」を使います。",
+      "ja_en": "As it says \"We've missed the start\", we know it is something better done but not done. Use \"should have\".",
+      "ms": "“We've missed the start” menunjukkan perkara yang sepatutnya dibuat tetapi tidak dibuat, jadi gunakan “should have”."
+     }
+    },
+    {
+     "text": "must have",
+     "meaning": {
+      "en": "must have = a strong guess about the past.",
+      "ja": "must have ＝ 過去についての強い推測。",
+      "ja_en": "must have = a strong guess about the past.",
+      "ms": "must have = tekaan kuat tentang masa lampau."
+     },
+     "why": {
+      "en": "“must have” is for a strong guess about the past. That does not fit “We've missed the start”.",
+      "ja": "「must have」が表すのは過去についての強い推測です。「We've missed the start」とは合いません。",
+      "ja_en": "What \"must have\" expresses is a strong guess about the past. It does not fit \"We've missed the start\".",
+      "ms": "“must have” digunakan untuk tekaan kuat tentang masa lampau. Itu tidak sesuai dengan “We've missed the start”."
+     }
+    },
+    {
+     "text": "might have",
+     "meaning": {
+      "en": "might have = a possible guess about the past.",
+      "ja": "might have ＝ 過去についての「かもしれない」。",
+      "ja_en": "might have = \"maybe\" about the past.",
+      "ms": "might have = tekaan yang mungkin tentang masa lampau."
+     },
+     "why": {
+      "en": "“might have” is for a possible guess about the past. That does not fit “We've missed the start”.",
+      "ja": "「might have」が表すのは過去についての「かもしれない」です。「We've missed the start」とは合いません。",
+      "ja_en": "What \"might have\" expresses is \"maybe\" about the past. It does not fit \"We've missed the start\".",
+      "ms": "“might have” digunakan untuk tekaan yang mungkin tentang masa lampau. Itu tidak sesuai dengan “We've missed the start”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "All take have + done. should have: a good idea, not done. must have: surely. might have: maybe. can't have: surely not. needn't have: not necessary, but done.",
+    "ja": "どれも後は have ＋過去分詞です。should have：すればよかった、must have：したにちがいない、might have：したかもしれない、can't have：したはずがない、needn't have：しなくてもよかった。",
+    "ja_en": "All are followed by have + past participle. should have: ought to have done, must have: surely did, might have: may have done, can't have: cannot have done, needn't have: did not need to.",
+    "ms": "Semuanya diikuti have + done. should have: sepatutnya, tetapi tidak dibuat. must have: pasti. might have: mungkin. can't have: pasti tidak. needn't have: tidak perlu, tetapi dibuat."
+   }
+  },
+  {
+   "id": "mm-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "past_modals",
+   "context": "A wet street in the morning",
+   "prompt": "The street is wet. It ___ rained last night.",
+   "options": [
+    {
+     "text": "must have",
+     "meaning": {
+      "en": "must have = a strong guess about the past.",
+      "ja": "must have ＝ 過去についての強い推測。",
+      "ja_en": "must have = a strong guess about the past.",
+      "ms": "must have = tekaan kuat tentang masa lampau."
+     },
+     "why": {
+      "en": "“The street is wet” shows that this is a strong guess about the past, so use “must have”.",
+      "ja": "「The street is wet」とあるので、過去についての強い推測だとわかります。「must have」を使います。",
+      "ja_en": "As it says \"The street is wet\", we know it is a strong guess about the past. Use \"must have\".",
+      "ms": "“The street is wet” menunjukkan tekaan kuat tentang masa lampau, jadi gunakan “must have”."
+     }
+    },
+    {
+     "text": "should have",
+     "meaning": {
+      "en": "should have = a good idea that did not happen.",
+      "ja": "should have ＝ したほうがよかったのに、しなかったこと。",
+      "ja_en": "should have = something better done but not done.",
+      "ms": "should have = perkara yang sepatutnya dibuat tetapi tidak dibuat."
+     },
+     "why": {
+      "en": "“should have” is for a good idea that did not happen. That does not fit “The street is wet”.",
+      "ja": "「should have」が表すのはしたほうがよかったのに、しなかったことです。「The street is wet」とは合いません。",
+      "ja_en": "What \"should have\" expresses is something better done but not done. It does not fit \"The street is wet\".",
+      "ms": "“should have” digunakan untuk perkara yang sepatutnya dibuat tetapi tidak dibuat. Itu tidak sesuai dengan “The street is wet”."
+     }
+    },
+    {
+     "text": "can't have",
+     "meaning": {
+      "en": "can't have = a strong guess that something did not happen.",
+      "ja": "can't have ＝ 「したはずがない」という推測。",
+      "ja_en": "can't have = a guess that \"it cannot have\".",
+      "ms": "can't have = tekaan kuat bahawa sesuatu tidak berlaku."
+     },
+     "why": {
+      "en": "“can't have” is for a strong guess that something did not happen. That does not fit “The street is wet”.",
+      "ja": "「can't have」が表すのは「したはずがない」という推測です。「The street is wet」とは合いません。",
+      "ja_en": "What \"can't have\" expresses is a guess that \"it cannot have\". It does not fit \"The street is wet\".",
+      "ms": "“can't have” digunakan untuk tekaan kuat bahawa sesuatu tidak berlaku. Itu tidak sesuai dengan “The street is wet”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "All take have + done. should have: a good idea, not done. must have: surely. might have: maybe. can't have: surely not. needn't have: not necessary, but done.",
+    "ja": "どれも後は have ＋過去分詞です。should have：すればよかった、must have：したにちがいない、might have：したかもしれない、can't have：したはずがない、needn't have：しなくてもよかった。",
+    "ja_en": "All are followed by have + past participle. should have: ought to have done, must have: surely did, might have: may have done, can't have: cannot have done, needn't have: did not need to.",
+    "ms": "Semuanya diikuti have + done. should have: sepatutnya, tetapi tidak dibuat. must have: pasti. might have: mungkin. can't have: pasti tidak. needn't have: tidak perlu, tetapi dibuat."
+   }
+  },
+  {
+   "id": "mm-24",
+   "type": "fix",
+   "band": 3,
+   "topic": "past_modals",
+   "context": "A missing file",
+   "sentence": "Someone might [took] the file home.",
+   "options": [
+    {
+     "text": "have taken",
+     "meaning": {
+      "en": "have taken = a possible guess about the past.",
+      "ja": "have taken ＝ 過去についての「かもしれない」。",
+      "ja_en": "have taken = \"maybe\" about the past.",
+      "ms": "have taken = tekaan yang mungkin tentang masa lampau."
+     },
+     "why": {
+      "en": "“might” shows that this is a possible guess about the past, so use “have taken”.",
+      "ja": "「might」とあるので、過去についての「かもしれない」だとわかります。「have taken」を使います。",
+      "ja_en": "As it says \"might\", we know it is \"maybe\" about the past. Use \"have taken\".",
+      "ms": "“might” menunjukkan tekaan yang mungkin tentang masa lampau, jadi gunakan “have taken”."
+     }
+    },
+    {
+     "text": "has taken",
+     "meaning": {
+      "en": "has taken = not a fixed English phrase here.",
+      "ja": "has taken ＝ 英語の決まった言い方ではない。",
+      "ja_en": "has taken = not a set English expression.",
+      "ms": "has taken = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "had took",
+     "meaning": {
+      "en": "had took = not a fixed English phrase here.",
+      "ja": "had took ＝ 英語の決まった言い方ではない。",
+      "ja_en": "had took = not a set English expression.",
+      "ms": "had took = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "Someone might have taken the file home.",
+   "rule": {
+    "en": "All take have + done. should have: a good idea, not done. must have: surely. might have: maybe. can't have: surely not. needn't have: not necessary, but done.",
+    "ja": "どれも後は have ＋過去分詞です。should have：すればよかった、must have：したにちがいない、might have：したかもしれない、can't have：したはずがない、needn't have：しなくてもよかった。",
+    "ja_en": "All are followed by have + past participle. should have: ought to have done, must have: surely did, might have: may have done, can't have: cannot have done, needn't have: did not need to.",
+    "ms": "Semuanya diikuti have + done. should have: sepatutnya, tetapi tidak dibuat. must have: pasti. might have: mungkin. can't have: pasti tidak. needn't have: tidak perlu, tetapi dibuat."
+   }
+  },
+  {
+   "id": "mm-25",
+   "type": "build",
+   "band": 3,
+   "topic": "past_modals",
+   "context": "Stuck in traffic",
+   "target": "You should have taken the train.",
+   "distractors": [
+    "take"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "All take have + done. should have: a good idea, not done. must have: surely. might have: maybe. can't have: surely not. needn't have: not necessary, but done.",
+    "ja": "どれも後は have ＋過去分詞です。should have：すればよかった、must have：したにちがいない、might have：したかもしれない、can't have：したはずがない、needn't have：しなくてもよかった。",
+    "ja_en": "All are followed by have + past participle. should have: ought to have done, must have: surely did, might have: may have done, can't have: cannot have done, needn't have: did not need to.",
+    "ms": "Semuanya diikuti have + done. should have: sepatutnya, tetapi tidak dibuat. must have: pasti. might have: mungkin. can't have: pasti tidak. needn't have: tidak perlu, tetapi dibuat."
+   }
+  },
+  {
+   "id": "mm-26",
+   "type": "choose",
+   "band": 4,
+   "topic": "past_modals",
+   "context": "Looking for a colleague",
+   "prompt": "I'm not sure where Devi is. She ___ gone to the bank.",
+   "options": [
+    {
+     "text": "might have",
+     "meaning": {
+      "en": "might have = a possible guess about the past.",
+      "ja": "might have ＝ 過去についての「かもしれない」。",
+      "ja_en": "might have = \"maybe\" about the past.",
+      "ms": "might have = tekaan yang mungkin tentang masa lampau."
+     },
+     "why": {
+      "en": "“I'm not sure” shows that this is a possible guess about the past, so use “might have”.",
+      "ja": "「I'm not sure」とあるので、過去についての「かもしれない」だとわかります。「might have」を使います。",
+      "ja_en": "As it says \"I'm not sure\", we know it is \"maybe\" about the past. Use \"might have\".",
+      "ms": "“I'm not sure” menunjukkan tekaan yang mungkin tentang masa lampau, jadi gunakan “might have”."
+     }
+    },
+    {
+     "text": "should have",
+     "meaning": {
+      "en": "should have = a good idea that did not happen.",
+      "ja": "should have ＝ したほうがよかったのに、しなかったこと。",
+      "ja_en": "should have = something better done but not done.",
+      "ms": "should have = perkara yang sepatutnya dibuat tetapi tidak dibuat."
+     },
+     "why": {
+      "en": "“should have” is for a good idea that did not happen. That does not fit “I'm not sure”.",
+      "ja": "「should have」が表すのはしたほうがよかったのに、しなかったことです。「I'm not sure」とは合いません。",
+      "ja_en": "What \"should have\" expresses is something better done but not done. It does not fit \"I'm not sure\".",
+      "ms": "“should have” digunakan untuk perkara yang sepatutnya dibuat tetapi tidak dibuat. Itu tidak sesuai dengan “I'm not sure”."
+     }
+    },
+    {
+     "text": "can't have",
+     "meaning": {
+      "en": "can't have = a strong guess that something did not happen.",
+      "ja": "can't have ＝ 「したはずがない」という推測。",
+      "ja_en": "can't have = a guess that \"it cannot have\".",
+      "ms": "can't have = tekaan kuat bahawa sesuatu tidak berlaku."
+     },
+     "why": {
+      "en": "“can't have” is for a strong guess that something did not happen. That does not fit “I'm not sure”.",
+      "ja": "「can't have」が表すのは「したはずがない」という推測です。「I'm not sure」とは合いません。",
+      "ja_en": "What \"can't have\" expresses is a guess that \"it cannot have\". It does not fit \"I'm not sure\".",
+      "ms": "“can't have” digunakan untuk tekaan kuat bahawa sesuatu tidak berlaku. Itu tidak sesuai dengan “I'm not sure”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "All take have + done. should have: a good idea, not done. must have: surely. might have: maybe. can't have: surely not. needn't have: not necessary, but done.",
+    "ja": "どれも後は have ＋過去分詞です。should have：すればよかった、must have：したにちがいない、might have：したかもしれない、can't have：したはずがない、needn't have：しなくてもよかった。",
+    "ja_en": "All are followed by have + past participle. should have: ought to have done, must have: surely did, might have: may have done, can't have: cannot have done, needn't have: did not need to.",
+    "ms": "Semuanya diikuti have + done. should have: sepatutnya, tetapi tidak dibuat. must have: pasti. might have: mungkin. can't have: pasti tidak. needn't have: tidak perlu, tetapi dibuat."
+   }
+  },
+  {
+   "id": "mm-27",
+   "type": "choose",
+   "band": 4,
+   "topic": "past_modals",
+   "context": "Someone who looks like Ken",
+   "prompt": "It ___ been Ken you saw. He was in Osaka all week.",
+   "options": [
+    {
+     "text": "can't have",
+     "meaning": {
+      "en": "can't have = a strong guess that something did not happen.",
+      "ja": "can't have ＝ 「したはずがない」という推測。",
+      "ja_en": "can't have = a guess that \"it cannot have\".",
+      "ms": "can't have = tekaan kuat bahawa sesuatu tidak berlaku."
+     },
+     "why": {
+      "en": "“He was in Osaka all week” shows that this is a strong guess that something did not happen, so use “can't have”.",
+      "ja": "「He was in Osaka all week」とあるので、「したはずがない」という推測だとわかります。「can't have」を使います。",
+      "ja_en": "As it says \"He was in Osaka all week\", we know it is a guess that \"it cannot have\". Use \"can't have\".",
+      "ms": "“He was in Osaka all week” menunjukkan tekaan kuat bahawa sesuatu tidak berlaku, jadi gunakan “can't have”."
+     }
+    },
+    {
+     "text": "must have",
+     "meaning": {
+      "en": "must have = a strong guess about the past.",
+      "ja": "must have ＝ 過去についての強い推測。",
+      "ja_en": "must have = a strong guess about the past.",
+      "ms": "must have = tekaan kuat tentang masa lampau."
+     },
+     "why": {
+      "en": "“must have” is for a strong guess about the past. That does not fit “He was in Osaka all week”.",
+      "ja": "「must have」が表すのは過去についての強い推測です。「He was in Osaka all week」とは合いません。",
+      "ja_en": "What \"must have\" expresses is a strong guess about the past. It does not fit \"He was in Osaka all week\".",
+      "ms": "“must have” digunakan untuk tekaan kuat tentang masa lampau. Itu tidak sesuai dengan “He was in Osaka all week”."
+     }
+    },
+    {
+     "text": "should have",
+     "meaning": {
+      "en": "should have = a good idea that did not happen.",
+      "ja": "should have ＝ したほうがよかったのに、しなかったこと。",
+      "ja_en": "should have = something better done but not done.",
+      "ms": "should have = perkara yang sepatutnya dibuat tetapi tidak dibuat."
+     },
+     "why": {
+      "en": "“should have” is for a good idea that did not happen. That does not fit “He was in Osaka all week”.",
+      "ja": "「should have」が表すのはしたほうがよかったのに、しなかったことです。「He was in Osaka all week」とは合いません。",
+      "ja_en": "What \"should have\" expresses is something better done but not done. It does not fit \"He was in Osaka all week\".",
+      "ms": "“should have” digunakan untuk perkara yang sepatutnya dibuat tetapi tidak dibuat. Itu tidak sesuai dengan “He was in Osaka all week”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "All take have + done. should have: a good idea, not done. must have: surely. might have: maybe. can't have: surely not. needn't have: not necessary, but done.",
+    "ja": "どれも後は have ＋過去分詞です。should have：すればよかった、must have：したにちがいない、might have：したかもしれない、can't have：したはずがない、needn't have：しなくてもよかった。",
+    "ja_en": "All are followed by have + past participle. should have: ought to have done, must have: surely did, might have: may have done, can't have: cannot have done, needn't have: did not need to.",
+    "ms": "Semuanya diikuti have + done. should have: sepatutnya, tetapi tidak dibuat. must have: pasti. might have: mungkin. can't have: pasti tidak. needn't have: tidak perlu, tetapi dibuat."
+   }
+  },
+  {
+   "id": "mm-28",
+   "type": "choose",
+   "band": 4,
+   "topic": "past_modals",
+   "context": "A guest who brought food",
+   "prompt": "How kind, but you ___ brought food! We have plenty.",
+   "options": [
+    {
+     "text": "needn't have",
+     "meaning": {
+      "en": "needn't have = something done that was not necessary.",
+      "ja": "needn't have ＝ しなくてもよかったのに、したこと。",
+      "ja_en": "needn't have = something done though it was not needed.",
+      "ms": "needn't have = perkara yang dibuat walaupun tidak perlu."
+     },
+     "why": {
+      "en": "“We have plenty” shows that this is something done that was not necessary, so use “needn't have”.",
+      "ja": "「We have plenty」とあるので、しなくてもよかったのに、したことだとわかります。「needn't have」を使います。",
+      "ja_en": "As it says \"We have plenty\", we know it is something done though it was not needed. Use \"needn't have\".",
+      "ms": "“We have plenty” menunjukkan perkara yang dibuat walaupun tidak perlu, jadi gunakan “needn't have”."
+     }
+    },
+    {
+     "text": "can't have",
+     "meaning": {
+      "en": "can't have = a strong guess that something did not happen.",
+      "ja": "can't have ＝ 「したはずがない」という推測。",
+      "ja_en": "can't have = a guess that \"it cannot have\".",
+      "ms": "can't have = tekaan kuat bahawa sesuatu tidak berlaku."
+     },
+     "why": {
+      "en": "“can't have” is for a strong guess that something did not happen. That does not fit “We have plenty”.",
+      "ja": "「can't have」が表すのは「したはずがない」という推測です。「We have plenty」とは合いません。",
+      "ja_en": "What \"can't have\" expresses is a guess that \"it cannot have\". It does not fit \"We have plenty\".",
+      "ms": "“can't have” digunakan untuk tekaan kuat bahawa sesuatu tidak berlaku. Itu tidak sesuai dengan “We have plenty”."
+     }
+    },
+    {
+     "text": "must have",
+     "meaning": {
+      "en": "must have = a strong guess about the past.",
+      "ja": "must have ＝ 過去についての強い推測。",
+      "ja_en": "must have = a strong guess about the past.",
+      "ms": "must have = tekaan kuat tentang masa lampau."
+     },
+     "why": {
+      "en": "“must have” is for a strong guess about the past. That does not fit “We have plenty”.",
+      "ja": "「must have」が表すのは過去についての強い推測です。「We have plenty」とは合いません。",
+      "ja_en": "What \"must have\" expresses is a strong guess about the past. It does not fit \"We have plenty\".",
+      "ms": "“must have” digunakan untuk tekaan kuat tentang masa lampau. Itu tidak sesuai dengan “We have plenty”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "All take have + done. should have: a good idea, not done. must have: surely. might have: maybe. can't have: surely not. needn't have: not necessary, but done.",
+    "ja": "どれも後は have ＋過去分詞です。should have：すればよかった、must have：したにちがいない、might have：したかもしれない、can't have：したはずがない、needn't have：しなくてもよかった。",
+    "ja_en": "All are followed by have + past participle. should have: ought to have done, must have: surely did, might have: may have done, can't have: cannot have done, needn't have: did not need to.",
+    "ms": "Semuanya diikuti have + done. should have: sepatutnya, tetapi tidak dibuat. must have: pasti. might have: mungkin. can't have: pasti tidak. needn't have: tidak perlu, tetapi dibuat."
+   }
+  },
+  {
+   "id": "mm-29",
+   "type": "fix",
+   "band": 4,
+   "topic": "past_modals",
+   "context": "A box that fell from a shelf",
+   "sentence": "Nobody was hurt, but that box [can] have hit someone.",
+   "options": [
+    {
+     "text": "could",
+     "meaning": {
+      "en": "could = something possible that did not happen.",
+      "ja": "could ＝ 起きる可能性があったが、起きなかったこと。",
+      "ja_en": "could = something that could have happened but did not.",
+      "ms": "could = sesuatu yang mungkin berlaku tetapi tidak berlaku."
+     },
+     "why": {
+      "en": "“Nobody was hurt” shows that this is something possible that did not happen, so use “could”.",
+      "ja": "「Nobody was hurt」とあるので、起きる可能性があったが、起きなかったことだとわかります。「could」を使います。",
+      "ja_en": "As it says \"Nobody was hurt\", we know it is something that could have happened but did not. Use \"could\".",
+      "ms": "“Nobody was hurt” menunjukkan sesuatu yang mungkin berlaku tetapi tidak berlaku, jadi gunakan “could”."
+     }
+    },
+    {
+     "text": "must",
+     "meaning": {
+      "en": "must = a strong guess about the past.",
+      "ja": "must ＝ 過去についての強い推測。",
+      "ja_en": "must = a strong guess about the past.",
+      "ms": "must = tekaan kuat tentang masa lampau."
+     },
+     "why": {
+      "en": "“must” is for a strong guess about the past. That does not fit “Nobody was hurt”.",
+      "ja": "「must」が表すのは過去についての強い推測です。「Nobody was hurt」とは合いません。",
+      "ja_en": "What \"must\" expresses is a strong guess about the past. It does not fit \"Nobody was hurt\".",
+      "ms": "“must” digunakan untuk tekaan kuat tentang masa lampau. Itu tidak sesuai dengan “Nobody was hurt”."
+     }
+    },
+    {
+     "text": "shall",
+     "meaning": {
+      "en": "shall = not a fixed English phrase here.",
+      "ja": "shall ＝ 英語の決まった言い方ではない。",
+      "ja_en": "shall = not a set English expression.",
+      "ms": "shall = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "Nobody was hurt, but that box could have hit someone.",
+   "rule": {
+    "en": "All take have + done. should have: a good idea, not done. must have: surely. might have: maybe. can't have: surely not. needn't have: not necessary, but done.",
+    "ja": "どれも後は have ＋過去分詞です。should have：すればよかった、must have：したにちがいない、might have：したかもしれない、can't have：したはずがない、needn't have：しなくてもよかった。",
+    "ja_en": "All are followed by have + past participle. should have: ought to have done, must have: surely did, might have: may have done, can't have: cannot have done, needn't have: did not need to.",
+    "ms": "Semuanya diikuti have + done. should have: sepatutnya, tetapi tidak dibuat. must have: pasti. might have: mungkin. can't have: pasti tidak. needn't have: tidak perlu, tetapi dibuat."
+   }
+  }
+ ]
+}

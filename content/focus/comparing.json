@@ -1,0 +1,2041 @@
+{
+ "id": "comparing",
+ "kind": "grammar",
+ "icon": "📊",
+ "order": 16.1,
+ "title": {
+  "en": "Comparing: bigger, best, as good as",
+  "ja": "くらべる：bigger, best, as good as",
+  "ja_en": "Comparing: bigger, best, as good as",
+  "ms": "Membandingkan: bigger, best, as good as"
+ },
+ "summary": {
+  "en": "Two things, number one, the same or not, and how big the difference is.",
+  "ja": "2つのもの、いちばん、同じかどうか、差の大きさです。",
+  "ja_en": "Two things, number one, same or not, the size of the difference.",
+  "ms": "Dua benda, yang teratas, sama atau tidak, dan sebesar mana perbezaannya."
+ },
+ "topics": {
+  "comparatives": {
+   "en": "Comparing two: bigger, more expensive, better",
+   "ja": "2つをくらべる：bigger, more expensive, better",
+   "ja_en": "Comparing two: bigger, more expensive, better",
+   "ms": "Membandingkan dua: bigger, more expensive, better"
+  },
+  "superlatives": {
+   "en": "Number one: the biggest, the most useful",
+   "ja": "いちばん：the biggest, the most useful",
+   "ja_en": "Number one: the biggest, the most useful",
+   "ms": "Yang teratas: the biggest, the most useful"
+  },
+  "as_as": {
+   "en": "The same or not: as ... as, the same as, similar to",
+   "ja": "同じかどうか：as ... as, the same as, similar to",
+   "ja_en": "Same or not: as ... as, the same as, similar to",
+   "ms": "Sama atau tidak: as ... as, the same as, similar to"
+  },
+  "er_or_est": {
+   "en": "-er or -est? fewer or less?",
+   "ja": "-er か -est か、fewer か less か",
+   "ja_en": "-er or -est, fewer or less",
+   "ms": "-er atau -est? fewer atau less?"
+  },
+  "how_much": {
+   "en": "How big is the difference? much, slightly, by far",
+   "ja": "差はどのくらい？ much, slightly, by far",
+   "ja_en": "How big is the difference? much, slightly, by far",
+   "ms": "Sebesar mana perbezaannya? much, slightly, by far"
+  }
+ },
+ "items": [
+  {
+   "id": "cm-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "comparatives",
+   "context": "Two ways to Ipoh",
+   "prompt": "The train is ___ than the bus.",
+   "options": [
+    {
+     "text": "faster",
+     "meaning": {
+      "en": "faster = a short word with -er, for comparing two.",
+      "ja": "faster ＝ 2つをくらべる短い言葉（-er）。",
+      "ja_en": "faster = a short word comparing two (-er).",
+      "ms": "faster = perkataan pendek dengan -er, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“than the bus” shows that this is a short word with -er, for comparing two, so use “faster”.",
+      "ja": "「than the bus」とあるので、2つをくらべる短い言葉（-er）だとわかります。「faster」を使います。",
+      "ja_en": "As it says \"than the bus\", we know it is a short word comparing two (-er). Use \"faster\".",
+      "ms": "“than the bus” menunjukkan perkataan pendek dengan -er, untuk membandingkan dua, jadi gunakan “faster”."
+     }
+    },
+    {
+     "text": "more fast",
+     "meaning": {
+      "en": "more fast = not a fixed English phrase here.",
+      "ja": "more fast ＝ 英語の決まった言い方ではない。",
+      "ja_en": "more fast = not a set English expression.",
+      "ms": "more fast = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "fast",
+     "meaning": {
+      "en": "fast = the word alone, with nothing compared.",
+      "ja": "fast ＝ くらべていない、もとの形。",
+      "ja_en": "fast = the original form, not comparing.",
+      "ms": "fast = perkataan asal, tanpa perbandingan."
+     },
+     "why": {
+      "en": "“fast” is for the word alone, with nothing compared. That does not fit “than the bus”.",
+      "ja": "「fast」が表すのはくらべていない、もとの形です。「than the bus」とは合いません。",
+      "ja_en": "What \"fast\" expresses is the original form, not comparing. It does not fit \"than the bus\".",
+      "ms": "“fast” digunakan untuk perkataan asal, tanpa perbandingan. Itu tidak sesuai dengan “than the bus”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Short words take -er (cheaper), long words take more (more expensive). Never both. good, better; bad, worse. The other thing comes after than.",
+    "ja": "短い言葉は -er（cheaper）、長い言葉は more（more expensive）。両方は使いません。good → better、bad → worse。くらべる相手は than の後です。",
+    "ja_en": "Short words take -er (cheaper), long words more (more expensive). Do not use both. good to better, bad to worse. The thing compared comes after than.",
+    "ms": "Perkataan pendek menggunakan -er (cheaper), perkataan panjang menggunakan more (more expensive). Jangan guna kedua-duanya. good, better; bad, worse. Benda yang satu lagi datang selepas than."
+   }
+  },
+  {
+   "id": "cm-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "comparatives",
+   "context": "Two hotels",
+   "prompt": "This hotel is ___ than that one.",
+   "options": [
+    {
+     "text": "more expensive",
+     "meaning": {
+      "en": "more expensive = a long word with more, for comparing two.",
+      "ja": "more expensive ＝ 2つをくらべる長い言葉（more）。",
+      "ja_en": "more expensive = a long word comparing two (more).",
+      "ms": "more expensive = perkataan panjang dengan more, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“than that one” shows that this is a long word with more, for comparing two, so use “more expensive”.",
+      "ja": "「than that one」とあるので、2つをくらべる長い言葉（more）だとわかります。「more expensive」を使います。",
+      "ja_en": "As it says \"than that one\", we know it is a long word comparing two (more). Use \"more expensive\".",
+      "ms": "“than that one” menunjukkan perkataan panjang dengan more, untuk membandingkan dua, jadi gunakan “more expensive”."
+     }
+    },
+    {
+     "text": "expensiver",
+     "meaning": {
+      "en": "expensiver = not a fixed English phrase here.",
+      "ja": "expensiver ＝ 英語の決まった言い方ではない。",
+      "ja_en": "expensiver = not a set English expression.",
+      "ms": "expensiver = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "most expensive",
+     "meaning": {
+      "en": "most expensive = one thing above all the others.",
+      "ja": "most expensive ＝ いちばんのもの。",
+      "ja_en": "most expensive = the number one.",
+      "ms": "most expensive = satu yang melebihi semua yang lain."
+     },
+     "why": {
+      "en": "“most expensive” is for one thing above all the others. That does not fit “than that one”.",
+      "ja": "「most expensive」が表すのはいちばんのものです。「than that one」とは合いません。",
+      "ja_en": "What \"most expensive\" expresses is the number one. It does not fit \"than that one\".",
+      "ms": "“most expensive” digunakan untuk satu yang melebihi semua yang lain. Itu tidak sesuai dengan “than that one”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Short words take -er (cheaper), long words take more (more expensive). Never both. good, better; bad, worse. The other thing comes after than.",
+    "ja": "短い言葉は -er（cheaper）、長い言葉は more（more expensive）。両方は使いません。good → better、bad → worse。くらべる相手は than の後です。",
+    "ja_en": "Short words take -er (cheaper), long words more (more expensive). Do not use both. good to better, bad to worse. The thing compared comes after than.",
+    "ms": "Perkataan pendek menggunakan -er (cheaper), perkataan panjang menggunakan more (more expensive). Jangan guna kedua-duanya. good, better; bad, worse. Benda yang satu lagi datang selepas than."
+   }
+  },
+  {
+   "id": "cm-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "comparatives",
+   "context": "A new system",
+   "sentence": "The new system is [more good] than the old one.",
+   "options": [
+    {
+     "text": "better",
+     "meaning": {
+      "en": "better = a special form: good, better; bad, worse.",
+      "ja": "better ＝ 特別な形（good → better, bad → worse）。",
+      "ja_en": "better = a special form (good to better, bad to worse).",
+      "ms": "better = bentuk khas: good, better; bad, worse."
+     },
+     "why": {
+      "en": "“than the old one” shows that this is a special form: good, better; bad, worse, so use “better”.",
+      "ja": "「than the old one」とあるので、特別な形（good → better, bad → worse）だとわかります。「better」を使います。",
+      "ja_en": "As it says \"than the old one\", we know it is a special form (good to better, bad to worse). Use \"better\".",
+      "ms": "“than the old one” menunjukkan bentuk khas: good, better; bad, worse, jadi gunakan “better”."
+     }
+    },
+    {
+     "text": "gooder",
+     "meaning": {
+      "en": "gooder = not a fixed English phrase here.",
+      "ja": "gooder ＝ 英語の決まった言い方ではない。",
+      "ja_en": "gooder = not a set English expression.",
+      "ms": "gooder = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "best",
+     "meaning": {
+      "en": "best = a special form for number one: best, worst.",
+      "ja": "best ＝ 「いちばん」の特別な形（best, worst）。",
+      "ja_en": "best = a special form for \"number one\" (best, worst).",
+      "ms": "best = bentuk khas untuk yang teratas: best, worst."
+     },
+     "why": {
+      "en": "“best” is for a special form for number one: best, worst. That does not fit “than the old one”.",
+      "ja": "「best」が表すのは「いちばん」の特別な形（best, worst）です。「than the old one」とは合いません。",
+      "ja_en": "What \"best\" expresses is a special form for \"number one\" (best, worst). It does not fit \"than the old one\".",
+      "ms": "“best” digunakan untuk bentuk khas untuk yang teratas: best, worst. Itu tidak sesuai dengan “than the old one”."
+     }
+    }
+   ],
+   "corrected": "The new system is better than the old one.",
+   "rule": {
+    "en": "Short words take -er (cheaper), long words take more (more expensive). Never both. good, better; bad, worse. The other thing comes after than.",
+    "ja": "短い言葉は -er（cheaper）、長い言葉は more（more expensive）。両方は使いません。good → better、bad → worse。くらべる相手は than の後です。",
+    "ja_en": "Short words take -er (cheaper), long words more (more expensive). Do not use both. good to better, bad to worse. The thing compared comes after than.",
+    "ms": "Perkataan pendek menggunakan -er (cheaper), perkataan panjang menggunakan more (more expensive). Jangan guna kedua-duanya. good, better; bad, worse. Benda yang satu lagi datang selepas than."
+   }
+  },
+  {
+   "id": "cm-04",
+   "type": "build",
+   "band": 2,
+   "topic": "comparatives",
+   "context": "Moving office",
+   "target": "Our new office is bigger than the old one.",
+   "distractors": [
+    "more"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Short words take -er (cheaper), long words take more (more expensive). Never both. good, better; bad, worse. The other thing comes after than.",
+    "ja": "短い言葉は -er（cheaper）、長い言葉は more（more expensive）。両方は使いません。good → better、bad → worse。くらべる相手は than の後です。",
+    "ja_en": "Short words take -er (cheaper), long words more (more expensive). Do not use both. good to better, bad to worse. The thing compared comes after than.",
+    "ms": "Perkataan pendek menggunakan -er (cheaper), perkataan panjang menggunakan more (more expensive). Jangan guna kedua-duanya. good, better; bad, worse. Benda yang satu lagi datang selepas than."
+   }
+  },
+  {
+   "id": "cm-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "comparatives",
+   "context": "Driving to work",
+   "prompt": "The traffic is ___ today than yesterday.",
+   "options": [
+    {
+     "text": "worse",
+     "meaning": {
+      "en": "worse = a special form: good, better; bad, worse.",
+      "ja": "worse ＝ 特別な形（good → better, bad → worse）。",
+      "ja_en": "worse = a special form (good to better, bad to worse).",
+      "ms": "worse = bentuk khas: good, better; bad, worse."
+     },
+     "why": {
+      "en": "“than yesterday” shows that this is a special form: good, better; bad, worse, so use “worse”.",
+      "ja": "「than yesterday」とあるので、特別な形（good → better, bad → worse）だとわかります。「worse」を使います。",
+      "ja_en": "As it says \"than yesterday\", we know it is a special form (good to better, bad to worse). Use \"worse\".",
+      "ms": "“than yesterday” menunjukkan bentuk khas: good, better; bad, worse, jadi gunakan “worse”."
+     }
+    },
+    {
+     "text": "badder",
+     "meaning": {
+      "en": "badder = not a fixed English phrase here.",
+      "ja": "badder ＝ 英語の決まった言い方ではない。",
+      "ja_en": "badder = not a set English expression.",
+      "ms": "badder = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "worst",
+     "meaning": {
+      "en": "worst = a special form for number one: best, worst.",
+      "ja": "worst ＝ 「いちばん」の特別な形（best, worst）。",
+      "ja_en": "worst = a special form for \"number one\" (best, worst).",
+      "ms": "worst = bentuk khas untuk yang teratas: best, worst."
+     },
+     "why": {
+      "en": "“worst” is for a special form for number one: best, worst. That does not fit “than yesterday”.",
+      "ja": "「worst」が表すのは「いちばん」の特別な形（best, worst）です。「than yesterday」とは合いません。",
+      "ja_en": "What \"worst\" expresses is a special form for \"number one\" (best, worst). It does not fit \"than yesterday\".",
+      "ms": "“worst” digunakan untuk bentuk khas untuk yang teratas: best, worst. Itu tidak sesuai dengan “than yesterday”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Short words take -er (cheaper), long words take more (more expensive). Never both. good, better; bad, worse. The other thing comes after than.",
+    "ja": "短い言葉は -er（cheaper）、長い言葉は more（more expensive）。両方は使いません。good → better、bad → worse。くらべる相手は than の後です。",
+    "ja_en": "Short words take -er (cheaper), long words more (more expensive). Do not use both. good to better, bad to worse. The thing compared comes after than.",
+    "ms": "Perkataan pendek menggunakan -er (cheaper), perkataan panjang menggunakan more (more expensive). Jangan guna kedua-duanya. good, better; bad, worse. Benda yang satu lagi datang selepas than."
+   }
+  },
+  {
+   "id": "cm-06",
+   "type": "fix",
+   "band": 3,
+   "topic": "comparatives",
+   "context": "Two plans",
+   "sentence": "Plan B is cheaper [from] Plan A.",
+   "options": [
+    {
+     "text": "than",
+     "meaning": {
+      "en": "than = what goes with “cheaper”.",
+      "ja": "than ＝ 「cheaper」といっしょに使う形。",
+      "ja_en": "than = the form used together with \"cheaper\".",
+      "ms": "than = yang digunakan bersama “cheaper”."
+     },
+     "why": {
+      "en": "“cheaper” takes “than”. Learn the two together.",
+      "ja": "「cheaper」には「than」を使います。セットで覚えましょう。",
+      "ja_en": "\"cheaper\" uses \"than\". Learn them as a set.",
+      "ms": "“cheaper” menggunakan “than”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "as",
+     "meaning": {
+      "en": "as = does not go with “cheaper” here.",
+      "ja": "as ＝ ここでは「cheaper」といっしょに使わない。",
+      "ja_en": "as = not used together with \"cheaper\" here.",
+      "ms": "as = tidak digunakan bersama “cheaper” di sini."
+     },
+     "why": {
+      "en": "“cheaper” does not take “as” with this meaning.",
+      "ja": "この意味では「cheaper」に「as」を使いません。",
+      "ja_en": "With this meaning \"cheaper\" does not use \"as\".",
+      "ms": "“cheaper” tidak menggunakan “as” dengan maksud ini."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “cheaper” here.",
+      "ja": "to ＝ ここでは「cheaper」といっしょに使わない。",
+      "ja_en": "to = not used together with \"cheaper\" here.",
+      "ms": "to = tidak digunakan bersama “cheaper” di sini."
+     },
+     "why": {
+      "en": "“cheaper” does not take “to” with this meaning.",
+      "ja": "この意味では「cheaper」に「to」を使いません。",
+      "ja_en": "With this meaning \"cheaper\" does not use \"to\".",
+      "ms": "“cheaper” tidak menggunakan “to” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "Plan B is cheaper than Plan A.",
+   "rule": {
+    "en": "Short words take -er (cheaper), long words take more (more expensive). Never both. good, better; bad, worse. The other thing comes after than.",
+    "ja": "短い言葉は -er（cheaper）、長い言葉は more（more expensive）。両方は使いません。good → better、bad → worse。くらべる相手は than の後です。",
+    "ja_en": "Short words take -er (cheaper), long words more (more expensive). Do not use both. good to better, bad to worse. The thing compared comes after than.",
+    "ms": "Perkataan pendek menggunakan -er (cheaper), perkataan panjang menggunakan more (more expensive). Jangan guna kedua-duanya. good, better; bad, worse. Benda yang satu lagi datang selepas than."
+   }
+  },
+  {
+   "id": "cm-07",
+   "type": "choose",
+   "band": 3,
+   "topic": "comparatives",
+   "context": "A fast speaker on the phone",
+   "prompt": "Sorry, could you speak ___, please?",
+   "options": [
+    {
+     "text": "more slowly",
+     "meaning": {
+      "en": "more slowly = a long word with more, for comparing two.",
+      "ja": "more slowly ＝ 2つをくらべる長い言葉（more）。",
+      "ja_en": "more slowly = a long word comparing two (more).",
+      "ms": "more slowly = perkataan panjang dengan more, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“Sorry” shows that this is a long word with more, for comparing two, so use “more slowly”.",
+      "ja": "「Sorry」とあるので、2つをくらべる長い言葉（more）だとわかります。「more slowly」を使います。",
+      "ja_en": "As it says \"Sorry\", we know it is a long word comparing two (more). Use \"more slowly\".",
+      "ms": "“Sorry” menunjukkan perkataan panjang dengan more, untuk membandingkan dua, jadi gunakan “more slowly”."
+     }
+    },
+    {
+     "text": "slowlier",
+     "meaning": {
+      "en": "slowlier = not a fixed English phrase here.",
+      "ja": "slowlier ＝ 英語の決まった言い方ではない。",
+      "ja_en": "slowlier = not a set English expression.",
+      "ms": "slowlier = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "most slowly",
+     "meaning": {
+      "en": "most slowly = one thing above all the others.",
+      "ja": "most slowly ＝ いちばんのもの。",
+      "ja_en": "most slowly = the number one.",
+      "ms": "most slowly = satu yang melebihi semua yang lain."
+     },
+     "why": {
+      "en": "“most slowly” is for one thing above all the others. That does not fit “Sorry”.",
+      "ja": "「most slowly」が表すのはいちばんのものです。「Sorry」とは合いません。",
+      "ja_en": "What \"most slowly\" expresses is the number one. It does not fit \"Sorry\".",
+      "ms": "“most slowly” digunakan untuk satu yang melebihi semua yang lain. Itu tidak sesuai dengan “Sorry”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Short words take -er (cheaper), long words take more (more expensive). Never both. good, better; bad, worse. The other thing comes after than.",
+    "ja": "短い言葉は -er（cheaper）、長い言葉は more（more expensive）。両方は使いません。good → better、bad → worse。くらべる相手は than の後です。",
+    "ja_en": "Short words take -er (cheaper), long words more (more expensive). Do not use both. good to better, bad to worse. The thing compared comes after than.",
+    "ms": "Perkataan pendek menggunakan -er (cheaper), perkataan panjang menggunakan more (more expensive). Jangan guna kedua-duanya. good, better; bad, worse. Benda yang satu lagi datang selepas than."
+   }
+  },
+  {
+   "id": "cm-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "comparatives",
+   "context": "Saving paper",
+   "prompt": "We should use ___ paper than last year.",
+   "options": [
+    {
+     "text": "less",
+     "meaning": {
+      "en": "less = a smaller amount of something you cannot count.",
+      "ja": "less ＝ 数えられないものがより少ない。",
+      "ja_en": "less = less of an uncountable thing.",
+      "ms": "less = jumlah lebih kecil bagi benda yang tidak boleh dikira."
+     },
+     "why": {
+      "en": "“paper than last year” shows that this is a smaller amount of something you cannot count, so use “less”.",
+      "ja": "「paper than last year」とあるので、数えられないものがより少ないだとわかります。「less」を使います。",
+      "ja_en": "As it says \"paper than last year\", we know it is less of an uncountable thing. Use \"less\".",
+      "ms": "“paper than last year” menunjukkan jumlah lebih kecil bagi benda yang tidak boleh dikira, jadi gunakan “less”."
+     }
+    },
+    {
+     "text": "fewer",
+     "meaning": {
+      "en": "fewer = a smaller number of things you can count.",
+      "ja": "fewer ＝ 数えられるものがより少ない。",
+      "ja_en": "fewer = fewer countable things.",
+      "ms": "fewer = bilangan lebih kecil bagi benda yang boleh dikira."
+     },
+     "why": {
+      "en": "“fewer” is for a smaller number of things you can count. That does not fit “paper than last year”.",
+      "ja": "「fewer」が表すのは数えられるものがより少ないです。「paper than last year」とは合いません。",
+      "ja_en": "What \"fewer\" expresses is fewer countable things. It does not fit \"paper than last year\".",
+      "ms": "“fewer” digunakan untuk bilangan lebih kecil bagi benda yang boleh dikira. Itu tidak sesuai dengan “paper than last year”."
+     }
+    },
+    {
+     "text": "little",
+     "meaning": {
+      "en": "little = the word alone, with nothing compared.",
+      "ja": "little ＝ くらべていない、もとの形。",
+      "ja_en": "little = the original form, not comparing.",
+      "ms": "little = perkataan asal, tanpa perbandingan."
+     },
+     "why": {
+      "en": "“little” is for the word alone, with nothing compared. That does not fit “paper than last year”.",
+      "ja": "「little」が表すのはくらべていない、もとの形です。「paper than last year」とは合いません。",
+      "ja_en": "What \"little\" expresses is the original form, not comparing. It does not fit \"paper than last year\".",
+      "ms": "“little” digunakan untuk perkataan asal, tanpa perbandingan. Itu tidak sesuai dengan “paper than last year”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Short words take -er (cheaper), long words take more (more expensive). Never both. good, better; bad, worse. The other thing comes after than.",
+    "ja": "短い言葉は -er（cheaper）、長い言葉は more（more expensive）。両方は使いません。good → better、bad → worse。くらべる相手は than の後です。",
+    "ja_en": "Short words take -er (cheaper), long words more (more expensive). Do not use both. good to better, bad to worse. The thing compared comes after than.",
+    "ms": "Perkataan pendek menggunakan -er (cheaper), perkataan panjang menggunakan more (more expensive). Jangan guna kedua-duanya. good, better; bad, worse. Benda yang satu lagi datang selepas than."
+   }
+  },
+  {
+   "id": "cm-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "superlatives",
+   "context": "Choosing a meeting room",
+   "prompt": "This is ___ room in the building.",
+   "options": [
+    {
+     "text": "the biggest",
+     "meaning": {
+      "en": "the biggest = one thing above all the others.",
+      "ja": "the biggest ＝ 3つ以上の中でいちばん。",
+      "ja_en": "the biggest = number one among three or more.",
+      "ms": "the biggest = satu yang melebihi semua yang lain."
+     },
+     "why": {
+      "en": "“in the building” shows that this is one thing above all the others, so use “the biggest”.",
+      "ja": "「in the building」とあるので、3つ以上の中でいちばんだとわかります。「the biggest」を使います。",
+      "ja_en": "As it says \"in the building\", we know it is number one among three or more. Use \"the biggest\".",
+      "ms": "“in the building” menunjukkan satu yang melebihi semua yang lain, jadi gunakan “the biggest”."
+     }
+    },
+    {
+     "text": "bigger",
+     "meaning": {
+      "en": "bigger = a short word with -er, for comparing two.",
+      "ja": "bigger ＝ 2つをくらべる短い言葉（-er）。",
+      "ja_en": "bigger = a short word comparing two (-er).",
+      "ms": "bigger = perkataan pendek dengan -er, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“bigger” is for a short word with -er, for comparing two. That does not fit “in the building”.",
+      "ja": "「bigger」が表すのは2つをくらべる短い言葉（-er）です。「in the building」とは合いません。",
+      "ja_en": "What \"bigger\" expresses is a short word comparing two (-er). It does not fit \"in the building\".",
+      "ms": "“bigger” digunakan untuk perkataan pendek dengan -er, untuk membandingkan dua. Itu tidak sesuai dengan “in the building”."
+     }
+    },
+    {
+     "text": "the most big",
+     "meaning": {
+      "en": "the most big = not a fixed English phrase here.",
+      "ja": "the most big ＝ 英語の決まった言い方ではない。",
+      "ja_en": "the most big = not a set English expression.",
+      "ms": "the most big = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the + -est for short words, the most for long ones. Say in for a place or a team: the oldest shop in town. one of the best + plural noun.",
+    "ja": "短い言葉は the ＋ -est、長い言葉は the most です。場所やチームには in を使います（the oldest shop in town）。one of the best の後は複数形です。",
+    "ja_en": "Short words are the + -est, long words the most. Use in for places and teams (the oldest shop in town). After one of the best comes the plural.",
+    "ms": "the + -est untuk perkataan pendek, the most untuk yang panjang. Gunakan in untuk tempat atau pasukan: the oldest shop in town. one of the best + kata nama jamak."
+   }
+  },
+  {
+   "id": "cm-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "superlatives",
+   "context": "Many ways to the airport",
+   "prompt": "Which is ___ way to get to the airport?",
+   "options": [
+    {
+     "text": "the cheapest",
+     "meaning": {
+      "en": "the cheapest = one thing above all the others.",
+      "ja": "the cheapest ＝ 3つ以上の中でいちばん。",
+      "ja_en": "the cheapest = number one among three or more.",
+      "ms": "the cheapest = satu yang melebihi semua yang lain."
+     },
+     "why": {
+      "en": "“Which” shows that this is one thing above all the others, so use “the cheapest”.",
+      "ja": "「Which」とあるので、3つ以上の中でいちばんだとわかります。「the cheapest」を使います。",
+      "ja_en": "As it says \"Which\", we know it is number one among three or more. Use \"the cheapest\".",
+      "ms": "“Which” menunjukkan satu yang melebihi semua yang lain, jadi gunakan “the cheapest”."
+     }
+    },
+    {
+     "text": "cheaper",
+     "meaning": {
+      "en": "cheaper = a short word with -er, for comparing two.",
+      "ja": "cheaper ＝ 2つをくらべる短い言葉（-er）。",
+      "ja_en": "cheaper = a short word comparing two (-er).",
+      "ms": "cheaper = perkataan pendek dengan -er, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“cheaper” is for a short word with -er, for comparing two. That does not fit “Which”.",
+      "ja": "「cheaper」が表すのは2つをくらべる短い言葉（-er）です。「Which」とは合いません。",
+      "ja_en": "What \"cheaper\" expresses is a short word comparing two (-er). It does not fit \"Which\".",
+      "ms": "“cheaper” digunakan untuk perkataan pendek dengan -er, untuk membandingkan dua. Itu tidak sesuai dengan “Which”."
+     }
+    },
+    {
+     "text": "the most cheap",
+     "meaning": {
+      "en": "the most cheap = not a fixed English phrase here.",
+      "ja": "the most cheap ＝ 英語の決まった言い方ではない。",
+      "ja_en": "the most cheap = not a set English expression.",
+      "ms": "the most cheap = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the + -est for short words, the most for long ones. Say in for a place or a team: the oldest shop in town. one of the best + plural noun.",
+    "ja": "短い言葉は the ＋ -est、長い言葉は the most です。場所やチームには in を使います（the oldest shop in town）。one of the best の後は複数形です。",
+    "ja_en": "Short words are the + -est, long words the most. Use in for places and teams (the oldest shop in town). After one of the best comes the plural.",
+    "ms": "the + -est untuk perkataan pendek, the most untuk yang panjang. Gunakan in untuk tempat atau pasukan: the oldest shop in town. one of the best + kata nama jamak."
+   }
+  },
+  {
+   "id": "cm-11",
+   "type": "fix",
+   "band": 2,
+   "topic": "superlatives",
+   "context": "Looking back at good results",
+   "sentence": "Last year was our [most good] year ever.",
+   "options": [
+    {
+     "text": "best",
+     "meaning": {
+      "en": "best = a special form for number one: best, worst.",
+      "ja": "best ＝ 「いちばん」の特別な形（best, worst）。",
+      "ja_en": "best = a special form for \"number one\" (best, worst).",
+      "ms": "best = bentuk khas untuk yang teratas: best, worst."
+     },
+     "why": {
+      "en": "“ever” shows that this is a special form for number one: best, worst, so use “best”.",
+      "ja": "「ever」とあるので、「いちばん」の特別な形（best, worst）だとわかります。「best」を使います。",
+      "ja_en": "As it says \"ever\", we know it is a special form for \"number one\" (best, worst). Use \"best\".",
+      "ms": "“ever” menunjukkan bentuk khas untuk yang teratas: best, worst, jadi gunakan “best”."
+     }
+    },
+    {
+     "text": "goodest",
+     "meaning": {
+      "en": "goodest = not a fixed English phrase here.",
+      "ja": "goodest ＝ 英語の決まった言い方ではない。",
+      "ja_en": "goodest = not a set English expression.",
+      "ms": "goodest = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "better",
+     "meaning": {
+      "en": "better = a special form: good, better; bad, worse.",
+      "ja": "better ＝ 特別な形（good → better, bad → worse）。",
+      "ja_en": "better = a special form (good to better, bad to worse).",
+      "ms": "better = bentuk khas: good, better; bad, worse."
+     },
+     "why": {
+      "en": "“better” is for a special form: good, better; bad, worse. That does not fit “ever”.",
+      "ja": "「better」が表すのは特別な形（good → better, bad → worse）です。「ever」とは合いません。",
+      "ja_en": "What \"better\" expresses is a special form (good to better, bad to worse). It does not fit \"ever\".",
+      "ms": "“better” digunakan untuk bentuk khas: good, better; bad, worse. Itu tidak sesuai dengan “ever”."
+     }
+    }
+   ],
+   "corrected": "Last year was our best year ever.",
+   "rule": {
+    "en": "the + -est for short words, the most for long ones. Say in for a place or a team: the oldest shop in town. one of the best + plural noun.",
+    "ja": "短い言葉は the ＋ -est、長い言葉は the most です。場所やチームには in を使います（the oldest shop in town）。one of the best の後は複数形です。",
+    "ja_en": "Short words are the + -est, long words the most. Use in for places and teams (the oldest shop in town). After one of the best comes the plural.",
+    "ms": "the + -est untuk perkataan pendek, the most untuk yang panjang. Gunakan in untuk tempat atau pasukan: the oldest shop in town. one of the best + kata nama jamak."
+   }
+  },
+  {
+   "id": "cm-12",
+   "type": "build",
+   "band": 2,
+   "topic": "superlatives",
+   "context": "An old street",
+   "target": "It is the oldest shop in this street.",
+   "distractors": [
+    "most"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "the + -est for short words, the most for long ones. Say in for a place or a team: the oldest shop in town. one of the best + plural noun.",
+    "ja": "短い言葉は the ＋ -est、長い言葉は the most です。場所やチームには in を使います（the oldest shop in town）。one of the best の後は複数形です。",
+    "ja_en": "Short words are the + -est, long words the most. Use in for places and teams (the oldest shop in town). After one of the best comes the plural.",
+    "ms": "the + -est untuk perkataan pendek, the most untuk yang panjang. Gunakan in untuk tempat atau pasukan: the oldest shop in town. one of the best + kata nama jamak."
+   }
+  },
+  {
+   "id": "cm-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "superlatives",
+   "context": "A helpful colleague",
+   "prompt": "She is the most experienced person ___ our team.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = what goes with “the most experienced person”.",
+      "ja": "in ＝ 「the most experienced person」といっしょに使う形。",
+      "ja_en": "in = the form used together with \"the most experienced person\".",
+      "ms": "in = yang digunakan bersama “the most experienced person”."
+     },
+     "why": {
+      "en": "“the most experienced person” takes “in”. Learn the two together.",
+      "ja": "「the most experienced person」には「in」を使います。セットで覚えましょう。",
+      "ja_en": "\"the most experienced person\" uses \"in\". Learn them as a set.",
+      "ms": "“the most experienced person” menggunakan “in”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "than",
+     "meaning": {
+      "en": "than = does not go with “the most experienced person” here.",
+      "ja": "than ＝ ここでは「the most experienced person」といっしょに使わない。",
+      "ja_en": "than = not used together with \"the most experienced person\" here.",
+      "ms": "than = tidak digunakan bersama “the most experienced person” di sini."
+     },
+     "why": {
+      "en": "“the most experienced person” does not take “than” with this meaning.",
+      "ja": "この意味では「the most experienced person」に「than」を使いません。",
+      "ja_en": "With this meaning \"the most experienced person\" does not use \"than\".",
+      "ms": "“the most experienced person” tidak menggunakan “than” dengan maksud ini."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = does not go with “the most experienced person” here.",
+      "ja": "from ＝ ここでは「the most experienced person」といっしょに使わない。",
+      "ja_en": "from = not used together with \"the most experienced person\" here.",
+      "ms": "from = tidak digunakan bersama “the most experienced person” di sini."
+     },
+     "why": {
+      "en": "“the most experienced person” does not take “from” with this meaning.",
+      "ja": "この意味では「the most experienced person」に「from」を使いません。",
+      "ja_en": "With this meaning \"the most experienced person\" does not use \"from\".",
+      "ms": "“the most experienced person” tidak menggunakan “from” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the + -est for short words, the most for long ones. Say in for a place or a team: the oldest shop in town. one of the best + plural noun.",
+    "ja": "短い言葉は the ＋ -est、長い言葉は the most です。場所やチームには in を使います（the oldest shop in town）。one of the best の後は複数形です。",
+    "ja_en": "Short words are the + -est, long words the most. Use in for places and teams (the oldest shop in town). After one of the best comes the plural.",
+    "ms": "the + -est untuk perkataan pendek, the most untuk yang panjang. Gunakan in untuk tempat atau pasukan: the oldest shop in town. one of the best + kata nama jamak."
+   }
+  },
+  {
+   "id": "cm-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "superlatives",
+   "context": "After a great dinner",
+   "prompt": "That was the best meal I've ___ had.",
+   "options": [
+    {
+     "text": "ever",
+     "meaning": {
+      "en": "ever = what goes with “the best meal”.",
+      "ja": "ever ＝ 「the best meal」といっしょに使う形。",
+      "ja_en": "ever = the form used together with \"the best meal\".",
+      "ms": "ever = yang digunakan bersama “the best meal”."
+     },
+     "why": {
+      "en": "“the best meal” takes “ever”. Learn the two together.",
+      "ja": "「the best meal」には「ever」を使います。セットで覚えましょう。",
+      "ja_en": "\"the best meal\" uses \"ever\". Learn them as a set.",
+      "ms": "“the best meal” menggunakan “ever”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "never",
+     "meaning": {
+      "en": "never = does not go with “the best meal” here.",
+      "ja": "never ＝ ここでは「the best meal」といっしょに使わない。",
+      "ja_en": "never = not used together with \"the best meal\" here.",
+      "ms": "never = tidak digunakan bersama “the best meal” di sini."
+     },
+     "why": {
+      "en": "“the best meal” does not take “never” with this meaning.",
+      "ja": "この意味では「the best meal」に「never」を使いません。",
+      "ja_en": "With this meaning \"the best meal\" does not use \"never\".",
+      "ms": "“the best meal” tidak menggunakan “never” dengan maksud ini."
+     }
+    },
+    {
+     "text": "yet",
+     "meaning": {
+      "en": "yet = does not go with “the best meal” here.",
+      "ja": "yet ＝ ここでは「the best meal」といっしょに使わない。",
+      "ja_en": "yet = not used together with \"the best meal\" here.",
+      "ms": "yet = tidak digunakan bersama “the best meal” di sini."
+     },
+     "why": {
+      "en": "“the best meal” does not take “yet” with this meaning.",
+      "ja": "この意味では「the best meal」に「yet」を使いません。",
+      "ja_en": "With this meaning \"the best meal\" does not use \"yet\".",
+      "ms": "“the best meal” tidak menggunakan “yet” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "the + -est for short words, the most for long ones. Say in for a place or a team: the oldest shop in town. one of the best + plural noun.",
+    "ja": "短い言葉は the ＋ -est、長い言葉は the most です。場所やチームには in を使います（the oldest shop in town）。one of the best の後は複数形です。",
+    "ja_en": "Short words are the + -est, long words the most. Use in for places and teams (the oldest shop in town). After one of the best comes the plural.",
+    "ms": "the + -est untuk perkataan pendek, the most untuk yang panjang. Gunakan in untuk tempat atau pasukan: the oldest shop in town. one of the best + kata nama jamak."
+   }
+  },
+  {
+   "id": "cm-15",
+   "type": "fix",
+   "band": 4,
+   "topic": "superlatives",
+   "context": "Praising a driver",
+   "sentence": "He is one of the most careful [driver] we have.",
+   "options": [
+    {
+     "text": "drivers",
+     "meaning": {
+      "en": "drivers = what goes with “one of the most careful”.",
+      "ja": "drivers ＝ 「one of the most careful」といっしょに使う形。",
+      "ja_en": "drivers = the form used together with \"one of the most careful\".",
+      "ms": "drivers = yang digunakan bersama “one of the most careful”."
+     },
+     "why": {
+      "en": "“one of the most careful” takes “drivers”. Learn the two together.",
+      "ja": "「one of the most careful」には「drivers」を使います。セットで覚えましょう。",
+      "ja_en": "\"one of the most careful\" uses \"drivers\". Learn them as a set.",
+      "ms": "“one of the most careful” menggunakan “drivers”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "the driver",
+     "meaning": {
+      "en": "the driver = does not go with “one of the most careful” here.",
+      "ja": "the driver ＝ ここでは「one of the most careful」といっしょに使わない。",
+      "ja_en": "the driver = not used together with \"one of the most careful\" here.",
+      "ms": "the driver = tidak digunakan bersama “one of the most careful” di sini."
+     },
+     "why": {
+      "en": "“one of the most careful” does not take “the driver” with this meaning.",
+      "ja": "この意味では「one of the most careful」に「the driver」を使いません。",
+      "ja_en": "With this meaning \"one of the most careful\" does not use \"the driver\".",
+      "ms": "“one of the most careful” tidak menggunakan “the driver” dengan maksud ini."
+     }
+    },
+    {
+     "text": "a driver",
+     "meaning": {
+      "en": "a driver = does not go with “one of the most careful” here.",
+      "ja": "a driver ＝ ここでは「one of the most careful」といっしょに使わない。",
+      "ja_en": "a driver = not used together with \"one of the most careful\" here.",
+      "ms": "a driver = tidak digunakan bersama “one of the most careful” di sini."
+     },
+     "why": {
+      "en": "“one of the most careful” does not take “a driver” with this meaning.",
+      "ja": "この意味では「one of the most careful」に「a driver」を使いません。",
+      "ja_en": "With this meaning \"one of the most careful\" does not use \"a driver\".",
+      "ms": "“one of the most careful” tidak menggunakan “a driver” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "He is one of the most careful drivers we have.",
+   "rule": {
+    "en": "the + -est for short words, the most for long ones. Say in for a place or a team: the oldest shop in town. one of the best + plural noun.",
+    "ja": "短い言葉は the ＋ -est、長い言葉は the most です。場所やチームには in を使います（the oldest shop in town）。one of the best の後は複数形です。",
+    "ja_en": "Short words are the + -est, long words the most. Use in for places and teams (the oldest shop in town). After one of the best comes the plural.",
+    "ms": "the + -est untuk perkataan pendek, the most untuk yang panjang. Gunakan in untuk tempat atau pasukan: the oldest shop in town. one of the best + kata nama jamak."
+   }
+  },
+  {
+   "id": "cm-16",
+   "type": "choose",
+   "band": 2,
+   "topic": "as_as",
+   "context": "Two phones at one price",
+   "prompt": "This phone is ___ that one. They're both RM900.",
+   "options": [
+    {
+     "text": "as cheap as",
+     "meaning": {
+      "en": "as cheap as = the same level for two things.",
+      "ja": "as cheap as ＝ 2つが同じ程度。",
+      "ja_en": "as cheap as = two things at the same level.",
+      "ms": "as cheap as = tahap yang sama bagi dua benda."
+     },
+     "why": {
+      "en": "“both RM900” shows that this is the same level for two things, so use “as cheap as”.",
+      "ja": "「both RM900」とあるので、2つが同じ程度だとわかります。「as cheap as」を使います。",
+      "ja_en": "As it says \"both RM900\", we know it is two things at the same level. Use \"as cheap as\".",
+      "ms": "“both RM900” menunjukkan tahap yang sama bagi dua benda, jadi gunakan “as cheap as”."
+     }
+    },
+    {
+     "text": "cheaper than",
+     "meaning": {
+      "en": "cheaper than = a short word with -er, for comparing two.",
+      "ja": "cheaper than ＝ 2つをくらべる短い言葉（-er）。",
+      "ja_en": "cheaper than = a short word comparing two (-er).",
+      "ms": "cheaper than = perkataan pendek dengan -er, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“cheaper than” is for a short word with -er, for comparing two. That does not fit “both RM900”.",
+      "ja": "「cheaper than」が表すのは2つをくらべる短い言葉（-er）です。「both RM900」とは合いません。",
+      "ja_en": "What \"cheaper than\" expresses is a short word comparing two (-er). It does not fit \"both RM900\".",
+      "ms": "“cheaper than” digunakan untuk perkataan pendek dengan -er, untuk membandingkan dua. Itu tidak sesuai dengan “both RM900”."
+     }
+    },
+    {
+     "text": "as cheap than",
+     "meaning": {
+      "en": "as cheap than = not a fixed English phrase here.",
+      "ja": "as cheap than ＝ 英語の決まった言い方ではない。",
+      "ja_en": "as cheap than = not a set English expression.",
+      "ms": "as cheap than = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "as + plain word + as: as big as. not as ... as means less. the same ... as, but similar to and different from.",
+    "ja": "as ＋もとの形＋ as（as big as）。not as ... as は「〜ほど…ではない」。the same ... as ですが、similar to、different from です。",
+    "ja_en": "as + original form + as (as big as). not as ... as is \"not so ... as\". It is the same ... as, but similar to and different from.",
+    "ms": "as + perkataan asal + as: as big as. not as ... as bermaksud kurang. the same ... as, tetapi similar to dan different from."
+   }
+  },
+  {
+   "id": "cm-17",
+   "type": "choose",
+   "band": 2,
+   "topic": "as_as",
+   "context": "Comparing your English",
+   "prompt": "My English isn't as good ___ yours.",
+   "options": [
+    {
+     "text": "as",
+     "meaning": {
+      "en": "as = what goes with “as good”.",
+      "ja": "as ＝ 「as good」といっしょに使う形。",
+      "ja_en": "as = the form used together with \"as good\".",
+      "ms": "as = yang digunakan bersama “as good”."
+     },
+     "why": {
+      "en": "“as good” takes “as”. Learn the two together.",
+      "ja": "「as good」には「as」を使います。セットで覚えましょう。",
+      "ja_en": "\"as good\" uses \"as\". Learn them as a set.",
+      "ms": "“as good” menggunakan “as”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "than",
+     "meaning": {
+      "en": "than = does not go with “as good” here.",
+      "ja": "than ＝ ここでは「as good」といっしょに使わない。",
+      "ja_en": "than = not used together with \"as good\" here.",
+      "ms": "than = tidak digunakan bersama “as good” di sini."
+     },
+     "why": {
+      "en": "“as good” does not take “than” with this meaning.",
+      "ja": "この意味では「as good」に「than」を使いません。",
+      "ja_en": "With this meaning \"as good\" does not use \"than\".",
+      "ms": "“as good” tidak menggunakan “than” dengan maksud ini."
+     }
+    },
+    {
+     "text": "like",
+     "meaning": {
+      "en": "like = does not go with “as good” here.",
+      "ja": "like ＝ ここでは「as good」といっしょに使わない。",
+      "ja_en": "like = not used together with \"as good\" here.",
+      "ms": "like = tidak digunakan bersama “as good” di sini."
+     },
+     "why": {
+      "en": "“as good” does not take “like” with this meaning.",
+      "ja": "この意味では「as good」に「like」を使いません。",
+      "ja_en": "With this meaning \"as good\" does not use \"like\".",
+      "ms": "“as good” tidak menggunakan “like” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "as + plain word + as: as big as. not as ... as means less. the same ... as, but similar to and different from.",
+    "ja": "as ＋もとの形＋ as（as big as）。not as ... as は「〜ほど…ではない」。the same ... as ですが、similar to、different from です。",
+    "ja_en": "as + original form + as (as big as). not as ... as is \"not so ... as\". It is the same ... as, but similar to and different from.",
+    "ms": "as + perkataan asal + as: as big as. not as ... as bermaksud kurang. the same ... as, tetapi similar to dan different from."
+   }
+  },
+  {
+   "id": "cm-18",
+   "type": "fix",
+   "band": 2,
+   "topic": "as_as",
+   "context": "Two bags",
+   "sentence": "Your bag is the same size [than] mine.",
+   "options": [
+    {
+     "text": "as",
+     "meaning": {
+      "en": "as = what goes with “the same size”.",
+      "ja": "as ＝ 「the same size」といっしょに使う形。",
+      "ja_en": "as = the form used together with \"the same size\".",
+      "ms": "as = yang digunakan bersama “the same size”."
+     },
+     "why": {
+      "en": "“the same size” takes “as”. Learn the two together.",
+      "ja": "「the same size」には「as」を使います。セットで覚えましょう。",
+      "ja_en": "\"the same size\" uses \"as\". Learn them as a set.",
+      "ms": "“the same size” menggunakan “as”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = does not go with “the same size” here.",
+      "ja": "from ＝ ここでは「the same size」といっしょに使わない。",
+      "ja_en": "from = not used together with \"the same size\" here.",
+      "ms": "from = tidak digunakan bersama “the same size” di sini."
+     },
+     "why": {
+      "en": "“the same size” does not take “from” with this meaning.",
+      "ja": "この意味では「the same size」に「from」を使いません。",
+      "ja_en": "With this meaning \"the same size\" does not use \"from\".",
+      "ms": "“the same size” tidak menggunakan “from” dengan maksud ini."
+     }
+    },
+    {
+     "text": "like",
+     "meaning": {
+      "en": "like = does not go with “the same size” here.",
+      "ja": "like ＝ ここでは「the same size」といっしょに使わない。",
+      "ja_en": "like = not used together with \"the same size\" here.",
+      "ms": "like = tidak digunakan bersama “the same size” di sini."
+     },
+     "why": {
+      "en": "“the same size” does not take “like” with this meaning.",
+      "ja": "この意味では「the same size」に「like」を使いません。",
+      "ja_en": "With this meaning \"the same size\" does not use \"like\".",
+      "ms": "“the same size” tidak menggunakan “like” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "Your bag is the same size as mine.",
+   "rule": {
+    "en": "as + plain word + as: as big as. not as ... as means less. the same ... as, but similar to and different from.",
+    "ja": "as ＋もとの形＋ as（as big as）。not as ... as は「〜ほど…ではない」。the same ... as ですが、similar to、different from です。",
+    "ja_en": "as + original form + as (as big as). not as ... as is \"not so ... as\". It is the same ... as, but similar to and different from.",
+    "ms": "as + perkataan asal + as: as big as. not as ... as bermaksud kurang. the same ... as, tetapi similar to dan different from."
+   }
+  },
+  {
+   "id": "cm-19",
+   "type": "build",
+   "band": 2,
+   "topic": "as_as",
+   "context": "An urgent request",
+   "target": "Please reply as soon as possible.",
+   "distractors": [
+    "fast"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "as + plain word + as: as big as. not as ... as means less. the same ... as, but similar to and different from.",
+    "ja": "as ＋もとの形＋ as（as big as）。not as ... as は「〜ほど…ではない」。the same ... as ですが、similar to、different from です。",
+    "ja_en": "as + original form + as (as big as). not as ... as is \"not so ... as\". It is the same ... as, but similar to and different from.",
+    "ms": "as + perkataan asal + as: as big as. not as ... as bermaksud kurang. the same ... as, tetapi similar to dan different from."
+   }
+  },
+  {
+   "id": "cm-20",
+   "type": "choose",
+   "band": 3,
+   "topic": "as_as",
+   "context": "Two factories",
+   "prompt": "The new plant is twice ___ the old one.",
+   "options": [
+    {
+     "text": "as big as",
+     "meaning": {
+      "en": "as big as = what goes with “twice”.",
+      "ja": "as big as ＝ 「twice」といっしょに使う形。",
+      "ja_en": "as big as = the form used together with \"twice\".",
+      "ms": "as big as = yang digunakan bersama “twice”."
+     },
+     "why": {
+      "en": "“twice” takes “as big as”. Learn the two together.",
+      "ja": "「twice」には「as big as」を使います。セットで覚えましょう。",
+      "ja_en": "\"twice\" uses \"as big as\". Learn them as a set.",
+      "ms": "“twice” menggunakan “as big as”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "as bigger as",
+     "meaning": {
+      "en": "as bigger as = does not go with “twice” here.",
+      "ja": "as bigger as ＝ ここでは「twice」といっしょに使わない。",
+      "ja_en": "as bigger as = not used together with \"twice\" here.",
+      "ms": "as bigger as = tidak digunakan bersama “twice” di sini."
+     },
+     "why": {
+      "en": "“twice” does not take “as bigger as” with this meaning.",
+      "ja": "この意味では「twice」に「as bigger as」を使いません。",
+      "ja_en": "With this meaning \"twice\" does not use \"as bigger as\".",
+      "ms": "“twice” tidak menggunakan “as bigger as” dengan maksud ini."
+     }
+    },
+    {
+     "text": "as big than",
+     "meaning": {
+      "en": "as big than = does not go with “twice” here.",
+      "ja": "as big than ＝ ここでは「twice」といっしょに使わない。",
+      "ja_en": "as big than = not used together with \"twice\" here.",
+      "ms": "as big than = tidak digunakan bersama “twice” di sini."
+     },
+     "why": {
+      "en": "“twice” does not take “as big than” with this meaning.",
+      "ja": "この意味では「twice」に「as big than」を使いません。",
+      "ja_en": "With this meaning \"twice\" does not use \"as big than\".",
+      "ms": "“twice” tidak menggunakan “as big than” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "as + plain word + as: as big as. not as ... as means less. the same ... as, but similar to and different from.",
+    "ja": "as ＋もとの形＋ as（as big as）。not as ... as は「〜ほど…ではない」。the same ... as ですが、similar to、different from です。",
+    "ja_en": "as + original form + as (as big as). not as ... as is \"not so ... as\". It is the same ... as, but similar to and different from.",
+    "ms": "as + perkataan asal + as: as big as. not as ... as bermaksud kurang. the same ... as, tetapi similar to dan different from."
+   }
+  },
+  {
+   "id": "cm-21",
+   "type": "choose",
+   "band": 3,
+   "topic": "as_as",
+   "context": "Two company logos",
+   "prompt": "Their logo is very similar ___ ours.",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = what goes with “similar”.",
+      "ja": "to ＝ 「similar」といっしょに使う形。",
+      "ja_en": "to = the form used together with \"similar\".",
+      "ms": "to = yang digunakan bersama “similar”."
+     },
+     "why": {
+      "en": "“similar” takes “to”. Learn the two together.",
+      "ja": "「similar」には「to」を使います。セットで覚えましょう。",
+      "ja_en": "\"similar\" uses \"to\". Learn them as a set.",
+      "ms": "“similar” menggunakan “to”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = does not go with “similar” here.",
+      "ja": "with ＝ ここでは「similar」といっしょに使わない。",
+      "ja_en": "with = not used together with \"similar\" here.",
+      "ms": "with = tidak digunakan bersama “similar” di sini."
+     },
+     "why": {
+      "en": "“similar” does not take “with” with this meaning.",
+      "ja": "この意味では「similar」に「with」を使いません。",
+      "ja_en": "With this meaning \"similar\" does not use \"with\".",
+      "ms": "“similar” tidak menggunakan “with” dengan maksud ini."
+     }
+    },
+    {
+     "text": "as",
+     "meaning": {
+      "en": "as = does not go with “similar” here.",
+      "ja": "as ＝ ここでは「similar」といっしょに使わない。",
+      "ja_en": "as = not used together with \"similar\" here.",
+      "ms": "as = tidak digunakan bersama “similar” di sini."
+     },
+     "why": {
+      "en": "“similar” does not take “as” with this meaning.",
+      "ja": "この意味では「similar」に「as」を使いません。",
+      "ja_en": "With this meaning \"similar\" does not use \"as\".",
+      "ms": "“similar” tidak menggunakan “as” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "as + plain word + as: as big as. not as ... as means less. the same ... as, but similar to and different from.",
+    "ja": "as ＋もとの形＋ as（as big as）。not as ... as は「〜ほど…ではない」。the same ... as ですが、similar to、different from です。",
+    "ja_en": "as + original form + as (as big as). not as ... as is \"not so ... as\". It is the same ... as, but similar to and different from.",
+    "ms": "as + perkataan asal + as: as big as. not as ... as bermaksud kurang. the same ... as, tetapi similar to dan different from."
+   }
+  },
+  {
+   "id": "cm-22",
+   "type": "fix",
+   "band": 4,
+   "topic": "as_as",
+   "context": "Results below the plan",
+   "sentence": "Sales were not as high [than] we hoped.",
+   "options": [
+    {
+     "text": "as",
+     "meaning": {
+      "en": "as = what goes with “not as high”.",
+      "ja": "as ＝ 「not as high」といっしょに使う形。",
+      "ja_en": "as = the form used together with \"not as high\".",
+      "ms": "as = yang digunakan bersama “not as high”."
+     },
+     "why": {
+      "en": "“not as high” takes “as”. Learn the two together.",
+      "ja": "「not as high」には「as」を使います。セットで覚えましょう。",
+      "ja_en": "\"not as high\" uses \"as\". Learn them as a set.",
+      "ms": "“not as high” menggunakan “as”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = does not go with “not as high” here.",
+      "ja": "that ＝ ここでは「not as high」といっしょに使わない。",
+      "ja_en": "that = not used together with \"not as high\" here.",
+      "ms": "that = tidak digunakan bersama “not as high” di sini."
+     },
+     "why": {
+      "en": "“not as high” does not take “that” with this meaning.",
+      "ja": "この意味では「not as high」に「that」を使いません。",
+      "ja_en": "With this meaning \"not as high\" does not use \"that\".",
+      "ms": "“not as high” tidak menggunakan “that” dengan maksud ini."
+     }
+    },
+    {
+     "text": "like",
+     "meaning": {
+      "en": "like = does not go with “not as high” here.",
+      "ja": "like ＝ ここでは「not as high」といっしょに使わない。",
+      "ja_en": "like = not used together with \"not as high\" here.",
+      "ms": "like = tidak digunakan bersama “not as high” di sini."
+     },
+     "why": {
+      "en": "“not as high” does not take “like” with this meaning.",
+      "ja": "この意味では「not as high」に「like」を使いません。",
+      "ja_en": "With this meaning \"not as high\" does not use \"like\".",
+      "ms": "“not as high” tidak menggunakan “like” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "Sales were not as high as we hoped.",
+   "rule": {
+    "en": "as + plain word + as: as big as. not as ... as means less. the same ... as, but similar to and different from.",
+    "ja": "as ＋もとの形＋ as（as big as）。not as ... as は「〜ほど…ではない」。the same ... as ですが、similar to、different from です。",
+    "ja_en": "as + original form + as (as big as). not as ... as is \"not so ... as\". It is the same ... as, but similar to and different from.",
+    "ms": "as + perkataan asal + as: as big as. not as ... as bermaksud kurang. the same ... as, tetapi similar to dan different from."
+   }
+  },
+  {
+   "id": "cm-23",
+   "type": "choose",
+   "band": 2,
+   "topic": "er_or_est",
+   "context": "Two buildings",
+   "prompt": "This building is ___ than ours.",
+   "options": [
+    {
+     "text": "taller",
+     "meaning": {
+      "en": "taller = a short word with -er, for comparing two.",
+      "ja": "taller ＝ 2つをくらべる短い言葉（-er）。",
+      "ja_en": "taller = a short word comparing two (-er).",
+      "ms": "taller = perkataan pendek dengan -er, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“than ours” shows that this is a short word with -er, for comparing two, so use “taller”.",
+      "ja": "「than ours」とあるので、2つをくらべる短い言葉（-er）だとわかります。「taller」を使います。",
+      "ja_en": "As it says \"than ours\", we know it is a short word comparing two (-er). Use \"taller\".",
+      "ms": "“than ours” menunjukkan perkataan pendek dengan -er, untuk membandingkan dua, jadi gunakan “taller”."
+     }
+    },
+    {
+     "text": "tallest",
+     "meaning": {
+      "en": "tallest = one thing above all the others.",
+      "ja": "tallest ＝ 3つ以上の中でいちばん。",
+      "ja_en": "tallest = number one among three or more.",
+      "ms": "tallest = satu yang melebihi semua yang lain."
+     },
+     "why": {
+      "en": "“tallest” is for one thing above all the others. That does not fit “than ours”.",
+      "ja": "「tallest」が表すのは3つ以上の中でいちばんです。「than ours」とは合いません。",
+      "ja_en": "What \"tallest\" expresses is number one among three or more. It does not fit \"than ours\".",
+      "ms": "“tallest” digunakan untuk satu yang melebihi semua yang lain. Itu tidak sesuai dengan “than ours”."
+     }
+    },
+    {
+     "text": "the tallest",
+     "meaning": {
+      "en": "the tallest = one thing above all the others.",
+      "ja": "the tallest ＝ 3つ以上の中でいちばん。",
+      "ja_en": "the tallest = number one among three or more.",
+      "ms": "the tallest = satu yang melebihi semua yang lain."
+     },
+     "why": {
+      "en": "“the tallest” is for one thing above all the others. That does not fit “than ours”.",
+      "ja": "「the tallest」が表すのは3つ以上の中でいちばんです。「than ours」とは合いません。",
+      "ja_en": "What \"the tallest\" expresses is number one among three or more. It does not fit \"than ours\".",
+      "ms": "“the tallest” digunakan untuk satu yang melebihi semua yang lain. Itu tidak sesuai dengan “than ours”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Two things: -er or more, with than. Three or more: the -est or the most. fewer for things you can count, less for things you cannot.",
+    "ja": "2つなら -er か more と than、3つ以上なら the -est か the most です。fewer は数えられるもの、less は数えられないものです。",
+    "ja_en": "For two, -er or more with than; for three or more, the -est or the most. fewer is for countable things, less for uncountable.",
+    "ms": "Dua benda: -er atau more, dengan than. Tiga atau lebih: the -est atau the most. fewer untuk benda yang boleh dikira, less untuk yang tidak boleh."
+   }
+  },
+  {
+   "id": "cm-24",
+   "type": "choose",
+   "band": 2,
+   "topic": "er_or_est",
+   "context": "Three offers",
+   "prompt": "We got three offers, and this one is ___.",
+   "options": [
+    {
+     "text": "the lowest",
+     "meaning": {
+      "en": "the lowest = one thing above all the others.",
+      "ja": "the lowest ＝ 3つ以上の中でいちばん。",
+      "ja_en": "the lowest = number one among three or more.",
+      "ms": "the lowest = satu yang melebihi semua yang lain."
+     },
+     "why": {
+      "en": "“three offers” shows that this is one thing above all the others, so use “the lowest”.",
+      "ja": "「three offers」とあるので、3つ以上の中でいちばんだとわかります。「the lowest」を使います。",
+      "ja_en": "As it says \"three offers\", we know it is number one among three or more. Use \"the lowest\".",
+      "ms": "“three offers” menunjukkan satu yang melebihi semua yang lain, jadi gunakan “the lowest”."
+     }
+    },
+    {
+     "text": "lower than",
+     "meaning": {
+      "en": "lower than = a short word with -er, for comparing two.",
+      "ja": "lower than ＝ 2つをくらべる短い言葉（-er）。",
+      "ja_en": "lower than = a short word comparing two (-er).",
+      "ms": "lower than = perkataan pendek dengan -er, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“lower than” is for a short word with -er, for comparing two. That does not fit “three offers”.",
+      "ja": "「lower than」が表すのは2つをくらべる短い言葉（-er）です。「three offers」とは合いません。",
+      "ja_en": "What \"lower than\" expresses is a short word comparing two (-er). It does not fit \"three offers\".",
+      "ms": "“lower than” digunakan untuk perkataan pendek dengan -er, untuk membandingkan dua. Itu tidak sesuai dengan “three offers”."
+     }
+    },
+    {
+     "text": "the most low",
+     "meaning": {
+      "en": "the most low = not a fixed English phrase here.",
+      "ja": "the most low ＝ 英語の決まった言い方ではない。",
+      "ja_en": "the most low = not a set English expression.",
+      "ms": "the most low = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Two things: -er or more, with than. Three or more: the -est or the most. fewer for things you can count, less for things you cannot.",
+    "ja": "2つなら -er か more と than、3つ以上なら the -est か the most です。fewer は数えられるもの、less は数えられないものです。",
+    "ja_en": "For two, -er or more with than; for three or more, the -est or the most. fewer is for countable things, less for uncountable.",
+    "ms": "Dua benda: -er atau more, dengan than. Tiga atau lebih: the -est atau the most. fewer untuk benda yang boleh dikira, less untuk yang tidak boleh."
+   }
+  },
+  {
+   "id": "cm-25",
+   "type": "fix",
+   "band": 3,
+   "topic": "er_or_est",
+   "context": "Good sales",
+   "sentence": "Sales are [highest] than last year.",
+   "options": [
+    {
+     "text": "higher",
+     "meaning": {
+      "en": "higher = a short word with -er, for comparing two.",
+      "ja": "higher ＝ 2つをくらべる短い言葉（-er）。",
+      "ja_en": "higher = a short word comparing two (-er).",
+      "ms": "higher = perkataan pendek dengan -er, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“than last year” shows that this is a short word with -er, for comparing two, so use “higher”.",
+      "ja": "「than last year」とあるので、2つをくらべる短い言葉（-er）だとわかります。「higher」を使います。",
+      "ja_en": "As it says \"than last year\", we know it is a short word comparing two (-er). Use \"higher\".",
+      "ms": "“than last year” menunjukkan perkataan pendek dengan -er, untuk membandingkan dua, jadi gunakan “higher”."
+     }
+    },
+    {
+     "text": "more high",
+     "meaning": {
+      "en": "more high = not a fixed English phrase here.",
+      "ja": "more high ＝ 英語の決まった言い方ではない。",
+      "ja_en": "more high = not a set English expression.",
+      "ms": "more high = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "as high",
+     "meaning": {
+      "en": "as high = not a fixed English phrase here.",
+      "ja": "as high ＝ 英語の決まった言い方ではない。",
+      "ja_en": "as high = not a set English expression.",
+      "ms": "as high = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "Sales are higher than last year.",
+   "rule": {
+    "en": "Two things: -er or more, with than. Three or more: the -est or the most. fewer for things you can count, less for things you cannot.",
+    "ja": "2つなら -er か more と than、3つ以上なら the -est か the most です。fewer は数えられるもの、less は数えられないものです。",
+    "ja_en": "For two, -er or more with than; for three or more, the -est or the most. fewer is for countable things, less for uncountable.",
+    "ms": "Dua benda: -er atau more, dengan than. Tiga atau lebih: the -est atau the most. fewer untuk benda yang boleh dikira, less untuk yang tidak boleh."
+   }
+  },
+  {
+   "id": "cm-26",
+   "type": "choose",
+   "band": 3,
+   "topic": "er_or_est",
+   "context": "A quiet morning",
+   "prompt": "There are ___ visitors today than yesterday.",
+   "options": [
+    {
+     "text": "fewer",
+     "meaning": {
+      "en": "fewer = a smaller number of things you can count.",
+      "ja": "fewer ＝ 数えられるものがより少ない。",
+      "ja_en": "fewer = fewer countable things.",
+      "ms": "fewer = bilangan lebih kecil bagi benda yang boleh dikira."
+     },
+     "why": {
+      "en": "“visitors today than” shows that this is a smaller number of things you can count, so use “fewer”.",
+      "ja": "「visitors today than」とあるので、数えられるものがより少ないだとわかります。「fewer」を使います。",
+      "ja_en": "As it says \"visitors today than\", we know it is fewer countable things. Use \"fewer\".",
+      "ms": "“visitors today than” menunjukkan bilangan lebih kecil bagi benda yang boleh dikira, jadi gunakan “fewer”."
+     }
+    },
+    {
+     "text": "less",
+     "meaning": {
+      "en": "less = a smaller amount of something you cannot count.",
+      "ja": "less ＝ 数えられないものがより少ない。",
+      "ja_en": "less = less of an uncountable thing.",
+      "ms": "less = jumlah lebih kecil bagi benda yang tidak boleh dikira."
+     },
+     "why": {
+      "en": "“less” is for a smaller amount of something you cannot count. That does not fit “visitors today than”.",
+      "ja": "「less」が表すのは数えられないものがより少ないです。「visitors today than」とは合いません。",
+      "ja_en": "What \"less\" expresses is less of an uncountable thing. It does not fit \"visitors today than\".",
+      "ms": "“less” digunakan untuk jumlah lebih kecil bagi benda yang tidak boleh dikira. Itu tidak sesuai dengan “visitors today than”."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = the word alone, with nothing compared.",
+      "ja": "few ＝ くらべていない、もとの形。",
+      "ja_en": "few = the original form, not comparing.",
+      "ms": "few = perkataan asal, tanpa perbandingan."
+     },
+     "why": {
+      "en": "“few” is for the word alone, with nothing compared. That does not fit “visitors today than”.",
+      "ja": "「few」が表すのはくらべていない、もとの形です。「visitors today than」とは合いません。",
+      "ja_en": "What \"few\" expresses is the original form, not comparing. It does not fit \"visitors today than\".",
+      "ms": "“few” digunakan untuk perkataan asal, tanpa perbandingan. Itu tidak sesuai dengan “visitors today than”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Two things: -er or more, with than. Three or more: the -est or the most. fewer for things you can count, less for things you cannot.",
+    "ja": "2つなら -er か more と than、3つ以上なら the -est か the most です。fewer は数えられるもの、less は数えられないものです。",
+    "ja_en": "For two, -er or more with than; for three or more, the -est or the most. fewer is for countable things, less for uncountable.",
+    "ms": "Dua benda: -er atau more, dengan than. Tiga atau lebih: the -est atau the most. fewer untuk benda yang boleh dikira, less untuk yang tidak boleh."
+   }
+  },
+  {
+   "id": "cm-27",
+   "type": "build",
+   "band": 3,
+   "topic": "er_or_est",
+   "context": "A quiet day",
+   "target": "Today is less busy than yesterday.",
+   "distractors": [
+    "few"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Two things: -er or more, with than. Three or more: the -est or the most. fewer for things you can count, less for things you cannot.",
+    "ja": "2つなら -er か more と than、3つ以上なら the -est か the most です。fewer は数えられるもの、less は数えられないものです。",
+    "ja_en": "For two, -er or more with than; for three or more, the -est or the most. fewer is for countable things, less for uncountable.",
+    "ms": "Dua benda: -er atau more, dengan than. Tiga atau lebih: the -est atau the most. fewer untuk benda yang boleh dikira, less untuk yang tidak boleh."
+   }
+  },
+  {
+   "id": "cm-28",
+   "type": "choose",
+   "band": 3,
+   "topic": "er_or_est",
+   "context": "Two rooms",
+   "prompt": "The two rooms are ___ size.",
+   "options": [
+    {
+     "text": "the same",
+     "meaning": {
+      "en": "the same = what goes with “size”.",
+      "ja": "the same ＝ 「size」といっしょに使う形。",
+      "ja_en": "the same = the form used together with \"size\".",
+      "ms": "the same = yang digunakan bersama “size”."
+     },
+     "why": {
+      "en": "“size” takes “the same”. Learn the two together.",
+      "ja": "「size」には「the same」を使います。セットで覚えましょう。",
+      "ja_en": "\"size\" uses \"the same\". Learn them as a set.",
+      "ms": "“size” menggunakan “the same”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "same",
+     "meaning": {
+      "en": "same = does not go with “size” here.",
+      "ja": "same ＝ ここでは「size」といっしょに使わない。",
+      "ja_en": "same = not used together with \"size\" here.",
+      "ms": "same = tidak digunakan bersama “size” di sini."
+     },
+     "why": {
+      "en": "“size” does not take “same” with this meaning.",
+      "ja": "この意味では「size」に「same」を使いません。",
+      "ja_en": "With this meaning \"size\" does not use \"same\".",
+      "ms": "“size” tidak menggunakan “same” dengan maksud ini."
+     }
+    },
+    {
+     "text": "as same",
+     "meaning": {
+      "en": "as same = does not go with “size” here.",
+      "ja": "as same ＝ ここでは「size」といっしょに使わない。",
+      "ja_en": "as same = not used together with \"size\" here.",
+      "ms": "as same = tidak digunakan bersama “size” di sini."
+     },
+     "why": {
+      "en": "“size” does not take “as same” with this meaning.",
+      "ja": "この意味では「size」に「as same」を使いません。",
+      "ja_en": "With this meaning \"size\" does not use \"as same\".",
+      "ms": "“size” tidak menggunakan “as same” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Two things: -er or more, with than. Three or more: the -est or the most. fewer for things you can count, less for things you cannot.",
+    "ja": "2つなら -er か more と than、3つ以上なら the -est か the most です。fewer は数えられるもの、less は数えられないものです。",
+    "ja_en": "For two, -er or more with than; for three or more, the -est or the most. fewer is for countable things, less for uncountable.",
+    "ms": "Dua benda: -er atau more, dengan than. Tiga atau lebih: the -est atau the most. fewer untuk benda yang boleh dikira, less untuk yang tidak boleh."
+   }
+  },
+  {
+   "id": "cm-29",
+   "type": "choose",
+   "band": 4,
+   "topic": "er_or_est",
+   "context": "Last line of a notice",
+   "prompt": "For ___ information, please call this number.",
+   "options": [
+    {
+     "text": "further",
+     "meaning": {
+      "en": "further = more, in formal English.",
+      "ja": "further ＝ 「さらに・もっと」のかたい言い方。",
+      "ja_en": "further = a formal way to say \"further, more\".",
+      "ms": "further = lagi, dalam bahasa Inggeris formal."
+     },
+     "why": {
+      "en": "“information” shows that this is more, in formal English, so use “further”.",
+      "ja": "「information」とあるので、「さらに・もっと」のかたい言い方だとわかります。「further」を使います。",
+      "ja_en": "As it says \"information\", we know it is a formal way to say \"further, more\". Use \"further\".",
+      "ms": "“information” menunjukkan lagi, dalam bahasa Inggeris formal, jadi gunakan “further”."
+     }
+    },
+    {
+     "text": "farther",
+     "meaning": {
+      "en": "farther = a longer distance.",
+      "ja": "farther ＝ より遠いこと。",
+      "ja_en": "farther = being farther away.",
+      "ms": "farther = jarak yang lebih jauh."
+     },
+     "why": {
+      "en": "“farther” is for a longer distance. That does not fit “information”.",
+      "ja": "「farther」が表すのはより遠いことです。「information」とは合いません。",
+      "ja_en": "What \"farther\" expresses is being farther away. It does not fit \"information\".",
+      "ms": "“farther” digunakan untuk jarak yang lebih jauh. Itu tidak sesuai dengan “information”."
+     }
+    },
+    {
+     "text": "more far",
+     "meaning": {
+      "en": "more far = not a fixed English phrase here.",
+      "ja": "more far ＝ 英語の決まった言い方ではない。",
+      "ja_en": "more far = not a set English expression.",
+      "ms": "more far = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Two things: -er or more, with than. Three or more: the -est or the most. fewer for things you can count, less for things you cannot.",
+    "ja": "2つなら -er か more と than、3つ以上なら the -est か the most です。fewer は数えられるもの、less は数えられないものです。",
+    "ja_en": "For two, -er or more with than; for three or more, the -est or the most. fewer is for countable things, less for uncountable.",
+    "ms": "Dua benda: -er atau more, dengan than. Tiga atau lebih: the -est atau the most. fewer untuk benda yang boleh dikira, less untuk yang tidak boleh."
+   }
+  },
+  {
+   "id": "cm-30",
+   "type": "choose",
+   "band": 3,
+   "topic": "how_much",
+   "context": "A better road",
+   "prompt": "The new road is ___ shorter. We save an hour.",
+   "options": [
+    {
+     "text": "much",
+     "meaning": {
+      "en": "much = a big difference, before -er or more.",
+      "ja": "much ＝ 大きな差（-er や more の前）。",
+      "ja_en": "much = a large difference (before -er or more).",
+      "ms": "much = perbezaan besar, sebelum -er atau more."
+     },
+     "why": {
+      "en": "“We save an hour” shows that this is a big difference, before -er or more, so use “much”.",
+      "ja": "「We save an hour」とあるので、大きな差（-er や more の前）だとわかります。「much」を使います。",
+      "ja_en": "As it says \"We save an hour\", we know it is a large difference (before -er or more). Use \"much\".",
+      "ms": "“We save an hour” menunjukkan perbezaan besar, sebelum -er atau more, jadi gunakan “much”."
+     }
+    },
+    {
+     "text": "very",
+     "meaning": {
+      "en": "very = a strong degree, but not before -er or more.",
+      "ja": "very ＝ 強い程度（-er や more の前には使わない）。",
+      "ja_en": "very = a strong degree (not used before -er or more).",
+      "ms": "very = tahap yang kuat, tetapi bukan sebelum -er atau more."
+     },
+     "why": {
+      "en": "“very” is for a strong degree, but not before -er or more. That does not fit “We save an hour”.",
+      "ja": "「very」が表すのは強い程度（-er や more の前には使わない）です。「We save an hour」とは合いません。",
+      "ja_en": "What \"very\" expresses is a strong degree (not used before -er or more). It does not fit \"We save an hour\".",
+      "ms": "“very” digunakan untuk tahap yang kuat, tetapi bukan sebelum -er atau more. Itu tidak sesuai dengan “We save an hour”."
+     }
+    },
+    {
+     "text": "more",
+     "meaning": {
+      "en": "more = not a fixed English phrase here.",
+      "ja": "more ＝ 英語の決まった言い方ではない。",
+      "ja_en": "more = not a set English expression.",
+      "ms": "more = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Big: much or far (much better). Small: slightly or a bit. Never very better. Two changes together: the sooner, the better. Before the best: by far.",
+    "ja": "大きな差は much / far（much better）、小さな差は slightly / a bit。very better とは言いません。いっしょに変わる2つ：the sooner, the better。the best の前には by far です。",
+    "ja_en": "A large difference is much / far (much better), a small one slightly / a bit. We do not say very better. Two changing together: the sooner, the better. Before the best, by far.",
+    "ms": "Besar: much atau far (much better). Kecil: slightly atau a bit. Jangan kata very better. Dua perubahan bersama: the sooner, the better. Sebelum the best: by far."
+   }
+  },
+  {
+   "id": "cm-31",
+   "type": "choose",
+   "band": 3,
+   "topic": "how_much",
+   "context": "Two printers at nearly the same price",
+   "prompt": "The black one is ___ cheaper, only RM5 less.",
+   "options": [
+    {
+     "text": "slightly",
+     "meaning": {
+      "en": "slightly = a small difference, before -er or more.",
+      "ja": "slightly ＝ 小さな差（-er や more の前）。",
+      "ja_en": "slightly = a small difference (before -er or more).",
+      "ms": "slightly = perbezaan kecil, sebelum -er atau more."
+     },
+     "why": {
+      "en": "“only RM5 less” shows that this is a small difference, before -er or more, so use “slightly”.",
+      "ja": "「only RM5 less」とあるので、小さな差（-er や more の前）だとわかります。「slightly」を使います。",
+      "ja_en": "As it says \"only RM5 less\", we know it is a small difference (before -er or more). Use \"slightly\".",
+      "ms": "“only RM5 less” menunjukkan perbezaan kecil, sebelum -er atau more, jadi gunakan “slightly”."
+     }
+    },
+    {
+     "text": "very",
+     "meaning": {
+      "en": "very = a strong degree, but not before -er or more.",
+      "ja": "very ＝ 強い程度（-er や more の前には使わない）。",
+      "ja_en": "very = a strong degree (not used before -er or more).",
+      "ms": "very = tahap yang kuat, tetapi bukan sebelum -er atau more."
+     },
+     "why": {
+      "en": "“very” is for a strong degree, but not before -er or more. That does not fit “only RM5 less”.",
+      "ja": "「very」が表すのは強い程度（-er や more の前には使わない）です。「only RM5 less」とは合いません。",
+      "ja_en": "What \"very\" expresses is a strong degree (not used before -er or more). It does not fit \"only RM5 less\".",
+      "ms": "“very” digunakan untuk tahap yang kuat, tetapi bukan sebelum -er atau more. Itu tidak sesuai dengan “only RM5 less”."
+     }
+    },
+    {
+     "text": "too",
+     "meaning": {
+      "en": "too = more than is good.",
+      "ja": "too ＝ ちょうどよい程度をこえていること。",
+      "ja_en": "too = an excessive degree.",
+      "ms": "too = lebih daripada yang sepatutnya."
+     },
+     "why": {
+      "en": "“too” is for more than is good. That does not fit “only RM5 less”.",
+      "ja": "「too」が表すのはちょうどよい程度をこえていることです。「only RM5 less」とは合いません。",
+      "ja_en": "What \"too\" expresses is an excessive degree. It does not fit \"only RM5 less\".",
+      "ms": "“too” digunakan untuk lebih daripada yang sepatutnya. Itu tidak sesuai dengan “only RM5 less”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Big: much or far (much better). Small: slightly or a bit. Never very better. Two changes together: the sooner, the better. Before the best: by far.",
+    "ja": "大きな差は much / far（much better）、小さな差は slightly / a bit。very better とは言いません。いっしょに変わる2つ：the sooner, the better。the best の前には by far です。",
+    "ja_en": "A large difference is much / far (much better), a small one slightly / a bit. We do not say very better. Two changing together: the sooner, the better. Before the best, by far.",
+    "ms": "Besar: much atau far (much better). Kecil: slightly atau a bit. Jangan kata very better. Dua perubahan bersama: the sooner, the better. Sebelum the best: by far."
+   }
+  },
+  {
+   "id": "cm-32",
+   "type": "fix",
+   "band": 3,
+   "topic": "how_much",
+   "context": "Checking a second draft",
+   "sentence": "Your second draft is [very] better. Well done!",
+   "options": [
+    {
+     "text": "much",
+     "meaning": {
+      "en": "much = a big difference, before -er or more.",
+      "ja": "much ＝ 大きな差（-er や more の前）。",
+      "ja_en": "much = a large difference (before -er or more).",
+      "ms": "much = perbezaan besar, sebelum -er atau more."
+     },
+     "why": {
+      "en": "“Well done!” shows that this is a big difference, before -er or more, so use “much”.",
+      "ja": "「Well done!」とあるので、大きな差（-er や more の前）だとわかります。「much」を使います。",
+      "ja_en": "As it says \"Well done!\", we know it is a large difference (before -er or more). Use \"much\".",
+      "ms": "“Well done!” menunjukkan perbezaan besar, sebelum -er atau more, jadi gunakan “much”."
+     }
+    },
+    {
+     "text": "more",
+     "meaning": {
+      "en": "more = not a fixed English phrase here.",
+      "ja": "more ＝ 英語の決まった言い方ではない。",
+      "ja_en": "more = not a set English expression.",
+      "ms": "more = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "too",
+     "meaning": {
+      "en": "too = more than is good.",
+      "ja": "too ＝ ちょうどよい程度をこえていること。",
+      "ja_en": "too = an excessive degree.",
+      "ms": "too = lebih daripada yang sepatutnya."
+     },
+     "why": {
+      "en": "“too” is for more than is good. That does not fit “Well done!”.",
+      "ja": "「too」が表すのはちょうどよい程度をこえていることです。「Well done!」とは合いません。",
+      "ja_en": "What \"too\" expresses is an excessive degree. It does not fit \"Well done!\".",
+      "ms": "“too” digunakan untuk lebih daripada yang sepatutnya. Itu tidak sesuai dengan “Well done!”."
+     }
+    }
+   ],
+   "corrected": "Your second draft is much better. Well done!",
+   "rule": {
+    "en": "Big: much or far (much better). Small: slightly or a bit. Never very better. Two changes together: the sooner, the better. Before the best: by far.",
+    "ja": "大きな差は much / far（much better）、小さな差は slightly / a bit。very better とは言いません。いっしょに変わる2つ：the sooner, the better。the best の前には by far です。",
+    "ja_en": "A large difference is much / far (much better), a small one slightly / a bit. We do not say very better. Two changing together: the sooner, the better. Before the best, by far.",
+    "ms": "Besar: much atau far (much better). Kecil: slightly atau a bit. Jangan kata very better. Dua perubahan bersama: the sooner, the better. Sebelum the best: by far."
+   }
+  },
+  {
+   "id": "cm-33",
+   "type": "choose",
+   "band": 4,
+   "topic": "how_much",
+   "context": "Waiting too long to book",
+   "prompt": "The longer we wait, ___ it gets.",
+   "options": [
+    {
+     "text": "the more expensive",
+     "meaning": {
+      "en": "the more expensive = two things that change together.",
+      "ja": "the more expensive ＝ いっしょに変わる2つのこと。",
+      "ja_en": "the more expensive = two things changing together.",
+      "ms": "the more expensive = dua perkara yang berubah bersama."
+     },
+     "why": {
+      "en": "“The longer we wait” shows that this is two things that change together, so use “the more expensive”.",
+      "ja": "「The longer we wait」とあるので、いっしょに変わる2つのことだとわかります。「the more expensive」を使います。",
+      "ja_en": "As it says \"The longer we wait\", we know it is two things changing together. Use \"the more expensive\".",
+      "ms": "“The longer we wait” menunjukkan dua perkara yang berubah bersama, jadi gunakan “the more expensive”."
+     }
+    },
+    {
+     "text": "more expensive",
+     "meaning": {
+      "en": "more expensive = a long word with more, for comparing two.",
+      "ja": "more expensive ＝ 2つをくらべる長い言葉（more）。",
+      "ja_en": "more expensive = a long word comparing two (more).",
+      "ms": "more expensive = perkataan panjang dengan more, untuk membandingkan dua."
+     },
+     "why": {
+      "en": "“more expensive” is for a long word with more, for comparing two. That does not fit “The longer we wait”.",
+      "ja": "「more expensive」が表すのは2つをくらべる長い言葉（more）です。「The longer we wait」とは合いません。",
+      "ja_en": "What \"more expensive\" expresses is a long word comparing two (more). It does not fit \"The longer we wait\".",
+      "ms": "“more expensive” digunakan untuk perkataan panjang dengan more, untuk membandingkan dua. Itu tidak sesuai dengan “The longer we wait”."
+     }
+    },
+    {
+     "text": "the most expensive",
+     "meaning": {
+      "en": "the most expensive = one thing above all the others.",
+      "ja": "the most expensive ＝ いちばんのもの。",
+      "ja_en": "the most expensive = the number one.",
+      "ms": "the most expensive = satu yang melebihi semua yang lain."
+     },
+     "why": {
+      "en": "“the most expensive” is for one thing above all the others. That does not fit “The longer we wait”.",
+      "ja": "「the most expensive」が表すのはいちばんのものです。「The longer we wait」とは合いません。",
+      "ja_en": "What \"the most expensive\" expresses is the number one. It does not fit \"The longer we wait\".",
+      "ms": "“the most expensive” digunakan untuk satu yang melebihi semua yang lain. Itu tidak sesuai dengan “The longer we wait”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Big: much or far (much better). Small: slightly or a bit. Never very better. Two changes together: the sooner, the better. Before the best: by far.",
+    "ja": "大きな差は much / far（much better）、小さな差は slightly / a bit。very better とは言いません。いっしょに変わる2つ：the sooner, the better。the best の前には by far です。",
+    "ja_en": "A large difference is much / far (much better), a small one slightly / a bit. We do not say very better. Two changing together: the sooner, the better. Before the best, by far.",
+    "ms": "Besar: much atau far (much better). Kecil: slightly atau a bit. Jangan kata very better. Dua perubahan bersama: the sooner, the better. Sebelum the best: by far."
+   }
+  },
+  {
+   "id": "cm-34",
+   "type": "build",
+   "band": 4,
+   "topic": "how_much",
+   "context": "Starting early",
+   "target": "The sooner we start, the better.",
+   "distractors": [
+    "best"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Big: much or far (much better). Small: slightly or a bit. Never very better. Two changes together: the sooner, the better. Before the best: by far.",
+    "ja": "大きな差は much / far（much better）、小さな差は slightly / a bit。very better とは言いません。いっしょに変わる2つ：the sooner, the better。the best の前には by far です。",
+    "ja_en": "A large difference is much / far (much better), a small one slightly / a bit. We do not say very better. Two changing together: the sooner, the better. Before the best, by far.",
+    "ms": "Besar: much atau far (much better). Kecil: slightly atau a bit. Jangan kata very better. Dua perubahan bersama: the sooner, the better. Sebelum the best: by far."
+   }
+  },
+  {
+   "id": "cm-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "how_much",
+   "context": "This year and last year",
+   "prompt": "Costs were low this year ___ last year.",
+   "options": [
+    {
+     "text": "compared with",
+     "meaning": {
+      "en": "compared with = two things looked at side by side.",
+      "ja": "compared with ＝ 2つをならべてくらべること。",
+      "ja_en": "compared with = comparing two things side by side.",
+      "ms": "compared with = dua perkara yang dilihat bersebelahan."
+     },
+     "why": {
+      "en": "“low this year” shows that this is two things looked at side by side, so use “compared with”.",
+      "ja": "「low this year」とあるので、2つをならべてくらべることだとわかります。「compared with」を使います。",
+      "ja_en": "As it says \"low this year\", we know it is comparing two things side by side. Use \"compared with\".",
+      "ms": "“low this year” menunjukkan dua perkara yang dilihat bersebelahan, jadi gunakan “compared with”."
+     }
+    },
+    {
+     "text": "than",
+     "meaning": {
+      "en": "than = the second thing, but only after -er, more or less.",
+      "ja": "than ＝ くらべる相手（-er, more, less の後だけ）。",
+      "ja_en": "than = the thing compared with (only after -er, more, less).",
+      "ms": "than = perkara kedua, tetapi hanya selepas -er, more atau less."
+     },
+     "why": {
+      "en": "“than” is for the second thing, but only after -er, more or less. That does not fit “low this year”.",
+      "ja": "「than」が表すのはくらべる相手（-er, more, less の後だけ）です。「low this year」とは合いません。",
+      "ja_en": "What \"than\" expresses is the thing compared with (only after -er, more, less). It does not fit \"low this year\".",
+      "ms": "“than” digunakan untuk perkara kedua, tetapi hanya selepas -er, more atau less. Itu tidak sesuai dengan “low this year”."
+     }
+    },
+    {
+     "text": "as",
+     "meaning": {
+      "en": "as = not a fixed English phrase here.",
+      "ja": "as ＝ 英語の決まった言い方ではない。",
+      "ja_en": "as = not a set English expression.",
+      "ms": "as = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Big: much or far (much better). Small: slightly or a bit. Never very better. Two changes together: the sooner, the better. Before the best: by far.",
+    "ja": "大きな差は much / far（much better）、小さな差は slightly / a bit。very better とは言いません。いっしょに変わる2つ：the sooner, the better。the best の前には by far です。",
+    "ja_en": "A large difference is much / far (much better), a small one slightly / a bit. We do not say very better. Two changing together: the sooner, the better. Before the best, by far.",
+    "ms": "Besar: much atau far (much better). Kecil: slightly atau a bit. Jangan kata very better. Dua perubahan bersama: the sooner, the better. Sebelum the best: by far."
+   }
+  },
+  {
+   "id": "cm-36",
+   "type": "choose",
+   "band": 4,
+   "topic": "how_much",
+   "context": "Many offers, one winner",
+   "prompt": "This is ___ the best offer we've had. Let's take it.",
+   "options": [
+    {
+     "text": "by far",
+     "meaning": {
+      "en": "by far = a very big lead over all the others.",
+      "ja": "by far ＝ ほかを大きく引きはなすこと。",
+      "ja_en": "by far = being far ahead of the others.",
+      "ms": "by far = jauh mendahului yang lain."
+     },
+     "why": {
+      "en": "“the best offer” shows that this is a very big lead over all the others, so use “by far”.",
+      "ja": "「the best offer」とあるので、ほかを大きく引きはなすことだとわかります。「by far」を使います。",
+      "ja_en": "As it says \"the best offer\", we know it is being far ahead of the others. Use \"by far\".",
+      "ms": "“the best offer” menunjukkan jauh mendahului yang lain, jadi gunakan “by far”."
+     }
+    },
+    {
+     "text": "very",
+     "meaning": {
+      "en": "very = a strong degree, but not before -er or more.",
+      "ja": "very ＝ 強い程度（-er や more の前には使わない）。",
+      "ja_en": "very = a strong degree (not used before -er or more).",
+      "ms": "very = tahap yang kuat, tetapi bukan sebelum -er atau more."
+     },
+     "why": {
+      "en": "“very” is for a strong degree, but not before -er or more. That does not fit “the best offer”.",
+      "ja": "「very」が表すのは強い程度（-er や more の前には使わない）です。「the best offer」とは合いません。",
+      "ja_en": "What \"very\" expresses is a strong degree (not used before -er or more). It does not fit \"the best offer\".",
+      "ms": "“very” digunakan untuk tahap yang kuat, tetapi bukan sebelum -er atau more. Itu tidak sesuai dengan “the best offer”."
+     }
+    },
+    {
+     "text": "more",
+     "meaning": {
+      "en": "more = not a fixed English phrase here.",
+      "ja": "more ＝ 英語の決まった言い方ではない。",
+      "ja_en": "more = not a set English expression.",
+      "ms": "more = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Big: much or far (much better). Small: slightly or a bit. Never very better. Two changes together: the sooner, the better. Before the best: by far.",
+    "ja": "大きな差は much / far（much better）、小さな差は slightly / a bit。very better とは言いません。いっしょに変わる2つ：the sooner, the better。the best の前には by far です。",
+    "ja_en": "A large difference is much / far (much better), a small one slightly / a bit. We do not say very better. Two changing together: the sooner, the better. Before the best, by far.",
+    "ms": "Besar: much atau far (much better). Kecil: slightly atau a bit. Jangan kata very better. Dua perubahan bersama: the sooner, the better. Sebelum the best: by far."
+   }
+  }
+ ]
+}

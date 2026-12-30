@@ -322,6 +322,8 @@ const READING: Record<Band, number[]> = { 1: [6], 2: [6, 7], 3: [6, 7], 4: [7, 6
 function candidates(kind: PartKind, minutes: number, c: Ctx): Cand[] {
   const { pool, learner } = c;
   const { level } = c.plan.options;
+  // What the learner got wrong keeps its share of the draw however many packs there are.
+  const weak = Math.max(4, pool.grammar.length / 4);
   const task = (id: TaskId, weight = 1): Cand => ({ key: `task:${id}`, weight, step: () => cardStep(id, minutes, c) });
   const game = (id: string, weight = 1): Cand[] => (pool.games.includes(id) ? [{ key: `game:${id}`, weight, step: () => ({ kind: 'game', game: id }) }] : []);
   const exam = (parts: number[], weight = 1): Cand[] =>
@@ -348,7 +350,7 @@ function candidates(kind: PartKind, minutes: number, c: Ctx): Cand[] {
       return [
         ...pool.grammar
           .filter((p) => mode === 'mix' || p.bands.includes(Number(mode) as Band))
-          .map((p): Cand => ({ key: `grammar:${p.id}`, weight: learner.weakPacks.includes(p.id) ? 4 : 1, step: () => ({ kind: 'grammar', pack: p.id, mode }) })),
+          .map((p): Cand => ({ key: `grammar:${p.id}`, weight: learner.weakPacks.includes(p.id) ? weak : 1, step: () => ({ kind: 'grammar', pack: p.id, mode }) })),
         ...(level === 1 ? pool.primer.map((id): Cand => ({ key: `primer:${id}`, weight: 3, step: () => ({ kind: 'primer', id }) })) : []),
       ];
     case 'build':

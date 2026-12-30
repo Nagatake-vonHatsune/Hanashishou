@@ -11,7 +11,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Kind | Questions | Concepts | Fewest per concept | Below 6 (allowlisted) |
 |---|---:|---:|---:|---:|
-| Focus grammar packs and trouble spots | 2532 | 238 | 6 | 0 (0) |
+| Focus grammar packs and trouble spots | 2706 | 262 | 6 | 0 (0) |
 | Lesson items | 1550 | 27 | 23 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
 | Exam practice (reading and listening) | 1872 | 77 | 6 | 0 (0) |
@@ -19,7 +19,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **7780** | **671** | | |
+| **All** | **7954** | **695** | | |
 
 ## Allowlist
 
@@ -38,6 +38,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `articles:first_known` | English | 9 |
 | `articles:fixed` | English | 14 |
 | `articles:general` | English | 11 |
+| `comparing:as_as` | English | 7 |
+| `comparing:comparatives` | English | 8 |
+| `comparing:er_or_est` | English | 7 |
+| `comparing:how_much` | English | 7 |
+| `comparing:superlatives` | English | 7 |
 | `countables:agree` | English | 6 |
 | `countables:confusing` | English | 6 |
 | `countables:plural` | English | 8 |
@@ -142,6 +147,10 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `joining:reason` | English | 12 |
 | `joining:relative` | English | 13 |
 | `joining:time_if` | English | 12 |
+| `modal-more:ability` | English | 7 |
+| `modal-more:offers` | English | 7 |
+| `modal-more:past_modals` | English | 8 |
+| `modal-more:which_modal` | English | 7 |
 | `ms-affixes:ber_ter` | Malay | 13 |
 | `ms-affixes:kan_i` | Malay | 12 |
 | `ms-affixes:men` | Malay | 12 |
@@ -201,6 +210,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `negation:no_not` | English | 12 |
 | `negation:partial` | English | 12 |
 | `negation:without` | English | 12 |
+| `noun-quantity:each_all` | English | 7 |
+| `noun-quantity:few_little` | English | 7 |
+| `noun-quantity:in_text` | English | 7 |
+| `noun-quantity:quantity` | English | 7 |
+| `noun-quantity:some_any` | English | 7 |
 | `passive:affected` | English | 10 |
 | `passive:doer` | English | 8 |
 | `passive:form` | English | 10 |
@@ -230,6 +244,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `present-perfect:pp_ps` | English | 14 |
 | `present-perfect:since_for` | English | 14 |
 | `present-perfect:yet_already` | English | 6 |
+| `questions:indirect` | English | 7 |
+| `questions:noun_or_clause` | English | 7 |
+| `questions:questions` | English | 8 |
+| `questions:tags` | English | 7 |
+| `questions:who_did` | English | 7 |
 | `softening:advanced` | English | 12 |
 | `softening:conditionals` | English | 9 |
 | `softening:modals` | English | 9 |
@@ -262,6 +281,11 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `tenses:plans` | English | 10 |
 | `tenses:pp_ps` | English | 15 |
 | `tenses:report` | English | 8 |
+| `verb-patterns:doing` | English | 8 |
+| `verb-patterns:more` | English | 7 |
+| `verb-patterns:person_to` | English | 7 |
+| `verb-patterns:to_do` | English | 8 |
+| `verb-patterns:to_or_ing` | English | 8 |
 | `word-building:adjectives` | English | 9 |
 | `word-building:compounds` | English | 10 |
 | `word-building:nouns` | English | 10 |
