@@ -291,6 +291,7 @@ try {
   await page.locator('.focus-item').first().waitFor();
   if (await page.getByTestId('focus-item-choose').count()) await page.getByTestId('focus-item-choose').locator('[data-testid=focus-option][data-right]').click();
   else await page.keyboard.press('r');
+  await page.getByTestId('focus-next').click(); // an answer counts once the round moves on
   await page.waitForTimeout(700);
   await to(page, '#/');
   await page.getByTestId('home-who').click();
