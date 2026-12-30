@@ -1,0 +1,544 @@
+{
+ "id": "joining",
+ "icon": "🔗",
+ "order": 5,
+ "title": {
+  "en": "Building sentences: questions, no, passive, joining",
+  "ja": "文を作る：質問・否定・受け身・つなぐ言葉",
+  "ja_en": "Making sentences: questions, negatives, passive, joining words",
+  "ms": "Membina ayat: soalan, penafian, pasif dan penghubung"
+ },
+ "summary": {
+  "en": "Ask, check and say no, say what was done, and join two ideas in one sentence.",
+  "ja": "質問する、確認する、否定する、「〜された」と言う、2つの内容を1文につなぐ練習です。",
+  "ja_en": "Practice in asking, confirming, negating, saying \"was done\", and joining two contents in one sentence.",
+  "ms": "Bertanya, memastikan dan menafikan, menyatakan apa yang telah dibuat, dan menyambung dua idea dalam satu ayat."
+ },
+ "packs": [
+  "joining",
+  "negation",
+  "passive",
+  "questions"
+ ],
+ "sections": [
+  {
+   "id": "questions",
+   "part": "forms",
+   "title": {
+    "en": "Asking questions: do, does, did, have",
+    "ja": "質問する：do, does, did, have",
+    "ja_en": "Asking: do, does, did, have",
+    "ms": "Bertanya: do, does, did, have"
+   },
+   "pattern": "question word + do / does / did + person + verb",
+   "use": {
+    "en": "Question word + helper word + person + verb: Where do you work? After do, does and did the verb is plain.",
+    "ja": "疑問詞＋助動詞＋主語＋動詞の順です（Where do you work?）。do, does, did の後は動詞の原形です。",
+    "ja_en": "The order is question word + auxiliary + subject + verb (Where do you work?). After do, does, did comes the plain verb.",
+    "ms": "Kata tanya + kata bantu + orang + kata kerja: Where do you work? Selepas do, does dan did, gunakan kata kerja dasar."
+   },
+   "examples": [
+    "Where do you work?",
+    "How long does it take?"
+   ],
+   "from": [
+    {
+     "pack": "questions",
+     "topics": [
+      "questions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tags",
+   "part": "forms",
+   "title": {
+    "en": "Checking: isn't it? don't you?",
+    "ja": "確認する：isn't it? don't you?",
+    "ja_en": "Confirming: isn't it? don't you?",
+    "ms": "Memastikan: isn't it? don't you?"
+   },
+   "pattern": "It is ..., isn't it? / You work ..., don't you?",
+   "use": {
+    "en": "Use the same helper word and turn it round: It is ..., isn't it? You work ..., don't you? She can't ..., can she? English has no single word like ね.",
+    "ja": "同じ助動詞を使い、肯定と否定を入れかえます：It is ..., isn't it? You work ..., don't you? She can't ..., can she? 「ね」のような1つの言葉はありません。",
+    "ja_en": "Use the same auxiliary and swap positive and negative: It is ..., isn't it? You work ..., don't you? She can't ..., can she? There is no single word like \"ne\".",
+    "ms": "Gunakan kata bantu yang sama dan terbalikkan: It is ..., isn't it? You work ..., don't you? She can't ..., can she? Tiada satu perkataan seperti ね dalam bahasa Inggeris."
+   },
+   "examples": [
+    "It's hot today, isn't it?"
+   ],
+   "from": [
+    {
+     "pack": "questions",
+     "topics": [
+      "tags"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saying-no",
+   "part": "forms",
+   "title": {
+    "en": "no, not, any, none, nobody",
+    "ja": "no, not, any, none, nobody",
+    "ja_en": "no, not, any, none, nobody",
+    "ms": "no, not, any, none, nobody"
+   },
+   "pattern": "no time / not ready / none left",
+   "use": {
+    "en": "no + noun (no time). not + verb, adjective or a, the, any (not ready, not any time). none stands alone.",
+    "ja": "no＋名詞（no time）。not＋動詞・形容詞・a, the, any（not ready）。none は一語で使います。",
+    "ja_en": "no + noun (no time). not + verb, adjective, a, the, any (not ready). none is used by itself.",
+    "ms": "no + kata nama (no time). not + kata kerja, kata adjektif atau a, the, any (not ready). none berdiri sendiri."
+   },
+   "examples": [
+    "There is no time.",
+    "We are not ready."
+   ],
+   "from": [
+    {
+     "pack": "negation",
+     "topics": [
+      "no_not"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "without",
+   "part": "forms",
+   "title": {
+    "en": "without, instead of, not doing",
+    "ja": "〜しないで・〜の代わりに",
+    "ja_en": "Without ~, instead of ~",
+    "ms": "Tanpa, sebaliknya, tidak membuat"
+   },
+   "pattern": "without asking / instead of waiting",
+   "use": {
+    "en": "without + noun or -ing: without asking. instead of + -ing: do one thing, not the other.",
+    "ja": "without＋名詞・-ing：without asking。instead of＋-ing：〜しないで別のことをする。",
+    "ja_en": "without + noun/-ing: without asking. instead of + -ing: not do ~ but do something else.",
+    "ms": "without + kata nama atau -ing: without asking. instead of + -ing: buat satu perkara, bukan yang satu lagi."
+   },
+   "examples": [
+    "Please don't leave without your pass."
+   ],
+   "from": [
+    {
+     "pack": "negation",
+     "topics": [
+      "without"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passive",
+   "part": "forms",
+   "title": {
+    "en": "be + done",
+    "ja": "be＋過去分詞",
+    "ja_en": "be + past participle",
+    "ms": "be + past participle"
+   },
+   "pattern": "is made / was sent / has been paid",
+   "use": {
+    "en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. be shows the time.",
+    "ja": "受け身は be＋過去分詞：is made, was sent, has been paid, will be opened。時は be で表します。",
+    "ja_en": "The passive is be + past participle: is made, was sent, has been paid, will be opened. Time is shown by be.",
+    "ms": "Pasif ialah be + past participle: is made, was sent, has been paid, will be opened. be menunjukkan masa."
+   },
+   "examples": [
+    "The parcel was sent on Monday."
+   ],
+   "from": [
+    {
+     "pack": "passive",
+     "topics": [
+      "form"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "by-with",
+   "part": "forms",
+   "title": {
+    "en": "by whom, with what",
+    "ja": "だれが・何で",
+    "ja_en": "By whom, with what",
+    "ms": "Oleh siapa, dengan apa"
+   },
+   "pattern": "made by our team / cut with a knife",
+   "use": {
+    "en": "by + who did it. with + the tool or material. Leave the doer out when it is unknown or not important.",
+    "ja": "by＋した人、with＋道具や材料。だれがしたか分からない、または大事でないときは言いません。",
+    "ja_en": "by + the person who did it, with + tool or material. When the doer is unknown or unimportant, it is not said.",
+    "ms": "by + pelaku. with + alat atau bahan. Tinggalkan pelaku jika tidak diketahui atau tidak penting."
+   },
+   "examples": [
+    "This was written by our manager."
+   ],
+   "from": [
+    {
+     "pack": "passive",
+     "topics": [
+      "doer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "who-which",
+   "part": "forms",
+   "title": {
+    "en": "who, which, that, whose, where",
+    "ja": "who, which, that, whose, where",
+    "ja_en": "who, which, that, whose, where",
+    "ms": "who, which, that, whose, where"
+   },
+   "pattern": "the man who called / the file which I sent",
+   "use": {
+    "en": "The person or thing first, then who (people), which or that (things), whose (belonging) or where (places) + the description.",
+    "ja": "人や物が先、その後に who（人）、which/that（物）、whose（持ち主）、where（場所）＋説明。日本語と逆の順です。",
+    "ja_en": "Person or thing first, then who (people), which/that (things), whose (owner), where (place) + description. The opposite order from Japanese.",
+    "ms": "Orang atau benda dahulu, kemudian who (orang), which atau that (benda), whose (milik) atau where (tempat) + penerangan."
+   },
+   "examples": [
+    "The person who called is from Ipoh."
+   ],
+   "from": [
+    {
+     "pack": "joining",
+     "topics": [
+      "relative"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "because-so",
+   "part": "forms",
+   "title": {
+    "en": "Reason, result, purpose",
+    "ja": "理由・結果・目的",
+    "ja_en": "Reason, result, purpose",
+    "ms": "Sebab, akibat, tujuan"
+   },
+   "pattern": "because + sentence / because of + noun",
+   "use": {
+    "en": "because + a sentence; because of or due to + a noun. so + the result. Use one joining word, not two.",
+    "ja": "because＋文、because of / due to＋名詞。so＋結果。つなぐ言葉は一つだけ使います。",
+    "ja_en": "because + sentence, because of / due to + noun. so + result. Use only one joining word.",
+    "ms": "because + ayat; because of atau due to + kata nama. so + akibat. Guna satu kata hubung sahaja, bukan dua."
+   },
+   "examples": [
+    "We were late because of the rain."
+   ],
+   "from": [
+    {
+     "pack": "joining",
+     "topics": [
+      "reason"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "although-but",
+   "part": "forms",
+   "title": {
+    "en": "Contrast: although, but, despite, however",
+    "ja": "対比：although, but, despite, however",
+    "ja_en": "Contrast: although, but, despite, however",
+    "ms": "Pertentangan: although, but, despite, however"
+   },
+   "pattern": "although + sentence / despite + noun",
+   "use": {
+    "en": "although + a sentence; despite or in spite of + a noun or -ing. Don't add but after although. however starts a new sentence, with a comma.",
+    "ja": "although＋文、despite / in spite of＋名詞か -ing。although の後に but は入れません。however は新しい文の初めで、コンマをつけます。",
+    "ja_en": "although + sentence, despite / in spite of + noun or -ing. No but after although. however starts a new sentence, with a comma.",
+    "ms": "although + ayat; despite atau in spite of + kata nama atau -ing. Jangan tambah but selepas although. however memulakan ayat baharu, dengan koma."
+   },
+   "examples": [
+    "Although it rained, many people came."
+   ],
+   "slip": {
+    "en": "Use one joining word, not two: Although it rained, many people came. No but.",
+    "ja": "つなぐ言葉は1つだけです：Although it rained, many people came. but は付けません。",
+    "ja_en": "Only one joining word: Although it rained, many people came. Do not add but.",
+    "ms": "Gunakan satu penghubung sahaja: Although it rained, many people came. Tanpa but."
+   },
+   "from": [
+    {
+     "pack": "joining",
+     "topics": [
+      "contrast"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "when-until",
+   "part": "forms",
+   "title": {
+    "en": "when, while, until, unless, as soon as",
+    "ja": "when, while, until, unless, as soon as",
+    "ja_en": "when, while, until, unless, as soon as",
+    "ms": "when, while, until, unless, as soon as"
+   },
+   "pattern": "when he arrives / until six / unless you call",
+   "use": {
+    "en": "After when, until, before and as soon as, use the present for the future: when he arrives, not when he will arrive.",
+    "ja": "when, until, before, as soon as の後は、未来のことでも現在形：when he arrives（when he will arrive ではない）。",
+    "ja_en": "After when, until, before, as soon as, use present even for the future: when he arrives (not when he will arrive).",
+    "ms": "Selepas when, until, before dan as soon as, guna present untuk masa depan: when he arrives, bukan when he will arrive."
+   },
+   "examples": [
+    "I'll call you when he arrives."
+   ],
+   "from": [
+    {
+     "pack": "joining",
+     "topics": [
+      "time_if"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yes-or-no",
+   "part": "contrasts",
+   "title": {
+    "en": "Yes or no to a negative question",
+    "ja": "否定の質問に yes か no か",
+    "ja_en": "Yes or no to a negative question",
+    "ms": "Yes atau no untuk soalan negatif"
+   },
+   "pattern": "Don't you like it? No, I don't.",
+   "use": {
+    "en": "Answer the fact, not the question. Yes goes with a positive sentence (Yes, I do). No goes with a negative one (No, I don't).",
+    "ja": "質問ではなく事実に答えます。yes の後は肯定（Yes, I do）、no の後は否定（No, I don't）。",
+    "ja_en": "Answer the fact, not the question. After yes, positive (Yes, I do); after no, negative (No, I don't).",
+    "ms": "Jawab fakta, bukan soalan. Yes diikuti ayat positif (Yes, I do). No diikuti ayat negatif (No, I don't)."
+   },
+   "examples": [
+    "A: Didn't he come? B: No, he didn't."
+   ],
+   "from": [
+    {
+     "pack": "negation",
+     "topics": [
+      "answers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "not-all",
+   "part": "contrasts",
+   "title": {
+    "en": "Not all, not always, hardly",
+    "ja": "全部ではない・いつもではない・ほとんどない",
+    "ja_en": "Not all, not always, hardly",
+    "ms": "Tidak semua, tidak selalu, hampir tidak"
+   },
+   "pattern": "not all / not always / none",
+   "use": {
+    "en": "Not all, not every and not always mean \"some, but not 100%\". None, nobody and never mean zero.",
+    "ja": "not all, not every, not always は「全部・いつもではない」。none, nobody, never はゼロです。",
+    "ja_en": "not all, not every, not always mean \"not all / not always\". none, nobody, never are zero.",
+    "ms": "not all, not every dan not always bermaksud \"ada, tetapi bukan 100%\". none, nobody dan never bermaksud sifar."
+   },
+   "examples": [
+    "Not all our staff speak Malay."
+   ],
+   "from": [
+    {
+     "pack": "negation",
+     "topics": [
+      "partial"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "who-did",
+   "part": "contrasts",
+   "title": {
+    "en": "Who called you? or Who did you call?",
+    "ja": "Who called you? か Who did you call? か",
+    "ja_en": "Who called you? or Who did you call?",
+    "ms": "Who called you? atau Who did you call?"
+   },
+   "pattern": "Who called you? / Who did you call?",
+   "use": {
+    "en": "Asking who or what did it: no did (Who called? What happened?). Asking who or what received it: did (Who did you call?).",
+    "ja": "「だれが・何が」をたずねるときは did なし（Who called? What happened?）。「だれを・何を」をたずねるときは did を使います（Who did you call?）。",
+    "ja_en": "When asking \"who / what did it\", no did (Who called? What happened?). When asking \"whom / what\", use did (Who did you call?).",
+    "ms": "Bertanya siapa atau apa yang melakukannya: tanpa did (Who called? What happened?). Bertanya siapa atau apa yang menerimanya: dengan did (Who did you call?)."
+   },
+   "examples": [
+    "What happened?",
+    "What did you see?"
+   ],
+   "from": [
+    {
+     "pack": "questions",
+     "topics": [
+      "who_did"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "broke-or-broken",
+   "part": "contrasts",
+   "title": {
+    "en": "It broke, or someone broke it",
+    "ja": "壊れた・壊した",
+    "ja_en": "It broke / broke it",
+    "ms": "Rosak sendiri atau dirosakkan"
+   },
+   "pattern": "Prices rose. / We raised prices.",
+   "use": {
+    "en": "rise, fall, happen, arrive: it happens by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ja": "rise, fall, happen, arrive：自然に起こり、目的語も受け身もありません。raise, drop, hold：だれかが何かにします。",
+    "ja_en": "rise, fall, happen, arrive: occurs by itself, no object, no passive. raise, drop, hold: someone does it to something.",
+    "ms": "rise, fall, happen, arrive: berlaku sendiri, tiada objek, tiada pasif. raise, drop, hold: seseorang melakukannya pada sesuatu."
+   },
+   "examples": [
+    "Prices rose last year."
+   ],
+   "from": [
+    {
+     "pack": "passive",
+     "topics": [
+      "itself"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noun-or-sentence",
+   "part": "contrasts",
+   "title": {
+    "en": "because or because of? although or despite?",
+    "ja": "because か because of か、although か despite か",
+    "ja_en": "because or because of, although or despite",
+    "ms": "because atau because of? although atau despite?"
+   },
+   "pattern": "during lunch / while we ate",
+   "use": {
+    "en": "Before a person and a verb: because, although, while. Before a noun only: because of, despite, during.",
+    "ja": "後に主語と動詞が来るとき：because, although, while。名詞だけのとき：because of, despite, during。",
+    "ja_en": "When a subject and verb follow: because, although, while. When only a noun: because of, despite, during.",
+    "ms": "Sebelum subjek dan kata kerja: because, although, while. Sebelum kata nama sahaja: because of, despite, during."
+   },
+   "examples": [
+    "My phone rang during the meeting."
+   ],
+   "from": [
+    {
+     "pack": "questions",
+     "topics": [
+      "noun_or_clause"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "it-happened",
+   "part": "advanced",
+   "title": {
+    "en": "It happened to me",
+    "ja": "自分に起きたこと",
+    "ja_en": "What happened to oneself",
+    "ms": "Berlaku kepada saya"
+   },
+   "pattern": "My bag was stolen. / I had my bag stolen.",
+   "use": {
+    "en": "Make the thing the subject (My bag was stolen), or say had + thing + done (I had my bag stolen). Not: I was stolen my bag.",
+    "ja": "物を主語にします（My bag was stolen）。または had＋物＋過去分詞（I had my bag stolen）。I was stolen my bag とは言いません。",
+    "ja_en": "Make the thing the subject (My bag was stolen), or had + thing + past participle (I had my bag stolen). \"I was stolen my bag\" isn't said.",
+    "ms": "Jadikan benda sebagai subjek (My bag was stolen), atau had + benda + past participle (I had my bag stolen). Bukan: I was stolen my bag."
+   },
+   "examples": [
+    "I had my phone repaired."
+   ],
+   "from": [
+    {
+     "pack": "passive",
+     "topics": [
+      "affected"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notices",
+   "part": "advanced",
+   "title": {
+    "en": "Rules, notices and reports",
+    "ja": "規則・掲示・報告",
+    "ja_en": "Rules, notices, reports",
+    "ms": "Peraturan, notis dan laporan"
+   },
+   "pattern": "must be worn / is not allowed",
+   "use": {
+    "en": "Notices leave out the person: is not allowed, must be worn, is prohibited, are requested to.",
+    "ja": "掲示では人を言いません：is not allowed, must be worn, is prohibited, are requested to。",
+    "ja_en": "In notices the person is not said: is not allowed, must be worn, is prohibited, are requested to.",
+    "ms": "Notis tidak menyebut orangnya: is not allowed, must be worn, is prohibited, are requested to."
+   },
+   "examples": [
+    "Helmets must be worn here."
+   ],
+   "from": [
+    {
+     "pack": "passive",
+     "topics": [
+      "notices"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indirect",
+   "part": "advanced",
+   "title": {
+    "en": "Polite questions: Do you know where it is?",
+    "ja": "ていねいな質問：Do you know where it is?",
+    "ja_en": "Polite questions: Do you know where it is?",
+    "ms": "Soalan sopan: Do you know where it is?"
+   },
+   "pattern": "Do you know where it is?",
+   "use": {
+    "en": "After Do you know, Could you tell me or I was wondering, the question goes back to normal order, with no do or did. For yes or no, use if or whether.",
+    "ja": "Do you know, Could you tell me, I was wondering の後では、ふつうの語順に戻り、do や did は使いません。「はい・いいえ」の質問には if か whether を使います。",
+    "ja_en": "After Do you know, Could you tell me, I was wondering, it returns to normal order, and do or did are not used. For yes/no questions use if or whether.",
+    "ms": "Selepas Do you know, Could you tell me atau I was wondering, soalan kembali kepada susunan biasa, tanpa do atau did. Untuk ya atau tidak, gunakan if atau whether."
+   },
+   "examples": [
+    "Could you tell me what time it closes?"
+   ],
+   "slip": {
+    "en": "Do you know where is it? is a common slip. Say Do you know where it is?",
+    "ja": "Do you know where is it? はよくあるまちがいです。Do you know where it is? と言います。",
+    "ja_en": "Do you know where is it? is a common mistake. Say Do you know where it is?",
+    "ms": "Do you know where is it? ialah kesilapan biasa. Katakan Do you know where it is?"
+   },
+   "from": [
+    {
+     "pack": "questions",
+     "topics": [
+      "indirect"
+     ]
+    }
+   ]
+  }
+ ]
+}

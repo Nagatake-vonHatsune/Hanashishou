@@ -1,0 +1,575 @@
+{
+ "id": "articles",
+ "icon": "🅰️",
+ "order": 3,
+ "title": {
+  "en": "Articles, nouns and amounts",
+  "ja": "冠詞・名詞・数と量",
+  "ja_en": "Articles, nouns, numbers and amounts",
+  "ms": "Artikel, kata nama dan jumlah"
+ },
+ "summary": {
+  "en": "a, the or nothing, things you can and cannot count, some and any, and how to say amounts.",
+  "ja": "a・the・冠詞なし、数えられるものとられないもの、some と any、数と量の言い方です。",
+  "ja_en": "a, the, no article, countable and uncountable, some and any, how to say numbers and amounts.",
+  "ms": "a, the atau tiada artikel, benda yang boleh dan tidak boleh dikira, some dan any, dan cara menyebut jumlah."
+ },
+ "packs": [
+  "articles",
+  "countables",
+  "amounts",
+  "noun-quantity"
+ ],
+ "sections": [
+  {
+   "id": "a-or-an",
+   "part": "forms",
+   "title": {
+    "en": "a or an: go by the sound",
+    "ja": "a か an か：音で決める",
+    "ja_en": "a or an: decide by sound",
+    "ms": "a atau an: ikut bunyi"
+   },
+   "pattern": "a user / an hour",
+   "use": {
+    "en": "a before a consonant sound, an before a vowel sound. Go by the sound, not the spelling: an hour, a user.",
+    "ja": "子音の音の前は a、母音の音の前は an。つづりではなく音で決めます：an hour, a user。",
+    "ja_en": "Before a consonant sound a, before a vowel sound an. Decide by sound not spelling: an hour, a user.",
+    "ms": "a sebelum bunyi konsonan, an sebelum bunyi vokal. Ikut bunyi, bukan ejaan: an hour, a user."
+   },
+   "examples": [
+    "She is an engineer.",
+    "It takes an hour."
+   ],
+   "from": [
+    {
+     "pack": "articles",
+     "topics": [
+      "a_an"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-or-the",
+   "part": "forms",
+   "title": {
+    "en": "New or known: a/an or the",
+    "ja": "初めてか分かっているか：a/an か the か",
+    "ja_en": "New or known: a/an or the",
+    "ms": "Baharu atau diketahui: a/an atau the"
+   },
+   "pattern": "a file, then the file",
+   "use": {
+    "en": "First time or any one: a. When you both know which one: the. I got an email. The email was about the price.",
+    "ja": "初めて話に出るとき、どれでもいいときは a。おたがいにどれか分かるときは the。I got an email. The email was about the price.",
+    "ja_en": "When it first appears in the talk, or when any one will do, a. When both know which one, the. I got an email. The email was about the price.",
+    "ms": "Kali pertama atau mana-mana satu: a. Apabila kedua-duanya tahu yang mana: the. I got an email. The email was about the price."
+   },
+   "examples": [
+    "I got an email. The email was about the price."
+   ],
+   "from": [
+    {
+     "pack": "articles",
+     "topics": [
+      "first_known"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no-article",
+   "part": "forms",
+   "title": {
+    "en": "Things in general: no article",
+    "ja": "一般的な話：冠詞なし",
+    "ja_en": "General talk: no article",
+    "ms": "Perkara secara umum: tiada artikel"
+   },
+   "pattern": "Time is money. / Engineers like maps.",
+   "use": {
+    "en": "Talking in general: plural or uncountable noun, no article. Engineers often change jobs. Time is money.",
+    "ja": "一般的な話：複数形か数えられない名詞を冠詞なしで。Engineers often change jobs. Time is money.",
+    "ja_en": "General talk: plural or uncountable noun without an article. Engineers often change jobs. Time is money.",
+    "ms": "Bercakap secara umum: kata nama jamak atau tak boleh dikira, tanpa artikel. Engineers often change jobs. Time is money."
+   },
+   "examples": [
+    "Good service brings customers back."
+   ],
+   "slip": {
+    "en": "Japanese has no articles, so it is easy to leave out a and the. For one thing you can count, always put a word in front.",
+    "ja": "日本語には冠詞がないので、a や the を忘れやすいです。数えられるもの1つの前には、かならず何か言葉を置きます。",
+    "ja_en": "Japanese has no articles, so a and the are easily forgotten. Before one countable thing, always put some word.",
+    "ms": "Bahasa Melayu tiada artikel, jadi a dan the mudah tertinggal. Untuk satu benda yang boleh dikira, sentiasa letakkan satu perkataan di hadapan."
+   },
+   "from": [
+    {
+     "pack": "articles",
+     "topics": [
+      "general"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-fixed",
+   "part": "forms",
+   "title": {
+    "en": "the with one-only things and names; fixed phrases",
+    "ja": "一つしかないもの・名前の the、決まった言い方",
+    "ja_en": "the with only-one things and names, fixed expressions",
+    "ms": "the dengan perkara tunggal dan nama; frasa tetap"
+   },
+   "pattern": "the first, the same, at work, by train",
+   "use": {
+    "en": "the: things with only one (the sun), number one (the biggest), first, last, same. Many phrases take nothing: at work, by train.",
+    "ja": "the：1つしかないもの（the sun）、いちばん（the biggest）、first, last, same。冠詞のない決まった言い方も多いです：at work, by train。",
+    "ja_en": "the: things there is only one of (the sun), number one (the biggest), first, last, same. There are also many set phrases with no article: at work, by train.",
+    "ms": "the: benda yang hanya ada satu (the sun), yang teratas (the biggest), first, last, same. Banyak frasa tanpa artikel: at work, by train."
+   },
+   "examples": [
+    "We stay at the same hotel every year.",
+    "I come by train."
+   ],
+   "from": [
+    {
+     "pack": "articles",
+     "topics": [
+      "fixed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plurals",
+   "part": "forms",
+   "title": {
+    "en": "Plural forms",
+    "ja": "複数形",
+    "ja_en": "Plural forms",
+    "ms": "Bentuk jamak"
+   },
+   "pattern": "two meetings / one of our engineers",
+   "use": {
+    "en": "Mark the plural on the noun: two meetings, one of our engineers. After each and every, use the singular. A plural never has an apostrophe.",
+    "ja": "複数は名詞そのもので表します：two meetings, one of our engineers。each と every の後は単数。複数形にアポストロフィはつけません。",
+    "ja_en": "Express plural with the noun itself: two meetings, one of our engineers. After each and every, singular. Plurals never have an apostrophe.",
+    "ms": "Tandakan jamak pada kata nama: two meetings, one of our engineers. Selepas each dan every, guna tunggal. Jamak tidak pernah ada apostrofi."
+   },
+   "examples": [
+    "We had two meetings today."
+   ],
+   "from": [
+    {
+     "pack": "countables",
+     "topics": [
+      "plural"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uncountable",
+   "part": "forms",
+   "title": {
+    "en": "Uncountable nouns",
+    "ja": "数えられない名詞",
+    "ja_en": "Uncountable nouns",
+    "ms": "Kata nama tak boleh dikira"
+   },
+   "pattern": "some advice / a piece of advice",
+   "use": {
+    "en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s, no a/an. To count them: a piece of information, an item of equipment.",
+    "ja": "英語で数えられない名詞があります：information, advice, furniture, equipment, feedback, luggage, help, work。-s も a/an もつけません。数えるときは a piece of information, an item of equipment。",
+    "ja_en": "Some nouns are uncountable in English: information, advice, furniture, equipment, feedback, luggage, help, work. No -s or a/an. To count: a piece of information, an item of equipment.",
+    "ms": "Sesetengah kata nama tak boleh dikira dalam bahasa Inggeris: information, advice, furniture, equipment, feedback, luggage, help, work. Tiada -s, tiada a/an. Untuk mengira: a piece of information, an item of equipment."
+   },
+   "examples": [
+    "Can you give me some advice?"
+   ],
+   "slip": {
+    "en": "Say information, not informations, and some equipment, not an equipment.",
+    "ja": "informations ではなく information、an equipment ではなく some equipment と言います。",
+    "ja_en": "Not informations but information, not an equipment but some equipment.",
+    "ms": "Katakan information, bukan informations, dan some equipment, bukan an equipment."
+   },
+   "from": [
+    {
+     "pack": "countables",
+     "topics": [
+      "unc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "some-any",
+   "part": "forms",
+   "title": {
+    "en": "some or any?",
+    "ja": "some か any か",
+    "ja_en": "some or any",
+    "ms": "some atau any?"
+   },
+   "pattern": "some tea / any tea?",
+   "use": {
+    "en": "some: positive sentences and offers. any: questions, and after not. any can also mean \"it does not matter which\".",
+    "ja": "some は肯定文と申し出、any は疑問文と not の後に使います。any には「どれでも」の意味もあります。",
+    "ja_en": "some is for positive sentences and offers, any for questions and after not. any also has the meaning \"whichever\".",
+    "ms": "some: ayat positif dan tawaran. any: soalan dan selepas not. any juga boleh bermaksud \"tidak kira yang mana\"."
+   },
+   "examples": [
+    "There's some tea in the pot.",
+    "Do you have any questions?"
+   ],
+   "from": [
+    {
+     "pack": "noun-quantity",
+     "topics": [
+      "some_any"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "big-numbers",
+   "part": "forms",
+   "title": {
+    "en": "Big numbers",
+    "ja": "大きな数",
+    "ja_en": "Big numbers",
+    "ms": "Nombor besar"
+   },
+   "pattern": "10,000 = ten thousand",
+   "use": {
+    "en": "Count the zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ja": "ゼロを三つずつ数えます：1万 ＝ ten thousand、10万 ＝ a hundred thousand、100万 ＝ a million、1億 ＝ a hundred million。",
+    "ja_en": "Count zeros in threes: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million.",
+    "ms": "Kira sifar tiga-tiga: 10,000 = ten thousand, 100,000 = a hundred thousand, 1,000,000 = a million, 100,000,000 = a hundred million."
+   },
+   "examples": [
+    "The new line cost two million ringgit."
+   ],
+   "from": [
+    {
+     "pack": "amounts",
+     "topics": [
+      "big"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "part": "forms",
+   "title": {
+    "en": "Per, each, every other",
+    "ja": "per・each・every other",
+    "ja_en": "per, each, every other",
+    "ms": "per, each, every other"
+   },
+   "pattern": "RM5 a kilo / per person / every other day",
+   "use": {
+    "en": "per person, per night = for each one. RM5 a kilo and twice a week use a or an.",
+    "ja": "per person, per night ＝ 〜一つにつき。RM5 a kilo や twice a week では a か an を使います。",
+    "ja_en": "per person, per night = for each. RM5 a kilo and twice a week use a or an.",
+    "ms": "per person, per night = bagi setiap satu. RM5 a kilo dan twice a week guna a atau an."
+   },
+   "examples": [
+    "It costs RM80 per person."
+   ],
+   "from": [
+    {
+     "pack": "amounts",
+     "topics": [
+      "rates"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lengths",
+   "part": "forms",
+   "title": {
+    "en": "How long, how old, how far",
+    "ja": "長さ・年齢・距離",
+    "ja_en": "Length, age, distance",
+    "ms": "Tempoh, umur, jarak"
+   },
+   "pattern": "It takes an hour. / It's 5 km away.",
+   "use": {
+    "en": "How long does it take? It takes an hour. How far is it? It's ten minutes away, or 5 km away.",
+    "ja": "How long does it take? — It takes an hour。How far is it? — It's ten minutes away / 5 km away。",
+    "ja_en": "How long does it take? It takes an hour. How far is it? It's ten minutes away / 5 km away.",
+    "ms": "How long does it take? It takes an hour. How far is it? It's ten minutes away, atau 5 km away."
+   },
+   "examples": [
+    "How long does it take?"
+   ],
+   "from": [
+    {
+     "pack": "amounts",
+     "topics": [
+      "lengths"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shares",
+   "part": "forms",
+   "title": {
+    "en": "Halves, thirds and per cent",
+    "ja": "半分・分数・パーセント",
+    "ja_en": "Halves, fractions, per cent",
+    "ms": "Separuh, pecahan dan peratus"
+   },
+   "pattern": "half of / a third of / 20 per cent of",
+   "use": {
+    "en": "a half, a third, a quarter, two thirds. The top number is normal, the bottom one is third, fourth, fifth, with -s above one.",
+    "ja": "a half, a third, a quarter, two thirds。分子はふつうの数、分母は third, fourth, fifth。分子が2以上なら -s。",
+    "ja_en": "a half, a third, a quarter, two thirds. Numerator is a normal number, denominator third, fourth, fifth; -s if numerator is 2 or more.",
+    "ms": "a half, a third, a quarter, two thirds. Pengangka nombor biasa, penyebut third, fourth, fifth, dengan -s jika lebih daripada satu."
+   },
+   "examples": [
+    "Two thirds of our staff are engineers."
+   ],
+   "from": [
+    {
+     "pack": "amounts",
+     "topics": [
+      "shares"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "many-much",
+   "part": "contrasts",
+   "title": {
+    "en": "many, much, fewer, less",
+    "ja": "many, much, fewer, less",
+    "ja_en": "many, much, fewer, less",
+    "ms": "many, much, fewer, less"
+   },
+   "pattern": "many, few + chairs / much, little + time",
+   "use": {
+    "en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ja": "数えられる：many, few, a few, fewer, a number of。数えられない：much, little, a little, less, an amount of。",
+    "ja_en": "Countable: many, few, a few, fewer, a number of. Uncountable: much, little, a little, less, an amount of.",
+    "ms": "Boleh dikira: many, few, a few, fewer, a number of. Tak boleh dikira: much, little, a little, less, an amount of."
+   },
+   "examples": [
+    "There are fewer visitors and less noise today."
+   ],
+   "from": [
+    {
+     "pack": "countables",
+     "topics": [
+      "quant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "few-little",
+   "part": "contrasts",
+   "title": {
+    "en": "a few or a little? few or little?",
+    "ja": "a few か a little か",
+    "ja_en": "a few or a little",
+    "ms": "a few atau a little?"
+   },
+   "pattern": "a few minutes / few people",
+   "use": {
+    "en": "a few and few: things you can count. a little and little: things you cannot. With a, there is some. Without a, there is not enough.",
+    "ja": "a few / few は数えられるもの、a little / little は数えられないものです。a があれば「少しある」、なければ「少ししかない」です。",
+    "ja_en": "a few / few are for countable things, a little / little for uncountable. With a it is \"there is a little\", without it \"there is only a little\".",
+    "ms": "a few dan few: benda yang boleh dikira. a little dan little: benda yang tidak boleh dikira. Dengan a, ada sedikit. Tanpa a, tidak mencukupi."
+   },
+   "examples": [
+    "I have a few minutes.",
+    "Few people came."
+   ],
+   "from": [
+    {
+     "pack": "noun-quantity",
+     "topics": [
+      "few_little"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "each-all",
+   "part": "contrasts",
+   "title": {
+    "en": "each, every, all, both, either, neither",
+    "ja": "each, every, all, both, either, neither",
+    "ja_en": "each, every, all, both, either, neither",
+    "ms": "each, every, all, both, either, neither"
+   },
+   "pattern": "every room / all the rooms / both rooms",
+   "use": {
+    "en": "every and each take a singular noun and verb. all takes a plural. For two things: both (the two), either (one of them), neither (none of the two).",
+    "ja": "every と each の後は単数形、all の後は複数形です。2つのとき：both（両方）、either（どちらか）、neither（どちらもちがう）。",
+    "ja_en": "After every and each comes the singular, after all the plural. For two: both, either (one of them), neither (not either).",
+    "ms": "every dan each menggunakan kata nama tunggal. all menggunakan jamak. Untuk dua benda: both (kedua-duanya), either (salah satu), neither (bukan kedua-duanya)."
+   },
+   "examples": [
+    "Every visitor needs a pass.",
+    "Either day is fine."
+   ],
+   "from": [
+    {
+     "pack": "noun-quantity",
+     "topics": [
+      "each_all"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "part": "contrasts",
+   "title": {
+    "en": "At least, up to, within",
+    "ja": "at least・up to・within",
+    "ja_en": "at least, up to, within",
+    "ms": "at least, up to, within"
+   },
+   "pattern": "at least 10 / up to 10 / more than 10",
+   "use": {
+    "en": "at least = this or more. at most, up to = this or less. more than ten doesn't include ten.",
+    "ja": "at least ＝ 〜以上。at most, up to ＝ 〜以下、最大。more than ten は10を含みません（「10以上」ではありません）。",
+    "ja_en": "at least = ~ or more. at most, up to = ~ or less, maximum. more than ten doesn't include 10.",
+    "ms": "at least = sekurang-kurangnya. at most, up to = paling banyak, sehingga. more than ten tidak termasuk sepuluh."
+   },
+   "examples": [
+    "Please come at least ten minutes early."
+   ],
+   "from": [
+    {
+     "pack": "amounts",
+     "topics": [
+      "limits"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "near-nouns",
+   "part": "contrasts",
+   "title": {
+    "en": "Easy-to-confuse nouns",
+    "ja": "まぎらわしい名詞",
+    "ja_en": "Confusing nouns",
+    "ms": "Kata nama yang mudah keliru"
+   },
+   "pattern": "staff / stuff, damage / damages",
+   "use": {
+    "en": "Easy to mix up: staff (people) vs stuff (things); stationery (pens) vs stationary (not moving); damage vs damages (legal money); scissors are always plural.",
+    "ja": "まぎらわしい語：staff（人）と stuff（物）、stationery（文房具）と stationary（止まっている）、damage と damages（賠償金）、scissors はいつも複数形。",
+    "ja_en": "Confusing words: staff (people) and stuff (things), stationery (stationery) and stationary (stopped), damage and damages (compensation), scissors always plural.",
+    "ms": "Mudah keliru: staff (orang) dan stuff (barang); stationery (pen) dan stationary (tidak bergerak); damage dan damages (wang undang-undang); scissors sentiasa jamak."
+   },
+   "examples": [
+    "Our staff wear blue shirts."
+   ],
+   "from": [
+    {
+     "pack": "countables",
+     "topics": [
+      "confusing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agreement",
+   "part": "advanced",
+   "title": {
+    "en": "Verb agreement",
+    "ja": "動詞の一致",
+    "ja_en": "Verb agreement",
+    "ms": "Persetujuan kata kerja"
+   },
+   "pattern": "The news is / The police are",
+   "use": {
+    "en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ja": "動詞に注意：news is, the police are, our staff are all, twenty kilometres is a long way。",
+    "ja_en": "Watch the verb: news is, the police are, our staff are all, twenty kilometres is a long way.",
+    "ms": "Perhatikan kata kerja: news is, the police are, our staff are all, twenty kilometres is a long way."
+   },
+   "examples": [
+    "The news is good."
+   ],
+   "from": [
+    {
+     "pack": "countables",
+     "topics": [
+      "agree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "most-number",
+   "part": "advanced",
+   "title": {
+    "en": "most, most of, almost all, the number of",
+    "ja": "most, most of, almost all, the number of",
+    "ja_en": "most, most of, almost all, the number of",
+    "ms": "most, most of, almost all, the number of"
+   },
+   "pattern": "most people / most of our clients",
+   "use": {
+    "en": "most people (in general), most of the people (a known group), almost all staff. the number of ... is, but a number of ... are.",
+    "ja": "most people（一般に）、most of the people（決まったグループ）、almost all staff。the number of ... は単数、a number of ... は複数です。",
+    "ja_en": "most people (in general), most of the people (a specific group), almost all staff. the number of ... is singular, a number of ... is plural.",
+    "ms": "most people (secara umum), most of the people (kumpulan tertentu), almost all staff. the number of ... is, tetapi a number of ... are."
+   },
+   "examples": [
+    "Most of our clients are in Penang.",
+    "The number of visitors is rising."
+   ],
+   "from": [
+    {
+     "pack": "noun-quantity",
+     "topics": [
+      "quantity"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "longer-text",
+   "part": "advanced",
+   "title": {
+    "en": "a, the or nothing in longer sentences",
+    "ja": "長い文の a・the・冠詞なし",
+    "ja_en": "a, the, no article in longer sentences",
+    "ms": "a, the atau tiada artikel dalam ayat panjang"
+   },
+   "pattern": "a problem, then the problem",
+   "use": {
+    "en": "First time: a. After that, or when the next words say which one: the. In general: nothing. the + adjective can mean a group: the elderly.",
+    "ja": "初めては a。2回目や、後の言葉でどれか決まるときは the。一般的な話は冠詞なし。the ＋形容詞で人々の全体を表せます（the elderly）。",
+    "ja_en": "First time is a. The second time, or when the words after decide which, the. In general, no article. the + adjective can express a whole group of people (the elderly).",
+    "ms": "Kali pertama: a. Selepas itu, atau apabila perkataan seterusnya menjelaskan yang mana: the. Secara umum: tiada artikel. the + kata adjektif boleh bermaksud satu golongan: the elderly."
+   },
+   "examples": [
+    "The purpose of this meeting is to choose a supplier."
+   ],
+   "from": [
+    {
+     "pack": "noun-quantity",
+     "topics": [
+      "in_text"
+     ]
+    }
+   ]
+  }
+ ]
+}

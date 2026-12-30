@@ -1,0 +1,1997 @@
+{
+ "id": "questions",
+ "kind": "grammar",
+ "icon": "❓",
+ "order": 11.1,
+ "title": {
+  "en": "Asking questions",
+  "ja": "質問のしかた",
+  "ja_en": "How to ask questions",
+  "ms": "Bertanya soalan"
+ },
+ "summary": {
+  "en": "Word order, isn't it?, who did it, and polite questions.",
+  "ja": "語順、isn't it?、「だれが」の質問、ていねいな質問です。",
+  "ja_en": "Word order, isn't it?, \"who did it\" questions, polite questions.",
+  "ms": "Susunan perkataan, isn't it?, siapa yang melakukannya, dan soalan sopan."
+ },
+ "topics": {
+  "questions": {
+   "en": "Asking questions: do, does, did, have",
+   "ja": "質問する：do, does, did, have",
+   "ja_en": "Asking: do, does, did, have",
+   "ms": "Bertanya: do, does, did, have"
+  },
+  "tags": {
+   "en": "Checking: isn't it? don't you?",
+   "ja": "確認する：isn't it? don't you?",
+   "ja_en": "Confirming: isn't it? don't you?",
+   "ms": "Memastikan: isn't it? don't you?"
+  },
+  "who_did": {
+   "en": "Who called you? or Who did you call?",
+   "ja": "Who called you? か Who did you call? か",
+   "ja_en": "Who called you? or Who did you call?",
+   "ms": "Who called you? atau Who did you call?"
+  },
+  "noun_or_clause": {
+   "en": "because or because of? although or despite?",
+   "ja": "because か because of か、although か despite か",
+   "ja_en": "because or because of, although or despite",
+   "ms": "because atau because of? although atau despite?"
+  },
+  "indirect": {
+   "en": "Polite questions: Do you know where it is?",
+   "ja": "ていねいな質問：Do you know where it is?",
+   "ja_en": "Polite questions: Do you know where it is?",
+   "ms": "Soalan sopan: Do you know where it is?"
+  }
+ },
+ "items": [
+  {
+   "id": "qs-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "questions",
+   "context": "Meeting a visitor",
+   "prompt": "Where ___ from?",
+   "options": [
+    {
+     "text": "do you come",
+     "meaning": {
+      "en": "do you come = a question: helper word, then person, then verb.",
+      "ja": "do you come ＝ 疑問文の語順（助動詞→主語→動詞）。",
+      "ja_en": "do you come = question word order (auxiliary, subject, verb).",
+      "ms": "do you come = soalan: kata bantu, kemudian orang, kemudian kata kerja."
+     },
+     "why": {
+      "en": "“Where” shows that this is a question: helper word, then person, then verb, so use “do you come”.",
+      "ja": "「Where」とあるので、疑問文の語順（助動詞→主語→動詞）だとわかります。「do you come」を使います。",
+      "ja_en": "As it says \"Where\", we know it is question word order (auxiliary, subject, verb). Use \"do you come\".",
+      "ms": "“Where” menunjukkan soalan: kata bantu, kemudian orang, kemudian kata kerja, jadi gunakan “do you come”."
+     }
+    },
+    {
+     "text": "you come",
+     "meaning": {
+      "en": "you come = not a correct form here.",
+      "ja": "you come ＝ ここでは正しくない形。",
+      "ja_en": "you come = a form that is not correct here.",
+      "ms": "you come = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "In a question, the helper word comes before the person.",
+      "ja": "疑問文では、助動詞が主語の前に来ます。",
+      "ja_en": "In a question, the auxiliary comes before the subject.",
+      "ms": "Dalam soalan, kata bantu datang sebelum subjek."
+     }
+    },
+    {
+     "text": "are you come",
+     "meaning": {
+      "en": "are you come = not a correct form here.",
+      "ja": "are you come ＝ ここでは正しくない形。",
+      "ja_en": "are you come = a form that is not correct here.",
+      "ms": "are you come = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Question word + helper word + person + verb: Where do you work? After do, does and did the verb is plain.",
+    "ja": "疑問詞＋助動詞＋主語＋動詞の順です（Where do you work?）。do, does, did の後は動詞の原形です。",
+    "ja_en": "The order is question word + auxiliary + subject + verb (Where do you work?). After do, does, did comes the plain verb.",
+    "ms": "Kata tanya + kata bantu + orang + kata kerja: Where do you work? Selepas do, does dan did, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "qs-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "questions",
+   "context": "Asking about a price",
+   "prompt": "How much ___ this bag cost?",
+   "options": [
+    {
+     "text": "does",
+     "meaning": {
+      "en": "does = what goes with “this bag cost”.",
+      "ja": "does ＝ 「this bag cost」といっしょに使う形。",
+      "ja_en": "does = the form used together with \"this bag cost\".",
+      "ms": "does = yang digunakan bersama “this bag cost”."
+     },
+     "why": {
+      "en": "“this bag cost” takes “does”. Learn the two together.",
+      "ja": "「this bag cost」には「does」を使います。セットで覚えましょう。",
+      "ja_en": "\"this bag cost\" uses \"does\". Learn them as a set.",
+      "ms": "“this bag cost” menggunakan “does”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "do",
+     "meaning": {
+      "en": "do = does not go with “this bag cost” here.",
+      "ja": "do ＝ ここでは「this bag cost」といっしょに使わない。",
+      "ja_en": "do = not used together with \"this bag cost\" here.",
+      "ms": "do = tidak digunakan bersama “this bag cost” di sini."
+     },
+     "why": {
+      "en": "“this bag cost” does not take “do” with this meaning.",
+      "ja": "この意味では「this bag cost」に「do」を使いません。",
+      "ja_en": "With this meaning \"this bag cost\" does not use \"do\".",
+      "ms": "“this bag cost” tidak menggunakan “do” dengan maksud ini."
+     }
+    },
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = does not go with “this bag cost” here.",
+      "ja": "is ＝ ここでは「this bag cost」といっしょに使わない。",
+      "ja_en": "is = not used together with \"this bag cost\" here.",
+      "ms": "is = tidak digunakan bersama “this bag cost” di sini."
+     },
+     "why": {
+      "en": "“this bag cost” does not take “is” with this meaning.",
+      "ja": "この意味では「this bag cost」に「is」を使いません。",
+      "ja_en": "With this meaning \"this bag cost\" does not use \"is\".",
+      "ms": "“this bag cost” tidak menggunakan “is” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Question word + helper word + person + verb: Where do you work? After do, does and did the verb is plain.",
+    "ja": "疑問詞＋助動詞＋主語＋動詞の順です（Where do you work?）。do, does, did の後は動詞の原形です。",
+    "ja_en": "The order is question word + auxiliary + subject + verb (Where do you work?). After do, does, did comes the plain verb.",
+    "ms": "Kata tanya + kata bantu + orang + kata kerja: Where do you work? Selepas do, does dan did, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "qs-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "questions",
+   "context": "Asking about an email",
+   "sentence": "When [did you sent] the email?",
+   "options": [
+    {
+     "text": "did you send",
+     "meaning": {
+      "en": "did you send = a question: helper word, then person, then verb.",
+      "ja": "did you send ＝ 疑問文の語順（助動詞→主語→動詞）。",
+      "ja_en": "did you send = question word order (auxiliary, subject, verb).",
+      "ms": "did you send = soalan: kata bantu, kemudian orang, kemudian kata kerja."
+     },
+     "why": {
+      "en": "“When” shows that this is a question: helper word, then person, then verb, so use “did you send”.",
+      "ja": "「When」とあるので、疑問文の語順（助動詞→主語→動詞）だとわかります。「did you send」を使います。",
+      "ja_en": "As it says \"When\", we know it is question word order (auxiliary, subject, verb). Use \"did you send\".",
+      "ms": "“When” menunjukkan soalan: kata bantu, kemudian orang, kemudian kata kerja, jadi gunakan “did you send”."
+     }
+    },
+    {
+     "text": "you sent",
+     "meaning": {
+      "en": "you sent = not a correct form here.",
+      "ja": "you sent ＝ ここでは正しくない形。",
+      "ja_en": "you sent = a form that is not correct here.",
+      "ms": "you sent = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "In a question, the helper word comes before the person.",
+      "ja": "疑問文では、助動詞が主語の前に来ます。",
+      "ja_en": "In a question, the auxiliary comes before the subject.",
+      "ms": "Dalam soalan, kata bantu datang sebelum subjek."
+     }
+    },
+    {
+     "text": "have you send",
+     "meaning": {
+      "en": "have you send = not a correct form here.",
+      "ja": "have you send ＝ ここでは正しくない形。",
+      "ja_en": "have you send = a form that is not correct here.",
+      "ms": "have you send = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After have, has or had, use the third form: done, gone, been.",
+      "ja": "have, has, had の後は過去分詞（done, gone, been）です。",
+      "ja_en": "After have, has, had comes the past participle (done, gone, been).",
+      "ms": "Selepas have, has atau had, gunakan bentuk ketiga: done, gone, been."
+     }
+    }
+   ],
+   "corrected": "When did you send the email?",
+   "rule": {
+    "en": "Question word + helper word + person + verb: Where do you work? After do, does and did the verb is plain.",
+    "ja": "疑問詞＋助動詞＋主語＋動詞の順です（Where do you work?）。do, does, did の後は動詞の原形です。",
+    "ja_en": "The order is question word + auxiliary + subject + verb (Where do you work?). After do, does, did comes the plain verb.",
+    "ms": "Kata tanya + kata bantu + orang + kata kerja: Where do you work? Selepas do, does dan did, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "qs-04",
+   "type": "build",
+   "band": 2,
+   "topic": "questions",
+   "context": "Asking about a bank",
+   "target": "What time does the bank open?",
+   "distractors": [
+    "do"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Question word + helper word + person + verb: Where do you work? After do, does and did the verb is plain.",
+    "ja": "疑問詞＋助動詞＋主語＋動詞の順です（Where do you work?）。do, does, did の後は動詞の原形です。",
+    "ja_en": "The order is question word + auxiliary + subject + verb (Where do you work?). After do, does, did comes the plain verb.",
+    "ms": "Kata tanya + kata bantu + orang + kata kerja: Where do you work? Selepas do, does dan did, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "qs-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "questions",
+   "context": "Planning a train trip",
+   "prompt": "How long ___ to get to Ipoh by train?",
+   "options": [
+    {
+     "text": "does it take",
+     "meaning": {
+      "en": "does it take = a question: helper word, then person, then verb.",
+      "ja": "does it take ＝ 疑問文の語順（助動詞→主語→動詞）。",
+      "ja_en": "does it take = question word order (auxiliary, subject, verb).",
+      "ms": "does it take = soalan: kata bantu, kemudian orang, kemudian kata kerja."
+     },
+     "why": {
+      "en": "“How long” shows that this is a question: helper word, then person, then verb, so use “does it take”.",
+      "ja": "「How long」とあるので、疑問文の語順（助動詞→主語→動詞）だとわかります。「does it take」を使います。",
+      "ja_en": "As it says \"How long\", we know it is question word order (auxiliary, subject, verb). Use \"does it take\".",
+      "ms": "“How long” menunjukkan soalan: kata bantu, kemudian orang, kemudian kata kerja, jadi gunakan “does it take”."
+     }
+    },
+    {
+     "text": "it takes",
+     "meaning": {
+      "en": "it takes = not a correct form here.",
+      "ja": "it takes ＝ ここでは正しくない形。",
+      "ja_en": "it takes = a form that is not correct here.",
+      "ms": "it takes = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "In a question, the helper word comes before the person.",
+      "ja": "疑問文では、助動詞が主語の前に来ます。",
+      "ja_en": "In a question, the auxiliary comes before the subject.",
+      "ms": "Dalam soalan, kata bantu datang sebelum subjek."
+     }
+    },
+    {
+     "text": "is it take",
+     "meaning": {
+      "en": "is it take = not a correct form here.",
+      "ja": "is it take ＝ ここでは正しくない形。",
+      "ja_en": "is it take = a form that is not correct here.",
+      "ms": "is it take = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Question word + helper word + person + verb: Where do you work? After do, does and did the verb is plain.",
+    "ja": "疑問詞＋助動詞＋主語＋動詞の順です（Where do you work?）。do, does, did の後は動詞の原形です。",
+    "ja_en": "The order is question word + auxiliary + subject + verb (Where do you work?). After do, does, did comes the plain verb.",
+    "ms": "Kata tanya + kata bantu + orang + kata kerja: Where do you work? Selepas do, does dan did, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "qs-06",
+   "type": "fix",
+   "band": 3,
+   "topic": "questions",
+   "context": "Talking about travel",
+   "sentence": "[Have you ever went] to Kuching?",
+   "options": [
+    {
+     "text": "Have you ever been",
+     "meaning": {
+      "en": "Have you ever been = a question: helper word, then person, then verb.",
+      "ja": "Have you ever been ＝ 疑問文の語順（助動詞→主語→動詞）。",
+      "ja_en": "Have you ever been = question word order (auxiliary, subject, verb).",
+      "ms": "Have you ever been = soalan: kata bantu, kemudian orang, kemudian kata kerja."
+     },
+     "why": {
+      "en": "“to Kuching?” shows that this is a question: helper word, then person, then verb, so use “Have you ever been”.",
+      "ja": "「to Kuching?」とあるので、疑問文の語順（助動詞→主語→動詞）だとわかります。「Have you ever been」を使います。",
+      "ja_en": "As it says \"to Kuching?\", we know it is question word order (auxiliary, subject, verb). Use \"Have you ever been\".",
+      "ms": "“to Kuching?” menunjukkan soalan: kata bantu, kemudian orang, kemudian kata kerja, jadi gunakan “Have you ever been”."
+     }
+    },
+    {
+     "text": "Did you ever been",
+     "meaning": {
+      "en": "Did you ever been = not a correct form here.",
+      "ja": "Did you ever been ＝ ここでは正しくない形。",
+      "ja_en": "Did you ever been = a form that is not correct here.",
+      "ms": "Did you ever been = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After do, did, will or to, the verb stays plain.",
+      "ja": "do, did, will, to の後は動詞の原形です。",
+      "ja_en": "After do, did, will, to comes the plain verb.",
+      "ms": "Selepas do, did, will atau to, kata kerja kekal dalam bentuk dasar."
+     }
+    },
+    {
+     "text": "You have ever been",
+     "meaning": {
+      "en": "You have ever been = not a correct form here.",
+      "ja": "You have ever been ＝ ここでは正しくない形。",
+      "ja_en": "You have ever been = a form that is not correct here.",
+      "ms": "You have ever been = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "In a question, the helper word comes before the person.",
+      "ja": "疑問文では、助動詞が主語の前に来ます。",
+      "ja_en": "In a question, the auxiliary comes before the subject.",
+      "ms": "Dalam soalan, kata bantu datang sebelum subjek."
+     }
+    }
+   ],
+   "corrected": "Have you ever been to Kuching?",
+   "rule": {
+    "en": "Question word + helper word + person + verb: Where do you work? After do, does and did the verb is plain.",
+    "ja": "疑問詞＋助動詞＋主語＋動詞の順です（Where do you work?）。do, does, did の後は動詞の原形です。",
+    "ja_en": "The order is question word + auxiliary + subject + verb (Where do you work?). After do, does, did comes the plain verb.",
+    "ms": "Kata tanya + kata bantu + orang + kata kerja: Where do you work? Selepas do, does dan did, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "qs-07",
+   "type": "choose",
+   "band": 4,
+   "topic": "questions",
+   "context": "A face you know",
+   "prompt": "___ we met before, at the trade fair?",
+   "options": [
+    {
+     "text": "Haven't",
+     "meaning": {
+      "en": "Haven't = what goes with “we met before”.",
+      "ja": "Haven't ＝ 「we met before」といっしょに使う形。",
+      "ja_en": "Haven't = the form used together with \"we met before\".",
+      "ms": "Haven't = yang digunakan bersama “we met before”."
+     },
+     "why": {
+      "en": "“we met before” takes “Haven't”. Learn the two together.",
+      "ja": "「we met before」には「Haven't」を使います。セットで覚えましょう。",
+      "ja_en": "\"we met before\" uses \"Haven't\". Learn them as a set.",
+      "ms": "“we met before” menggunakan “Haven't”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "Don't",
+     "meaning": {
+      "en": "Don't = does not go with “we met before” here.",
+      "ja": "Don't ＝ ここでは「we met before」といっしょに使わない。",
+      "ja_en": "Don't = not used together with \"we met before\" here.",
+      "ms": "Don't = tidak digunakan bersama “we met before” di sini."
+     },
+     "why": {
+      "en": "“we met before” does not take “Don't” with this meaning.",
+      "ja": "この意味では「we met before」に「Don't」を使いません。",
+      "ja_en": "With this meaning \"we met before\" does not use \"Don't\".",
+      "ms": "“we met before” tidak menggunakan “Don't” dengan maksud ini."
+     }
+    },
+    {
+     "text": "Aren't",
+     "meaning": {
+      "en": "Aren't = does not go with “we met before” here.",
+      "ja": "Aren't ＝ ここでは「we met before」といっしょに使わない。",
+      "ja_en": "Aren't = not used together with \"we met before\" here.",
+      "ms": "Aren't = tidak digunakan bersama “we met before” di sini."
+     },
+     "why": {
+      "en": "“we met before” does not take “Aren't” with this meaning.",
+      "ja": "この意味では「we met before」に「Aren't」を使いません。",
+      "ja_en": "With this meaning \"we met before\" does not use \"Aren't\".",
+      "ms": "“we met before” tidak menggunakan “Aren't” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Question word + helper word + person + verb: Where do you work? After do, does and did the verb is plain.",
+    "ja": "疑問詞＋助動詞＋主語＋動詞の順です（Where do you work?）。do, does, did の後は動詞の原形です。",
+    "ja_en": "The order is question word + auxiliary + subject + verb (Where do you work?). After do, does, did comes the plain verb.",
+    "ms": "Kata tanya + kata bantu + orang + kata kerja: Where do you work? Selepas do, does dan did, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "qs-08",
+   "type": "build",
+   "band": 4,
+   "topic": "questions",
+   "context": "Asking a client for a reason",
+   "target": "What made you choose our company?",
+   "distractors": [
+    "did"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Question word + helper word + person + verb: Where do you work? After do, does and did the verb is plain.",
+    "ja": "疑問詞＋助動詞＋主語＋動詞の順です（Where do you work?）。do, does, did の後は動詞の原形です。",
+    "ja_en": "The order is question word + auxiliary + subject + verb (Where do you work?). After do, does, did comes the plain verb.",
+    "ms": "Kata tanya + kata bantu + orang + kata kerja: Where do you work? Selepas do, does dan did, gunakan kata kerja dasar."
+   }
+  },
+  {
+   "id": "qs-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "tags",
+   "context": "Checking a time",
+   "prompt": "The meeting is at two, ___?",
+   "options": [
+    {
+     "text": "isn't it",
+     "meaning": {
+      "en": "isn't it = a tag that matches the verb and turns yes and no round.",
+      "ja": "isn't it ＝ 動詞に合わせ、肯定と否定を入れかえた付加疑問。",
+      "ja_en": "isn't it = a tag matching the verb, with positive and negative swapped.",
+      "ms": "isn't it = ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak."
+     },
+     "why": {
+      "en": "“is at two” shows that this is a tag that matches the verb and turns yes and no round, so use “isn't it”.",
+      "ja": "「is at two」とあるので、動詞に合わせ、肯定と否定を入れかえた付加疑問だとわかります。「isn't it」を使います。",
+      "ja_en": "As it says \"is at two\", we know it is a tag matching the verb, with positive and negative swapped. Use \"isn't it\".",
+      "ms": "“is at two” menunjukkan ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak, jadi gunakan “isn't it”."
+     }
+    },
+    {
+     "text": "is it",
+     "meaning": {
+      "en": "is it = a tag that does not match the first part.",
+      "ja": "is it ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "is it = a tag that does not match the part before.",
+      "ms": "is it = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“is it” is for a tag that does not match the first part. That does not fit “is at two”.",
+      "ja": "「is it」が表すのは前の部分に合わない付加疑問です。「is at two」とは合いません。",
+      "ja_en": "What \"is it\" expresses is a tag that does not match the part before. It does not fit \"is at two\".",
+      "ms": "“is it” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “is at two”."
+     }
+    },
+    {
+     "text": "doesn't it",
+     "meaning": {
+      "en": "doesn't it = a tag that does not match the first part.",
+      "ja": "doesn't it ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "doesn't it = a tag that does not match the part before.",
+      "ms": "doesn't it = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“doesn't it” is for a tag that does not match the first part. That does not fit “is at two”.",
+      "ja": "「doesn't it」が表すのは前の部分に合わない付加疑問です。「is at two」とは合いません。",
+      "ja_en": "What \"doesn't it\" expresses is a tag that does not match the part before. It does not fit \"is at two\".",
+      "ms": "“doesn't it” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “is at two”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Use the same helper word and turn it round: It is ..., isn't it? You work ..., don't you? She can't ..., can she? English has no single word like ね.",
+    "ja": "同じ助動詞を使い、肯定と否定を入れかえます：It is ..., isn't it? You work ..., don't you? She can't ..., can she? 「ね」のような1つの言葉はありません。",
+    "ja_en": "Use the same auxiliary and swap positive and negative: It is ..., isn't it? You work ..., don't you? She can't ..., can she? There is no single word like \"ne\".",
+    "ms": "Gunakan kata bantu yang sama dan terbalikkan: It is ..., isn't it? You work ..., don't you? She can't ..., can she? Tiada satu perkataan seperti ね dalam bahasa Inggeris."
+   }
+  },
+  {
+   "id": "qs-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "tags",
+   "context": "Checking a fact about someone",
+   "prompt": "You work in sales, ___?",
+   "options": [
+    {
+     "text": "don't you",
+     "meaning": {
+      "en": "don't you = a tag that matches the verb and turns yes and no round.",
+      "ja": "don't you ＝ 動詞に合わせ、肯定と否定を入れかえた付加疑問。",
+      "ja_en": "don't you = a tag matching the verb, with positive and negative swapped.",
+      "ms": "don't you = ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak."
+     },
+     "why": {
+      "en": "“You work” shows that this is a tag that matches the verb and turns yes and no round, so use “don't you”.",
+      "ja": "「You work」とあるので、動詞に合わせ、肯定と否定を入れかえた付加疑問だとわかります。「don't you」を使います。",
+      "ja_en": "As it says \"You work\", we know it is a tag matching the verb, with positive and negative swapped. Use \"don't you\".",
+      "ms": "“You work” menunjukkan ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak, jadi gunakan “don't you”."
+     }
+    },
+    {
+     "text": "aren't you",
+     "meaning": {
+      "en": "aren't you = a tag that does not match the first part.",
+      "ja": "aren't you ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "aren't you = a tag that does not match the part before.",
+      "ms": "aren't you = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“aren't you” is for a tag that does not match the first part. That does not fit “You work”.",
+      "ja": "「aren't you」が表すのは前の部分に合わない付加疑問です。「You work」とは合いません。",
+      "ja_en": "What \"aren't you\" expresses is a tag that does not match the part before. It does not fit \"You work\".",
+      "ms": "“aren't you” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “You work”."
+     }
+    },
+    {
+     "text": "do you",
+     "meaning": {
+      "en": "do you = a tag that does not match the first part.",
+      "ja": "do you ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "do you = a tag that does not match the part before.",
+      "ms": "do you = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“do you” is for a tag that does not match the first part. That does not fit “You work”.",
+      "ja": "「do you」が表すのは前の部分に合わない付加疑問です。「You work」とは合いません。",
+      "ja_en": "What \"do you\" expresses is a tag that does not match the part before. It does not fit \"You work\".",
+      "ms": "“do you” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “You work”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Use the same helper word and turn it round: It is ..., isn't it? You work ..., don't you? She can't ..., can she? English has no single word like ね.",
+    "ja": "同じ助動詞を使い、肯定と否定を入れかえます：It is ..., isn't it? You work ..., don't you? She can't ..., can she? 「ね」のような1つの言葉はありません。",
+    "ja_en": "Use the same auxiliary and swap positive and negative: It is ..., isn't it? You work ..., don't you? She can't ..., can she? There is no single word like \"ne\".",
+    "ms": "Gunakan kata bantu yang sama dan terbalikkan: It is ..., isn't it? You work ..., don't you? She can't ..., can she? Tiada satu perkataan seperti ね dalam bahasa Inggeris."
+   }
+  },
+  {
+   "id": "qs-11",
+   "type": "fix",
+   "band": 3,
+   "topic": "tags",
+   "context": "Checking who is coming",
+   "sentence": "She can't come today, [can't she]?",
+   "options": [
+    {
+     "text": "can she",
+     "meaning": {
+      "en": "can she = a tag that matches the verb and turns yes and no round.",
+      "ja": "can she ＝ 動詞に合わせ、肯定と否定を入れかえた付加疑問。",
+      "ja_en": "can she = a tag matching the verb, with positive and negative swapped.",
+      "ms": "can she = ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak."
+     },
+     "why": {
+      "en": "“can't come” shows that this is a tag that matches the verb and turns yes and no round, so use “can she”.",
+      "ja": "「can't come」とあるので、動詞に合わせ、肯定と否定を入れかえた付加疑問だとわかります。「can she」を使います。",
+      "ja_en": "As it says \"can't come\", we know it is a tag matching the verb, with positive and negative swapped. Use \"can she\".",
+      "ms": "“can't come” menunjukkan ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak, jadi gunakan “can she”."
+     }
+    },
+    {
+     "text": "does she",
+     "meaning": {
+      "en": "does she = a tag that does not match the first part.",
+      "ja": "does she ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "does she = a tag that does not match the part before.",
+      "ms": "does she = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“does she” is for a tag that does not match the first part. That does not fit “can't come”.",
+      "ja": "「does she」が表すのは前の部分に合わない付加疑問です。「can't come」とは合いません。",
+      "ja_en": "What \"does she\" expresses is a tag that does not match the part before. It does not fit \"can't come\".",
+      "ms": "“does she” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “can't come”."
+     }
+    },
+    {
+     "text": "isn't she",
+     "meaning": {
+      "en": "isn't she = a tag that does not match the first part.",
+      "ja": "isn't she ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "isn't she = a tag that does not match the part before.",
+      "ms": "isn't she = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“isn't she” is for a tag that does not match the first part. That does not fit “can't come”.",
+      "ja": "「isn't she」が表すのは前の部分に合わない付加疑問です。「can't come」とは合いません。",
+      "ja_en": "What \"isn't she\" expresses is a tag that does not match the part before. It does not fit \"can't come\".",
+      "ms": "“isn't she” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “can't come”."
+     }
+    }
+   ],
+   "corrected": "She can't come today, can she?",
+   "rule": {
+    "en": "Use the same helper word and turn it round: It is ..., isn't it? You work ..., don't you? She can't ..., can she? English has no single word like ね.",
+    "ja": "同じ助動詞を使い、肯定と否定を入れかえます：It is ..., isn't it? You work ..., don't you? She can't ..., can she? 「ね」のような1つの言葉はありません。",
+    "ja_en": "Use the same auxiliary and swap positive and negative: It is ..., isn't it? You work ..., don't you? She can't ..., can she? There is no single word like \"ne\".",
+    "ms": "Gunakan kata bantu yang sama dan terbalikkan: It is ..., isn't it? You work ..., don't you? She can't ..., can she? Tiada satu perkataan seperti ね dalam bahasa Inggeris."
+   }
+  },
+  {
+   "id": "qs-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "tags",
+   "context": "Checking what happened",
+   "prompt": "They sent the file yesterday, ___?",
+   "options": [
+    {
+     "text": "didn't they",
+     "meaning": {
+      "en": "didn't they = a tag that matches the verb and turns yes and no round.",
+      "ja": "didn't they ＝ 動詞に合わせ、肯定と否定を入れかえた付加疑問。",
+      "ja_en": "didn't they = a tag matching the verb, with positive and negative swapped.",
+      "ms": "didn't they = ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak."
+     },
+     "why": {
+      "en": "“sent the file yesterday” shows that this is a tag that matches the verb and turns yes and no round, so use “didn't they”.",
+      "ja": "「sent the file yesterday」とあるので、動詞に合わせ、肯定と否定を入れかえた付加疑問だとわかります。「didn't they」を使います。",
+      "ja_en": "As it says \"sent the file yesterday\", we know it is a tag matching the verb, with positive and negative swapped. Use \"didn't they\".",
+      "ms": "“sent the file yesterday” menunjukkan ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak, jadi gunakan “didn't they”."
+     }
+    },
+    {
+     "text": "don't they",
+     "meaning": {
+      "en": "don't they = a tag that does not match the first part.",
+      "ja": "don't they ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "don't they = a tag that does not match the part before.",
+      "ms": "don't they = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“don't they” is for a tag that does not match the first part. That does not fit “sent the file yesterday”.",
+      "ja": "「don't they」が表すのは前の部分に合わない付加疑問です。「sent the file yesterday」とは合いません。",
+      "ja_en": "What \"don't they\" expresses is a tag that does not match the part before. It does not fit \"sent the file yesterday\".",
+      "ms": "“don't they” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “sent the file yesterday”."
+     }
+    },
+    {
+     "text": "haven't they",
+     "meaning": {
+      "en": "haven't they = a tag that does not match the first part.",
+      "ja": "haven't they ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "haven't they = a tag that does not match the part before.",
+      "ms": "haven't they = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“haven't they” is for a tag that does not match the first part. That does not fit “sent the file yesterday”.",
+      "ja": "「haven't they」が表すのは前の部分に合わない付加疑問です。「sent the file yesterday」とは合いません。",
+      "ja_en": "What \"haven't they\" expresses is a tag that does not match the part before. It does not fit \"sent the file yesterday\".",
+      "ms": "“haven't they” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “sent the file yesterday”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Use the same helper word and turn it round: It is ..., isn't it? You work ..., don't you? She can't ..., can she? English has no single word like ね.",
+    "ja": "同じ助動詞を使い、肯定と否定を入れかえます：It is ..., isn't it? You work ..., don't you? She can't ..., can she? 「ね」のような1つの言葉はありません。",
+    "ja_en": "Use the same auxiliary and swap positive and negative: It is ..., isn't it? You work ..., don't you? She can't ..., can she? There is no single word like \"ne\".",
+    "ms": "Gunakan kata bantu yang sama dan terbalikkan: It is ..., isn't it? You work ..., don't you? She can't ..., can she? Tiada satu perkataan seperti ね dalam bahasa Inggeris."
+   }
+  },
+  {
+   "id": "qs-13",
+   "type": "build",
+   "band": 3,
+   "topic": "tags",
+   "context": "Small talk about the weather",
+   "target": "It's very hot today, isn't it?",
+   "distractors": [
+    "is"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Use the same helper word and turn it round: It is ..., isn't it? You work ..., don't you? She can't ..., can she? English has no single word like ね.",
+    "ja": "同じ助動詞を使い、肯定と否定を入れかえます：It is ..., isn't it? You work ..., don't you? She can't ..., can she? 「ね」のような1つの言葉はありません。",
+    "ja_en": "Use the same auxiliary and swap positive and negative: It is ..., isn't it? You work ..., don't you? She can't ..., can she? There is no single word like \"ne\".",
+    "ms": "Gunakan kata bantu yang sama dan terbalikkan: It is ..., isn't it? You work ..., don't you? She can't ..., can she? Tiada satu perkataan seperti ね dalam bahasa Inggeris."
+   }
+  },
+  {
+   "id": "qs-14",
+   "type": "choose",
+   "band": 4,
+   "topic": "tags",
+   "context": "Starting a meeting together",
+   "prompt": "Let's start now, ___?",
+   "options": [
+    {
+     "text": "shall we",
+     "meaning": {
+      "en": "shall we = what goes with “Let's”.",
+      "ja": "shall we ＝ 「Let's」といっしょに使う形。",
+      "ja_en": "shall we = the form used together with \"Let's\".",
+      "ms": "shall we = yang digunakan bersama “Let's”."
+     },
+     "why": {
+      "en": "“Let's” takes “shall we”. Learn the two together.",
+      "ja": "「Let's」には「shall we」を使います。セットで覚えましょう。",
+      "ja_en": "\"Let's\" uses \"shall we\". Learn them as a set.",
+      "ms": "“Let's” menggunakan “shall we”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "don't we",
+     "meaning": {
+      "en": "don't we = does not go with “Let's” here.",
+      "ja": "don't we ＝ ここでは「Let's」といっしょに使わない。",
+      "ja_en": "don't we = not used together with \"Let's\" here.",
+      "ms": "don't we = tidak digunakan bersama “Let's” di sini."
+     },
+     "why": {
+      "en": "“Let's” does not take “don't we” with this meaning.",
+      "ja": "この意味では「Let's」に「don't we」を使いません。",
+      "ja_en": "With this meaning \"Let's\" does not use \"don't we\".",
+      "ms": "“Let's” tidak menggunakan “don't we” dengan maksud ini."
+     }
+    },
+    {
+     "text": "do we",
+     "meaning": {
+      "en": "do we = does not go with “Let's” here.",
+      "ja": "do we ＝ ここでは「Let's」といっしょに使わない。",
+      "ja_en": "do we = not used together with \"Let's\" here.",
+      "ms": "do we = tidak digunakan bersama “Let's” di sini."
+     },
+     "why": {
+      "en": "“Let's” does not take “do we” with this meaning.",
+      "ja": "この意味では「Let's」に「do we」を使いません。",
+      "ja_en": "With this meaning \"Let's\" does not use \"do we\".",
+      "ms": "“Let's” tidak menggunakan “do we” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Use the same helper word and turn it round: It is ..., isn't it? You work ..., don't you? She can't ..., can she? English has no single word like ね.",
+    "ja": "同じ助動詞を使い、肯定と否定を入れかえます：It is ..., isn't it? You work ..., don't you? She can't ..., can she? 「ね」のような1つの言葉はありません。",
+    "ja_en": "Use the same auxiliary and swap positive and negative: It is ..., isn't it? You work ..., don't you? She can't ..., can she? There is no single word like \"ne\".",
+    "ms": "Gunakan kata bantu yang sama dan terbalikkan: It is ..., isn't it? You work ..., don't you? She can't ..., can she? Tiada satu perkataan seperti ね dalam bahasa Inggeris."
+   }
+  },
+  {
+   "id": "qs-15",
+   "type": "choose",
+   "band": 4,
+   "topic": "tags",
+   "context": "Back from lunch",
+   "prompt": "Nobody called while I was out, ___?",
+   "options": [
+    {
+     "text": "did they",
+     "meaning": {
+      "en": "did they = a tag that matches the verb and turns yes and no round.",
+      "ja": "did they ＝ 動詞に合わせ、肯定と否定を入れかえた付加疑問。",
+      "ja_en": "did they = a tag matching the verb, with positive and negative swapped.",
+      "ms": "did they = ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak."
+     },
+     "why": {
+      "en": "“Nobody called” shows that this is a tag that matches the verb and turns yes and no round, so use “did they”.",
+      "ja": "「Nobody called」とあるので、動詞に合わせ、肯定と否定を入れかえた付加疑問だとわかります。「did they」を使います。",
+      "ja_en": "As it says \"Nobody called\", we know it is a tag matching the verb, with positive and negative swapped. Use \"did they\".",
+      "ms": "“Nobody called” menunjukkan ekor soalan yang sepadan dengan kata kerja dan menukar ya dan tidak, jadi gunakan “did they”."
+     }
+    },
+    {
+     "text": "didn't they",
+     "meaning": {
+      "en": "didn't they = a tag that does not match the first part.",
+      "ja": "didn't they ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "didn't they = a tag that does not match the part before.",
+      "ms": "didn't they = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“didn't they” is for a tag that does not match the first part. That does not fit “Nobody called”.",
+      "ja": "「didn't they」が表すのは前の部分に合わない付加疑問です。「Nobody called」とは合いません。",
+      "ja_en": "What \"didn't they\" expresses is a tag that does not match the part before. It does not fit \"Nobody called\".",
+      "ms": "“didn't they” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “Nobody called”."
+     }
+    },
+    {
+     "text": "don't they",
+     "meaning": {
+      "en": "don't they = a tag that does not match the first part.",
+      "ja": "don't they ＝ 前の部分に合わない付加疑問。",
+      "ja_en": "don't they = a tag that does not match the part before.",
+      "ms": "don't they = ekor soalan yang tidak sepadan dengan bahagian pertama."
+     },
+     "why": {
+      "en": "“don't they” is for a tag that does not match the first part. That does not fit “Nobody called”.",
+      "ja": "「don't they」が表すのは前の部分に合わない付加疑問です。「Nobody called」とは合いません。",
+      "ja_en": "What \"don't they\" expresses is a tag that does not match the part before. It does not fit \"Nobody called\".",
+      "ms": "“don't they” digunakan untuk ekor soalan yang tidak sepadan dengan bahagian pertama. Itu tidak sesuai dengan “Nobody called”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Use the same helper word and turn it round: It is ..., isn't it? You work ..., don't you? She can't ..., can she? English has no single word like ね.",
+    "ja": "同じ助動詞を使い、肯定と否定を入れかえます：It is ..., isn't it? You work ..., don't you? She can't ..., can she? 「ね」のような1つの言葉はありません。",
+    "ja_en": "Use the same auxiliary and swap positive and negative: It is ..., isn't it? You work ..., don't you? She can't ..., can she? There is no single word like \"ne\".",
+    "ms": "Gunakan kata bantu yang sama dan terbalikkan: It is ..., isn't it? You work ..., don't you? She can't ..., can she? Tiada satu perkataan seperti ね dalam bahasa Inggeris."
+   }
+  },
+  {
+   "id": "qs-16",
+   "type": "choose",
+   "band": 2,
+   "topic": "who_did",
+   "context": "A call with no name",
+   "prompt": "Who ___ me this morning? There's no name on my phone.",
+   "options": [
+    {
+     "text": "called",
+     "meaning": {
+      "en": "called = a question about who or what did it, with no did.",
+      "ja": "called ＝ 「だれが・何が」の質問（did は使わない）。",
+      "ja_en": "called = a question of \"who / what did it\" (did is not used).",
+      "ms": "called = soalan tentang siapa atau apa yang melakukannya, tanpa did."
+     },
+     "why": {
+      "en": "“me” shows that this is a question about who or what did it, with no did, so use “called”.",
+      "ja": "「me」とあるので、「だれが・何が」の質問（did は使わない）だとわかります。「called」を使います。",
+      "ja_en": "As it says \"me\", we know it is a question of \"who / what did it\" (did is not used). Use \"called\".",
+      "ms": "“me” menunjukkan soalan tentang siapa atau apa yang melakukannya, tanpa did, jadi gunakan “called”."
+     }
+    },
+    {
+     "text": "did call",
+     "meaning": {
+      "en": "did call = not a fixed English phrase here.",
+      "ja": "did call ＝ 英語の決まった言い方ではない。",
+      "ja_en": "did call = not a set English expression.",
+      "ms": "did call = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "did you call",
+     "meaning": {
+      "en": "did you call = a question about who or what received it, with did.",
+      "ja": "did you call ＝ 「だれを・何を」の質問（did を使う）。",
+      "ja_en": "did you call = a question of \"whom / what\" (did is used).",
+      "ms": "did you call = soalan tentang siapa atau apa yang menerimanya, dengan did."
+     },
+     "why": {
+      "en": "“did you call” is for a question about who or what received it, with did. That does not fit “me”.",
+      "ja": "「did you call」が表すのは「だれを・何を」の質問（did を使う）です。「me」とは合いません。",
+      "ja_en": "What \"did you call\" expresses is a question of \"whom / what\" (did is used). It does not fit \"me\".",
+      "ms": "“did you call” digunakan untuk soalan tentang siapa atau apa yang menerimanya, dengan did. Itu tidak sesuai dengan “me”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Asking who or what did it: no did (Who called? What happened?). Asking who or what received it: did (Who did you call?).",
+    "ja": "「だれが・何が」をたずねるときは did なし（Who called? What happened?）。「だれを・何を」をたずねるときは did を使います（Who did you call?）。",
+    "ja_en": "When asking \"who / what did it\", no did (Who called? What happened?). When asking \"whom / what\", use did (Who did you call?).",
+    "ms": "Bertanya siapa atau apa yang melakukannya: tanpa did (Who called? What happened?). Bertanya siapa atau apa yang menerimanya: dengan did (Who did you call?)."
+   }
+  },
+  {
+   "id": "qs-17",
+   "type": "choose",
+   "band": 2,
+   "topic": "who_did",
+   "context": "A colleague with a phone list",
+   "prompt": "Who ___ this morning? Did they all answer you?",
+   "options": [
+    {
+     "text": "did you call",
+     "meaning": {
+      "en": "did you call = a question about who or what received it, with did.",
+      "ja": "did you call ＝ 「だれを・何を」の質問（did を使う）。",
+      "ja_en": "did you call = a question of \"whom / what\" (did is used).",
+      "ms": "did you call = soalan tentang siapa atau apa yang menerimanya, dengan did."
+     },
+     "why": {
+      "en": "“Did they all answer you?” shows that this is a question about who or what received it, with did, so use “did you call”.",
+      "ja": "「Did they all answer you?」とあるので、「だれを・何を」の質問（did を使う）だとわかります。「did you call」を使います。",
+      "ja_en": "As it says \"Did they all answer you?\", we know it is a question of \"whom / what\" (did is used). Use \"did you call\".",
+      "ms": "“Did they all answer you?” menunjukkan soalan tentang siapa atau apa yang menerimanya, dengan did, jadi gunakan “did you call”."
+     }
+    },
+    {
+     "text": "called you",
+     "meaning": {
+      "en": "called you = a question about who or what did it, with no did.",
+      "ja": "called you ＝ 「だれが・何が」の質問（did は使わない）。",
+      "ja_en": "called you = a question of \"who / what did it\" (did is not used).",
+      "ms": "called you = soalan tentang siapa atau apa yang melakukannya, tanpa did."
+     },
+     "why": {
+      "en": "“called you” is for a question about who or what did it, with no did. That does not fit “Did they all answer you?”.",
+      "ja": "「called you」が表すのは「だれが・何が」の質問（did は使わない）です。「Did they all answer you?」とは合いません。",
+      "ja_en": "What \"called you\" expresses is a question of \"who / what did it\" (did is not used). It does not fit \"Did they all answer you?\".",
+      "ms": "“called you” digunakan untuk soalan tentang siapa atau apa yang melakukannya, tanpa did. Itu tidak sesuai dengan “Did they all answer you?”."
+     }
+    },
+    {
+     "text": "you called",
+     "meaning": {
+      "en": "you called = not a correct form here.",
+      "ja": "you called ＝ ここでは正しくない形。",
+      "ja_en": "you called = a form that is not correct here.",
+      "ms": "you called = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "In a question, the helper word comes before the person.",
+      "ja": "疑問文では、助動詞が主語の前に来ます。",
+      "ja_en": "In a question, the auxiliary comes before the subject.",
+      "ms": "Dalam soalan, kata bantu datang sebelum subjek."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Asking who or what did it: no did (Who called? What happened?). Asking who or what received it: did (Who did you call?).",
+    "ja": "「だれが・何が」をたずねるときは did なし（Who called? What happened?）。「だれを・何を」をたずねるときは did を使います（Who did you call?）。",
+    "ja_en": "When asking \"who / what did it\", no did (Who called? What happened?). When asking \"whom / what\", use did (Who did you call?).",
+    "ms": "Bertanya siapa atau apa yang melakukannya: tanpa did (Who called? What happened?). Bertanya siapa atau apa yang menerimanya: dengan did (Who did you call?)."
+   }
+  },
+  {
+   "id": "qs-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "who_did",
+   "context": "A broken machine",
+   "sentence": "What [did happen] to this machine?",
+   "options": [
+    {
+     "text": "happened",
+     "meaning": {
+      "en": "happened = a question about who or what did it, with no did.",
+      "ja": "happened ＝ 「だれが・何が」の質問（did は使わない）。",
+      "ja_en": "happened = a question of \"who / what did it\" (did is not used).",
+      "ms": "happened = soalan tentang siapa atau apa yang melakukannya, tanpa did."
+     },
+     "why": {
+      "en": "“to this machine” shows that this is a question about who or what did it, with no did, so use “happened”.",
+      "ja": "「to this machine」とあるので、「だれが・何が」の質問（did は使わない）だとわかります。「happened」を使います。",
+      "ja_en": "As it says \"to this machine\", we know it is a question of \"who / what did it\" (did is not used). Use \"happened\".",
+      "ms": "“to this machine” menunjukkan soalan tentang siapa atau apa yang melakukannya, tanpa did, jadi gunakan “happened”."
+     }
+    },
+    {
+     "text": "did happened",
+     "meaning": {
+      "en": "did happened = not a correct form here.",
+      "ja": "did happened ＝ ここでは正しくない形。",
+      "ja_en": "did happened = a form that is not correct here.",
+      "ms": "did happened = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After do, did, will or to, the verb stays plain.",
+      "ja": "do, did, will, to の後は動詞の原形です。",
+      "ja_en": "After do, did, will, to comes the plain verb.",
+      "ms": "Selepas do, did, will atau to, kata kerja kekal dalam bentuk dasar."
+     }
+    },
+    {
+     "text": "was happen",
+     "meaning": {
+      "en": "was happen = not a correct form here.",
+      "ja": "was happen ＝ ここでは正しくない形。",
+      "ja_en": "was happen = a form that is not correct here.",
+      "ms": "was happen = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "corrected": "What happened to this machine?",
+   "rule": {
+    "en": "Asking who or what did it: no did (Who called? What happened?). Asking who or what received it: did (Who did you call?).",
+    "ja": "「だれが・何が」をたずねるときは did なし（Who called? What happened?）。「だれを・何を」をたずねるときは did を使います（Who did you call?）。",
+    "ja_en": "When asking \"who / what did it\", no did (Who called? What happened?). When asking \"whom / what\", use did (Who did you call?).",
+    "ms": "Bertanya siapa atau apa yang melakukannya: tanpa did (Who called? What happened?). Bertanya siapa atau apa yang menerimanya: dengan did (Who did you call?)."
+   }
+  },
+  {
+   "id": "qs-19",
+   "type": "choose",
+   "band": 3,
+   "topic": "who_did",
+   "context": "A meeting you missed",
+   "prompt": "Who ___ at the meeting? Was it Ms Kaur?",
+   "options": [
+    {
+     "text": "spoke",
+     "meaning": {
+      "en": "spoke = a question about who or what did it, with no did.",
+      "ja": "spoke ＝ 「だれが・何が」の質問（did は使わない）。",
+      "ja_en": "spoke = a question of \"who / what did it\" (did is not used).",
+      "ms": "spoke = soalan tentang siapa atau apa yang melakukannya, tanpa did."
+     },
+     "why": {
+      "en": "“Was it Ms Kaur?” shows that this is a question about who or what did it, with no did, so use “spoke”.",
+      "ja": "「Was it Ms Kaur?」とあるので、「だれが・何が」の質問（did は使わない）だとわかります。「spoke」を使います。",
+      "ja_en": "As it says \"Was it Ms Kaur?\", we know it is a question of \"who / what did it\" (did is not used). Use \"spoke\".",
+      "ms": "“Was it Ms Kaur?” menunjukkan soalan tentang siapa atau apa yang melakukannya, tanpa did, jadi gunakan “spoke”."
+     }
+    },
+    {
+     "text": "did spoke",
+     "meaning": {
+      "en": "did spoke = not a correct form here.",
+      "ja": "did spoke ＝ ここでは正しくない形。",
+      "ja_en": "did spoke = a form that is not correct here.",
+      "ms": "did spoke = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After do, did, will or to, the verb stays plain.",
+      "ja": "do, did, will, to の後は動詞の原形です。",
+      "ja_en": "After do, did, will, to comes the plain verb.",
+      "ms": "Selepas do, did, will atau to, kata kerja kekal dalam bentuk dasar."
+     }
+    },
+    {
+     "text": "was speak",
+     "meaning": {
+      "en": "was speak = not a correct form here.",
+      "ja": "was speak ＝ ここでは正しくない形。",
+      "ja_en": "was speak = a form that is not correct here.",
+      "ms": "was speak = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Asking who or what did it: no did (Who called? What happened?). Asking who or what received it: did (Who did you call?).",
+    "ja": "「だれが・何が」をたずねるときは did なし（Who called? What happened?）。「だれを・何を」をたずねるときは did を使います（Who did you call?）。",
+    "ja_en": "When asking \"who / what did it\", no did (Who called? What happened?). When asking \"whom / what\", use did (Who did you call?).",
+    "ms": "Bertanya siapa atau apa yang melakukannya: tanpa did (Who called? What happened?). Bertanya siapa atau apa yang menerimanya: dengan did (Who did you call?)."
+   }
+  },
+  {
+   "id": "qs-20",
+   "type": "build",
+   "band": 3,
+   "topic": "who_did",
+   "context": "A parcel on your desk",
+   "target": "Who left this parcel on my desk?",
+   "distractors": [
+    "did"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Asking who or what did it: no did (Who called? What happened?). Asking who or what received it: did (Who did you call?).",
+    "ja": "「だれが・何が」をたずねるときは did なし（Who called? What happened?）。「だれを・何を」をたずねるときは did を使います（Who did you call?）。",
+    "ja_en": "When asking \"who / what did it\", no did (Who called? What happened?). When asking \"whom / what\", use did (Who did you call?).",
+    "ms": "Bertanya siapa atau apa yang melakukannya: tanpa did (Who called? What happened?). Bertanya siapa atau apa yang menerimanya: dengan did (Who did you call?)."
+   }
+  },
+  {
+   "id": "qs-21",
+   "type": "choose",
+   "band": 3,
+   "topic": "who_did",
+   "context": "Asking about a choice",
+   "prompt": "A: Which supplier ___ in the end?\nB: We chose Kenari.",
+   "options": [
+    {
+     "text": "did you choose",
+     "meaning": {
+      "en": "did you choose = a question about who or what received it, with did.",
+      "ja": "did you choose ＝ 「だれを・何を」の質問（did を使う）。",
+      "ja_en": "did you choose = a question of \"whom / what\" (did is used).",
+      "ms": "did you choose = soalan tentang siapa atau apa yang menerimanya, dengan did."
+     },
+     "why": {
+      "en": "“We chose Kenari” shows that this is a question about who or what received it, with did, so use “did you choose”.",
+      "ja": "「We chose Kenari」とあるので、「だれを・何を」の質問（did を使う）だとわかります。「did you choose」を使います。",
+      "ja_en": "As it says \"We chose Kenari\", we know it is a question of \"whom / what\" (did is used). Use \"did you choose\".",
+      "ms": "“We chose Kenari” menunjukkan soalan tentang siapa atau apa yang menerimanya, dengan did, jadi gunakan “did you choose”."
+     }
+    },
+    {
+     "text": "chose you",
+     "meaning": {
+      "en": "chose you = a question about who or what did it, with no did.",
+      "ja": "chose you ＝ 「だれが・何が」の質問（did は使わない）。",
+      "ja_en": "chose you = a question of \"who / what did it\" (did is not used).",
+      "ms": "chose you = soalan tentang siapa atau apa yang melakukannya, tanpa did."
+     },
+     "why": {
+      "en": "“chose you” is for a question about who or what did it, with no did. That does not fit “We chose Kenari”.",
+      "ja": "「chose you」が表すのは「だれが・何が」の質問（did は使わない）です。「We chose Kenari」とは合いません。",
+      "ja_en": "What \"chose you\" expresses is a question of \"who / what did it\" (did is not used). It does not fit \"We chose Kenari\".",
+      "ms": "“chose you” digunakan untuk soalan tentang siapa atau apa yang melakukannya, tanpa did. Itu tidak sesuai dengan “We chose Kenari”."
+     }
+    },
+    {
+     "text": "you chose",
+     "meaning": {
+      "en": "you chose = not a correct form here.",
+      "ja": "you chose ＝ ここでは正しくない形。",
+      "ja_en": "you chose = a form that is not correct here.",
+      "ms": "you chose = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "In a question, the helper word comes before the person.",
+      "ja": "疑問文では、助動詞が主語の前に来ます。",
+      "ja_en": "In a question, the auxiliary comes before the subject.",
+      "ms": "Dalam soalan, kata bantu datang sebelum subjek."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Asking who or what did it: no did (Who called? What happened?). Asking who or what received it: did (Who did you call?).",
+    "ja": "「だれが・何が」をたずねるときは did なし（Who called? What happened?）。「だれを・何を」をたずねるときは did を使います（Who did you call?）。",
+    "ja_en": "When asking \"who / what did it\", no did (Who called? What happened?). When asking \"whom / what\", use did (Who did you call?).",
+    "ms": "Bertanya siapa atau apa yang melakukannya: tanpa did (Who called? What happened?). Bertanya siapa atau apa yang menerimanya: dengan did (Who did you call?)."
+   }
+  },
+  {
+   "id": "qs-22",
+   "type": "choose",
+   "band": 4,
+   "topic": "who_did",
+   "context": "Asking about rising costs",
+   "prompt": "What ___ costs to rise so fast last year?",
+   "options": [
+    {
+     "text": "caused",
+     "meaning": {
+      "en": "caused = a question about who or what did it, with no did.",
+      "ja": "caused ＝ 「だれが・何が」の質問（did は使わない）。",
+      "ja_en": "caused = a question of \"who / what did it\" (did is not used).",
+      "ms": "caused = soalan tentang siapa atau apa yang melakukannya, tanpa did."
+     },
+     "why": {
+      "en": "“costs to rise” shows that this is a question about who or what did it, with no did, so use “caused”.",
+      "ja": "「costs to rise」とあるので、「だれが・何が」の質問（did は使わない）だとわかります。「caused」を使います。",
+      "ja_en": "As it says \"costs to rise\", we know it is a question of \"who / what did it\" (did is not used). Use \"caused\".",
+      "ms": "“costs to rise” menunjukkan soalan tentang siapa atau apa yang melakukannya, tanpa did, jadi gunakan “caused”."
+     }
+    },
+    {
+     "text": "did caused",
+     "meaning": {
+      "en": "did caused = not a correct form here.",
+      "ja": "did caused ＝ ここでは正しくない形。",
+      "ja_en": "did caused = a form that is not correct here.",
+      "ms": "did caused = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After do, did, will or to, the verb stays plain.",
+      "ja": "do, did, will, to の後は動詞の原形です。",
+      "ja_en": "After do, did, will, to comes the plain verb.",
+      "ms": "Selepas do, did, will atau to, kata kerja kekal dalam bentuk dasar."
+     }
+    },
+    {
+     "text": "was cause",
+     "meaning": {
+      "en": "was cause = not a correct form here.",
+      "ja": "was cause ＝ ここでは正しくない形。",
+      "ja_en": "was cause = a form that is not correct here.",
+      "ms": "was cause = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Asking who or what did it: no did (Who called? What happened?). Asking who or what received it: did (Who did you call?).",
+    "ja": "「だれが・何が」をたずねるときは did なし（Who called? What happened?）。「だれを・何を」をたずねるときは did を使います（Who did you call?）。",
+    "ja_en": "When asking \"who / what did it\", no did (Who called? What happened?). When asking \"whom / what\", use did (Who did you call?).",
+    "ms": "Bertanya siapa atau apa yang melakukannya: tanpa did (Who called? What happened?). Bertanya siapa atau apa yang menerimanya: dengan did (Who did you call?)."
+   }
+  },
+  {
+   "id": "qs-23",
+   "type": "choose",
+   "band": 2,
+   "topic": "noun_or_clause",
+   "context": "Late on a rainy day",
+   "prompt": "We were late ___ the rain.",
+   "options": [
+    {
+     "text": "because of",
+     "meaning": {
+      "en": "because of = a word that takes a noun only.",
+      "ja": "because of ＝ 後に名詞だけが来る言葉。",
+      "ja_en": "because of = a word followed only by a noun.",
+      "ms": "because of = perkataan yang hanya diikuti kata nama."
+     },
+     "why": {
+      "en": "“the rain” shows that this is a word that takes a noun only, so use “because of”.",
+      "ja": "「the rain」とあるので、後に名詞だけが来る言葉だとわかります。「because of」を使います。",
+      "ja_en": "As it says \"the rain\", we know it is a word followed only by a noun. Use \"because of\".",
+      "ms": "“the rain” menunjukkan perkataan yang hanya diikuti kata nama, jadi gunakan “because of”."
+     }
+    },
+    {
+     "text": "because",
+     "meaning": {
+      "en": "because = a joining word before a person and a verb.",
+      "ja": "because ＝ 後に主語と動詞が来るつなぐ言葉。",
+      "ja_en": "because = a joining word followed by a subject and verb.",
+      "ms": "because = kata penghubung sebelum subjek dan kata kerja."
+     },
+     "why": {
+      "en": "“because” is for a joining word before a person and a verb. That does not fit “the rain”.",
+      "ja": "「because」が表すのは後に主語と動詞が来るつなぐ言葉です。「the rain」とは合いません。",
+      "ja_en": "What \"because\" expresses is a joining word followed by a subject and verb. It does not fit \"the rain\".",
+      "ms": "“because” digunakan untuk kata penghubung sebelum subjek dan kata kerja. Itu tidak sesuai dengan “the rain”."
+     }
+    },
+    {
+     "text": "so",
+     "meaning": {
+      "en": "so = the result, after the reason.",
+      "ja": "so ＝ 理由の後に来る結果。",
+      "ja_en": "so = the result that comes after the reason.",
+      "ms": "so = akibat, selepas sebab."
+     },
+     "why": {
+      "en": "“so” is for the result, after the reason. That does not fit “the rain”.",
+      "ja": "「so」が表すのは理由の後に来る結果です。「the rain」とは合いません。",
+      "ja_en": "What \"so\" expresses is the result that comes after the reason. It does not fit \"the rain\".",
+      "ms": "“so” digunakan untuk akibat, selepas sebab. Itu tidak sesuai dengan “the rain”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Before a person and a verb: because, although, while. Before a noun only: because of, despite, during.",
+    "ja": "後に主語と動詞が来るとき：because, although, while。名詞だけのとき：because of, despite, during。",
+    "ja_en": "When a subject and verb follow: because, although, while. When only a noun: because of, despite, during.",
+    "ms": "Sebelum subjek dan kata kerja: because, although, while. Sebelum kata nama sahaja: because of, despite, during."
+   }
+  },
+  {
+   "id": "qs-24",
+   "type": "choose",
+   "band": 2,
+   "topic": "noun_or_clause",
+   "context": "Late after heavy rain",
+   "prompt": "We were late ___ it rained all morning.",
+   "options": [
+    {
+     "text": "because",
+     "meaning": {
+      "en": "because = a joining word before a person and a verb.",
+      "ja": "because ＝ 後に主語と動詞が来るつなぐ言葉。",
+      "ja_en": "because = a joining word followed by a subject and verb.",
+      "ms": "because = kata penghubung sebelum subjek dan kata kerja."
+     },
+     "why": {
+      "en": "“it rained” shows that this is a joining word before a person and a verb, so use “because”.",
+      "ja": "「it rained」とあるので、後に主語と動詞が来るつなぐ言葉だとわかります。「because」を使います。",
+      "ja_en": "As it says \"it rained\", we know it is a joining word followed by a subject and verb. Use \"because\".",
+      "ms": "“it rained” menunjukkan kata penghubung sebelum subjek dan kata kerja, jadi gunakan “because”."
+     }
+    },
+    {
+     "text": "because of",
+     "meaning": {
+      "en": "because of = a word that takes a noun only.",
+      "ja": "because of ＝ 後に名詞だけが来る言葉。",
+      "ja_en": "because of = a word followed only by a noun.",
+      "ms": "because of = perkataan yang hanya diikuti kata nama."
+     },
+     "why": {
+      "en": "“because of” is for a word that takes a noun only. That does not fit “it rained”.",
+      "ja": "「because of」が表すのは後に名詞だけが来る言葉です。「it rained」とは合いません。",
+      "ja_en": "What \"because of\" expresses is a word followed only by a noun. It does not fit \"it rained\".",
+      "ms": "“because of” digunakan untuk perkataan yang hanya diikuti kata nama. Itu tidak sesuai dengan “it rained”."
+     }
+    },
+    {
+     "text": "despite",
+     "meaning": {
+      "en": "despite = a word that takes a noun only.",
+      "ja": "despite ＝ 後に名詞だけが来る言葉。",
+      "ja_en": "despite = a word followed only by a noun.",
+      "ms": "despite = perkataan yang hanya diikuti kata nama."
+     },
+     "why": {
+      "en": "“despite” is for a word that takes a noun only. That does not fit “it rained”.",
+      "ja": "「despite」が表すのは後に名詞だけが来る言葉です。「it rained」とは合いません。",
+      "ja_en": "What \"despite\" expresses is a word followed only by a noun. It does not fit \"it rained\".",
+      "ms": "“despite” digunakan untuk perkataan yang hanya diikuti kata nama. Itu tidak sesuai dengan “it rained”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Before a person and a verb: because, although, while. Before a noun only: because of, despite, during.",
+    "ja": "後に主語と動詞が来るとき：because, although, while。名詞だけのとき：because of, despite, during。",
+    "ja_en": "When a subject and verb follow: because, although, while. When only a noun: because of, despite, during.",
+    "ms": "Sebelum subjek dan kata kerja: because, although, while. Sebelum kata nama sahaja: because of, despite, during."
+   }
+  },
+  {
+   "id": "qs-25",
+   "type": "fix",
+   "band": 3,
+   "topic": "noun_or_clause",
+   "context": "A full hall in bad weather",
+   "sentence": "Many people came [although] the rain.",
+   "options": [
+    {
+     "text": "despite",
+     "meaning": {
+      "en": "despite = a word that takes a noun only.",
+      "ja": "despite ＝ 後に名詞だけが来る言葉。",
+      "ja_en": "despite = a word followed only by a noun.",
+      "ms": "despite = perkataan yang hanya diikuti kata nama."
+     },
+     "why": {
+      "en": "“the rain” shows that this is a word that takes a noun only, so use “despite”.",
+      "ja": "「the rain」とあるので、後に名詞だけが来る言葉だとわかります。「despite」を使います。",
+      "ja_en": "As it says \"the rain\", we know it is a word followed only by a noun. Use \"despite\".",
+      "ms": "“the rain” menunjukkan perkataan yang hanya diikuti kata nama, jadi gunakan “despite”."
+     }
+    },
+    {
+     "text": "because",
+     "meaning": {
+      "en": "because = a joining word before a person and a verb.",
+      "ja": "because ＝ 後に主語と動詞が来るつなぐ言葉。",
+      "ja_en": "because = a joining word followed by a subject and verb.",
+      "ms": "because = kata penghubung sebelum subjek dan kata kerja."
+     },
+     "why": {
+      "en": "“because” is for a joining word before a person and a verb. That does not fit “the rain”.",
+      "ja": "「because」が表すのは後に主語と動詞が来るつなぐ言葉です。「the rain」とは合いません。",
+      "ja_en": "What \"because\" expresses is a joining word followed by a subject and verb. It does not fit \"the rain\".",
+      "ms": "“because” digunakan untuk kata penghubung sebelum subjek dan kata kerja. Itu tidak sesuai dengan “the rain”."
+     }
+    },
+    {
+     "text": "even though",
+     "meaning": {
+      "en": "even though = a joining word before a person and a verb.",
+      "ja": "even though ＝ 後に主語と動詞が来るつなぐ言葉。",
+      "ja_en": "even though = a joining word followed by a subject and verb.",
+      "ms": "even though = kata penghubung sebelum subjek dan kata kerja."
+     },
+     "why": {
+      "en": "“even though” is for a joining word before a person and a verb. That does not fit “the rain”.",
+      "ja": "「even though」が表すのは後に主語と動詞が来るつなぐ言葉です。「the rain」とは合いません。",
+      "ja_en": "What \"even though\" expresses is a joining word followed by a subject and verb. It does not fit \"the rain\".",
+      "ms": "“even though” digunakan untuk kata penghubung sebelum subjek dan kata kerja. Itu tidak sesuai dengan “the rain”."
+     }
+    }
+   ],
+   "corrected": "Many people came despite the rain.",
+   "rule": {
+    "en": "Before a person and a verb: because, although, while. Before a noun only: because of, despite, during.",
+    "ja": "後に主語と動詞が来るとき：because, although, while。名詞だけのとき：because of, despite, during。",
+    "ja_en": "When a subject and verb follow: because, although, while. When only a noun: because of, despite, during.",
+    "ms": "Sebelum subjek dan kata kerja: because, although, while. Sebelum kata nama sahaja: because of, despite, during."
+   }
+  },
+  {
+   "id": "qs-26",
+   "type": "choose",
+   "band": 3,
+   "topic": "noun_or_clause",
+   "context": "A phone in a meeting",
+   "prompt": "My phone rang ___ the meeting.",
+   "options": [
+    {
+     "text": "during",
+     "meaning": {
+      "en": "during = a word that takes a noun only.",
+      "ja": "during ＝ 後に名詞だけが来る言葉。",
+      "ja_en": "during = a word followed only by a noun.",
+      "ms": "during = perkataan yang hanya diikuti kata nama."
+     },
+     "why": {
+      "en": "“the meeting” shows that this is a word that takes a noun only, so use “during”.",
+      "ja": "「the meeting」とあるので、後に名詞だけが来る言葉だとわかります。「during」を使います。",
+      "ja_en": "As it says \"the meeting\", we know it is a word followed only by a noun. Use \"during\".",
+      "ms": "“the meeting” menunjukkan perkataan yang hanya diikuti kata nama, jadi gunakan “during”."
+     }
+    },
+    {
+     "text": "while",
+     "meaning": {
+      "en": "while = a joining word before a person and a verb.",
+      "ja": "while ＝ 後に主語と動詞が来るつなぐ言葉。",
+      "ja_en": "while = a joining word followed by a subject and verb.",
+      "ms": "while = kata penghubung sebelum subjek dan kata kerja."
+     },
+     "why": {
+      "en": "“while” is for a joining word before a person and a verb. That does not fit “the meeting”.",
+      "ja": "「while」が表すのは後に主語と動詞が来るつなぐ言葉です。「the meeting」とは合いません。",
+      "ja_en": "What \"while\" expresses is a joining word followed by a subject and verb. It does not fit \"the meeting\".",
+      "ms": "“while” digunakan untuk kata penghubung sebelum subjek dan kata kerja. Itu tidak sesuai dengan “the meeting”."
+     }
+    },
+    {
+     "text": "although",
+     "meaning": {
+      "en": "although = a joining word before a person and a verb.",
+      "ja": "although ＝ 後に主語と動詞が来るつなぐ言葉。",
+      "ja_en": "although = a joining word followed by a subject and verb.",
+      "ms": "although = kata penghubung sebelum subjek dan kata kerja."
+     },
+     "why": {
+      "en": "“although” is for a joining word before a person and a verb. That does not fit “the meeting”.",
+      "ja": "「although」が表すのは後に主語と動詞が来るつなぐ言葉です。「the meeting」とは合いません。",
+      "ja_en": "What \"although\" expresses is a joining word followed by a subject and verb. It does not fit \"the meeting\".",
+      "ms": "“although” digunakan untuk kata penghubung sebelum subjek dan kata kerja. Itu tidak sesuai dengan “the meeting”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Before a person and a verb: because, although, while. Before a noun only: because of, despite, during.",
+    "ja": "後に主語と動詞が来るとき：because, although, while。名詞だけのとき：because of, despite, during。",
+    "ja_en": "When a subject and verb follow: because, although, while. When only a noun: because of, despite, during.",
+    "ms": "Sebelum subjek dan kata kerja: because, although, while. Sebelum kata nama sahaja: because of, despite, during."
+   }
+  },
+  {
+   "id": "qs-27",
+   "type": "choose",
+   "band": 3,
+   "topic": "noun_or_clause",
+   "context": "A phone while you were talking",
+   "prompt": "My phone rang ___ we were talking.",
+   "options": [
+    {
+     "text": "while",
+     "meaning": {
+      "en": "while = a joining word before a person and a verb.",
+      "ja": "while ＝ 後に主語と動詞が来るつなぐ言葉。",
+      "ja_en": "while = a joining word followed by a subject and verb.",
+      "ms": "while = kata penghubung sebelum subjek dan kata kerja."
+     },
+     "why": {
+      "en": "“we were talking” shows that this is a joining word before a person and a verb, so use “while”.",
+      "ja": "「we were talking」とあるので、後に主語と動詞が来るつなぐ言葉だとわかります。「while」を使います。",
+      "ja_en": "As it says \"we were talking\", we know it is a joining word followed by a subject and verb. Use \"while\".",
+      "ms": "“we were talking” menunjukkan kata penghubung sebelum subjek dan kata kerja, jadi gunakan “while”."
+     }
+    },
+    {
+     "text": "during",
+     "meaning": {
+      "en": "during = a word that takes a noun only.",
+      "ja": "during ＝ 後に名詞だけが来る言葉。",
+      "ja_en": "during = a word followed only by a noun.",
+      "ms": "during = perkataan yang hanya diikuti kata nama."
+     },
+     "why": {
+      "en": "“during” is for a word that takes a noun only. That does not fit “we were talking”.",
+      "ja": "「during」が表すのは後に名詞だけが来る言葉です。「we were talking」とは合いません。",
+      "ja_en": "What \"during\" expresses is a word followed only by a noun. It does not fit \"we were talking\".",
+      "ms": "“during” digunakan untuk perkataan yang hanya diikuti kata nama. Itu tidak sesuai dengan “we were talking”."
+     }
+    },
+    {
+     "text": "despite",
+     "meaning": {
+      "en": "despite = a word that takes a noun only.",
+      "ja": "despite ＝ 後に名詞だけが来る言葉。",
+      "ja_en": "despite = a word followed only by a noun.",
+      "ms": "despite = perkataan yang hanya diikuti kata nama."
+     },
+     "why": {
+      "en": "“despite” is for a word that takes a noun only. That does not fit “we were talking”.",
+      "ja": "「despite」が表すのは後に名詞だけが来る言葉です。「we were talking」とは合いません。",
+      "ja_en": "What \"despite\" expresses is a word followed only by a noun. It does not fit \"we were talking\".",
+      "ms": "“despite” digunakan untuk perkataan yang hanya diikuti kata nama. Itu tidak sesuai dengan “we were talking”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Before a person and a verb: because, although, while. Before a noun only: because of, despite, during.",
+    "ja": "後に主語と動詞が来るとき：because, although, while。名詞だけのとき：because of, despite, during。",
+    "ja_en": "When a subject and verb follow: because, although, while. When only a noun: because of, despite, during.",
+    "ms": "Sebelum subjek dan kata kerja: because, although, while. Sebelum kata nama sahaja: because of, despite, during."
+   }
+  },
+  {
+   "id": "qs-28",
+   "type": "build",
+   "band": 3,
+   "topic": "noun_or_clause",
+   "context": "A small hotel",
+   "target": "The hotel is small but very comfortable.",
+   "distractors": [
+    "although"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Before a person and a verb: because, although, while. Before a noun only: because of, despite, during.",
+    "ja": "後に主語と動詞が来るとき：because, although, while。名詞だけのとき：because of, despite, during。",
+    "ja_en": "When a subject and verb follow: because, although, while. When only a noun: because of, despite, during.",
+    "ms": "Sebelum subjek dan kata kerja: because, although, while. Sebelum kata nama sahaja: because of, despite, during."
+   }
+  },
+  {
+   "id": "qs-29",
+   "type": "choose",
+   "band": 4,
+   "topic": "noun_or_clause",
+   "context": "Report on a busy month",
+   "prompt": "___ we were short of staff, we finished on time.",
+   "options": [
+    {
+     "text": "Although",
+     "meaning": {
+      "en": "Although = a joining word before a person and a verb.",
+      "ja": "Although ＝ 後に主語と動詞が来るつなぐ言葉。",
+      "ja_en": "Although = a joining word followed by a subject and verb.",
+      "ms": "Although = kata penghubung sebelum subjek dan kata kerja."
+     },
+     "why": {
+      "en": "“we were short of staff” shows that this is a joining word before a person and a verb, so use “Although”.",
+      "ja": "「we were short of staff」とあるので、後に主語と動詞が来るつなぐ言葉だとわかります。「Although」を使います。",
+      "ja_en": "As it says \"we were short of staff\", we know it is a joining word followed by a subject and verb. Use \"Although\".",
+      "ms": "“we were short of staff” menunjukkan kata penghubung sebelum subjek dan kata kerja, jadi gunakan “Although”."
+     }
+    },
+    {
+     "text": "Despite",
+     "meaning": {
+      "en": "Despite = a word that takes a noun only.",
+      "ja": "Despite ＝ 後に名詞だけが来る言葉。",
+      "ja_en": "Despite = a word followed only by a noun.",
+      "ms": "Despite = perkataan yang hanya diikuti kata nama."
+     },
+     "why": {
+      "en": "“Despite” is for a word that takes a noun only. That does not fit “we were short of staff”.",
+      "ja": "「Despite」が表すのは後に名詞だけが来る言葉です。「we were short of staff」とは合いません。",
+      "ja_en": "What \"Despite\" expresses is a word followed only by a noun. It does not fit \"we were short of staff\".",
+      "ms": "“Despite” digunakan untuk perkataan yang hanya diikuti kata nama. Itu tidak sesuai dengan “we were short of staff”."
+     }
+    },
+    {
+     "text": "Because of",
+     "meaning": {
+      "en": "Because of = a word that takes a noun only.",
+      "ja": "Because of ＝ 後に名詞だけが来る言葉。",
+      "ja_en": "Because of = a word followed only by a noun.",
+      "ms": "Because of = perkataan yang hanya diikuti kata nama."
+     },
+     "why": {
+      "en": "“Because of” is for a word that takes a noun only. That does not fit “we were short of staff”.",
+      "ja": "「Because of」が表すのは後に名詞だけが来る言葉です。「we were short of staff」とは合いません。",
+      "ja_en": "What \"Because of\" expresses is a word followed only by a noun. It does not fit \"we were short of staff\".",
+      "ms": "“Because of” digunakan untuk perkataan yang hanya diikuti kata nama. Itu tidak sesuai dengan “we were short of staff”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Before a person and a verb: because, although, while. Before a noun only: because of, despite, during.",
+    "ja": "後に主語と動詞が来るとき：because, although, while。名詞だけのとき：because of, despite, during。",
+    "ja_en": "When a subject and verb follow: because, although, while. When only a noun: because of, despite, during.",
+    "ms": "Sebelum subjek dan kata kerja: because, although, while. Sebelum kata nama sahaja: because of, despite, during."
+   }
+  },
+  {
+   "id": "qs-30",
+   "type": "choose",
+   "band": 3,
+   "topic": "indirect",
+   "context": "Asking a stranger",
+   "prompt": "Excuse me, do you know where ___?",
+   "options": [
+    {
+     "text": "the station is",
+     "meaning": {
+      "en": "the station is = a question inside another sentence, in normal order.",
+      "ja": "the station is ＝ 文の中に入った質問（ふつうの語順）。",
+      "ja_en": "the station is = a question inside a sentence (normal order).",
+      "ms": "the station is = soalan di dalam ayat lain, dengan susunan biasa."
+     },
+     "why": {
+      "en": "“do you know” shows that this is a question inside another sentence, in normal order, so use “the station is”.",
+      "ja": "「do you know」とあるので、文の中に入った質問（ふつうの語順）だとわかります。「the station is」を使います。",
+      "ja_en": "As it says \"do you know\", we know it is a question inside a sentence (normal order). Use \"the station is\".",
+      "ms": "“do you know” menunjukkan soalan di dalam ayat lain, dengan susunan biasa, jadi gunakan “the station is”."
+     }
+    },
+    {
+     "text": "is the station",
+     "meaning": {
+      "en": "is the station = not a correct form here.",
+      "ja": "is the station ＝ ここでは正しくない形。",
+      "ja_en": "is the station = a form that is not correct here.",
+      "ms": "is the station = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    },
+    {
+     "text": "does the station be",
+     "meaning": {
+      "en": "does the station be = not a correct form here.",
+      "ja": "does the station be ＝ ここでは正しくない形。",
+      "ja_en": "does the station be = a form that is not correct here.",
+      "ms": "does the station be = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After Do you know, Could you tell me or I was wondering, the question goes back to normal order, with no do or did. For yes or no, use if or whether.",
+    "ja": "Do you know, Could you tell me, I was wondering の後では、ふつうの語順に戻り、do や did は使いません。「はい・いいえ」の質問には if か whether を使います。",
+    "ja_en": "After Do you know, Could you tell me, I was wondering, it returns to normal order, and do or did are not used. For yes/no questions use if or whether.",
+    "ms": "Selepas Do you know, Could you tell me atau I was wondering, soalan kembali kepada susunan biasa, tanpa do atau did. Untuk ya atau tidak, gunakan if atau whether."
+   }
+  },
+  {
+   "id": "qs-31",
+   "type": "choose",
+   "band": 3,
+   "topic": "indirect",
+   "context": "Asking about closing time",
+   "prompt": "Could you tell me what time ___?",
+   "options": [
+    {
+     "text": "the shop closes",
+     "meaning": {
+      "en": "the shop closes = a question inside another sentence, in normal order.",
+      "ja": "the shop closes ＝ 文の中に入った質問（ふつうの語順）。",
+      "ja_en": "the shop closes = a question inside a sentence (normal order).",
+      "ms": "the shop closes = soalan di dalam ayat lain, dengan susunan biasa."
+     },
+     "why": {
+      "en": "“Could you tell me” shows that this is a question inside another sentence, in normal order, so use “the shop closes”.",
+      "ja": "「Could you tell me」とあるので、文の中に入った質問（ふつうの語順）だとわかります。「the shop closes」を使います。",
+      "ja_en": "As it says \"Could you tell me\", we know it is a question inside a sentence (normal order). Use \"the shop closes\".",
+      "ms": "“Could you tell me” menunjukkan soalan di dalam ayat lain, dengan susunan biasa, jadi gunakan “the shop closes”."
+     }
+    },
+    {
+     "text": "does the shop close",
+     "meaning": {
+      "en": "does the shop close = not a correct form here.",
+      "ja": "does the shop close ＝ ここでは正しくない形。",
+      "ja_en": "does the shop close = a form that is not correct here.",
+      "ms": "does the shop close = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    },
+    {
+     "text": "closes the shop",
+     "meaning": {
+      "en": "closes the shop = not a correct form here.",
+      "ja": "closes the shop ＝ ここでは正しくない形。",
+      "ja_en": "closes the shop = a form that is not correct here.",
+      "ms": "closes the shop = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After Do you know, Could you tell me or I was wondering, the question goes back to normal order, with no do or did. For yes or no, use if or whether.",
+    "ja": "Do you know, Could you tell me, I was wondering の後では、ふつうの語順に戻り、do や did は使いません。「はい・いいえ」の質問には if か whether を使います。",
+    "ja_en": "After Do you know, Could you tell me, I was wondering, it returns to normal order, and do or did are not used. For yes/no questions use if or whether.",
+    "ms": "Selepas Do you know, Could you tell me atau I was wondering, soalan kembali kepada susunan biasa, tanpa do atau did. Untuk ya atau tidak, gunakan if atau whether."
+   }
+  },
+  {
+   "id": "qs-32",
+   "type": "fix",
+   "band": 3,
+   "topic": "indirect",
+   "context": "A strange button",
+   "sentence": "I don't know what [is this button] for.",
+   "options": [
+    {
+     "text": "this button is",
+     "meaning": {
+      "en": "this button is = a question inside another sentence, in normal order.",
+      "ja": "this button is ＝ 文の中に入った質問（ふつうの語順）。",
+      "ja_en": "this button is = a question inside a sentence (normal order).",
+      "ms": "this button is = soalan di dalam ayat lain, dengan susunan biasa."
+     },
+     "why": {
+      "en": "“I don't know” shows that this is a question inside another sentence, in normal order, so use “this button is”.",
+      "ja": "「I don't know」とあるので、文の中に入った質問（ふつうの語順）だとわかります。「this button is」を使います。",
+      "ja_en": "As it says \"I don't know\", we know it is a question inside a sentence (normal order). Use \"this button is\".",
+      "ms": "“I don't know” menunjukkan soalan di dalam ayat lain, dengan susunan biasa, jadi gunakan “this button is”."
+     }
+    },
+    {
+     "text": "does this button",
+     "meaning": {
+      "en": "does this button = not a correct form here.",
+      "ja": "does this button ＝ ここでは正しくない形。",
+      "ja_en": "does this button = a form that is not correct here.",
+      "ms": "does this button = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    },
+    {
+     "text": "is button this",
+     "meaning": {
+      "en": "is button this = not a correct form here.",
+      "ja": "is button this ＝ ここでは正しくない形。",
+      "ja_en": "is button this = a form that is not correct here.",
+      "ms": "is button this = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    }
+   ],
+   "corrected": "I don't know what this button is for.",
+   "rule": {
+    "en": "After Do you know, Could you tell me or I was wondering, the question goes back to normal order, with no do or did. For yes or no, use if or whether.",
+    "ja": "Do you know, Could you tell me, I was wondering の後では、ふつうの語順に戻り、do や did は使いません。「はい・いいえ」の質問には if か whether を使います。",
+    "ja_en": "After Do you know, Could you tell me, I was wondering, it returns to normal order, and do or did are not used. For yes/no questions use if or whether.",
+    "ms": "Selepas Do you know, Could you tell me atau I was wondering, soalan kembali kepada susunan biasa, tanpa do atau did. Untuk ya atau tidak, gunakan if atau whether."
+   }
+  },
+  {
+   "id": "qs-33",
+   "type": "build",
+   "band": 3,
+   "topic": "indirect",
+   "context": "Asking about a price politely",
+   "target": "Could you tell me how much this costs?",
+   "distractors": [
+    "does"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "After Do you know, Could you tell me or I was wondering, the question goes back to normal order, with no do or did. For yes or no, use if or whether.",
+    "ja": "Do you know, Could you tell me, I was wondering の後では、ふつうの語順に戻り、do や did は使いません。「はい・いいえ」の質問には if か whether を使います。",
+    "ja_en": "After Do you know, Could you tell me, I was wondering, it returns to normal order, and do or did are not used. For yes/no questions use if or whether.",
+    "ms": "Selepas Do you know, Could you tell me atau I was wondering, soalan kembali kepada susunan biasa, tanpa do atau did. Untuk ya atau tidak, gunakan if atau whether."
+   }
+  },
+  {
+   "id": "qs-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "indirect",
+   "context": "Asking about delivery in an email",
+   "prompt": "I'd like to know ___ the price includes delivery.",
+   "options": [
+    {
+     "text": "if",
+     "meaning": {
+      "en": "if = a yes-or-no question inside another sentence.",
+      "ja": "if ＝ 文の中に入った「はい・いいえ」の質問。",
+      "ja_en": "if = a yes/no question inside a sentence.",
+      "ms": "if = soalan ya atau tidak di dalam ayat lain."
+     },
+     "why": {
+      "en": "“I'd like to know” shows that this is a yes-or-no question inside another sentence, so use “if”.",
+      "ja": "「I'd like to know」とあるので、文の中に入った「はい・いいえ」の質問だとわかります。「if」を使います。",
+      "ja_en": "As it says \"I'd like to know\", we know it is a yes/no question inside a sentence. Use \"if\".",
+      "ms": "“I'd like to know” menunjukkan soalan ya atau tidak di dalam ayat lain, jadi gunakan “if”."
+     }
+    },
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = a fact, not a question.",
+      "ja": "that ＝ 質問ではなく事実。",
+      "ja_en": "that = a fact, not a question.",
+      "ms": "that = fakta, bukan soalan."
+     },
+     "why": {
+      "en": "“that” is for a fact, not a question. That does not fit “I'd like to know”.",
+      "ja": "「that」が表すのは質問ではなく事実です。「I'd like to know」とは合いません。",
+      "ja_en": "What \"that\" expresses is a fact, not a question. It does not fit \"I'd like to know\".",
+      "ms": "“that” digunakan untuk fakta, bukan soalan. Itu tidak sesuai dengan “I'd like to know”."
+     }
+    },
+    {
+     "text": "what",
+     "meaning": {
+      "en": "what = a question about a thing.",
+      "ja": "what ＝ ものについての質問。",
+      "ja_en": "what = a question about a thing.",
+      "ms": "what = soalan tentang sesuatu benda."
+     },
+     "why": {
+      "en": "“what” is for a question about a thing. That does not fit “I'd like to know”.",
+      "ja": "「what」が表すのはものについての質問です。「I'd like to know」とは合いません。",
+      "ja_en": "What \"what\" expresses is a question about a thing. It does not fit \"I'd like to know\".",
+      "ms": "“what” digunakan untuk soalan tentang sesuatu benda. Itu tidak sesuai dengan “I'd like to know”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After Do you know, Could you tell me or I was wondering, the question goes back to normal order, with no do or did. For yes or no, use if or whether.",
+    "ja": "Do you know, Could you tell me, I was wondering の後では、ふつうの語順に戻り、do や did は使いません。「はい・いいえ」の質問には if か whether を使います。",
+    "ja_en": "After Do you know, Could you tell me, I was wondering, it returns to normal order, and do or did are not used. For yes/no questions use if or whether.",
+    "ms": "Selepas Do you know, Could you tell me atau I was wondering, soalan kembali kepada susunan biasa, tanpa do atau did. Untuk ya atau tidak, gunakan if atau whether."
+   }
+  },
+  {
+   "id": "qs-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "indirect",
+   "context": "Asking for a meeting",
+   "prompt": "I was wondering ___ we could meet next week.",
+   "options": [
+    {
+     "text": "whether",
+     "meaning": {
+      "en": "whether = a yes-or-no question inside another sentence.",
+      "ja": "whether ＝ 文の中に入った「はい・いいえ」の質問。",
+      "ja_en": "whether = a yes/no question inside a sentence.",
+      "ms": "whether = soalan ya atau tidak di dalam ayat lain."
+     },
+     "why": {
+      "en": "“I was wondering” shows that this is a yes-or-no question inside another sentence, so use “whether”.",
+      "ja": "「I was wondering」とあるので、文の中に入った「はい・いいえ」の質問だとわかります。「whether」を使います。",
+      "ja_en": "As it says \"I was wondering\", we know it is a yes/no question inside a sentence. Use \"whether\".",
+      "ms": "“I was wondering” menunjukkan soalan ya atau tidak di dalam ayat lain, jadi gunakan “whether”."
+     }
+    },
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = a fact, not a question.",
+      "ja": "that ＝ 質問ではなく事実。",
+      "ja_en": "that = a fact, not a question.",
+      "ms": "that = fakta, bukan soalan."
+     },
+     "why": {
+      "en": "“that” is for a fact, not a question. That does not fit “I was wondering”.",
+      "ja": "「that」が表すのは質問ではなく事実です。「I was wondering」とは合いません。",
+      "ja_en": "What \"that\" expresses is a fact, not a question. It does not fit \"I was wondering\".",
+      "ms": "“that” digunakan untuk fakta, bukan soalan. Itu tidak sesuai dengan “I was wondering”."
+     }
+    },
+    {
+     "text": "what",
+     "meaning": {
+      "en": "what = a question about a thing.",
+      "ja": "what ＝ ものについての質問。",
+      "ja_en": "what = a question about a thing.",
+      "ms": "what = soalan tentang sesuatu benda."
+     },
+     "why": {
+      "en": "“what” is for a question about a thing. That does not fit “I was wondering”.",
+      "ja": "「what」が表すのはものについての質問です。「I was wondering」とは合いません。",
+      "ja_en": "What \"what\" expresses is a question about a thing. It does not fit \"I was wondering\".",
+      "ms": "“what” digunakan untuk soalan tentang sesuatu benda. Itu tidak sesuai dengan “I was wondering”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "After Do you know, Could you tell me or I was wondering, the question goes back to normal order, with no do or did. For yes or no, use if or whether.",
+    "ja": "Do you know, Could you tell me, I was wondering の後では、ふつうの語順に戻り、do や did は使いません。「はい・いいえ」の質問には if か whether を使います。",
+    "ja_en": "After Do you know, Could you tell me, I was wondering, it returns to normal order, and do or did are not used. For yes/no questions use if or whether.",
+    "ms": "Selepas Do you know, Could you tell me atau I was wondering, soalan kembali kepada susunan biasa, tanpa do atau did. Untuk ya atau tidak, gunakan if atau whether."
+   }
+  },
+  {
+   "id": "qs-36",
+   "type": "fix",
+   "band": 4,
+   "topic": "indirect",
+   "context": "Telling your manager about a call",
+   "sentence": "The client asked when [would the goods] arrive.",
+   "options": [
+    {
+     "text": "the goods would",
+     "meaning": {
+      "en": "the goods would = a question inside another sentence, in normal order.",
+      "ja": "the goods would ＝ 文の中に入った質問（ふつうの語順）。",
+      "ja_en": "the goods would = a question inside a sentence (normal order).",
+      "ms": "the goods would = soalan di dalam ayat lain, dengan susunan biasa."
+     },
+     "why": {
+      "en": "“asked” shows that this is a question inside another sentence, in normal order, so use “the goods would”.",
+      "ja": "「asked」とあるので、文の中に入った質問（ふつうの語順）だとわかります。「the goods would」を使います。",
+      "ja_en": "As it says \"asked\", we know it is a question inside a sentence (normal order). Use \"the goods would\".",
+      "ms": "“asked” menunjukkan soalan di dalam ayat lain, dengan susunan biasa, jadi gunakan “the goods would”."
+     }
+    },
+    {
+     "text": "did the goods",
+     "meaning": {
+      "en": "did the goods = not a correct form here.",
+      "ja": "did the goods ＝ ここでは正しくない形。",
+      "ja_en": "did the goods = a form that is not correct here.",
+      "ms": "did the goods = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    },
+    {
+     "text": "do the goods",
+     "meaning": {
+      "en": "do the goods = not a correct form here.",
+      "ja": "do the goods ＝ ここでは正しくない形。",
+      "ja_en": "do the goods = a form that is not correct here.",
+      "ms": "do the goods = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    }
+   ],
+   "corrected": "The client asked when the goods would arrive.",
+   "rule": {
+    "en": "After Do you know, Could you tell me or I was wondering, the question goes back to normal order, with no do or did. For yes or no, use if or whether.",
+    "ja": "Do you know, Could you tell me, I was wondering の後では、ふつうの語順に戻り、do や did は使いません。「はい・いいえ」の質問には if か whether を使います。",
+    "ja_en": "After Do you know, Could you tell me, I was wondering, it returns to normal order, and do or did are not used. For yes/no questions use if or whether.",
+    "ms": "Selepas Do you know, Could you tell me atau I was wondering, soalan kembali kepada susunan biasa, tanpa do atau did. Untuk ya atau tidak, gunakan if atau whether."
+   }
+  }
+ ]
+}

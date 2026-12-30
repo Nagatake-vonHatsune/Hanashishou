@@ -1,0 +1,371 @@
+{
+ "id": "must-might",
+ "icon": "⚖️",
+ "order": 4,
+ "title": {
+  "en": "can, must, should, might, would",
+  "ja": "助動詞：can, must, should, might, would",
+  "ja_en": "Auxiliaries: can, must, should, might, would",
+  "ms": "can, must, should, might, would"
+ },
+ "summary": {
+  "en": "What you can do, must do and should do, how sure you are, polite requests, and looking back with should have.",
+  "ja": "できること、しなければならないこと、助言、確かさ、ていねいな依頼、should have でふり返る言い方です。",
+  "ja_en": "What you can do, what you must do, advice, certainty, polite requests, looking back with should have.",
+  "ms": "Kebolehan, kewajipan, nasihat, tahap kepastian, permintaan sopan, dan melihat semula dengan should have."
+ },
+ "packs": [
+  "must-might",
+  "softening",
+  "modal-more"
+ ],
+ "sections": [
+  {
+   "id": "can-could",
+   "part": "forms",
+   "title": {
+    "en": "can, could, be able to",
+    "ja": "can, could, be able to",
+    "ja_en": "can, could, be able to",
+    "ms": "can, could, be able to"
+   },
+   "pattern": "can / could / will be able to + verb",
+   "use": {
+    "en": "can: now. could: in general in the past. After will, may, have and to, use be able to. After can and could, the verb is plain.",
+    "ja": "can は今、could は過去の一般的な能力です。will, may, have, to の後では be able to を使います。can と could の後は動詞の原形です。",
+    "ja_en": "can is now, could is general ability in the past. After will, may, have, to, use be able to. After can and could comes the plain verb.",
+    "ms": "can: sekarang. could: secara umum pada masa lampau. Selepas will, may, have dan to, gunakan be able to. Selepas can dan could, gunakan kata kerja dasar."
+   },
+   "examples": [
+    "I can read Malay.",
+    "You will be able to use it soon."
+   ],
+   "slip": {
+    "en": "will can is not English. Say will be able to.",
+    "ja": "will can とは言いません。will be able to と言います。",
+    "ja_en": "We do not say will can. Say will be able to.",
+    "ms": "will can bukan bahasa Inggeris. Katakan will be able to."
+   },
+   "from": [
+    {
+     "pack": "modal-more",
+     "topics": [
+      "ability"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "permission",
+   "part": "forms",
+   "title": {
+    "en": "May I? Is it allowed?",
+    "ja": "許可：〜してもいいですか",
+    "ja_en": "Permission: may I ~?",
+    "ms": "Izin: bolehkah saya?"
+   },
+   "pattern": "May I ...? / be allowed to + verb",
+   "use": {
+    "en": "Can I, Could I and May I ask for permission, from casual to formal. be allowed to works for any time.",
+    "ja": "Can I, Could I, May I は許可を求める言い方で、後のほうほどていねいです。be allowed to はどの時にも使えます。",
+    "ja_en": "Can I, Could I, May I ask permission; the later, the politer. be allowed to can be used for any time.",
+    "ms": "Can I, Could I dan May I meminta izin, daripada santai hingga formal. be allowed to boleh digunakan untuk semua masa."
+   },
+   "examples": [
+    "May I sit here?",
+    "We are not allowed to park here."
+   ],
+   "from": [
+    {
+     "pack": "must-might",
+     "topics": [
+      "permission"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "must-have-to",
+   "part": "forms",
+   "title": {
+    "en": "Must, have to, don't have to, mustn't",
+    "ja": "must・have to・don't have to・mustn't",
+    "ja_en": "must, have to, don't have to, mustn't",
+    "ms": "Must, have to, don't have to, mustn't"
+   },
+   "pattern": "must / have to / don't have to / mustn't",
+   "use": {
+    "en": "must + plain verb (no to, no -s). has to for he and she. had to for the past. will have to for the future.",
+    "ja": "must＋原形（to も -s もなし）。he, she は has to、過去は had to、未来は will have to。",
+    "ja_en": "must + base form (no to, no -s). has to for he/she, had to for past, will have to for future.",
+    "ms": "must + kata dasar (tiada to, tiada -s). has to untuk he dan she. had to untuk masa lampau. will have to untuk masa depan."
+   },
+   "examples": [
+    "I have to leave at five.",
+    "You don't have to wait."
+   ],
+   "from": [
+    {
+     "pack": "must-might",
+     "topics": [
+      "must"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "advice",
+   "part": "forms",
+   "title": {
+    "en": "should, had better, ought to",
+    "ja": "助言：should・had better",
+    "ja_en": "Advice: should, had better",
+    "ms": "Nasihat: should, had better"
+   },
+   "pattern": "should / had better + verb",
+   "use": {
+    "en": "should + plain verb = a good idea. had better = do it, or there will be trouble, so it can sound like a warning to a senior person.",
+    "ja": "should＋原形 ＝ 〜したほうがいい。had better は「しないと困ったことになる」という警告で、目上の人には強すぎます。",
+    "ja_en": "should + base = it's better to ~. had better is a warning \"or there'll be trouble\", too strong for seniors.",
+    "ms": "should + kata dasar = elok dibuat. had better = buat, jika tidak akan ada masalah, jadi kedengaran seperti amaran kepada orang lebih kanan."
+   },
+   "examples": [
+    "You should ask your manager."
+   ],
+   "from": [
+    {
+     "pack": "must-might",
+     "topics": [
+      "advice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "offers",
+   "part": "forms",
+   "title": {
+    "en": "Offers and suggestions: Shall I, Would you like",
+    "ja": "申し出と提案：Shall I, Would you like",
+    "ja_en": "Offers and suggestions: Shall I, Would you like",
+    "ms": "Tawaran dan cadangan: Shall I, Would you like"
+   },
+   "pattern": "Shall I ...? / Would you like to ...?",
+   "use": {
+    "en": "Shall I ...? offers. Shall we ...? and Why don't we ...? suggest. Would you like + noun or to do. Would you mind + -ing.",
+    "ja": "Shall I ...? は申し出、Shall we ...? と Why don't we ...? は提案です。Would you like ＋名詞か to do、Would you mind ＋ -ing。",
+    "ja_en": "Shall I ...? is an offer, Shall we ...? and Why don't we ...? are suggestions. Would you like + noun or to do, Would you mind + -ing.",
+    "ms": "Shall I ...? untuk menawarkan. Shall we ...? dan Why don't we ...? untuk mencadangkan. Would you like + kata nama atau to do. Would you mind + -ing."
+   },
+   "examples": [
+    "Shall I carry that?",
+    "Would you like some tea?"
+   ],
+   "from": [
+    {
+     "pack": "modal-more",
+     "topics": [
+      "offers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "requests",
+   "part": "forms",
+   "title": {
+    "en": "Polite requests: Could you, Would it be possible",
+    "ja": "ていねいな依頼：Could you, Would it be possible",
+    "ja_en": "Polite requests: Could you, Would it be possible",
+    "ms": "Permintaan sopan: Could you, Would it be possible"
+   },
+   "pattern": "Could you ...? / Would it be possible to ...?",
+   "use": {
+    "en": "Longer is more polite: Could you ...? Would it be possible to ...? I was wondering if you could ...",
+    "ja": "長いほどていねいです：Could you ...? Would it be possible to ...? I was wondering if you could ...",
+    "ja_en": "The longer, the more polite: Could you ...? Would it be possible to ...? I was wondering if you could ...",
+    "ms": "Lebih panjang, lebih sopan: Could you ...? Would it be possible to ...? I was wondering if you could ..."
+   },
+   "examples": [
+    "Could you send me the file, please?"
+   ],
+   "from": [
+    {
+     "pack": "softening",
+     "topics": [
+      "requests"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "softer",
+   "part": "forms",
+   "title": {
+    "en": "Softer sentences: would, could, might",
+    "ja": "やわらかい言い方：would, could, might",
+    "ja_en": "Softer ways to say it: would, could, might",
+    "ms": "Ayat yang lebih lembut: would, could, might"
+   },
+   "pattern": "would / could / might + verb",
+   "use": {
+    "en": "would, could and might make a sentence softer: That might be a problem. We would prefer Friday.",
+    "ja": "would, could, might で言い方がやわらかくなります：That might be a problem. We would prefer Friday.",
+    "ja_en": "With would, could, might the way of saying it becomes softer: That might be a problem. We would prefer Friday.",
+    "ms": "would, could dan might melembutkan ayat: That might be a problem. We would prefer Friday."
+   },
+   "examples": [
+    "That might be a problem."
+   ],
+   "from": [
+    {
+     "pack": "softening",
+     "topics": [
+      "modals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how-sure",
+   "part": "contrasts",
+   "title": {
+    "en": "How sure are you? might, must be, can't be",
+    "ja": "どのくらい確か？ might・must be・can't be",
+    "ja_en": "How certain? might, must be, can't be",
+    "ms": "Sejauh mana pasti? might, must be, can't be"
+   },
+   "pattern": "must be / might be / can't be",
+   "use": {
+    "en": "must be = I'm almost sure it is. might, may and could = maybe. can't be = I'm almost sure it isn't.",
+    "ja": "must be ＝ きっとそうだ。might, may, could ＝ かもしれない。can't be ＝ そんなはずはない。",
+    "ja_en": "must be = surely so. might, may, could = may be so. can't be = that can't be so.",
+    "ms": "must be = hampir pasti ya. might, may dan could = mungkin. can't be = hampir pasti tidak."
+   },
+   "examples": [
+    "They must be at home. The lights are on."
+   ],
+   "from": [
+    {
+     "pack": "must-might",
+     "topics": [
+      "sure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "which-one",
+   "part": "contrasts",
+   "title": {
+    "en": "Which one? can, must, might, don't have to",
+    "ja": "どれを使う？ can, must, might, don't have to",
+    "ja_en": "Which to use? can, must, might, don't have to",
+    "ms": "Yang mana? can, must, might, don't have to"
+   },
+   "pattern": "mustn't = not allowed / don't have to = not necessary",
+   "use": {
+    "en": "mustn't: not allowed. don't have to: not necessary. might: possible. must be: surely. can't be: surely not. was able to: one success.",
+    "ja": "mustn't：禁止、don't have to：しなくていい、might：かもしれない、must be：きっと、can't be：ちがうはず、was able to：1回できた。",
+    "ja_en": "mustn't: forbidden, don't have to: need not, might: may, must be: surely, can't be: cannot be, was able to: managed once.",
+    "ms": "mustn't: tidak dibenarkan. don't have to: tidak perlu. might: mungkin. must be: pasti. can't be: pasti bukan. was able to: satu kejayaan."
+   },
+   "examples": [
+    "You mustn't touch it.",
+    "You don't have to pay."
+   ],
+   "from": [
+    {
+     "pack": "modal-more",
+     "topics": [
+      "which_modal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "if-will-would",
+   "part": "contrasts",
+   "title": {
+    "en": "If: real plans and ideas",
+    "ja": "If：現実の条件と仮の話",
+    "ja_en": "If: real conditions and imagined talk",
+    "ms": "If: rancangan sebenar dan andaian"
+   },
+   "pattern": "If we order ..., we will / If we ordered ..., we would",
+   "use": {
+    "en": "First conditional for a real offer or condition: If + present simple, will + verb. No will after if.",
+    "ja": "現実的な申し出や条件には第一条件文：If＋現在形, will＋動詞。if の後に will は入れません。",
+    "ja_en": "For realistic offers and conditions, first conditional: If + present, will + verb. Don't put will after if.",
+    "ms": "First conditional untuk tawaran atau syarat yang nyata: If + present simple, will + kata kerja. Tiada will selepas if."
+   },
+   "examples": [
+    "If you order today, we will deliver on Friday."
+   ],
+   "from": [
+    {
+     "pack": "softening",
+     "topics": [
+      "conditionals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "looking-back",
+   "part": "advanced",
+   "title": {
+    "en": "should have, must have, might have done",
+    "ja": "should have, must have, might have done",
+    "ja_en": "should have, must have, might have done",
+    "ms": "should have, must have, might have done"
+   },
+   "pattern": "should have / must have / might have + done",
+   "use": {
+    "en": "All take have + done. should have: a good idea, not done. must have: surely. might have: maybe. can't have: surely not. needn't have: not necessary, but done.",
+    "ja": "どれも後は have ＋過去分詞です。should have：すればよかった、must have：したにちがいない、might have：したかもしれない、can't have：したはずがない、needn't have：しなくてもよかった。",
+    "ja_en": "All are followed by have + past participle. should have: ought to have done, must have: surely did, might have: may have done, can't have: cannot have done, needn't have: did not need to.",
+    "ms": "Semuanya diikuti have + done. should have: sepatutnya, tetapi tidak dibuat. must have: pasti. might have: mungkin. can't have: pasti tidak. needn't have: tidak perlu, tetapi dibuat."
+   },
+   "examples": [
+    "We should have left earlier."
+   ],
+   "from": [
+    {
+     "pack": "modal-more",
+     "topics": [
+      "past_modals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "formal-if",
+   "part": "advanced",
+   "title": {
+    "en": "Formal if and mixed if: Should you need",
+    "ja": "かたい if と混合の if：Should you need",
+    "ja_en": "Formal if and mixed if: Should you need",
+    "ms": "If formal dan if bercampur: Should you need"
+   },
+   "pattern": "Should you need ... / If we had ..., we would ... now",
+   "use": {
+    "en": "Mixed: If we had started earlier, we would be ready now. Formal: Should you need help, ... means If you need help, ...",
+    "ja": "混合：If we had started earlier, we would be ready now. かたい言い方：Should you need help, ... は If you need help, ... と同じ意味です。",
+    "ja_en": "Mixed: If we had started earlier, we would be ready now. Formal: Should you need help, ... has the same meaning as If you need help, ...",
+    "ms": "Bercampur: If we had started earlier, we would be ready now. Formal: Should you need help, ... bermaksud If you need help, ..."
+   },
+   "examples": [
+    "Should you need help, please call me."
+   ],
+   "from": [
+    {
+     "pack": "softening",
+     "topics": [
+      "advanced"
+     ]
+    }
+   ]
+  }
+ ]
+}

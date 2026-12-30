@@ -1,0 +1,2165 @@
+{
+ "id": "verb-patterns",
+ "kind": "grammar",
+ "icon": "🧩",
+ "order": 13.1,
+ "title": {
+  "en": "to do or doing? Verb patterns",
+  "ja": "to do か -ing か：動詞の形",
+  "ja_en": "to do or -ing: verb patterns",
+  "ms": "to do atau doing? Pola kata kerja"
+ },
+ "summary": {
+  "en": "want to go, enjoy going, ask him to go, and verbs that change meaning.",
+  "ja": "want to go、enjoy going、ask him to go、そして意味が変わる動詞です。",
+  "ja_en": "want to go, enjoy going, ask him to go, and verbs whose meaning changes.",
+  "ms": "want to go, enjoy going, ask him to go, dan kata kerja yang berubah maksud."
+ },
+ "topics": {
+  "to_do": {
+   "en": "Verb + to do: want to go, decide to buy",
+   "ja": "動詞＋ to do：want to go, decide to buy",
+   "ja_en": "Verb + to do: want to go, decide to buy",
+   "ms": "Kata kerja + to do: want to go, decide to buy"
+  },
+  "doing": {
+   "en": "Verb + doing: enjoy cooking, finish writing",
+   "ja": "動詞＋ -ing：enjoy cooking, finish writing",
+   "ja_en": "Verb + -ing: enjoy cooking, finish writing",
+   "ms": "Kata kerja + doing: enjoy cooking, finish writing"
+  },
+  "person_to": {
+   "en": "Verb + person + to do: ask him to call",
+   "ja": "動詞＋人＋ to do：ask him to call",
+   "ja_en": "Verb + person + to do: ask him to call",
+   "ms": "Kata kerja + orang + to do: ask him to call"
+  },
+  "to_or_ing": {
+   "en": "to do or doing? stop, remember, regret",
+   "ja": "to do か -ing か：stop, remember, regret",
+   "ja_en": "to do or -ing: stop, remember, regret",
+   "ms": "to do atau doing? stop, remember, regret"
+  },
+  "more": {
+   "en": "More patterns: likely to, worth doing, I'd rather",
+   "ja": "ほかの形：likely to, worth doing, I'd rather",
+   "ja_en": "Other patterns: likely to, worth doing, I'd rather",
+   "ms": "Pola lain: likely to, worth doing, I'd rather"
+  }
+ },
+ "items": [
+  {
+   "id": "vp-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "to_do",
+   "context": "Shopping plans",
+   "prompt": "I want ___ a new phone this weekend.",
+   "options": [
+    {
+     "text": "to buy",
+     "meaning": {
+      "en": "to buy = what goes with “want”.",
+      "ja": "to buy ＝ 「want」といっしょに使う形。",
+      "ja_en": "to buy = the form used together with \"want\".",
+      "ms": "to buy = yang digunakan bersama “want”."
+     },
+     "why": {
+      "en": "“want” takes “to buy”. Learn the two together.",
+      "ja": "「want」には「to buy」を使います。セットで覚えましょう。",
+      "ja_en": "\"want\" uses \"to buy\". Learn them as a set.",
+      "ms": "“want” menggunakan “to buy”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "buying",
+     "meaning": {
+      "en": "buying = does not go with “want” here.",
+      "ja": "buying ＝ ここでは「want」といっしょに使わない。",
+      "ja_en": "buying = not used together with \"want\" here.",
+      "ms": "buying = tidak digunakan bersama “want” di sini."
+     },
+     "why": {
+      "en": "“want” does not take “buying” with this meaning.",
+      "ja": "この意味では「want」に「buying」を使いません。",
+      "ja_en": "With this meaning \"want\" does not use \"buying\".",
+      "ms": "“want” tidak menggunakan “buying” dengan maksud ini."
+     }
+    },
+    {
+     "text": "buy",
+     "meaning": {
+      "en": "buy = does not go with “want” here.",
+      "ja": "buy ＝ ここでは「want」といっしょに使わない。",
+      "ja_en": "buy = not used together with \"want\" here.",
+      "ms": "buy = tidak digunakan bersama “want” di sini."
+     },
+     "why": {
+      "en": "“want” does not take “buy” with this meaning.",
+      "ja": "この意味では「want」に「buy」を使いません。",
+      "ja_en": "With this meaning \"want\" does not use \"buy\".",
+      "ms": "“want” tidak menggunakan “buy” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Many verbs that look forward take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ja": "これからのことを言う動詞の多くは to do をとります：want, hope, plan, decide, promise, agree, refuse, can afford, seem。",
+    "ja_en": "Many verbs about what is to come take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ms": "Banyak kata kerja yang memandang ke hadapan menggunakan to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem."
+   }
+  },
+  {
+   "id": "vp-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "to_do",
+   "context": "Planning a trip",
+   "prompt": "We decided ___ by train.",
+   "options": [
+    {
+     "text": "to go",
+     "meaning": {
+      "en": "to go = what goes with “decided”.",
+      "ja": "to go ＝ 「decided」といっしょに使う形。",
+      "ja_en": "to go = the form used together with \"decided\".",
+      "ms": "to go = yang digunakan bersama “decided”."
+     },
+     "why": {
+      "en": "“decided” takes “to go”. Learn the two together.",
+      "ja": "「decided」には「to go」を使います。セットで覚えましょう。",
+      "ja_en": "\"decided\" uses \"to go\". Learn them as a set.",
+      "ms": "“decided” menggunakan “to go”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "going",
+     "meaning": {
+      "en": "going = does not go with “decided” here.",
+      "ja": "going ＝ ここでは「decided」といっしょに使わない。",
+      "ja_en": "going = not used together with \"decided\" here.",
+      "ms": "going = tidak digunakan bersama “decided” di sini."
+     },
+     "why": {
+      "en": "“decided” does not take “going” with this meaning.",
+      "ja": "この意味では「decided」に「going」を使いません。",
+      "ja_en": "With this meaning \"decided\" does not use \"going\".",
+      "ms": "“decided” tidak menggunakan “going” dengan maksud ini."
+     }
+    },
+    {
+     "text": "go",
+     "meaning": {
+      "en": "go = does not go with “decided” here.",
+      "ja": "go ＝ ここでは「decided」といっしょに使わない。",
+      "ja_en": "go = not used together with \"decided\" here.",
+      "ms": "go = tidak digunakan bersama “decided” di sini."
+     },
+     "why": {
+      "en": "“decided” does not take “go” with this meaning.",
+      "ja": "この意味では「decided」に「go」を使いません。",
+      "ja_en": "With this meaning \"decided\" does not use \"go\".",
+      "ms": "“decided” tidak menggunakan “go” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Many verbs that look forward take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ja": "これからのことを言う動詞の多くは to do をとります：want, hope, plan, decide, promise, agree, refuse, can afford, seem。",
+    "ja_en": "Many verbs about what is to come take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ms": "Banyak kata kerja yang memandang ke hadapan menggunakan to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem."
+   }
+  },
+  {
+   "id": "vp-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "to_do",
+   "context": "Waiting for a call",
+   "sentence": "She promised [calling] me back today.",
+   "options": [
+    {
+     "text": "to call",
+     "meaning": {
+      "en": "to call = what goes with “promised”.",
+      "ja": "to call ＝ 「promised」といっしょに使う形。",
+      "ja_en": "to call = the form used together with \"promised\".",
+      "ms": "to call = yang digunakan bersama “promised”."
+     },
+     "why": {
+      "en": "“promised” takes “to call”. Learn the two together.",
+      "ja": "「promised」には「to call」を使います。セットで覚えましょう。",
+      "ja_en": "\"promised\" uses \"to call\". Learn them as a set.",
+      "ms": "“promised” menggunakan “to call”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "call",
+     "meaning": {
+      "en": "call = does not go with “promised” here.",
+      "ja": "call ＝ ここでは「promised」といっしょに使わない。",
+      "ja_en": "call = not used together with \"promised\" here.",
+      "ms": "call = tidak digunakan bersama “promised” di sini."
+     },
+     "why": {
+      "en": "“promised” does not take “call” with this meaning.",
+      "ja": "この意味では「promised」に「call」を使いません。",
+      "ja_en": "With this meaning \"promised\" does not use \"call\".",
+      "ms": "“promised” tidak menggunakan “call” dengan maksud ini."
+     }
+    },
+    {
+     "text": "called",
+     "meaning": {
+      "en": "called = does not go with “promised” here.",
+      "ja": "called ＝ ここでは「promised」といっしょに使わない。",
+      "ja_en": "called = not used together with \"promised\" here.",
+      "ms": "called = tidak digunakan bersama “promised” di sini."
+     },
+     "why": {
+      "en": "“promised” does not take “called” with this meaning.",
+      "ja": "この意味では「promised」に「called」を使いません。",
+      "ja_en": "With this meaning \"promised\" does not use \"called\".",
+      "ms": "“promised” tidak menggunakan “called” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "She promised to call me back today.",
+   "rule": {
+    "en": "Many verbs that look forward take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ja": "これからのことを言う動詞の多くは to do をとります：want, hope, plan, decide, promise, agree, refuse, can afford, seem。",
+    "ja_en": "Many verbs about what is to come take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ms": "Banyak kata kerja yang memandang ke hadapan menggunakan to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem."
+   }
+  },
+  {
+   "id": "vp-04",
+   "type": "build",
+   "band": 2,
+   "topic": "to_do",
+   "context": "Saying goodbye",
+   "target": "I hope to see you again soon.",
+   "distractors": [
+    "seeing"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Many verbs that look forward take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ja": "これからのことを言う動詞の多くは to do をとります：want, hope, plan, decide, promise, agree, refuse, can afford, seem。",
+    "ja_en": "Many verbs about what is to come take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ms": "Banyak kata kerja yang memandang ke hadapan menggunakan to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem."
+   }
+  },
+  {
+   "id": "vp-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "to_do",
+   "context": "A hard talk about money",
+   "prompt": "They refused ___ the price.",
+   "options": [
+    {
+     "text": "to lower",
+     "meaning": {
+      "en": "to lower = what goes with “refused”.",
+      "ja": "to lower ＝ 「refused」といっしょに使う形。",
+      "ja_en": "to lower = the form used together with \"refused\".",
+      "ms": "to lower = yang digunakan bersama “refused”."
+     },
+     "why": {
+      "en": "“refused” takes “to lower”. Learn the two together.",
+      "ja": "「refused」には「to lower」を使います。セットで覚えましょう。",
+      "ja_en": "\"refused\" uses \"to lower\". Learn them as a set.",
+      "ms": "“refused” menggunakan “to lower”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "lowering",
+     "meaning": {
+      "en": "lowering = does not go with “refused” here.",
+      "ja": "lowering ＝ ここでは「refused」といっしょに使わない。",
+      "ja_en": "lowering = not used together with \"refused\" here.",
+      "ms": "lowering = tidak digunakan bersama “refused” di sini."
+     },
+     "why": {
+      "en": "“refused” does not take “lowering” with this meaning.",
+      "ja": "この意味では「refused」に「lowering」を使いません。",
+      "ja_en": "With this meaning \"refused\" does not use \"lowering\".",
+      "ms": "“refused” tidak menggunakan “lowering” dengan maksud ini."
+     }
+    },
+    {
+     "text": "lower",
+     "meaning": {
+      "en": "lower = does not go with “refused” here.",
+      "ja": "lower ＝ ここでは「refused」といっしょに使わない。",
+      "ja_en": "lower = not used together with \"refused\" here.",
+      "ms": "lower = tidak digunakan bersama “refused” di sini."
+     },
+     "why": {
+      "en": "“refused” does not take “lower” with this meaning.",
+      "ja": "この意味では「refused」に「lower」を使いません。",
+      "ja_en": "With this meaning \"refused\" does not use \"lower\".",
+      "ms": "“refused” tidak menggunakan “lower” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Many verbs that look forward take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ja": "これからのことを言う動詞の多くは to do をとります：want, hope, plan, decide, promise, agree, refuse, can afford, seem。",
+    "ja_en": "Many verbs about what is to come take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ms": "Banyak kata kerja yang memandang ke hadapan menggunakan to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem."
+   }
+  },
+  {
+   "id": "vp-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "to_do",
+   "context": "A small budget",
+   "prompt": "We can't afford ___ another machine this year.",
+   "options": [
+    {
+     "text": "to buy",
+     "meaning": {
+      "en": "to buy = what goes with “can't afford”.",
+      "ja": "to buy ＝ 「can't afford」といっしょに使う形。",
+      "ja_en": "to buy = the form used together with \"can't afford\".",
+      "ms": "to buy = yang digunakan bersama “can't afford”."
+     },
+     "why": {
+      "en": "“can't afford” takes “to buy”. Learn the two together.",
+      "ja": "「can't afford」には「to buy」を使います。セットで覚えましょう。",
+      "ja_en": "\"can't afford\" uses \"to buy\". Learn them as a set.",
+      "ms": "“can't afford” menggunakan “to buy”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "buying",
+     "meaning": {
+      "en": "buying = does not go with “can't afford” here.",
+      "ja": "buying ＝ ここでは「can't afford」といっしょに使わない。",
+      "ja_en": "buying = not used together with \"can't afford\" here.",
+      "ms": "buying = tidak digunakan bersama “can't afford” di sini."
+     },
+     "why": {
+      "en": "“can't afford” does not take “buying” with this meaning.",
+      "ja": "この意味では「can't afford」に「buying」を使いません。",
+      "ja_en": "With this meaning \"can't afford\" does not use \"buying\".",
+      "ms": "“can't afford” tidak menggunakan “buying” dengan maksud ini."
+     }
+    },
+    {
+     "text": "buy",
+     "meaning": {
+      "en": "buy = does not go with “can't afford” here.",
+      "ja": "buy ＝ ここでは「can't afford」といっしょに使わない。",
+      "ja_en": "buy = not used together with \"can't afford\" here.",
+      "ms": "buy = tidak digunakan bersama “can't afford” di sini."
+     },
+     "why": {
+      "en": "“can't afford” does not take “buy” with this meaning.",
+      "ja": "この意味では「can't afford」に「buy」を使いません。",
+      "ja_en": "With this meaning \"can't afford\" does not use \"buy\".",
+      "ms": "“can't afford” tidak menggunakan “buy” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Many verbs that look forward take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ja": "これからのことを言う動詞の多くは to do をとります：want, hope, plan, decide, promise, agree, refuse, can afford, seem。",
+    "ja_en": "Many verbs about what is to come take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ms": "Banyak kata kerja yang memandang ke hadapan menggunakan to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem."
+   }
+  },
+  {
+   "id": "vp-07",
+   "type": "fix",
+   "band": 3,
+   "topic": "to_do",
+   "context": "Setting a time",
+   "sentence": "We agreed [meeting] at ten.",
+   "options": [
+    {
+     "text": "to meet",
+     "meaning": {
+      "en": "to meet = what goes with “agreed”.",
+      "ja": "to meet ＝ 「agreed」といっしょに使う形。",
+      "ja_en": "to meet = the form used together with \"agreed\".",
+      "ms": "to meet = yang digunakan bersama “agreed”."
+     },
+     "why": {
+      "en": "“agreed” takes “to meet”. Learn the two together.",
+      "ja": "「agreed」には「to meet」を使います。セットで覚えましょう。",
+      "ja_en": "\"agreed\" uses \"to meet\". Learn them as a set.",
+      "ms": "“agreed” menggunakan “to meet”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "meet",
+     "meaning": {
+      "en": "meet = does not go with “agreed” here.",
+      "ja": "meet ＝ ここでは「agreed」といっしょに使わない。",
+      "ja_en": "meet = not used together with \"agreed\" here.",
+      "ms": "meet = tidak digunakan bersama “agreed” di sini."
+     },
+     "why": {
+      "en": "“agreed” does not take “meet” with this meaning.",
+      "ja": "この意味では「agreed」に「meet」を使いません。",
+      "ja_en": "With this meaning \"agreed\" does not use \"meet\".",
+      "ms": "“agreed” tidak menggunakan “meet” dengan maksud ini."
+     }
+    },
+    {
+     "text": "met",
+     "meaning": {
+      "en": "met = does not go with “agreed” here.",
+      "ja": "met ＝ ここでは「agreed」といっしょに使わない。",
+      "ja_en": "met = not used together with \"agreed\" here.",
+      "ms": "met = tidak digunakan bersama “agreed” di sini."
+     },
+     "why": {
+      "en": "“agreed” does not take “met” with this meaning.",
+      "ja": "この意味では「agreed」に「met」を使いません。",
+      "ja_en": "With this meaning \"agreed\" does not use \"met\".",
+      "ms": "“agreed” tidak menggunakan “met” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "We agreed to meet at ten.",
+   "rule": {
+    "en": "Many verbs that look forward take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ja": "これからのことを言う動詞の多くは to do をとります：want, hope, plan, decide, promise, agree, refuse, can afford, seem。",
+    "ja_en": "Many verbs about what is to come take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ms": "Banyak kata kerja yang memandang ke hadapan menggunakan to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem."
+   }
+  },
+  {
+   "id": "vp-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "to_do",
+   "context": "After showing samples",
+   "prompt": "The client seems ___ happy with the samples.",
+   "options": [
+    {
+     "text": "to be",
+     "meaning": {
+      "en": "to be = what goes with “seems”.",
+      "ja": "to be ＝ 「seems」といっしょに使う形。",
+      "ja_en": "to be = the form used together with \"seems\".",
+      "ms": "to be = yang digunakan bersama “seems”."
+     },
+     "why": {
+      "en": "“seems” takes “to be”. Learn the two together.",
+      "ja": "「seems」には「to be」を使います。セットで覚えましょう。",
+      "ja_en": "\"seems\" uses \"to be\". Learn them as a set.",
+      "ms": "“seems” menggunakan “to be”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "being",
+     "meaning": {
+      "en": "being = does not go with “seems” here.",
+      "ja": "being ＝ ここでは「seems」といっしょに使わない。",
+      "ja_en": "being = not used together with \"seems\" here.",
+      "ms": "being = tidak digunakan bersama “seems” di sini."
+     },
+     "why": {
+      "en": "“seems” does not take “being” with this meaning.",
+      "ja": "この意味では「seems」に「being」を使いません。",
+      "ja_en": "With this meaning \"seems\" does not use \"being\".",
+      "ms": "“seems” tidak menggunakan “being” dengan maksud ini."
+     }
+    },
+    {
+     "text": "be",
+     "meaning": {
+      "en": "be = does not go with “seems” here.",
+      "ja": "be ＝ ここでは「seems」といっしょに使わない。",
+      "ja_en": "be = not used together with \"seems\" here.",
+      "ms": "be = tidak digunakan bersama “seems” di sini."
+     },
+     "why": {
+      "en": "“seems” does not take “be” with this meaning.",
+      "ja": "この意味では「seems」に「be」を使いません。",
+      "ja_en": "With this meaning \"seems\" does not use \"be\".",
+      "ms": "“seems” tidak menggunakan “be” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Many verbs that look forward take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ja": "これからのことを言う動詞の多くは to do をとります：want, hope, plan, decide, promise, agree, refuse, can afford, seem。",
+    "ja_en": "Many verbs about what is to come take to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem.",
+    "ms": "Banyak kata kerja yang memandang ke hadapan menggunakan to do: want, hope, plan, decide, promise, agree, refuse, can afford, seem."
+   }
+  },
+  {
+   "id": "vp-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "doing",
+   "context": "Talking about hobbies",
+   "prompt": "I enjoy ___ to new places.",
+   "options": [
+    {
+     "text": "travelling",
+     "meaning": {
+      "en": "travelling = what goes with “enjoy”.",
+      "ja": "travelling ＝ 「enjoy」といっしょに使う形。",
+      "ja_en": "travelling = the form used together with \"enjoy\".",
+      "ms": "travelling = yang digunakan bersama “enjoy”."
+     },
+     "why": {
+      "en": "“enjoy” takes “travelling”. Learn the two together.",
+      "ja": "「enjoy」には「travelling」を使います。セットで覚えましょう。",
+      "ja_en": "\"enjoy\" uses \"travelling\". Learn them as a set.",
+      "ms": "“enjoy” menggunakan “travelling”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to travel",
+     "meaning": {
+      "en": "to travel = does not go with “enjoy” here.",
+      "ja": "to travel ＝ ここでは「enjoy」といっしょに使わない。",
+      "ja_en": "to travel = not used together with \"enjoy\" here.",
+      "ms": "to travel = tidak digunakan bersama “enjoy” di sini."
+     },
+     "why": {
+      "en": "“enjoy” does not take “to travel” with this meaning.",
+      "ja": "この意味では「enjoy」に「to travel」を使いません。",
+      "ja_en": "With this meaning \"enjoy\" does not use \"to travel\".",
+      "ms": "“enjoy” tidak menggunakan “to travel” dengan maksud ini."
+     }
+    },
+    {
+     "text": "travel",
+     "meaning": {
+      "en": "travel = does not go with “enjoy” here.",
+      "ja": "travel ＝ ここでは「enjoy」といっしょに使わない。",
+      "ja_en": "travel = not used together with \"enjoy\" here.",
+      "ms": "travel = tidak digunakan bersama “enjoy” di sini."
+     },
+     "why": {
+      "en": "“enjoy” does not take “travel” with this meaning.",
+      "ja": "この意味では「enjoy」に「travel」を使いません。",
+      "ja_en": "With this meaning \"enjoy\" does not use \"travel\".",
+      "ms": "“enjoy” tidak menggunakan “travel” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ja": "次の動詞は -ing をとります：enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep。",
+    "ja_en": "The following verbs take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ms": "Ini menggunakan -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep."
+   }
+  },
+  {
+   "id": "vp-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "doing",
+   "context": "Checking on a report",
+   "prompt": "Have you finished ___ the report?",
+   "options": [
+    {
+     "text": "writing",
+     "meaning": {
+      "en": "writing = what goes with “finished”.",
+      "ja": "writing ＝ 「finished」といっしょに使う形。",
+      "ja_en": "writing = the form used together with \"finished\".",
+      "ms": "writing = yang digunakan bersama “finished”."
+     },
+     "why": {
+      "en": "“finished” takes “writing”. Learn the two together.",
+      "ja": "「finished」には「writing」を使います。セットで覚えましょう。",
+      "ja_en": "\"finished\" uses \"writing\". Learn them as a set.",
+      "ms": "“finished” menggunakan “writing”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to write",
+     "meaning": {
+      "en": "to write = does not go with “finished” here.",
+      "ja": "to write ＝ ここでは「finished」といっしょに使わない。",
+      "ja_en": "to write = not used together with \"finished\" here.",
+      "ms": "to write = tidak digunakan bersama “finished” di sini."
+     },
+     "why": {
+      "en": "“finished” does not take “to write” with this meaning.",
+      "ja": "この意味では「finished」に「to write」を使いません。",
+      "ja_en": "With this meaning \"finished\" does not use \"to write\".",
+      "ms": "“finished” tidak menggunakan “to write” dengan maksud ini."
+     }
+    },
+    {
+     "text": "write",
+     "meaning": {
+      "en": "write = does not go with “finished” here.",
+      "ja": "write ＝ ここでは「finished」といっしょに使わない。",
+      "ja_en": "write = not used together with \"finished\" here.",
+      "ms": "write = tidak digunakan bersama “finished” di sini."
+     },
+     "why": {
+      "en": "“finished” does not take “write” with this meaning.",
+      "ja": "この意味では「finished」に「write」を使いません。",
+      "ja_en": "With this meaning \"finished\" does not use \"write\".",
+      "ms": "“finished” tidak menggunakan “write” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ja": "次の動詞は -ing をとります：enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep。",
+    "ja_en": "The following verbs take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ms": "Ini menggunakan -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep."
+   }
+  },
+  {
+   "id": "vp-11",
+   "type": "fix",
+   "band": 2,
+   "topic": "doing",
+   "context": "Asking a visitor to wait",
+   "sentence": "Do you mind [to wait] for five minutes?",
+   "options": [
+    {
+     "text": "waiting",
+     "meaning": {
+      "en": "waiting = what goes with “mind”.",
+      "ja": "waiting ＝ 「mind」といっしょに使う形。",
+      "ja_en": "waiting = the form used together with \"mind\".",
+      "ms": "waiting = yang digunakan bersama “mind”."
+     },
+     "why": {
+      "en": "“mind” takes “waiting”. Learn the two together.",
+      "ja": "「mind」には「waiting」を使います。セットで覚えましょう。",
+      "ja_en": "\"mind\" uses \"waiting\". Learn them as a set.",
+      "ms": "“mind” menggunakan “waiting”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "wait",
+     "meaning": {
+      "en": "wait = does not go with “mind” here.",
+      "ja": "wait ＝ ここでは「mind」といっしょに使わない。",
+      "ja_en": "wait = not used together with \"mind\" here.",
+      "ms": "wait = tidak digunakan bersama “mind” di sini."
+     },
+     "why": {
+      "en": "“mind” does not take “wait” with this meaning.",
+      "ja": "この意味では「mind」に「wait」を使いません。",
+      "ja_en": "With this meaning \"mind\" does not use \"wait\".",
+      "ms": "“mind” tidak menggunakan “wait” dengan maksud ini."
+     }
+    },
+    {
+     "text": "waited",
+     "meaning": {
+      "en": "waited = does not go with “mind” here.",
+      "ja": "waited ＝ ここでは「mind」といっしょに使わない。",
+      "ja_en": "waited = not used together with \"mind\" here.",
+      "ms": "waited = tidak digunakan bersama “mind” di sini."
+     },
+     "why": {
+      "en": "“mind” does not take “waited” with this meaning.",
+      "ja": "この意味では「mind」に「waited」を使いません。",
+      "ja_en": "With this meaning \"mind\" does not use \"waited\".",
+      "ms": "“mind” tidak menggunakan “waited” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "Do you mind waiting for five minutes?",
+   "rule": {
+    "en": "These take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ja": "次の動詞は -ing をとります：enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep。",
+    "ja_en": "The following verbs take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ms": "Ini menggunakan -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep."
+   }
+  },
+  {
+   "id": "vp-12",
+   "type": "build",
+   "band": 2,
+   "topic": "doing",
+   "context": "A healthy change",
+   "target": "He gave up smoking last year.",
+   "distractors": [
+    "smoke"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "These take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ja": "次の動詞は -ing をとります：enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep。",
+    "ja_en": "The following verbs take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ms": "Ini menggunakan -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep."
+   }
+  },
+  {
+   "id": "vp-13",
+   "type": "choose",
+   "band": 3,
+   "topic": "doing",
+   "context": "Leaving home early",
+   "prompt": "Leave at six to avoid ___ in traffic.",
+   "options": [
+    {
+     "text": "sitting",
+     "meaning": {
+      "en": "sitting = what goes with “avoid”.",
+      "ja": "sitting ＝ 「avoid」といっしょに使う形。",
+      "ja_en": "sitting = the form used together with \"avoid\".",
+      "ms": "sitting = yang digunakan bersama “avoid”."
+     },
+     "why": {
+      "en": "“avoid” takes “sitting”. Learn the two together.",
+      "ja": "「avoid」には「sitting」を使います。セットで覚えましょう。",
+      "ja_en": "\"avoid\" uses \"sitting\". Learn them as a set.",
+      "ms": "“avoid” menggunakan “sitting”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to sit",
+     "meaning": {
+      "en": "to sit = does not go with “avoid” here.",
+      "ja": "to sit ＝ ここでは「avoid」といっしょに使わない。",
+      "ja_en": "to sit = not used together with \"avoid\" here.",
+      "ms": "to sit = tidak digunakan bersama “avoid” di sini."
+     },
+     "why": {
+      "en": "“avoid” does not take “to sit” with this meaning.",
+      "ja": "この意味では「avoid」に「to sit」を使いません。",
+      "ja_en": "With this meaning \"avoid\" does not use \"to sit\".",
+      "ms": "“avoid” tidak menggunakan “to sit” dengan maksud ini."
+     }
+    },
+    {
+     "text": "sit",
+     "meaning": {
+      "en": "sit = does not go with “avoid” here.",
+      "ja": "sit ＝ ここでは「avoid」といっしょに使わない。",
+      "ja_en": "sit = not used together with \"avoid\" here.",
+      "ms": "sit = tidak digunakan bersama “avoid” di sini."
+     },
+     "why": {
+      "en": "“avoid” does not take “sit” with this meaning.",
+      "ja": "この意味では「avoid」に「sit」を使いません。",
+      "ja_en": "With this meaning \"avoid\" does not use \"sit\".",
+      "ms": "“avoid” tidak menggunakan “sit” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ja": "次の動詞は -ing をとります：enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep。",
+    "ja_en": "The following verbs take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ms": "Ini menggunakan -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep."
+   }
+  },
+  {
+   "id": "vp-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "doing",
+   "context": "Changing a meeting",
+   "prompt": "I suggest ___ the meeting to Friday.",
+   "options": [
+    {
+     "text": "moving",
+     "meaning": {
+      "en": "moving = what goes with “suggest”.",
+      "ja": "moving ＝ 「suggest」といっしょに使う形。",
+      "ja_en": "moving = the form used together with \"suggest\".",
+      "ms": "moving = yang digunakan bersama “suggest”."
+     },
+     "why": {
+      "en": "“suggest” takes “moving”. Learn the two together.",
+      "ja": "「suggest」には「moving」を使います。セットで覚えましょう。",
+      "ja_en": "\"suggest\" uses \"moving\". Learn them as a set.",
+      "ms": "“suggest” menggunakan “moving”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to move",
+     "meaning": {
+      "en": "to move = does not go with “suggest” here.",
+      "ja": "to move ＝ ここでは「suggest」といっしょに使わない。",
+      "ja_en": "to move = not used together with \"suggest\" here.",
+      "ms": "to move = tidak digunakan bersama “suggest” di sini."
+     },
+     "why": {
+      "en": "“suggest” does not take “to move” with this meaning.",
+      "ja": "この意味では「suggest」に「to move」を使いません。",
+      "ja_en": "With this meaning \"suggest\" does not use \"to move\".",
+      "ms": "“suggest” tidak menggunakan “to move” dengan maksud ini."
+     }
+    },
+    {
+     "text": "moved",
+     "meaning": {
+      "en": "moved = does not go with “suggest” here.",
+      "ja": "moved ＝ ここでは「suggest」といっしょに使わない。",
+      "ja_en": "moved = not used together with \"suggest\" here.",
+      "ms": "moved = tidak digunakan bersama “suggest” di sini."
+     },
+     "why": {
+      "en": "“suggest” does not take “moved” with this meaning.",
+      "ja": "この意味では「suggest」に「moved」を使いません。",
+      "ja_en": "With this meaning \"suggest\" does not use \"moved\".",
+      "ms": "“suggest” tidak menggunakan “moved” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ja": "次の動詞は -ing をとります：enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep。",
+    "ja_en": "The following verbs take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ms": "Ini menggunakan -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep."
+   }
+  },
+  {
+   "id": "vp-15",
+   "type": "fix",
+   "band": 3,
+   "topic": "doing",
+   "context": "A call nobody wants to make",
+   "sentence": "Let's not put off [to call] the bank.",
+   "options": [
+    {
+     "text": "calling",
+     "meaning": {
+      "en": "calling = what goes with “put off”.",
+      "ja": "calling ＝ 「put off」といっしょに使う形。",
+      "ja_en": "calling = the form used together with \"put off\".",
+      "ms": "calling = yang digunakan bersama “put off”."
+     },
+     "why": {
+      "en": "“put off” takes “calling”. Learn the two together.",
+      "ja": "「put off」には「calling」を使います。セットで覚えましょう。",
+      "ja_en": "\"put off\" uses \"calling\". Learn them as a set.",
+      "ms": "“put off” menggunakan “calling”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "call",
+     "meaning": {
+      "en": "call = does not go with “put off” here.",
+      "ja": "call ＝ ここでは「put off」といっしょに使わない。",
+      "ja_en": "call = not used together with \"put off\" here.",
+      "ms": "call = tidak digunakan bersama “put off” di sini."
+     },
+     "why": {
+      "en": "“put off” does not take “call” with this meaning.",
+      "ja": "この意味では「put off」に「call」を使いません。",
+      "ja_en": "With this meaning \"put off\" does not use \"call\".",
+      "ms": "“put off” tidak menggunakan “call” dengan maksud ini."
+     }
+    },
+    {
+     "text": "called",
+     "meaning": {
+      "en": "called = does not go with “put off” here.",
+      "ja": "called ＝ ここでは「put off」といっしょに使わない。",
+      "ja_en": "called = not used together with \"put off\" here.",
+      "ms": "called = tidak digunakan bersama “put off” di sini."
+     },
+     "why": {
+      "en": "“put off” does not take “called” with this meaning.",
+      "ja": "この意味では「put off」に「called」を使いません。",
+      "ja_en": "With this meaning \"put off\" does not use \"called\".",
+      "ms": "“put off” tidak menggunakan “called” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "Let's not put off calling the bank.",
+   "rule": {
+    "en": "These take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ja": "次の動詞は -ing をとります：enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep。",
+    "ja_en": "The following verbs take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ms": "Ini menggunakan -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep."
+   }
+  },
+  {
+   "id": "vp-16",
+   "type": "choose",
+   "band": 4,
+   "topic": "doing",
+   "context": "Offering a post in another city",
+   "prompt": "Would you consider ___ in Penang for a year?",
+   "options": [
+    {
+     "text": "working",
+     "meaning": {
+      "en": "working = what goes with “consider”.",
+      "ja": "working ＝ 「consider」といっしょに使う形。",
+      "ja_en": "working = the form used together with \"consider\".",
+      "ms": "working = yang digunakan bersama “consider”."
+     },
+     "why": {
+      "en": "“consider” takes “working”. Learn the two together.",
+      "ja": "「consider」には「working」を使います。セットで覚えましょう。",
+      "ja_en": "\"consider\" uses \"working\". Learn them as a set.",
+      "ms": "“consider” menggunakan “working”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to work",
+     "meaning": {
+      "en": "to work = does not go with “consider” here.",
+      "ja": "to work ＝ ここでは「consider」といっしょに使わない。",
+      "ja_en": "to work = not used together with \"consider\" here.",
+      "ms": "to work = tidak digunakan bersama “consider” di sini."
+     },
+     "why": {
+      "en": "“consider” does not take “to work” with this meaning.",
+      "ja": "この意味では「consider」に「to work」を使いません。",
+      "ja_en": "With this meaning \"consider\" does not use \"to work\".",
+      "ms": "“consider” tidak menggunakan “to work” dengan maksud ini."
+     }
+    },
+    {
+     "text": "work",
+     "meaning": {
+      "en": "work = does not go with “consider” here.",
+      "ja": "work ＝ ここでは「consider」といっしょに使わない。",
+      "ja_en": "work = not used together with \"consider\" here.",
+      "ms": "work = tidak digunakan bersama “consider” di sini."
+     },
+     "why": {
+      "en": "“consider” does not take “work” with this meaning.",
+      "ja": "この意味では「consider」に「work」を使いません。",
+      "ja_en": "With this meaning \"consider\" does not use \"work\".",
+      "ms": "“consider” tidak menggunakan “work” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ja": "次の動詞は -ing をとります：enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep。",
+    "ja_en": "The following verbs take -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep.",
+    "ms": "Ini menggunakan -ing: enjoy, finish, mind, avoid, give up, put off, suggest, consider, keep."
+   }
+  },
+  {
+   "id": "vp-17",
+   "type": "choose",
+   "band": 2,
+   "topic": "person_to",
+   "context": "A letter that must be right",
+   "prompt": "I want you ___ this letter.",
+   "options": [
+    {
+     "text": "to check",
+     "meaning": {
+      "en": "to check = what goes with “want you”.",
+      "ja": "to check ＝ 「want you」といっしょに使う形。",
+      "ja_en": "to check = the form used together with \"want you\".",
+      "ms": "to check = yang digunakan bersama “want you”."
+     },
+     "why": {
+      "en": "“want you” takes “to check”. Learn the two together.",
+      "ja": "「want you」には「to check」を使います。セットで覚えましょう。",
+      "ja_en": "\"want you\" uses \"to check\". Learn them as a set.",
+      "ms": "“want you” menggunakan “to check”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "check",
+     "meaning": {
+      "en": "check = does not go with “want you” here.",
+      "ja": "check ＝ ここでは「want you」といっしょに使わない。",
+      "ja_en": "check = not used together with \"want you\" here.",
+      "ms": "check = tidak digunakan bersama “want you” di sini."
+     },
+     "why": {
+      "en": "“want you” does not take “check” with this meaning.",
+      "ja": "この意味では「want you」に「check」を使いません。",
+      "ja_en": "With this meaning \"want you\" does not use \"check\".",
+      "ms": "“want you” tidak menggunakan “check” dengan maksud ini."
+     }
+    },
+    {
+     "text": "checking",
+     "meaning": {
+      "en": "checking = does not go with “want you” here.",
+      "ja": "checking ＝ ここでは「want you」といっしょに使わない。",
+      "ja_en": "checking = not used together with \"want you\" here.",
+      "ms": "checking = tidak digunakan bersama “want you” di sini."
+     },
+     "why": {
+      "en": "“want you” does not take “checking” with this meaning.",
+      "ja": "この意味では「want you」に「checking」を使いません。",
+      "ja_en": "With this meaning \"want you\" does not use \"checking\".",
+      "ms": "“want you” tidak menggunakan “checking” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "want, ask, tell, remind, allow and encourage take a person, then to do: I want you to check it. help takes the plain verb too: help me move it.",
+    "ja": "want, ask, tell, remind, allow, encourage は「人＋ to do」です（I want you to check it）。help は動詞の原形も使えます（help me move it）。",
+    "ja_en": "want, ask, tell, remind, allow, encourage take person + to do (I want you to check it). help can also take the plain verb (help me move it).",
+    "ms": "want, ask, tell, remind, allow dan encourage diikuti orang, kemudian to do: I want you to check it. help juga boleh menggunakan kata kerja dasar: help me move it."
+   }
+  },
+  {
+   "id": "vp-18",
+   "type": "choose",
+   "band": 2,
+   "topic": "person_to",
+   "context": "Leaving a message",
+   "prompt": "Could you ask Mr Ong ___ me?",
+   "options": [
+    {
+     "text": "to call",
+     "meaning": {
+      "en": "to call = what goes with “ask Mr Ong”.",
+      "ja": "to call ＝ 「ask Mr Ong」といっしょに使う形。",
+      "ja_en": "to call = the form used together with \"ask Mr Ong\".",
+      "ms": "to call = yang digunakan bersama “ask Mr Ong”."
+     },
+     "why": {
+      "en": "“ask Mr Ong” takes “to call”. Learn the two together.",
+      "ja": "「ask Mr Ong」には「to call」を使います。セットで覚えましょう。",
+      "ja_en": "\"ask Mr Ong\" uses \"to call\". Learn them as a set.",
+      "ms": "“ask Mr Ong” menggunakan “to call”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "call",
+     "meaning": {
+      "en": "call = does not go with “ask Mr Ong” here.",
+      "ja": "call ＝ ここでは「ask Mr Ong」といっしょに使わない。",
+      "ja_en": "call = not used together with \"ask Mr Ong\" here.",
+      "ms": "call = tidak digunakan bersama “ask Mr Ong” di sini."
+     },
+     "why": {
+      "en": "“ask Mr Ong” does not take “call” with this meaning.",
+      "ja": "この意味では「ask Mr Ong」に「call」を使いません。",
+      "ja_en": "With this meaning \"ask Mr Ong\" does not use \"call\".",
+      "ms": "“ask Mr Ong” tidak menggunakan “call” dengan maksud ini."
+     }
+    },
+    {
+     "text": "calling",
+     "meaning": {
+      "en": "calling = does not go with “ask Mr Ong” here.",
+      "ja": "calling ＝ ここでは「ask Mr Ong」といっしょに使わない。",
+      "ja_en": "calling = not used together with \"ask Mr Ong\" here.",
+      "ms": "calling = tidak digunakan bersama “ask Mr Ong” di sini."
+     },
+     "why": {
+      "en": "“ask Mr Ong” does not take “calling” with this meaning.",
+      "ja": "この意味では「ask Mr Ong」に「calling」を使いません。",
+      "ja_en": "With this meaning \"ask Mr Ong\" does not use \"calling\".",
+      "ms": "“ask Mr Ong” tidak menggunakan “calling” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "want, ask, tell, remind, allow and encourage take a person, then to do: I want you to check it. help takes the plain verb too: help me move it.",
+    "ja": "want, ask, tell, remind, allow, encourage は「人＋ to do」です（I want you to check it）。help は動詞の原形も使えます（help me move it）。",
+    "ja_en": "want, ask, tell, remind, allow, encourage take person + to do (I want you to check it). help can also take the plain verb (help me move it).",
+    "ms": "want, ask, tell, remind, allow dan encourage diikuti orang, kemudian to do: I want you to check it. help juga boleh menggunakan kata kerja dasar: help me move it."
+   }
+  },
+  {
+   "id": "vp-19",
+   "type": "fix",
+   "band": 2,
+   "topic": "person_to",
+   "context": "Outside an office",
+   "sentence": "She told me [wait] here.",
+   "options": [
+    {
+     "text": "to wait",
+     "meaning": {
+      "en": "to wait = what goes with “told me”.",
+      "ja": "to wait ＝ 「told me」といっしょに使う形。",
+      "ja_en": "to wait = the form used together with \"told me\".",
+      "ms": "to wait = yang digunakan bersama “told me”."
+     },
+     "why": {
+      "en": "“told me” takes “to wait”. Learn the two together.",
+      "ja": "「told me」には「to wait」を使います。セットで覚えましょう。",
+      "ja_en": "\"told me\" uses \"to wait\". Learn them as a set.",
+      "ms": "“told me” menggunakan “to wait”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "waiting",
+     "meaning": {
+      "en": "waiting = does not go with “told me” here.",
+      "ja": "waiting ＝ ここでは「told me」といっしょに使わない。",
+      "ja_en": "waiting = not used together with \"told me\" here.",
+      "ms": "waiting = tidak digunakan bersama “told me” di sini."
+     },
+     "why": {
+      "en": "“told me” does not take “waiting” with this meaning.",
+      "ja": "この意味では「told me」に「waiting」を使いません。",
+      "ja_en": "With this meaning \"told me\" does not use \"waiting\".",
+      "ms": "“told me” tidak menggunakan “waiting” dengan maksud ini."
+     }
+    },
+    {
+     "text": "waited",
+     "meaning": {
+      "en": "waited = does not go with “told me” here.",
+      "ja": "waited ＝ ここでは「told me」といっしょに使わない。",
+      "ja_en": "waited = not used together with \"told me\" here.",
+      "ms": "waited = tidak digunakan bersama “told me” di sini."
+     },
+     "why": {
+      "en": "“told me” does not take “waited” with this meaning.",
+      "ja": "この意味では「told me」に「waited」を使いません。",
+      "ja_en": "With this meaning \"told me\" does not use \"waited\".",
+      "ms": "“told me” tidak menggunakan “waited” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "She told me to wait here.",
+   "rule": {
+    "en": "want, ask, tell, remind, allow and encourage take a person, then to do: I want you to check it. help takes the plain verb too: help me move it.",
+    "ja": "want, ask, tell, remind, allow, encourage は「人＋ to do」です（I want you to check it）。help は動詞の原形も使えます（help me move it）。",
+    "ja_en": "want, ask, tell, remind, allow, encourage take person + to do (I want you to check it). help can also take the plain verb (help me move it).",
+    "ms": "want, ask, tell, remind, allow dan encourage diikuti orang, kemudian to do: I want you to check it. help juga boleh menggunakan kata kerja dasar: help me move it."
+   }
+  },
+  {
+   "id": "vp-20",
+   "type": "build",
+   "band": 2,
+   "topic": "person_to",
+   "context": "Moving a table",
+   "target": "Can you help me move this table?",
+   "distractors": [
+    "moving"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "want, ask, tell, remind, allow and encourage take a person, then to do: I want you to check it. help takes the plain verb too: help me move it.",
+    "ja": "want, ask, tell, remind, allow, encourage は「人＋ to do」です（I want you to check it）。help は動詞の原形も使えます（help me move it）。",
+    "ja_en": "want, ask, tell, remind, allow, encourage take person + to do (I want you to check it). help can also take the plain verb (help me move it).",
+    "ms": "want, ask, tell, remind, allow dan encourage diikuti orang, kemudian to do: I want you to check it. help juga boleh menggunakan kata kerja dasar: help me move it."
+   }
+  },
+  {
+   "id": "vp-21",
+   "type": "choose",
+   "band": 3,
+   "topic": "person_to",
+   "context": "A busy day",
+   "prompt": "Please remind me ___ the invoice.",
+   "options": [
+    {
+     "text": "to send",
+     "meaning": {
+      "en": "to send = what goes with “remind me”.",
+      "ja": "to send ＝ 「remind me」といっしょに使う形。",
+      "ja_en": "to send = the form used together with \"remind me\".",
+      "ms": "to send = yang digunakan bersama “remind me”."
+     },
+     "why": {
+      "en": "“remind me” takes “to send”. Learn the two together.",
+      "ja": "「remind me」には「to send」を使います。セットで覚えましょう。",
+      "ja_en": "\"remind me\" uses \"to send\". Learn them as a set.",
+      "ms": "“remind me” menggunakan “to send”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "sending",
+     "meaning": {
+      "en": "sending = does not go with “remind me” here.",
+      "ja": "sending ＝ ここでは「remind me」といっしょに使わない。",
+      "ja_en": "sending = not used together with \"remind me\" here.",
+      "ms": "sending = tidak digunakan bersama “remind me” di sini."
+     },
+     "why": {
+      "en": "“remind me” does not take “sending” with this meaning.",
+      "ja": "この意味では「remind me」に「sending」を使いません。",
+      "ja_en": "With this meaning \"remind me\" does not use \"sending\".",
+      "ms": "“remind me” tidak menggunakan “sending” dengan maksud ini."
+     }
+    },
+    {
+     "text": "send",
+     "meaning": {
+      "en": "send = does not go with “remind me” here.",
+      "ja": "send ＝ ここでは「remind me」といっしょに使わない。",
+      "ja_en": "send = not used together with \"remind me\" here.",
+      "ms": "send = tidak digunakan bersama “remind me” di sini."
+     },
+     "why": {
+      "en": "“remind me” does not take “send” with this meaning.",
+      "ja": "この意味では「remind me」に「send」を使いません。",
+      "ja_en": "With this meaning \"remind me\" does not use \"send\".",
+      "ms": "“remind me” tidak menggunakan “send” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "want, ask, tell, remind, allow and encourage take a person, then to do: I want you to check it. help takes the plain verb too: help me move it.",
+    "ja": "want, ask, tell, remind, allow, encourage は「人＋ to do」です（I want you to check it）。help は動詞の原形も使えます（help me move it）。",
+    "ja_en": "want, ask, tell, remind, allow, encourage take person + to do (I want you to check it). help can also take the plain verb (help me move it).",
+    "ms": "want, ask, tell, remind, allow dan encourage diikuti orang, kemudian to do: I want you to check it. help juga boleh menggunakan kata kerja dasar: help me move it."
+   }
+  },
+  {
+   "id": "vp-22",
+   "type": "fix",
+   "band": 3,
+   "topic": "person_to",
+   "context": "No parking at the gate",
+   "sentence": "The guard didn't allow us [parking] there.",
+   "options": [
+    {
+     "text": "to park",
+     "meaning": {
+      "en": "to park = what goes with “allow us”.",
+      "ja": "to park ＝ 「allow us」といっしょに使う形。",
+      "ja_en": "to park = the form used together with \"allow us\".",
+      "ms": "to park = yang digunakan bersama “allow us”."
+     },
+     "why": {
+      "en": "“allow us” takes “to park”. Learn the two together.",
+      "ja": "「allow us」には「to park」を使います。セットで覚えましょう。",
+      "ja_en": "\"allow us\" uses \"to park\". Learn them as a set.",
+      "ms": "“allow us” menggunakan “to park”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "park",
+     "meaning": {
+      "en": "park = does not go with “allow us” here.",
+      "ja": "park ＝ ここでは「allow us」といっしょに使わない。",
+      "ja_en": "park = not used together with \"allow us\" here.",
+      "ms": "park = tidak digunakan bersama “allow us” di sini."
+     },
+     "why": {
+      "en": "“allow us” does not take “park” with this meaning.",
+      "ja": "この意味では「allow us」に「park」を使いません。",
+      "ja_en": "With this meaning \"allow us\" does not use \"park\".",
+      "ms": "“allow us” tidak menggunakan “park” dengan maksud ini."
+     }
+    },
+    {
+     "text": "parked",
+     "meaning": {
+      "en": "parked = does not go with “allow us” here.",
+      "ja": "parked ＝ ここでは「allow us」といっしょに使わない。",
+      "ja_en": "parked = not used together with \"allow us\" here.",
+      "ms": "parked = tidak digunakan bersama “allow us” di sini."
+     },
+     "why": {
+      "en": "“allow us” does not take “parked” with this meaning.",
+      "ja": "この意味では「allow us」に「parked」を使いません。",
+      "ja_en": "With this meaning \"allow us\" does not use \"parked\".",
+      "ms": "“allow us” tidak menggunakan “parked” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "The guard didn't allow us to park there.",
+   "rule": {
+    "en": "want, ask, tell, remind, allow and encourage take a person, then to do: I want you to check it. help takes the plain verb too: help me move it.",
+    "ja": "want, ask, tell, remind, allow, encourage は「人＋ to do」です（I want you to check it）。help は動詞の原形も使えます（help me move it）。",
+    "ja_en": "want, ask, tell, remind, allow, encourage take person + to do (I want you to check it). help can also take the plain verb (help me move it).",
+    "ms": "want, ask, tell, remind, allow dan encourage diikuti orang, kemudian to do: I want you to check it. help juga boleh menggunakan kata kerja dasar: help me move it."
+   }
+  },
+  {
+   "id": "vp-23",
+   "type": "choose",
+   "band": 4,
+   "topic": "person_to",
+   "context": "After a language course",
+   "prompt": "The course encouraged me ___ English at work.",
+   "options": [
+    {
+     "text": "to use",
+     "meaning": {
+      "en": "to use = what goes with “encouraged me”.",
+      "ja": "to use ＝ 「encouraged me」といっしょに使う形。",
+      "ja_en": "to use = the form used together with \"encouraged me\".",
+      "ms": "to use = yang digunakan bersama “encouraged me”."
+     },
+     "why": {
+      "en": "“encouraged me” takes “to use”. Learn the two together.",
+      "ja": "「encouraged me」には「to use」を使います。セットで覚えましょう。",
+      "ja_en": "\"encouraged me\" uses \"to use\". Learn them as a set.",
+      "ms": "“encouraged me” menggunakan “to use”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "using",
+     "meaning": {
+      "en": "using = does not go with “encouraged me” here.",
+      "ja": "using ＝ ここでは「encouraged me」といっしょに使わない。",
+      "ja_en": "using = not used together with \"encouraged me\" here.",
+      "ms": "using = tidak digunakan bersama “encouraged me” di sini."
+     },
+     "why": {
+      "en": "“encouraged me” does not take “using” with this meaning.",
+      "ja": "この意味では「encouraged me」に「using」を使いません。",
+      "ja_en": "With this meaning \"encouraged me\" does not use \"using\".",
+      "ms": "“encouraged me” tidak menggunakan “using” dengan maksud ini."
+     }
+    },
+    {
+     "text": "use",
+     "meaning": {
+      "en": "use = does not go with “encouraged me” here.",
+      "ja": "use ＝ ここでは「encouraged me」といっしょに使わない。",
+      "ja_en": "use = not used together with \"encouraged me\" here.",
+      "ms": "use = tidak digunakan bersama “encouraged me” di sini."
+     },
+     "why": {
+      "en": "“encouraged me” does not take “use” with this meaning.",
+      "ja": "この意味では「encouraged me」に「use」を使いません。",
+      "ja_en": "With this meaning \"encouraged me\" does not use \"use\".",
+      "ms": "“encouraged me” tidak menggunakan “use” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "want, ask, tell, remind, allow and encourage take a person, then to do: I want you to check it. help takes the plain verb too: help me move it.",
+    "ja": "want, ask, tell, remind, allow, encourage は「人＋ to do」です（I want you to check it）。help は動詞の原形も使えます（help me move it）。",
+    "ja_en": "want, ask, tell, remind, allow, encourage take person + to do (I want you to check it). help can also take the plain verb (help me move it).",
+    "ms": "want, ask, tell, remind, allow dan encourage diikuti orang, kemudian to do: I want you to check it. help juga boleh menggunakan kata kerja dasar: help me move it."
+   }
+  },
+  {
+   "id": "vp-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "to_or_ing",
+   "context": "A noisy room",
+   "prompt": "Please stop ___. I can't hear the phone.",
+   "options": [
+    {
+     "text": "talking",
+     "meaning": {
+      "en": "talking = the end of an action.",
+      "ja": "talking ＝ していることをやめること。",
+      "ja_en": "talking = stopping what one is doing.",
+      "ms": "talking = penamat sesuatu tindakan."
+     },
+     "why": {
+      "en": "“I can't hear the phone” shows that this is the end of an action, so use “talking”.",
+      "ja": "「I can't hear the phone」とあるので、していることをやめることだとわかります。「talking」を使います。",
+      "ja_en": "As it says \"I can't hear the phone\", we know it is stopping what one is doing. Use \"talking\".",
+      "ms": "“I can't hear the phone” menunjukkan penamat sesuatu tindakan, jadi gunakan “talking”."
+     }
+    },
+    {
+     "text": "to talk",
+     "meaning": {
+      "en": "to talk = a break in order to do something.",
+      "ja": "to talk ＝ 何かをするために止まること。",
+      "ja_en": "to talk = stopping in order to do something.",
+      "ms": "to talk = berhenti untuk melakukan sesuatu."
+     },
+     "why": {
+      "en": "“to talk” is for a break in order to do something. That does not fit “I can't hear the phone”.",
+      "ja": "「to talk」が表すのは何かをするために止まることです。「I can't hear the phone」とは合いません。",
+      "ja_en": "What \"to talk\" expresses is stopping in order to do something. It does not fit \"I can't hear the phone\".",
+      "ms": "“to talk” digunakan untuk berhenti untuk melakukan sesuatu. Itu tidak sesuai dengan “I can't hear the phone”."
+     }
+    },
+    {
+     "text": "talk",
+     "meaning": {
+      "en": "talk = not a fixed English phrase here.",
+      "ja": "talk ＝ 英語の決まった言い方ではない。",
+      "ja_en": "talk = not a set English expression.",
+      "ms": "talk = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "stop doing: end it. stop to do: break off for something else. remember to do: a job. remember doing: a memory. regret doing: sorry about the past.",
+    "ja": "stop -ing：やめる。stop to do：するために止まる。remember to do：忘れずにする。remember -ing：したことを覚えている。regret -ing：したことを後悔する。",
+    "ja_en": "stop -ing: quit. stop to do: stop in order to do. remember to do: do without forgetting. remember -ing: remember having done. regret -ing: regret having done.",
+    "ms": "stop doing: menamatkannya. stop to do: berhenti untuk perkara lain. remember to do: satu tugas. remember doing: satu ingatan. regret doing: kesal tentang masa lampau."
+   }
+  },
+  {
+   "id": "vp-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "to_or_ing",
+   "context": "On the way to Johor",
+   "prompt": "We stopped ___ some petrol, then drove on.",
+   "options": [
+    {
+     "text": "to buy",
+     "meaning": {
+      "en": "to buy = a break in order to do something.",
+      "ja": "to buy ＝ 何かをするために止まること。",
+      "ja_en": "to buy = stopping in order to do something.",
+      "ms": "to buy = berhenti untuk melakukan sesuatu."
+     },
+     "why": {
+      "en": "“then drove on” shows that this is a break in order to do something, so use “to buy”.",
+      "ja": "「then drove on」とあるので、何かをするために止まることだとわかります。「to buy」を使います。",
+      "ja_en": "As it says \"then drove on\", we know it is stopping in order to do something. Use \"to buy\".",
+      "ms": "“then drove on” menunjukkan berhenti untuk melakukan sesuatu, jadi gunakan “to buy”."
+     }
+    },
+    {
+     "text": "buying",
+     "meaning": {
+      "en": "buying = the end of an action.",
+      "ja": "buying ＝ していることをやめること。",
+      "ja_en": "buying = stopping what one is doing.",
+      "ms": "buying = penamat sesuatu tindakan."
+     },
+     "why": {
+      "en": "“buying” is for the end of an action. That does not fit “then drove on”.",
+      "ja": "「buying」が表すのはしていることをやめることです。「then drove on」とは合いません。",
+      "ja_en": "What \"buying\" expresses is stopping what one is doing. It does not fit \"then drove on\".",
+      "ms": "“buying” digunakan untuk penamat sesuatu tindakan. Itu tidak sesuai dengan “then drove on”."
+     }
+    },
+    {
+     "text": "buy",
+     "meaning": {
+      "en": "buy = not a fixed English phrase here.",
+      "ja": "buy ＝ 英語の決まった言い方ではない。",
+      "ja_en": "buy = not a set English expression.",
+      "ms": "buy = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "stop doing: end it. stop to do: break off for something else. remember to do: a job. remember doing: a memory. regret doing: sorry about the past.",
+    "ja": "stop -ing：やめる。stop to do：するために止まる。remember to do：忘れずにする。remember -ing：したことを覚えている。regret -ing：したことを後悔する。",
+    "ja_en": "stop -ing: quit. stop to do: stop in order to do. remember to do: do without forgetting. remember -ing: remember having done. regret -ing: regret having done.",
+    "ms": "stop doing: menamatkannya. stop to do: berhenti untuk perkara lain. remember to do: satu tugas. remember doing: satu ingatan. regret doing: kesal tentang masa lampau."
+   }
+  },
+  {
+   "id": "vp-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "to_or_ing",
+   "context": "Last person in the office",
+   "sentence": "Remember [locking] the door when you leave.",
+   "options": [
+    {
+     "text": "to lock",
+     "meaning": {
+      "en": "to lock = a job you must not forget.",
+      "ja": "to lock ＝ 忘れずにすること。",
+      "ja_en": "to lock = doing without forgetting.",
+      "ms": "to lock = tugas yang tidak boleh dilupakan."
+     },
+     "why": {
+      "en": "“when you leave” shows that this is a job you must not forget, so use “to lock”.",
+      "ja": "「when you leave」とあるので、忘れずにすることだとわかります。「to lock」を使います。",
+      "ja_en": "As it says \"when you leave\", we know it is doing without forgetting. Use \"to lock\".",
+      "ms": "“when you leave” menunjukkan tugas yang tidak boleh dilupakan, jadi gunakan “to lock”."
+     }
+    },
+    {
+     "text": "lock",
+     "meaning": {
+      "en": "lock = not a fixed English phrase here.",
+      "ja": "lock ＝ 英語の決まった言い方ではない。",
+      "ja_en": "lock = not a set English expression.",
+      "ms": "lock = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "locked",
+     "meaning": {
+      "en": "locked = not a fixed English phrase here.",
+      "ja": "locked ＝ 英語の決まった言い方ではない。",
+      "ja_en": "locked = not a set English expression.",
+      "ms": "locked = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "Remember to lock the door when you leave.",
+   "rule": {
+    "en": "stop doing: end it. stop to do: break off for something else. remember to do: a job. remember doing: a memory. regret doing: sorry about the past.",
+    "ja": "stop -ing：やめる。stop to do：するために止まる。remember to do：忘れずにする。remember -ing：したことを覚えている。regret -ing：したことを後悔する。",
+    "ja_en": "stop -ing: quit. stop to do: stop in order to do. remember to do: do without forgetting. remember -ing: remember having done. regret -ing: regret having done.",
+    "ms": "stop doing: menamatkannya. stop to do: berhenti untuk perkara lain. remember to do: satu tugas. remember doing: satu ingatan. regret doing: kesal tentang masa lampau."
+   }
+  },
+  {
+   "id": "vp-27",
+   "type": "choose",
+   "band": 3,
+   "topic": "to_or_ing",
+   "context": "A person from the past",
+   "prompt": "I remember ___ him once, years ago.",
+   "options": [
+    {
+     "text": "meeting",
+     "meaning": {
+      "en": "meeting = a memory of something already done.",
+      "ja": "meeting ＝ 前にしたことの記憶。",
+      "ja_en": "meeting = a memory of something done before.",
+      "ms": "meeting = ingatan tentang sesuatu yang sudah dibuat."
+     },
+     "why": {
+      "en": "“years ago” shows that this is a memory of something already done, so use “meeting”.",
+      "ja": "「years ago」とあるので、前にしたことの記憶だとわかります。「meeting」を使います。",
+      "ja_en": "As it says \"years ago\", we know it is a memory of something done before. Use \"meeting\".",
+      "ms": "“years ago” menunjukkan ingatan tentang sesuatu yang sudah dibuat, jadi gunakan “meeting”."
+     }
+    },
+    {
+     "text": "to meet",
+     "meaning": {
+      "en": "to meet = a job you must not forget.",
+      "ja": "to meet ＝ 忘れずにすること。",
+      "ja_en": "to meet = doing without forgetting.",
+      "ms": "to meet = tugas yang tidak boleh dilupakan."
+     },
+     "why": {
+      "en": "“to meet” is for a job you must not forget. That does not fit “years ago”.",
+      "ja": "「to meet」が表すのは忘れずにすることです。「years ago」とは合いません。",
+      "ja_en": "What \"to meet\" expresses is doing without forgetting. It does not fit \"years ago\".",
+      "ms": "“to meet” digunakan untuk tugas yang tidak boleh dilupakan. Itu tidak sesuai dengan “years ago”."
+     }
+    },
+    {
+     "text": "meet",
+     "meaning": {
+      "en": "meet = not a fixed English phrase here.",
+      "ja": "meet ＝ 英語の決まった言い方ではない。",
+      "ja_en": "meet = not a set English expression.",
+      "ms": "meet = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "stop doing: end it. stop to do: break off for something else. remember to do: a job. remember doing: a memory. regret doing: sorry about the past.",
+    "ja": "stop -ing：やめる。stop to do：するために止まる。remember to do：忘れずにする。remember -ing：したことを覚えている。regret -ing：したことを後悔する。",
+    "ja_en": "stop -ing: quit. stop to do: stop in order to do. remember to do: do without forgetting. remember -ing: remember having done. regret -ing: regret having done.",
+    "ms": "stop doing: menamatkannya. stop to do: berhenti untuk perkara lain. remember to do: satu tugas. remember doing: satu ingatan. regret doing: kesal tentang masa lampau."
+   }
+  },
+  {
+   "id": "vp-28",
+   "type": "build",
+   "band": 3,
+   "topic": "to_or_ing",
+   "context": "Why you went out",
+   "target": "I went to the bank to pay a bill.",
+   "distractors": [
+    "paying"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "stop doing: end it. stop to do: break off for something else. remember to do: a job. remember doing: a memory. regret doing: sorry about the past.",
+    "ja": "stop -ing：やめる。stop to do：するために止まる。remember to do：忘れずにする。remember -ing：したことを覚えている。regret -ing：したことを後悔する。",
+    "ja_en": "stop -ing: quit. stop to do: stop in order to do. remember to do: do without forgetting. remember -ing: remember having done. regret -ing: regret having done.",
+    "ms": "stop doing: menamatkannya. stop to do: berhenti untuk perkara lain. remember to do: satu tugas. remember doing: satu ingatan. regret doing: kesal tentang masa lampau."
+   }
+  },
+  {
+   "id": "vp-29",
+   "type": "choose",
+   "band": 4,
+   "topic": "to_or_ing",
+   "context": "An email sent in anger",
+   "prompt": "I regret ___ that email. It upset everyone.",
+   "options": [
+    {
+     "text": "sending",
+     "meaning": {
+      "en": "sending = a sorry feeling about something already done.",
+      "ja": "sending ＝ したことを後悔する気持ち。",
+      "ja_en": "sending = a feeling of regret about something done.",
+      "ms": "sending = rasa kesal tentang sesuatu yang sudah dibuat."
+     },
+     "why": {
+      "en": "“It upset everyone” shows that this is a sorry feeling about something already done, so use “sending”.",
+      "ja": "「It upset everyone」とあるので、したことを後悔する気持ちだとわかります。「sending」を使います。",
+      "ja_en": "As it says \"It upset everyone\", we know it is a feeling of regret about something done. Use \"sending\".",
+      "ms": "“It upset everyone” menunjukkan rasa kesal tentang sesuatu yang sudah dibuat, jadi gunakan “sending”."
+     }
+    },
+    {
+     "text": "to send",
+     "meaning": {
+      "en": "to send = a polite start to bad news.",
+      "ja": "to send ＝ 悪い知らせのていねいな始め方。",
+      "ja_en": "to send = a polite way to begin bad news.",
+      "ms": "to send = permulaan sopan bagi berita buruk."
+     },
+     "why": {
+      "en": "“to send” is for a polite start to bad news. That does not fit “It upset everyone”.",
+      "ja": "「to send」が表すのは悪い知らせのていねいな始め方です。「It upset everyone」とは合いません。",
+      "ja_en": "What \"to send\" expresses is a polite way to begin bad news. It does not fit \"It upset everyone\".",
+      "ms": "“to send” digunakan untuk permulaan sopan bagi berita buruk. Itu tidak sesuai dengan “It upset everyone”."
+     }
+    },
+    {
+     "text": "send",
+     "meaning": {
+      "en": "send = not a fixed English phrase here.",
+      "ja": "send ＝ 英語の決まった言い方ではない。",
+      "ja_en": "send = not a set English expression.",
+      "ms": "send = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "stop doing: end it. stop to do: break off for something else. remember to do: a job. remember doing: a memory. regret doing: sorry about the past.",
+    "ja": "stop -ing：やめる。stop to do：するために止まる。remember to do：忘れずにする。remember -ing：したことを覚えている。regret -ing：したことを後悔する。",
+    "ja_en": "stop -ing: quit. stop to do: stop in order to do. remember to do: do without forgetting. remember -ing: remember having done. regret -ing: regret having done.",
+    "ms": "stop doing: menamatkannya. stop to do: berhenti untuk perkara lain. remember to do: satu tugas. remember doing: satu ingatan. regret doing: kesal tentang masa lampau."
+   }
+  },
+  {
+   "id": "vp-30",
+   "type": "choose",
+   "band": 4,
+   "topic": "to_or_ing",
+   "context": "A letter to someone who wanted a job",
+   "prompt": "We regret ___ you that the job has been filled.",
+   "options": [
+    {
+     "text": "to inform",
+     "meaning": {
+      "en": "to inform = a polite start to bad news.",
+      "ja": "to inform ＝ 悪い知らせのていねいな始め方。",
+      "ja_en": "to inform = a polite way to begin bad news.",
+      "ms": "to inform = permulaan sopan bagi berita buruk."
+     },
+     "why": {
+      "en": "“the job has been filled” shows that this is a polite start to bad news, so use “to inform”.",
+      "ja": "「the job has been filled」とあるので、悪い知らせのていねいな始め方だとわかります。「to inform」を使います。",
+      "ja_en": "As it says \"the job has been filled\", we know it is a polite way to begin bad news. Use \"to inform\".",
+      "ms": "“the job has been filled” menunjukkan permulaan sopan bagi berita buruk, jadi gunakan “to inform”."
+     }
+    },
+    {
+     "text": "informing",
+     "meaning": {
+      "en": "informing = a sorry feeling about something already done.",
+      "ja": "informing ＝ したことを後悔する気持ち。",
+      "ja_en": "informing = a feeling of regret about something done.",
+      "ms": "informing = rasa kesal tentang sesuatu yang sudah dibuat."
+     },
+     "why": {
+      "en": "“informing” is for a sorry feeling about something already done. That does not fit “the job has been filled”.",
+      "ja": "「informing」が表すのはしたことを後悔する気持ちです。「the job has been filled」とは合いません。",
+      "ja_en": "What \"informing\" expresses is a feeling of regret about something done. It does not fit \"the job has been filled\".",
+      "ms": "“informing” digunakan untuk rasa kesal tentang sesuatu yang sudah dibuat. Itu tidak sesuai dengan “the job has been filled”."
+     }
+    },
+    {
+     "text": "inform",
+     "meaning": {
+      "en": "inform = not a fixed English phrase here.",
+      "ja": "inform ＝ 英語の決まった言い方ではない。",
+      "ja_en": "inform = not a set English expression.",
+      "ms": "inform = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "stop doing: end it. stop to do: break off for something else. remember to do: a job. remember doing: a memory. regret doing: sorry about the past.",
+    "ja": "stop -ing：やめる。stop to do：するために止まる。remember to do：忘れずにする。remember -ing：したことを覚えている。regret -ing：したことを後悔する。",
+    "ja_en": "stop -ing: quit. stop to do: stop in order to do. remember to do: do without forgetting. remember -ing: remember having done. regret -ing: regret having done.",
+    "ms": "stop doing: menamatkannya. stop to do: berhenti untuk perkara lain. remember to do: satu tugas. remember doing: satu ingatan. regret doing: kesal tentang masa lampau."
+   }
+  },
+  {
+   "id": "vp-31",
+   "type": "fix",
+   "band": 4,
+   "topic": "to_or_ing",
+   "context": "At a locked door",
+   "sentence": "Sorry, I forgot [bringing] the keys. I'll go back for them.",
+   "options": [
+    {
+     "text": "to bring",
+     "meaning": {
+      "en": "to bring = a job you must not forget.",
+      "ja": "to bring ＝ 忘れずにすること。",
+      "ja_en": "to bring = doing without forgetting.",
+      "ms": "to bring = tugas yang tidak boleh dilupakan."
+     },
+     "why": {
+      "en": "“I'll go back for them” shows that this is a job you must not forget, so use “to bring”.",
+      "ja": "「I'll go back for them」とあるので、忘れずにすることだとわかります。「to bring」を使います。",
+      "ja_en": "As it says \"I'll go back for them\", we know it is doing without forgetting. Use \"to bring\".",
+      "ms": "“I'll go back for them” menunjukkan tugas yang tidak boleh dilupakan, jadi gunakan “to bring”."
+     }
+    },
+    {
+     "text": "bring",
+     "meaning": {
+      "en": "bring = not a fixed English phrase here.",
+      "ja": "bring ＝ 英語の決まった言い方ではない。",
+      "ja_en": "bring = not a set English expression.",
+      "ms": "bring = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "brought",
+     "meaning": {
+      "en": "brought = not a fixed English phrase here.",
+      "ja": "brought ＝ 英語の決まった言い方ではない。",
+      "ja_en": "brought = not a set English expression.",
+      "ms": "brought = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "Sorry, I forgot to bring the keys. I'll go back for them.",
+   "rule": {
+    "en": "stop doing: end it. stop to do: break off for something else. remember to do: a job. remember doing: a memory. regret doing: sorry about the past.",
+    "ja": "stop -ing：やめる。stop to do：するために止まる。remember to do：忘れずにする。remember -ing：したことを覚えている。regret -ing：したことを後悔する。",
+    "ja_en": "stop -ing: quit. stop to do: stop in order to do. remember to do: do without forgetting. remember -ing: remember having done. regret -ing: regret having done.",
+    "ms": "stop doing: menamatkannya. stop to do: berhenti untuk perkara lain. remember to do: satu tugas. remember doing: satu ingatan. regret doing: kesal tentang masa lampau."
+   }
+  },
+  {
+   "id": "vp-32",
+   "type": "choose",
+   "band": 3,
+   "topic": "more",
+   "context": "Forecast in a meeting",
+   "prompt": "Prices are likely ___ next year.",
+   "options": [
+    {
+     "text": "to rise",
+     "meaning": {
+      "en": "to rise = what goes with “likely”.",
+      "ja": "to rise ＝ 「likely」といっしょに使う形。",
+      "ja_en": "to rise = the form used together with \"likely\".",
+      "ms": "to rise = yang digunakan bersama “likely”."
+     },
+     "why": {
+      "en": "“likely” takes “to rise”. Learn the two together.",
+      "ja": "「likely」には「to rise」を使います。セットで覚えましょう。",
+      "ja_en": "\"likely\" uses \"to rise\". Learn them as a set.",
+      "ms": "“likely” menggunakan “to rise”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "rising",
+     "meaning": {
+      "en": "rising = does not go with “likely” here.",
+      "ja": "rising ＝ ここでは「likely」といっしょに使わない。",
+      "ja_en": "rising = not used together with \"likely\" here.",
+      "ms": "rising = tidak digunakan bersama “likely” di sini."
+     },
+     "why": {
+      "en": "“likely” does not take “rising” with this meaning.",
+      "ja": "この意味では「likely」に「rising」を使いません。",
+      "ja_en": "With this meaning \"likely\" does not use \"rising\".",
+      "ms": "“likely” tidak menggunakan “rising” dengan maksud ini."
+     }
+    },
+    {
+     "text": "rise",
+     "meaning": {
+      "en": "rise = does not go with “likely” here.",
+      "ja": "rise ＝ ここでは「likely」といっしょに使わない。",
+      "ja_en": "rise = not used together with \"likely\" here.",
+      "ms": "rise = tidak digunakan bersama “likely” di sini."
+     },
+     "why": {
+      "en": "“likely” does not take “rise” with this meaning.",
+      "ja": "この意味では「likely」に「rise」を使いません。",
+      "ja_en": "With this meaning \"likely\" does not use \"rise\".",
+      "ms": "“likely” tidak menggunakan “rise” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest never takes a person + to: I suggested that we go.",
+    "ja": "be likely to do、be worth -ing、have trouble -ing、no point in -ing、used for -ing、I'd rather do。suggest は「人＋ to do」をとりません（I suggested that we go）。",
+    "ja_en": "be likely to do, be worth -ing, have trouble -ing, no point in -ing, used for -ing, I'd rather do. suggest does not take person + to do (I suggested that we go).",
+    "ms": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest tidak diikuti orang + to: I suggested that we go."
+   }
+  },
+  {
+   "id": "vp-33",
+   "type": "choose",
+   "band": 3,
+   "topic": "more",
+   "context": "A tip for a visitor",
+   "prompt": "The museum is really worth ___.",
+   "options": [
+    {
+     "text": "visiting",
+     "meaning": {
+      "en": "visiting = what goes with “worth”.",
+      "ja": "visiting ＝ 「worth」といっしょに使う形。",
+      "ja_en": "visiting = the form used together with \"worth\".",
+      "ms": "visiting = yang digunakan bersama “worth”."
+     },
+     "why": {
+      "en": "“worth” takes “visiting”. Learn the two together.",
+      "ja": "「worth」には「visiting」を使います。セットで覚えましょう。",
+      "ja_en": "\"worth\" uses \"visiting\". Learn them as a set.",
+      "ms": "“worth” menggunakan “visiting”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to visit",
+     "meaning": {
+      "en": "to visit = does not go with “worth” here.",
+      "ja": "to visit ＝ ここでは「worth」といっしょに使わない。",
+      "ja_en": "to visit = not used together with \"worth\" here.",
+      "ms": "to visit = tidak digunakan bersama “worth” di sini."
+     },
+     "why": {
+      "en": "“worth” does not take “to visit” with this meaning.",
+      "ja": "この意味では「worth」に「to visit」を使いません。",
+      "ja_en": "With this meaning \"worth\" does not use \"to visit\".",
+      "ms": "“worth” tidak menggunakan “to visit” dengan maksud ini."
+     }
+    },
+    {
+     "text": "visit",
+     "meaning": {
+      "en": "visit = does not go with “worth” here.",
+      "ja": "visit ＝ ここでは「worth」といっしょに使わない。",
+      "ja_en": "visit = not used together with \"worth\" here.",
+      "ms": "visit = tidak digunakan bersama “worth” di sini."
+     },
+     "why": {
+      "en": "“worth” does not take “visit” with this meaning.",
+      "ja": "この意味では「worth」に「visit」を使いません。",
+      "ja_en": "With this meaning \"worth\" does not use \"visit\".",
+      "ms": "“worth” tidak menggunakan “visit” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest never takes a person + to: I suggested that we go.",
+    "ja": "be likely to do、be worth -ing、have trouble -ing、no point in -ing、used for -ing、I'd rather do。suggest は「人＋ to do」をとりません（I suggested that we go）。",
+    "ja_en": "be likely to do, be worth -ing, have trouble -ing, no point in -ing, used for -ing, I'd rather do. suggest does not take person + to do (I suggested that we go).",
+    "ms": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest tidak diikuti orang + to: I suggested that we go."
+   }
+  },
+  {
+   "id": "vp-34",
+   "type": "fix",
+   "band": 3,
+   "topic": "more",
+   "context": "Arriving late for a first visit",
+   "sentence": "I had trouble [to find] your office.",
+   "options": [
+    {
+     "text": "finding",
+     "meaning": {
+      "en": "finding = what goes with “had trouble”.",
+      "ja": "finding ＝ 「had trouble」といっしょに使う形。",
+      "ja_en": "finding = the form used together with \"had trouble\".",
+      "ms": "finding = yang digunakan bersama “had trouble”."
+     },
+     "why": {
+      "en": "“had trouble” takes “finding”. Learn the two together.",
+      "ja": "「had trouble」には「finding」を使います。セットで覚えましょう。",
+      "ja_en": "\"had trouble\" uses \"finding\". Learn them as a set.",
+      "ms": "“had trouble” menggunakan “finding”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "find",
+     "meaning": {
+      "en": "find = does not go with “had trouble” here.",
+      "ja": "find ＝ ここでは「had trouble」といっしょに使わない。",
+      "ja_en": "find = not used together with \"had trouble\" here.",
+      "ms": "find = tidak digunakan bersama “had trouble” di sini."
+     },
+     "why": {
+      "en": "“had trouble” does not take “find” with this meaning.",
+      "ja": "この意味では「had trouble」に「find」を使いません。",
+      "ja_en": "With this meaning \"had trouble\" does not use \"find\".",
+      "ms": "“had trouble” tidak menggunakan “find” dengan maksud ini."
+     }
+    },
+    {
+     "text": "found",
+     "meaning": {
+      "en": "found = does not go with “had trouble” here.",
+      "ja": "found ＝ ここでは「had trouble」といっしょに使わない。",
+      "ja_en": "found = not used together with \"had trouble\" here.",
+      "ms": "found = tidak digunakan bersama “had trouble” di sini."
+     },
+     "why": {
+      "en": "“had trouble” does not take “found” with this meaning.",
+      "ja": "この意味では「had trouble」に「found」を使いません。",
+      "ja_en": "With this meaning \"had trouble\" does not use \"found\".",
+      "ms": "“had trouble” tidak menggunakan “found” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "I had trouble finding your office.",
+   "rule": {
+    "en": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest never takes a person + to: I suggested that we go.",
+    "ja": "be likely to do、be worth -ing、have trouble -ing、no point in -ing、used for -ing、I'd rather do。suggest は「人＋ to do」をとりません（I suggested that we go）。",
+    "ja_en": "be likely to do, be worth -ing, have trouble -ing, no point in -ing, used for -ing, I'd rather do. suggest does not take person + to do (I suggested that we go).",
+    "ms": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest tidak diikuti orang + to: I suggested that we go."
+   }
+  },
+  {
+   "id": "vp-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "more",
+   "context": "A late night after dinner",
+   "prompt": "It was late, so I suggested ___ a taxi.",
+   "options": [
+    {
+     "text": "that we take",
+     "meaning": {
+      "en": "that we take = what goes with “suggested”.",
+      "ja": "that we take ＝ 「suggested」といっしょに使う形。",
+      "ja_en": "that we take = the form used together with \"suggested\".",
+      "ms": "that we take = yang digunakan bersama “suggested”."
+     },
+     "why": {
+      "en": "“suggested” takes “that we take”. Learn the two together.",
+      "ja": "「suggested」には「that we take」を使います。セットで覚えましょう。",
+      "ja_en": "\"suggested\" uses \"that we take\". Learn them as a set.",
+      "ms": "“suggested” menggunakan “that we take”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "us to take",
+     "meaning": {
+      "en": "us to take = does not go with “suggested” here.",
+      "ja": "us to take ＝ ここでは「suggested」といっしょに使わない。",
+      "ja_en": "us to take = not used together with \"suggested\" here.",
+      "ms": "us to take = tidak digunakan bersama “suggested” di sini."
+     },
+     "why": {
+      "en": "“suggested” does not take “us to take” with this meaning.",
+      "ja": "この意味では「suggested」に「us to take」を使いません。",
+      "ja_en": "With this meaning \"suggested\" does not use \"us to take\".",
+      "ms": "“suggested” tidak menggunakan “us to take” dengan maksud ini."
+     }
+    },
+    {
+     "text": "to take",
+     "meaning": {
+      "en": "to take = does not go with “suggested” here.",
+      "ja": "to take ＝ ここでは「suggested」といっしょに使わない。",
+      "ja_en": "to take = not used together with \"suggested\" here.",
+      "ms": "to take = tidak digunakan bersama “suggested” di sini."
+     },
+     "why": {
+      "en": "“suggested” does not take “to take” with this meaning.",
+      "ja": "この意味では「suggested」に「to take」を使いません。",
+      "ja_en": "With this meaning \"suggested\" does not use \"to take\".",
+      "ms": "“suggested” tidak menggunakan “to take” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest never takes a person + to: I suggested that we go.",
+    "ja": "be likely to do、be worth -ing、have trouble -ing、no point in -ing、used for -ing、I'd rather do。suggest は「人＋ to do」をとりません（I suggested that we go）。",
+    "ja_en": "be likely to do, be worth -ing, have trouble -ing, no point in -ing, used for -ing, I'd rather do. suggest does not take person + to do (I suggested that we go).",
+    "ms": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest tidak diikuti orang + to: I suggested that we go."
+   }
+  },
+  {
+   "id": "vp-36",
+   "type": "build",
+   "band": 4,
+   "topic": "more",
+   "context": "A bus that never came",
+   "target": "There is no point in waiting any longer.",
+   "distractors": [
+    "wait"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest never takes a person + to: I suggested that we go.",
+    "ja": "be likely to do、be worth -ing、have trouble -ing、no point in -ing、used for -ing、I'd rather do。suggest は「人＋ to do」をとりません（I suggested that we go）。",
+    "ja_en": "be likely to do, be worth -ing, have trouble -ing, no point in -ing, used for -ing, I'd rather do. suggest does not take person + to do (I suggested that we go).",
+    "ms": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest tidak diikuti orang + to: I suggested that we go."
+   }
+  },
+  {
+   "id": "vp-37",
+   "type": "choose",
+   "band": 4,
+   "topic": "more",
+   "context": "Explaining a machine",
+   "prompt": "This machine is used for ___ labels.",
+   "options": [
+    {
+     "text": "printing",
+     "meaning": {
+      "en": "printing = what goes with “used for”.",
+      "ja": "printing ＝ 「used for」といっしょに使う形。",
+      "ja_en": "printing = the form used together with \"used for\".",
+      "ms": "printing = yang digunakan bersama “used for”."
+     },
+     "why": {
+      "en": "“used for” takes “printing”. Learn the two together.",
+      "ja": "「used for」には「printing」を使います。セットで覚えましょう。",
+      "ja_en": "\"used for\" uses \"printing\". Learn them as a set.",
+      "ms": "“used for” menggunakan “printing”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "print",
+     "meaning": {
+      "en": "print = does not go with “used for” here.",
+      "ja": "print ＝ ここでは「used for」といっしょに使わない。",
+      "ja_en": "print = not used together with \"used for\" here.",
+      "ms": "print = tidak digunakan bersama “used for” di sini."
+     },
+     "why": {
+      "en": "“used for” does not take “print” with this meaning.",
+      "ja": "この意味では「used for」に「print」を使いません。",
+      "ja_en": "With this meaning \"used for\" does not use \"print\".",
+      "ms": "“used for” tidak menggunakan “print” dengan maksud ini."
+     }
+    },
+    {
+     "text": "to print",
+     "meaning": {
+      "en": "to print = does not go with “used for” here.",
+      "ja": "to print ＝ ここでは「used for」といっしょに使わない。",
+      "ja_en": "to print = not used together with \"used for\" here.",
+      "ms": "to print = tidak digunakan bersama “used for” di sini."
+     },
+     "why": {
+      "en": "“used for” does not take “to print” with this meaning.",
+      "ja": "この意味では「used for」に「to print」を使いません。",
+      "ja_en": "With this meaning \"used for\" does not use \"to print\".",
+      "ms": "“used for” tidak menggunakan “to print” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest never takes a person + to: I suggested that we go.",
+    "ja": "be likely to do、be worth -ing、have trouble -ing、no point in -ing、used for -ing、I'd rather do。suggest は「人＋ to do」をとりません（I suggested that we go）。",
+    "ja_en": "be likely to do, be worth -ing, have trouble -ing, no point in -ing, used for -ing, I'd rather do. suggest does not take person + to do (I suggested that we go).",
+    "ms": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest tidak diikuti orang + to: I suggested that we go."
+   }
+  },
+  {
+   "id": "vp-38",
+   "type": "fix",
+   "band": 4,
+   "topic": "more",
+   "context": "A rainy evening",
+   "sentence": "I'd rather [to stay] here tonight.",
+   "options": [
+    {
+     "text": "stay",
+     "meaning": {
+      "en": "stay = what goes with “I'd rather”.",
+      "ja": "stay ＝ 「I'd rather」といっしょに使う形。",
+      "ja_en": "stay = the form used together with \"I'd rather\".",
+      "ms": "stay = yang digunakan bersama “I'd rather”."
+     },
+     "why": {
+      "en": "“I'd rather” takes “stay”. Learn the two together.",
+      "ja": "「I'd rather」には「stay」を使います。セットで覚えましょう。",
+      "ja_en": "\"I'd rather\" uses \"stay\". Learn them as a set.",
+      "ms": "“I'd rather” menggunakan “stay”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "staying",
+     "meaning": {
+      "en": "staying = does not go with “I'd rather” here.",
+      "ja": "staying ＝ ここでは「I'd rather」といっしょに使わない。",
+      "ja_en": "staying = not used together with \"I'd rather\" here.",
+      "ms": "staying = tidak digunakan bersama “I'd rather” di sini."
+     },
+     "why": {
+      "en": "“I'd rather” does not take “staying” with this meaning.",
+      "ja": "この意味では「I'd rather」に「staying」を使いません。",
+      "ja_en": "With this meaning \"I'd rather\" does not use \"staying\".",
+      "ms": "“I'd rather” tidak menggunakan “staying” dengan maksud ini."
+     }
+    },
+    {
+     "text": "stayed",
+     "meaning": {
+      "en": "stayed = does not go with “I'd rather” here.",
+      "ja": "stayed ＝ ここでは「I'd rather」といっしょに使わない。",
+      "ja_en": "stayed = not used together with \"I'd rather\" here.",
+      "ms": "stayed = tidak digunakan bersama “I'd rather” di sini."
+     },
+     "why": {
+      "en": "“I'd rather” does not take “stayed” with this meaning.",
+      "ja": "この意味では「I'd rather」に「stayed」を使いません。",
+      "ja_en": "With this meaning \"I'd rather\" does not use \"stayed\".",
+      "ms": "“I'd rather” tidak menggunakan “stayed” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "I'd rather stay here tonight.",
+   "rule": {
+    "en": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest never takes a person + to: I suggested that we go.",
+    "ja": "be likely to do、be worth -ing、have trouble -ing、no point in -ing、used for -ing、I'd rather do。suggest は「人＋ to do」をとりません（I suggested that we go）。",
+    "ja_en": "be likely to do, be worth -ing, have trouble -ing, no point in -ing, used for -ing, I'd rather do. suggest does not take person + to do (I suggested that we go).",
+    "ms": "be likely to do; be worth doing; have trouble doing; no point in doing; used for doing; I'd rather do. suggest tidak diikuti orang + to: I suggested that we go."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1980 @@
+{
+ "id": "noun-quantity",
+ "kind": "grammar",
+ "icon": "🧮",
+ "order": 7.1,
+ "title": {
+  "en": "some, few, each, most: how many and which",
+  "ja": "some, few, each, most：どれだけ・どれ",
+  "ja_en": "some, few, each, most: how much and which",
+  "ms": "some, few, each, most: berapa dan yang mana"
+ },
+ "summary": {
+  "en": "some or any, few or little, each or all, and articles in longer sentences.",
+  "ja": "some と any、few と little、each と all、そして長い文の冠詞です。",
+  "ja_en": "some and any, few and little, each and all, and articles in longer sentences.",
+  "ms": "some atau any, few atau little, each atau all, dan artikel dalam ayat yang lebih panjang."
+ },
+ "topics": {
+  "some_any": {
+   "en": "some or any?",
+   "ja": "some か any か",
+   "ja_en": "some or any",
+   "ms": "some atau any?"
+  },
+  "few_little": {
+   "en": "a few or a little? few or little?",
+   "ja": "a few か a little か",
+   "ja_en": "a few or a little",
+   "ms": "a few atau a little?"
+  },
+  "each_all": {
+   "en": "each, every, all, both, either, neither",
+   "ja": "each, every, all, both, either, neither",
+   "ja_en": "each, every, all, both, either, neither",
+   "ms": "each, every, all, both, either, neither"
+  },
+  "quantity": {
+   "en": "most, most of, almost all, the number of",
+   "ja": "most, most of, almost all, the number of",
+   "ja_en": "most, most of, almost all, the number of",
+   "ms": "most, most of, almost all, the number of"
+  },
+  "in_text": {
+   "en": "a, the or nothing in longer sentences",
+   "ja": "長い文の a・the・冠詞なし",
+   "ja_en": "a, the, no article in longer sentences",
+   "ms": "a, the atau tiada artikel dalam ayat panjang"
+  }
+ },
+ "items": [
+  {
+   "id": "nq-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "some_any",
+   "context": "At the tea corner",
+   "prompt": "There's ___ tea in the pot. Please help yourself.",
+   "options": [
+    {
+     "text": "some",
+     "meaning": {
+      "en": "some = an amount we do not say exactly, in a positive sentence.",
+      "ja": "some ＝ はっきり言わない量（肯定文）。",
+      "ja_en": "some = an amount not stated exactly (positive sentence).",
+      "ms": "some = jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif."
+     },
+     "why": {
+      "en": "“tea in the pot” shows that this is an amount we do not say exactly, in a positive sentence, so use “some”.",
+      "ja": "「tea in the pot」とあるので、はっきり言わない量（肯定文）だとわかります。「some」を使います。",
+      "ja_en": "As it says \"tea in the pot\", we know it is an amount not stated exactly (positive sentence). Use \"some\".",
+      "ms": "“tea in the pot” menunjukkan jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif, jadi gunakan “some”."
+     }
+    },
+    {
+     "text": "many",
+     "meaning": {
+      "en": "many = a large number of things you can count.",
+      "ja": "many ＝ 数えられるものがたくさん。",
+      "ja_en": "many = many countable things.",
+      "ms": "many = bilangan besar benda yang boleh dikira."
+     },
+     "why": {
+      "en": "“many” is for a large number of things you can count. That does not fit “tea in the pot”.",
+      "ja": "「many」が表すのは数えられるものがたくさんです。「tea in the pot」とは合いません。",
+      "ja_en": "What \"many\" expresses is many countable things. It does not fit \"tea in the pot\".",
+      "ms": "“many” digunakan untuk bilangan besar benda yang boleh dikira. Itu tidak sesuai dengan “tea in the pot”."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = one thing you can count.",
+      "ja": "a ＝ 数えられるもの1つ。",
+      "ja_en": "a = one countable thing.",
+      "ms": "a = satu benda yang boleh dikira."
+     },
+     "why": {
+      "en": "“a” is for one thing you can count. That does not fit “tea in the pot”.",
+      "ja": "「a」が表すのは数えられるもの1つです。「tea in the pot」とは合いません。",
+      "ja_en": "What \"a\" expresses is one countable thing. It does not fit \"tea in the pot\".",
+      "ms": "“a” digunakan untuk satu benda yang boleh dikira. Itu tidak sesuai dengan “tea in the pot”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "some: positive sentences and offers. any: questions, and after not. any can also mean \"it does not matter which\".",
+    "ja": "some は肯定文と申し出、any は疑問文と not の後に使います。any には「どれでも」の意味もあります。",
+    "ja_en": "some is for positive sentences and offers, any for questions and after not. any also has the meaning \"whichever\".",
+    "ms": "some: ayat positif dan tawaran. any: soalan dan selepas not. any juga boleh bermaksud \"tidak kira yang mana\"."
+   }
+  },
+  {
+   "id": "nq-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "some_any",
+   "context": "An empty printer",
+   "prompt": "There isn't ___ paper in the printer.",
+   "options": [
+    {
+     "text": "any",
+     "meaning": {
+      "en": "any = an amount in a question or after not.",
+      "ja": "any ＝ 疑問文や not の後の量。",
+      "ja_en": "any = an amount in a question or after not.",
+      "ms": "any = jumlah dalam soalan atau selepas not."
+     },
+     "why": {
+      "en": "“isn't” shows that this is an amount in a question or after not, so use “any”.",
+      "ja": "「isn't」とあるので、疑問文や not の後の量だとわかります。「any」を使います。",
+      "ja_en": "As it says \"isn't\", we know it is an amount in a question or after not. Use \"any\".",
+      "ms": "“isn't” menunjukkan jumlah dalam soalan atau selepas not, jadi gunakan “any”."
+     }
+    },
+    {
+     "text": "some",
+     "meaning": {
+      "en": "some = an amount we do not say exactly, in a positive sentence.",
+      "ja": "some ＝ はっきり言わない量（肯定文）。",
+      "ja_en": "some = an amount not stated exactly (positive sentence).",
+      "ms": "some = jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif."
+     },
+     "why": {
+      "en": "“some” is for an amount we do not say exactly, in a positive sentence. That does not fit “isn't”.",
+      "ja": "「some」が表すのははっきり言わない量（肯定文）です。「isn't」とは合いません。",
+      "ja_en": "What \"some\" expresses is an amount not stated exactly (positive sentence). It does not fit \"isn't\".",
+      "ms": "“some” digunakan untuk jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif. Itu tidak sesuai dengan “isn't”."
+     }
+    },
+    {
+     "text": "no",
+     "meaning": {
+      "en": "no = zero, with a positive verb.",
+      "ja": "no ＝ ゼロ（動詞は肯定の形）。",
+      "ja_en": "no = zero (the verb is in the positive form).",
+      "ms": "no = sifar, dengan kata kerja positif."
+     },
+     "why": {
+      "en": "“no” is for zero, with a positive verb. That does not fit “isn't”.",
+      "ja": "「no」が表すのはゼロ（動詞は肯定の形）です。「isn't」とは合いません。",
+      "ja_en": "What \"no\" expresses is zero (the verb is in the positive form). It does not fit \"isn't\".",
+      "ms": "“no” digunakan untuk sifar, dengan kata kerja positif. Itu tidak sesuai dengan “isn't”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "some: positive sentences and offers. any: questions, and after not. any can also mean \"it does not matter which\".",
+    "ja": "some は肯定文と申し出、any は疑問文と not の後に使います。any には「どれでも」の意味もあります。",
+    "ja_en": "some is for positive sentences and offers, any for questions and after not. any also has the meaning \"whichever\".",
+    "ms": "some: ayat positif dan tawaran. any: soalan dan selepas not. any juga boleh bermaksud \"tidak kira yang mana\"."
+   }
+  },
+  {
+   "id": "nq-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "some_any",
+   "context": "At a car park machine",
+   "sentence": "I don't have [some] coins with me.",
+   "options": [
+    {
+     "text": "any",
+     "meaning": {
+      "en": "any = an amount in a question or after not.",
+      "ja": "any ＝ 疑問文や not の後の量。",
+      "ja_en": "any = an amount in a question or after not.",
+      "ms": "any = jumlah dalam soalan atau selepas not."
+     },
+     "why": {
+      "en": "“don't” shows that this is an amount in a question or after not, so use “any”.",
+      "ja": "「don't」とあるので、疑問文や not の後の量だとわかります。「any」を使います。",
+      "ja_en": "As it says \"don't\", we know it is an amount in a question or after not. Use \"any\".",
+      "ms": "“don't” menunjukkan jumlah dalam soalan atau selepas not, jadi gunakan “any”."
+     }
+    },
+    {
+     "text": "no",
+     "meaning": {
+      "en": "no = zero, with a positive verb.",
+      "ja": "no ＝ ゼロ（動詞は肯定の形）。",
+      "ja_en": "no = zero (the verb is in the positive form).",
+      "ms": "no = sifar, dengan kata kerja positif."
+     },
+     "why": {
+      "en": "“no” is for zero, with a positive verb. That does not fit “don't”.",
+      "ja": "「no」が表すのはゼロ（動詞は肯定の形）です。「don't」とは合いません。",
+      "ja_en": "What \"no\" expresses is zero (the verb is in the positive form). It does not fit \"don't\".",
+      "ms": "“no” digunakan untuk sifar, dengan kata kerja positif. Itu tidak sesuai dengan “don't”."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = one thing you can count.",
+      "ja": "a ＝ 数えられるもの1つ。",
+      "ja_en": "a = one countable thing.",
+      "ms": "a = satu benda yang boleh dikira."
+     },
+     "why": {
+      "en": "“a” is for one thing you can count. That does not fit “don't”.",
+      "ja": "「a」が表すのは数えられるもの1つです。「don't」とは合いません。",
+      "ja_en": "What \"a\" expresses is one countable thing. It does not fit \"don't\".",
+      "ms": "“a” digunakan untuk satu benda yang boleh dikira. Itu tidak sesuai dengan “don't”."
+     }
+    }
+   ],
+   "corrected": "I don't have any coins with me.",
+   "rule": {
+    "en": "some: positive sentences and offers. any: questions, and after not. any can also mean \"it does not matter which\".",
+    "ja": "some は肯定文と申し出、any は疑問文と not の後に使います。any には「どれでも」の意味もあります。",
+    "ja_en": "some is for positive sentences and offers, any for questions and after not. any also has the meaning \"whichever\".",
+    "ms": "some: ayat positif dan tawaran. any: soalan dan selepas not. any juga boleh bermaksud \"tidak kira yang mana\"."
+   }
+  },
+  {
+   "id": "nq-04",
+   "type": "build",
+   "band": 2,
+   "topic": "some_any",
+   "context": "A question at the counter",
+   "target": "Do you have any small change?",
+   "distractors": [
+    "some"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "some: positive sentences and offers. any: questions, and after not. any can also mean \"it does not matter which\".",
+    "ja": "some は肯定文と申し出、any は疑問文と not の後に使います。any には「どれでも」の意味もあります。",
+    "ja_en": "some is for positive sentences and offers, any for questions and after not. any also has the meaning \"whichever\".",
+    "ms": "some: ayat positif dan tawaran. any: soalan dan selepas not. any juga boleh bermaksud \"tidak kira yang mana\"."
+   }
+  },
+  {
+   "id": "nq-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "some_any",
+   "context": "Finding a seat",
+   "prompt": "Sit anywhere. You can take ___ seat you like.",
+   "options": [
+    {
+     "text": "any",
+     "meaning": {
+      "en": "any = one of them, it does not matter which.",
+      "ja": "any ＝ どれでもかまわない1つ。",
+      "ja_en": "any = any one, whichever.",
+      "ms": "any = salah satu, tidak kira yang mana."
+     },
+     "why": {
+      "en": "“Sit anywhere” shows that this is one of them, it does not matter which, so use “any”.",
+      "ja": "「Sit anywhere」とあるので、どれでもかまわない1つだとわかります。「any」を使います。",
+      "ja_en": "As it says \"Sit anywhere\", we know it is any one, whichever. Use \"any\".",
+      "ms": "“Sit anywhere” menunjukkan salah satu, tidak kira yang mana, jadi gunakan “any”."
+     }
+    },
+    {
+     "text": "some",
+     "meaning": {
+      "en": "some = an amount we do not say exactly, in a positive sentence.",
+      "ja": "some ＝ はっきり言わない量（肯定文）。",
+      "ja_en": "some = an amount not stated exactly (positive sentence).",
+      "ms": "some = jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif."
+     },
+     "why": {
+      "en": "“some” is for an amount we do not say exactly, in a positive sentence. That does not fit “Sit anywhere”.",
+      "ja": "「some」が表すのははっきり言わない量（肯定文）です。「Sit anywhere」とは合いません。",
+      "ja_en": "What \"some\" expresses is an amount not stated exactly (positive sentence). It does not fit \"Sit anywhere\".",
+      "ms": "“some” digunakan untuk jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif. Itu tidak sesuai dengan “Sit anywhere”."
+     }
+    },
+    {
+     "text": "all",
+     "meaning": {
+      "en": "all = the whole group, with a plural noun.",
+      "ja": "all ＝ 全部（名詞は複数形）。",
+      "ja_en": "all = everything (the noun is plural).",
+      "ms": "all = seluruh kumpulan, dengan kata nama jamak."
+     },
+     "why": {
+      "en": "“all” is for the whole group, with a plural noun. That does not fit “Sit anywhere”.",
+      "ja": "「all」が表すのは全部（名詞は複数形）です。「Sit anywhere」とは合いません。",
+      "ja_en": "What \"all\" expresses is everything (the noun is plural). It does not fit \"Sit anywhere\".",
+      "ms": "“all” digunakan untuk seluruh kumpulan, dengan kata nama jamak. Itu tidak sesuai dengan “Sit anywhere”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "some: positive sentences and offers. any: questions, and after not. any can also mean \"it does not matter which\".",
+    "ja": "some は肯定文と申し出、any は疑問文と not の後に使います。any には「どれでも」の意味もあります。",
+    "ja_en": "some is for positive sentences and offers, any for questions and after not. any also has the meaning \"whichever\".",
+    "ms": "some: ayat positif dan tawaran. any: soalan dan selepas not. any juga boleh bermaksud \"tidak kira yang mana\"."
+   }
+  },
+  {
+   "id": "nq-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "some_any",
+   "context": "A heavy table",
+   "prompt": "I need ___ to help me move this table, please.",
+   "options": [
+    {
+     "text": "someone",
+     "meaning": {
+      "en": "someone = one person, we do not say who.",
+      "ja": "someone ＝ だれか1人。",
+      "ja_en": "someone = some one person.",
+      "ms": "someone = seorang, tanpa menyatakan siapa."
+     },
+     "why": {
+      "en": "“I need” shows that this is one person, we do not say who, so use “someone”.",
+      "ja": "「I need」とあるので、だれか1人だとわかります。「someone」を使います。",
+      "ja_en": "As it says \"I need\", we know it is some one person. Use \"someone\".",
+      "ms": "“I need” menunjukkan seorang, tanpa menyatakan siapa, jadi gunakan “someone”."
+     }
+    },
+    {
+     "text": "anyone",
+     "meaning": {
+      "en": "anyone = a person, in a question or after not.",
+      "ja": "anyone ＝ 疑問文や not の後の「だれか」。",
+      "ja_en": "anyone = \"someone\" in a question or after not.",
+      "ms": "anyone = seseorang, dalam soalan atau selepas not."
+     },
+     "why": {
+      "en": "“anyone” is for a person, in a question or after not. That does not fit “I need”.",
+      "ja": "「anyone」が表すのは疑問文や not の後の「だれか」です。「I need」とは合いません。",
+      "ja_en": "What \"anyone\" expresses is \"someone\" in a question or after not. It does not fit \"I need\".",
+      "ms": "“anyone” digunakan untuk seseorang, dalam soalan atau selepas not. Itu tidak sesuai dengan “I need”."
+     }
+    },
+    {
+     "text": "no one",
+     "meaning": {
+      "en": "no one = zero people.",
+      "ja": "no one ＝ だれもいないこと。",
+      "ja_en": "no one = there being no one.",
+      "ms": "no one = tiada orang."
+     },
+     "why": {
+      "en": "“no one” is for zero people. That does not fit “I need”.",
+      "ja": "「no one」が表すのはだれもいないことです。「I need」とは合いません。",
+      "ja_en": "What \"no one\" expresses is there being no one. It does not fit \"I need\".",
+      "ms": "“no one” digunakan untuk tiada orang. Itu tidak sesuai dengan “I need”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "some: positive sentences and offers. any: questions, and after not. any can also mean \"it does not matter which\".",
+    "ja": "some は肯定文と申し出、any は疑問文と not の後に使います。any には「どれでも」の意味もあります。",
+    "ja_en": "some is for positive sentences and offers, any for questions and after not. any also has the meaning \"whichever\".",
+    "ms": "some: ayat positif dan tawaran. any: soalan dan selepas not. any juga boleh bermaksud \"tidak kira yang mana\"."
+   }
+  },
+  {
+   "id": "nq-07",
+   "type": "fix",
+   "band": 4,
+   "topic": "some_any",
+   "context": "Report on a full car park",
+   "sentence": "There is hardly [no] space left for visitors.",
+   "options": [
+    {
+     "text": "any",
+     "meaning": {
+      "en": "any = what goes with “hardly”.",
+      "ja": "any ＝ 「hardly」といっしょに使う形。",
+      "ja_en": "any = the form used together with \"hardly\".",
+      "ms": "any = yang digunakan bersama “hardly”."
+     },
+     "why": {
+      "en": "“hardly” takes “any”. Learn the two together.",
+      "ja": "「hardly」には「any」を使います。セットで覚えましょう。",
+      "ja_en": "\"hardly\" uses \"any\". Learn them as a set.",
+      "ms": "“hardly” menggunakan “any”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "some",
+     "meaning": {
+      "en": "some = does not go with “hardly” here.",
+      "ja": "some ＝ ここでは「hardly」といっしょに使わない。",
+      "ja_en": "some = not used together with \"hardly\" here.",
+      "ms": "some = tidak digunakan bersama “hardly” di sini."
+     },
+     "why": {
+      "en": "“hardly” does not take “some” with this meaning.",
+      "ja": "この意味では「hardly」に「some」を使いません。",
+      "ja_en": "With this meaning \"hardly\" does not use \"some\".",
+      "ms": "“hardly” tidak menggunakan “some” dengan maksud ini."
+     }
+    },
+    {
+     "text": "none",
+     "meaning": {
+      "en": "none = does not go with “hardly” here.",
+      "ja": "none ＝ ここでは「hardly」といっしょに使わない。",
+      "ja_en": "none = not used together with \"hardly\" here.",
+      "ms": "none = tidak digunakan bersama “hardly” di sini."
+     },
+     "why": {
+      "en": "“hardly” does not take “none” with this meaning.",
+      "ja": "この意味では「hardly」に「none」を使いません。",
+      "ja_en": "With this meaning \"hardly\" does not use \"none\".",
+      "ms": "“hardly” tidak menggunakan “none” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "There is hardly any space left for visitors.",
+   "rule": {
+    "en": "some: positive sentences and offers. any: questions, and after not. any can also mean \"it does not matter which\".",
+    "ja": "some は肯定文と申し出、any は疑問文と not の後に使います。any には「どれでも」の意味もあります。",
+    "ja_en": "some is for positive sentences and offers, any for questions and after not. any also has the meaning \"whichever\".",
+    "ms": "some: ayat positif dan tawaran. any: soalan dan selepas not. any juga boleh bermaksud \"tidak kira yang mana\"."
+   }
+  },
+  {
+   "id": "nq-08",
+   "type": "choose",
+   "band": 2,
+   "topic": "few_little",
+   "context": "Making tea for a guest",
+   "prompt": "There's only ___ milk left, but it's enough for your tea.",
+   "options": [
+    {
+     "text": "a little",
+     "meaning": {
+      "en": "a little = a small amount, and that is enough.",
+      "ja": "a little ＝ 少しある（量）。",
+      "ja_en": "a little = there is a little (amount).",
+      "ms": "a little = jumlah kecil, dan itu mencukupi."
+     },
+     "why": {
+      "en": "“it's enough” shows that this is a small amount, and that is enough, so use “a little”.",
+      "ja": "「it's enough」とあるので、少しある（量）だとわかります。「a little」を使います。",
+      "ja_en": "As it says \"it's enough\", we know it is there is a little (amount). Use \"a little\".",
+      "ms": "“it's enough” menunjukkan jumlah kecil, dan itu mencukupi, jadi gunakan “a little”."
+     }
+    },
+    {
+     "text": "a few",
+     "meaning": {
+      "en": "a few = a small number, and that is enough.",
+      "ja": "a few ＝ 少しある（数）。",
+      "ja_en": "a few = there are a few (number).",
+      "ms": "a few = bilangan kecil, dan itu mencukupi."
+     },
+     "why": {
+      "en": "“a few” is for a small number, and that is enough. That does not fit “it's enough”.",
+      "ja": "「a few」が表すのは少しある（数）です。「it's enough」とは合いません。",
+      "ja_en": "What \"a few\" expresses is there are a few (number). It does not fit \"it's enough\".",
+      "ms": "“a few” digunakan untuk bilangan kecil, dan itu mencukupi. Itu tidak sesuai dengan “it's enough”."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = not many, so it is a problem.",
+      "ja": "few ＝ 少ししかない（数）。",
+      "ja_en": "few = only a few (number).",
+      "ms": "few = tidak banyak, jadi ia satu masalah."
+     },
+     "why": {
+      "en": "“few” is for not many, so it is a problem. That does not fit “it's enough”.",
+      "ja": "「few」が表すのは少ししかない（数）です。「it's enough」とは合いません。",
+      "ja_en": "What \"few\" expresses is only a few (number). It does not fit \"it's enough\".",
+      "ms": "“few” digunakan untuk tidak banyak, jadi ia satu masalah. Itu tidak sesuai dengan “it's enough”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a few and few: things you can count. a little and little: things you cannot. With a, there is some. Without a, there is not enough.",
+    "ja": "a few / few は数えられるもの、a little / little は数えられないものです。a があれば「少しある」、なければ「少ししかない」です。",
+    "ja_en": "a few / few are for countable things, a little / little for uncountable. With a it is \"there is a little\", without it \"there is only a little\".",
+    "ms": "a few dan few: benda yang boleh dikira. a little dan little: benda yang tidak boleh dikira. Dengan a, ada sedikit. Tanpa a, tidak mencukupi."
+   }
+  },
+  {
+   "id": "nq-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "few_little",
+   "context": "A short wait",
+   "prompt": "Please sit down. It'll take just ___ minutes.",
+   "options": [
+    {
+     "text": "a few",
+     "meaning": {
+      "en": "a few = a small number, and that is enough.",
+      "ja": "a few ＝ 少しある（数）。",
+      "ja_en": "a few = there are a few (number).",
+      "ms": "a few = bilangan kecil, dan itu mencukupi."
+     },
+     "why": {
+      "en": "“minutes” shows that this is a small number, and that is enough, so use “a few”.",
+      "ja": "「minutes」とあるので、少しある（数）だとわかります。「a few」を使います。",
+      "ja_en": "As it says \"minutes\", we know it is there are a few (number). Use \"a few\".",
+      "ms": "“minutes” menunjukkan bilangan kecil, dan itu mencukupi, jadi gunakan “a few”."
+     }
+    },
+    {
+     "text": "a little",
+     "meaning": {
+      "en": "a little = a small amount, and that is enough.",
+      "ja": "a little ＝ 少しある（量）。",
+      "ja_en": "a little = there is a little (amount).",
+      "ms": "a little = jumlah kecil, dan itu mencukupi."
+     },
+     "why": {
+      "en": "“a little” is for a small amount, and that is enough. That does not fit “minutes”.",
+      "ja": "「a little」が表すのは少しある（量）です。「minutes」とは合いません。",
+      "ja_en": "What \"a little\" expresses is there is a little (amount). It does not fit \"minutes\".",
+      "ms": "“a little” digunakan untuk jumlah kecil, dan itu mencukupi. Itu tidak sesuai dengan “minutes”."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = not many, so it is a problem.",
+      "ja": "few ＝ 少ししかない（数）。",
+      "ja_en": "few = only a few (number).",
+      "ms": "few = tidak banyak, jadi ia satu masalah."
+     },
+     "why": {
+      "en": "“few” is for not many, so it is a problem. That does not fit “minutes”.",
+      "ja": "「few」が表すのは少ししかない（数）です。「minutes」とは合いません。",
+      "ja_en": "What \"few\" expresses is only a few (number). It does not fit \"minutes\".",
+      "ms": "“few” digunakan untuk tidak banyak, jadi ia satu masalah. Itu tidak sesuai dengan “minutes”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a few and few: things you can count. a little and little: things you cannot. With a, there is some. Without a, there is not enough.",
+    "ja": "a few / few は数えられるもの、a little / little は数えられないものです。a があれば「少しある」、なければ「少ししかない」です。",
+    "ja_en": "a few / few are for countable things, a little / little for uncountable. With a it is \"there is a little\", without it \"there is only a little\".",
+    "ms": "a few dan few: benda yang boleh dikira. a little dan little: benda yang tidak boleh dikira. Dengan a, ada sedikit. Tanpa a, tidak mencukupi."
+   }
+  },
+  {
+   "id": "nq-10",
+   "type": "fix",
+   "band": 2,
+   "topic": "few_little",
+   "context": "Before lunch",
+   "sentence": "We still have [a few] time before lunch, so let's look at the plan.",
+   "options": [
+    {
+     "text": "a little",
+     "meaning": {
+      "en": "a little = a small amount, and that is enough.",
+      "ja": "a little ＝ 少しある（量）。",
+      "ja_en": "a little = there is a little (amount).",
+      "ms": "a little = jumlah kecil, dan itu mencukupi."
+     },
+     "why": {
+      "en": "“time” shows that this is a small amount, and that is enough, so use “a little”.",
+      "ja": "「time」とあるので、少しある（量）だとわかります。「a little」を使います。",
+      "ja_en": "As it says \"time\", we know it is there is a little (amount). Use \"a little\".",
+      "ms": "“time” menunjukkan jumlah kecil, dan itu mencukupi, jadi gunakan “a little”."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = not many, so it is a problem.",
+      "ja": "few ＝ 少ししかない（数）。",
+      "ja_en": "few = only a few (number).",
+      "ms": "few = tidak banyak, jadi ia satu masalah."
+     },
+     "why": {
+      "en": "“few” is for not many, so it is a problem. That does not fit “time”.",
+      "ja": "「few」が表すのは少ししかない（数）です。「time」とは合いません。",
+      "ja_en": "What \"few\" expresses is only a few (number). It does not fit \"time\".",
+      "ms": "“few” digunakan untuk tidak banyak, jadi ia satu masalah. Itu tidak sesuai dengan “time”."
+     }
+    },
+    {
+     "text": "many",
+     "meaning": {
+      "en": "many = a large number of things you can count.",
+      "ja": "many ＝ 数えられるものがたくさん。",
+      "ja_en": "many = many countable things.",
+      "ms": "many = bilangan besar benda yang boleh dikira."
+     },
+     "why": {
+      "en": "“many” is for a large number of things you can count. That does not fit “time”.",
+      "ja": "「many」が表すのは数えられるものがたくさんです。「time」とは合いません。",
+      "ja_en": "What \"many\" expresses is many countable things. It does not fit \"time\".",
+      "ms": "“many” digunakan untuk bilangan besar benda yang boleh dikira. Itu tidak sesuai dengan “time”."
+     }
+    }
+   ],
+   "corrected": "We still have a little time before lunch, so let's look at the plan.",
+   "rule": {
+    "en": "a few and few: things you can count. a little and little: things you cannot. With a, there is some. Without a, there is not enough.",
+    "ja": "a few / few は数えられるもの、a little / little は数えられないものです。a があれば「少しある」、なければ「少ししかない」です。",
+    "ja_en": "a few / few are for countable things, a little / little for uncountable. With a it is \"there is a little\", without it \"there is only a little\".",
+    "ms": "a few dan few: benda yang boleh dikira. a little dan little: benda yang tidak boleh dikira. Dengan a, ada sedikit. Tanpa a, tidak mencukupi."
+   }
+  },
+  {
+   "id": "nq-11",
+   "type": "choose",
+   "band": 3,
+   "topic": "few_little",
+   "context": "A quiet event",
+   "prompt": "___ people came, so we had to cancel the talk.",
+   "options": [
+    {
+     "text": "Few",
+     "meaning": {
+      "en": "Few = not many, so it is a problem.",
+      "ja": "Few ＝ 少ししかない（数）。",
+      "ja_en": "Few = only a few (number).",
+      "ms": "Few = tidak banyak, jadi ia satu masalah."
+     },
+     "why": {
+      "en": "“had to cancel” shows that this is not many, so it is a problem, so use “Few”.",
+      "ja": "「had to cancel」とあるので、少ししかない（数）だとわかります。「Few」を使います。",
+      "ja_en": "As it says \"had to cancel\", we know it is only a few (number). Use \"Few\".",
+      "ms": "“had to cancel” menunjukkan tidak banyak, jadi ia satu masalah, jadi gunakan “Few”."
+     }
+    },
+    {
+     "text": "A few",
+     "meaning": {
+      "en": "A few = a small number, and that is enough.",
+      "ja": "A few ＝ 少しある（数）。",
+      "ja_en": "A few = there are a few (number).",
+      "ms": "A few = bilangan kecil, dan itu mencukupi."
+     },
+     "why": {
+      "en": "“A few” is for a small number, and that is enough. That does not fit “had to cancel”.",
+      "ja": "「A few」が表すのは少しある（数）です。「had to cancel」とは合いません。",
+      "ja_en": "What \"A few\" expresses is there are a few (number). It does not fit \"had to cancel\".",
+      "ms": "“A few” digunakan untuk bilangan kecil, dan itu mencukupi. Itu tidak sesuai dengan “had to cancel”."
+     }
+    },
+    {
+     "text": "Little",
+     "meaning": {
+      "en": "Little = not much, so it is a problem.",
+      "ja": "Little ＝ 少ししかない（量）。",
+      "ja_en": "Little = only a little (amount).",
+      "ms": "Little = tidak banyak, jadi ia satu masalah (tidak boleh dikira)."
+     },
+     "why": {
+      "en": "“Little” is for not much, so it is a problem. That does not fit “had to cancel”.",
+      "ja": "「Little」が表すのは少ししかない（量）です。「had to cancel」とは合いません。",
+      "ja_en": "What \"Little\" expresses is only a little (amount). It does not fit \"had to cancel\".",
+      "ms": "“Little” digunakan untuk tidak banyak, jadi ia satu masalah (tidak boleh dikira). Itu tidak sesuai dengan “had to cancel”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a few and few: things you can count. a little and little: things you cannot. With a, there is some. Without a, there is not enough.",
+    "ja": "a few / few は数えられるもの、a little / little は数えられないものです。a があれば「少しある」、なければ「少ししかない」です。",
+    "ja_en": "a few / few are for countable things, a little / little for uncountable. With a it is \"there is a little\", without it \"there is only a little\".",
+    "ms": "a few dan few: benda yang boleh dikira. a little dan little: benda yang tidak boleh dikira. Dengan a, ada sedikit. Tanpa a, tidak mencukupi."
+   }
+  },
+  {
+   "id": "nq-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "few_little",
+   "context": "A full storeroom",
+   "prompt": "There is very ___ space in here, so please don't bring more boxes.",
+   "options": [
+    {
+     "text": "little",
+     "meaning": {
+      "en": "little = not much, so it is a problem.",
+      "ja": "little ＝ 少ししかない（量）。",
+      "ja_en": "little = only a little (amount).",
+      "ms": "little = tidak banyak, jadi ia satu masalah (tidak boleh dikira)."
+     },
+     "why": {
+      "en": "“don't bring more boxes” shows that this is not much, so it is a problem, so use “little”.",
+      "ja": "「don't bring more boxes」とあるので、少ししかない（量）だとわかります。「little」を使います。",
+      "ja_en": "As it says \"don't bring more boxes\", we know it is only a little (amount). Use \"little\".",
+      "ms": "“don't bring more boxes” menunjukkan tidak banyak, jadi ia satu masalah (tidak boleh dikira), jadi gunakan “little”."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = not many, so it is a problem.",
+      "ja": "few ＝ 少ししかない（数）。",
+      "ja_en": "few = only a few (number).",
+      "ms": "few = tidak banyak, jadi ia satu masalah."
+     },
+     "why": {
+      "en": "“few” is for not many, so it is a problem. That does not fit “don't bring more boxes”.",
+      "ja": "「few」が表すのは少ししかない（数）です。「don't bring more boxes」とは合いません。",
+      "ja_en": "What \"few\" expresses is only a few (number). It does not fit \"don't bring more boxes\".",
+      "ms": "“few” digunakan untuk tidak banyak, jadi ia satu masalah. Itu tidak sesuai dengan “don't bring more boxes”."
+     }
+    },
+    {
+     "text": "a little",
+     "meaning": {
+      "en": "a little = a small amount, and that is enough.",
+      "ja": "a little ＝ 少しある（量）。",
+      "ja_en": "a little = there is a little (amount).",
+      "ms": "a little = jumlah kecil, dan itu mencukupi."
+     },
+     "why": {
+      "en": "“a little” is for a small amount, and that is enough. That does not fit “don't bring more boxes”.",
+      "ja": "「a little」が表すのは少しある（量）です。「don't bring more boxes」とは合いません。",
+      "ja_en": "What \"a little\" expresses is there is a little (amount). It does not fit \"don't bring more boxes\".",
+      "ms": "“a little” digunakan untuk jumlah kecil, dan itu mencukupi. Itu tidak sesuai dengan “don't bring more boxes”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a few and few: things you can count. a little and little: things you cannot. With a, there is some. Without a, there is not enough.",
+    "ja": "a few / few は数えられるもの、a little / little は数えられないものです。a があれば「少しある」、なければ「少ししかない」です。",
+    "ja_en": "a few / few are for countable things, a little / little for uncountable. With a it is \"there is a little\", without it \"there is only a little\".",
+    "ms": "a few dan few: benda yang boleh dikira. a little dan little: benda yang tidak boleh dikira. Dengan a, ada sedikit. Tanpa a, tidak mencukupi."
+   }
+  },
+  {
+   "id": "nq-13",
+   "type": "build",
+   "band": 3,
+   "topic": "few_little",
+   "context": "Before signing",
+   "target": "I have a few questions about your offer.",
+   "distractors": [
+    "little"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "a few and few: things you can count. a little and little: things you cannot. With a, there is some. Without a, there is not enough.",
+    "ja": "a few / few は数えられるもの、a little / little は数えられないものです。a があれば「少しある」、なければ「少ししかない」です。",
+    "ja_en": "a few / few are for countable things, a little / little for uncountable. With a it is \"there is a little\", without it \"there is only a little\".",
+    "ms": "a few dan few: benda yang boleh dikira. a little dan little: benda yang tidak boleh dikira. Dengan a, ada sedikit. Tanpa a, tidak mencukupi."
+   }
+  },
+  {
+   "id": "nq-14",
+   "type": "choose",
+   "band": 4,
+   "topic": "few_little",
+   "context": "A product that sold badly",
+   "prompt": "Sadly, customers showed ___ interest in the new model.",
+   "options": [
+    {
+     "text": "little",
+     "meaning": {
+      "en": "little = not much, so it is a problem.",
+      "ja": "little ＝ 少ししかない（量）。",
+      "ja_en": "little = only a little (amount).",
+      "ms": "little = tidak banyak, jadi ia satu masalah (tidak boleh dikira)."
+     },
+     "why": {
+      "en": "“Sadly” shows that this is not much, so it is a problem, so use “little”.",
+      "ja": "「Sadly」とあるので、少ししかない（量）だとわかります。「little」を使います。",
+      "ja_en": "As it says \"Sadly\", we know it is only a little (amount). Use \"little\".",
+      "ms": "“Sadly” menunjukkan tidak banyak, jadi ia satu masalah (tidak boleh dikira), jadi gunakan “little”."
+     }
+    },
+    {
+     "text": "few",
+     "meaning": {
+      "en": "few = not many, so it is a problem.",
+      "ja": "few ＝ 少ししかない（数）。",
+      "ja_en": "few = only a few (number).",
+      "ms": "few = tidak banyak, jadi ia satu masalah."
+     },
+     "why": {
+      "en": "“few” is for not many, so it is a problem. That does not fit “Sadly”.",
+      "ja": "「few」が表すのは少ししかない（数）です。「Sadly」とは合いません。",
+      "ja_en": "What \"few\" expresses is only a few (number). It does not fit \"Sadly\".",
+      "ms": "“few” digunakan untuk tidak banyak, jadi ia satu masalah. Itu tidak sesuai dengan “Sadly”."
+     }
+    },
+    {
+     "text": "a few",
+     "meaning": {
+      "en": "a few = a small number, and that is enough.",
+      "ja": "a few ＝ 少しある（数）。",
+      "ja_en": "a few = there are a few (number).",
+      "ms": "a few = bilangan kecil, dan itu mencukupi."
+     },
+     "why": {
+      "en": "“a few” is for a small number, and that is enough. That does not fit “Sadly”.",
+      "ja": "「a few」が表すのは少しある（数）です。「Sadly」とは合いません。",
+      "ja_en": "What \"a few\" expresses is there are a few (number). It does not fit \"Sadly\".",
+      "ms": "“a few” digunakan untuk bilangan kecil, dan itu mencukupi. Itu tidak sesuai dengan “Sadly”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "a few and few: things you can count. a little and little: things you cannot. With a, there is some. Without a, there is not enough.",
+    "ja": "a few / few は数えられるもの、a little / little は数えられないものです。a があれば「少しある」、なければ「少ししかない」です。",
+    "ja_en": "a few / few are for countable things, a little / little for uncountable. With a it is \"there is a little\", without it \"there is only a little\".",
+    "ms": "a few dan few: benda yang boleh dikira. a little dan little: benda yang tidak boleh dikira. Dengan a, ada sedikit. Tanpa a, tidak mencukupi."
+   }
+  },
+  {
+   "id": "nq-15",
+   "type": "choose",
+   "band": 2,
+   "topic": "each_all",
+   "context": "At the security desk",
+   "prompt": "___ visitor needs a pass.",
+   "options": [
+    {
+     "text": "Every",
+     "meaning": {
+      "en": "Every = the whole group, with a singular noun.",
+      "ja": "Every ＝ 全部（名詞は単数形）。",
+      "ja_en": "Every = everything (the noun is singular).",
+      "ms": "Every = seluruh kumpulan, dengan kata nama tunggal."
+     },
+     "why": {
+      "en": "“visitor needs” shows that this is the whole group, with a singular noun, so use “Every”.",
+      "ja": "「visitor needs」とあるので、全部（名詞は単数形）だとわかります。「Every」を使います。",
+      "ja_en": "As it says \"visitor needs\", we know it is everything (the noun is singular). Use \"Every\".",
+      "ms": "“visitor needs” menunjukkan seluruh kumpulan, dengan kata nama tunggal, jadi gunakan “Every”."
+     }
+    },
+    {
+     "text": "All",
+     "meaning": {
+      "en": "All = the whole group, with a plural noun.",
+      "ja": "All ＝ 全部（名詞は複数形）。",
+      "ja_en": "All = everything (the noun is plural).",
+      "ms": "All = seluruh kumpulan, dengan kata nama jamak."
+     },
+     "why": {
+      "en": "“All” is for the whole group, with a plural noun. That does not fit “visitor needs”.",
+      "ja": "「All」が表すのは全部（名詞は複数形）です。「visitor needs」とは合いません。",
+      "ja_en": "What \"All\" expresses is everything (the noun is plural). It does not fit \"visitor needs\".",
+      "ms": "“All” digunakan untuk seluruh kumpulan, dengan kata nama jamak. Itu tidak sesuai dengan “visitor needs”."
+     }
+    },
+    {
+     "text": "Both",
+     "meaning": {
+      "en": "Both = two things together.",
+      "ja": "Both ＝ 2つとも。",
+      "ja_en": "Both = both of the two.",
+      "ms": "Both = dua benda bersama."
+     },
+     "why": {
+      "en": "“Both” is for two things together. That does not fit “visitor needs”.",
+      "ja": "「Both」が表すのは2つともです。「visitor needs」とは合いません。",
+      "ja_en": "What \"Both\" expresses is both of the two. It does not fit \"visitor needs\".",
+      "ms": "“Both” digunakan untuk dua benda bersama. Itu tidak sesuai dengan “visitor needs”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "every and each take a singular noun and verb. all takes a plural. For two things: both (the two), either (one of them), neither (none of the two).",
+    "ja": "every と each の後は単数形、all の後は複数形です。2つのとき：both（両方）、either（どちらか）、neither（どちらもちがう）。",
+    "ja_en": "After every and each comes the singular, after all the plural. For two: both, either (one of them), neither (not either).",
+    "ms": "every dan each menggunakan kata nama tunggal. all menggunakan jamak. Untuk dua benda: both (kedua-duanya), either (salah satu), neither (bukan kedua-duanya)."
+   }
+  },
+  {
+   "id": "nq-16",
+   "type": "choose",
+   "band": 2,
+   "topic": "each_all",
+   "context": "Checking the hall",
+   "prompt": "___ the chairs are broken, so we need new ones.",
+   "options": [
+    {
+     "text": "All",
+     "meaning": {
+      "en": "All = the whole group, with a plural noun.",
+      "ja": "All ＝ 全部（名詞は複数形）。",
+      "ja_en": "All = everything (the noun is plural).",
+      "ms": "All = seluruh kumpulan, dengan kata nama jamak."
+     },
+     "why": {
+      "en": "“the chairs are” shows that this is the whole group, with a plural noun, so use “All”.",
+      "ja": "「the chairs are」とあるので、全部（名詞は複数形）だとわかります。「All」を使います。",
+      "ja_en": "As it says \"the chairs are\", we know it is everything (the noun is plural). Use \"All\".",
+      "ms": "“the chairs are” menunjukkan seluruh kumpulan, dengan kata nama jamak, jadi gunakan “All”."
+     }
+    },
+    {
+     "text": "Every",
+     "meaning": {
+      "en": "Every = the whole group, with a singular noun.",
+      "ja": "Every ＝ 全部（名詞は単数形）。",
+      "ja_en": "Every = everything (the noun is singular).",
+      "ms": "Every = seluruh kumpulan, dengan kata nama tunggal."
+     },
+     "why": {
+      "en": "“Every” is for the whole group, with a singular noun. That does not fit “the chairs are”.",
+      "ja": "「Every」が表すのは全部（名詞は単数形）です。「the chairs are」とは合いません。",
+      "ja_en": "What \"Every\" expresses is everything (the noun is singular). It does not fit \"the chairs are\".",
+      "ms": "“Every” digunakan untuk seluruh kumpulan, dengan kata nama tunggal. Itu tidak sesuai dengan “the chairs are”."
+     }
+    },
+    {
+     "text": "Each",
+     "meaning": {
+      "en": "Each = every one of them, one at a time.",
+      "ja": "Each ＝ 1つ1つ全部。",
+      "ja_en": "Each = each one, all of them.",
+      "ms": "Each = setiap satu, satu demi satu."
+     },
+     "why": {
+      "en": "“Each” is for every one of them, one at a time. That does not fit “the chairs are”.",
+      "ja": "「Each」が表すのは1つ1つ全部です。「the chairs are」とは合いません。",
+      "ja_en": "What \"Each\" expresses is each one, all of them. It does not fit \"the chairs are\".",
+      "ms": "“Each” digunakan untuk setiap satu, satu demi satu. Itu tidak sesuai dengan “the chairs are”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "every and each take a singular noun and verb. all takes a plural. For two things: both (the two), either (one of them), neither (none of the two).",
+    "ja": "every と each の後は単数形、all の後は複数形です。2つのとき：both（両方）、either（どちらか）、neither（どちらもちがう）。",
+    "ja_en": "After every and each comes the singular, after all the plural. For two: both, either (one of them), neither (not either).",
+    "ms": "every dan each menggunakan kata nama tunggal. all menggunakan jamak. Untuk dua benda: both (kedua-duanya), either (salah satu), neither (bukan kedua-duanya)."
+   }
+  },
+  {
+   "id": "nq-17",
+   "type": "fix",
+   "band": 2,
+   "topic": "each_all",
+   "context": "Two meeting rooms",
+   "sentence": "There are two rooms, and [every] are booked.",
+   "options": [
+    {
+     "text": "both",
+     "meaning": {
+      "en": "both = two things together.",
+      "ja": "both ＝ 2つとも。",
+      "ja_en": "both = both of the two.",
+      "ms": "both = dua benda bersama."
+     },
+     "why": {
+      "en": "“two rooms” shows that this is two things together, so use “both”.",
+      "ja": "「two rooms」とあるので、2つともだとわかります。「both」を使います。",
+      "ja_en": "As it says \"two rooms\", we know it is both of the two. Use \"both\".",
+      "ms": "“two rooms” menunjukkan dua benda bersama, jadi gunakan “both”."
+     }
+    },
+    {
+     "text": "each",
+     "meaning": {
+      "en": "each = every one of them, one at a time.",
+      "ja": "each ＝ 1つ1つ全部。",
+      "ja_en": "each = each one, all of them.",
+      "ms": "each = setiap satu, satu demi satu."
+     },
+     "why": {
+      "en": "“each” is for every one of them, one at a time. That does not fit “two rooms”.",
+      "ja": "「each」が表すのは1つ1つ全部です。「two rooms」とは合いません。",
+      "ja_en": "What \"each\" expresses is each one, all of them. It does not fit \"two rooms\".",
+      "ms": "“each” digunakan untuk setiap satu, satu demi satu. Itu tidak sesuai dengan “two rooms”."
+     }
+    },
+    {
+     "text": "either",
+     "meaning": {
+      "en": "either = one or the other of two.",
+      "ja": "either ＝ 2つのうちどちらか。",
+      "ja_en": "either = one of the two.",
+      "ms": "either = salah satu daripada dua."
+     },
+     "why": {
+      "en": "“either” is for one or the other of two. That does not fit “two rooms”.",
+      "ja": "「either」が表すのは2つのうちどちらかです。「two rooms」とは合いません。",
+      "ja_en": "What \"either\" expresses is one of the two. It does not fit \"two rooms\".",
+      "ms": "“either” digunakan untuk salah satu daripada dua. Itu tidak sesuai dengan “two rooms”."
+     }
+    }
+   ],
+   "corrected": "There are two rooms, and both are booked.",
+   "rule": {
+    "en": "every and each take a singular noun and verb. all takes a plural. For two things: both (the two), either (one of them), neither (none of the two).",
+    "ja": "every と each の後は単数形、all の後は複数形です。2つのとき：both（両方）、either（どちらか）、neither（どちらもちがう）。",
+    "ja_en": "After every and each comes the singular, after all the plural. For two: both, either (one of them), neither (not either).",
+    "ms": "every dan each menggunakan kata nama tunggal. all menggunakan jamak. Untuk dua benda: both (kedua-duanya), either (salah satu), neither (bukan kedua-duanya)."
+   }
+  },
+  {
+   "id": "nq-18",
+   "type": "choose",
+   "band": 3,
+   "topic": "each_all",
+   "context": "Choosing a day",
+   "prompt": "Monday or Tuesday? ___ day is fine for me.",
+   "options": [
+    {
+     "text": "Either",
+     "meaning": {
+      "en": "Either = one or the other of two.",
+      "ja": "Either ＝ 2つのうちどちらか。",
+      "ja_en": "Either = one of the two.",
+      "ms": "Either = salah satu daripada dua."
+     },
+     "why": {
+      "en": "“Monday or Tuesday” shows that this is one or the other of two, so use “Either”.",
+      "ja": "「Monday or Tuesday」とあるので、2つのうちどちらかだとわかります。「Either」を使います。",
+      "ja_en": "As it says \"Monday or Tuesday\", we know it is one of the two. Use \"Either\".",
+      "ms": "“Monday or Tuesday” menunjukkan salah satu daripada dua, jadi gunakan “Either”."
+     }
+    },
+    {
+     "text": "Both",
+     "meaning": {
+      "en": "Both = two things together.",
+      "ja": "Both ＝ 2つとも。",
+      "ja_en": "Both = both of the two.",
+      "ms": "Both = dua benda bersama."
+     },
+     "why": {
+      "en": "“Both” is for two things together. That does not fit “Monday or Tuesday”.",
+      "ja": "「Both」が表すのは2つともです。「Monday or Tuesday」とは合いません。",
+      "ja_en": "What \"Both\" expresses is both of the two. It does not fit \"Monday or Tuesday\".",
+      "ms": "“Both” digunakan untuk dua benda bersama. Itu tidak sesuai dengan “Monday or Tuesday”."
+     }
+    },
+    {
+     "text": "All",
+     "meaning": {
+      "en": "All = the whole group, with a plural noun.",
+      "ja": "All ＝ 全部（名詞は複数形）。",
+      "ja_en": "All = everything (the noun is plural).",
+      "ms": "All = seluruh kumpulan, dengan kata nama jamak."
+     },
+     "why": {
+      "en": "“All” is for the whole group, with a plural noun. That does not fit “Monday or Tuesday”.",
+      "ja": "「All」が表すのは全部（名詞は複数形）です。「Monday or Tuesday」とは合いません。",
+      "ja_en": "What \"All\" expresses is everything (the noun is plural). It does not fit \"Monday or Tuesday\".",
+      "ms": "“All” digunakan untuk seluruh kumpulan, dengan kata nama jamak. Itu tidak sesuai dengan “Monday or Tuesday”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "every and each take a singular noun and verb. all takes a plural. For two things: both (the two), either (one of them), neither (none of the two).",
+    "ja": "every と each の後は単数形、all の後は複数形です。2つのとき：both（両方）、either（どちらか）、neither（どちらもちがう）。",
+    "ja_en": "After every and each comes the singular, after all the plural. For two: both, either (one of them), neither (not either).",
+    "ms": "every dan each menggunakan kata nama tunggal. all menggunakan jamak. Untuk dua benda: both (kedua-duanya), either (salah satu), neither (bukan kedua-duanya)."
+   }
+  },
+  {
+   "id": "nq-19",
+   "type": "choose",
+   "band": 3,
+   "topic": "each_all",
+   "context": "Two failed samples",
+   "prompt": "We tested two samples, but ___ of them was good enough.",
+   "options": [
+    {
+     "text": "neither",
+     "meaning": {
+      "en": "neither = not one and not the other of two.",
+      "ja": "neither ＝ 2つともちがうこと。",
+      "ja_en": "neither = not either of the two.",
+      "ms": "neither = bukan kedua-duanya."
+     },
+     "why": {
+      "en": "“two samples, but” shows that this is not one and not the other of two, so use “neither”.",
+      "ja": "「two samples, but」とあるので、2つともちがうことだとわかります。「neither」を使います。",
+      "ja_en": "As it says \"two samples, but\", we know it is not either of the two. Use \"neither\".",
+      "ms": "“two samples, but” menunjukkan bukan kedua-duanya, jadi gunakan “neither”."
+     }
+    },
+    {
+     "text": "both",
+     "meaning": {
+      "en": "both = two things together.",
+      "ja": "both ＝ 2つとも。",
+      "ja_en": "both = both of the two.",
+      "ms": "both = dua benda bersama."
+     },
+     "why": {
+      "en": "“both” is for two things together. That does not fit “two samples, but”.",
+      "ja": "「both」が表すのは2つともです。「two samples, but」とは合いません。",
+      "ja_en": "What \"both\" expresses is both of the two. It does not fit \"two samples, but\".",
+      "ms": "“both” digunakan untuk dua benda bersama. Itu tidak sesuai dengan “two samples, but”."
+     }
+    },
+    {
+     "text": "all",
+     "meaning": {
+      "en": "all = the whole group, with a plural noun.",
+      "ja": "all ＝ 全部（名詞は複数形）。",
+      "ja_en": "all = everything (the noun is plural).",
+      "ms": "all = seluruh kumpulan, dengan kata nama jamak."
+     },
+     "why": {
+      "en": "“all” is for the whole group, with a plural noun. That does not fit “two samples, but”.",
+      "ja": "「all」が表すのは全部（名詞は複数形）です。「two samples, but」とは合いません。",
+      "ja_en": "What \"all\" expresses is everything (the noun is plural). It does not fit \"two samples, but\".",
+      "ms": "“all” digunakan untuk seluruh kumpulan, dengan kata nama jamak. Itu tidak sesuai dengan “two samples, but”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "every and each take a singular noun and verb. all takes a plural. For two things: both (the two), either (one of them), neither (none of the two).",
+    "ja": "every と each の後は単数形、all の後は複数形です。2つのとき：both（両方）、either（どちらか）、neither（どちらもちがう）。",
+    "ja_en": "After every and each comes the singular, after all the plural. For two: both, either (one of them), neither (not either).",
+    "ms": "every dan each menggunakan kata nama tunggal. all menggunakan jamak. Untuk dua benda: both (kedua-duanya), either (salah satu), neither (bukan kedua-duanya)."
+   }
+  },
+  {
+   "id": "nq-20",
+   "type": "build",
+   "band": 3,
+   "topic": "each_all",
+   "context": "Seats in a hall",
+   "target": "Each seat has its own number.",
+   "distractors": [
+    "have"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "every and each take a singular noun and verb. all takes a plural. For two things: both (the two), either (one of them), neither (none of the two).",
+    "ja": "every と each の後は単数形、all の後は複数形です。2つのとき：both（両方）、either（どちらか）、neither（どちらもちがう）。",
+    "ja_en": "After every and each comes the singular, after all the plural. For two: both, either (one of them), neither (not either).",
+    "ms": "every dan each menggunakan kata nama tunggal. all menggunakan jamak. Untuk dua benda: both (kedua-duanya), either (salah satu), neither (bukan kedua-duanya)."
+   }
+  },
+  {
+   "id": "nq-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "each_all",
+   "context": "Signing an agreement",
+   "prompt": "___ of the two companies must sign the agreement.",
+   "options": [
+    {
+     "text": "Each",
+     "meaning": {
+      "en": "Each = what goes with “of the two”.",
+      "ja": "Each ＝ 「of the two」といっしょに使う形。",
+      "ja_en": "Each = the form used together with \"of the two\".",
+      "ms": "Each = yang digunakan bersama “of the two”."
+     },
+     "why": {
+      "en": "“of the two” takes “Each”. Learn the two together.",
+      "ja": "「of the two」には「Each」を使います。セットで覚えましょう。",
+      "ja_en": "\"of the two\" uses \"Each\". Learn them as a set.",
+      "ms": "“of the two” menggunakan “Each”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "Every",
+     "meaning": {
+      "en": "Every = does not go with “of the two” here.",
+      "ja": "Every ＝ ここでは「of the two」といっしょに使わない。",
+      "ja_en": "Every = not used together with \"of the two\" here.",
+      "ms": "Every = tidak digunakan bersama “of the two” di sini."
+     },
+     "why": {
+      "en": "“of the two” does not take “Every” with this meaning.",
+      "ja": "この意味では「of the two」に「Every」を使いません。",
+      "ja_en": "With this meaning \"of the two\" does not use \"Every\".",
+      "ms": "“of the two” tidak menggunakan “Every” dengan maksud ini."
+     }
+    },
+    {
+     "text": "Much",
+     "meaning": {
+      "en": "Much = does not go with “of the two” here.",
+      "ja": "Much ＝ ここでは「of the two」といっしょに使わない。",
+      "ja_en": "Much = not used together with \"of the two\" here.",
+      "ms": "Much = tidak digunakan bersama “of the two” di sini."
+     },
+     "why": {
+      "en": "“of the two” does not take “Much” with this meaning.",
+      "ja": "この意味では「of the two」に「Much」を使いません。",
+      "ja_en": "With this meaning \"of the two\" does not use \"Much\".",
+      "ms": "“of the two” tidak menggunakan “Much” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "every and each take a singular noun and verb. all takes a plural. For two things: both (the two), either (one of them), neither (none of the two).",
+    "ja": "every と each の後は単数形、all の後は複数形です。2つのとき：both（両方）、either（どちらか）、neither（どちらもちがう）。",
+    "ja_en": "After every and each comes the singular, after all the plural. For two: both, either (one of them), neither (not either).",
+    "ms": "every dan each menggunakan kata nama tunggal. all menggunakan jamak. Untuk dua benda: both (kedua-duanya), either (salah satu), neither (bukan kedua-duanya)."
+   }
+  },
+  {
+   "id": "nq-22",
+   "type": "choose",
+   "band": 3,
+   "topic": "quantity",
+   "context": "How people come to work",
+   "prompt": "___ people here drive to work.",
+   "options": [
+    {
+     "text": "Most",
+     "meaning": {
+      "en": "Most = the larger part in general.",
+      "ja": "Most ＝ 一般に、大部分。",
+      "ja_en": "Most = in general, the greater part.",
+      "ms": "Most = sebahagian besar secara umum."
+     },
+     "why": {
+      "en": "“people here” shows that this is the larger part in general, so use “Most”.",
+      "ja": "「people here」とあるので、一般に、大部分だとわかります。「Most」を使います。",
+      "ja_en": "As it says \"people here\", we know it is in general, the greater part. Use \"Most\".",
+      "ms": "“people here” menunjukkan sebahagian besar secara umum, jadi gunakan “Most”."
+     }
+    },
+    {
+     "text": "Most of",
+     "meaning": {
+      "en": "Most of = the larger part of a known group.",
+      "ja": "Most of ＝ 決まったグループの大部分。",
+      "ja_en": "Most of = the greater part of a specific group.",
+      "ms": "Most of = sebahagian besar daripada kumpulan tertentu."
+     },
+     "why": {
+      "en": "“Most of” is for the larger part of a known group. That does not fit “people here”.",
+      "ja": "「Most of」が表すのは決まったグループの大部分です。「people here」とは合いません。",
+      "ja_en": "What \"Most of\" expresses is the greater part of a specific group. It does not fit \"people here\".",
+      "ms": "“Most of” digunakan untuk sebahagian besar daripada kumpulan tertentu. Itu tidak sesuai dengan “people here”."
+     }
+    },
+    {
+     "text": "Almost",
+     "meaning": {
+      "en": "Almost = nearly, before a word such as all.",
+      "ja": "Almost ＝ 「ほとんど」（後に all などが来る）。",
+      "ja_en": "Almost = nearly (followed by all, etc.).",
+      "ms": "Almost = hampir, sebelum perkataan seperti all."
+     },
+     "why": {
+      "en": "“Almost” is for nearly, before a word such as all. That does not fit “people here”.",
+      "ja": "「Almost」が表すのは「ほとんど」（後に all などが来る）です。「people here」とは合いません。",
+      "ja_en": "What \"Almost\" expresses is nearly (followed by all, etc.). It does not fit \"people here\".",
+      "ms": "“Almost” digunakan untuk hampir, sebelum perkataan seperti all. Itu tidak sesuai dengan “people here”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "most people (in general), most of the people (a known group), almost all staff. the number of ... is, but a number of ... are.",
+    "ja": "most people（一般に）、most of the people（決まったグループ）、almost all staff。the number of ... は単数、a number of ... は複数です。",
+    "ja_en": "most people (in general), most of the people (a specific group), almost all staff. the number of ... is singular, a number of ... is plural.",
+    "ms": "most people (secara umum), most of the people (kumpulan tertentu), almost all staff. the number of ... is, tetapi a number of ... are."
+   }
+  },
+  {
+   "id": "nq-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "quantity",
+   "context": "Talking about your clients",
+   "prompt": "___ our clients are in Penang.",
+   "options": [
+    {
+     "text": "Most of",
+     "meaning": {
+      "en": "Most of = the larger part of a known group.",
+      "ja": "Most of ＝ 決まったグループの大部分。",
+      "ja_en": "Most of = the greater part of a specific group.",
+      "ms": "Most of = sebahagian besar daripada kumpulan tertentu."
+     },
+     "why": {
+      "en": "“our clients” shows that this is the larger part of a known group, so use “Most of”.",
+      "ja": "「our clients」とあるので、決まったグループの大部分だとわかります。「Most of」を使います。",
+      "ja_en": "As it says \"our clients\", we know it is the greater part of a specific group. Use \"Most of\".",
+      "ms": "“our clients” menunjukkan sebahagian besar daripada kumpulan tertentu, jadi gunakan “Most of”."
+     }
+    },
+    {
+     "text": "Most",
+     "meaning": {
+      "en": "Most = the larger part in general.",
+      "ja": "Most ＝ 一般に、大部分。",
+      "ja_en": "Most = in general, the greater part.",
+      "ms": "Most = sebahagian besar secara umum."
+     },
+     "why": {
+      "en": "“Most” is for the larger part in general. That does not fit “our clients”.",
+      "ja": "「Most」が表すのは一般に、大部分です。「our clients」とは合いません。",
+      "ja_en": "What \"Most\" expresses is in general, the greater part. It does not fit \"our clients\".",
+      "ms": "“Most” digunakan untuk sebahagian besar secara umum. Itu tidak sesuai dengan “our clients”."
+     }
+    },
+    {
+     "text": "Almost",
+     "meaning": {
+      "en": "Almost = nearly, before a word such as all.",
+      "ja": "Almost ＝ 「ほとんど」（後に all などが来る）。",
+      "ja_en": "Almost = nearly (followed by all, etc.).",
+      "ms": "Almost = hampir, sebelum perkataan seperti all."
+     },
+     "why": {
+      "en": "“Almost” is for nearly, before a word such as all. That does not fit “our clients”.",
+      "ja": "「Almost」が表すのは「ほとんど」（後に all などが来る）です。「our clients」とは合いません。",
+      "ja_en": "What \"Almost\" expresses is nearly (followed by all, etc.). It does not fit \"our clients\".",
+      "ms": "“Almost” digunakan untuk hampir, sebelum perkataan seperti all. Itu tidak sesuai dengan “our clients”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "most people (in general), most of the people (a known group), almost all staff. the number of ... is, but a number of ... are.",
+    "ja": "most people（一般に）、most of the people（決まったグループ）、almost all staff。the number of ... は単数、a number of ... は複数です。",
+    "ja_en": "most people (in general), most of the people (a specific group), almost all staff. the number of ... is singular, a number of ... is plural.",
+    "ms": "most people (secara umum), most of the people (kumpulan tertentu), almost all staff. the number of ... is, tetapi a number of ... are."
+   }
+  },
+  {
+   "id": "nq-24",
+   "type": "fix",
+   "band": 3,
+   "topic": "quantity",
+   "context": "Languages in an office",
+   "sentence": "[Almost] our staff speak two languages.",
+   "options": [
+    {
+     "text": "Almost all",
+     "meaning": {
+      "en": "Almost all = what goes with “our staff”.",
+      "ja": "Almost all ＝ 「our staff」といっしょに使う形。",
+      "ja_en": "Almost all = the form used together with \"our staff\".",
+      "ms": "Almost all = yang digunakan bersama “our staff”."
+     },
+     "why": {
+      "en": "“our staff” takes “Almost all”. Learn the two together.",
+      "ja": "「our staff」には「Almost all」を使います。セットで覚えましょう。",
+      "ja_en": "\"our staff\" uses \"Almost all\". Learn them as a set.",
+      "ms": "“our staff” menggunakan “Almost all”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "Most",
+     "meaning": {
+      "en": "Most = does not go with “our staff” here.",
+      "ja": "Most ＝ ここでは「our staff」といっしょに使わない。",
+      "ja_en": "Most = not used together with \"our staff\" here.",
+      "ms": "Most = tidak digunakan bersama “our staff” di sini."
+     },
+     "why": {
+      "en": "“our staff” does not take “Most” with this meaning.",
+      "ja": "この意味では「our staff」に「Most」を使いません。",
+      "ja_en": "With this meaning \"our staff\" does not use \"Most\".",
+      "ms": "“our staff” tidak menggunakan “Most” dengan maksud ini."
+     }
+    },
+    {
+     "text": "Almost of",
+     "meaning": {
+      "en": "Almost of = does not go with “our staff” here.",
+      "ja": "Almost of ＝ ここでは「our staff」といっしょに使わない。",
+      "ja_en": "Almost of = not used together with \"our staff\" here.",
+      "ms": "Almost of = tidak digunakan bersama “our staff” di sini."
+     },
+     "why": {
+      "en": "“our staff” does not take “Almost of” with this meaning.",
+      "ja": "この意味では「our staff」に「Almost of」を使いません。",
+      "ja_en": "With this meaning \"our staff\" does not use \"Almost of\".",
+      "ms": "“our staff” tidak menggunakan “Almost of” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "Almost all our staff speak two languages.",
+   "rule": {
+    "en": "most people (in general), most of the people (a known group), almost all staff. the number of ... is, but a number of ... are.",
+    "ja": "most people（一般に）、most of the people（決まったグループ）、almost all staff。the number of ... は単数、a number of ... は複数です。",
+    "ja_en": "most people (in general), most of the people (a specific group), almost all staff. the number of ... is singular, a number of ... is plural.",
+    "ms": "most people (secara umum), most of the people (kumpulan tertentu), almost all staff. the number of ... is, tetapi a number of ... are."
+   }
+  },
+  {
+   "id": "nq-25",
+   "type": "choose",
+   "band": 4,
+   "topic": "quantity",
+   "context": "Report on complaints",
+   "prompt": "The number of complaints ___ fallen since May.",
+   "options": [
+    {
+     "text": "has",
+     "meaning": {
+      "en": "has = what goes with “The number of”.",
+      "ja": "has ＝ 「The number of」といっしょに使う形。",
+      "ja_en": "has = the form used together with \"The number of\".",
+      "ms": "has = yang digunakan bersama “The number of”."
+     },
+     "why": {
+      "en": "“The number of” takes “has”. Learn the two together.",
+      "ja": "「The number of」には「has」を使います。セットで覚えましょう。",
+      "ja_en": "\"The number of\" uses \"has\". Learn them as a set.",
+      "ms": "“The number of” menggunakan “has”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "have",
+     "meaning": {
+      "en": "have = does not go with “The number of” here.",
+      "ja": "have ＝ ここでは「The number of」といっしょに使わない。",
+      "ja_en": "have = not used together with \"The number of\" here.",
+      "ms": "have = tidak digunakan bersama “The number of” di sini."
+     },
+     "why": {
+      "en": "“The number of” does not take “have” with this meaning.",
+      "ja": "この意味では「The number of」に「have」を使いません。",
+      "ja_en": "With this meaning \"The number of\" does not use \"have\".",
+      "ms": "“The number of” tidak menggunakan “have” dengan maksud ini."
+     }
+    },
+    {
+     "text": "are",
+     "meaning": {
+      "en": "are = does not go with “The number of” here.",
+      "ja": "are ＝ ここでは「The number of」といっしょに使わない。",
+      "ja_en": "are = not used together with \"The number of\" here.",
+      "ms": "are = tidak digunakan bersama “The number of” di sini."
+     },
+     "why": {
+      "en": "“The number of” does not take “are” with this meaning.",
+      "ja": "この意味では「The number of」に「are」を使いません。",
+      "ja_en": "With this meaning \"The number of\" does not use \"are\".",
+      "ms": "“The number of” tidak menggunakan “are” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "most people (in general), most of the people (a known group), almost all staff. the number of ... is, but a number of ... are.",
+    "ja": "most people（一般に）、most of the people（決まったグループ）、almost all staff。the number of ... は単数、a number of ... は複数です。",
+    "ja_en": "most people (in general), most of the people (a specific group), almost all staff. the number of ... is singular, a number of ... is plural.",
+    "ms": "most people (secara umum), most of the people (kumpulan tertentu), almost all staff. the number of ... is, tetapi a number of ... are."
+   }
+  },
+  {
+   "id": "nq-26",
+   "type": "choose",
+   "band": 4,
+   "topic": "quantity",
+   "context": "Report on new clients",
+   "prompt": "A number of clients ___ asked for a cheaper model.",
+   "options": [
+    {
+     "text": "have",
+     "meaning": {
+      "en": "have = what goes with “A number of”.",
+      "ja": "have ＝ 「A number of」といっしょに使う形。",
+      "ja_en": "have = the form used together with \"A number of\".",
+      "ms": "have = yang digunakan bersama “A number of”."
+     },
+     "why": {
+      "en": "“A number of” takes “have”. Learn the two together.",
+      "ja": "「A number of」には「have」を使います。セットで覚えましょう。",
+      "ja_en": "\"A number of\" uses \"have\". Learn them as a set.",
+      "ms": "“A number of” menggunakan “have”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "has",
+     "meaning": {
+      "en": "has = does not go with “A number of” here.",
+      "ja": "has ＝ ここでは「A number of」といっしょに使わない。",
+      "ja_en": "has = not used together with \"A number of\" here.",
+      "ms": "has = tidak digunakan bersama “A number of” di sini."
+     },
+     "why": {
+      "en": "“A number of” does not take “has” with this meaning.",
+      "ja": "この意味では「A number of」に「has」を使いません。",
+      "ja_en": "With this meaning \"A number of\" does not use \"has\".",
+      "ms": "“A number of” tidak menggunakan “has” dengan maksud ini."
+     }
+    },
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = does not go with “A number of” here.",
+      "ja": "is ＝ ここでは「A number of」といっしょに使わない。",
+      "ja_en": "is = not used together with \"A number of\" here.",
+      "ms": "is = tidak digunakan bersama “A number of” di sini."
+     },
+     "why": {
+      "en": "“A number of” does not take “is” with this meaning.",
+      "ja": "この意味では「A number of」に「is」を使いません。",
+      "ja_en": "With this meaning \"A number of\" does not use \"is\".",
+      "ms": "“A number of” tidak menggunakan “is” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "most people (in general), most of the people (a known group), almost all staff. the number of ... is, but a number of ... are.",
+    "ja": "most people（一般に）、most of the people（決まったグループ）、almost all staff。the number of ... は単数、a number of ... は複数です。",
+    "ja_en": "most people (in general), most of the people (a specific group), almost all staff. the number of ... is singular, a number of ... is plural.",
+    "ms": "most people (secara umum), most of the people (kumpulan tertentu), almost all staff. the number of ... is, tetapi a number of ... are."
+   }
+  },
+  {
+   "id": "nq-27",
+   "type": "build",
+   "band": 4,
+   "topic": "quantity",
+   "context": "Report on a survey",
+   "target": "Most of the people we asked were happy.",
+   "distractors": [
+    "almost"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "most people (in general), most of the people (a known group), almost all staff. the number of ... is, but a number of ... are.",
+    "ja": "most people（一般に）、most of the people（決まったグループ）、almost all staff。the number of ... は単数、a number of ... は複数です。",
+    "ja_en": "most people (in general), most of the people (a specific group), almost all staff. the number of ... is singular, a number of ... is plural.",
+    "ms": "most people (secara umum), most of the people (kumpulan tertentu), almost all staff. the number of ... is, tetapi a number of ... are."
+   }
+  },
+  {
+   "id": "nq-28",
+   "type": "fix",
+   "band": 4,
+   "topic": "quantity",
+   "context": "Report on visitors",
+   "sentence": "The number of visitors [are] rising again.",
+   "options": [
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = what goes with “The number of”.",
+      "ja": "is ＝ 「The number of」といっしょに使う形。",
+      "ja_en": "is = the form used together with \"The number of\".",
+      "ms": "is = yang digunakan bersama “The number of”."
+     },
+     "why": {
+      "en": "“The number of” takes “is”. Learn the two together.",
+      "ja": "「The number of」には「is」を使います。セットで覚えましょう。",
+      "ja_en": "\"The number of\" uses \"is\". Learn them as a set.",
+      "ms": "“The number of” menggunakan “is”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "were",
+     "meaning": {
+      "en": "were = does not go with “The number of” here.",
+      "ja": "were ＝ ここでは「The number of」といっしょに使わない。",
+      "ja_en": "were = not used together with \"The number of\" here.",
+      "ms": "were = tidak digunakan bersama “The number of” di sini."
+     },
+     "why": {
+      "en": "“The number of” does not take “were” with this meaning.",
+      "ja": "この意味では「The number of」に「were」を使いません。",
+      "ja_en": "With this meaning \"The number of\" does not use \"were\".",
+      "ms": "“The number of” tidak menggunakan “were” dengan maksud ini."
+     }
+    },
+    {
+     "text": "have",
+     "meaning": {
+      "en": "have = does not go with “The number of” here.",
+      "ja": "have ＝ ここでは「The number of」といっしょに使わない。",
+      "ja_en": "have = not used together with \"The number of\" here.",
+      "ms": "have = tidak digunakan bersama “The number of” di sini."
+     },
+     "why": {
+      "en": "“The number of” does not take “have” with this meaning.",
+      "ja": "この意味では「The number of」に「have」を使いません。",
+      "ja_en": "With this meaning \"The number of\" does not use \"have\".",
+      "ms": "“The number of” tidak menggunakan “have” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "The number of visitors is rising again.",
+   "rule": {
+    "en": "most people (in general), most of the people (a known group), almost all staff. the number of ... is, but a number of ... are.",
+    "ja": "most people（一般に）、most of the people（決まったグループ）、almost all staff。the number of ... は単数、a number of ... は複数です。",
+    "ja_en": "most people (in general), most of the people (a specific group), almost all staff. the number of ... is singular, a number of ... is plural.",
+    "ms": "most people (secara umum), most of the people (kumpulan tertentu), almost all staff. the number of ... is, tetapi a number of ... are."
+   }
+  },
+  {
+   "id": "nq-29",
+   "type": "choose",
+   "band": 3,
+   "topic": "in_text",
+   "context": "Two new colleagues",
+   "prompt": "We hired a designer and an engineer. ___ engineer starts on Monday.",
+   "options": [
+    {
+     "text": "The",
+     "meaning": {
+      "en": "The = the one we both know.",
+      "ja": "The ＝ おたがいに分かっているもの。",
+      "ja_en": "The = the thing both of us know.",
+      "ms": "The = yang kita sama-sama tahu."
+     },
+     "why": {
+      "en": "“We hired a designer and an engineer” shows that this is the one we both know, so use “The”.",
+      "ja": "「We hired a designer and an engineer」とあるので、おたがいに分かっているものだとわかります。「The」を使います。",
+      "ja_en": "As it says \"We hired a designer and an engineer\", we know it is the thing both of us know. Use \"The\".",
+      "ms": "“We hired a designer and an engineer” menunjukkan yang kita sama-sama tahu, jadi gunakan “The”."
+     }
+    },
+    {
+     "text": "An",
+     "meaning": {
+      "en": "An = one thing, mentioned for the first time.",
+      "ja": "An ＝ 初めて話に出る1つのもの。",
+      "ja_en": "An = one thing appearing in the talk for the first time.",
+      "ms": "An = satu benda yang disebut kali pertama."
+     },
+     "why": {
+      "en": "“An” is for one thing, mentioned for the first time. That does not fit “We hired a designer and an engineer”.",
+      "ja": "「An」が表すのは初めて話に出る1つのものです。「We hired a designer and an engineer」とは合いません。",
+      "ja_en": "What \"An\" expresses is one thing appearing in the talk for the first time. It does not fit \"We hired a designer and an engineer\".",
+      "ms": "“An” digunakan untuk satu benda yang disebut kali pertama. Itu tidak sesuai dengan “We hired a designer and an engineer”."
+     }
+    },
+    {
+     "text": "Some",
+     "meaning": {
+      "en": "Some = an amount we do not say exactly, in a positive sentence.",
+      "ja": "Some ＝ はっきり言わない量（肯定文）。",
+      "ja_en": "Some = an amount not stated exactly (positive sentence).",
+      "ms": "Some = jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif."
+     },
+     "why": {
+      "en": "“Some” is for an amount we do not say exactly, in a positive sentence. That does not fit “We hired a designer and an engineer”.",
+      "ja": "「Some」が表すのははっきり言わない量（肯定文）です。「We hired a designer and an engineer」とは合いません。",
+      "ja_en": "What \"Some\" expresses is an amount not stated exactly (positive sentence). It does not fit \"We hired a designer and an engineer\".",
+      "ms": "“Some” digunakan untuk jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif. Itu tidak sesuai dengan “We hired a designer and an engineer”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "First time: a. After that, or when the next words say which one: the. In general: nothing. the + adjective can mean a group: the elderly.",
+    "ja": "初めては a。2回目や、後の言葉でどれか決まるときは the。一般的な話は冠詞なし。the ＋形容詞で人々の全体を表せます（the elderly）。",
+    "ja_en": "First time is a. The second time, or when the words after decide which, the. In general, no article. the + adjective can express a whole group of people (the elderly).",
+    "ms": "Kali pertama: a. Selepas itu, atau apabila perkataan seterusnya menjelaskan yang mana: the. Secara umum: tiada artikel. the + kata adjektif boleh bermaksud satu golongan: the elderly."
+   }
+  },
+  {
+   "id": "nq-30",
+   "type": "choose",
+   "band": 3,
+   "topic": "in_text",
+   "context": "A broken lift",
+   "prompt": "Our office has one lift, and today ___ lift is broken.",
+   "options": [
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = the one we both know.",
+      "ja": "the ＝ おたがいに分かっているもの。",
+      "ja_en": "the = the thing both of us know.",
+      "ms": "the = yang kita sama-sama tahu."
+     },
+     "why": {
+      "en": "“one lift” shows that this is the one we both know, so use “the”.",
+      "ja": "「one lift」とあるので、おたがいに分かっているものだとわかります。「the」を使います。",
+      "ja_en": "As it says \"one lift\", we know it is the thing both of us know. Use \"the\".",
+      "ms": "“one lift” menunjukkan yang kita sama-sama tahu, jadi gunakan “the”."
+     }
+    },
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = one thing, mentioned for the first time.",
+      "ja": "a ＝ 初めて話に出る1つのもの。",
+      "ja_en": "a = one thing appearing in the talk for the first time.",
+      "ms": "a = satu benda yang disebut kali pertama."
+     },
+     "why": {
+      "en": "“a” is for one thing, mentioned for the first time. That does not fit “one lift”.",
+      "ja": "「a」が表すのは初めて話に出る1つのものです。「one lift」とは合いません。",
+      "ja_en": "What \"a\" expresses is one thing appearing in the talk for the first time. It does not fit \"one lift\".",
+      "ms": "“a” digunakan untuk satu benda yang disebut kali pertama. Itu tidak sesuai dengan “one lift”."
+     }
+    },
+    {
+     "text": "some",
+     "meaning": {
+      "en": "some = an amount we do not say exactly, in a positive sentence.",
+      "ja": "some ＝ はっきり言わない量（肯定文）。",
+      "ja_en": "some = an amount not stated exactly (positive sentence).",
+      "ms": "some = jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif."
+     },
+     "why": {
+      "en": "“some” is for an amount we do not say exactly, in a positive sentence. That does not fit “one lift”.",
+      "ja": "「some」が表すのははっきり言わない量（肯定文）です。「one lift」とは合いません。",
+      "ja_en": "What \"some\" expresses is an amount not stated exactly (positive sentence). It does not fit \"one lift\".",
+      "ms": "“some” digunakan untuk jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif. Itu tidak sesuai dengan “one lift”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "First time: a. After that, or when the next words say which one: the. In general: nothing. the + adjective can mean a group: the elderly.",
+    "ja": "初めては a。2回目や、後の言葉でどれか決まるときは the。一般的な話は冠詞なし。the ＋形容詞で人々の全体を表せます（the elderly）。",
+    "ja_en": "First time is a. The second time, or when the words after decide which, the. In general, no article. the + adjective can express a whole group of people (the elderly).",
+    "ms": "Kali pertama: a. Selepas itu, atau apabila perkataan seterusnya menjelaskan yang mana: the. Secara umum: tiada artikel. the + kata adjektif boleh bermaksud satu golongan: the elderly."
+   }
+  },
+  {
+   "id": "nq-31",
+   "type": "fix",
+   "band": 3,
+   "topic": "in_text",
+   "context": "What brings customers back",
+   "sentence": "In every business, [the good] service brings customers back.",
+   "options": [
+    {
+     "text": "good",
+     "meaning": {
+      "en": "good = a thing in general.",
+      "ja": "good ＝ 一般的な話。",
+      "ja_en": "good = talk in general.",
+      "ms": "good = sesuatu secara umum."
+     },
+     "why": {
+      "en": "“In every business” shows that this is a thing in general, so use “good”.",
+      "ja": "「In every business」とあるので、一般的な話だとわかります。「good」を使います。",
+      "ja_en": "As it says \"In every business\", we know it is talk in general. Use \"good\".",
+      "ms": "“In every business” menunjukkan sesuatu secara umum, jadi gunakan “good”."
+     }
+    },
+    {
+     "text": "a good",
+     "meaning": {
+      "en": "a good = one thing, mentioned for the first time.",
+      "ja": "a good ＝ 初めて話に出る1つのもの。",
+      "ja_en": "a good = one thing appearing in the talk for the first time.",
+      "ms": "a good = satu benda yang disebut kali pertama."
+     },
+     "why": {
+      "en": "“a good” is for one thing, mentioned for the first time. That does not fit “In every business”.",
+      "ja": "「a good」が表すのは初めて話に出る1つのものです。「In every business」とは合いません。",
+      "ja_en": "What \"a good\" expresses is one thing appearing in the talk for the first time. It does not fit \"In every business\".",
+      "ms": "“a good” digunakan untuk satu benda yang disebut kali pertama. Itu tidak sesuai dengan “In every business”."
+     }
+    },
+    {
+     "text": "this good",
+     "meaning": {
+      "en": "this good = the one we both know.",
+      "ja": "this good ＝ おたがいに分かっているもの。",
+      "ja_en": "this good = the thing both of us know.",
+      "ms": "this good = yang kita sama-sama tahu."
+     },
+     "why": {
+      "en": "“this good” is for the one we both know. That does not fit “In every business”.",
+      "ja": "「this good」が表すのはおたがいに分かっているものです。「In every business」とは合いません。",
+      "ja_en": "What \"this good\" expresses is the thing both of us know. It does not fit \"In every business\".",
+      "ms": "“this good” digunakan untuk yang kita sama-sama tahu. Itu tidak sesuai dengan “In every business”."
+     }
+    }
+   ],
+   "corrected": "In every business, good service brings customers back.",
+   "rule": {
+    "en": "First time: a. After that, or when the next words say which one: the. In general: nothing. the + adjective can mean a group: the elderly.",
+    "ja": "初めては a。2回目や、後の言葉でどれか決まるときは the。一般的な話は冠詞なし。the ＋形容詞で人々の全体を表せます（the elderly）。",
+    "ja_en": "First time is a. The second time, or when the words after decide which, the. In general, no article. the + adjective can express a whole group of people (the elderly).",
+    "ms": "Kali pertama: a. Selepas itu, atau apabila perkataan seterusnya menjelaskan yang mana: the. Secara umum: tiada artikel. the + kata adjektif boleh bermaksud satu golongan: the elderly."
+   }
+  },
+  {
+   "id": "nq-32",
+   "type": "build",
+   "band": 3,
+   "topic": "in_text",
+   "context": "A visitor downstairs",
+   "target": "The manager is waiting in the lobby.",
+   "distractors": [
+    "a"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "First time: a. After that, or when the next words say which one: the. In general: nothing. the + adjective can mean a group: the elderly.",
+    "ja": "初めては a。2回目や、後の言葉でどれか決まるときは the。一般的な話は冠詞なし。the ＋形容詞で人々の全体を表せます（the elderly）。",
+    "ja_en": "First time is a. The second time, or when the words after decide which, the. In general, no article. the + adjective can express a whole group of people (the elderly).",
+    "ms": "Kali pertama: a. Selepas itu, atau apabila perkataan seterusnya menjelaskan yang mana: the. Secara umum: tiada artikel. the + kata adjektif boleh bermaksud satu golongan: the elderly."
+   }
+  },
+  {
+   "id": "nq-33",
+   "type": "choose",
+   "band": 4,
+   "topic": "in_text",
+   "context": "First line of a bad-news email",
+   "prompt": "We have found ___ problem with your order, and I'd like to explain it.",
+   "options": [
+    {
+     "text": "a",
+     "meaning": {
+      "en": "a = one thing, mentioned for the first time.",
+      "ja": "a ＝ 初めて話に出る1つのもの。",
+      "ja_en": "a = one thing appearing in the talk for the first time.",
+      "ms": "a = satu benda yang disebut kali pertama."
+     },
+     "why": {
+      "en": "“We have found” shows that this is one thing, mentioned for the first time, so use “a”.",
+      "ja": "「We have found」とあるので、初めて話に出る1つのものだとわかります。「a」を使います。",
+      "ja_en": "As it says \"We have found\", we know it is one thing appearing in the talk for the first time. Use \"a\".",
+      "ms": "“We have found” menunjukkan satu benda yang disebut kali pertama, jadi gunakan “a”."
+     }
+    },
+    {
+     "text": "the",
+     "meaning": {
+      "en": "the = the one we both know.",
+      "ja": "the ＝ おたがいに分かっているもの。",
+      "ja_en": "the = the thing both of us know.",
+      "ms": "the = yang kita sama-sama tahu."
+     },
+     "why": {
+      "en": "“the” is for the one we both know. That does not fit “We have found”.",
+      "ja": "「the」が表すのはおたがいに分かっているものです。「We have found」とは合いません。",
+      "ja_en": "What \"the\" expresses is the thing both of us know. It does not fit \"We have found\".",
+      "ms": "“the” digunakan untuk yang kita sama-sama tahu. Itu tidak sesuai dengan “We have found”."
+     }
+    },
+    {
+     "text": "an",
+     "meaning": {
+      "en": "an = not a fixed English phrase here.",
+      "ja": "an ＝ 英語の決まった言い方ではない。",
+      "ja_en": "an = not a set English expression.",
+      "ms": "an = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "First time: a. After that, or when the next words say which one: the. In general: nothing. the + adjective can mean a group: the elderly.",
+    "ja": "初めては a。2回目や、後の言葉でどれか決まるときは the。一般的な話は冠詞なし。the ＋形容詞で人々の全体を表せます（the elderly）。",
+    "ja_en": "First time is a. The second time, or when the words after decide which, the. In general, no article. the + adjective can express a whole group of people (the elderly).",
+    "ms": "Kali pertama: a. Selepas itu, atau apabila perkataan seterusnya menjelaskan yang mana: the. Secara umum: tiada artikel. the + kata adjektif boleh bermaksud satu golongan: the elderly."
+   }
+  },
+  {
+   "id": "nq-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "in_text",
+   "context": "Opening a meeting",
+   "prompt": "___ purpose of this meeting is to choose a supplier.",
+   "options": [
+    {
+     "text": "The",
+     "meaning": {
+      "en": "The = the one that the next words explain.",
+      "ja": "The ＝ 後の言葉でどれか決まるもの。",
+      "ja_en": "The = the thing decided by the words after.",
+      "ms": "The = yang dijelaskan oleh perkataan selepasnya."
+     },
+     "why": {
+      "en": "“of this meeting” shows that this is the one that the next words explain, so use “The”.",
+      "ja": "「of this meeting」とあるので、後の言葉でどれか決まるものだとわかります。「The」を使います。",
+      "ja_en": "As it says \"of this meeting\", we know it is the thing decided by the words after. Use \"The\".",
+      "ms": "“of this meeting” menunjukkan yang dijelaskan oleh perkataan selepasnya, jadi gunakan “The”."
+     }
+    },
+    {
+     "text": "A",
+     "meaning": {
+      "en": "A = one thing, mentioned for the first time.",
+      "ja": "A ＝ 初めて話に出る1つのもの。",
+      "ja_en": "A = one thing appearing in the talk for the first time.",
+      "ms": "A = satu benda yang disebut kali pertama."
+     },
+     "why": {
+      "en": "“A” is for one thing, mentioned for the first time. That does not fit “of this meeting”.",
+      "ja": "「A」が表すのは初めて話に出る1つのものです。「of this meeting」とは合いません。",
+      "ja_en": "What \"A\" expresses is one thing appearing in the talk for the first time. It does not fit \"of this meeting\".",
+      "ms": "“A” digunakan untuk satu benda yang disebut kali pertama. Itu tidak sesuai dengan “of this meeting”."
+     }
+    },
+    {
+     "text": "Some",
+     "meaning": {
+      "en": "Some = an amount we do not say exactly, in a positive sentence.",
+      "ja": "Some ＝ はっきり言わない量（肯定文）。",
+      "ja_en": "Some = an amount not stated exactly (positive sentence).",
+      "ms": "Some = jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif."
+     },
+     "why": {
+      "en": "“Some” is for an amount we do not say exactly, in a positive sentence. That does not fit “of this meeting”.",
+      "ja": "「Some」が表すのははっきり言わない量（肯定文）です。「of this meeting」とは合いません。",
+      "ja_en": "What \"Some\" expresses is an amount not stated exactly (positive sentence). It does not fit \"of this meeting\".",
+      "ms": "“Some” digunakan untuk jumlah yang tidak dinyatakan dengan tepat, dalam ayat positif. Itu tidak sesuai dengan “of this meeting”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "First time: a. After that, or when the next words say which one: the. In general: nothing. the + adjective can mean a group: the elderly.",
+    "ja": "初めては a。2回目や、後の言葉でどれか決まるときは the。一般的な話は冠詞なし。the ＋形容詞で人々の全体を表せます（the elderly）。",
+    "ja_en": "First time is a. The second time, or when the words after decide which, the. In general, no article. the + adjective can express a whole group of people (the elderly).",
+    "ms": "Kali pertama: a. Selepas itu, atau apabila perkataan seterusnya menjelaskan yang mana: the. Secara umum: tiada artikel. the + kata adjektif boleh bermaksud satu golongan: the elderly."
+   }
+  },
+  {
+   "id": "nq-35",
+   "type": "fix",
+   "band": 4,
+   "topic": "in_text",
+   "context": "Priority seats on a train",
+   "sentence": "These seats are for [elderlies] and people with children.",
+   "options": [
+    {
+     "text": "the elderly",
+     "meaning": {
+      "en": "the elderly = a whole group of people.",
+      "ja": "the elderly ＝ ある人々の全体。",
+      "ja_en": "the elderly = the whole of certain people.",
+      "ms": "the elderly = seluruh golongan orang."
+     },
+     "why": {
+      "en": "“people” shows that this is a whole group of people, so use “the elderly”.",
+      "ja": "「people」とあるので、ある人々の全体だとわかります。「the elderly」を使います。",
+      "ja_en": "As it says \"people\", we know it is the whole of certain people. Use \"the elderly\".",
+      "ms": "“people” menunjukkan seluruh golongan orang, jadi gunakan “the elderly”."
+     }
+    },
+    {
+     "text": "an elderly",
+     "meaning": {
+      "en": "an elderly = not a fixed English phrase here.",
+      "ja": "an elderly ＝ 英語の決まった言い方ではない。",
+      "ja_en": "an elderly = not a set English expression.",
+      "ms": "an elderly = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "elderly",
+     "meaning": {
+      "en": "elderly = not a fixed English phrase here.",
+      "ja": "elderly ＝ 英語の決まった言い方ではない。",
+      "ja_en": "elderly = not a set English expression.",
+      "ms": "elderly = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "These seats are for the elderly and people with children.",
+   "rule": {
+    "en": "First time: a. After that, or when the next words say which one: the. In general: nothing. the + adjective can mean a group: the elderly.",
+    "ja": "初めては a。2回目や、後の言葉でどれか決まるときは the。一般的な話は冠詞なし。the ＋形容詞で人々の全体を表せます（the elderly）。",
+    "ja_en": "First time is a. The second time, or when the words after decide which, the. In general, no article. the + adjective can express a whole group of people (the elderly).",
+    "ms": "Kali pertama: a. Selepas itu, atau apabila perkataan seterusnya menjelaskan yang mana: the. Secara umum: tiada artikel. the + kata adjektif boleh bermaksud satu golongan: the elderly."
+   }
+  }
+ ]
+}
