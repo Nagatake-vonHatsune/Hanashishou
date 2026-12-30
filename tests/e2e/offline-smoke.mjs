@@ -600,7 +600,8 @@ try {
   await page.getByTestId('home-focus-all').click();
   await page.getByTestId('focus-pack').first().waitFor({ timeout: 5000 });
   await shot('22-focus-home');
-  await page.getByTestId('focus-pack').first().click();
+  // A set still listed on Focus home, with all three kinds of question (the topic homes hold most of the others; topic-home.mjs plays those).
+  await page.locator('[data-testid=focus-pack][href="#/focus/idioms"]').click();
   await page.getByTestId('focus-mix').click();
   const focusTypes = new Set();
   for (let n = 0; n < 15 && !(await page.getByTestId('focus-score').isVisible().catch(() => false)); n++) {
