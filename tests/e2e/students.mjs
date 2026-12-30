@@ -69,6 +69,7 @@ try {
   await page.getByTestId('home-all').click();
   await page.getByTestId('home-students').waitFor();
   check((await page.getByTestId('home-who').count()) === 0 && (await page.getByTestId('rec-bar').count()) === 0, 'one learner on the device: Home is as before, with a Students tile');
+  check((await page.getByTestId('home-students-top').getAttribute('href')) === '#/students', '👥 at the top of Home leads to the students before there is one');
 
   // Two students.
   await page.getByTestId('home-students').click();
@@ -268,6 +269,42 @@ try {
   check((await page.locator('.copy-card').count()) === 0, 'every class taught here is in a copy, so the list only says when it was saved');
   const copy = JSON.parse(fs.readFileSync(await download(page, 'students-copy'), 'utf8'));
   check(copy.students.length === 3 && copy.students.some((s) => s.classes.length === 2), 'the copy has every student with their classes');
+  // The switch on Home: with no class on it is two taps; with one on, the class ends first and stays with its own student.
+  await to(page, '#/');
+  await page.getByTestId('home-who').click();
+  check((await page.getByTestId('home-switch-to').count()) === 3 && (await wide(page)), 'a tap on the name on Home opens the students, and they fit a phone');
+  await shot(page, 'switch-390');
+  const active = async () => (await kept(page, 'students')).active;
+  const pick = (name) => page.getByTestId('home-switch-to').filter({ hasText: name }).click();
+  const now = (name) => page.waitForFunction((n) => document.querySelector('[data-testid=home-who]')?.textContent.includes(n) && !document.querySelector('[data-testid=home-switch]'), name);
+  await pick('Student B');
+  await now('Student B');
+  check((await active()) === idB && (await mine(page, 'settings')).targetLang === 'ms' && (await page.evaluate(() => location.hash)) === '#/', 'one more tap switches to Student B, in Malay, and Home stays');
+  await page.getByTestId('home-who').click();
+  await pick('Student A');
+  await now('Student A');
+  const had = { a: (await kept(page, `classes:${idA}`)).length, b: (await kept(page, `classes:${idB}`)).length };
+  await to(page, '#/students');
+  await row('Student A').getByTestId('class-start').click();
+  await page.getByTestId('rec-bar').waitFor();
+  await to(page, '#/focus/tenses?mode=mix');
+  await page.locator('.focus-item').first().waitFor();
+  if (await page.getByTestId('focus-item-choose').count()) await page.getByTestId('focus-item-choose').locator('[data-testid=focus-option][data-right]').click();
+  else await page.keyboard.press('r');
+  await page.waitForTimeout(700);
+  await to(page, '#/');
+  await page.getByTestId('home-who').click();
+  await pick('Student B');
+  await page.getByTestId('home-switch-ends').waitFor();
+  check((await active()) === idA && (await page.getByTestId('rec-bar').count()) === 1, 'with a class on, the switch asks first and nothing has changed yet');
+  await page.getByTestId('home-switch-ends').click();
+  await now('Student B');
+  check((await page.getByTestId('rec-bar').count()) === 0 && (await active()) === idB, 'then the class ends and Student B is in use');
+  const has = { a: (await kept(page, `classes:${idA}`)).length, b: (await kept(page, `classes:${idB}`)).length };
+  check(has.b === had.b && has.a === had.a + 1 && !(await kept(page, 'class:open')), `the class stays with Student A (${JSON.stringify(had)} then ${JSON.stringify(has)})`);
+  await page.getByTestId('home-who').click();
+  await pick('Student A');
+  await now('Student A');
   await to(page, `#/students/${idB}`);
   await page.getByTestId('student-delete').click();
   await page.getByTestId('student-delete-yes').click();

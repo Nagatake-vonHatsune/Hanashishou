@@ -14,8 +14,7 @@ import { lastCheckLabel } from '../levelcheck/label';
 import { loadFocusIndex } from '../content/loader';
 import { txIn } from '../focus/logic';
 import { tr } from '../classrecord/strings';
-import { StudentChip } from './Students';
-import { students } from '../store/students';
+import { HomeStudents, useStudents } from './Students';
 import type { FocusIndex } from '../focus/types';
 
 /** Scenes played after which Home shows everything by itself. */
@@ -23,12 +22,13 @@ const NEW_UNTIL = 3;
 
 export function Home() {
   const profile = useProfile();
+  const store = useStudents();
   const [index, setIndex] = useState<ContentIndex | null>(null);
   const [suggestion, setSuggestion] = useState<SceneCandidate | null>(null);
   const [focus, setFocus] = useState<FocusIndex | null>(null);
   // A first visit starts short: the tutorial, something for fun and three ways to look further, with everything one tap away. Nobody who
   // had the app before, and no student made by a teacher, gets this Home (src/screens/Welcome.tsx sets the mark).
-  const short = !!profile.settings.homeShort && profile.history.length < NEW_UNTIL && students().list.length < 2;
+  const short = !!profile.settings.homeShort && profile.history.length < NEW_UNTIL && store.list.length < 2;
   useEffect(() => {
     void loadFocusIndex().then(setFocus).catch(() => setFocus(null));
     void loadIndex().then((idx) => {
@@ -39,7 +39,7 @@ export function Home() {
       const near = candidates(idx, { packId: 'any', length: 'any', band });
       setSuggestion(pickScene(near.length ? near : candidates(idx, { packId: 'any', length: 'any', band: 'any' }), profile.scenes));
     });
-  }, []);
+  }, [store.active]); // and one for the student just switched to
   const another = () => {
     if (!index) return;
     const { band } = profile.level;
@@ -65,7 +65,7 @@ export function Home() {
         <h1>Hanashishou</h1>
         <p class="tagline">{t('app.tagline')}</p>
       </header>
-      <StudentChip />
+      <HomeStudents />
       <Mascot line={save ? t('mascot.welcomeBack') : t('mascot.welcome')} />
 
       <section class="home-sec" aria-labelledby="home-talk">

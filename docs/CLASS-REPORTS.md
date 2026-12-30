@@ -6,7 +6,8 @@ with a detailed option), and a way to export as excel or PDF». The same as in K
 
 ## For the teacher
 
-1. Home → 👥 **Students** → **Add a student**: name, language, level.
+1. Home → 👥 at the top → **Add a student**: name, language, level. After that 👤 at the top of Home says whose turn it is: tap it, then tap another student, and the app is
+   theirs (Sam, 30 Dec 2026: «Add the quick switch»). If a class is on, it asks to end it first, so the record stays with its own student.
 2. **Start class** on the student's row. A bar at the top shows whose class it is and for how long. Teach as usual: every screen counts by itself.
 3. **End class** on the bar. Add a note and what to do next time, choose Brief or Detailed and the report's language, then PDF or Excel.
 4. The student's page (**Classes and reports**) has every class and the progress report.

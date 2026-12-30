@@ -74,6 +74,7 @@ const SCREENS = [
   ['results', '#/results/a11y'], // an episode's results, with «What's next»
   ['settings', '#/settings'],
   ['voice', '#/voice'],
+  ['home-switch', '#/', 'switch'],
   ['students', '#/students'],
   ['student', '#/students/me'],
   ['class-report', '#/students/me/a11y-1'],
@@ -188,6 +189,11 @@ async function reach(page, hash, how) {
     const lang = await page.locator('.cp-paper').getAttribute('lang');
     fs.mkdirSync('test-results', { recursive: true });
     await page.pdf({ path: `test-results/booklet-${lang}.pdf`, format: 'A4', printBackground: true, margin: { top: '12mm', bottom: '12mm', left: '12mm', right: '12mm' } });
+    return;
+  }
+  if (how === 'switch') {
+    await page.getByTestId('home-who').click();
+    await page.getByTestId('home-switch').waitFor();
     return;
   }
   if (how === 'quick-plan') {
