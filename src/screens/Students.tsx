@@ -102,6 +102,7 @@ export function Students({ id, cls }: { id?: string; cls?: string }) {
 }
 
 let said = ''; // kept over the reload of the content when the new student learns another language
+const saying = new Set<(m: string) => void>(); // the list on screen now: the reload can come before the message does
 function List() {
   const store = useStudents();
   const on = useClass();
@@ -110,7 +111,11 @@ function List() {
   const [copies, setCopies] = useState(0); // copies saved or loaded with the buttons below: the reminder looks again
   const [saves, setSaves] = useState(0); // and those saved from the reminder, which says so itself
   const [msg, setMsg] = useState(said);
-  useEffect(() => void (said = ''), []);
+  useEffect(() => {
+    said = '';
+    saying.add(setMsg);
+    return () => void saying.delete(setMsg);
+  }, []);
   const [wants, setWants] = useState<{ id: string; start: boolean } | null>(null); // a class is on with somebody else
   const load = () => void Promise.all(store.list.map(async (s) => [s.id, (await classesOf(s.id))[0]] as const)).then((all) => setLast(Object.fromEntries(all)));
   useEffect(load, [store.list.length, !!on]);
@@ -192,7 +197,7 @@ function List() {
         <h2>📂 {t('pf.title')}</h2>
         <p class="muted small">{t('pf.lead')}</p>
         {progress ? (
-          <LoadProgress file={progress} onDone={(text) => { setProgress(null); setCopies((k) => k + 1); if (text) setMsg((said = text)); load(); }} />
+          <LoadProgress file={progress} onDone={(text) => { setProgress(null); setCopies((k) => k + 1); if (text) { if (saying.size) saying.forEach((show) => show(text)); else said = text; } load(); }} />
         ) : (
           <div class="row">
             <button type="button" class="btn small" onClick={() => void openCopy()} data-testid="progress-open">⬆️ {t('pf.open')}</button>

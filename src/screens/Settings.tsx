@@ -1,4 +1,4 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { go, href, useProfile } from '../app/hooks';
 import { OptionRows } from '../app/OptionRows';
 import { BandPicker } from '../app/BandPicker';
@@ -115,7 +115,9 @@ export function Settings() {
 }
 
 // Survives the content reload that follows a restore when the backup switches the learnt language.
-let lastBackupMsg: { text: string; ok: boolean } | null = null;
+type BackupMsg = { text: string; ok: boolean } | null;
+let lastBackupMsg: BackupMsg = null;
+const backupMsgs = new Set<(m: BackupMsg) => void>(); // the section on screen now: the reload can come before the message does
 
 /** With a name, the file says whose it is, like Kata-Kata's memory card. */
 export const progressName = (name: string) => `hanashishou-${name.trim() ? `progress_${name.trim().replace(/[\\/:*?"<>|\s]+/g, '-').slice(0, 40)}_` : 'backup-'}${new Date().toISOString().slice(0, 10)}.json`;
@@ -132,10 +134,15 @@ function FeedbackButton() {
 }
 
 function BackupSection() {
-  const [msg, setMsgState] = useState<{ text: string; ok: boolean } | null>(lastBackupMsg);
-  const setMsg = (m: { text: string; ok: boolean } | null) => {
+  const [msg, setMsgState] = useState<BackupMsg>(lastBackupMsg);
+  useEffect(() => {
+    setMsgState(lastBackupMsg);
+    backupMsgs.add(setMsgState);
+    return () => void backupMsgs.delete(setMsgState);
+  }, []);
+  const setMsg = (m: BackupMsg) => {
     lastBackupMsg = m;
-    setMsgState(m);
+    backupMsgs.forEach((show) => show(m));
   };
   const [pending, setPending] = useState<Backup | null>(null);
   const input = useRef<HTMLInputElement>(null);
