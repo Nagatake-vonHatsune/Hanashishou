@@ -368,12 +368,8 @@ export interface Backup {
   exportedAt: string;
   version: string;
   data: Omit<Profile, 'level'>;
-}
-
-export function exportBackup(version: string): Backup {
-  const { level: _derived, ...data } = profile;
-  void _derived;
-  return { app: 'hanashishou', format: BACKUP_FORMAT, exportedAt: new Date().toISOString(), version, data };
+  /** Whose progress this is, so it finds the right student again (src/store/students.ts). Absent in files from before 30 Dec 2026. */
+  student?: { name: string; ids: string[] };
 }
 
 export function parseBackup(text: string): Backup {
@@ -385,7 +381,10 @@ export function parseBackup(text: string): Backup {
   }
   if (b?.app !== 'hanashishou' || typeof b.data !== 'object' || !b.data?.settings) throw new Error('not-backup');
   if (b.format > BACKUP_FORMAT) throw new Error('too-new');
-  return b;
+  const w = b.student;
+  const { student: _as, ...rest } = b;
+  void _as;
+  return w && typeof w === 'object' ? { ...rest, student: { name: typeof w.name === 'string' ? w.name.trim().slice(0, 40) : '', ids: Array.isArray(w.ids) ? w.ids.filter((x) => typeof x === 'string').slice(0, 20) : [] } } : rest;
 }
 
 /** Everything kept of the learner in use (what a backup holds). */
@@ -402,13 +401,24 @@ export function freshData(): ProfileData {
   return data;
 }
 
-/** Replace everything of the learner in use with the backup's contents (the other students on the device stay, src/store/students.ts). */
-export async function importBackup(b: Backup): Promise<void> {
-  await replaceProfile({ ...b.data, settings: { ...b.data.settings, firstRunDone: true } });
-}
-
 /** Put another learner in the place of the one in use. */
 export async function replaceProfile(data: ProfileData): Promise<void> {
+  const merged = whole(data);
+  if (db) {
+    await clear(db);
+    await Promise.all(SECTIONS.map((s) => set(s, (merged as unknown as Record<string, unknown>)[s], db)));
+  }
+  profile = withDerived(merged);
+  emit();
+}
+
+/** A learner from a file, whichever version wrote it: every section there, and the ids of today. */
+export function wholeData(data: ProfileData): ProfileData {
+  const { level: _derived, ...out } = whole(JSON.parse(JSON.stringify(data)) as ProfileData);
+  void _derived;
+  return out;
+}
+function whole(data: ProfileData): Profile {
   const base = fresh();
   const merged: Profile = { ...base, ...data, settings: { ...defaultSettings, ...data.settings } } as Profile;
   if (!merged.levels) merged.levels = {};
@@ -419,12 +429,7 @@ export async function replaceProfile(data: ProfileData): Promise<void> {
   if (!merged.focus) merged.focus = { units: {}, drafts: {} };
   if (!merged.exam) merged.exam = { runs: [], seen: {} };
   renameOldIdsIn(merged);
-  if (db) {
-    await clear(db);
-    await Promise.all(SECTIONS.map((s) => set(s, (merged as unknown as Record<string, unknown>)[s], db)));
-  }
-  profile = withDerived(merged);
-  emit();
+  return merged;
 }
 
 export async function resetProgress(): Promise<void> {

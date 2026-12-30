@@ -784,13 +784,12 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `settings.reset.hint` | Deletes your level, history, saves and vocabulary on this device. This cannot be undone. | この端末のレベル、記録、セーブ、単語をすべて削除します。元に戻せません。 | Deletes all level, records, saves and words on this device. It cannot be undone. | Memadam tahap, sejarah, simpanan dan perbendaharaan kata anda dalam peranti ini. Tindakan ini tidak boleh dibatalkan. |
 | `settings.reset.confirm` | Yes, delete everything | はい、すべて削除します |  | Ya, padam semuanya |
 | `settings.backup` | Backup and restore | バックアップと復元 |  | Sandaran dan pemulihan |
-| `settings.backup.hint` | Your progress is stored only on this device. Save a backup file to keep it safe or to move it to another device. Nothing is uploaded. | 進み具合はこの端末の中にだけ保存されています。バックアップファイルを保存しておけば、万一のときや別の端末に移すときに使えます。どこにもアップロードされません。 |  | Kemajuan anda disimpan pada peranti ini sahaja. Simpan fail sandaran supaya kemajuan anda selamat atau untuk memindahkannya ke peranti lain. Tiada apa-apa yang dimuat naik. |
+| `settings.backup.hint` | Your progress is stored only on this device. Save a file to keep it safe, to move it to another device, or to send it to your teacher. Nothing is uploaded. | 進み具合はこの端末の中にだけ保存されています。ファイルを保存しておけば、万一のときや、別の端末に移すとき、先生に送るときに使えます。どこにもアップロードされません。 |  | Kemajuan anda disimpan pada peranti ini sahaja. Simpan fail supaya kemajuan anda selamat, untuk memindahkannya ke peranti lain, atau untuk menghantarnya kepada guru anda. Tiada apa-apa yang dimuat naik. |
 | `settings.backup.save` | Save backup file | バックアップを保存 |  | Simpan fail sandaran |
 | `settings.backup.share` | Share backup | バックアップを共有 |  | Kongsi sandaran |
-| `settings.backup.restore` | Restore from file | ファイルから復元 |  | Pulihkan daripada fail |
+| `settings.backup.restore` | Load from file | ファイルから読みこむ |  | Muatkan daripada fail |
 | `settings.backup.saved` | Saved {file}. Keep it somewhere safe. | {file} を保存しました。安全な場所に保管してください。 |  | {file} telah disimpan. Simpan fail itu di tempat yang selamat. |
 | `settings.backup.shared` | Backup file shared. | バックアップファイルを共有しました。 |  | Fail sandaran telah dikongsi. |
-| `settings.backup.confirm` | Replace all progress on this device with the backup from {date}? | この端末の進み具合をすべて、{date} のバックアップで置き換えますか？ |  | Gantikan semua kemajuan pada peranti ini dengan sandaran bertarikh {date}? |
 | `settings.backup.replace` | Replace my progress | 置き換える |  | Gantikan kemajuan saya |
 | `settings.backup.done` | Progress restored from the backup. | バックアップから復元しました。 |  | Kemajuan telah dipulihkan daripada sandaran. |
 | `settings.backup.err.not-json` | That file could not be read. Choose a Hanashishou backup file (.json). | このファイルは読み込めませんでした。Hanashishouのバックアップファイル（.json）を選んでください。 |  | Fail itu tidak dapat dibaca. Pilih fail sandaran Hanashishou (.json). |
@@ -1926,6 +1925,31 @@ Status: **first drafts by Claude, not yet reviewed by native speakers.** Japanes
 | `home.progress.sub` | What you have done so far | これまでの記録 | Your record so far | Apa yang sudah anda buat |
 | `home.settings.sub` | Language, text size, sound | 言語・文字の大きさ・音 | Language, text size, sound | Bahasa, saiz teks, bunyi |
 | `nudge.start` | New here? Tap this to begin. | はじめての方は、ここを押すと始まります。 | If this is your first time, press here to start. | Baru di sini? Ketik di sini untuk bermula. |
+| `pf.title` | One student’s progress | 生徒1人の進み具合 |  | Kemajuan seorang pelajar |
+| `pf.lead` | Save a student’s file on their page (Classes and reports) and send it to them. When they send theirs back, open it here. | 生徒のページ（授業とレポート）でファイルを保存して、生徒に送ります。生徒から戻ってきたファイルは、ここで開きます。 |  | Simpan fail pelajar di halamannya (Kelas dan laporan) dan hantar kepadanya. Apabila pelajar menghantar failnya semula, buka di sini. |
+| `pf.save` | Save progress file | 進み具合のファイルを保存 |  | Simpan fail kemajuan |
+| `pf.open` | Open a progress file | 進み具合のファイルを開く |  | Buka fail kemajuan |
+| `pf.me` | Me | 自分 |  | Saya |
+| `pf.whose` | This is {name}’s progress. | {name}の進み具合です。 |  | Ini kemajuan {name}. |
+| `pf.whose_none` | This file has no name in it. | このファイルには名前がありません。 |  | Fail ini tiada nama. |
+| `pf.saved_on` | Saved {date}. Words: {words}. Conversations finished: {talks}. | 保存日時：{date}。単語：{words}。終えた会話：{talks}。 |  | Disimpan {date}. Perkataan: {words}. Perbualan selesai: {talks}. |
+| `pf.for_whom` | Who is it for? | だれの記録に入れますか。 |  | Untuk siapa? |
+| `pf.new` | A new student | 新しい生徒 |  | Pelajar baharu |
+| `pf.name` | Name | 名前 |  | Nama |
+| `pf.add` | Add this student | この生徒を追加 |  | Tambah pelajar ini |
+| `pf.added` | {name} added. | {name}を追加しました。 |  | {name} telah ditambah. |
+| `pf.other` | The file says {file}, and you chose {name}. Combine them only if they are the same person. | ファイルの名前は{file}ですが、選んだのは{name}です。同じ人のときだけ合わせてください。 |  | Fail ini milik {file}, tetapi anda memilih {name}. Gabungkan hanya jika mereka orang yang sama. |
+| `pf.stop` | This file is {file}’s, but the learner on this device is {name}, so they cannot be combined. | このファイルは{file}のものですが、この端末の学習者は{name}なので、合わせることはできません。 |  | Fail ini milik {file}, tetapi pelajar pada peranti ini ialah {name}, jadi kedua-duanya tidak boleh digabungkan. |
+| `pf.merge_note` | Combining keeps what is here and what is in the file. Loading the same file twice changes nothing. | 合わせると、この端末の記録とファイルの記録が両方残ります。同じファイルを2回読みこんでも変わりません。 |  | Gabungan menyimpan rekod di sini dan rekod dalam fail. Memuatkan fail yang sama dua kali tidak mengubah apa-apa. |
+| `pf.merge` | Combine with {name}’s progress | {name}の記録と合わせる |  | Gabungkan dengan kemajuan {name} |
+| `pf.merge_own` | Combine with my progress | 自分の記録と合わせる |  | Gabungkan dengan kemajuan saya |
+| `pf.merged` | Combined: {name}. Everything from both sides is kept. | 合わせました：{name}。両方の記録が残っています。 |  | Digabungkan: {name}. Rekod kedua-dua pihak disimpan. |
+| `pf.replace` | Replace {name}’s progress | {name}の記録を置き換える |  | Gantikan kemajuan {name} |
+| `pf.replace_ask` | Replace all of this progress on this device ({name}) with the file from {date}? What was done here since will be gone. | この端末の記録（{name}）をすべて、{date} のファイルで置き換えますか。それより後にここでした記録はなくなります。 |  | Gantikan semua kemajuan ini pada peranti ini ({name}) dengan fail bertarikh {date}? Apa-apa yang dibuat di sini selepas itu akan hilang. |
+| `pf.replace_yes` | Replace | 置き換える |  | Gantikan |
+| `pf.undo` | Undo the last load | 直前の読みこみを取り消す |  | Buat asal muatan terakhir |
+| `pf.undo_ask` | Put {name} back as it was before the file was loaded ({date})? Anything done since then will be gone. | ファイルを読みこむ前（{date}）の{name}の記録に戻しますか。その後の記録はなくなります。 |  | Pulihkan {name} seperti sebelum fail dimuatkan ({date})? Apa-apa yang dibuat selepas itu akan hilang. |
+| `pf.undone` | Back to how it was before: {name}. | 読みこむ前に戻しました：{name}。 |  | Kembali seperti sebelumnya: {name}. |
 
 ## shared
 

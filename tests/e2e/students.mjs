@@ -306,6 +306,57 @@ try {
   await page.getByTestId('home-who').click();
   await pick('Student A');
   await now('Student A');
+
+  // Student A's progress out in a file, onto their own phone, and back; Student B's file on that phone is refused.
+  const openFile = async (p, button, file) => {
+    const [chooser] = await Promise.all([p.waitForEvent('filechooser'), p.getByTestId(button).click()]);
+    await chooser.setFiles(file);
+    await p.getByTestId('progress-in').waitFor();
+  };
+  await to(page, `#/students/${idA}`);
+  const outA = await download(page, 'progress-save');
+  await to(page, `#/students/${idB}`);
+  await page.getByTestId('student-page').getByText('Student B').first().waitFor();
+  const outB = await download(page, 'progress-save');
+  check(/progress_Student-A_/.test(outA) && /progress_Student-B_/.test(outB) && !JSON.stringify(Object.keys(JSON.parse(fs.readFileSync(outA, 'utf8')))).includes('classes'), 'each student has a progress file, named after them and without class records');
+  const own = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 }, acceptDownloads: true });
+  const theirs = await own.newPage();
+  theirs.on('pageerror', (e) => errors.push(e.message));
+  await theirs.goto(URL);
+  await theirs.getByTestId('comfort').waitFor({ timeout: 8000 });
+  for (let i = 0; i < 8 && (await theirs.getByTestId('comfort').isVisible().catch(() => false)); i++) await theirs.getByTestId('comfort-next').click();
+  await theirs.getByTestId('onboarding-done').click();
+  const loadOn = async (file) => {
+    await to(theirs, '#/settings');
+    await theirs.getByTestId('backup-file').setInputFiles(file);
+    await theirs.getByTestId('progress-in').waitFor();
+  };
+  await loadOn(outA);
+  check((await theirs.getByTestId('progress-whose').innerText()).includes('Student A') && (await wide(theirs)), 'on the student’s phone the file says whose it is, and fits');
+  await shot(theirs, 'progress-in-390');
+  await theirs.getByTestId('progress-merge').click();
+  await theirs.getByTestId('progress-undo').waitFor();
+  await loadOn(outB);
+  check((await theirs.getByTestId('progress-other').count()) === 1 && (await theirs.getByTestId('progress-merge').count()) === 0, 'another student’s file is not combined there');
+  await theirs.getByTestId('progress-cancel').click();
+  const home = await download(theirs, 'backup-save');
+  await own.close();
+  const did = JSON.parse(fs.readFileSync(home, 'utf8')); // what the student did at home
+  did.data.vocab['e2e-home'] = { word: 'e2e-home', packId: 'daily-life', addedAt: Date.now(), srs: { ease: 2.5, interval: 1, reps: 1, due: Date.now(), lapses: 0 } };
+  fs.writeFileSync(home, JSON.stringify(did));
+  const wordsOf = async (id) => Object.keys(((await active()) === id ? await mine(page, 'vocab') : (await kept(page, `profile:${id}`)).vocab) ?? {});
+  const wordsB = (await wordsOf(idB)).length;
+  await to(page, '#/students');
+  await openFile(page, 'progress-open', home);
+  check((await page.locator('[data-testid=progress-to][aria-pressed=true]').getAttribute('data-id')) === idA, 'back with the teacher, the file finds Student A by itself');
+  await page.locator(`[data-testid=progress-to][data-id="${idB}"]`).click();
+  check((await page.getByTestId('progress-other').count()) === 1, 'choosing another student says so first');
+  await page.locator(`[data-testid=progress-to][data-id="${idA}"]`).click();
+  await shot(page, 'progress-back-390');
+  await page.getByTestId('progress-merge').click();
+  await page.getByTestId('progress-undo').waitFor();
+  check((await wordsOf(idA)).includes('e2e-home') && (await wordsOf(idB)).length === wordsB && (await page.getByTestId('student-row').count()) === 3, 'what was done at home is in Student A’s progress, and nobody else’s');
+
   await to(page, `#/students/${idB}`);
   await page.getByTestId('student-delete').click();
   await page.getByTestId('student-delete-yes').click();

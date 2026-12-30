@@ -6,7 +6,8 @@ import { createStore, del, get, set } from 'idb-keyval';
 import { markOf, notCopied, withLoaded, type CopyMark, type StudentClasses } from '../classrecord/copied';
 import { cleanRecords, newId, type ClassRecord } from '../classrecord/format';
 import type { Band, TargetLang } from '../content/types';
-import { freshData, getProfile, learn, loadProfile, profileData, replaceProfile, type ProfileData, type Settings } from './index';
+import { BACKUP_FORMAT, freshData, getProfile, learn, loadProfile, profileData, replaceProfile, wholeData, type Backup, type ProfileData, type Settings } from './index';
+import { mergeProfiles } from './merge';
 
 export const ME = 'me';
 export interface StudentMeta {
@@ -17,6 +18,8 @@ export interface StudentMeta {
   band: Band;
   /** The student's id in class records and in the link to Kata-Kata; never the name. Given when first needed. */
   sid?: string;
+  /** Other ids this same student has had, on another device or from Kata-Kata: a progress file with any of them is theirs. */
+  aka?: string[];
 }
 export interface StudentStore {
   active: string;
@@ -181,10 +184,116 @@ export async function sidOf(id: string): Promise<string> {
 /** Tie a student to the id they have in Kata-Kata, so their next class from there finds them by itself. */
 export async function setSid(id: string, sid: string): Promise<void> {
   for (const x of students().list) {
-    if (x.id === id) x.sid = sid;
-    else if (x.sid === sid) delete x.sid;
+    if (x.id === id) {
+      x.aka = idsOf(x).filter((k) => k !== sid);
+      x.sid = sid;
+    } else {
+      if (x.sid === sid) delete x.sid;
+      x.aka = x.aka?.filter((k) => k !== sid);
+    }
   }
   await persist();
+}
+/** Every id a student goes by. */
+const idsOf = (m: StudentMeta): string[] => [...new Set([m.sid, ...(m.aka ?? [])].filter((x): x is string => !!x))];
+const shared = (a: string[], b: string[]): boolean => a.some((x) => b.includes(x));
+/** Remember the ids a file came with, except one that is another student's here. */
+function addIds(m: StudentMeta, ids: string[]): void {
+  const taken = students().list.filter((x) => x.id !== m.id).flatMap(idsOf);
+  const [sid, ...aka] = [...new Set([...idsOf(m), ...ids.filter((x) => !taken.includes(x))])];
+  if (sid) m.sid = sid;
+  if (aka.length) m.aka = aka;
+}
+
+// ---------- one student's progress in a file: out to their own device, and back ----------
+//
+// The file is the backup of src/store/index.ts with the student's name and ids beside it, so older files still load. It holds no class
+// records: those, with the teacher's notes, stay with whoever taught the class.
+
+export async function makeProgress(id: string, version: string): Promise<Backup> {
+  const m = students().list.find((x) => x.id === id) ?? activeStudent();
+  await sidOf(m.id);
+  return {
+    app: 'hanashishou', format: BACKUP_FORMAT, exportedAt: new Date().toISOString(), version,
+    data: (await studentData(m.id)) ?? freshData(),
+    student: { name: m.name, ids: idsOf(students().list.find((x) => x.id === m.id) ?? m) },
+  };
+}
+
+const plain = (name: string): string => name.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();
+/** Two names that are not the same person's as far as names can tell. An empty name says nothing. */
+export const otherName = (a: string, b: string): boolean => !!plain(a) && !!plain(b) && plain(a) !== plain(b);
+/** Whose file this is: by the ids in it, or by the name when exactly one student here has it. Null: the teacher says who. */
+export function whoseProgress(b: Backup): StudentMeta | null {
+  const { list } = students();
+  const ids = b.student?.ids ?? [];
+  const known = list.find((x) => !!x.sid && ids.includes(x.sid)) ?? list.find((x) => shared(idsOf(x), ids));
+  if (known) return known;
+  const name = plain(b.student?.name ?? '');
+  const same = name ? list.filter((x) => plain(x.name) === name) : [];
+  return same.length === 1 ? same[0] : null;
+}
+
+const UNDO = 'progress:before';
+interface Before {
+  at: string;
+  meta: StudentMeta;
+  data: ProfileData;
+}
+/** Put the data in the student's place, in use or not. The device keeps its own look and sound. */
+async function putData(id: string, data: ProfileData): Promise<void> {
+  const next = { ...data, settings: deviceSettings(getProfile().settings, { ...data.settings, firstRunDone: true }) };
+  if (id === students().active) await replaceProfile(next);
+  else await kv.set(slotKey(id), JSON.parse(JSON.stringify(next)));
+  store!.list = students().list.map((x) => (x.id === id ? metaOf(x, next) : x));
+}
+/** `theirs` joined into `mine`. Someone who has done nothing here yet also takes the language and level the file has. */
+const joined = (mine: ProfileData, theirs: ProfileData): ProfileData => mergeProfiles(untouched(mine) ? { ...mine, settings: theirs.settings } : mine, theirs);
+
+/** Bring a progress file in for a student: joined with what is here, or in its place. What was here before is kept for `undoProgress`. */
+export async function takeProgress(id: string, b: Backup, how: 'merge' | 'replace'): Promise<void> {
+  const m = students().list.find((x) => x.id === id);
+  if (!m) return;
+  const mine = (await studentData(id)) ?? freshData();
+  await kv.set(UNDO, JSON.parse(JSON.stringify({ at: new Date().toISOString(), meta: m, data: mine } satisfies Before)));
+  const theirs = wholeData(b.data);
+  await putData(id, how === 'merge' ? joined(wholeData(mine), theirs) : theirs);
+  const now = students().list.find((x) => x.id === id)!;
+  const who = b.student;
+  // On a student's own device the learner becomes the one in the file, so what goes back finds the right student.
+  const own = students().list.length === 1;
+  if (own && who?.name && (how === 'replace' || !now.name)) now.name = who.name;
+  if (own && how === 'replace' && who?.ids.length) {
+    delete now.sid;
+    delete now.aka;
+  }
+  if (who) addIds(now, who.ids);
+  await persist();
+  emit();
+}
+/** A file as a new student. */
+export async function addProgress(b: Backup, name: string): Promise<StudentMeta> {
+  const data = wholeData(b.data);
+  const m = await putStudent(name, { ...data, settings: deviceSettings(getProfile().settings, { ...data.settings, firstRunDone: true }) });
+  addIds(m, b.student?.ids ?? []);
+  await persist();
+  return m;
+}
+/** The student a file was last brought in for, while that can still be undone. */
+export async function lastProgress(): Promise<{ at: string; id: string; name: string } | null> {
+  const u = await kv.get<Before>(UNDO).catch(() => undefined);
+  const x = u && students().list.find((s) => s.id === u.meta.id);
+  return u && x ? { at: u.at, id: x.id, name: x.name } : null;
+}
+export async function undoProgress(): Promise<void> {
+  const u = await kv.get<Before>(UNDO);
+  if (u && students().list.some((x) => x.id === u.meta.id)) {
+    await putData(u.meta.id, u.data);
+    store!.list = students().list.map((x) => (x.id === u.meta.id ? metaOf(u.meta, u.data) : x));
+    await persist();
+  }
+  await kv.del(UNDO);
+  emit();
 }
 
 // ---------- a copy of every student in one file (a browser can clear its storage) ----------
@@ -197,7 +306,7 @@ export interface StudentsCopy {
   students: Array<{ meta: StudentMeta; data: ProfileData; classes: unknown }>;
 }
 export async function makeCopy(classesOf: (id: string) => Promise<unknown>): Promise<StudentsCopy> {
-  refresh();
+  for (const m of refresh().list) await sidOf(m.id); // so the device's own learner is known again
   const out: StudentsCopy['students'] = [];
   for (const meta of students().list) {
     const data = await studentData(meta.id);
@@ -214,27 +323,33 @@ export function readCopy(text: string): StudentsCopy | null {
     return null;
   }
 }
-/** Put a copy in. A student who is not here is added; one who is keeps what is here (only their classes are joined), because two profiles that
- *  both moved on cannot be made one. The device's own learner is taken from the copy only where this device's has done nothing yet. */
+/** Put a copy in. A student who is not here is added; one who is gets what the copy has more of (nothing is lost on either side). The device's own
+ *  learner is joined only when the copy is of the same learner, or when they have done nothing here yet: a copy made on a student's device has
+ *  a «me» of its own. */
 export async function loadCopy(c: StudentsCopy, addClasses: (id: string, classes: unknown) => Promise<void>): Promise<number> {
   let n = 0;
   const inFile: StudentClasses = [];
   for (const s of c.students) {
-    const here = students().list.find((x) => (s.meta.id === ME ? x.id === ME : x.id === s.meta.id || (!!s.meta.sid && x.sid === s.meta.sid)));
+    const ids = idsOf(s.meta);
+    const here = students().list.find((x) => (s.meta.id === ME ? x.id === ME : x.id === s.meta.id || shared(idsOf(x), ids)));
     let id = here?.id;
-    if (!id) {
-      id = (await putStudent(s.meta.name, s.data, s.meta)).id;
+    if (!here) {
+      const m = await putStudent(s.meta.name, wholeData(s.data), s.meta);
+      addIds(m, ids);
+      id = m.id;
       n++;
-    } else if (id === ME) {
-      const mine = await studentData(ME);
-      if (mine && untouched(mine)) {
-        if (students().active === ME) await replaceProfile({ ...s.data, settings: deviceSettings(getProfile().settings, { ...s.data.settings, firstRunDone: true }) });
-        else await kv.set(slotKey(ME), s.data);
+    } else {
+      const mine = wholeData((await studentData(here.id)) ?? freshData());
+      const same = here.id !== ME || shared(idsOf(here), ids) || untouched(mine);
+      if (!same && ids.length && idsOf(here).length) continue; // somebody else's «me»
+      if (same) {
+        await putData(here.id, joined(mine, wholeData(s.data)));
+        addIds(students().list.find((x) => x.id === here.id)!, ids);
         n++;
       }
     }
-    await addClasses(id, s.classes);
-    inFile.push({ id, classes: cleanRecords(s.classes) });
+    await addClasses(id!, s.classes);
+    inFile.push({ id: id!, classes: cleanRecords(s.classes) });
   }
   await kv.set(MARK, withLoaded(await copyMark(), inFile));
   refresh();

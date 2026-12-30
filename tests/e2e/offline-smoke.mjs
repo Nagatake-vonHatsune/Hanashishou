@@ -459,7 +459,8 @@ try {
   }
   await page.evaluate(() => (location.hash = '#/settings'));
   await page.getByTestId('backup-file').setInputFiles(backupPath);
-  await page.getByTestId('backup-confirm').click();
+  await page.getByTestId('progress-replace').click();
+  await page.getByTestId('progress-replace-yes').click();
   await page.getByText('Progress restored from the backup.').waitFor();
   await page.locator('[data-option=targetLang] button[aria-pressed=true]').filter({ hasText: 'English' }).waitFor({ timeout: 5000 });
   await page.evaluate(() => (location.hash = '#/level'));

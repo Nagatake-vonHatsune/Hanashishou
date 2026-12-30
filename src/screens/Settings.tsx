@@ -1,4 +1,4 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { go, href, useProfile } from '../app/hooks';
 import { OptionRows } from '../app/OptionRows';
 import { BandPicker } from '../app/BandPicker';
@@ -7,7 +7,9 @@ import { t } from '../i18n';
 import { supported, voicesFor } from '../speech';
 import { useVoices } from '../speech/useVoices';
 import { FeedbackSheet, feedbackContext } from '../feedback/FeedbackSheet';
-import { currentTarget, exportBackup, importBackup, parseBackup, resetProgress, update, type Backup, type Settings as S } from '../store';
+import { currentTarget, parseBackup, resetProgress, update, type Backup, type Settings as S } from '../store';
+import { activeStudent, makeProgress } from '../store/students';
+import { LoadProgress, UndoProgress } from './ProgressFile';
 
 export function Settings() {
   const profile = useProfile();
@@ -113,9 +115,12 @@ export function Settings() {
 }
 
 // Survives the content reload that follows a restore when the backup switches the learnt language.
-let lastBackupMsg: { text: string; ok: boolean } | null = null;
+type BackupMsg = { text: string; ok: boolean } | null;
+let lastBackupMsg: BackupMsg = null;
+const backupMsgs = new Set<(m: BackupMsg) => void>(); // the section on screen now: the reload can come before the message does
 
-const backupName = () => `hanashishou-backup-${new Date().toISOString().slice(0, 10)}.json`;
+/** With a name, the file says whose it is, like Kata-Kata's memory card. */
+export const progressName = (name: string) => `hanashishou-${name.trim() ? `progress_${name.trim().replace(/[\\/:*?"<>|\s]+/g, '-').slice(0, 40)}_` : 'backup-'}${new Date().toISOString().slice(0, 10)}.json`;
 
 /** Progress export and import as a local file. Nothing leaves the device unless the student moves the file. */
 function FeedbackButton() {
@@ -129,25 +134,32 @@ function FeedbackButton() {
 }
 
 function BackupSection() {
-  const [msg, setMsgState] = useState<{ text: string; ok: boolean } | null>(lastBackupMsg);
-  const setMsg = (m: { text: string; ok: boolean } | null) => {
+  const [msg, setMsgState] = useState<BackupMsg>(lastBackupMsg);
+  useEffect(() => {
+    setMsgState(lastBackupMsg);
+    backupMsgs.add(setMsgState);
+    return () => void backupMsgs.delete(setMsgState);
+  }, []);
+  const setMsg = (m: BackupMsg) => {
     lastBackupMsg = m;
-    setMsgState(m);
+    backupMsgs.forEach((show) => show(m));
   };
   const [pending, setPending] = useState<Backup | null>(null);
   const input = useRef<HTMLInputElement>(null);
 
-  const file = () => new File([JSON.stringify(exportBackup(__APP_VERSION__))], backupName(), { type: 'application/json' });
+  const [loads, setLoads] = useState(0);
+
+  const file = async () => new File([JSON.stringify(await makeProgress(activeStudent().id, __APP_VERSION__))], progressName(activeStudent().name), { type: 'application/json' });
   const canShare = typeof navigator.canShare === 'function' && (() => {
     try {
-      return navigator.canShare({ files: [file()] });
+      return navigator.canShare({ files: [new File(['{}'], progressName(''), { type: 'application/json' })] });
     } catch {
       return false;
     }
   })();
 
-  const download = () => {
-    const f = file();
+  const download = async () => {
+    const f = await file();
     const url = URL.createObjectURL(f);
     const a = document.createElement('a');
     a.href = url;
@@ -160,10 +172,10 @@ function BackupSection() {
   };
   const share = async () => {
     try {
-      await navigator.share({ files: [file()], title: 'Hanashishou 話匠' });
+      await navigator.share({ files: [await file()], title: 'Hanashishou 話匠' });
       setMsg({ text: t('settings.backup.shared'), ok: true });
     } catch (e) {
-      if ((e as Error).name !== 'AbortError') download();
+      if ((e as Error).name !== 'AbortError') await download();
     }
   };
   const pickFile = async (e: Event) => {
@@ -184,33 +196,24 @@ function BackupSection() {
       <h2>{t('settings.backup')}</h2>
       <p class="muted small">{t('settings.backup.hint')}</p>
       {pending ? (
-        <>
-          <p>{t('settings.backup.confirm', { date: new Date(pending.exportedAt).toLocaleString() })}</p>
-          <div class="row">
-            <button type="button" class="btn" onClick={() => setPending(null)}>{t('common.cancel')}</button>
-            <button
-              type="button"
-              class="btn danger"
-              data-testid="backup-confirm"
-              onClick={async () => {
-                setMsg({ text: t('settings.backup.done'), ok: true });
-                setPending(null);
-                await importBackup(pending);
-              }}
-            >
-              {t('settings.backup.replace')}
-            </button>
-          </div>
-        </>
+        <LoadProgress
+          file={pending}
+          onDone={(text) => {
+            setPending(null);
+            setMsg(text ? { text, ok: true } : null);
+            setLoads((n) => n + 1);
+          }}
+        />
       ) : (
         <div class="row wrap">
-          <button type="button" class="btn" onClick={download} data-testid="backup-save">💾 {t('settings.backup.save')}</button>
+          <button type="button" class="btn" onClick={() => void download()} data-testid="backup-save">💾 {t('settings.backup.save')}</button>
           {canShare && <button type="button" class="btn ghost" onClick={() => void share()}>📤 {t('settings.backup.share')}</button>}
           <button type="button" class="btn" onClick={() => input.current?.click()}>📂 {t('settings.backup.restore')}</button>
           <input ref={input} type="file" accept="application/json,.json" hidden onChange={pickFile} data-testid="backup-file" />
         </div>
       )}
       {msg && <p class={`small ${msg.ok ? 'good-text' : 'bad-text'}`} role="status">{msg.text}</p>}
+      {!pending && <UndoProgress version={loads} onDone={(text) => setMsg({ text, ok: true })} />}
       <p class="small"><a href={href.katakata()} data-testid="settings-katakata">🦌 {t('katakata.title')}</a></p>
     </section>
   );

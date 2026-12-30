@@ -21,9 +21,11 @@ import { pick, tr, type StringKey } from '../classrecord/strings';
 import { loadIndex } from '../content/loader';
 import type { Band, ContentIndex, TargetLang } from '../content/types';
 import { cl, t } from '../i18n';
-import { getProfile, SUPPORT_LANGS, type ProfileData } from '../store';
+import { getProfile, parseBackup, SUPPORT_LANGS, type Backup, type ProfileData } from '../store';
+import { LoadProgress, Sure, UndoProgress } from './ProgressFile';
+import { progressName } from './Settings';
 import {
-  activeStudent, addStudent, classesNotCopied, copyMark, deleteStudent, loadCopy, makeCopy, ME, nameOf, noteCopied, onStudents, readCopy, renameStudent, setSid, studentData, students, switchStudent, type StudentMeta,
+  activeStudent, addStudent, classesNotCopied, copyMark, deleteStudent, loadCopy, makeCopy, makeProgress, ME, nameOf, noteCopied, onStudents, readCopy, renameStudent, setSid, studentData, students, switchStudent, type StudentMeta,
 } from '../store/students';
 
 const T = (k: StringKey, p: Record<string, string | number> = {}): string => tr(getProfile().settings.uiLang, k, p);
@@ -79,21 +81,6 @@ function Head({ title, back }: { title: string; back: string }) {
   );
 }
 
-/** A choice that asks once more before it is done, in place. */
-function Sure({ label, ask, yes, cls = 'btn small ghost', testid, onYes }: { label: string; ask: string; yes: string; cls?: string; testid: string; onYes: () => void }) {
-  const [open, setOpen] = useState(false);
-  if (!open) return <button type="button" class={cls} onClick={() => setOpen(true)} data-testid={testid}>{label}</button>;
-  return (
-    <div class="card stud-sure" role="alertdialog" aria-label={ask}>
-      <p>{ask}</p>
-      <div class="row">
-        <button type="button" class="btn ghost small" onClick={() => setOpen(false)}>{T('s.cancel')}</button>
-        <button type="button" class="btn primary small" onClick={() => (setOpen(false), onYes())} data-testid={`${testid}-yes`}>{yes}</button>
-      </div>
-    </div>
-  );
-}
-
 /** End the class in hand and open its record. */
 export async function finishClass(): Promise<void> {
   const done = await classEnd();
@@ -115,6 +102,7 @@ export function Students({ id, cls }: { id?: string; cls?: string }) {
 }
 
 let said = ''; // kept over the reload of the content when the new student learns another language
+const saying = new Set<(m: string) => void>(); // the list on screen now: the reload can come before the message does
 function List() {
   const store = useStudents();
   const on = useClass();
@@ -123,7 +111,11 @@ function List() {
   const [copies, setCopies] = useState(0); // copies saved or loaded with the buttons below: the reminder looks again
   const [saves, setSaves] = useState(0); // and those saved from the reminder, which says so itself
   const [msg, setMsg] = useState(said);
-  useEffect(() => void (said = ''), []);
+  useEffect(() => {
+    said = '';
+    saying.add(setMsg);
+    return () => void saying.delete(setMsg);
+  }, []);
   const [wants, setWants] = useState<{ id: string; start: boolean } | null>(null); // a class is on with somebody else
   const load = () => void Promise.all(store.list.map(async (s) => [s.id, (await classesOf(s.id))[0]] as const)).then((all) => setLast(Object.fromEntries(all)));
   useEffect(load, [store.list.length, !!on]);
@@ -136,6 +128,7 @@ function List() {
       go(href.home());
     } else setMsg((said = T('s.switched', { name: shownName(activeStudent()) })));
   };
+  const [progress, setProgress] = useState<Backup | null>(null);
   const openClass = async () => {
     const f = await chooseFile();
     if (f) receive(readBundle(await f.text()));
@@ -143,8 +136,16 @@ function List() {
   const openCopy = async () => {
     const f = await chooseFile();
     if (!f) return;
-    const c = readCopy(await f.text());
-    if (!c) return setMsg(T('s.bad_file'));
+    const text = await f.text();
+    const c = readCopy(text);
+    if (!c) {
+      try {
+        setProgress(parseBackup(text)); // one student's progress: the card below asks whose
+        return setMsg('');
+      } catch (e) {
+        return setMsg((e as Error).message === 'too-new' ? t('settings.backup.err.too-new') : T('s.bad_file'));
+      }
+    }
     const n = await loadCopy(c, addFrom);
     setMsg(T('s.restored', { n }));
     setCopies((k) => k + 1);
@@ -192,6 +193,18 @@ function List() {
         })}
       </ul>
       {adding ? <AddStudent onDone={() => setAdding(false)} /> : <button type="button" class="btn primary wide" onClick={() => setAdding(true)} data-testid="student-add">＋ {T('s.add')}</button>}
+      <section class="card" data-testid="progress-files">
+        <h2>📂 {t('pf.title')}</h2>
+        <p class="muted small">{t('pf.lead')}</p>
+        {progress ? (
+          <LoadProgress file={progress} onDone={(text) => { setProgress(null); setCopies((k) => k + 1); if (text) { if (saying.size) saying.forEach((show) => show(text)); else said = text; } load(); }} />
+        ) : (
+          <div class="row">
+            <button type="button" class="btn small" onClick={() => void openCopy()} data-testid="progress-open">⬆️ {t('pf.open')}</button>
+            <UndoProgress version={copies} onDone={setMsg} />
+          </div>
+        )}
+      </section>
       <section class="card">
         <div class="row">
           <button type="button" class="btn small" onClick={() => void openClass()} data-testid="class-file-in">📥 {T('x.open_file')}</button>
@@ -209,6 +222,10 @@ async function saveCopy(): Promise<boolean> {
   const ok = await deliver(`hanashishou-students_${c.savedAt.slice(0, 10)}.json`, JSON.stringify(c), 'application/json');
   if (ok) await noteCopied(c);
   return ok;
+}
+/** One student's progress, for their own device. */
+async function saveProgress(x: StudentMeta): Promise<void> {
+  await deliver(progressName(x.name), JSON.stringify(await makeProgress(x.id, __APP_VERSION__)), 'application/json');
 }
 /** The reminder that some classes are in no saved copy yet; nothing when all are, or on a device without students. */
 function CopyReminder({ version, onSaved }: { version: unknown; onSaved?: () => void }) {
@@ -376,6 +393,7 @@ function StudentPage({ x }: { x: StudentMeta }) {
             <button type="submit" class="btn small primary">{T('s.save')}</button>
           </form>
         )}
+        <button type="button" class="btn small" onClick={() => void saveProgress(x)} data-testid="progress-save">⬇️ {t('pf.save')}</button>
         {x.id !== ME && x.id !== store.active && (
           <Sure label={`🗑 ${T('s.delete')}`} ask={T('s.delete_ask', { name: x.name, n: classes?.length ?? 0 })} yes={T('s.delete')} testid="student-delete" onYes={() => void deleteStudent(x.id).then((ok) => (ok ? dropClasses(x.id) : undefined)).then(() => go(studentsHref()))} />
         )}
