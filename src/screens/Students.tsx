@@ -64,7 +64,7 @@ function chooseFile(): Promise<File | undefined> {
   });
 }
 
-function useStudents() {
+export function useStudents() {
   const [, tick] = useState(0);
   useEffect(() => onStudents(() => tick((n) => n + 1)), []);
   return students();
@@ -547,10 +547,64 @@ export function ClassIn() {
 // ---------- the bar while a class is on ----------
 
 /** Whose turn it is, on Home: only on a device with students. */
-export function StudentChip() {
-  const store = useStudents();
-  if (store.list.length < 2) return null;
-  return <a class="chip stud-who" href={studentsHref()} data-flag-skip data-testid="home-who">👤 {shownName(activeStudent())}</a>;
+let landed = false; // a switch was made on Home: the focus goes back to the name, also after the reload another language brings
+/**
+ * The top of Home: 👥 the Students page, there from the start; and once there are students, 👤 whose turn it is. A tap on the name opens the
+ * others, and a tap on one switches there and then (Sam, 30 Dec 2026: «Add the quick switch»). A class that is on is ended first, on the
+ * teacher's word, so its record stays with its own student.
+ */
+export function HomeStudents() {
+  const { active, list } = useStudents();
+  const [open, setOpen] = useState(false);
+  const [wants, setWants] = useState<string | null>(null);
+  const who = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (landed) who.current?.focus();
+    landed = false;
+  }, [active]);
+  const shut = () => (setOpen(false), setWants(null));
+  const take = async (id: string, sure = false) => {
+    if (id === active) return shut();
+    const on = classNow();
+    if (on && on.slot !== id) {
+      if (!sure) return setWants(id);
+      await classEnd();
+    }
+    shut();
+    landed = true;
+    await switchStudent(id);
+  };
+  return (
+    <>
+      <a class="icon-btn home-students" href={studentsHref()} aria-label={T('s.title')} title={T('s.title')} data-testid="home-students-top">👥</a>
+      {list.length > 1 && (
+        <div class="stud-switch" data-flag-skip onKeyDown={(e) => e.key === 'Escape' && (shut(), who.current?.focus())}>
+          <button type="button" ref={who} class="chip stud-who" aria-expanded={open} onClick={() => (open ? shut() : setOpen(true))} data-testid="home-who">
+            👤 {shownName(activeStudent())} <span aria-hidden="true">{open ? '▴' : '▾'}</span>
+          </button>
+          {open && (
+            <div class="card" role="group" aria-label={T('s.title')} data-testid="home-switch">
+              {wants ? (
+                <>
+                  <p role="alert">{T('c.switch_ends', { name: shownNameOf(classNow()?.slot ?? ME) })}</p>
+                  <div class="row">
+                    <button type="button" class="btn ghost small" onClick={() => setWants(null)}>{T('s.cancel')}</button>
+                    <button type="button" class="btn primary small" onClick={() => void take(wants, true)} data-testid="home-switch-ends">{T('c.end')}</button>
+                  </div>
+                </>
+              ) : (
+                list.map((s) => (
+                  <button type="button" key={s.id} class="btn stud-to" aria-current={s.id === active ? 'true' : undefined} onClick={() => void take(s.id)} data-testid="home-switch-to">
+                    <span class="stud-name">{shownName(s)}</span> {s.id === active && <span class="chip on">{T('s.on_now')}</span>}
+                  </button>
+                ))
+              )}
+            </div>
+          )}
+        </div>
+      )}
+    </>
+  );
 }
 
 export function RecBar() {

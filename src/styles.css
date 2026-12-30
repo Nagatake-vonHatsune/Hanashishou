@@ -1329,7 +1329,13 @@ mark.focus-sound { font-weight: 700; }
 .rec-bar ~ .play { height: calc(100dvh - 46px - env(safe-area-inset-top)); }
 .rec-bar ~ .app-main .exam-bar, .rec-bar ~ .app-main .browse-filters { top: calc(46px + env(safe-area-inset-top)); }
 .rec-dot { color: var(--accent-text); }
-.stud-who { align-self: center; text-decoration: none; }
+.home { position: relative; }
+.home-students { position: absolute; top: calc(12px + env(safe-area-inset-top)); right: 12px; min-width: 44px; min-height: 44px; border: 1px solid var(--line); background: var(--surface); }
+.stud-switch { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.stud-switch .card { width: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; }
+.stud-who { min-height: 36px; padding: 4px 14px; font-size: 0.95rem; max-width: 100%; overflow-wrap: anywhere; }
+.stud-to { display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left; }
+.stud-to[aria-current] { border-color: var(--accent); }
 .stud-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .stud-row { display: flex; flex-direction: column; gap: 8px; }
 .stud-row.active { border-color: var(--accent); }
