@@ -3,6 +3,8 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { classAnswer, classActivity, classAutoStart, classCover, classEnd, classesOf, classNow, classPause, classResult, classStart, loadClass, resetClass } from '../../src/classlog';
 import { classFocus, classMixed, itemWords } from '../../src/classlog/items';
 import { levelsFor, studentProgress } from '../../src/classlog/report';
+import { fingerprint, markOf, notCopied, withLoaded } from '../../src/classrecord/copied';
+import { newRecord, type ClassRecord } from '../../src/classrecord/format';
 import { readBundle, bundle, packRecords, unpackRecords } from '../../src/classrecord/link';
 import { classDoc, type Block } from '../../src/classrecord/report';
 import type { MixedQuestion } from '../../src/exam/mixed';
@@ -10,7 +12,7 @@ import type { LessonItem, TaskItem } from '../../src/focus/types';
 import { parseRoute } from '../../src/app/hooks';
 import { freshData, getProfile, replaceProfile, update } from '../../src/store';
 import {
-  activeStudent, addStudent, deleteStudent, kv, loadCopy, loadStudents, makeCopy, ME, readCopy, setSid, sidOf, studentData, students, switchStudent,
+  activeStudent, addStudent, classesNotCopied, deleteStudent, kv, loadCopy, loadStudents, makeCopy, ME, noteCopied, readCopy, reloadStudents, setSid, sidOf, studentData, students, switchStudent,
 } from '../../src/store/students';
 import { addFrom } from '../../src/classlog';
 
@@ -202,5 +204,42 @@ describe('to Kata-Kata and the reports', () => {
     expect(parseRoute('#/students')).toEqual({ name: 'students', id: undefined, cls: undefined });
     expect(parseRoute('#/students/s-1/c-2')).toEqual({ name: 'students', id: 's-1', cls: 'c-2' });
     expect(parseRoute('#/class-in?d=zabc')).toEqual({ name: 'classin' });
+  });
+});
+
+describe('the reminder to save a copy', () => {
+  const rec = (id: string, app: ClassRecord['app'] = 'hanashishou', note?: string): ClassRecord => ({ ...newRecord({ app, lang: 'ms', sid: 'p1' }, T0), id, ...(note ? { note } : {}) });
+  it('counts the classes of this app that no copy holds as they are now', () => {
+    const mark = markOf([{ id: 'a', classes: [rec('1'), rec('2')] }], '2026-12-30T00:00:00.000Z');
+    expect(notCopied(undefined, [{ id: 'a', classes: [rec('1'), rec('x', 'katakata')] }], 'hanashishou')).toBe(1);
+    expect(notCopied(mark, [{ id: 'a', classes: [rec('1'), rec('2')] }], 'hanashishou')).toBe(0);
+    expect(notCopied(mark, [{ id: 'a', classes: [rec('1', 'hanashishou', 'A note'), rec('2'), rec('3')] }], 'hanashishou')).toBe(2);
+  });
+  it('knows a class again whatever the order of its fields, and one loaded from a file', () => {
+    const r = rec('1', 'hanashishou', 'A note');
+    const turned = Object.fromEntries(Object.entries(r).reverse()) as unknown as ClassRecord;
+    expect(fingerprint(turned)).toBe(fingerprint(r));
+    expect(notCopied(withLoaded(undefined, [{ id: 'a', classes: [turned] }]), [{ id: 'a', classes: [r] }], 'hanashishou')).toBe(0);
+  });
+  it('shows after a class with a student, goes with a saved copy, and comes back with a new note; without students there is none', async () => {
+    await kv.del('copied');
+    await kv.set(`classes:${ME}`, [rec('me')]);
+    expect(await classesNotCopied(classesOf)).toBe(0);
+    const a = await addStudent('Student A', 'ms', 2);
+    await kv.del(`classes:${ME}`);
+    await kv.set(`classes:${a.id}`, [rec('1')]);
+    expect(await classesNotCopied(classesOf)).toBe(1);
+    const copy = await makeCopy(classesOf);
+    expect(await classesNotCopied(classesOf)).toBe(1); // made is not saved
+    await noteCopied(copy);
+    expect(await classesNotCopied(classesOf)).toBe(0);
+    await kv.set(`classes:${a.id}`, [rec('1', 'hanashishou', 'More')]);
+    expect(await classesNotCopied(classesOf)).toBe(1);
+    // Loaded on another device: what came from the file is in a file.
+    await Promise.all(['students', 'copied', `classes:${a.id}`].map((k) => kv.del(k)));
+    await reloadStudents();
+    await loadCopy(readCopy(JSON.stringify(copy))!, addFrom);
+    expect((await classesOf(a.id)).length).toBe(1);
+    expect(await classesNotCopied(classesOf)).toBe(0);
   });
 });

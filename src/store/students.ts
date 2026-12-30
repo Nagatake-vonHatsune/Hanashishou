@@ -3,7 +3,8 @@
 // with the list of students. The device's own learner is «me», the default, so a device that never adds a student is as it was before.
 // What belongs to the device stays when students change: how the app looks and sounds, and the class view.
 import { createStore, del, get, set } from 'idb-keyval';
-import { newId } from '../classrecord/format';
+import { markOf, notCopied, withLoaded, type CopyMark, type StudentClasses } from '../classrecord/copied';
+import { cleanRecords, newId, type ClassRecord } from '../classrecord/format';
 import type { Band, TargetLang } from '../content/types';
 import { freshData, getProfile, learn, loadProfile, profileData, replaceProfile, type ProfileData, type Settings } from './index';
 
@@ -217,6 +218,7 @@ export function readCopy(text: string): StudentsCopy | null {
  *  both moved on cannot be made one. The device's own learner is taken from the copy only where this device's has done nothing yet. */
 export async function loadCopy(c: StudentsCopy, addClasses: (id: string, classes: unknown) => Promise<void>): Promise<number> {
   let n = 0;
+  const inFile: StudentClasses = [];
   for (const s of c.students) {
     const here = students().list.find((x) => (s.meta.id === ME ? x.id === ME : x.id === s.meta.id || (!!s.meta.sid && x.sid === s.meta.sid)));
     let id = here?.id;
@@ -232,12 +234,27 @@ export async function loadCopy(c: StudentsCopy, addClasses: (id: string, classes
       }
     }
     await addClasses(id, s.classes);
+    inFile.push({ id, classes: cleanRecords(s.classes) });
   }
+  await kv.set(MARK, withLoaded(await copyMark(), inFile));
   refresh();
   await persist();
   emit();
   return n;
 }
+// ---------- the reminder after a class: which classes are in no saved copy yet (src/classrecord/copied.ts) ----------
+
+const MARK = 'copied';
+export const copyMark = async (): Promise<CopyMark | undefined> => kv.get<CopyMark>(MARK).catch(() => undefined);
+/** The copy was saved (or shared): its classes are safe. */
+export const noteCopied = (c: StudentsCopy): Promise<void> => kv.set(MARK, markOf(c.students.map((s) => ({ id: s.meta.id, classes: s.classes as ClassRecord[] })), c.savedAt));
+/** How many classes no saved copy holds; none on a device without students. */
+export async function classesNotCopied(classesOf: (id: string) => Promise<ClassRecord[]>): Promise<number> {
+  const list = students().list;
+  if (!list.some((x) => x.id !== ME)) return 0;
+  return notCopied(await copyMark(), await Promise.all(list.map(async (x) => ({ id: x.id, classes: await classesOf(x.id) }))), 'hanashishou');
+}
+
 const untouched = (d: ProfileData): boolean => !d.history.length && !Object.keys(d.scenes).length && !Object.keys(d.vocab).length && !Object.keys(d.focus?.units ?? {}).length && !d.levelChecks.length && !d.mistakes.length;
 
 /** For tests: forget the cached list, as a reload does. */

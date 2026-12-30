@@ -168,6 +168,20 @@ try {
   await page.getByTestId('class-next').fill('The next scene');
   await page.getByTestId('class-next').blur();
   await page.waitForFunction(() => document.querySelector('[data-testid=report-view]').textContent.includes('The next scene'));
+  // The reminder to save a copy.
+  await page.locator('.copy-save').waitFor();
+  check((await page.locator('.copy-card').innerText()).includes('yet: 1'), 'the class is in no saved copy yet, and its page says so');
+  await shot(page, 'copy-reminder-1280');
+  const first = JSON.parse(fs.readFileSync(await download(page, page.locator('.copy-save')), 'utf8'));
+  await page.locator('.copy-card.done').waitFor();
+  check(first.students.some((s) => s.classes.some((r) => r.next === 'The next scene')) && !(await page.locator('.copy-save').count()), 'one press saves the copy of everyone, and the reminder is over');
+  await page.getByTestId('class-next').fill('The next scene again');
+  await page.getByTestId('class-next').blur();
+  await page.locator('.copy-save').waitFor();
+  await download(page, page.locator('.copy-save'));
+  await page.locator('.copy-card.done').waitFor();
+  check(true, 'a note added later is not in that copy: the reminder is back until it is saved');
+  await page.waitForFunction(() => document.querySelector('[data-testid=report-view]').textContent.includes('scene again'));
   const brief = await page.getByTestId('report-view').innerText();
   await page.getByTestId('report-detailed').click();
   await page.waitForFunction((n) => document.querySelector('[data-testid=report-view]').innerText.length !== n, brief.length);
@@ -249,6 +263,8 @@ try {
   // A copy of everyone, then Student B is deleted.
   await to(page, '#/students');
   await page.getByTestId('students').waitFor();
+  await page.waitForFunction(() => document.querySelector('[data-testid=students-copied]').textContent.includes('Last copy'));
+  check((await page.locator('.copy-card').count()) === 0, 'every class taught here is in a copy, so the list only says when it was saved');
   const copy = JSON.parse(fs.readFileSync(await download(page, 'students-copy'), 'utf8'));
   check(copy.students.length === 3 && copy.students.some((s) => s.classes.length === 2), 'the copy has every student with their classes');
   await to(page, `#/students/${idB}`);
