@@ -39,13 +39,13 @@ try {
   const online = [];
   page.on('requestfailed', (r) => online.push(r.url()));
   await page.reload();
-  // First run: the comfort check, one setting at a time, then the voice check.
+  // First run: the languages, then the level, the sound and how to start.
   await page.getByTestId('comfort').waitFor({ timeout: 5000 });
   for (let i = 0; i < 8 && (await page.getByTestId('comfort').isVisible().catch(() => false)); i++) {
-    if (i === 1) await page.screenshot({ path: 'test-results/01b-comfort-text-size.png' });
     await page.getByTestId('comfort-next').click();
   }
   await page.getByTestId('onboarding-done').click();
+  await page.getByTestId('home-all').click();
   await page.screenshot({ path: 'test-results/02-home.png' });
 
   // 3. Play every episode offline: always take the first option; wrong options are once-only, so loops resolve.
@@ -772,7 +772,7 @@ try {
   await page.getByRole('button', { name: 'Reset progress' }).click();
   await page.getByRole('button', { name: 'Yes, delete everything' }).click();
   await page.evaluate(() => (location.hash = '#/'));
-  await page.getByTestId('comfort-skip').click();
+  await page.getByTestId('comfort-next').click();
   await page.getByTestId('onboarding-done').click();
   await page.getByTestId('start-first').waitFor();
   if (await page.getByTestId('continue-save').count()) throw new Error('save survived reset');

@@ -143,6 +143,7 @@ async function runInner(browser, cfg, setPage) {
   await page.getByTestId('comfort').waitFor({ timeout: 8000 });
   for (let i = 0; i < 8 && (await page.getByTestId('comfort').isVisible().catch(() => false)); i++) await page.getByTestId('comfort-next').click();
   await page.getByTestId('onboarding-done').click();
+  await page.getByTestId('home-all').click();
   await page.getByTestId('start-first').waitFor();
 
   // Class view, from the Focus home.

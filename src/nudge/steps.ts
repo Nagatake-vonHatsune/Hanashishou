@@ -84,6 +84,9 @@ function rolePlayStep(now: HTMLElement): NudgeStep | null {
 }
 
 export function nextStep(root: ParentNode = document): NudgeStep | null {
+  // The first visit's Home: the way in.
+  const start = all(root, '.home-first .menu .btn.primary')[0];
+  if (start) return { els: [start], text: t('nudge.start'), chars: 0 };
   const play = all(root, '.play')[0];
   if (play) return sceneStep(play);
   const turn = all(root, '[data-testid=arena-turn]')[0];

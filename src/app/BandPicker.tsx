@@ -7,7 +7,8 @@ import { initialLevel } from '../level';
 import { useProfile } from './hooks';
 import { BANDS, type Band } from '../content/types';
 
-export function BandPicker() {
+/** `short` (the first visit): the note on where the equivalents come from folds away. */
+export function BandPicker({ short = false }: { short?: boolean }) {
   const profile = useProfile();
   const target = currentTarget();
   const pick = (b: Band) => {
@@ -32,7 +33,11 @@ export function BandPicker() {
           </span>
         </button>
       ))}
-      <p class="muted small band-note">{t('band.equiv.note')}</p>
+      {short ? (
+        <details class="small"><summary>{t('welcome.levels')}</summary><p class="muted band-note">{t('band.equiv.note')}</p></details>
+      ) : (
+        <p class="muted small band-note">{t('band.equiv.note')}</p>
+      )}
     </div>
   );
 }

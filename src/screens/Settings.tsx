@@ -1,5 +1,5 @@
 import { useRef, useState } from 'preact/hooks';
-import { href, useProfile } from '../app/hooks';
+import { go, href, useProfile } from '../app/hooks';
 import { OptionRows } from '../app/OptionRows';
 import { BandPicker } from '../app/BandPicker';
 import { sayCheck, voiceSetting } from '../app/say';
@@ -94,6 +94,7 @@ export function Settings() {
               class="btn danger"
               onClick={async () => {
                 await resetProgress();
+                go(href.home()); // the first visit starts from the top
                 setConfirmReset(false);
               }}
             >
