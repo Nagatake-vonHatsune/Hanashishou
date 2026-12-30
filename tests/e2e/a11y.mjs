@@ -52,6 +52,8 @@ const SCREENS = [
   ['report', '#/progress/report'],
   ['focus', '#/focus'],
   ['focus-tenses', '#/focus/tenses'],
+  ['topic-home', '#/focus/topic/tenses'],
+  ['topic-section', '#/focus/topic/tenses/past-perfect'],
   ['focus-sounds', '#/focus/sounds?mode=2'],
   ['focus-lesson', '#/focus/lesson/tenses-lesson'],
   ['exam', '#/exam'],

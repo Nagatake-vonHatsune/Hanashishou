@@ -11,7 +11,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Kind | Questions | Concepts | Fewest per concept | Below 6 (allowlisted) |
 |---|---:|---:|---:|---:|
-| Focus grammar packs and trouble spots | 2286 | 206 | 6 | 0 (0) |
+| Focus grammar packs and trouble spots | 2436 | 226 | 6 | 0 (0) |
 | Lesson items | 1550 | 27 | 23 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
 | Exam practice (reading and listening) | 1872 | 77 | 6 | 0 (0) |
@@ -19,7 +19,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **7534** | **639** | | |
+| **All** | **7684** | **659** | | |
 
 ## Allowlist
 
@@ -226,6 +226,26 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `sounds:mixed` | English | 8 |
 | `sounds:th` | English | 12 |
 | `sounds:th_voiced` | English | 6 |
+| `tense-advanced:conditions` | English | 8 |
+| `tense-advanced:polite` | English | 7 |
+| `tense-advanced:reported` | English | 7 |
+| `tense-advanced:story` | English | 7 |
+| `tense-advanced:unreal` | English | 8 |
+| `tense-contrasts:across_time` | English | 10 |
+| `tense-contrasts:now` | English | 8 |
+| `tense-contrasts:past_two` | English | 7 |
+| `tense-contrasts:perfect_two` | English | 7 |
+| `tense-forms:future_continuous` | English | 6 |
+| `tense-forms:future_perfect_continuous` | English | 7 |
+| `tense-forms:going_to` | English | 8 |
+| `tense-forms:past_perfect` | English | 7 |
+| `tense-forms:past_perfect_continuous` | English | 7 |
+| `tense-forms:perfect_continuous` | English | 7 |
+| `tense-forms:present_continuous` | English | 8 |
+| `tense-forms:present_simple` | English | 8 |
+| `tense-forms:timetable` | English | 8 |
+| `tense-forms:used_to` | English | 8 |
+| `tense-forms:will` | English | 7 |
 | `tenses:future` | English | 12 |
 | `tenses:plans` | English | 10 |
 | `tenses:pp_ps` | English | 15 |

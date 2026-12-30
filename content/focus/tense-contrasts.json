@@ -1,0 +1,1877 @@
+{
+ "id": "tense-contrasts",
+ "kind": "grammar",
+ "icon": "⚖️",
+ "order": 1.2,
+ "title": {
+  "en": "Tenses side by side",
+  "ja": "時制をくらべる",
+  "ja_en": "Comparing tenses",
+  "ms": "Bandingkan kala"
+ },
+ "summary": {
+  "en": "Simple or continuous, continuous or perfect, and one verb taken through every tense.",
+  "ja": "単純形か進行形か、進行形か完了形か。1つの動詞を全部の時制で使う練習もあります。",
+  "ja_en": "Simple or continuous, continuous or perfect. There is also practice using one verb in all the tenses.",
+  "ms": "Simple atau continuous, continuous atau perfect, dan satu kata kerja dalam semua kala."
+ },
+ "topics": {
+  "now": {
+   "en": "Present simple or continuous",
+   "ja": "現在形か現在進行形か",
+   "ja_en": "Present tense or present continuous",
+   "ms": "Present simple atau continuous"
+  },
+  "perfect_two": {
+   "en": "Present perfect: simple or continuous",
+   "ja": "現在完了形か現在完了進行形か",
+   "ja_en": "Present perfect or present perfect continuous",
+   "ms": "Present perfect: simple atau continuous"
+  },
+  "past_two": {
+   "en": "Past simple or past perfect",
+   "ja": "過去形か過去完了形か",
+   "ja_en": "Past tense or past perfect",
+   "ms": "Past simple atau past perfect"
+  },
+  "across_time": {
+   "en": "One verb in every tense",
+   "ja": "1つの動詞を全部の時制で",
+   "ja_en": "One verb in all the tenses",
+   "ms": "Satu kata kerja dalam semua kala"
+  }
+ },
+ "items": [
+  {
+   "id": "tc-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "now",
+   "context": "Two facts about a colleague",
+   "prompt": "Ms Goh ___ in sales, but this month she is helping the finance team.",
+   "options": [
+    {
+     "text": "works",
+     "meaning": {
+      "en": "works = something repeated, a fact or a state.",
+      "ja": "works ＝ くり返すこと・事実・状態。",
+      "ja_en": "works = something repeated, a fact or a state.",
+      "ms": "works = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "“in sales” points to something repeated, a fact or a state, so use the present simple.",
+      "ja": "「in sales」から、くり返すこと・事実・状態だとわかります。現在形を使います。",
+      "ja_en": "From \"in sales\", we know it is something repeated, a fact or a state. Use the present tense.",
+      "ms": "“in sales” menunjukkan perkara yang berulang, fakta atau keadaan, jadi gunakan present simple."
+     }
+    },
+    {
+     "text": "is working",
+     "meaning": {
+      "en": "is working = something in progress now or around now.",
+      "ja": "is working ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "is working = something in progress now or these days.",
+      "ms": "is working = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “in sales”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「in sales」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"in sales\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “in sales”."
+     }
+    },
+    {
+     "text": "work",
+     "meaning": {
+      "en": "work = not a correct form here.",
+      "ja": "work ＝ ここでは正しくない形。",
+      "ja_en": "work = a form that is not correct here.",
+      "ms": "work = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "The verb must match the person: it works, they work.",
+      "ja": "動詞は主語に合わせます（it works, they work）。",
+      "ja_en": "The verb matches the subject (it works, they work).",
+      "ms": "Kata kerja mesti sepadan dengan subjek: it works, they work."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Present simple: usually or always. Present continuous: now, or only for a while. Verbs for states (know, need, want, understand) stay simple.",
+    "ja": "現在形は「ふだん・いつも」、現在進行形は「今・一時的」です。状態を表す動詞（know, need, want, understand）はふつう進行形にしません。",
+    "ja_en": "The present tense is \"usually, always\" and the present continuous is \"now, temporary\". State verbs (know, need, want, understand) are not usually put in the continuous.",
+    "ms": "Present simple: biasanya atau sentiasa. Present continuous: sekarang, atau untuk sementara sahaja. Kata kerja keadaan (know, need, want, understand) kekal simple."
+   }
+  },
+  {
+   "id": "tc-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "now",
+   "context": "Small talk at a trade fair",
+   "prompt": "A: What ___?\nB: I'm an accountant.",
+   "options": [
+    {
+     "text": "do you do",
+     "meaning": {
+      "en": "do you do = something repeated, a fact or a state.",
+      "ja": "do you do ＝ くり返すこと・事実・状態。",
+      "ja_en": "do you do = something repeated, a fact or a state.",
+      "ms": "do you do = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "“I'm an accountant” points to something repeated, a fact or a state, so use the present simple.",
+      "ja": "「I'm an accountant」から、くり返すこと・事実・状態だとわかります。現在形を使います。",
+      "ja_en": "From \"I'm an accountant\", we know it is something repeated, a fact or a state. Use the present tense.",
+      "ms": "“I'm an accountant” menunjukkan perkara yang berulang, fakta atau keadaan, jadi gunakan present simple."
+     }
+    },
+    {
+     "text": "are you doing",
+     "meaning": {
+      "en": "are you doing = something in progress now or around now.",
+      "ja": "are you doing ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "are you doing = something in progress now or these days.",
+      "ms": "are you doing = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “I'm an accountant”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「I'm an accountant」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"I'm an accountant\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “I'm an accountant”."
+     }
+    },
+    {
+     "text": "you do",
+     "meaning": {
+      "en": "you do = not a correct form here.",
+      "ja": "you do ＝ ここでは正しくない形。",
+      "ja_en": "you do = a form that is not correct here.",
+      "ms": "you do = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "In a question, the helper word comes before the person.",
+      "ja": "疑問文では、助動詞が主語の前に来ます。",
+      "ja_en": "In a question, the auxiliary comes before the subject.",
+      "ms": "Dalam soalan, kata bantu datang sebelum subjek."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Present simple: usually or always. Present continuous: now, or only for a while. Verbs for states (know, need, want, understand) stay simple.",
+    "ja": "現在形は「ふだん・いつも」、現在進行形は「今・一時的」です。状態を表す動詞（know, need, want, understand）はふつう進行形にしません。",
+    "ja_en": "The present tense is \"usually, always\" and the present continuous is \"now, temporary\". State verbs (know, need, want, understand) are not usually put in the continuous.",
+    "ms": "Present simple: biasanya atau sentiasa. Present continuous: sekarang, atau untuk sementara sahaja. Kata kerja keadaan (know, need, want, understand) kekal simple."
+   }
+  },
+  {
+   "id": "tc-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "now",
+   "context": "Asking for help with a form",
+   "sentence": "Sorry, I [am not understanding] question 4.",
+   "options": [
+    {
+     "text": "don't understand",
+     "meaning": {
+      "en": "don't understand = a state, not an action (know, want, need).",
+      "ja": "don't understand ＝ 動作ではなく状態（know, want, need など）。",
+      "ja_en": "don't understand = a state, not an action (know, want, need, etc.).",
+      "ms": "don't understand = keadaan, bukan tindakan (know, want, need)."
+     },
+     "why": {
+      "en": "“understand” names a state, not an action, so it does not take -ing here.",
+      "ja": "「understand」は動作ではなく状態を表すので、ここでは -ing の形にしません。",
+      "ja_en": "\"understand\" expresses a state, not an action, so it is not put in the -ing form here.",
+      "ms": "“understand” ialah keadaan, bukan tindakan, jadi tidak menggunakan -ing di sini."
+     }
+    },
+    {
+     "text": "don't understood",
+     "meaning": {
+      "en": "don't understood = not a correct form here.",
+      "ja": "don't understood ＝ ここでは正しくない形。",
+      "ja_en": "don't understood = a form that is not correct here.",
+      "ms": "don't understood = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After do, did, will or to, the verb stays plain.",
+      "ja": "do, did, will, to の後は動詞の原形です。",
+      "ja_en": "After do, did, will, to comes the plain verb.",
+      "ms": "Selepas do, did, will atau to, kata kerja kekal dalam bentuk dasar."
+     }
+    },
+    {
+     "text": "am not understand",
+     "meaning": {
+      "en": "am not understand = not a correct form here.",
+      "ja": "am not understand ＝ ここでは正しくない形。",
+      "ja_en": "am not understand = a form that is not correct here.",
+      "ms": "am not understand = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "corrected": "Sorry, I don't understand question 4.",
+   "rule": {
+    "en": "Present simple: usually or always. Present continuous: now, or only for a while. Verbs for states (know, need, want, understand) stay simple.",
+    "ja": "現在形は「ふだん・いつも」、現在進行形は「今・一時的」です。状態を表す動詞（know, need, want, understand）はふつう進行形にしません。",
+    "ja_en": "The present tense is \"usually, always\" and the present continuous is \"now, temporary\". State verbs (know, need, want, understand) are not usually put in the continuous.",
+    "ms": "Present simple: biasanya atau sentiasa. Present continuous: sekarang, atau untuk sementara sahaja. Kata kerja keadaan (know, need, want, understand) kekal simple."
+   }
+  },
+  {
+   "id": "tc-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "now",
+   "context": "Choosing a shipping label",
+   "prompt": "This box ___ 12 kilos, so we need the bigger label.",
+   "options": [
+    {
+     "text": "weighs",
+     "meaning": {
+      "en": "weighs = a state, not an action (know, want, need).",
+      "ja": "weighs ＝ 動作ではなく状態（know, want, need など）。",
+      "ja_en": "weighs = a state, not an action (know, want, need, etc.).",
+      "ms": "weighs = keadaan, bukan tindakan (know, want, need)."
+     },
+     "why": {
+      "en": "“weigh” names a state, not an action, so it does not take -ing here.",
+      "ja": "「weigh」は動作ではなく状態を表すので、ここでは -ing の形にしません。",
+      "ja_en": "\"weigh\" expresses a state, not an action, so it is not put in the -ing form here.",
+      "ms": "“weigh” ialah keadaan, bukan tindakan, jadi tidak menggunakan -ing di sini."
+     }
+    },
+    {
+     "text": "is weighing",
+     "meaning": {
+      "en": "is weighing = something in progress now or around now.",
+      "ja": "is weighing ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "is weighing = something in progress now or these days.",
+      "ms": "is weighing = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “weigh”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「weigh」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"weigh\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “weigh”."
+     }
+    },
+    {
+     "text": "weigh",
+     "meaning": {
+      "en": "weigh = not a correct form here.",
+      "ja": "weigh ＝ ここでは正しくない形。",
+      "ja_en": "weigh = a form that is not correct here.",
+      "ms": "weigh = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "The verb must match the person: it works, they work.",
+      "ja": "動詞は主語に合わせます（it works, they work）。",
+      "ja_en": "The verb matches the subject (it works, they work).",
+      "ms": "Kata kerja mesti sepadan dengan subjek: it works, they work."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Present simple: usually or always. Present continuous: now, or only for a while. Verbs for states (know, need, want, understand) stay simple.",
+    "ja": "現在形は「ふだん・いつも」、現在進行形は「今・一時的」です。状態を表す動詞（know, need, want, understand）はふつう進行形にしません。",
+    "ja_en": "The present tense is \"usually, always\" and the present continuous is \"now, temporary\". State verbs (know, need, want, understand) are not usually put in the continuous.",
+    "ms": "Present simple: biasanya atau sentiasa. Present continuous: sekarang, atau untuk sementara sahaja. Kata kerja keadaan (know, need, want, understand) kekal simple."
+   }
+  },
+  {
+   "id": "tc-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "now",
+   "context": "Outside a manager's office",
+   "prompt": "Please don't go in yet. Mr Sim ___ about our offer.",
+   "options": [
+    {
+     "text": "is thinking",
+     "meaning": {
+      "en": "is thinking = something in progress now or around now.",
+      "ja": "is thinking ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "is thinking = something in progress now or these days.",
+      "ms": "is thinking = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "“don't go in yet” points to something in progress now or around now, so use the present continuous.",
+      "ja": "「don't go in yet」から、今、またはこのごろ進行中のことだとわかります。現在進行形を使います。",
+      "ja_en": "From \"don't go in yet\", we know it is something in progress now or these days. Use the present continuous.",
+      "ms": "“don't go in yet” menunjukkan perkara yang sedang berlaku sekarang atau sekitar masa ini, jadi gunakan present continuous."
+     }
+    },
+    {
+     "text": "thinks",
+     "meaning": {
+      "en": "thinks = something repeated, a fact or a state.",
+      "ja": "thinks ＝ くり返すこと・事実・状態。",
+      "ja_en": "thinks = something repeated, a fact or a state.",
+      "ms": "thinks = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “don't go in yet”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「don't go in yet」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"don't go in yet\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “don't go in yet”."
+     }
+    },
+    {
+     "text": "thought",
+     "meaning": {
+      "en": "thought = something finished at a past time.",
+      "ja": "thought ＝ 過去のある時に終わったこと。",
+      "ja_en": "thought = something that finished at some time in the past.",
+      "ms": "thought = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "The past simple is for something finished at a past time. That does not fit “don't go in yet”.",
+      "ja": "過去形は過去のある時に終わったことに使います。「don't go in yet」とは合いません。",
+      "ja_en": "The past tense is used for something that finished at some time in the past. It does not fit \"don't go in yet\".",
+      "ms": "Past simple digunakan untuk perkara yang tamat pada masa lampau. Itu tidak sesuai dengan “don't go in yet”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Present simple: usually or always. Present continuous: now, or only for a while. Verbs for states (know, need, want, understand) stay simple.",
+    "ja": "現在形は「ふだん・いつも」、現在進行形は「今・一時的」です。状態を表す動詞（know, need, want, understand）はふつう進行形にしません。",
+    "ja_en": "The present tense is \"usually, always\" and the present continuous is \"now, temporary\". State verbs (know, need, want, understand) are not usually put in the continuous.",
+    "ms": "Present simple: biasanya atau sentiasa. Present continuous: sekarang, atau untuk sementara sahaja. Kata kerja keadaan (know, need, want, understand) kekal simple."
+   }
+  },
+  {
+   "id": "tc-06",
+   "type": "fix",
+   "band": 3,
+   "topic": "now",
+   "context": "Planning the delivery team",
+   "sentence": "At the moment we [are needing] two more drivers.",
+   "options": [
+    {
+     "text": "need",
+     "meaning": {
+      "en": "need = a state, not an action (know, want, need).",
+      "ja": "need ＝ 動作ではなく状態（know, want, need など）。",
+      "ja_en": "need = a state, not an action (know, want, need, etc.).",
+      "ms": "need = keadaan, bukan tindakan (know, want, need)."
+     },
+     "why": {
+      "en": "“need” names a state, not an action, so it does not take -ing here.",
+      "ja": "「need」は動作ではなく状態を表すので、ここでは -ing の形にしません。",
+      "ja_en": "\"need\" expresses a state, not an action, so it is not put in the -ing form here.",
+      "ms": "“need” ialah keadaan, bukan tindakan, jadi tidak menggunakan -ing di sini."
+     }
+    },
+    {
+     "text": "needing",
+     "meaning": {
+      "en": "needing = not a correct form here.",
+      "ja": "needing ＝ ここでは正しくない形。",
+      "ja_en": "needing = a form that is not correct here.",
+      "ms": "needing = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "An -ing form needs am, is, are, was, were or been before it.",
+      "ja": "-ing の形の前には am, is, are, was, were, been のどれかが必要です。",
+      "ja_en": "Before an -ing form you need one of am, is, are, was, were, been.",
+      "ms": "Bentuk -ing memerlukan am, is, are, was, were atau been sebelumnya."
+     }
+    },
+    {
+     "text": "are need",
+     "meaning": {
+      "en": "are need = not a correct form here.",
+      "ja": "are need ＝ ここでは正しくない形。",
+      "ja_en": "are need = a form that is not correct here.",
+      "ms": "are need = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "corrected": "At the moment we need two more drivers.",
+   "rule": {
+    "en": "Present simple: usually or always. Present continuous: now, or only for a while. Verbs for states (know, need, want, understand) stay simple.",
+    "ja": "現在形は「ふだん・いつも」、現在進行形は「今・一時的」です。状態を表す動詞（know, need, want, understand）はふつう進行形にしません。",
+    "ja_en": "The present tense is \"usually, always\" and the present continuous is \"now, temporary\". State verbs (know, need, want, understand) are not usually put in the continuous.",
+    "ms": "Present simple: biasanya atau sentiasa. Present continuous: sekarang, atau untuk sementara sahaja. Kata kerja keadaan (know, need, want, understand) kekal simple."
+   }
+  },
+  {
+   "id": "tc-07",
+   "type": "build",
+   "band": 3,
+   "topic": "now",
+   "context": "Sitting in a different place today",
+   "target": "I usually work upstairs, but I'm sitting here today.",
+   "distractors": [
+    "sit"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Present simple: usually or always. Present continuous: now, or only for a while. Verbs for states (know, need, want, understand) stay simple.",
+    "ja": "現在形は「ふだん・いつも」、現在進行形は「今・一時的」です。状態を表す動詞（know, need, want, understand）はふつう進行形にしません。",
+    "ja_en": "The present tense is \"usually, always\" and the present continuous is \"now, temporary\". State verbs (know, need, want, understand) are not usually put in the continuous.",
+    "ms": "Present simple: biasanya atau sentiasa. Present continuous: sekarang, atau untuk sementara sahaja. Kata kerja keadaan (know, need, want, understand) kekal simple."
+   }
+  },
+  {
+   "id": "tc-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "now",
+   "context": "A colleague notices a change",
+   "prompt": "You ___ very quiet today. Is something wrong?",
+   "options": [
+    {
+     "text": "are being",
+     "meaning": {
+      "en": "are being = behaviour just now, not the usual kind.",
+      "ja": "are being ＝ いつもとちがう、今だけのふるまい。",
+      "ja_en": "are being = behaviour only now, different from usual.",
+      "ms": "are being = tingkah laku pada masa ini sahaja, bukan yang biasa."
+     },
+     "why": {
+      "en": "“today” points to behaviour just now, not the usual kind, so use the present continuous of be.",
+      "ja": "「today」から、いつもとちがう、今だけのふるまいだとわかります。be の現在進行形を使います。",
+      "ja_en": "From \"today\", we know it is behaviour only now, different from usual. Use the present continuous of be.",
+      "ms": "“today” menunjukkan tingkah laku pada masa ini sahaja, bukan yang biasa, jadi gunakan present continuous bagi be."
+     }
+    },
+    {
+     "text": "being",
+     "meaning": {
+      "en": "being = not a correct form here.",
+      "ja": "being ＝ ここでは正しくない形。",
+      "ja_en": "being = a form that is not correct here.",
+      "ms": "being = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "An -ing form needs am, is, are, was, were or been before it.",
+      "ja": "-ing の形の前には am, is, are, was, were, been のどれかが必要です。",
+      "ja_en": "Before an -ing form you need one of am, is, are, was, were, been.",
+      "ms": "Bentuk -ing memerlukan am, is, are, was, were atau been sebelumnya."
+     }
+    },
+    {
+     "text": "have being",
+     "meaning": {
+      "en": "have being = not a correct form here.",
+      "ja": "have being ＝ ここでは正しくない形。",
+      "ja_en": "have being = a form that is not correct here.",
+      "ms": "have being = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After have, has or had, use the third form: done, gone, been.",
+      "ja": "have, has, had の後は過去分詞（done, gone, been）です。",
+      "ja_en": "After have, has, had comes the past participle (done, gone, been).",
+      "ms": "Selepas have, has atau had, gunakan bentuk ketiga: done, gone, been."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Present simple: usually or always. Present continuous: now, or only for a while. Verbs for states (know, need, want, understand) stay simple.",
+    "ja": "現在形は「ふだん・いつも」、現在進行形は「今・一時的」です。状態を表す動詞（know, need, want, understand）はふつう進行形にしません。",
+    "ja_en": "The present tense is \"usually, always\" and the present continuous is \"now, temporary\". State verbs (know, need, want, understand) are not usually put in the continuous.",
+    "ms": "Present simple: biasanya atau sentiasa. Present continuous: sekarang, atau untuk sementara sahaja. Kata kerja keadaan (know, need, want, understand) kekal simple."
+   }
+  },
+  {
+   "id": "tc-09",
+   "type": "choose",
+   "band": 3,
+   "topic": "perfect_two",
+   "context": "Halfway through a document",
+   "prompt": "I ___ your report. I'm on page 20, and it's very clear so far.",
+   "options": [
+    {
+     "text": "have been reading",
+     "meaning": {
+      "en": "have been reading = an action going on from before until now.",
+      "ja": "have been reading ＝ 前から今まで続いている動作。",
+      "ja_en": "have been reading = an action continuing from before until now.",
+      "ms": "have been reading = tindakan yang berterusan dari dahulu hingga sekarang."
+     },
+     "why": {
+      "en": "“I'm on page 20” points to an action going on from before until now, so use the present perfect continuous.",
+      "ja": "「I'm on page 20」から、前から今まで続いている動作だとわかります。現在完了進行形を使います。",
+      "ja_en": "From \"I'm on page 20\", we know it is an action continuing from before until now. Use the present perfect continuous.",
+      "ms": "“I'm on page 20” menunjukkan tindakan yang berterusan dari dahulu hingga sekarang, jadi gunakan present perfect continuous."
+     }
+    },
+    {
+     "text": "have read",
+     "meaning": {
+      "en": "have read = the time up to now: experience, result or amount.",
+      "ja": "have read ＝ 今までの経験・結果・量。",
+      "ja_en": "have read = experience, result or amount up to now.",
+      "ms": "have read = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “I'm on page 20”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「I'm on page 20」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"I'm on page 20\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “I'm on page 20”."
+     }
+    },
+    {
+     "text": "read",
+     "meaning": {
+      "en": "read = something repeated, a fact or a state.",
+      "ja": "read ＝ くり返すこと・事実・状態。",
+      "ja_en": "read = something repeated, a fact or a state.",
+      "ms": "read = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “I'm on page 20”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「I'm on page 20」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"I'm on page 20\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “I'm on page 20”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "have done looks at the result or how many. have been doing looks at the action itself, and it may not be finished. State verbs take have done.",
+    "ja": "have done は結果や数に、have been doing は動作そのものに注目します（まだ終わっていないこともあります）。状態を表す動詞は have done です。",
+    "ja_en": "have done focuses on the result or number, have been doing on the action itself (it may not be finished yet). State verbs take have done.",
+    "ms": "have done melihat hasil atau berapa banyak. have been doing melihat tindakan itu sendiri, dan ia mungkin belum selesai. Kata kerja keadaan menggunakan have done."
+   }
+  },
+  {
+   "id": "tc-10",
+   "type": "choose",
+   "band": 3,
+   "topic": "perfect_two",
+   "context": "Stock count in the storeroom",
+   "prompt": "I ___ forty boxes so far, so there are ten left.",
+   "options": [
+    {
+     "text": "have counted",
+     "meaning": {
+      "en": "have counted = the time up to now: experience, result or amount.",
+      "ja": "have counted ＝ 今までの経験・結果・量。",
+      "ja_en": "have counted = experience, result or amount up to now.",
+      "ms": "have counted = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "“forty boxes so far” points to the time up to now: experience, result or amount, so use the present perfect.",
+      "ja": "「forty boxes so far」から、今までの経験・結果・量だとわかります。現在完了形を使います。",
+      "ja_en": "From \"forty boxes so far\", we know it is experience, result or amount up to now. Use the present perfect.",
+      "ms": "“forty boxes so far” menunjukkan masa hingga sekarang: pengalaman, hasil atau jumlah, jadi gunakan present perfect."
+     }
+    },
+    {
+     "text": "have been counting",
+     "meaning": {
+      "en": "have been counting = an action going on from before until now.",
+      "ja": "have been counting ＝ 前から今まで続いている動作。",
+      "ja_en": "have been counting = an action continuing from before until now.",
+      "ms": "have been counting = tindakan yang berterusan dari dahulu hingga sekarang."
+     },
+     "why": {
+      "en": "The present perfect continuous is for an action going on from before until now. That does not fit “forty boxes so far”.",
+      "ja": "現在完了進行形は前から今まで続いている動作に使います。「forty boxes so far」とは合いません。",
+      "ja_en": "The present perfect continuous is used for an action continuing from before until now. It does not fit \"forty boxes so far\".",
+      "ms": "Present perfect continuous digunakan untuk tindakan yang berterusan dari dahulu hingga sekarang. Itu tidak sesuai dengan “forty boxes so far”."
+     }
+    },
+    {
+     "text": "count",
+     "meaning": {
+      "en": "count = something repeated, a fact or a state.",
+      "ja": "count ＝ くり返すこと・事実・状態。",
+      "ja_en": "count = something repeated, a fact or a state.",
+      "ms": "count = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “forty boxes so far”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「forty boxes so far」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"forty boxes so far\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “forty boxes so far”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "have done looks at the result or how many. have been doing looks at the action itself, and it may not be finished. State verbs take have done.",
+    "ja": "have done は結果や数に、have been doing は動作そのものに注目します（まだ終わっていないこともあります）。状態を表す動詞は have done です。",
+    "ja_en": "have done focuses on the result or number, have been doing on the action itself (it may not be finished yet). State verbs take have done.",
+    "ms": "have done melihat hasil atau berapa banyak. have been doing melihat tindakan itu sendiri, dan ia mungkin belum selesai. Kata kerja keadaan menggunakan have done."
+   }
+  },
+  {
+   "id": "tc-11",
+   "type": "fix",
+   "band": 3,
+   "topic": "perfect_two",
+   "context": "Email about a supplier",
+   "sentence": "We [have been knowing] this supplier since 2015.",
+   "options": [
+    {
+     "text": "have known",
+     "meaning": {
+      "en": "have known = the time up to now: experience, result or amount.",
+      "ja": "have known ＝ 今までの経験・結果・量。",
+      "ja_en": "have known = experience, result or amount up to now.",
+      "ms": "have known = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "“know” names a state, not an action, so it does not take -ing here.",
+      "ja": "「know」は動作ではなく状態を表すので、ここでは -ing の形にしません。",
+      "ja_en": "\"know\" expresses a state, not an action, so it is not put in the -ing form here.",
+      "ms": "“know” ialah keadaan, bukan tindakan, jadi tidak menggunakan -ing di sini."
+     }
+    },
+    {
+     "text": "are knowing",
+     "meaning": {
+      "en": "are knowing = something in progress now or around now.",
+      "ja": "are knowing ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "are knowing = something in progress now or these days.",
+      "ms": "are knowing = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “know”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「know」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"know\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “know”."
+     }
+    },
+    {
+     "text": "know",
+     "meaning": {
+      "en": "know = something repeated, a fact or a state.",
+      "ja": "know ＝ くり返すこと・事実・状態。",
+      "ja_en": "know = something repeated, a fact or a state.",
+      "ms": "know = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “know”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「know」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"know\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “know”."
+     }
+    }
+   ],
+   "corrected": "We have known this supplier since 2015.",
+   "rule": {
+    "en": "have done looks at the result or how many. have been doing looks at the action itself, and it may not be finished. State verbs take have done.",
+    "ja": "have done は結果や数に、have been doing は動作そのものに注目します（まだ終わっていないこともあります）。状態を表す動詞は have done です。",
+    "ja_en": "have done focuses on the result or number, have been doing on the action itself (it may not be finished yet). State verbs take have done.",
+    "ms": "have done melihat hasil atau berapa banyak. have been doing melihat tindakan itu sendiri, dan ia mungkin belum selesai. Kata kerja keadaan menggunakan have done."
+   }
+  },
+  {
+   "id": "tc-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "perfect_two",
+   "context": "Checking progress on a call list",
+   "prompt": "How many customers ___ today?",
+   "options": [
+    {
+     "text": "have you called",
+     "meaning": {
+      "en": "have you called = the time up to now: experience, result or amount.",
+      "ja": "have you called ＝ 今までの経験・結果・量。",
+      "ja_en": "have you called = experience, result or amount up to now.",
+      "ms": "have you called = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "“How many” points to the time up to now: experience, result or amount, so use the present perfect.",
+      "ja": "「How many」から、今までの経験・結果・量だとわかります。現在完了形を使います。",
+      "ja_en": "From \"How many\", we know it is experience, result or amount up to now. Use the present perfect.",
+      "ms": "“How many” menunjukkan masa hingga sekarang: pengalaman, hasil atau jumlah, jadi gunakan present perfect."
+     }
+    },
+    {
+     "text": "have you been calling",
+     "meaning": {
+      "en": "have you been calling = an action going on from before until now.",
+      "ja": "have you been calling ＝ 前から今まで続いている動作。",
+      "ja_en": "have you been calling = an action continuing from before until now.",
+      "ms": "have you been calling = tindakan yang berterusan dari dahulu hingga sekarang."
+     },
+     "why": {
+      "en": "The present perfect continuous is for an action going on from before until now. That does not fit “How many”.",
+      "ja": "現在完了進行形は前から今まで続いている動作に使います。「How many」とは合いません。",
+      "ja_en": "The present perfect continuous is used for an action continuing from before until now. It does not fit \"How many\".",
+      "ms": "Present perfect continuous digunakan untuk tindakan yang berterusan dari dahulu hingga sekarang. Itu tidak sesuai dengan “How many”."
+     }
+    },
+    {
+     "text": "are you calling",
+     "meaning": {
+      "en": "are you calling = something in progress now or around now.",
+      "ja": "are you calling ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "are you calling = something in progress now or these days.",
+      "ms": "are you calling = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “How many”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「How many」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"How many\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “How many”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "have done looks at the result or how many. have been doing looks at the action itself, and it may not be finished. State verbs take have done.",
+    "ja": "have done は結果や数に、have been doing は動作そのものに注目します（まだ終わっていないこともあります）。状態を表す動詞は have done です。",
+    "ja_en": "have done focuses on the result or number, have been doing on the action itself (it may not be finished yet). State verbs take have done.",
+    "ms": "have done melihat hasil atau berapa banyak. have been doing melihat tindakan itu sendiri, dan ia mungkin belum selesai. Kata kerja keadaan menggunakan have done."
+   }
+  },
+  {
+   "id": "tc-13",
+   "type": "build",
+   "band": 3,
+   "topic": "perfect_two",
+   "context": "A long online form",
+   "target": "I have been filling in this form for an hour.",
+   "distractors": [
+    "filled"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "have done looks at the result or how many. have been doing looks at the action itself, and it may not be finished. State verbs take have done.",
+    "ja": "have done は結果や数に、have been doing は動作そのものに注目します（まだ終わっていないこともあります）。状態を表す動詞は have done です。",
+    "ja_en": "have done focuses on the result or number, have been doing on the action itself (it may not be finished yet). State verbs take have done.",
+    "ms": "have done melihat hasil atau berapa banyak. have been doing melihat tindakan itu sendiri, dan ia mungkin belum selesai. Kata kerja keadaan menggunakan have done."
+   }
+  },
+  {
+   "id": "tc-14",
+   "type": "choose",
+   "band": 4,
+   "topic": "perfect_two",
+   "context": "Handing over a draft",
+   "prompt": "I ___ the first draft, so you can start checking it now.",
+   "options": [
+    {
+     "text": "have finished",
+     "meaning": {
+      "en": "have finished = the time up to now: experience, result or amount.",
+      "ja": "have finished ＝ 今までの経験・結果・量。",
+      "ja_en": "have finished = experience, result or amount up to now.",
+      "ms": "have finished = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "“you can start checking it now” points to the time up to now: experience, result or amount, so use the present perfect.",
+      "ja": "「you can start checking it now」から、今までの経験・結果・量だとわかります。現在完了形を使います。",
+      "ja_en": "From \"you can start checking it now\", we know it is experience, result or amount up to now. Use the present perfect.",
+      "ms": "“you can start checking it now” menunjukkan masa hingga sekarang: pengalaman, hasil atau jumlah, jadi gunakan present perfect."
+     }
+    },
+    {
+     "text": "have been finishing",
+     "meaning": {
+      "en": "have been finishing = an action going on from before until now.",
+      "ja": "have been finishing ＝ 前から今まで続いている動作。",
+      "ja_en": "have been finishing = an action continuing from before until now.",
+      "ms": "have been finishing = tindakan yang berterusan dari dahulu hingga sekarang."
+     },
+     "why": {
+      "en": "The present perfect continuous is for an action going on from before until now. That does not fit “you can start checking it now”.",
+      "ja": "現在完了進行形は前から今まで続いている動作に使います。「you can start checking it now」とは合いません。",
+      "ja_en": "The present perfect continuous is used for an action continuing from before until now. It does not fit \"you can start checking it now\".",
+      "ms": "Present perfect continuous digunakan untuk tindakan yang berterusan dari dahulu hingga sekarang. Itu tidak sesuai dengan “you can start checking it now”."
+     }
+    },
+    {
+     "text": "finish",
+     "meaning": {
+      "en": "finish = something repeated, a fact or a state.",
+      "ja": "finish ＝ くり返すこと・事実・状態。",
+      "ja_en": "finish = something repeated, a fact or a state.",
+      "ms": "finish = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “you can start checking it now”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「you can start checking it now」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"you can start checking it now\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “you can start checking it now”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "have done looks at the result or how many. have been doing looks at the action itself, and it may not be finished. State verbs take have done.",
+    "ja": "have done は結果や数に、have been doing は動作そのものに注目します（まだ終わっていないこともあります）。状態を表す動詞は have done です。",
+    "ja_en": "have done focuses on the result or number, have been doing on the action itself (it may not be finished yet). State verbs take have done.",
+    "ms": "have done melihat hasil atau berapa banyak. have been doing melihat tindakan itu sendiri, dan ia mungkin belum selesai. Kata kerja keadaan menggunakan have done."
+   }
+  },
+  {
+   "id": "tc-15",
+   "type": "fix",
+   "band": 4,
+   "topic": "perfect_two",
+   "context": "Work that is still going on",
+   "sentence": "I [have written] the minutes all afternoon, and I'm only halfway.",
+   "options": [
+    {
+     "text": "have been writing",
+     "meaning": {
+      "en": "have been writing = an action going on from before until now.",
+      "ja": "have been writing ＝ 前から今まで続いている動作。",
+      "ja_en": "have been writing = an action continuing from before until now.",
+      "ms": "have been writing = tindakan yang berterusan dari dahulu hingga sekarang."
+     },
+     "why": {
+      "en": "“I'm only halfway” points to an action going on from before until now, so use the present perfect continuous.",
+      "ja": "「I'm only halfway」から、前から今まで続いている動作だとわかります。現在完了進行形を使います。",
+      "ja_en": "From \"I'm only halfway\", we know it is an action continuing from before until now. Use the present perfect continuous.",
+      "ms": "“I'm only halfway” menunjukkan tindakan yang berterusan dari dahulu hingga sekarang, jadi gunakan present perfect continuous."
+     }
+    },
+    {
+     "text": "am writing",
+     "meaning": {
+      "en": "am writing = something in progress now or around now.",
+      "ja": "am writing ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "am writing = something in progress now or these days.",
+      "ms": "am writing = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “I'm only halfway”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「I'm only halfway」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"I'm only halfway\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “I'm only halfway”."
+     }
+    },
+    {
+     "text": "write",
+     "meaning": {
+      "en": "write = something repeated, a fact or a state.",
+      "ja": "write ＝ くり返すこと・事実・状態。",
+      "ja_en": "write = something repeated, a fact or a state.",
+      "ms": "write = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “I'm only halfway”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「I'm only halfway」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"I'm only halfway\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “I'm only halfway”."
+     }
+    }
+   ],
+   "corrected": "I have been writing the minutes all afternoon, and I'm only halfway.",
+   "rule": {
+    "en": "have done looks at the result or how many. have been doing looks at the action itself, and it may not be finished. State verbs take have done.",
+    "ja": "have done は結果や数に、have been doing は動作そのものに注目します（まだ終わっていないこともあります）。状態を表す動詞は have done です。",
+    "ja_en": "have done focuses on the result or number, have been doing on the action itself (it may not be finished yet). State verbs take have done.",
+    "ms": "have done melihat hasil atau berapa banyak. have been doing melihat tindakan itu sendiri, dan ia mungkin belum selesai. Kata kerja keadaan menggunakan have done."
+   }
+  },
+  {
+   "id": "tc-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "past_two",
+   "context": "A power cut during a meeting",
+   "prompt": "When the lights went out, everyone ___ talking and waited.",
+   "options": [
+    {
+     "text": "stopped",
+     "meaning": {
+      "en": "stopped = something finished at a past time.",
+      "ja": "stopped ＝ 過去のある時に終わったこと。",
+      "ja_en": "stopped = something that finished at some time in the past.",
+      "ms": "stopped = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "“and waited” points to something finished at a past time, so use the past simple.",
+      "ja": "「and waited」から、過去のある時に終わったことだとわかります。過去形を使います。",
+      "ja_en": "From \"and waited\", we know it is something that finished at some time in the past. Use the past tense.",
+      "ms": "“and waited” menunjukkan perkara yang tamat pada masa lampau, jadi gunakan past simple."
+     }
+    },
+    {
+     "text": "had stopped",
+     "meaning": {
+      "en": "had stopped = something finished before another past moment.",
+      "ja": "had stopped ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had stopped = something finished before some time in the past.",
+      "ms": "had stopped = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "The past perfect is for something finished before another past moment. That does not fit “and waited”.",
+      "ja": "過去完了形は過去のある時より前に終わっていたことに使います。「and waited」とは合いません。",
+      "ja_en": "The past perfect is used for something finished before some time in the past. It does not fit \"and waited\".",
+      "ms": "Past perfect digunakan untuk perkara yang selesai sebelum satu masa lampau yang lain. Itu tidak sesuai dengan “and waited”."
+     }
+    },
+    {
+     "text": "has stopped",
+     "meaning": {
+      "en": "has stopped = the time up to now: experience, result or amount.",
+      "ja": "has stopped ＝ 今までの経験・結果・量。",
+      "ja_en": "has stopped = experience, result or amount up to now.",
+      "ms": "has stopped = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “and waited”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「and waited」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"and waited\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “and waited”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Tell a story in order with the past simple. Use had done only to step back to something that happened before that.",
+    "ja": "順番どおりに話すときは過去形を使います。それより前のことに戻って話すときだけ had done を使います。",
+    "ja_en": "When telling things in order, use the past tense. Use had done only when going back to talk about something before that.",
+    "ms": "Ceritakan mengikut urutan dengan past simple. Gunakan had done hanya untuk kembali kepada perkara yang berlaku sebelum itu."
+   }
+  },
+  {
+   "id": "tc-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "past_two",
+   "context": "A missed call",
+   "prompt": "When I rang back at eight, the office was dark. Everyone ___ home.",
+   "options": [
+    {
+     "text": "had gone",
+     "meaning": {
+      "en": "had gone = something finished before another past moment.",
+      "ja": "had gone ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had gone = something finished before some time in the past.",
+      "ms": "had gone = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "“the office was dark” points to something finished before another past moment, so use the past perfect.",
+      "ja": "「the office was dark」から、過去のある時より前に終わっていたことだとわかります。過去完了形を使います。",
+      "ja_en": "From \"the office was dark\", we know it is something finished before some time in the past. Use the past perfect.",
+      "ms": "“the office was dark” menunjukkan perkara yang selesai sebelum satu masa lampau yang lain, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "has gone",
+     "meaning": {
+      "en": "has gone = the time up to now: experience, result or amount.",
+      "ja": "has gone ＝ 今までの経験・結果・量。",
+      "ja_en": "has gone = experience, result or amount up to now.",
+      "ms": "has gone = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “the office was dark”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「the office was dark」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"the office was dark\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “the office was dark”."
+     }
+    },
+    {
+     "text": "goes",
+     "meaning": {
+      "en": "goes = something repeated, a fact or a state.",
+      "ja": "goes ＝ くり返すこと・事実・状態。",
+      "ja_en": "goes = something repeated, a fact or a state.",
+      "ms": "goes = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “the office was dark”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「the office was dark」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"the office was dark\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “the office was dark”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Tell a story in order with the past simple. Use had done only to step back to something that happened before that.",
+    "ja": "順番どおりに話すときは過去形を使います。それより前のことに戻って話すときだけ had done を使います。",
+    "ja_en": "When telling things in order, use the past tense. Use had done only when going back to talk about something before that.",
+    "ms": "Ceritakan mengikut urutan dengan past simple. Gunakan had done hanya untuk kembali kepada perkara yang berlaku sebelum itu."
+   }
+  },
+  {
+   "id": "tc-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "past_two",
+   "context": "Telling a story in order",
+   "sentence": "I opened the door, [had switched] on the light and saw the water.",
+   "options": [
+    {
+     "text": "switched",
+     "meaning": {
+      "en": "switched = something finished at a past time.",
+      "ja": "switched ＝ 過去のある時に終わったこと。",
+      "ja_en": "switched = something that finished at some time in the past.",
+      "ms": "switched = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "“I opened the door” points to something finished at a past time, so use the past simple.",
+      "ja": "「I opened the door」から、過去のある時に終わったことだとわかります。過去形を使います。",
+      "ja_en": "From \"I opened the door\", we know it is something that finished at some time in the past. Use the past tense.",
+      "ms": "“I opened the door” menunjukkan perkara yang tamat pada masa lampau, jadi gunakan past simple."
+     }
+    },
+    {
+     "text": "have switched",
+     "meaning": {
+      "en": "have switched = the time up to now: experience, result or amount.",
+      "ja": "have switched ＝ 今までの経験・結果・量。",
+      "ja_en": "have switched = experience, result or amount up to now.",
+      "ms": "have switched = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “I opened the door”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「I opened the door」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"I opened the door\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “I opened the door”."
+     }
+    },
+    {
+     "text": "switch",
+     "meaning": {
+      "en": "switch = something repeated, a fact or a state.",
+      "ja": "switch ＝ くり返すこと・事実・状態。",
+      "ja_en": "switch = something repeated, a fact or a state.",
+      "ms": "switch = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “I opened the door”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「I opened the door」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"I opened the door\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “I opened the door”."
+     }
+    }
+   ],
+   "corrected": "I opened the door, switched on the light and saw the water.",
+   "rule": {
+    "en": "Tell a story in order with the past simple. Use had done only to step back to something that happened before that.",
+    "ja": "順番どおりに話すときは過去形を使います。それより前のことに戻って話すときだけ had done を使います。",
+    "ja_en": "When telling things in order, use the past tense. Use had done only when going back to talk about something before that.",
+    "ms": "Ceritakan mengikut urutan dengan past simple. Gunakan had done hanya untuk kembali kepada perkara yang berlaku sebelum itu."
+   }
+  },
+  {
+   "id": "tc-19",
+   "type": "build",
+   "band": 3,
+   "topic": "past_two",
+   "context": "Reason for being late",
+   "target": "I was late because I had missed the bus.",
+   "distractors": [
+    "have"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Tell a story in order with the past simple. Use had done only to step back to something that happened before that.",
+    "ja": "順番どおりに話すときは過去形を使います。それより前のことに戻って話すときだけ had done を使います。",
+    "ja_en": "When telling things in order, use the past tense. Use had done only when going back to talk about something before that.",
+    "ms": "Ceritakan mengikut urutan dengan past simple. Gunakan had done hanya untuk kembali kepada perkara yang berlaku sebelum itu."
+   }
+  },
+  {
+   "id": "tc-20",
+   "type": "choose",
+   "band": 4,
+   "topic": "past_two",
+   "context": "Recognising a client",
+   "prompt": "I recognised Ms Ito at once because we ___ at a trade fair the year before.",
+   "options": [
+    {
+     "text": "had met",
+     "meaning": {
+      "en": "had met = something finished before another past moment.",
+      "ja": "had met ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had met = something finished before some time in the past.",
+      "ms": "had met = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "“the year before” points to something finished before another past moment, so use the past perfect.",
+      "ja": "「the year before」から、過去のある時より前に終わっていたことだとわかります。過去完了形を使います。",
+      "ja_en": "From \"the year before\", we know it is something finished before some time in the past. Use the past perfect.",
+      "ms": "“the year before” menunjukkan perkara yang selesai sebelum satu masa lampau yang lain, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "have met",
+     "meaning": {
+      "en": "have met = the time up to now: experience, result or amount.",
+      "ja": "have met ＝ 今までの経験・結果・量。",
+      "ja_en": "have met = experience, result or amount up to now.",
+      "ms": "have met = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “the year before”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「the year before」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"the year before\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “the year before”."
+     }
+    },
+    {
+     "text": "meet",
+     "meaning": {
+      "en": "meet = something repeated, a fact or a state.",
+      "ja": "meet ＝ くり返すこと・事実・状態。",
+      "ja_en": "meet = something repeated, a fact or a state.",
+      "ms": "meet = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “the year before”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「the year before」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"the year before\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “the year before”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Tell a story in order with the past simple. Use had done only to step back to something that happened before that.",
+    "ja": "順番どおりに話すときは過去形を使います。それより前のことに戻って話すときだけ had done を使います。",
+    "ja_en": "When telling things in order, use the past tense. Use had done only when going back to talk about something before that.",
+    "ms": "Ceritakan mengikut urutan dengan past simple. Gunakan had done hanya untuk kembali kepada perkara yang berlaku sebelum itu."
+   }
+  },
+  {
+   "id": "tc-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "past_two",
+   "context": "The end of a guard's shift",
+   "prompt": "The guard locked the office, set the alarm and ___ home.",
+   "options": [
+    {
+     "text": "drove",
+     "meaning": {
+      "en": "drove = something finished at a past time.",
+      "ja": "drove ＝ 過去のある時に終わったこと。",
+      "ja_en": "drove = something that finished at some time in the past.",
+      "ms": "drove = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "“locked the office” points to something finished at a past time, so use the past simple.",
+      "ja": "「locked the office」から、過去のある時に終わったことだとわかります。過去形を使います。",
+      "ja_en": "From \"locked the office\", we know it is something that finished at some time in the past. Use the past tense.",
+      "ms": "“locked the office” menunjukkan perkara yang tamat pada masa lampau, jadi gunakan past simple."
+     }
+    },
+    {
+     "text": "had driven",
+     "meaning": {
+      "en": "had driven = something finished before another past moment.",
+      "ja": "had driven ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had driven = something finished before some time in the past.",
+      "ms": "had driven = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "The past perfect is for something finished before another past moment. That does not fit “locked the office”.",
+      "ja": "過去完了形は過去のある時より前に終わっていたことに使います。「locked the office」とは合いません。",
+      "ja_en": "The past perfect is used for something finished before some time in the past. It does not fit \"locked the office\".",
+      "ms": "Past perfect digunakan untuk perkara yang selesai sebelum satu masa lampau yang lain. Itu tidak sesuai dengan “locked the office”."
+     }
+    },
+    {
+     "text": "has driven",
+     "meaning": {
+      "en": "has driven = the time up to now: experience, result or amount.",
+      "ja": "has driven ＝ 今までの経験・結果・量。",
+      "ja_en": "has driven = experience, result or amount up to now.",
+      "ms": "has driven = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “locked the office”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「locked the office」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"locked the office\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “locked the office”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Tell a story in order with the past simple. Use had done only to step back to something that happened before that.",
+    "ja": "順番どおりに話すときは過去形を使います。それより前のことに戻って話すときだけ had done を使います。",
+    "ja_en": "When telling things in order, use the past tense. Use had done only when going back to talk about something before that.",
+    "ms": "Ceritakan mengikut urutan dengan past simple. Gunakan had done hanya untuk kembali kepada perkara yang berlaku sebelum itu."
+   }
+  },
+  {
+   "id": "tc-22",
+   "type": "fix",
+   "band": 4,
+   "topic": "past_two",
+   "context": "A problem after a handover",
+   "sentence": "The new clerk didn't know the rule because nobody [has explained] it.",
+   "options": [
+    {
+     "text": "had explained",
+     "meaning": {
+      "en": "had explained = something finished before another past moment.",
+      "ja": "had explained ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had explained = something finished before some time in the past.",
+      "ms": "had explained = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "“didn't know the rule” points to something finished before another past moment, so use the past perfect.",
+      "ja": "「didn't know the rule」から、過去のある時より前に終わっていたことだとわかります。過去完了形を使います。",
+      "ja_en": "From \"didn't know the rule\", we know it is something finished before some time in the past. Use the past perfect.",
+      "ms": "“didn't know the rule” menunjukkan perkara yang selesai sebelum satu masa lampau yang lain, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "explains",
+     "meaning": {
+      "en": "explains = something repeated, a fact or a state.",
+      "ja": "explains ＝ くり返すこと・事実・状態。",
+      "ja_en": "explains = something repeated, a fact or a state.",
+      "ms": "explains = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “didn't know the rule”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「didn't know the rule」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"didn't know the rule\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “didn't know the rule”."
+     }
+    },
+    {
+     "text": "was explain",
+     "meaning": {
+      "en": "was explain = not a correct form here.",
+      "ja": "was explain ＝ ここでは正しくない形。",
+      "ja_en": "was explain = a form that is not correct here.",
+      "ms": "was explain = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "corrected": "The new clerk didn't know the rule because nobody had explained it.",
+   "rule": {
+    "en": "Tell a story in order with the past simple. Use had done only to step back to something that happened before that.",
+    "ja": "順番どおりに話すときは過去形を使います。それより前のことに戻って話すときだけ had done を使います。",
+    "ja_en": "When telling things in order, use the past tense. Use had done only when going back to talk about something before that.",
+    "ms": "Ceritakan mengikut urutan dengan past simple. Gunakan had done hanya untuk kembali kepada perkara yang berlaku sebelum itu."
+   }
+  },
+  {
+   "id": "tc-23",
+   "type": "choose",
+   "band": 2,
+   "topic": "across_time",
+   "context": "Stock count: yesterday",
+   "prompt": "Yesterday I ___ the stock, and today I'm doing the invoices.",
+   "options": [
+    {
+     "text": "checked",
+     "meaning": {
+      "en": "checked = something finished at a past time.",
+      "ja": "checked ＝ 過去のある時に終わったこと。",
+      "ja_en": "checked = something that finished at some time in the past.",
+      "ms": "checked = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "“Yesterday” points to something finished at a past time, so use the past simple.",
+      "ja": "「Yesterday」から、過去のある時に終わったことだとわかります。過去形を使います。",
+      "ja_en": "From \"Yesterday\", we know it is something that finished at some time in the past. Use the past tense.",
+      "ms": "“Yesterday” menunjukkan perkara yang tamat pada masa lampau, jadi gunakan past simple."
+     }
+    },
+    {
+     "text": "have checked",
+     "meaning": {
+      "en": "have checked = the time up to now: experience, result or amount.",
+      "ja": "have checked ＝ 今までの経験・結果・量。",
+      "ja_en": "have checked = experience, result or amount up to now.",
+      "ms": "have checked = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “Yesterday”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「Yesterday」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"Yesterday\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “Yesterday”."
+     }
+    },
+    {
+     "text": "check",
+     "meaning": {
+      "en": "check = something repeated, a fact or a state.",
+      "ja": "check ＝ くり返すこと・事実・状態。",
+      "ja_en": "check = something repeated, a fact or a state.",
+      "ms": "check = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “Yesterday”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「Yesterday」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"Yesterday\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “Yesterday”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  },
+  {
+   "id": "tc-24",
+   "type": "choose",
+   "band": 2,
+   "topic": "across_time",
+   "context": "Stock count: right now",
+   "prompt": "Sorry, I can't talk. I ___ the stock.",
+   "options": [
+    {
+     "text": "am checking",
+     "meaning": {
+      "en": "am checking = something in progress now or around now.",
+      "ja": "am checking ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "am checking = something in progress now or these days.",
+      "ms": "am checking = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "“I can't talk” points to something in progress now or around now, so use the present continuous.",
+      "ja": "「I can't talk」から、今、またはこのごろ進行中のことだとわかります。現在進行形を使います。",
+      "ja_en": "From \"I can't talk\", we know it is something in progress now or these days. Use the present continuous.",
+      "ms": "“I can't talk” menunjukkan perkara yang sedang berlaku sekarang atau sekitar masa ini, jadi gunakan present continuous."
+     }
+    },
+    {
+     "text": "check",
+     "meaning": {
+      "en": "check = something repeated, a fact or a state.",
+      "ja": "check ＝ くり返すこと・事実・状態。",
+      "ja_en": "check = something repeated, a fact or a state.",
+      "ms": "check = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “I can't talk”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「I can't talk」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"I can't talk\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “I can't talk”."
+     }
+    },
+    {
+     "text": "checked",
+     "meaning": {
+      "en": "checked = something finished at a past time.",
+      "ja": "checked ＝ 過去のある時に終わったこと。",
+      "ja_en": "checked = something that finished at some time in the past.",
+      "ms": "checked = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "The past simple is for something finished at a past time. That does not fit “I can't talk”.",
+      "ja": "過去形は過去のある時に終わったことに使います。「I can't talk」とは合いません。",
+      "ja_en": "The past tense is used for something that finished at some time in the past. It does not fit \"I can't talk\".",
+      "ms": "Past simple digunakan untuk perkara yang tamat pada masa lampau. Itu tidak sesuai dengan “I can't talk”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  },
+  {
+   "id": "tc-25",
+   "type": "choose",
+   "band": 2,
+   "topic": "across_time",
+   "context": "Stock count: every week",
+   "prompt": "We ___ the stock every Friday.",
+   "options": [
+    {
+     "text": "check",
+     "meaning": {
+      "en": "check = something repeated, a fact or a state.",
+      "ja": "check ＝ くり返すこと・事実・状態。",
+      "ja_en": "check = something repeated, a fact or a state.",
+      "ms": "check = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "“every Friday” points to something repeated, a fact or a state, so use the present simple.",
+      "ja": "「every Friday」から、くり返すこと・事実・状態だとわかります。現在形を使います。",
+      "ja_en": "From \"every Friday\", we know it is something repeated, a fact or a state. Use the present tense.",
+      "ms": "“every Friday” menunjukkan perkara yang berulang, fakta atau keadaan, jadi gunakan present simple."
+     }
+    },
+    {
+     "text": "are checking",
+     "meaning": {
+      "en": "are checking = something in progress now or around now.",
+      "ja": "are checking ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "are checking = something in progress now or these days.",
+      "ms": "are checking = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “every Friday”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「every Friday」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"every Friday\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “every Friday”."
+     }
+    },
+    {
+     "text": "have check",
+     "meaning": {
+      "en": "have check = not a correct form here.",
+      "ja": "have check ＝ ここでは正しくない形。",
+      "ja_en": "have check = a form that is not correct here.",
+      "ms": "have check = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After have, has or had, use the third form: done, gone, been.",
+      "ja": "have, has, had の後は過去分詞（done, gone, been）です。",
+      "ja_en": "After have, has, had comes the past participle (done, gone, been).",
+      "ms": "Selepas have, has atau had, gunakan bentuk ketiga: done, gone, been."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  },
+  {
+   "id": "tc-26",
+   "type": "choose",
+   "band": 3,
+   "topic": "across_time",
+   "context": "Stock count: up to now",
+   "prompt": "We ___ the stock twice since Monday, and both counts were wrong.",
+   "options": [
+    {
+     "text": "have checked",
+     "meaning": {
+      "en": "have checked = the time up to now: experience, result or amount.",
+      "ja": "have checked ＝ 今までの経験・結果・量。",
+      "ja_en": "have checked = experience, result or amount up to now.",
+      "ms": "have checked = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "“since Monday” points to the time up to now: experience, result or amount, so use the present perfect.",
+      "ja": "「since Monday」から、今までの経験・結果・量だとわかります。現在完了形を使います。",
+      "ja_en": "From \"since Monday\", we know it is experience, result or amount up to now. Use the present perfect.",
+      "ms": "“since Monday” menunjukkan masa hingga sekarang: pengalaman, hasil atau jumlah, jadi gunakan present perfect."
+     }
+    },
+    {
+     "text": "are checking",
+     "meaning": {
+      "en": "are checking = something in progress now or around now.",
+      "ja": "are checking ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "are checking = something in progress now or these days.",
+      "ms": "are checking = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “since Monday”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「since Monday」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"since Monday\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “since Monday”."
+     }
+    },
+    {
+     "text": "check",
+     "meaning": {
+      "en": "check = something repeated, a fact or a state.",
+      "ja": "check ＝ くり返すこと・事実・状態。",
+      "ja_en": "check = something repeated, a fact or a state.",
+      "ms": "check = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “since Monday”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「since Monday」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"since Monday\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “since Monday”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  },
+  {
+   "id": "tc-27",
+   "type": "choose",
+   "band": 3,
+   "topic": "across_time",
+   "context": "Stock count: why you missed a call",
+   "prompt": "At four o'clock yesterday I ___ the stock, so I didn't hear the phone.",
+   "options": [
+    {
+     "text": "was checking",
+     "meaning": {
+      "en": "was checking = something in progress at a past moment.",
+      "ja": "was checking ＝ 過去のある時に進行中だったこと。",
+      "ja_en": "was checking = something in progress at some time in the past.",
+      "ms": "was checking = perkara yang sedang berlaku pada satu masa lampau."
+     },
+     "why": {
+      "en": "“At four o'clock yesterday” points to something in progress at a past moment, so use the past continuous.",
+      "ja": "「At four o'clock yesterday」から、過去のある時に進行中だったことだとわかります。過去進行形を使います。",
+      "ja_en": "From \"At four o'clock yesterday\", we know it is something in progress at some time in the past. Use the past continuous.",
+      "ms": "“At four o'clock yesterday” menunjukkan perkara yang sedang berlaku pada satu masa lampau, jadi gunakan past continuous."
+     }
+    },
+    {
+     "text": "have been checking",
+     "meaning": {
+      "en": "have been checking = an action going on from before until now.",
+      "ja": "have been checking ＝ 前から今まで続いている動作。",
+      "ja_en": "have been checking = an action continuing from before until now.",
+      "ms": "have been checking = tindakan yang berterusan dari dahulu hingga sekarang."
+     },
+     "why": {
+      "en": "The present perfect continuous is for an action going on from before until now. That does not fit “At four o'clock yesterday”.",
+      "ja": "現在完了進行形は前から今まで続いている動作に使います。「At four o'clock yesterday」とは合いません。",
+      "ja_en": "The present perfect continuous is used for an action continuing from before until now. It does not fit \"At four o'clock yesterday\".",
+      "ms": "Present perfect continuous digunakan untuk tindakan yang berterusan dari dahulu hingga sekarang. Itu tidak sesuai dengan “At four o'clock yesterday”."
+     }
+    },
+    {
+     "text": "am checking",
+     "meaning": {
+      "en": "am checking = something in progress now or around now.",
+      "ja": "am checking ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "am checking = something in progress now or these days.",
+      "ms": "am checking = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “At four o'clock yesterday”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「At four o'clock yesterday」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"At four o'clock yesterday\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “At four o'clock yesterday”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  },
+  {
+   "id": "tc-28",
+   "type": "choose",
+   "band": 3,
+   "topic": "across_time",
+   "context": "Stock count: before a visit last week",
+   "prompt": "Luckily, we ___ the stock before the auditors came.",
+   "options": [
+    {
+     "text": "had checked",
+     "meaning": {
+      "en": "had checked = something finished before another past moment.",
+      "ja": "had checked ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had checked = something finished before some time in the past.",
+      "ms": "had checked = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "“before the auditors came” points to something finished before another past moment, so use the past perfect.",
+      "ja": "「before the auditors came」から、過去のある時より前に終わっていたことだとわかります。過去完了形を使います。",
+      "ja_en": "From \"before the auditors came\", we know it is something finished before some time in the past. Use the past perfect.",
+      "ms": "“before the auditors came” menunjukkan perkara yang selesai sebelum satu masa lampau yang lain, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "have checked",
+     "meaning": {
+      "en": "have checked = the time up to now: experience, result or amount.",
+      "ja": "have checked ＝ 今までの経験・結果・量。",
+      "ja_en": "have checked = experience, result or amount up to now.",
+      "ms": "have checked = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “before the auditors came”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「before the auditors came」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"before the auditors came\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “before the auditors came”."
+     }
+    },
+    {
+     "text": "check",
+     "meaning": {
+      "en": "check = something repeated, a fact or a state.",
+      "ja": "check ＝ くり返すこと・事実・状態。",
+      "ja_en": "check = something repeated, a fact or a state.",
+      "ms": "check = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “before the auditors came”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「before the auditors came」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"before the auditors came\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “before the auditors came”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  },
+  {
+   "id": "tc-29",
+   "type": "choose",
+   "band": 4,
+   "topic": "across_time",
+   "context": "Stock count: busy tomorrow",
+   "prompt": "Don't come at ten tomorrow. We ___ the stock then.",
+   "options": [
+    {
+     "text": "will be checking",
+     "meaning": {
+      "en": "will be checking = something in progress at a future moment.",
+      "ja": "will be checking ＝ 未来のある時に進行中のこと。",
+      "ja_en": "will be checking = something in progress at some time in the future.",
+      "ms": "will be checking = perkara yang sedang berlaku pada satu masa hadapan."
+     },
+     "why": {
+      "en": "“then” points to something in progress at a future moment, so use the future continuous.",
+      "ja": "「then」から、未来のある時に進行中のことだとわかります。未来進行形を使います。",
+      "ja_en": "From \"then\", we know it is something in progress at some time in the future. Use the future continuous.",
+      "ms": "“then” menunjukkan perkara yang sedang berlaku pada satu masa hadapan, jadi gunakan future continuous."
+     }
+    },
+    {
+     "text": "will have checked",
+     "meaning": {
+      "en": "will have checked = something finished before a future moment.",
+      "ja": "will have checked ＝ 未来のある時までに終わっていること。",
+      "ja_en": "will have checked = something finished by some time in the future.",
+      "ms": "will have checked = perkara yang selesai sebelum satu masa hadapan."
+     },
+     "why": {
+      "en": "The future perfect is for something finished before a future moment. That does not fit “then”.",
+      "ja": "未来完了形は未来のある時までに終わっていることに使います。「then」とは合いません。",
+      "ja_en": "The future perfect is used for something finished by some time in the future. It does not fit \"then\".",
+      "ms": "Future perfect digunakan untuk perkara yang selesai sebelum satu masa hadapan. Itu tidak sesuai dengan “then”."
+     }
+    },
+    {
+     "text": "have been checking",
+     "meaning": {
+      "en": "have been checking = an action going on from before until now.",
+      "ja": "have been checking ＝ 前から今まで続いている動作。",
+      "ja_en": "have been checking = an action continuing from before until now.",
+      "ms": "have been checking = tindakan yang berterusan dari dahulu hingga sekarang."
+     },
+     "why": {
+      "en": "The present perfect continuous is for an action going on from before until now. That does not fit “then”.",
+      "ja": "現在完了進行形は前から今まで続いている動作に使います。「then」とは合いません。",
+      "ja_en": "The present perfect continuous is used for an action continuing from before until now. It does not fit \"then\".",
+      "ms": "Present perfect continuous digunakan untuk tindakan yang berterusan dari dahulu hingga sekarang. Itu tidak sesuai dengan “then”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  },
+  {
+   "id": "tc-30",
+   "type": "choose",
+   "band": 4,
+   "topic": "across_time",
+   "context": "Stock count: free tomorrow",
+   "prompt": "By ten tomorrow we ___ the stock, so come any time after that.",
+   "options": [
+    {
+     "text": "will have checked",
+     "meaning": {
+      "en": "will have checked = something finished before a future moment.",
+      "ja": "will have checked ＝ 未来のある時までに終わっていること。",
+      "ja_en": "will have checked = something finished by some time in the future.",
+      "ms": "will have checked = perkara yang selesai sebelum satu masa hadapan."
+     },
+     "why": {
+      "en": "“come any time after that” points to something finished before a future moment, so use the future perfect.",
+      "ja": "「come any time after that」から、未来のある時までに終わっていることだとわかります。未来完了形を使います。",
+      "ja_en": "From \"come any time after that\", we know it is something finished by some time in the future. Use the future perfect.",
+      "ms": "“come any time after that” menunjukkan perkara yang selesai sebelum satu masa hadapan, jadi gunakan future perfect."
+     }
+    },
+    {
+     "text": "will be checking",
+     "meaning": {
+      "en": "will be checking = something in progress at a future moment.",
+      "ja": "will be checking ＝ 未来のある時に進行中のこと。",
+      "ja_en": "will be checking = something in progress at some time in the future.",
+      "ms": "will be checking = perkara yang sedang berlaku pada satu masa hadapan."
+     },
+     "why": {
+      "en": "The future continuous is for something in progress at a future moment. That does not fit “come any time after that”.",
+      "ja": "未来進行形は未来のある時に進行中のことに使います。「come any time after that」とは合いません。",
+      "ja_en": "The future continuous is used for something in progress at some time in the future. It does not fit \"come any time after that\".",
+      "ms": "Future continuous digunakan untuk perkara yang sedang berlaku pada satu masa hadapan. Itu tidak sesuai dengan “come any time after that”."
+     }
+    },
+    {
+     "text": "had checked",
+     "meaning": {
+      "en": "had checked = something finished before another past moment.",
+      "ja": "had checked ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had checked = something finished before some time in the past.",
+      "ms": "had checked = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "The past perfect is for something finished before another past moment. That does not fit “come any time after that”.",
+      "ja": "過去完了形は過去のある時より前に終わっていたことに使います。「come any time after that」とは合いません。",
+      "ja_en": "The past perfect is used for something finished before some time in the past. It does not fit \"come any time after that\".",
+      "ms": "Past perfect digunakan untuk perkara yang selesai sebelum satu masa lampau yang lain. Itu tidak sesuai dengan “come any time after that”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  },
+  {
+   "id": "tc-31",
+   "type": "fix",
+   "band": 4,
+   "topic": "across_time",
+   "context": "Stock count: how long, tomorrow",
+   "sentence": "By ten tomorrow we [are checking] the stock for three hours, so we'll need a break.",
+   "options": [
+    {
+     "text": "will have been checking",
+     "meaning": {
+      "en": "will have been checking = how long an action will have gone on by a future moment.",
+      "ja": "will have been checking ＝ 未来のある時までに動作が続いた長さ。",
+      "ja_en": "will have been checking = the length an action has continued by some time in the future.",
+      "ms": "will have been checking = tempoh sesuatu tindakan berterusan hingga satu masa hadapan."
+     },
+     "why": {
+      "en": "“for three hours” points to how long an action will have gone on by a future moment, so use the future perfect continuous.",
+      "ja": "「for three hours」から、未来のある時までに動作が続いた長さだとわかります。未来完了進行形を使います。",
+      "ja_en": "From \"for three hours\", we know it is the length an action has continued by some time in the future. Use the future perfect continuous.",
+      "ms": "“for three hours” menunjukkan tempoh sesuatu tindakan berterusan hingga satu masa hadapan, jadi gunakan future perfect continuous."
+     }
+    },
+    {
+     "text": "will be checking",
+     "meaning": {
+      "en": "will be checking = something in progress at a future moment.",
+      "ja": "will be checking ＝ 未来のある時に進行中のこと。",
+      "ja_en": "will be checking = something in progress at some time in the future.",
+      "ms": "will be checking = perkara yang sedang berlaku pada satu masa hadapan."
+     },
+     "why": {
+      "en": "The future continuous is for something in progress at a future moment. That does not fit “for three hours”.",
+      "ja": "未来進行形は未来のある時に進行中のことに使います。「for three hours」とは合いません。",
+      "ja_en": "The future continuous is used for something in progress at some time in the future. It does not fit \"for three hours\".",
+      "ms": "Future continuous digunakan untuk perkara yang sedang berlaku pada satu masa hadapan. Itu tidak sesuai dengan “for three hours”."
+     }
+    },
+    {
+     "text": "have been checking",
+     "meaning": {
+      "en": "have been checking = an action going on from before until now.",
+      "ja": "have been checking ＝ 前から今まで続いている動作。",
+      "ja_en": "have been checking = an action continuing from before until now.",
+      "ms": "have been checking = tindakan yang berterusan dari dahulu hingga sekarang."
+     },
+     "why": {
+      "en": "The present perfect continuous is for an action going on from before until now. That does not fit “for three hours”.",
+      "ja": "現在完了進行形は前から今まで続いている動作に使います。「for three hours」とは合いません。",
+      "ja_en": "The present perfect continuous is used for an action continuing from before until now. It does not fit \"for three hours\".",
+      "ms": "Present perfect continuous digunakan untuk tindakan yang berterusan dari dahulu hingga sekarang. Itu tidak sesuai dengan “for three hours”."
+     }
+    }
+   ],
+   "corrected": "By ten tomorrow we will have been checking the stock for three hours, so we'll need a break.",
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  },
+  {
+   "id": "tc-32",
+   "type": "fix",
+   "band": 4,
+   "topic": "across_time",
+   "context": "Stock count: how long, last night",
+   "sentence": "The staff were tired because they [have been checking] the stock all night.",
+   "options": [
+    {
+     "text": "had been checking",
+     "meaning": {
+      "en": "had been checking = an action going on until a past moment.",
+      "ja": "had been checking ＝ 過去のある時まで続いていた動作。",
+      "ja_en": "had been checking = an action that continued until some time in the past.",
+      "ms": "had been checking = tindakan yang berterusan hingga satu masa lampau."
+     },
+     "why": {
+      "en": "“were tired” points to an action going on until a past moment, so use the past perfect continuous.",
+      "ja": "「were tired」から、過去のある時まで続いていた動作だとわかります。過去完了進行形を使います。",
+      "ja_en": "From \"were tired\", we know it is an action that continued until some time in the past. Use the past perfect continuous.",
+      "ms": "“were tired” menunjukkan tindakan yang berterusan hingga satu masa lampau, jadi gunakan past perfect continuous."
+     }
+    },
+    {
+     "text": "are checking",
+     "meaning": {
+      "en": "are checking = something in progress now or around now.",
+      "ja": "are checking ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "are checking = something in progress now or these days.",
+      "ms": "are checking = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “were tired”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「were tired」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"were tired\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “were tired”."
+     }
+    },
+    {
+     "text": "will be checking",
+     "meaning": {
+      "en": "will be checking = something in progress at a future moment.",
+      "ja": "will be checking ＝ 未来のある時に進行中のこと。",
+      "ja_en": "will be checking = something in progress at some time in the future.",
+      "ms": "will be checking = perkara yang sedang berlaku pada satu masa hadapan."
+     },
+     "why": {
+      "en": "The future continuous is for something in progress at a future moment. That does not fit “were tired”.",
+      "ja": "未来進行形は未来のある時に進行中のことに使います。「were tired」とは合いません。",
+      "ja_en": "The future continuous is used for something in progress at some time in the future. It does not fit \"were tired\".",
+      "ms": "Future continuous digunakan untuk perkara yang sedang berlaku pada satu masa hadapan. Itu tidak sesuai dengan “were tired”."
+     }
+    }
+   ],
+   "corrected": "The staff were tired because they had been checking the stock all night.",
+   "rule": {
+    "en": "Ask two questions. When: past, present or future? How do you see it: a whole event, in the middle, finished before that time, or how long until then?",
+    "ja": "2つの質問をします。いつのこと（過去・現在・未来）？ どう見る（全体、途中、その時までに完了、その時までの長さ）？",
+    "ja_en": "Ask two questions. When is it (past, present, future)? How do you see it (the whole, midway, completed by then, length until then)?",
+    "ms": "Tanya dua soalan. Bila: lampau, sekarang atau hadapan? Bagaimana anda melihatnya: satu peristiwa penuh, di tengah-tengah, selesai sebelum masa itu, atau berapa lama hingga masa itu?"
+   }
+  }
+ ]
+}
