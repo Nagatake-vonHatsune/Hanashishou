@@ -59,6 +59,7 @@ function voices() {
 const OUT = 'test-results/topic-home';
 fs.mkdirSync(OUT, { recursive: true });
 const HOMES = JSON.parse(fs.readFileSync('dist/content/focus/index.json', 'utf8')).homes;
+const BUILDS = HOMES.flatMap((h) => h.packs).flatMap((p) => JSON.parse(fs.readFileSync(`dist/content/focus/${p}.json`, 'utf8')).items).filter((i) => i.type === 'build');
 
 async function run(browser, ui) {
   console.log(`interface ${ui}`);
@@ -114,11 +115,11 @@ async function run(browser, ui) {
     if (n === 0) await shot('question');
     const type = (await item.getAttribute('data-testid')).slice('focus-item-'.length);
     if (type === 'build') {
-      for (let k = 0; k < 4 && !(await page.locator('.game-done').isVisible().catch(() => false)); k++) {
-        if (await page.locator('[data-testid=game-show]').isVisible().catch(() => false)) { await page.locator('[data-testid=game-show]').click(); break; }
-        for (let j = 0; j < 24 && (await page.locator('.sb-slot').count()) && (await page.locator('.sb-tiles .tile:not(.used)').count()); j++) await page.locator('.sb-tiles .tile:not(.used)').first().click();
-        if (await page.locator('[data-testid=game-check]').isVisible().catch(() => false)) await page.locator('[data-testid=game-check]').click();
-      }
+      // Built in the right order: the sentence is found by the situation shown above it.
+      const context = await page.locator('.focus-context').innerText();
+      const target = BUILDS.find((b) => context.includes(b.context)).target;
+      for (const word of target.split(/\s+/)) await page.locator(`.sb-tiles .tile:not(.used)[data-tile=${JSON.stringify(word)}]`).first().click();
+      await page.getByTestId('game-check').click();
       await page.locator('.game-done .btn.primary').click();
     } else {
       if (type === 'fix') await page.locator('[data-testid=focus-token][data-right]').click();
