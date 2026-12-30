@@ -54,6 +54,12 @@ Sam, 29 Dec 2026: «And add homework sets».
 - `src/store/students.ts`: the students. The learner in use is the ordinary profile (`src/store`); the others are kept whole in a second database, `hanashishou-students`, on the
   device. The device's own learner is `me`, so a device that never adds a student is as it was. How the app looks and sounds (`DEVICE_SETTINGS`) stays with the device. A switch
   writes both profiles down first and is finished at the next start if the tab closes in the middle.
+- **Progress out and back** (Sam, 30 Dec 2026): a student's page saves their progress in a file; on their own device they load it in Settings (Backup and restore), and the file they
+  save there is opened again under 👥 Students. `src/store/merge.ts` makes two copies of one learner into one, as Kata-Kata's `mergeStates` does: what either side has is kept, the one
+  used last or the better result wins, counts take the larger and never the sum, so the same file twice changes nothing. A mistake cleared on one side only comes back from the other.
+  The file is the ordinary backup with the name and the student's ids beside it (`student`), so old files load. It is matched by id, then by a name only one student has; otherwise the
+  teacher says whose it is, and the names are shown when they differ. `takeProgress` keeps what was there for one undo. It holds no class records, since those carry the teacher's
+  notes. Tests: `tests/unit/progress-file.test.ts` and the students screen test.
 - `src/classlog/`: the class being taught (`index.ts`), questions as items of the record (`items.ts`), which screen counts as what (`screens.ts`: a new screen that teaches
   something calls `useClassActivity`), and the progress report's facts (`report.ts`).
 - `src/classrecord/`: **the same files as in Kata-Kata** (copy the folder whole when it changes): the record, the link and file between the apps, the words, and the reports drawn on
