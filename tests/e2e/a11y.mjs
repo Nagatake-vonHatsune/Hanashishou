@@ -168,7 +168,10 @@ const putClasses = (page) =>
         open.onupgradeneeded = () => open.result.createObjectStore('kv');
         open.onerror = () => reject(open.error);
         open.onsuccess = () => {
-          const put = open.result.transaction('kv', 'readwrite').objectStore('kv').put(cs, 'classes:me');
+          const kv = open.result.transaction('kv', 'readwrite').objectStore('kv');
+          // A second student, so the class brings the reminder to save a copy.
+          kv.put({ active: 'me', list: ['me', 'a11y-2'].map((id) => ({ id, name: id === 'me' ? '' : 'Student A', createdAt: '2026-12-01T00:00:00.000Z', target: 'en', band: 2 })) }, 'students');
+          const put = kv.put(cs, 'classes:me');
           put.onsuccess = () => (open.result.close(), resolve());
           put.onerror = () => reject(put.error);
         };

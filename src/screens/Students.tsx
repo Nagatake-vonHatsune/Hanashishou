@@ -10,6 +10,7 @@ import { inEvery, useClass, useClassActivity } from '../classlog/screens';
 import { voiceSetting } from '../app/say';
 import { speak } from '../speech';
 import { studentProgress } from '../classlog/report';
+import { copyCard, lastCopy } from '../classrecord/copied';
 import { totals, type ClassRecord, type Lang } from '../classrecord/format';
 import { bundle, packRecords, readBundle, unpackRecords } from '../classrecord/link';
 import { classDoc, fmtDay, reportFilename, type ReportDoc } from '../classrecord/report';
@@ -22,7 +23,7 @@ import type { Band, ContentIndex, TargetLang } from '../content/types';
 import { cl, t } from '../i18n';
 import { getProfile, SUPPORT_LANGS, type ProfileData } from '../store';
 import {
-  activeStudent, addStudent, deleteStudent, loadCopy, makeCopy, ME, nameOf, onStudents, readCopy, renameStudent, setSid, studentData, students, switchStudent, type StudentMeta,
+  activeStudent, addStudent, classesNotCopied, copyMark, deleteStudent, loadCopy, makeCopy, ME, nameOf, noteCopied, onStudents, readCopy, renameStudent, setSid, studentData, students, switchStudent, type StudentMeta,
 } from '../store/students';
 
 const T = (k: StringKey, p: Record<string, string | number> = {}): string => tr(getProfile().settings.uiLang, k, p);
@@ -32,14 +33,15 @@ const OTHER = 'Kata-Kata';
 const safe = (name: string): string => (name.trim() || 'student').replace(/[\\/:*?"<>|\s]+/g, '-').slice(0, 40);
 const studentsHref = (id?: string, cls?: string): string => `#/students${id ? `/${encodeURIComponent(id)}` : ''}${cls ? `/${encodeURIComponent(cls)}` : ''}`;
 
-async function deliver(name: string, body: string | Uint8Array, mime: string): Promise<void> {
+/** Share a file, or download it. False: the share sheet was closed. */
+async function deliver(name: string, body: string | Uint8Array, mime: string): Promise<boolean> {
   const file = new File([body as BlobPart], name, { type: mime });
   if (navigator.canShare?.({ files: [file] })) {
     try {
       await navigator.share({ files: [file], title: name });
-      return;
+      return true;
     } catch (e) {
-      if ((e as DOMException).name === 'AbortError') return;
+      if ((e as DOMException).name === 'AbortError') return false;
     }
   }
   const url = URL.createObjectURL(file);
@@ -50,6 +52,7 @@ async function deliver(name: string, body: string | Uint8Array, mime: string): P
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 10_000);
+  return true;
 }
 function chooseFile(): Promise<File | undefined> {
   return new Promise((resolve) => {
@@ -117,6 +120,8 @@ function List() {
   const on = useClass();
   const [last, setLast] = useState<Record<string, ClassRecord | undefined>>({});
   const [adding, setAdding] = useState(false);
+  const [copies, setCopies] = useState(0); // copies saved or loaded with the buttons below: the reminder looks again
+  const [saves, setSaves] = useState(0); // and those saved from the reminder, which says so itself
   const [msg, setMsg] = useState(said);
   useEffect(() => void (said = ''), []);
   const [wants, setWants] = useState<{ id: string; start: boolean } | null>(null); // a class is on with somebody else
@@ -142,12 +147,11 @@ function List() {
     if (!c) return setMsg(T('s.bad_file'));
     const n = await loadCopy(c, addFrom);
     setMsg(T('s.restored', { n }));
+    setCopies((k) => k + 1);
     load();
   };
-  const saveCopy = async () => {
-    const c = await makeCopy(classesOf);
-    await deliver(`hanashishou-students_${c.savedAt.slice(0, 10)}.json`, JSON.stringify(c), 'application/json');
-  };
+  const [lastSaved, setLastSaved] = useState('');
+  useEffect(() => void copyMark().then((m) => setLastSaved(lastCopy(m, uiLang()))), [copies, saves, uiLang()]);
   return (
     <div class="screen students" data-flag-skip data-testid="students">
       <Head title={`👥 ${T('s.title')}`} back={href.home()} />
@@ -162,6 +166,7 @@ function List() {
           </div>
         </div>
       )}
+      <CopyReminder version={`${store.list.length} ${!!on} ${copies}`} onSaved={() => setSaves((n) => n + 1)} />
       <ul class="stud-list">
         {store.list.map((s) => {
           const active = s.id === store.active;
@@ -190,13 +195,30 @@ function List() {
       <section class="card">
         <div class="row">
           <button type="button" class="btn small" onClick={() => void openClass()} data-testid="class-file-in">📥 {T('x.open_file')}</button>
-          <button type="button" class="btn small" onClick={() => void saveCopy()} data-testid="students-copy">⬇️ {T('s.backup')}</button>
+          <button type="button" class="btn small" onClick={() => void saveCopy().then((ok) => ok && setCopies((n) => n + 1))} data-testid="students-copy">⬇️ {T('s.backup')}</button>
           <button type="button" class="btn small" onClick={() => void openCopy()} data-testid="students-load">⬆️ {T('s.restore')}</button>
         </div>
-        <p class="muted small">{T('s.backup_note')}</p>
+        <p class="muted small" data-testid="students-copied">{T('s.backup_note')} {lastSaved}</p>
       </section>
     </div>
   );
+}
+/** Save the copy of everyone. False: the share sheet was closed, so there is no copy. */
+async function saveCopy(): Promise<boolean> {
+  const c = await makeCopy(classesOf);
+  const ok = await deliver(`hanashishou-students_${c.savedAt.slice(0, 10)}.json`, JSON.stringify(c), 'application/json');
+  if (ok) await noteCopied(c);
+  return ok;
+}
+/** The reminder that some classes are in no saved copy yet; nothing when all are, or on a device without students. */
+function CopyReminder({ version, onSaved }: { version: unknown; onSaved?: () => void }) {
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    let gone = false;
+    void classesNotCopied(classesOf).then((n) => !gone && box.current?.replaceChildren(...(n ? [copyCard({ n, ui: uiLang(), save: () => saveCopy().then((ok) => (ok && onSaved?.(), ok)) })] : [])));
+    return () => void (gone = true);
+  }, [version, uiLang()]);
+  return <div class="copy-slot stud-noprint" ref={box} data-testid="copy-reminder" />;
 }
 const shownNameOf = (id: string): string => nameOf(id) || T('s.me');
 
@@ -389,6 +411,7 @@ function ClassPage({ x, id }: { x: StudentMeta; id: string }) {
   const [r, setR] = useState<ClassRecord | null>(null);
   const [version, setVersion] = useState(0);
   const [moving, setMoving] = useState(false);
+  const saving = useRef<Promise<void>>(Promise.resolve());
   useEffect(() => void classesOf(x.id).then((all) => { const c = all.find((y) => y.id === id); if (c) setR(c); else go(studentsHref(x.id)); }), [x.id, id]);
   if (!r) return <div class="screen center">{t('common.loading')}</div>;
   // Kept as it is typed: a teacher closes the app right after a class.
@@ -404,9 +427,9 @@ function ClassPage({ x, id }: { x: StudentMeta; id: string }) {
           const v = (e.target as HTMLTextAreaElement).value.trim();
           if (v) r[key] = v;
           else delete r[key];
-          void saveClass(x.id, r);
+          saving.current = saveClass(x.id, r);
         }}
-        onChange={() => setVersion((n) => n + 1)}
+        onChange={() => void saving.current.then(() => setVersion((n) => n + 1))}
       >{r[key] ?? ''}</textarea>
     </label>
   );
@@ -429,6 +452,7 @@ function ClassPage({ x, id }: { x: StudentMeta; id: string }) {
     <div class="screen students" data-flag-skip data-testid="class-page">
       <Head title={`${shownName(x)} · ${fmtDay(r.startedAt, uiLang())}`} back={studentsHref(x.id)} />
       <div class="card stud-form stud-noprint">{area('note', 'r.note', 'c.note_ph')}{area('next', 'r.next', 'c.next_ph')}</div>
+      <CopyReminder version={version} />
       <ReportPanel version={version} make={(lang, detail) => classDoc({ record: r, student: shownName(x), lang, detail })} file={(ext) => reportFilename('class-report', safe(shownName(x)), r.startedAt, ext)} />
       <Homework x={x} records={[r]} iso={r.startedAt} />
       {r.app === 'hanashishou' && (
