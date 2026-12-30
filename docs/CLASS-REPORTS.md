@@ -12,7 +12,8 @@ with a detailed option), and a way to export as excel or PDF». The same as in K
 4. The student's page (**Classes and reports**) has every class and the progress report.
 5. A class in Kata-Kata too? On its record press **Add to Kata-Kata / Hanashishou**. The first time you say whose it is; after that it finds the student by itself.
 
-Records live in the browser of this device. **Save a copy of all students** now and then: clearing the browser's data clears them.
+Records live in the browser of this device: clearing the browser's data clears them. After a class, its page says when it is in no saved copy yet, with a button that saves
+**a copy of all students** there and then.
 
 ## What counts
 
@@ -22,6 +23,16 @@ Records live in the browser of this device. **Save a copy of all students** now 
   only shows is «gone through», not answered. The other screens count for the student as in any practice.
 - With no class on, nothing is recorded and everything is as before. A class lesson or a quick class starts recording by itself when a student is in use; on the device's own
   profile («Me») nothing is recorded unless you press Start class. A class nobody ended closes itself where it stopped, after 90 minutes; an empty one is not kept.
+
+## The reminder to save a copy
+
+Sam, 30 Dec 2026: «Add the backup reminder».
+
+- A card on a class's page and on the list of students says how many classes are in no saved copy yet, with **Save a copy of all students** on it. Saving (or sharing) the copy ends it;
+  closing the share sheet does not. A class whose note is changed after the copy counts again. It never stands in the way of ending a class, the note or the report.
+- Only the classes taught in this app count: one that came over from the other app is in that app's own copy. A device without students never sees it.
+- The list says when the last copy was saved. Whether the file is still where it was put, the app cannot know.
+- `src/classrecord/copied.ts` (the same in both apps): what the last copy held is kept on the device as a fingerprint of each class (`copied`, beside the students).
 
 ## Homework sets
 
