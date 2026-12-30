@@ -420,7 +420,7 @@ forms at a glance. The all-in-one run draws one question from each section in tu
 which the all-in-one run counts as. The build fails when a section has fewer than 6 questions, points at a question that isn't there, or when
 a question of the home's packs is in no section (`scripts/home-content.ts`). Packs in a home are no longer listed one by one on Focus home;
 their own addresses, class plans and links keep working. To give a topic more questions, write a new pack and add it to `packs`: `tense-forms`,
-`tense-contrasts` and `tense-advanced` do this for `tenses`.
+`tense-contrasts` and `tense-advanced` do this for `tenses`, `prep-forms`, `prep-contrasts` and `prep-advanced` for `prepositions`.
 
 **Trouble spots for Japanese speakers** (`group: "trouble"`; Sam, 12 Dec 2026): a pack may set `group`, and Focus
 home then lists it under that group's heading after the other packs. The trouble-spot packs are ordinary grammar packs

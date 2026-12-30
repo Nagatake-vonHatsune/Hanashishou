@@ -1,0 +1,1319 @@
+{
+ "id": "prep-advanced",
+ "kind": "grammar",
+ "icon": "🚀",
+ "order": 2.3,
+ "title": {
+  "en": "Prepositions: advanced use",
+  "ja": "前置詞の応用",
+  "ja_en": "Application of prepositions",
+  "ms": "Kata sendi: penggunaan lanjutan"
+ },
+ "summary": {
+  "en": "Formal prepositions, prepositions before -ing, and prepositions at the end of a question.",
+  "ja": "かたい前置詞、-ing の前の前置詞、疑問文の最後に来る前置詞です。",
+  "ja_en": "Formal prepositions, prepositions before -ing, and prepositions that come at the end of a question.",
+  "ms": "Kata sendi formal, kata sendi sebelum -ing, dan kata sendi di hujung soalan."
+ },
+ "topics": {
+  "formal": {
+   "en": "Formal prepositions: despite, regarding, throughout",
+   "ja": "かたい前置詞：despite, regarding, throughout",
+   "ja_en": "Formal prepositions: despite, regarding, throughout",
+   "ms": "Kata sendi formal: despite, regarding, throughout"
+  },
+  "ing": {
+   "en": "Preposition + -ing",
+   "ja": "前置詞＋ -ing",
+   "ja_en": "Preposition + -ing",
+   "ms": "Kata sendi + -ing"
+  },
+  "endings": {
+   "en": "Prepositions at the end: What is it for?",
+   "ja": "文の最後の前置詞：What is it for?",
+   "ja_en": "Prepositions at the end of a sentence: What is it for?",
+   "ms": "Kata sendi di hujung: What is it for?"
+  }
+ },
+ "items": [
+  {
+   "id": "pa-01",
+   "type": "choose",
+   "band": 3,
+   "topic": "formal",
+   "context": "Quoting a report",
+   "prompt": "___ the sales report, June was our best month.",
+   "options": [
+    {
+     "text": "According to",
+     "meaning": {
+      "en": "According to = what a person or a report says.",
+      "ja": "According to ＝ 人や報告書が言っていること。",
+      "ja_en": "According to = what a person or report says.",
+      "ms": "According to = apa yang dikatakan oleh orang atau laporan."
+     },
+     "why": {
+      "en": "“the sales report” shows that this is what a person or a report says, so use “According to”.",
+      "ja": "「the sales report」とあるので、人や報告書が言っていることだとわかります。「According to」を使います。",
+      "ja_en": "As it says \"the sales report\", we know it is what a person or report says. Use \"According to\".",
+      "ms": "“the sales report” menunjukkan apa yang dikatakan oleh orang atau laporan, jadi gunakan “According to”."
+     }
+    },
+    {
+     "text": "Despite",
+     "meaning": {
+      "en": "Despite = a fact that did not stop the result.",
+      "ja": "Despite ＝ 結果をじゃましなかった事実。",
+      "ja_en": "Despite = a fact that did not hinder the result.",
+      "ms": "Despite = fakta yang tidak menghalang hasilnya."
+     },
+     "why": {
+      "en": "“Despite” is for a fact that did not stop the result. That does not fit “the sales report”.",
+      "ja": "「Despite」が表すのは結果をじゃましなかった事実です。「the sales report」とは合いません。",
+      "ja_en": "What \"Despite\" expresses is a fact that did not hinder the result. It does not fit \"the sales report\".",
+      "ms": "“Despite” digunakan untuk fakta yang tidak menghalang hasilnya. Itu tidak sesuai dengan “the sales report”."
+     }
+    },
+    {
+     "text": "Instead of",
+     "meaning": {
+      "en": "Instead of = one thing in place of another.",
+      "ja": "Instead of ＝ 別のものの代わり。",
+      "ja_en": "Instead of = in place of another thing.",
+      "ms": "Instead of = sesuatu sebagai ganti yang lain."
+     },
+     "why": {
+      "en": "“Instead of” is for one thing in place of another. That does not fit “the sales report”.",
+      "ja": "「Instead of」が表すのは別のものの代わりです。「the sales report」とは合いません。",
+      "ja_en": "What \"Instead of\" expresses is in place of another thing. It does not fit \"the sales report\".",
+      "ms": "“Instead of” digunakan untuk sesuatu sebagai ganti yang lain. Itu tidak sesuai dengan “the sales report”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   }
+  },
+  {
+   "id": "pa-02",
+   "type": "choose",
+   "band": 3,
+   "topic": "formal",
+   "context": "Bad weather on the day of a launch",
+   "prompt": "___ the heavy rain, more than 200 people came.",
+   "options": [
+    {
+     "text": "Despite",
+     "meaning": {
+      "en": "Despite = a fact that did not stop the result.",
+      "ja": "Despite ＝ 結果をじゃましなかった事実。",
+      "ja_en": "Despite = a fact that did not hinder the result.",
+      "ms": "Despite = fakta yang tidak menghalang hasilnya."
+     },
+     "why": {
+      "en": "“more than 200 people came” shows that this is a fact that did not stop the result, so use “Despite”.",
+      "ja": "「more than 200 people came」とあるので、結果をじゃましなかった事実だとわかります。「Despite」を使います。",
+      "ja_en": "As it says \"more than 200 people came\", we know it is a fact that did not hinder the result. Use \"Despite\".",
+      "ms": "“more than 200 people came” menunjukkan fakta yang tidak menghalang hasilnya, jadi gunakan “Despite”."
+     }
+    },
+    {
+     "text": "Because of",
+     "meaning": {
+      "en": "Because of = the reason, before a noun.",
+      "ja": "Because of ＝ 理由（後に名詞が来る）。",
+      "ja_en": "Because of = the reason (followed by a noun).",
+      "ms": "Because of = sebab, sebelum kata nama."
+     },
+     "why": {
+      "en": "“Because of” is for the reason, before a noun. That does not fit “more than 200 people came”.",
+      "ja": "「Because of」が表すのは理由（後に名詞が来る）です。「more than 200 people came」とは合いません。",
+      "ja_en": "What \"Because of\" expresses is the reason (followed by a noun). It does not fit \"more than 200 people came\".",
+      "ms": "“Because of” digunakan untuk sebab, sebelum kata nama. Itu tidak sesuai dengan “more than 200 people came”."
+     }
+    },
+    {
+     "text": "According to",
+     "meaning": {
+      "en": "According to = what a person or a report says.",
+      "ja": "According to ＝ 人や報告書が言っていること。",
+      "ja_en": "According to = what a person or report says.",
+      "ms": "According to = apa yang dikatakan oleh orang atau laporan."
+     },
+     "why": {
+      "en": "“According to” is for what a person or a report says. That does not fit “more than 200 people came”.",
+      "ja": "「According to」が表すのは人や報告書が言っていることです。「more than 200 people came」とは合いません。",
+      "ja_en": "What \"According to\" expresses is what a person or report says. It does not fit \"more than 200 people came\".",
+      "ms": "“According to” digunakan untuk apa yang dikatakan oleh orang atau laporan. Itu tidak sesuai dengan “more than 200 people came”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   }
+  },
+  {
+   "id": "pa-03",
+   "type": "choose",
+   "band": 3,
+   "topic": "formal",
+   "context": "Who was at the meeting",
+   "prompt": "Everyone was there ___ Mr Lau, who was in Osaka.",
+   "options": [
+    {
+     "text": "apart from",
+     "meaning": {
+      "en": "apart from = the one that is not included.",
+      "ja": "apart from ＝ ふくまれないもの。",
+      "ja_en": "apart from = the one not included.",
+      "ms": "apart from = yang tidak termasuk."
+     },
+     "why": {
+      "en": "“who was in Osaka” shows that this is the one that is not included, so use “apart from”.",
+      "ja": "「who was in Osaka」とあるので、ふくまれないものだとわかります。「apart from」を使います。",
+      "ja_en": "As it says \"who was in Osaka\", we know it is the one not included. Use \"apart from\".",
+      "ms": "“who was in Osaka” menunjukkan yang tidak termasuk, jadi gunakan “apart from”."
+     }
+    },
+    {
+     "text": "in addition to",
+     "meaning": {
+      "en": "in addition to = something more.",
+      "ja": "in addition to ＝ さらに加わるもの。",
+      "ja_en": "in addition to = something further added.",
+      "ms": "in addition to = sesuatu tambahan."
+     },
+     "why": {
+      "en": "“in addition to” is for something more. That does not fit “who was in Osaka”.",
+      "ja": "「in addition to」が表すのはさらに加わるものです。「who was in Osaka」とは合いません。",
+      "ja_en": "What \"in addition to\" expresses is something further added. It does not fit \"who was in Osaka\".",
+      "ms": "“in addition to” digunakan untuk sesuatu tambahan. Itu tidak sesuai dengan “who was in Osaka”."
+     }
+    },
+    {
+     "text": "on behalf of",
+     "meaning": {
+      "en": "on behalf of = the person you speak for.",
+      "ja": "on behalf of ＝ 代わりに話す相手。",
+      "ja_en": "on behalf of = the person you speak in place of.",
+      "ms": "on behalf of = orang yang anda wakili."
+     },
+     "why": {
+      "en": "“on behalf of” is for the person you speak for. That does not fit “who was in Osaka”.",
+      "ja": "「on behalf of」が表すのは代わりに話す相手です。「who was in Osaka」とは合いません。",
+      "ja_en": "What \"on behalf of\" expresses is the person you speak in place of. It does not fit \"who was in Osaka\".",
+      "ms": "“on behalf of” digunakan untuk orang yang anda wakili. Itu tidak sesuai dengan “who was in Osaka”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   }
+  },
+  {
+   "id": "pa-04",
+   "type": "fix",
+   "band": 3,
+   "topic": "formal",
+   "context": "Choosing how to travel",
+   "sentence": "We took the train instead [than] the plane.",
+   "options": [
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = what goes with “instead”.",
+      "ja": "of ＝ 「instead」といっしょに使う形。",
+      "ja_en": "of = the form used together with \"instead\".",
+      "ms": "of = yang digunakan bersama “instead”."
+     },
+     "why": {
+      "en": "“instead” takes “of”. Learn the two together.",
+      "ja": "「instead」には「of」を使います。セットで覚えましょう。",
+      "ja_en": "\"instead\" uses \"of\". Learn them as a set.",
+      "ms": "“instead” menggunakan “of”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = does not go with “instead” here.",
+      "ja": "for ＝ ここでは「instead」といっしょに使わない。",
+      "ja_en": "for = not used together with \"instead\" here.",
+      "ms": "for = tidak digunakan bersama “instead” di sini."
+     },
+     "why": {
+      "en": "“instead” does not take “for” with this meaning.",
+      "ja": "この意味では「instead」に「for」を使いません。",
+      "ja_en": "With this meaning \"instead\" does not use \"for\".",
+      "ms": "“instead” tidak menggunakan “for” dengan maksud ini."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = does not go with “instead” here.",
+      "ja": "from ＝ ここでは「instead」といっしょに使わない。",
+      "ja_en": "from = not used together with \"instead\" here.",
+      "ms": "from = tidak digunakan bersama “instead” di sini."
+     },
+     "why": {
+      "en": "“instead” does not take “from” with this meaning.",
+      "ja": "この意味では「instead」に「from」を使いません。",
+      "ja_en": "With this meaning \"instead\" does not use \"from\".",
+      "ms": "“instead” tidak menggunakan “from” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "We took the train instead of the plane.",
+   "rule": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   }
+  },
+  {
+   "id": "pa-05",
+   "type": "choose",
+   "band": 4,
+   "topic": "formal",
+   "context": "First line of a formal email",
+   "prompt": "I am writing ___ your order of 3 May.",
+   "options": [
+    {
+     "text": "regarding",
+     "meaning": {
+      "en": "regarding = the subject of a message.",
+      "ja": "regarding ＝ 話や連絡の話題。",
+      "ja_en": "regarding = the topic of a talk or message.",
+      "ms": "regarding = perkara yang dibincangkan."
+     },
+     "why": {
+      "en": "“your order” shows that this is the subject of a message, so use “regarding”.",
+      "ja": "「your order」とあるので、話や連絡の話題だとわかります。「regarding」を使います。",
+      "ja_en": "As it says \"your order\", we know it is the topic of a talk or message. Use \"regarding\".",
+      "ms": "“your order” menunjukkan perkara yang dibincangkan, jadi gunakan “regarding”."
+     }
+    },
+    {
+     "text": "despite",
+     "meaning": {
+      "en": "despite = a fact that did not stop the result.",
+      "ja": "despite ＝ 結果をじゃましなかった事実。",
+      "ja_en": "despite = a fact that did not hinder the result.",
+      "ms": "despite = fakta yang tidak menghalang hasilnya."
+     },
+     "why": {
+      "en": "“despite” is for a fact that did not stop the result. That does not fit “your order”.",
+      "ja": "「despite」が表すのは結果をじゃましなかった事実です。「your order」とは合いません。",
+      "ja_en": "What \"despite\" expresses is a fact that did not hinder the result. It does not fit \"your order\".",
+      "ms": "“despite” digunakan untuk fakta yang tidak menghalang hasilnya. Itu tidak sesuai dengan “your order”."
+     }
+    },
+    {
+     "text": "throughout",
+     "meaning": {
+      "en": "throughout = every part, from start to end.",
+      "ja": "throughout ＝ 始めから終わりまで全部。",
+      "ja_en": "throughout = all, from start to finish.",
+      "ms": "throughout = setiap bahagian, dari awal hingga akhir."
+     },
+     "why": {
+      "en": "“throughout” is for every part, from start to end. That does not fit “your order”.",
+      "ja": "「throughout」が表すのは始めから終わりまで全部です。「your order」とは合いません。",
+      "ja_en": "What \"throughout\" expresses is all, from start to finish. It does not fit \"your order\".",
+      "ms": "“throughout” digunakan untuk setiap bahagian, dari awal hingga akhir. Itu tidak sesuai dengan “your order”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   }
+  },
+  {
+   "id": "pa-06",
+   "type": "choose",
+   "band": 4,
+   "topic": "formal",
+   "context": "Rules for frozen food",
+   "prompt": "The food must stay frozen ___ the journey, from the factory to the shop.",
+   "options": [
+    {
+     "text": "throughout",
+     "meaning": {
+      "en": "throughout = every part, from start to end.",
+      "ja": "throughout ＝ 始めから終わりまで全部。",
+      "ja_en": "throughout = all, from start to finish.",
+      "ms": "throughout = setiap bahagian, dari awal hingga akhir."
+     },
+     "why": {
+      "en": "“from the factory to the shop” shows that this is every part, from start to end, so use “throughout”.",
+      "ja": "「from the factory to the shop」とあるので、始めから終わりまで全部だとわかります。「throughout」を使います。",
+      "ja_en": "As it says \"from the factory to the shop\", we know it is all, from start to finish. Use \"throughout\".",
+      "ms": "“from the factory to the shop” menunjukkan setiap bahagian, dari awal hingga akhir, jadi gunakan “throughout”."
+     }
+    },
+    {
+     "text": "regarding",
+     "meaning": {
+      "en": "regarding = the subject of a message.",
+      "ja": "regarding ＝ 話や連絡の話題。",
+      "ja_en": "regarding = the topic of a talk or message.",
+      "ms": "regarding = perkara yang dibincangkan."
+     },
+     "why": {
+      "en": "“regarding” is for the subject of a message. That does not fit “from the factory to the shop”.",
+      "ja": "「regarding」が表すのは話や連絡の話題です。「from the factory to the shop」とは合いません。",
+      "ja_en": "What \"regarding\" expresses is the topic of a talk or message. It does not fit \"from the factory to the shop\".",
+      "ms": "“regarding” digunakan untuk perkara yang dibincangkan. Itu tidak sesuai dengan “from the factory to the shop”."
+     }
+    },
+    {
+     "text": "despite",
+     "meaning": {
+      "en": "despite = a fact that did not stop the result.",
+      "ja": "despite ＝ 結果をじゃましなかった事実。",
+      "ja_en": "despite = a fact that did not hinder the result.",
+      "ms": "despite = fakta yang tidak menghalang hasilnya."
+     },
+     "why": {
+      "en": "“despite” is for a fact that did not stop the result. That does not fit “from the factory to the shop”.",
+      "ja": "「despite」が表すのは結果をじゃましなかった事実です。「from the factory to the shop」とは合いません。",
+      "ja_en": "What \"despite\" expresses is a fact that did not hinder the result. It does not fit \"from the factory to the shop\".",
+      "ms": "“despite” digunakan untuk fakta yang tidak menghalang hasilnya. Itu tidak sesuai dengan “from the factory to the shop”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   }
+  },
+  {
+   "id": "pa-07",
+   "type": "choose",
+   "band": 4,
+   "topic": "formal",
+   "context": "Comparing two suppliers",
+   "prompt": "___ lower prices, they offer free delivery, so we chose them.",
+   "options": [
+    {
+     "text": "In addition to",
+     "meaning": {
+      "en": "In addition to = something more.",
+      "ja": "In addition to ＝ さらに加わるもの。",
+      "ja_en": "In addition to = something further added.",
+      "ms": "In addition to = sesuatu tambahan."
+     },
+     "why": {
+      "en": "“free delivery” shows that this is something more, so use “In addition to”.",
+      "ja": "「free delivery」とあるので、さらに加わるものだとわかります。「In addition to」を使います。",
+      "ja_en": "As it says \"free delivery\", we know it is something further added. Use \"In addition to\".",
+      "ms": "“free delivery” menunjukkan sesuatu tambahan, jadi gunakan “In addition to”."
+     }
+    },
+    {
+     "text": "According to",
+     "meaning": {
+      "en": "According to = what a person or a report says.",
+      "ja": "According to ＝ 人や報告書が言っていること。",
+      "ja_en": "According to = what a person or report says.",
+      "ms": "According to = apa yang dikatakan oleh orang atau laporan."
+     },
+     "why": {
+      "en": "“According to” is for what a person or a report says. That does not fit “free delivery”.",
+      "ja": "「According to」が表すのは人や報告書が言っていることです。「free delivery」とは合いません。",
+      "ja_en": "What \"According to\" expresses is what a person or report says. It does not fit \"free delivery\".",
+      "ms": "“According to” digunakan untuk apa yang dikatakan oleh orang atau laporan. Itu tidak sesuai dengan “free delivery”."
+     }
+    },
+    {
+     "text": "In addition of",
+     "meaning": {
+      "en": "In addition of = not a fixed English phrase here.",
+      "ja": "In addition of ＝ 英語の決まった言い方ではない。",
+      "ja_en": "In addition of = not a set English expression.",
+      "ms": "In addition of = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   }
+  },
+  {
+   "id": "pa-08",
+   "type": "fix",
+   "band": 4,
+   "topic": "formal",
+   "context": "Reason in a report",
+   "sentence": "The flight was cancelled [because] bad weather.",
+   "options": [
+    {
+     "text": "because of",
+     "meaning": {
+      "en": "because of = the reason, before a noun.",
+      "ja": "because of ＝ 理由（後に名詞が来る）。",
+      "ja_en": "because of = the reason (followed by a noun).",
+      "ms": "because of = sebab, sebelum kata nama."
+     },
+     "why": {
+      "en": "“bad weather” shows that this is the reason, before a noun, so use “because of”.",
+      "ja": "「bad weather」とあるので、理由（後に名詞が来る）だとわかります。「because of」を使います。",
+      "ja_en": "As it says \"bad weather\", we know it is the reason (followed by a noun). Use \"because of\".",
+      "ms": "“bad weather” menunjukkan sebab, sebelum kata nama, jadi gunakan “because of”."
+     }
+    },
+    {
+     "text": "because for",
+     "meaning": {
+      "en": "because for = not a fixed English phrase here.",
+      "ja": "because for ＝ 英語の決まった言い方ではない。",
+      "ja_en": "because for = not a set English expression.",
+      "ms": "because for = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "due of",
+     "meaning": {
+      "en": "due of = not a fixed English phrase here.",
+      "ja": "due of ＝ 英語の決まった言い方ではない。",
+      "ja_en": "due of = not a set English expression.",
+      "ms": "due of = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "The flight was cancelled because of bad weather.",
+   "rule": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   }
+  },
+  {
+   "id": "pa-09",
+   "type": "build",
+   "band": 4,
+   "topic": "formal",
+   "context": "Good news after a problem",
+   "target": "Despite the delay, the launch went well.",
+   "distractors": [
+    "of"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   }
+  },
+  {
+   "id": "pa-10",
+   "type": "choose",
+   "band": 3,
+   "topic": "ing",
+   "context": "Last line of an email",
+   "prompt": "I look forward to ___ you on Monday.",
+   "options": [
+    {
+     "text": "meeting",
+     "meaning": {
+      "en": "meeting = the -ing form, which works like a noun.",
+      "ja": "meeting ＝ -ing の形。名詞のはたらきをする。",
+      "ja_en": "meeting = the -ing form. It works as a noun.",
+      "ms": "meeting = bentuk -ing, yang berfungsi seperti kata nama."
+     },
+     "why": {
+      "en": "“to” is a preposition here, so the verb after it takes -ing.",
+      "ja": "ここの「to」は前置詞なので、後の動詞は -ing の形になります。",
+      "ja_en": "\"to\" here is a preposition, so the verb after it becomes the -ing form.",
+      "ms": "“to” di sini ialah kata sendi, jadi kata kerja selepasnya memerlukan -ing."
+     }
+    },
+    {
+     "text": "to meet",
+     "meaning": {
+      "en": "to meet = a verb form that cannot follow a preposition.",
+      "ja": "to meet ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "to meet = a verb form that cannot be placed after a preposition.",
+      "ms": "to meet = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “to”, only the -ing form of a verb works.",
+      "ja": "前置詞「to」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"to\" is -ing.",
+      "ms": "Selepas kata sendi “to”, hanya bentuk -ing yang sesuai."
+     }
+    },
+    {
+     "text": "met",
+     "meaning": {
+      "en": "met = a verb form that cannot follow a preposition.",
+      "ja": "met ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "met = a verb form that cannot be placed after a preposition.",
+      "ms": "met = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “to”, only the -ing form of a verb works.",
+      "ja": "前置詞「to」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"to\" is -ing.",
+      "ms": "Selepas kata sendi “to”, hanya bentuk -ing yang sesuai."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A verb after a preposition takes -ing: before leaving, thank you for helping, by booking early. In look forward to and be used to, to is a preposition too.",
+    "ja": "前置詞の後の動詞は -ing にします：before leaving, thank you for helping, by booking early。look forward to と be used to の to も前置詞です。",
+    "ja_en": "Put the verb after a preposition in -ing: before leaving, thank you for helping, by booking early. The to in look forward to and be used to is also a preposition.",
+    "ms": "Kata kerja selepas kata sendi memerlukan -ing: before leaving, thank you for helping, by booking early. Dalam look forward to dan be used to, to juga ialah kata sendi."
+   }
+  },
+  {
+   "id": "pa-11",
+   "type": "choose",
+   "band": 3,
+   "topic": "ing",
+   "context": "Notice by the door",
+   "prompt": "Please switch off the lights before ___.",
+   "options": [
+    {
+     "text": "leaving",
+     "meaning": {
+      "en": "leaving = the -ing form, which works like a noun.",
+      "ja": "leaving ＝ -ing の形。名詞のはたらきをする。",
+      "ja_en": "leaving = the -ing form. It works as a noun.",
+      "ms": "leaving = bentuk -ing, yang berfungsi seperti kata nama."
+     },
+     "why": {
+      "en": "“before” is a preposition here, so the verb after it takes -ing.",
+      "ja": "ここの「before」は前置詞なので、後の動詞は -ing の形になります。",
+      "ja_en": "\"before\" here is a preposition, so the verb after it becomes the -ing form.",
+      "ms": "“before” di sini ialah kata sendi, jadi kata kerja selepasnya memerlukan -ing."
+     }
+    },
+    {
+     "text": "leave",
+     "meaning": {
+      "en": "leave = a verb form that cannot follow a preposition.",
+      "ja": "leave ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "leave = a verb form that cannot be placed after a preposition.",
+      "ms": "leave = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “before”, only the -ing form of a verb works.",
+      "ja": "前置詞「before」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"before\" is -ing.",
+      "ms": "Selepas kata sendi “before”, hanya bentuk -ing yang sesuai."
+     }
+    },
+    {
+     "text": "to leave",
+     "meaning": {
+      "en": "to leave = a verb form that cannot follow a preposition.",
+      "ja": "to leave ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "to leave = a verb form that cannot be placed after a preposition.",
+      "ms": "to leave = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “before”, only the -ing form of a verb works.",
+      "ja": "前置詞「before」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"before\" is -ing.",
+      "ms": "Selepas kata sendi “before”, hanya bentuk -ing yang sesuai."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A verb after a preposition takes -ing: before leaving, thank you for helping, by booking early. In look forward to and be used to, to is a preposition too.",
+    "ja": "前置詞の後の動詞は -ing にします：before leaving, thank you for helping, by booking early。look forward to と be used to の to も前置詞です。",
+    "ja_en": "Put the verb after a preposition in -ing: before leaving, thank you for helping, by booking early. The to in look forward to and be used to is also a preposition.",
+    "ms": "Kata kerja selepas kata sendi memerlukan -ing: before leaving, thank you for helping, by booking early. Dalam look forward to dan be used to, to juga ialah kata sendi."
+   }
+  },
+  {
+   "id": "pa-12",
+   "type": "fix",
+   "band": 3,
+   "topic": "ing",
+   "context": "Thanking a colleague",
+   "sentence": "Thank you for [help] me with the slides.",
+   "options": [
+    {
+     "text": "helping",
+     "meaning": {
+      "en": "helping = the -ing form, which works like a noun.",
+      "ja": "helping ＝ -ing の形。名詞のはたらきをする。",
+      "ja_en": "helping = the -ing form. It works as a noun.",
+      "ms": "helping = bentuk -ing, yang berfungsi seperti kata nama."
+     },
+     "why": {
+      "en": "“for” is a preposition here, so the verb after it takes -ing.",
+      "ja": "ここの「for」は前置詞なので、後の動詞は -ing の形になります。",
+      "ja_en": "\"for\" here is a preposition, so the verb after it becomes the -ing form.",
+      "ms": "“for” di sini ialah kata sendi, jadi kata kerja selepasnya memerlukan -ing."
+     }
+    },
+    {
+     "text": "helped",
+     "meaning": {
+      "en": "helped = a verb form that cannot follow a preposition.",
+      "ja": "helped ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "helped = a verb form that cannot be placed after a preposition.",
+      "ms": "helped = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “for”, only the -ing form of a verb works.",
+      "ja": "前置詞「for」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"for\" is -ing.",
+      "ms": "Selepas kata sendi “for”, hanya bentuk -ing yang sesuai."
+     }
+    },
+    {
+     "text": "to help",
+     "meaning": {
+      "en": "to help = a verb form that cannot follow a preposition.",
+      "ja": "to help ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "to help = a verb form that cannot be placed after a preposition.",
+      "ms": "to help = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “for”, only the -ing form of a verb works.",
+      "ja": "前置詞「for」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"for\" is -ing.",
+      "ms": "Selepas kata sendi “for”, hanya bentuk -ing yang sesuai."
+     }
+    }
+   ],
+   "corrected": "Thank you for helping me with the slides.",
+   "rule": {
+    "en": "A verb after a preposition takes -ing: before leaving, thank you for helping, by booking early. In look forward to and be used to, to is a preposition too.",
+    "ja": "前置詞の後の動詞は -ing にします：before leaving, thank you for helping, by booking early。look forward to と be used to の to も前置詞です。",
+    "ja_en": "Put the verb after a preposition in -ing: before leaving, thank you for helping, by booking early. The to in look forward to and be used to is also a preposition.",
+    "ms": "Kata kerja selepas kata sendi memerlukan -ing: before leaving, thank you for helping, by booking early. Dalam look forward to dan be used to, to juga ialah kata sendi."
+   }
+  },
+  {
+   "id": "pa-13",
+   "type": "build",
+   "band": 3,
+   "topic": "ing",
+   "context": "Saving money on travel",
+   "target": "We saved money by booking early.",
+   "distractors": [
+    "book"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "A verb after a preposition takes -ing: before leaving, thank you for helping, by booking early. In look forward to and be used to, to is a preposition too.",
+    "ja": "前置詞の後の動詞は -ing にします：before leaving, thank you for helping, by booking early。look forward to と be used to の to も前置詞です。",
+    "ja_en": "Put the verb after a preposition in -ing: before leaving, thank you for helping, by booking early. The to in look forward to and be used to is also a preposition.",
+    "ms": "Kata kerja selepas kata sendi memerlukan -ing: before leaving, thank you for helping, by booking early. Dalam look forward to dan be used to, to juga ialah kata sendi."
+   }
+  },
+  {
+   "id": "pa-14",
+   "type": "choose",
+   "band": 4,
+   "topic": "ing",
+   "context": "Interview answer",
+   "prompt": "I'm used to ___ with people from many countries.",
+   "options": [
+    {
+     "text": "working",
+     "meaning": {
+      "en": "working = the -ing form, which works like a noun.",
+      "ja": "working ＝ -ing の形。名詞のはたらきをする。",
+      "ja_en": "working = the -ing form. It works as a noun.",
+      "ms": "working = bentuk -ing, yang berfungsi seperti kata nama."
+     },
+     "why": {
+      "en": "“to” is a preposition here, so the verb after it takes -ing.",
+      "ja": "ここの「to」は前置詞なので、後の動詞は -ing の形になります。",
+      "ja_en": "\"to\" here is a preposition, so the verb after it becomes the -ing form.",
+      "ms": "“to” di sini ialah kata sendi, jadi kata kerja selepasnya memerlukan -ing."
+     }
+    },
+    {
+     "text": "to work",
+     "meaning": {
+      "en": "to work = a verb form that cannot follow a preposition.",
+      "ja": "to work ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "to work = a verb form that cannot be placed after a preposition.",
+      "ms": "to work = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “to”, only the -ing form of a verb works.",
+      "ja": "前置詞「to」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"to\" is -ing.",
+      "ms": "Selepas kata sendi “to”, hanya bentuk -ing yang sesuai."
+     }
+    },
+    {
+     "text": "worked",
+     "meaning": {
+      "en": "worked = a verb form that cannot follow a preposition.",
+      "ja": "worked ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "worked = a verb form that cannot be placed after a preposition.",
+      "ms": "worked = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “to”, only the -ing form of a verb works.",
+      "ja": "前置詞「to」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"to\" is -ing.",
+      "ms": "Selepas kata sendi “to”, hanya bentuk -ing yang sesuai."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A verb after a preposition takes -ing: before leaving, thank you for helping, by booking early. In look forward to and be used to, to is a preposition too.",
+    "ja": "前置詞の後の動詞は -ing にします：before leaving, thank you for helping, by booking early。look forward to と be used to の to も前置詞です。",
+    "ja_en": "Put the verb after a preposition in -ing: before leaving, thank you for helping, by booking early. The to in look forward to and be used to is also a preposition.",
+    "ms": "Kata kerja selepas kata sendi memerlukan -ing: before leaving, thank you for helping, by booking early. Dalam look forward to dan be used to, to juga ialah kata sendi."
+   }
+  },
+  {
+   "id": "pa-15",
+   "type": "choose",
+   "band": 4,
+   "topic": "ing",
+   "context": "Reply to a complaint",
+   "prompt": "Instead of ___ us a refund, they sent a new machine.",
+   "options": [
+    {
+     "text": "giving",
+     "meaning": {
+      "en": "giving = the -ing form, which works like a noun.",
+      "ja": "giving ＝ -ing の形。名詞のはたらきをする。",
+      "ja_en": "giving = the -ing form. It works as a noun.",
+      "ms": "giving = bentuk -ing, yang berfungsi seperti kata nama."
+     },
+     "why": {
+      "en": "“of” is a preposition here, so the verb after it takes -ing.",
+      "ja": "ここの「of」は前置詞なので、後の動詞は -ing の形になります。",
+      "ja_en": "\"of\" here is a preposition, so the verb after it becomes the -ing form.",
+      "ms": "“of” di sini ialah kata sendi, jadi kata kerja selepasnya memerlukan -ing."
+     }
+    },
+    {
+     "text": "to give",
+     "meaning": {
+      "en": "to give = a verb form that cannot follow a preposition.",
+      "ja": "to give ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "to give = a verb form that cannot be placed after a preposition.",
+      "ms": "to give = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “of”, only the -ing form of a verb works.",
+      "ja": "前置詞「of」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"of\" is -ing.",
+      "ms": "Selepas kata sendi “of”, hanya bentuk -ing yang sesuai."
+     }
+    },
+    {
+     "text": "gave",
+     "meaning": {
+      "en": "gave = a verb form that cannot follow a preposition.",
+      "ja": "gave ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "gave = a verb form that cannot be placed after a preposition.",
+      "ms": "gave = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “of”, only the -ing form of a verb works.",
+      "ja": "前置詞「of」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"of\" is -ing.",
+      "ms": "Selepas kata sendi “of”, hanya bentuk -ing yang sesuai."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A verb after a preposition takes -ing: before leaving, thank you for helping, by booking early. In look forward to and be used to, to is a preposition too.",
+    "ja": "前置詞の後の動詞は -ing にします：before leaving, thank you for helping, by booking early。look forward to と be used to の to も前置詞です。",
+    "ja_en": "Put the verb after a preposition in -ing: before leaving, thank you for helping, by booking early. The to in look forward to and be used to is also a preposition.",
+    "ms": "Kata kerja selepas kata sendi memerlukan -ing: before leaving, thank you for helping, by booking early. Dalam look forward to dan be used to, to juga ialah kata sendi."
+   }
+  },
+  {
+   "id": "pa-16",
+   "type": "fix",
+   "band": 4,
+   "topic": "ing",
+   "context": "Describing someone's job",
+   "sentence": "Mr Raj is in charge of [check] the invoices.",
+   "options": [
+    {
+     "text": "checking",
+     "meaning": {
+      "en": "checking = the -ing form, which works like a noun.",
+      "ja": "checking ＝ -ing の形。名詞のはたらきをする。",
+      "ja_en": "checking = the -ing form. It works as a noun.",
+      "ms": "checking = bentuk -ing, yang berfungsi seperti kata nama."
+     },
+     "why": {
+      "en": "“of” is a preposition here, so the verb after it takes -ing.",
+      "ja": "ここの「of」は前置詞なので、後の動詞は -ing の形になります。",
+      "ja_en": "\"of\" here is a preposition, so the verb after it becomes the -ing form.",
+      "ms": "“of” di sini ialah kata sendi, jadi kata kerja selepasnya memerlukan -ing."
+     }
+    },
+    {
+     "text": "checks",
+     "meaning": {
+      "en": "checks = a verb form that cannot follow a preposition.",
+      "ja": "checks ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "checks = a verb form that cannot be placed after a preposition.",
+      "ms": "checks = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “of”, only the -ing form of a verb works.",
+      "ja": "前置詞「of」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"of\" is -ing.",
+      "ms": "Selepas kata sendi “of”, hanya bentuk -ing yang sesuai."
+     }
+    },
+    {
+     "text": "to check",
+     "meaning": {
+      "en": "to check = a verb form that cannot follow a preposition.",
+      "ja": "to check ＝ 前置詞の後に置けない動詞の形。",
+      "ja_en": "to check = a verb form that cannot be placed after a preposition.",
+      "ms": "to check = bentuk kata kerja yang tidak boleh mengikuti kata sendi."
+     },
+     "why": {
+      "en": "After the preposition “of”, only the -ing form of a verb works.",
+      "ja": "前置詞「of」の後に置ける動詞の形は -ing だけです。",
+      "ja_en": "The only verb form that can come after the preposition \"of\" is -ing.",
+      "ms": "Selepas kata sendi “of”, hanya bentuk -ing yang sesuai."
+     }
+    }
+   ],
+   "corrected": "Mr Raj is in charge of checking the invoices.",
+   "rule": {
+    "en": "A verb after a preposition takes -ing: before leaving, thank you for helping, by booking early. In look forward to and be used to, to is a preposition too.",
+    "ja": "前置詞の後の動詞は -ing にします：before leaving, thank you for helping, by booking early。look forward to と be used to の to も前置詞です。",
+    "ja_en": "Put the verb after a preposition in -ing: before leaving, thank you for helping, by booking early. The to in look forward to and be used to is also a preposition.",
+    "ms": "Kata kerja selepas kata sendi memerlukan -ing: before leaving, thank you for helping, by booking early. Dalam look forward to dan be used to, to juga ialah kata sendi."
+   }
+  },
+  {
+   "id": "pa-17",
+   "type": "choose",
+   "band": 2,
+   "topic": "endings",
+   "context": "Asking about a switch",
+   "prompt": "A: What is this switch ___?\nB: It turns off the fan.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = the use or purpose of something.",
+      "ja": "for ＝ 使い道や目的。",
+      "ja_en": "for = the use or purpose.",
+      "ms": "for = kegunaan atau tujuan sesuatu."
+     },
+     "why": {
+      "en": "“It turns off the fan” shows that this is the use or purpose of something, so use “for”.",
+      "ja": "「It turns off the fan」とあるので、使い道や目的だとわかります。「for」を使います。",
+      "ja_en": "As it says \"It turns off the fan\", we know it is the use or purpose. Use \"for\".",
+      "ms": "“It turns off the fan” menunjukkan kegunaan atau tujuan sesuatu, jadi gunakan “for”."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = movement to a place.",
+      "ja": "to ＝ ある場所へ行く動き。",
+      "ja_en": "to = movement of going to a place.",
+      "ms": "to = pergerakan ke sesuatu tempat."
+     },
+     "why": {
+      "en": "“to” is for movement to a place. That does not fit “It turns off the fan”.",
+      "ja": "「to」が表すのはある場所へ行く動きです。「It turns off the fan」とは合いません。",
+      "ja_en": "What \"to\" expresses is movement of going to a place. It does not fit \"It turns off the fan\".",
+      "ms": "“to” digunakan untuk pergerakan ke sesuatu tempat. Itu tidak sesuai dengan “It turns off the fan”."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point.",
+      "ja": "at ＝ 1つの点。",
+      "ja_en": "at = one point.",
+      "ms": "at = satu titik."
+     },
+     "why": {
+      "en": "“at” is for a point. That does not fit “It turns off the fan”.",
+      "ja": "「at」が表すのは1つの点です。「It turns off the fan」とは合いません。",
+      "ja_en": "What \"at\" expresses is one point. It does not fit \"It turns off the fan\".",
+      "ms": "“at” digunakan untuk satu titik. Itu tidak sesuai dengan “It turns off the fan”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In questions and in \"the chair you are sitting on\", the preposition stays at the end. Do not drop it. In formal writing it can move forward: to whom, with which.",
+    "ja": "疑問文や the chair you are sitting on のような形では、前置詞が最後に残ります。落とさないようにします。かたい文では前に出せます：to whom, with which。",
+    "ja_en": "In questions and forms like the chair you are sitting on, the preposition remains at the end. Do not drop it. In formal writing it can come forward: to whom, with which.",
+    "ms": "Dalam soalan dan dalam \"the chair you are sitting on\", kata sendi kekal di hujung. Jangan tinggalkannya. Dalam penulisan formal ia boleh ke hadapan: to whom, with which."
+   }
+  },
+  {
+   "id": "pa-18",
+   "type": "choose",
+   "band": 2,
+   "topic": "endings",
+   "context": "An umbrella at reception",
+   "prompt": "Who does this umbrella belong ___?",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = what goes with “belong”.",
+      "ja": "to ＝ 「belong」といっしょに使う形。",
+      "ja_en": "to = the form used together with \"belong\".",
+      "ms": "to = yang digunakan bersama “belong”."
+     },
+     "why": {
+      "en": "“belong” takes “to”. Learn the two together.",
+      "ja": "「belong」には「to」を使います。セットで覚えましょう。",
+      "ja_en": "\"belong\" uses \"to\". Learn them as a set.",
+      "ms": "“belong” menggunakan “to”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = does not go with “belong” here.",
+      "ja": "for ＝ ここでは「belong」といっしょに使わない。",
+      "ja_en": "for = not used together with \"belong\" here.",
+      "ms": "for = tidak digunakan bersama “belong” di sini."
+     },
+     "why": {
+      "en": "“belong” does not take “for” with this meaning.",
+      "ja": "この意味では「belong」に「for」を使いません。",
+      "ja_en": "With this meaning \"belong\" does not use \"for\".",
+      "ms": "“belong” tidak menggunakan “for” dengan maksud ini."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = does not go with “belong” here.",
+      "ja": "with ＝ ここでは「belong」といっしょに使わない。",
+      "ja_en": "with = not used together with \"belong\" here.",
+      "ms": "with = tidak digunakan bersama “belong” di sini."
+     },
+     "why": {
+      "en": "“belong” does not take “with” with this meaning.",
+      "ja": "この意味では「belong」に「with」を使いません。",
+      "ja_en": "With this meaning \"belong\" does not use \"with\".",
+      "ms": "“belong” tidak menggunakan “with” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In questions and in \"the chair you are sitting on\", the preposition stays at the end. Do not drop it. In formal writing it can move forward: to whom, with which.",
+    "ja": "疑問文や the chair you are sitting on のような形では、前置詞が最後に残ります。落とさないようにします。かたい文では前に出せます：to whom, with which。",
+    "ja_en": "In questions and forms like the chair you are sitting on, the preposition remains at the end. Do not drop it. In formal writing it can come forward: to whom, with which.",
+    "ms": "Dalam soalan dan dalam \"the chair you are sitting on\", kata sendi kekal di hujung. Jangan tinggalkannya. Dalam penulisan formal ia boleh ke hadapan: to whom, with which."
+   }
+  },
+  {
+   "id": "pa-19",
+   "type": "choose",
+   "band": 3,
+   "topic": "endings",
+   "context": "Broken furniture",
+   "prompt": "Be careful. The chair you're sitting ___ is broken.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = what goes with “sit”.",
+      "ja": "on ＝ 「sit」といっしょに使う形。",
+      "ja_en": "on = the form used together with \"sit\".",
+      "ms": "on = yang digunakan bersama “sit”."
+     },
+     "why": {
+      "en": "“sit” takes “on”. Learn the two together.",
+      "ja": "「sit」には「on」を使います。セットで覚えましょう。",
+      "ja_en": "\"sit\" uses \"on\". Learn them as a set.",
+      "ms": "“sit” menggunakan “on”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “sit” here.",
+      "ja": "to ＝ ここでは「sit」といっしょに使わない。",
+      "ja_en": "to = not used together with \"sit\" here.",
+      "ms": "to = tidak digunakan bersama “sit” di sini."
+     },
+     "why": {
+      "en": "“sit” does not take “to” with this meaning.",
+      "ja": "この意味では「sit」に「to」を使いません。",
+      "ja_en": "With this meaning \"sit\" does not use \"to\".",
+      "ms": "“sit” tidak menggunakan “to” dengan maksud ini."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = does not go with “sit” here.",
+      "ja": "for ＝ ここでは「sit」といっしょに使わない。",
+      "ja_en": "for = not used together with \"sit\" here.",
+      "ms": "for = tidak digunakan bersama “sit” di sini."
+     },
+     "why": {
+      "en": "“sit” does not take “for” with this meaning.",
+      "ja": "この意味では「sit」に「for」を使いません。",
+      "ja_en": "With this meaning \"sit\" does not use \"for\".",
+      "ms": "“sit” tidak menggunakan “for” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In questions and in \"the chair you are sitting on\", the preposition stays at the end. Do not drop it. In formal writing it can move forward: to whom, with which.",
+    "ja": "疑問文や the chair you are sitting on のような形では、前置詞が最後に残ります。落とさないようにします。かたい文では前に出せます：to whom, with which。",
+    "ja_en": "In questions and forms like the chair you are sitting on, the preposition remains at the end. Do not drop it. In formal writing it can come forward: to whom, with which.",
+    "ms": "Dalam soalan dan dalam \"the chair you are sitting on\", kata sendi kekal di hujung. Jangan tinggalkannya. Dalam penulisan formal ia boleh ke hadapan: to whom, with which."
+   }
+  },
+  {
+   "id": "pa-20",
+   "type": "fix",
+   "band": 3,
+   "topic": "endings",
+   "context": "Finding a file",
+   "sentence": "Is this the file you were [looking]?",
+   "options": [
+    {
+     "text": "looking for",
+     "meaning": {
+      "en": "looking for = what goes with “look”.",
+      "ja": "looking for ＝ 「look」といっしょに使う形。",
+      "ja_en": "looking for = the form used together with \"look\".",
+      "ms": "looking for = yang digunakan bersama “look”."
+     },
+     "why": {
+      "en": "“look” takes “looking for”. Learn the two together.",
+      "ja": "「look」には「looking for」を使います。セットで覚えましょう。",
+      "ja_en": "\"look\" uses \"looking for\". Learn them as a set.",
+      "ms": "“look” menggunakan “looking for”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "looking to",
+     "meaning": {
+      "en": "looking to = does not go with “look” here.",
+      "ja": "looking to ＝ ここでは「look」といっしょに使わない。",
+      "ja_en": "looking to = not used together with \"look\" here.",
+      "ms": "looking to = tidak digunakan bersama “look” di sini."
+     },
+     "why": {
+      "en": "“look” does not take “looking to” with this meaning.",
+      "ja": "この意味では「look」に「looking to」を使いません。",
+      "ja_en": "With this meaning \"look\" does not use \"looking to\".",
+      "ms": "“look” tidak menggunakan “looking to” dengan maksud ini."
+     }
+    },
+    {
+     "text": "looking by",
+     "meaning": {
+      "en": "looking by = does not go with “look” here.",
+      "ja": "looking by ＝ ここでは「look」といっしょに使わない。",
+      "ja_en": "looking by = not used together with \"look\" here.",
+      "ms": "looking by = tidak digunakan bersama “look” di sini."
+     },
+     "why": {
+      "en": "“look” does not take “looking by” with this meaning.",
+      "ja": "この意味では「look」に「looking by」を使いません。",
+      "ja_en": "With this meaning \"look\" does not use \"looking by\".",
+      "ms": "“look” tidak menggunakan “looking by” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "Is this the file you were looking for?",
+   "rule": {
+    "en": "In questions and in \"the chair you are sitting on\", the preposition stays at the end. Do not drop it. In formal writing it can move forward: to whom, with which.",
+    "ja": "疑問文や the chair you are sitting on のような形では、前置詞が最後に残ります。落とさないようにします。かたい文では前に出せます：to whom, with which。",
+    "ja_en": "In questions and forms like the chair you are sitting on, the preposition remains at the end. Do not drop it. In formal writing it can come forward: to whom, with which.",
+    "ms": "Dalam soalan dan dalam \"the chair you are sitting on\", kata sendi kekal di hujung. Jangan tinggalkannya. Dalam penulisan formal ia boleh ke hadapan: to whom, with which."
+   }
+  },
+  {
+   "id": "pa-21",
+   "type": "build",
+   "band": 3,
+   "topic": "endings",
+   "context": "Asking about a phone call",
+   "target": "Who were you talking to?",
+   "distractors": [
+    "for"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "In questions and in \"the chair you are sitting on\", the preposition stays at the end. Do not drop it. In formal writing it can move forward: to whom, with which.",
+    "ja": "疑問文や the chair you are sitting on のような形では、前置詞が最後に残ります。落とさないようにします。かたい文では前に出せます：to whom, with which。",
+    "ja_en": "In questions and forms like the chair you are sitting on, the preposition remains at the end. Do not drop it. In formal writing it can come forward: to whom, with which.",
+    "ms": "Dalam soalan dan dalam \"the chair you are sitting on\", kata sendi kekal di hujung. Jangan tinggalkannya. Dalam penulisan formal ia boleh ke hadapan: to whom, with which."
+   }
+  },
+  {
+   "id": "pa-22",
+   "type": "choose",
+   "band": 4,
+   "topic": "endings",
+   "context": "Formal letter",
+   "prompt": "The person to ___ you should write is Ms Devi.",
+   "options": [
+    {
+     "text": "whom",
+     "meaning": {
+      "en": "whom = the word for a person right after a preposition.",
+      "ja": "whom ＝ 前置詞のすぐ後で人を指す言葉。",
+      "ja_en": "whom = a word that refers to a person right after a preposition.",
+      "ms": "whom = perkataan untuk orang sejurus selepas kata sendi."
+     },
+     "why": {
+      "en": "In formal English the preposition can come first, and then only “whom” fits.",
+      "ja": "かたい英語では前置詞を前に置くことがあり、その後には「whom」だけが使えます。",
+      "ja_en": "In formal English the preposition may be put first, and only \"whom\" can be used after it.",
+      "ms": "Dalam bahasa Inggeris formal, kata sendi boleh datang dahulu, dan selepasnya hanya “whom” yang sesuai."
+     }
+    },
+    {
+     "text": "who",
+     "meaning": {
+      "en": "who = not used right after a preposition here.",
+      "ja": "who ＝ ここでは前置詞のすぐ後に使わない。",
+      "ja_en": "who = not used right after a preposition here.",
+      "ms": "who = tidak digunakan sejurus selepas kata sendi di sini."
+     },
+     "why": {
+      "en": "“who” works only when the preposition stays at the end of the sentence part.",
+      "ja": "「who」は前置詞を後ろに残すときだけ使えます。",
+      "ja_en": "\"who\" can be used only when the preposition is left at the end.",
+      "ms": "“who” hanya sesuai apabila kata sendi kekal di hujung."
+     }
+    },
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = not used right after a preposition here.",
+      "ja": "that ＝ ここでは前置詞のすぐ後に使わない。",
+      "ja_en": "that = not used right after a preposition here.",
+      "ms": "that = tidak digunakan sejurus selepas kata sendi di sini."
+     },
+     "why": {
+      "en": "“that” works only when the preposition stays at the end of the sentence part.",
+      "ja": "「that」は前置詞を後ろに残すときだけ使えます。",
+      "ja_en": "\"that\" can be used only when the preposition is left at the end.",
+      "ms": "“that” hanya sesuai apabila kata sendi kekal di hujung."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In questions and in \"the chair you are sitting on\", the preposition stays at the end. Do not drop it. In formal writing it can move forward: to whom, with which.",
+    "ja": "疑問文や the chair you are sitting on のような形では、前置詞が最後に残ります。落とさないようにします。かたい文では前に出せます：to whom, with which。",
+    "ja_en": "In questions and forms like the chair you are sitting on, the preposition remains at the end. Do not drop it. In formal writing it can come forward: to whom, with which.",
+    "ms": "Dalam soalan dan dalam \"the chair you are sitting on\", kata sendi kekal di hujung. Jangan tinggalkannya. Dalam penulisan formal ia boleh ke hadapan: to whom, with which."
+   }
+  },
+  {
+   "id": "pa-23",
+   "type": "choose",
+   "band": 4,
+   "topic": "endings",
+   "context": "Formal report about a supplier",
+   "prompt": "The company with ___ we work has raised its prices.",
+   "options": [
+    {
+     "text": "which",
+     "meaning": {
+      "en": "which = the word for a thing right after a preposition.",
+      "ja": "which ＝ 前置詞のすぐ後でものを指す言葉。",
+      "ja_en": "which = a word that refers to a thing right after a preposition.",
+      "ms": "which = perkataan untuk benda sejurus selepas kata sendi."
+     },
+     "why": {
+      "en": "In formal English the preposition can come first, and then only “which” fits.",
+      "ja": "かたい英語では前置詞を前に置くことがあり、その後には「which」だけが使えます。",
+      "ja_en": "In formal English the preposition may be put first, and only \"which\" can be used after it.",
+      "ms": "Dalam bahasa Inggeris formal, kata sendi boleh datang dahulu, dan selepasnya hanya “which” yang sesuai."
+     }
+    },
+    {
+     "text": "that",
+     "meaning": {
+      "en": "that = not used right after a preposition here.",
+      "ja": "that ＝ ここでは前置詞のすぐ後に使わない。",
+      "ja_en": "that = not used right after a preposition here.",
+      "ms": "that = tidak digunakan sejurus selepas kata sendi di sini."
+     },
+     "why": {
+      "en": "“that” works only when the preposition stays at the end of the sentence part.",
+      "ja": "「that」は前置詞を後ろに残すときだけ使えます。",
+      "ja_en": "\"that\" can be used only when the preposition is left at the end.",
+      "ms": "“that” hanya sesuai apabila kata sendi kekal di hujung."
+     }
+    },
+    {
+     "text": "what",
+     "meaning": {
+      "en": "what = not used right after a preposition here.",
+      "ja": "what ＝ ここでは前置詞のすぐ後に使わない。",
+      "ja_en": "what = not used right after a preposition here.",
+      "ms": "what = tidak digunakan sejurus selepas kata sendi di sini."
+     },
+     "why": {
+      "en": "“what” does not point back to a noun.",
+      "ja": "what は前の名詞を受けることができません。",
+      "ja_en": "what cannot refer back to the noun before.",
+      "ms": "“what” tidak merujuk kembali kepada kata nama."
+     }
+    }
+   ],
+   "rule": {
+    "en": "In questions and in \"the chair you are sitting on\", the preposition stays at the end. Do not drop it. In formal writing it can move forward: to whom, with which.",
+    "ja": "疑問文や the chair you are sitting on のような形では、前置詞が最後に残ります。落とさないようにします。かたい文では前に出せます：to whom, with which。",
+    "ja_en": "In questions and forms like the chair you are sitting on, the preposition remains at the end. Do not drop it. In formal writing it can come forward: to whom, with which.",
+    "ms": "Dalam soalan dan dalam \"the chair you are sitting on\", kata sendi kekal di hujung. Jangan tinggalkannya. Dalam penulisan formal ia boleh ke hadapan: to whom, with which."
+   }
+  }
+ ]
+}

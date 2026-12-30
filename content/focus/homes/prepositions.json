@@ -1,0 +1,827 @@
+{
+ "id": "prepositions",
+ "icon": "📍",
+ "order": 2,
+ "title": {
+  "en": "Prepositions",
+  "ja": "前置詞",
+  "ja_en": "Prepositions",
+  "ms": "Kata sendi nama"
+ },
+ "summary": {
+  "en": "at, on, in and all the others in one place: time, place, movement, and the words that go with verbs, adjectives and nouns.",
+  "ja": "at, on, in からほかの前置詞まで1か所で。時、場所、動き、動詞・形容詞・名詞との組み合わせです。",
+  "ja_en": "From at, on, in to the other prepositions in one place. Time, place, movement, and combinations with verbs, adjectives and nouns.",
+  "ms": "at, on, in dan semua yang lain di satu tempat: masa, tempat, pergerakan, dan perkataan yang digunakan dengan kata kerja, kata adjektif dan kata nama."
+ },
+ "packs": [
+  "prepositions",
+  "in-on-at",
+  "prep-forms",
+  "prep-contrasts",
+  "prep-advanced"
+ ],
+ "map": {
+  "cols": [
+   {
+    "en": "A point",
+    "ja": "点",
+    "ja_en": "A point",
+    "ms": "Titik"
+   },
+   {
+    "en": "A line or surface",
+    "ja": "線や面",
+    "ja_en": "A line or surface",
+    "ms": "Garisan atau permukaan"
+   },
+   {
+    "en": "A space",
+    "ja": "空間",
+    "ja_en": "A space",
+    "ms": "Ruang"
+   }
+  ],
+  "rows": [
+   {
+    "label": {
+     "en": "Time",
+     "ja": "時",
+     "ja_en": "Time",
+     "ms": "Masa"
+    },
+    "cells": [
+     {
+      "section": "time",
+      "example": "at 9 o'clock"
+     },
+     {
+      "section": "time",
+      "example": "on Monday"
+     },
+     {
+      "section": "time",
+      "example": "in March"
+     }
+    ]
+   },
+   {
+    "label": {
+     "en": "Place",
+     "ja": "場所",
+     "ja_en": "Place",
+     "ms": "Tempat"
+    },
+    "cells": [
+     {
+      "section": "place",
+      "example": "at the desk"
+     },
+     {
+      "section": "place",
+      "example": "on the wall"
+     },
+     {
+      "section": "place",
+      "example": "in the box"
+     }
+    ]
+   },
+   {
+    "label": {
+     "en": "Movement",
+     "ja": "動き",
+     "ja_en": "Movement",
+     "ms": "Pergerakan"
+    },
+    "cells": [
+     {
+      "section": "movement",
+      "example": "to the gate"
+     },
+     {
+      "section": "movement",
+      "example": "onto the shelf"
+     },
+     {
+      "section": "movement",
+      "example": "into the box"
+     }
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "time",
+   "part": "forms",
+   "title": {
+    "en": "Time: at, on, in",
+    "ja": "時：at, on, in",
+    "ja_en": "Time: at, on, in",
+    "ms": "Masa: at, on, in"
+   },
+   "pattern": "at 9 / on Monday / in March",
+   "use": {
+    "en": "at + a clock time, on + a day or date, in + a longer time such as a month, a year or the morning.",
+    "ja": "at ＋時刻、on ＋曜日・日付、in ＋月・年・午前などの長い時間。",
+    "ja_en": "at + clock time, on + day or date, in + longer times such as months, years, the morning.",
+    "ms": "at + waktu jam, on + hari atau tarikh, in + masa yang lebih panjang seperti bulan, tahun atau pagi."
+   },
+   "examples": [
+    "The call is at three.",
+    "We open on Monday.",
+    "I started in March."
+   ],
+   "slip": {
+    "en": "A day with a part of the day takes on: on Monday morning, not in Monday morning.",
+    "ja": "曜日と時間帯がいっしょのときは on です。in Monday morning ではなく on Monday morning です。",
+    "ja_en": "When a day and a part of the day come together, use on. Not in Monday morning but on Monday morning.",
+    "ms": "Hari dengan bahagian hari menggunakan on: on Monday morning, bukan in Monday morning."
+   },
+   "from": [
+    {
+     "pack": "in-on-at",
+     "topics": [
+      "time"
+     ]
+    },
+    {
+     "pack": "prepositions",
+     "ids": [
+      "pre-01",
+      "pre-02",
+      "pre-03",
+      "pre-10",
+      "pre-31",
+      "pre-35"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "time-length",
+   "part": "forms",
+   "title": {
+    "en": "Time: by, until, for, since, during",
+    "ja": "時：by, until, for, since, during",
+    "ja_en": "Time: by, until, for, since, during",
+    "ms": "Masa: by, until, for, since, during"
+   },
+   "pattern": "by Friday / until Friday / for a week / since May",
+   "use": {
+    "en": "Deadlines, how long, and starting points.",
+    "ja": "締め切り、長さ、始まりの時。",
+    "ja_en": "Deadlines, length, starting time.",
+    "ms": "Tarikh akhir, tempoh dan titik mula."
+   },
+   "examples": [
+    "Send it by Friday.",
+    "I'm away until Friday.",
+    "We have worked together for ten years."
+   ],
+   "slip": {
+    "en": "〜まで is until, 〜までに is by. They are different words in English too.",
+    "ja": "「〜まで」は until、「〜までに」は by です。英語でも別の言葉です。",
+    "ja_en": "\"~made\" is until, \"~made ni\" is by. They are different words in English too.",
+    "ms": "〜まで ialah until, 〜までに ialah by. Dalam bahasa Inggeris juga ia perkataan yang berbeza."
+   },
+   "from": [
+    {
+     "pack": "prepositions",
+     "ids": [
+      "pre-11",
+      "pre-12",
+      "pre-13",
+      "pre-14",
+      "pre-29",
+      "pre-36",
+      "pre-37",
+      "pre-45"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "part": "forms",
+   "title": {
+    "en": "Place: at, on, in",
+    "ja": "場所：at, on, in",
+    "ja_en": "Place: at, on, in",
+    "ms": "Tempat: at, on, in"
+   },
+   "pattern": "at the desk / on the wall / in the box",
+   "use": {
+    "en": "at + a point, on + a surface or line, in + a space with an inside.",
+    "ja": "at ＋点、on ＋表面や線、in ＋中のある空間。",
+    "ja_en": "at + point, on + surface or line, in + a space with an inside.",
+    "ms": "at + titik, on + permukaan atau garisan, in + ruang yang ada bahagian dalam."
+   },
+   "examples": [
+    "I'm at reception.",
+    "It's on page four.",
+    "The key is in the drawer."
+   ],
+   "slip": {
+    "en": "Events and meetings take at: at the conference, not in the conference.",
+    "ja": "行事や会議には at を使います。in the conference ではなく at the conference です。",
+    "ja_en": "Use at for events and meetings. Not in the conference but at the conference.",
+    "ms": "Acara dan mesyuarat menggunakan at: at the conference, bukan in the conference."
+   },
+   "from": [
+    {
+     "pack": "in-on-at",
+     "topics": [
+      "place"
+     ]
+    },
+    {
+     "pack": "prepositions",
+     "topics": [
+      "place"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "position",
+   "part": "forms",
+   "title": {
+    "en": "Position: under, above, between, behind",
+    "ja": "位置：under, above, between, behind",
+    "ja_en": "Position: under, above, between, behind",
+    "ms": "Kedudukan: under, above, between, behind"
+   },
+   "pattern": "under / above / between / behind",
+   "use": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   },
+   "examples": [
+    "The bank is opposite our office.",
+    "I found it among the old files."
+   ],
+   "slip": {
+    "en": "front needs in and of: in front of the door, not front of the door.",
+    "ja": "front には in と of が必要です。front of the door ではなく in front of the door です。",
+    "ja_en": "front needs in and of. Not front of the door but in front of the door.",
+    "ms": "front memerlukan in dan of: in front of the door, bukan front of the door."
+   },
+   "from": [
+    {
+     "pack": "prep-forms",
+     "topics": [
+      "position"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "movement",
+   "part": "forms",
+   "title": {
+    "en": "Movement: to, into, through, across, past",
+    "ja": "動き：to, into, through, across, past",
+    "ja_en": "Movement: to, into, through, across, past",
+    "ms": "Pergerakan: to, into, through, across, past"
+   },
+   "pattern": "to / into / onto / through / across / past",
+   "use": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   },
+   "examples": [
+    "Go through the gate and across the car park.",
+    "He walked past me into the lift."
+   ],
+   "slip": {
+    "en": "home, here and there take no to: go home, come here.",
+    "ja": "home, here, there には to を付けません（go home, come here）。",
+    "ja_en": "Do not add to to home, here, there (go home, come here).",
+    "ms": "home, here dan there tidak memerlukan to: go home, come here."
+   },
+   "from": [
+    {
+     "pack": "prep-forms",
+     "topics": [
+      "movement"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "part": "forms",
+   "title": {
+    "en": "How and transport: by, with, on, in",
+    "ja": "方法と乗り物：by, with, on, in",
+    "ja_en": "Method and vehicles: by, with, on, in",
+    "ms": "Cara dan pengangkutan: by, with, on, in"
+   },
+   "pattern": "by bus / with a key / on the train / in a taxi",
+   "use": {
+    "en": "with + a tool (with a knife). by + a way of doing it, with no a or the (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing says how.",
+    "ja": "with ＋道具（with a knife）。by ＋方法には a や the を付けません（by bus, by email）。by ＋した人（written by Ms Tan）。by ＋ -ing は「〜することで」です。",
+    "ja_en": "with + tool (with a knife). Do not add a or the to by + method (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing is \"by doing\".",
+    "ms": "with + alat (with a knife). by + cara, tanpa a atau the (by bus, by email). by + orang yang melakukannya (written by Ms Tan). by + -ing menyatakan caranya."
+   },
+   "examples": [
+    "I came by train.",
+    "I'm on the train now.",
+    "Open it with this key."
+   ],
+   "slip": {
+    "en": "by bus has no the. With the, say on the bus.",
+    "ja": "by bus には the を付けません。the を付けるなら on the bus です。",
+    "ja_en": "Do not add the to by bus. If you add the, it is on the bus.",
+    "ms": "by bus tidak menggunakan the. Dengan the, katakan on the bus."
+   },
+   "from": [
+    {
+     "pack": "prep-forms",
+     "topics": [
+      "means"
+     ]
+    },
+    {
+     "pack": "in-on-at",
+     "topics": [
+      "transport"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after-verbs",
+   "part": "forms",
+   "title": {
+    "en": "After verbs: wait for, listen to, deal with",
+    "ja": "動詞の後：wait for, listen to, deal with",
+    "ja_en": "After verbs: wait for, listen to, deal with",
+    "ms": "Selepas kata kerja: wait for, listen to, deal with"
+   },
+   "pattern": "wait for / listen to / deal with",
+   "use": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   },
+   "examples": [
+    "I'm waiting for a call.",
+    "Who does this belong to?"
+   ],
+   "slip": {
+    "en": "look at (watch), look for (try to find) and look after (take care of) are three different ideas.",
+    "ja": "look at（見る）、look for（さがす）、look after（世話をする）は意味がちがいます。",
+    "ja_en": "look at (see), look for (search), look after (take care of) have different meanings.",
+    "ms": "look at (melihat), look for (mencari) dan look after (menjaga) ialah tiga maksud yang berbeza."
+   },
+   "from": [
+    {
+     "pack": "prep-forms",
+     "topics": [
+      "after_verbs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after-adjectives",
+   "part": "forms",
+   "title": {
+    "en": "After adjectives: good at, afraid of",
+    "ja": "形容詞の後：good at, afraid of",
+    "ja_en": "After adjectives: good at, afraid of",
+    "ms": "Selepas kata adjektif: good at, afraid of"
+   },
+   "pattern": "good at / proud of / familiar with",
+   "use": {
+    "en": "Learn the pair: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ja": "セットで覚えます：good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from。",
+    "ja_en": "Learn as sets: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ms": "Pelajari pasangannya: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from."
+   },
+   "examples": [
+    "She's good at maths.",
+    "I'm responsible for the budget."
+   ],
+   "slip": {
+    "en": "good at, not good in, for a skill.",
+    "ja": "得意なことは good in ではなく good at です。",
+    "ja_en": "For something you are good at, it is not good in but good at.",
+    "ms": "good at, bukan good in, untuk kemahiran."
+   },
+   "from": [
+    {
+     "pack": "prep-forms",
+     "topics": [
+      "after_adjectives"
+     ]
+    },
+    {
+     "pack": "prepositions",
+     "ids": [
+      "pre-09",
+      "pre-17",
+      "pre-20",
+      "pre-33"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after-nouns",
+   "part": "forms",
+   "title": {
+    "en": "After nouns: reason for, solution to",
+    "ja": "名詞の後：reason for, solution to",
+    "ja_en": "After nouns: reason for, solution to",
+    "ms": "Selepas kata nama: reason for, solution to"
+   },
+   "pattern": "reason for / solution to / effect on",
+   "use": {
+    "en": "Japanese の is often of, but not always: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ja": "日本語の「の」は of とはかぎりません：reason for, demand for, solution to, key to, access to, question about, effect on, opinion of。",
+    "ja_en": "Japanese \"no\" is not always of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ms": "Perkataan の dalam bahasa Jepun tidak semestinya of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of."
+   },
+   "examples": [
+    "What's the reason for the change?",
+    "There was a rise in sales."
+   ],
+   "from": [
+    {
+     "pack": "prep-forms",
+     "topics": [
+      "after_nouns"
+     ]
+    },
+    {
+     "pack": "prepositions",
+     "ids": [
+      "pre-24",
+      "pre-41"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "part": "forms",
+   "title": {
+    "en": "Business phrases",
+    "ja": "ビジネスの決まった組み合わせ",
+    "ja_en": "Set combinations in business",
+    "ms": "Frasa perniagaan"
+   },
+   "pattern": "in charge of / in line with / on behalf of",
+   "use": {
+    "en": "Set phrases for work emails and reports. Learn them whole.",
+    "ja": "仕事のメールや報告で使う決まった言い方です。まるごと覚えます。",
+    "ja_en": "Set expressions used in work emails and reports. Learn them whole.",
+    "ms": "Frasa tetap untuk e-mel dan laporan kerja. Pelajari sebagai satu unit."
+   },
+   "examples": [
+    "I'm writing on behalf of Ms Ito.",
+    "Who is in charge of deliveries?"
+   ],
+   "slip": {
+    "en": "responsible for a task, in charge of a team or place.",
+    "ja": "responsible for ＋仕事、in charge of ＋チームや場所です。",
+    "ja_en": "responsible for + a task, in charge of + a team or place.",
+    "ms": "responsible for untuk tugas, in charge of untuk pasukan atau tempat."
+   },
+   "from": [
+    {
+     "pack": "prepositions",
+     "topics": [
+      "dependent"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fixed",
+   "part": "forms",
+   "title": {
+    "en": "Fixed phrases: at night, on leave, in stock",
+    "ja": "決まった言い方：at night, on leave, in stock",
+    "ja_en": "Set expressions: at night, on leave, in stock",
+    "ms": "Frasa tetap: at night, on leave, in stock"
+   },
+   "pattern": "at night / on leave / in stock",
+   "use": {
+    "en": "Phrases that do not follow the usual rules. Learn them as they are.",
+    "ja": "ふつうの規則に合わない言い方です。そのまま覚えます。",
+    "ja_en": "Expressions that do not follow the usual rules. Learn them as they are.",
+    "ms": "Frasa yang tidak mengikut peraturan biasa. Pelajari seadanya."
+   },
+   "examples": [
+    "She's on leave this week.",
+    "Is this model in stock?"
+   ],
+   "from": [
+    {
+     "pack": "in-on-at",
+     "topics": [
+      "fixed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no-preposition",
+   "part": "forms",
+   "title": {
+    "en": "No preposition: next week, discuss it",
+    "ja": "前置詞なし：next week, discuss it",
+    "ja_en": "No preposition: next week, discuss it",
+    "ms": "Tiada kata sendi: next week, discuss it"
+   },
+   "pattern": "next Monday / discuss the plan / enter the room",
+   "use": {
+    "en": "Some places need nothing: before next, last, this and every, and after discuss, contact, enter, attend and mention.",
+    "ja": "何も付けない場合です：next, last, this, every の前と、discuss, contact, enter, attend, mention の後。",
+    "ja_en": "Cases where nothing is added: before next, last, this, every, and after discuss, contact, enter, attend, mention.",
+    "ms": "Ada tempat yang tidak memerlukan apa-apa: sebelum next, last, this dan every, dan selepas discuss, contact, enter, attend dan mention."
+   },
+   "examples": [
+    "See you next Monday.",
+    "Let's discuss the budget."
+   ],
+   "slip": {
+    "en": "〜について話し合う is discuss the plan, not discuss about the plan.",
+    "ja": "「〜について話し合う」は discuss about the plan ではなく discuss the plan です。",
+    "ja_en": "\"To discuss about ~\" is not discuss about the plan but discuss the plan.",
+    "ms": "Dalam bahasa Jepun ada について, tetapi dalam bahasa Inggeris ia discuss the plan, bukan discuss about the plan."
+   },
+   "from": [
+    {
+     "pack": "in-on-at",
+     "topics": [
+      "zero"
+     ]
+    },
+    {
+     "pack": "prepositions",
+     "topics": [
+      "jp_errors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "at-on-in",
+   "part": "contrasts",
+   "title": {
+    "en": "at, on or in? Time and place mixed",
+    "ja": "at・on・in のどれ？ 時と場所をまぜて",
+    "ja_en": "at, on or in? Time and place mixed",
+    "ms": "at, on atau in? Masa dan tempat bercampur"
+   },
+   "pattern": "at / on / in",
+   "use": {
+    "en": "Small to big: at a point, on a line or surface, in a space or a longer time.",
+    "ja": "小さいものから大きいものへ：at は点、on は線や面、in は空間や長い時間です。",
+    "ja_en": "From small to big: at is a point, on is a line or surface, in is a space or long time.",
+    "ms": "Dari kecil ke besar: at untuk titik, on untuk garisan atau permukaan, in untuk ruang atau masa yang panjang."
+   },
+   "examples": [
+    "The talk is at ten on Friday in Hall 3."
+   ],
+   "from": [
+    {
+     "pack": "in-on-at",
+     "topics": [
+      "time",
+      "place",
+      "transport"
+     ]
+    },
+    {
+     "pack": "prepositions",
+     "topics": [
+      "place"
+     ],
+     "ids": [
+      "pre-01",
+      "pre-02",
+      "pre-03",
+      "pre-10",
+      "pre-31",
+      "pre-35"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "by-or-until",
+   "part": "contrasts",
+   "title": {
+    "en": "by, until, within or in?",
+    "ja": "by・until・within・in のどれ？",
+    "ja_en": "Which of by, until, within, in?",
+    "ms": "by, until, within atau in?"
+   },
+   "pattern": "by Friday / until Friday / within two days / in two days",
+   "use": {
+    "en": "by Friday: not later than Friday. until Friday: it continues up to Friday. within two days: any time before two days pass. in two days: two days from now.",
+    "ja": "by Friday：金曜より遅くならない。until Friday：金曜までずっと。within two days：2日以内。in two days：今から2日後。",
+    "ja_en": "by Friday: not later than Friday. until Friday: all the way to Friday. within two days: inside two days. in two days: two days from now.",
+    "ms": "by Friday: tidak lewat daripada Jumaat. until Friday: berterusan hingga Jumaat. within two days: dalam tempoh dua hari. in two days: dua hari dari sekarang."
+   },
+   "examples": [
+    "Keep it until Friday, and send it back by Monday."
+   ],
+   "from": [
+    {
+     "pack": "prep-contrasts",
+     "topics": [
+      "by_until"
+     ]
+    },
+    {
+     "pack": "prepositions",
+     "ids": [
+      "pre-11",
+      "pre-12",
+      "pre-29",
+      "pre-36",
+      "pre-45"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "to-or-for",
+   "part": "contrasts",
+   "title": {
+    "en": "to or for?",
+    "ja": "to か for か",
+    "ja_en": "to or for",
+    "ms": "to atau for?"
+   },
+   "pattern": "give it to her / make it for her",
+   "use": {
+    "en": "to: something goes to a person or place (give, send, explain). for: it helps someone (make, buy, a chance for you) or has a purpose (a form for claims).",
+    "ja": "to：人や場所に届く（give, send, explain）。for：だれかのため（make, buy, a chance for you）や目的（a form for claims）。",
+    "ja_en": "to: reaches a person or place (give, send, explain). for: for the sake of someone (make, buy, a chance for you) or a purpose (a form for claims).",
+    "ms": "to: sesuatu pergi kepada orang atau tempat (give, send, explain). for: ia membantu seseorang (make, buy, a chance for you) atau ada tujuan (a form for claims)."
+   },
+   "examples": [
+    "I bought this for you. Please give it to your team."
+   ],
+   "from": [
+    {
+     "pack": "prep-contrasts",
+     "topics": [
+      "to_for"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "near-pairs",
+   "part": "contrasts",
+   "title": {
+    "en": "on time or in time? at the end or in the end?",
+    "ja": "on time と in time、at the end と in the end",
+    "ja_en": "on time and in time, at the end and in the end",
+    "ms": "on time atau in time? at the end atau in the end?"
+   },
+   "pattern": "on time / in time, at the end / in the end",
+   "use": {
+    "en": "on time: exactly as planned. in time: early enough. at the end of: the last part. in the end: finally. at first: before a change. first: number one in a list.",
+    "ja": "on time：予定どおり。in time：間に合う。at the end of：最後の部分。in the end：結局。at first：はじめのうちは。first：1番目に。",
+    "ja_en": "on time: as planned. in time: early enough. at the end of: the last part. in the end: after all. at first: in the beginning. first: firstly.",
+    "ms": "on time: tepat seperti dirancang. in time: cukup awal. at the end of: bahagian terakhir. in the end: akhirnya. at first: pada mulanya. first: yang pertama."
+   },
+   "examples": [
+    "We arrived in time, and the talk started on time."
+   ],
+   "from": [
+    {
+     "pack": "prep-contrasts",
+     "topics": [
+      "near_pairs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "formal",
+   "part": "advanced",
+   "title": {
+    "en": "Formal prepositions: despite, regarding, throughout",
+    "ja": "かたい前置詞：despite, regarding, throughout",
+    "ja_en": "Formal prepositions: despite, regarding, throughout",
+    "ms": "Kata sendi formal: despite, regarding, throughout"
+   },
+   "pattern": "despite + noun / regarding + noun",
+   "use": {
+    "en": "These come before a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ja": "後には文ではなく名詞が来ます：despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year。",
+    "ja_en": "What follows is a noun, not a sentence: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year.",
+    "ms": "Ini datang sebelum kata nama, bukan ayat: despite the rain, because of the rain, according to the report, apart from Mr Lau, regarding your order, throughout the year."
+   },
+   "examples": [
+    "Despite the cost, we went ahead.",
+    "I am writing regarding your invoice."
+   ],
+   "slip": {
+    "en": "despite takes no of. in spite of does.",
+    "ja": "despite には of を付けません。in spite of には付けます。",
+    "ja_en": "Do not add of to despite. Add it to in spite of.",
+    "ms": "despite tidak memerlukan of. in spite of memerlukannya."
+   },
+   "from": [
+    {
+     "pack": "prep-advanced",
+     "topics": [
+      "formal"
+     ]
+    },
+    {
+     "pack": "prepositions",
+     "ids": [
+      "pre-21",
+      "pre-22",
+      "pre-25",
+      "pre-30",
+      "pre-43"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "before-ing",
+   "part": "advanced",
+   "title": {
+    "en": "Preposition + -ing",
+    "ja": "前置詞＋ -ing",
+    "ja_en": "Preposition + -ing",
+    "ms": "Kata sendi + -ing"
+   },
+   "pattern": "before leaving / look forward to meeting",
+   "use": {
+    "en": "A verb after a preposition takes -ing: before leaving, thank you for helping, by booking early. In look forward to and be used to, to is a preposition too.",
+    "ja": "前置詞の後の動詞は -ing にします：before leaving, thank you for helping, by booking early。look forward to と be used to の to も前置詞です。",
+    "ja_en": "Put the verb after a preposition in -ing: before leaving, thank you for helping, by booking early. The to in look forward to and be used to is also a preposition.",
+    "ms": "Kata kerja selepas kata sendi memerlukan -ing: before leaving, thank you for helping, by booking early. Dalam look forward to dan be used to, to juga ialah kata sendi."
+   },
+   "examples": [
+    "Thank you for coming.",
+    "I look forward to hearing from you."
+   ],
+   "slip": {
+    "en": "look forward to meet is a common slip. Say look forward to meeting.",
+    "ja": "look forward to meet はよくあるまちがいです。look forward to meeting と言います。",
+    "ja_en": "look forward to meet is a common mistake. Say look forward to meeting.",
+    "ms": "look forward to meet ialah kesilapan biasa. Katakan look forward to meeting."
+   },
+   "from": [
+    {
+     "pack": "prep-advanced",
+     "topics": [
+      "ing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "at-the-end",
+   "part": "advanced",
+   "title": {
+    "en": "Prepositions at the end: What is it for?",
+    "ja": "文の最後の前置詞：What is it for?",
+    "ja_en": "Prepositions at the end of a sentence: What is it for?",
+    "ms": "Kata sendi di hujung: What is it for?"
+   },
+   "pattern": "What is it for? / the chair you are sitting on",
+   "use": {
+    "en": "In questions and in \"the chair you are sitting on\", the preposition stays at the end. Do not drop it. In formal writing it can move forward: to whom, with which.",
+    "ja": "疑問文や the chair you are sitting on のような形では、前置詞が最後に残ります。落とさないようにします。かたい文では前に出せます：to whom, with which。",
+    "ja_en": "In questions and forms like the chair you are sitting on, the preposition remains at the end. Do not drop it. In formal writing it can come forward: to whom, with which.",
+    "ms": "Dalam soalan dan dalam \"the chair you are sitting on\", kata sendi kekal di hujung. Jangan tinggalkannya. Dalam penulisan formal ia boleh ke hadapan: to whom, with which."
+   },
+   "examples": [
+    "Who are you waiting for?",
+    "That's the file I was looking for."
+   ],
+   "from": [
+    {
+     "pack": "prep-advanced",
+     "topics": [
+      "endings"
+     ]
+    }
+   ]
+  }
+ ]
+}

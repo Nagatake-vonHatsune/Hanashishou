@@ -11,7 +11,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 
 | Kind | Questions | Concepts | Fewest per concept | Below 6 (allowlisted) |
 |---|---:|---:|---:|---:|
-| Focus grammar packs and trouble spots | 2436 | 226 | 6 | 0 (0) |
+| Focus grammar packs and trouble spots | 2532 | 238 | 6 | 0 (0) |
 | Lesson items | 1550 | 27 | 23 | 0 (0) |
 | Finish the email: gaps | 112 | 15 | 6 | 0 (0) |
 | Exam practice (reading and listening) | 1872 | 77 | 6 | 0 (0) |
@@ -19,7 +19,7 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | Minigames in scenes | 249 | 9 | 9 | 0 (0) |
 | Recall checks in scenes | 225 | 225 | 1 | 225 (225) |
 | First steps practice (practice only, never in Redo) | 160 | 20 | 8 | 0 (0) |
-| **All** | **7684** | **659** | | |
+| **All** | **7780** | **671** | | |
 
 ## Allowlist
 
@@ -209,6 +209,18 @@ different question of it each time (SPEC 8.2, "Redo my mistakes"), so a learner 
 | `people:formal` | English | 16 |
 | `people:pronouns` | English | 16 |
 | `people:titles` | English | 15 |
+| `prep-advanced:endings` | English | 7 |
+| `prep-advanced:formal` | English | 9 |
+| `prep-advanced:ing` | English | 7 |
+| `prep-contrasts:by_until` | English | 7 |
+| `prep-contrasts:near_pairs` | English | 7 |
+| `prep-contrasts:to_for` | English | 7 |
+| `prep-forms:after_adjectives` | English | 8 |
+| `prep-forms:after_nouns` | English | 8 |
+| `prep-forms:after_verbs` | English | 10 |
+| `prep-forms:means` | English | 8 |
+| `prep-forms:movement` | English | 9 |
+| `prep-forms:position` | English | 9 |
 | `prepositions:dependent` | English | 17 |
 | `prepositions:jp_errors` | English | 10 |
 | `prepositions:place` | English | 6 |
