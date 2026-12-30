@@ -257,13 +257,23 @@ async function reach(page, hash, how) {
 
 const browser = await chromium.launch();
 try {
-  // First run, before any setting: the comfort check (onboarding), in light and dark.
+  // First run, before any setting: both welcome pages, their options and the short Home, in light and dark.
   for (const scheme of ['light', 'dark']) {
     const context = await browser.newContext({ ...devices['iPhone 13'], colorScheme: scheme, serviceWorkers: 'block' });
     const page = await context.newPage();
     await page.goto(URL);
     await page.getByTestId('comfort').waitFor({ timeout: 10000 });
     await audit(page, `onboarding@lion-${scheme}`);
+    await page.getByTestId('comfort-next').click();
+    await page.getByTestId('welcome-fun').waitFor();
+    await audit(page, `onboarding-start@lion-${scheme}`);
+    await page.getByTestId('welcome-options').click();
+    await page.getByTestId('welcome-more').waitFor();
+    await audit(page, `onboarding-options@lion-${scheme}`);
+    await page.getByTestId('welcome-more-done').click();
+    await page.getByTestId('onboarding-done').click();
+    await page.getByTestId('home-all').waitFor();
+    await audit(page, `first-home@lion-${scheme}`);
     await context.close();
   }
 

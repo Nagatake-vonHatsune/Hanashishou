@@ -66,6 +66,7 @@ try {
   await page.getByTestId('comfort').waitFor({ timeout: 8000 });
   for (let i = 0; i < 8 && (await page.getByTestId('comfort').isVisible().catch(() => false)); i++) await page.getByTestId('comfort-next').click();
   await page.getByTestId('onboarding-done').click();
+  await page.getByTestId('home-all').click();
   await page.getByTestId('home-students').waitFor();
   check((await page.getByTestId('home-who').count()) === 0 && (await page.getByTestId('rec-bar').count()) === 0, 'one learner on the device: Home is as before, with a Students tile');
 

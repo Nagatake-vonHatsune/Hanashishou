@@ -58,6 +58,7 @@ try {
   await page.getByTestId('comfort').waitFor({ timeout: 8000 });
   for (let i = 0; i < 8 && (await vis(page.getByTestId('comfort'))); i++) await page.getByTestId('comfort-next').click();
   await page.getByTestId('onboarding-done').click();
+  await page.getByTestId('home-all').click();
   await page.getByTestId('start-first').waitFor();
 
   /** The texts of some buttons, without the readings over the Japanese. */

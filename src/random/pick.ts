@@ -52,3 +52,9 @@ export function pickScene(list: SceneCandidate[], progress: Record<string, Scene
   const tied = pool.filter((c) => last(c) === oldest);
   return tied[Math.floor(rng() * tied.length)];
 }
+
+/** Something to try for fun: a short scene (three minutes at most) at the learner's level; any level where that level has none. */
+export function funScene(index: ContentIndex, band: Band, progress: Record<string, SceneProgress>, rng = Math.random, exclude?: string): SceneCandidate | null {
+  const near = candidates(index, { packId: 'any', length: 'short', band });
+  return pickScene(near.length ? near : candidates(index, { packId: 'any', length: 'short', band: 'any' }), progress, rng, exclude);
+}

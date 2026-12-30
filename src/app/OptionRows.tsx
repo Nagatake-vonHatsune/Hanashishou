@@ -12,7 +12,7 @@ export function OptionRows({ rows, compact = false }: { rows: OptionKey[]; compa
   return (
     <div class={`option-rows${compact ? ' compact' : ''}`}>
       {rows.map((key) => {
-        const current = settings[key];
+        const current = settings[key] ?? (key === 'guidance' ? 'full' : undefined); // full until chosen (nodes/Guide.tsx)
         const set = (v: Settings[typeof key]) =>
           update('settings', (s) => {
             if (key === 'targetLang') return learn(s, v as Settings['targetLang']);

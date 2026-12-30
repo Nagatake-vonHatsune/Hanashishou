@@ -10,6 +10,7 @@ import { Results } from '../screens/Results';
 import { MyLevel } from '../screens/MyLevel';
 import { Settings } from '../screens/Settings';
 import { VoiceCheck } from '../screens/VoiceCheck';
+import { Welcome } from '../screens/Welcome';
 import { Random } from '../screens/Random';
 import { Vocabulary } from '../screens/Vocabulary';
 import { Frameworks } from '../screens/Frameworks';
@@ -131,7 +132,7 @@ export function App() {
 
   let screen;
   // Arriving from Kata-Kata skips ahead to the import, so onboarding then starts with Malay already set.
-  if (!profile.settings.firstRunDone && !SKIPS_ONBOARDING.has(route.name)) screen = <VoiceCheck onboarding />;
+  if (!profile.settings.firstRunDone && !SKIPS_ONBOARDING.has(route.name)) screen = <Welcome />;
   else if (askTarget) screen = <TargetConfirm to={askTarget} current={target} onConfirm={() => confirmTarget(askTarget)} onCancel={cancelTarget} />;
   else
     switch (route.name) {
@@ -160,7 +161,7 @@ export function App() {
         screen = <Settings />;
         break;
       case 'voice':
-        screen = <VoiceCheck onboarding={false} />;
+        screen = <VoiceCheck />;
         break;
       case 'progress':
         screen = <Progress report={route.report} key={String(route.report)} />;

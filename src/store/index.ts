@@ -43,6 +43,7 @@ export interface Settings {
   nudge: boolean; // outline the next step and show a short tip after a long pause (src/nudge)
   guideSeen?: string[]; // step kinds whose explanation has opened once (Full instructions open each only once)
   guidanceAsked?: boolean; // the one-time "shorter instructions?" suggestion has been answered
+  homeShort?: boolean; // Home starts short for somebody who has just come in (src/screens/Welcome.tsx) until they ask for everything
   tutorialSkipped?: boolean; // the student chose to skip the tutorial (it stays available from Home)
   focusView?: 'personal' | 'class'; // Focus packs: phone layout, or big text for a laptop or TV in class
   focusTimer?: { personal: number; class: number }; // free-talk speaking timer per view, in seconds (0 = off)
@@ -232,6 +233,16 @@ export function learn(s: Settings, to: TargetLang): Settings {
   return next;
 }
 
+/** The interface language, with the explanations in it too (never in the language being learnt, see `learn`). */
+export function chooseUi(s: Settings, to: UiLang): Settings {
+  return learn({ ...s, uiLang: to, supportLang: to, supportBefore: undefined }, s.targetLang);
+}
+
+/** What a new device starts in: its own language when the app speaks it, English otherwise. */
+export function deviceUi(langs: readonly string[] = typeof navigator === 'undefined' ? [] : (navigator.languages ?? [])): UiLang {
+  return langs.map((x) => x.slice(0, 2).toLowerCase()).find((x): x is UiLang => x === 'en' || x === 'ja' || x === 'ms') ?? 'en';
+}
+
 export const defaultSettings: Settings = {
   targetLang: 'en',
   voices: {},
@@ -254,7 +265,7 @@ export const defaultSettings: Settings = {
 };
 
 const fresh = (): Profile => ({
-  settings: { ...defaultSettings },
+  settings: deviceUi() === 'en' ? { ...defaultSettings } : chooseUi(defaultSettings, deviceUi()),
   level: initialLevel(defaultSettings.startBand),
   levels: {},
   scenes: {},

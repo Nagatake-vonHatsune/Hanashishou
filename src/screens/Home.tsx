@@ -8,30 +8,44 @@ import { deckFor } from '../vocab/deck';
 import { OptionRows } from '../app/OptionRows';
 import { currentTarget, sceneKey, update, SUPPORT_LANGS } from '../store';
 import { dueReviews } from '../review';
-import { candidates, pickScene, TUTORIAL_PACK, type SceneCandidate } from '../random/pick';
+import { candidates, funScene, pickScene, TUTORIAL_PACK, type SceneCandidate } from '../random/pick';
 import type { ContentIndex } from '../content/types';
 import { lastCheckLabel } from '../levelcheck/label';
 import { loadFocusIndex } from '../content/loader';
 import { txIn } from '../focus/logic';
 import { tr } from '../classrecord/strings';
 import { StudentChip } from './Students';
+import { students } from '../store/students';
 import type { FocusIndex } from '../focus/types';
+
+/** Scenes played after which Home shows everything by itself. */
+const NEW_UNTIL = 3;
 
 export function Home() {
   const profile = useProfile();
   const [index, setIndex] = useState<ContentIndex | null>(null);
   const [suggestion, setSuggestion] = useState<SceneCandidate | null>(null);
   const [focus, setFocus] = useState<FocusIndex | null>(null);
+  // A first visit starts short: the tutorial, something for fun and three ways to look further, with everything one tap away. Nobody who
+  // had the app before, and no student made by a teacher, gets this Home (src/screens/Welcome.tsx sets the mark).
+  const short = !!profile.settings.homeShort && profile.history.length < NEW_UNTIL && students().list.length < 2;
   useEffect(() => {
     void loadFocusIndex().then(setFocus).catch(() => setFocus(null));
     void loadIndex().then((idx) => {
       setIndex(idx);
       // A fresh suggestion each time Home opens: an unplayed scene near the student's level if there is one.
       const { band } = profile.level;
+      if (short) return setSuggestion(funScene(idx, band, profile.scenes));
       const near = candidates(idx, { packId: 'any', length: 'any', band });
       setSuggestion(pickScene(near.length ? near : candidates(idx, { packId: 'any', length: 'any', band: 'any' }), profile.scenes));
     });
   }, []);
+  const another = () => {
+    if (!index) return;
+    const { band } = profile.level;
+    const near = candidates(index, { packId: 'any', length: 'any', band });
+    setSuggestion(short ? funScene(index, band, profile.scenes, Math.random, suggestion?.sceneId) : pickScene(near, profile.scenes, Math.random, suggestion?.sceneId));
+  };
   const save = profile.save && (profile.save.target ?? 'en') === currentTarget() ? profile.save : null;
   const tutorial = index?.packs.find((p) => p.id === TUTORIAL_PACK)?.chapters[0]?.episodes[0];
   const tutorialDone = !!profile.settings.tutorialSkipped || (!!tutorial && tutorial.scenes.some((s) => profile.scenes[sceneKey(TUTORIAL_PACK, tutorial.id, s.id)]?.completedAt));
@@ -45,7 +59,7 @@ export function Home() {
   );
 
   return (
-    <div class="screen home">
+    <div class={`screen home${short ? ' home-first' : ''}`}>
       <header class="title">
         <div class="kanji" lang="ja">話匠</div>
         <h1>Hanashishou</h1>
@@ -84,12 +98,15 @@ export function Home() {
           )}
           {!save && suggestion && (
             <a class={`btn wide${tutorial && !tutorialDone ? '' : ' primary'}`} href={href.play(suggestion.packId, suggestion.episodeId, { sceneId: suggestion.sceneId })} data-testid="start-first">
-              ▶ {t('home.start')}
+              {short ? '🎲' : '▶'} {t(short ? 'home.fun' : 'home.start')}
               <span class="sub">
                 {suggestion.emoji && <span aria-hidden="true">{suggestion.emoji} </span>}
-                {cl(`episode.${suggestion.episodeId}.title`, suggestion.packId)} · {cl(`scene.${suggestion.sceneId}.title`, suggestion.packId)}
+                {cl(`episode.${suggestion.episodeId}.title`, suggestion.packId)} · {cl(`scene.${suggestion.sceneId}.title`, suggestion.packId)} · {t('browse.minutes', { n: suggestion.minutes })}
               </span>
             </a>
+          )}
+          {!save && suggestion && (
+            <button type="button" class="link-btn small muted" data-testid="home-another" onClick={another}>🔀 {t('random.another')}</button>
           )}
           {index && dueReviews(profile.history, index, profile.settings.targetLang).slice(0, 2).map((d) => (
             <a key={`${d.packId}/${d.episodeId}`} class="btn wide review" href={href.play(d.packId, d.episodeId)} data-testid="home-review">
@@ -99,7 +116,7 @@ export function Home() {
           ))}
         </nav>
         {/* One tap to a place, one more to a conversation. */}
-        {index && (
+        {index && !short && (
           <div class="home-places" data-testid="home-places">
             {index.packs.filter((p) => p.id !== TUTORIAL_PACK).map((p) => (
               <a key={p.id} class="home-place" href={href.browse(p.id)} data-testid="home-place">
@@ -109,15 +126,28 @@ export function Home() {
             ))}
           </div>
         )}
+        {short ? (
+          <div class="tiles">
+            {profile.level.band === 1 && primerTile}
+            <a class="btn tile" href={href.warmup()} data-testid="home-warmup">🔥 {t('warmup.title')} <span class="sub">{t('warmup.home.sub')}</span></a>
+            <a class="btn tile" href={href.browse()} data-testid="home-browse">📚 {t('home.browse')} <span class="sub">{t('home.browse.sub')}</span></a>
+            <a class="btn tile" href={href.games()} data-testid="home-games">🎮 {t('games.title')} <span class="sub">{t('games.home.sub')}</span></a>
+            <a class="btn tile" href={href.settings()}>⚙️ {t('home.settings')} <span class="sub">{t('home.settings.sub')}</span></a>
+          </div>
+        ) : (
         <div class="tiles">
           <a class="btn tile" href={href.browse()} data-testid="home-browse">📚 {t('home.browse')} <span class="sub">{t('home.browse.sub')}</span></a>
-          <a class="btn tile" href={href.random()} data-testid="home-random">🎲 {t('home.random')}</a>
+          <a class="btn tile" href={href.random()} data-testid="home-random">🎲 {t('home.random')} <span class="sub">{t('home.random.sub')}</span></a>
           <a class="btn tile" href={href.rolePlay()} data-testid="home-roleplay">🎭 {t('roleplay.title')} <span class="sub">{t('roleplay.home.sub')}</span></a>
           <a class="btn tile" href={href.arena()} data-testid="home-arena">🗣️ {t('arena.title')} <span class="sub">{t('arena.home.sub')}</span></a>
         </div>
+        )}
+        {short && (
+          <button type="button" class="btn wide home-all" data-testid="home-all" onClick={() => update('settings', (s) => ({ ...s, homeShort: false }))}>{t('home.all')}</button>
+        )}
       </section>
 
-      {focus && focus.packs.length > 0 && (
+      {!short && focus && focus.packs.length > 0 && (
         <section class="home-sec" aria-labelledby="home-focus" data-testid="home-focus">
           <h2 id="home-focus">🎯 {t('focus.title')}</h2>
           <p class="muted small">{t('focus.home.sub')}</p>
@@ -132,7 +162,7 @@ export function Home() {
         </section>
       )}
 
-      <section class="home-sec" aria-labelledby="home-practice">
+      {!short && <section class="home-sec" aria-labelledby="home-practice">
         <h2 id="home-practice">🎮 {t('home.sec.practice')}</h2>
         <div class="tiles">
           {profile.level.band === 1 && primerTile}
@@ -151,9 +181,9 @@ export function Home() {
             ⭐ {t('phrases.title')} <span class="sub">{t('phrases.home.sub', { n: Object.values(profile.phrases ?? {}).filter((p) => p.target === profile.settings.targetLang).length })}</span>
           </a>
         </div>
-      </section>
+      </section>}
 
-      <section class="home-sec" aria-labelledby="home-me">
+      {!short && <section class="home-sec" aria-labelledby="home-me">
         <h2 id="home-me">📈 {t('home.sec.me')}</h2>
         <div class="tiles">
           <a class="btn tile" href={href.check()} data-testid="home-levelcheck">
@@ -161,12 +191,12 @@ export function Home() {
           </a>
           <a class="btn tile" href={href.level()}>📈 {t('home.level')} <span class="sub">{cl(`band.${profile.level.band}`)}</span></a>
           <a class="btn tile" href={href.students()} data-testid="home-students">👥 {tr(profile.settings.uiLang, 's.title')} <span class="sub">{tr(profile.settings.uiLang, 's.records')}</span></a>
-          <a class="btn tile" href={href.progress()} data-testid="home-progress">📊 {t('prog.title')}</a>
-          <a class="btn tile" href={href.frameworks()} data-testid="home-frameworks">🧩 {t('home.frameworks')}</a>
-          <a class="btn tile" href={href.settings()}>⚙️ {t('home.settings')}</a>
+          <a class="btn tile" href={href.progress()} data-testid="home-progress">📊 {t('prog.title')} <span class="sub">{t('home.progress.sub')}</span></a>
+          <a class="btn tile" href={href.frameworks()} data-testid="home-frameworks">🧩 {t('home.frameworks')} <span class="sub">{t('home.frameworks.sub')}</span></a>
+          <a class="btn tile" href={href.settings()}>⚙️ {t('home.settings')} <span class="sub">{t('home.settings.sub')}</span></a>
           {tutorial && tutorialDone && <a class="btn tile" href={href.tutorial()}>🎓 {t('home.tutorial.again')}</a>}
         </div>
-      </section>
+      </section>}
 
       <div class="home-audio" data-testid="home-audio">
         <OptionRows rows={['audio']} compact />

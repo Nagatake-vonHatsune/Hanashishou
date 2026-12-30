@@ -253,7 +253,7 @@ Authoring rules: docs/AUTHORING.md, "Focus packs".
 - `topic=<topic id>` on `#/focus/<pack>?mode=2|3|4|mix` (grammar packs): the round draws only from that topic (all bands under `mix`, that band otherwise). An unknown topic, or one that is not a grammar topic, is ignored: the round uses the whole pack and a small note says so.
 - `from=katakata&concept=<id>&back=<hash route>` on any route: a "← Kata-Kata" chip above the screen that opens `https://katakata.vonhatsune.workers.dev/<back>`. The host is fixed. `back` must match an allowlist of Kata-Kata hash routes (`#/kala[/…]`, `#/banding[/…]`, `#/sambung[/…]`, `#/sifat[/…]`, `#/nombor[/…]`, `#/sedia/N[/x]`, `#/konsep/<id>`, `#/main[/…]`, `#/jambatan`, `#/semak`, `#/en/sedia|bacaan|latihan/…` (the English course); segments of letters, digits, `_` and `-` only), otherwise no chip. The chip stays while the learner moves between routes of the same kind (e.g. Focus home, pack, round, lesson) and goes away when they leave. Logic and tests: `src/app/links.ts`, `tests/unit/links.test.ts`, `tests/e2e/link-params.mjs`.
 - `up=1` on `#/play/<pack>/<episode>` is not a Kata-Kata parameter: it is the app's own "Play again, one level up" (section 8.9).
-- First run: a deep link survives the first-run voice check (the check no longer sends the learner Home); the chip appears once the check is done.
+- First run: a deep link survives the first visit's two pages (they no longer send the learner Home); the chip appears once they are done.
 - Class view and teacher views are unchanged.
 
 ## 8.3 Exam practice (試験対策; Sam's request of 12 December 2026)
@@ -383,7 +383,8 @@ Use the browser's built-in Web Speech API (speech synthesis). Implementation req
 - Voices load asynchronously in some browsers. Wait for the voices-changed event before choosing.
 - Controls on every line: replay, and slow (reduced speech rate).
 - If no usable voice exists, the game still works with text only.
-- **First-run check:** a "test your voice offline" screen that tells the student whether their device can speak offline, and how to download a voice if not.
+- **Voice check:** a "test your voice offline" screen (Settings) that tells the student whether their device can speak offline, and how to download a voice if not. The first visit has its short form: a Test voice button, and the download steps folded away.
+- **First visit** (Sam, 30 December 2026: new users should manage "without my presence as facilitator", and people who only want to try it for fun should get a suggested activity): `src/screens/Welcome.tsx`, two short pages in the device's language. First the languages; then the level, the sound, and how to start: the tutorial, a short scene for fun, or a look around. Text size, colours, contrast, help and the timer are one tap away there and in Settings. Home then starts short (`settings.homeShort`): the tutorial, "Just for fun" with another on request, four or five tiles, and "Show all activities"; it opens up by itself after three scenes. Nobody who had the app before, and no student made by a teacher, gets the short Home. A link to one scene, lesson or pack still opens it: scenes at once, the others after the two pages.
 
 # 12. Technical architecture
 
