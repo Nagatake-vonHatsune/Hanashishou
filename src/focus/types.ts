@@ -218,8 +218,62 @@ export interface FocusPackMeta {
   perBand: Partial<Record<FocusBand, number>>;
 }
 
+// ---------- topic homes (Sam, 30 Dec 2026: "all tenses together and with their dedicated section ... and also the all in one version") ----------
+
+/** The parts of a topic home: a section for each form, forms side by side, and harder uses. The all-in-one run is the home itself. */
+export const HOME_PARTS = ['forms', 'contrasts', 'advanced'] as const;
+export type HomePart = (typeof HOME_PARTS)[number];
+/** The id of the all-in-one run in a home's address: #/focus/topic/<home>/all?mode=mix. No section may use it. */
+export const HOME_ALL = 'all';
+
+/** Questions of a pack: all of its items, those of some topics, or items by id (both lists: either is enough). */
+export interface HomeSource {
+  pack: string;
+  topics?: string[];
+  ids?: string[];
+}
+
+export interface HomeSection {
+  id: string;
+  part: HomePart;
+  title: Text3;
+  /** The pattern, in English: "have / has + done". */
+  pattern?: string;
+  /** What it is for, in a sentence or two: read before the drill. */
+  use: Text3;
+  /** Words that often come with it. */
+  signals?: string[];
+  examples: string[];
+  /** The slip to look out for. */
+  slip?: Text3;
+  from: HomeSource[];
+}
+
+/** One topic in one place (content/focus/homes/<id>.json). It has no questions of its own: its sections point at the items of the
+ *  packs, so an answer here and one in the pack are the same answer (progress, Redo my mistakes, homework). */
+export interface TopicHome {
+  id: string; // also the id of the pack that the all-in-one run counts as (the topic's main pack)
+  icon: string;
+  order: number;
+  title: Text3;
+  summary: Text3;
+  /** The packs it brings together, in order: listed inside the home and no longer one by one on Focus home. */
+  packs: string[];
+  /** The forms at a glance: each cell opens a section. */
+  map?: { cols: Text3[]; rows: { label: Text3; cells: { section: string; example: string }[] }[] };
+  sections: HomeSection[];
+}
+
+/** One entry in index.json's homes. */
+export interface TopicHomeMeta extends Pick<TopicHome, 'id' | 'icon' | 'order' | 'title' | 'summary' | 'packs'> {
+  sections: number;
+  count: number;
+  bands: FocusBand[];
+}
+
 export interface FocusIndex {
   packs: FocusPackMeta[];
+  homes?: TopicHomeMeta[]; // absent in builds before them
   selfCheck: Text3[]; // the email self-check list
   lessons?: LessonMeta[]; // Lesson mode (absent in builds before it)
 }

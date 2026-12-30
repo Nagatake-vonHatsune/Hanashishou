@@ -47,6 +47,7 @@ export const loadReadings = () => fetchJson<Furigana>('ja/furigana.json').catch(
 export const focusBase = (target: string = currentTarget()) => (target === 'en' ? 'focus' : `focus/${target}`);
 export const loadFocusIndex = (target: string = currentTarget()) => fetchJson<import('../focus/types').FocusIndex>(`${focusBase(target)}/index.json`);
 export const loadFocusLesson = (id: string, target: string = currentTarget()) => fetchJson<import('../focus/types').Lesson>(`${focusBase(target)}/lessons/${encodeURIComponent(id)}.json`);
+export const loadTopicHome = (id: string, target: string = currentTarget()) => fetchJson<import('../focus/types').TopicHome>(`${focusBase(target)}/homes/${encodeURIComponent(id)}.json`);
 export const loadFocusPack = <P extends import('../focus/types').FocusPack = import('../focus/types').FocusPack>(id: string, target: string = currentTarget()) =>
   fetchJson<P>(`${focusBase(target)}/${encodeURIComponent(id)}.json`);
 

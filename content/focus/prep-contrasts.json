@@ -1,0 +1,1239 @@
+{
+ "id": "prep-contrasts",
+ "kind": "grammar",
+ "icon": "⚖️",
+ "order": 2.2,
+ "title": {
+  "en": "Prepositions side by side",
+  "ja": "前置詞をくらべる",
+  "ja_en": "Comparing prepositions",
+  "ms": "Bandingkan kata sendi"
+ },
+ "summary": {
+  "en": "by or until, to or for, on time or in time, at the end or in the end.",
+  "ja": "by と until、to と for、on time と in time、at the end と in the end。",
+  "ja_en": "by and until, to and for, on time and in time, at the end and in the end.",
+  "ms": "by atau until, to atau for, on time atau in time, at the end atau in the end."
+ },
+ "topics": {
+  "by_until": {
+   "en": "by, until, within or in?",
+   "ja": "by・until・within・in のどれ？",
+   "ja_en": "Which of by, until, within, in?",
+   "ms": "by, until, within atau in?"
+  },
+  "to_for": {
+   "en": "to or for?",
+   "ja": "to か for か",
+   "ja_en": "to or for",
+   "ms": "to atau for?"
+  },
+  "near_pairs": {
+   "en": "on time or in time? at the end or in the end?",
+   "ja": "on time と in time、at the end と in the end",
+   "ja_en": "on time and in time, at the end and in the end",
+   "ms": "on time atau in time? at the end atau in the end?"
+  }
+ },
+ "items": [
+  {
+   "id": "pk-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "by_until",
+   "context": "Borrowing a laptop",
+   "prompt": "You can keep the laptop ___ Friday. Then I need it back.",
+   "options": [
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = something that continues up to a time.",
+      "ja": "until ＝ ある時まで続くこと。",
+      "ja_en": "until = something continuing until some time.",
+      "ms": "until = perkara yang berterusan hingga satu masa."
+     },
+     "why": {
+      "en": "“keep” shows that this is something that continues up to a time, so use “until”.",
+      "ja": "「keep」とあるので、ある時まで続くことだとわかります。「until」を使います。",
+      "ja_en": "As it says \"keep\", we know it is something continuing until some time. Use \"until\".",
+      "ms": "“keep” menunjukkan perkara yang berterusan hingga satu masa, jadi gunakan “until”."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = a deadline.",
+      "ja": "by ＝ 締め切り。",
+      "ja_en": "by = a deadline.",
+      "ms": "by = tarikh akhir."
+     },
+     "why": {
+      "en": "“by” is for a deadline. That does not fit “keep”.",
+      "ja": "「by」が表すのは締め切りです。「keep」とは合いません。",
+      "ja_en": "What \"by\" expresses is a deadline. It does not fit \"keep\".",
+      "ms": "“by” digunakan untuk tarikh akhir. Itu tidak sesuai dengan “keep”."
+     }
+    },
+    {
+     "text": "within",
+     "meaning": {
+      "en": "within = any time before a period ends.",
+      "ja": "within ＝ ある期間がすぎる前。",
+      "ja_en": "within = before a certain period passes.",
+      "ms": "within = bila-bila masa sebelum satu tempoh tamat."
+     },
+     "why": {
+      "en": "“within” is for any time before a period ends. That does not fit “keep”.",
+      "ja": "「within」が表すのはある期間がすぎる前です。「keep」とは合いません。",
+      "ja_en": "What \"within\" expresses is before a certain period passes. It does not fit \"keep\".",
+      "ms": "“within” digunakan untuk bila-bila masa sebelum satu tempoh tamat. Itu tidak sesuai dengan “keep”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "by Friday: not later than Friday. until Friday: it continues up to Friday. within two days: any time before two days pass. in two days: two days from now.",
+    "ja": "by Friday：金曜より遅くならない。until Friday：金曜までずっと。within two days：2日以内。in two days：今から2日後。",
+    "ja_en": "by Friday: not later than Friday. until Friday: all the way to Friday. within two days: inside two days. in two days: two days from now.",
+    "ms": "by Friday: tidak lewat daripada Jumaat. until Friday: berterusan hingga Jumaat. within two days: dalam tempoh dua hari. in two days: dua hari dari sekarang."
+   }
+  },
+  {
+   "id": "pk-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "by_until",
+   "context": "Asking for a form",
+   "prompt": "I need the form ___ Friday at the latest.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = a deadline.",
+      "ja": "by ＝ 締め切り。",
+      "ja_en": "by = a deadline.",
+      "ms": "by = tarikh akhir."
+     },
+     "why": {
+      "en": "“at the latest” shows that this is a deadline, so use “by”.",
+      "ja": "「at the latest」とあるので、締め切りだとわかります。「by」を使います。",
+      "ja_en": "As it says \"at the latest\", we know it is a deadline. Use \"by\".",
+      "ms": "“at the latest” menunjukkan tarikh akhir, jadi gunakan “by”."
+     }
+    },
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = something that continues up to a time.",
+      "ja": "until ＝ ある時まで続くこと。",
+      "ja_en": "until = something continuing until some time.",
+      "ms": "until = perkara yang berterusan hingga satu masa."
+     },
+     "why": {
+      "en": "“until” is for something that continues up to a time. That does not fit “at the latest”.",
+      "ja": "「until」が表すのはある時まで続くことです。「at the latest」とは合いません。",
+      "ja_en": "What \"until\" expresses is something continuing until some time. It does not fit \"at the latest\".",
+      "ms": "“until” digunakan untuk perkara yang berterusan hingga satu masa. Itu tidak sesuai dengan “at the latest”."
+     }
+    },
+    {
+     "text": "during",
+     "meaning": {
+      "en": "during = the time while something happens.",
+      "ja": "during ＝ あることが行われている間。",
+      "ja_en": "during = while something is taking place.",
+      "ms": "during = masa sesuatu sedang berlaku."
+     },
+     "why": {
+      "en": "“during” is for the time while something happens. That does not fit “at the latest”.",
+      "ja": "「during」が表すのはあることが行われている間です。「at the latest」とは合いません。",
+      "ja_en": "What \"during\" expresses is while something is taking place. It does not fit \"at the latest\".",
+      "ms": "“during” digunakan untuk masa sesuatu sedang berlaku. Itu tidak sesuai dengan “at the latest”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "by Friday: not later than Friday. until Friday: it continues up to Friday. within two days: any time before two days pass. in two days: two days from now.",
+    "ja": "by Friday：金曜より遅くならない。until Friday：金曜までずっと。within two days：2日以内。in two days：今から2日後。",
+    "ja_en": "by Friday: not later than Friday. until Friday: all the way to Friday. within two days: inside two days. in two days: two days from now.",
+    "ms": "by Friday: tidak lewat daripada Jumaat. until Friday: berterusan hingga Jumaat. within two days: dalam tempoh dua hari. in two days: dua hari dari sekarang."
+   }
+  },
+  {
+   "id": "pk-03",
+   "type": "choose",
+   "band": 3,
+   "topic": "by_until",
+   "context": "An offer that ends soon",
+   "prompt": "Please reply ___ 24 hours, or the offer ends.",
+   "options": [
+    {
+     "text": "within",
+     "meaning": {
+      "en": "within = any time before a period ends.",
+      "ja": "within ＝ ある期間がすぎる前。",
+      "ja_en": "within = before a certain period passes.",
+      "ms": "within = bila-bila masa sebelum satu tempoh tamat."
+     },
+     "why": {
+      "en": "“24 hours” shows that this is any time before a period ends, so use “within”.",
+      "ja": "「24 hours」とあるので、ある期間がすぎる前だとわかります。「within」を使います。",
+      "ja_en": "As it says \"24 hours\", we know it is before a certain period passes. Use \"within\".",
+      "ms": "“24 hours” menunjukkan bila-bila masa sebelum satu tempoh tamat, jadi gunakan “within”."
+     }
+    },
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = something that continues up to a time.",
+      "ja": "until ＝ ある時まで続くこと。",
+      "ja_en": "until = something continuing until some time.",
+      "ms": "until = perkara yang berterusan hingga satu masa."
+     },
+     "why": {
+      "en": "“until” is for something that continues up to a time. That does not fit “24 hours”.",
+      "ja": "「until」が表すのはある時まで続くことです。「24 hours」とは合いません。",
+      "ja_en": "What \"until\" expresses is something continuing until some time. It does not fit \"24 hours\".",
+      "ms": "“until” digunakan untuk perkara yang berterusan hingga satu masa. Itu tidak sesuai dengan “24 hours”."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = the starting point of something still going on.",
+      "ja": "since ＝ 今も続くことが始まった時。",
+      "ja_en": "since = the time when something still continuing began.",
+      "ms": "since = titik mula sesuatu yang masih berterusan."
+     },
+     "why": {
+      "en": "“since” is for the starting point of something still going on. That does not fit “24 hours”.",
+      "ja": "「since」が表すのは今も続くことが始まった時です。「24 hours」とは合いません。",
+      "ja_en": "What \"since\" expresses is the time when something still continuing began. It does not fit \"24 hours\".",
+      "ms": "“since” digunakan untuk titik mula sesuatu yang masih berterusan. Itu tidak sesuai dengan “24 hours”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "by Friday: not later than Friday. until Friday: it continues up to Friday. within two days: any time before two days pass. in two days: two days from now.",
+    "ja": "by Friday：金曜より遅くならない。until Friday：金曜までずっと。within two days：2日以内。in two days：今から2日後。",
+    "ja_en": "by Friday: not later than Friday. until Friday: all the way to Friday. within two days: inside two days. in two days: two days from now.",
+    "ms": "by Friday: tidak lewat daripada Jumaat. until Friday: berterusan hingga Jumaat. within two days: dalam tempoh dua hari. in two days: dua hari dari sekarang."
+   }
+  },
+  {
+   "id": "pk-04",
+   "type": "choose",
+   "band": 3,
+   "topic": "by_until",
+   "context": "Nearly ready to go",
+   "prompt": "I've almost finished. I'll be with you ___ five minutes.",
+   "options": [
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = how long from now until something happens.",
+      "ja": "in ＝ 今からどのくらい後か。",
+      "ja_en": "in = how long from now.",
+      "ms": "in = berapa lama dari sekarang."
+     },
+     "why": {
+      "en": "“five minutes” shows that this is how long from now until something happens, so use “in”.",
+      "ja": "「five minutes」とあるので、今からどのくらい後かだとわかります。「in」を使います。",
+      "ja_en": "As it says \"five minutes\", we know it is how long from now. Use \"in\".",
+      "ms": "“five minutes” menunjukkan berapa lama dari sekarang, jadi gunakan “in”."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = the starting point of something still going on.",
+      "ja": "since ＝ 今も続くことが始まった時。",
+      "ja_en": "since = the time when something still continuing began.",
+      "ms": "since = titik mula sesuatu yang masih berterusan."
+     },
+     "why": {
+      "en": "“since” is for the starting point of something still going on. That does not fit “five minutes”.",
+      "ja": "「since」が表すのは今も続くことが始まった時です。「five minutes」とは合いません。",
+      "ja_en": "What \"since\" expresses is the time when something still continuing began. It does not fit \"five minutes\".",
+      "ms": "“since” digunakan untuk titik mula sesuatu yang masih berterusan. Itu tidak sesuai dengan “five minutes”."
+     }
+    },
+    {
+     "text": "during",
+     "meaning": {
+      "en": "during = the time while something happens.",
+      "ja": "during ＝ あることが行われている間。",
+      "ja_en": "during = while something is taking place.",
+      "ms": "during = masa sesuatu sedang berlaku."
+     },
+     "why": {
+      "en": "“during” is for the time while something happens. That does not fit “five minutes”.",
+      "ja": "「during」が表すのはあることが行われている間です。「five minutes」とは合いません。",
+      "ja_en": "What \"during\" expresses is while something is taking place. It does not fit \"five minutes\".",
+      "ms": "“during” digunakan untuk masa sesuatu sedang berlaku. Itu tidak sesuai dengan “five minutes”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "by Friday: not later than Friday. until Friday: it continues up to Friday. within two days: any time before two days pass. in two days: two days from now.",
+    "ja": "by Friday：金曜より遅くならない。until Friday：金曜までずっと。within two days：2日以内。in two days：今から2日後。",
+    "ja_en": "by Friday: not later than Friday. until Friday: all the way to Friday. within two days: inside two days. in two days: two days from now.",
+    "ms": "by Friday: tidak lewat daripada Jumaat. until Friday: berterusan hingga Jumaat. within two days: dalam tempoh dua hari. in two days: dua hari dari sekarang."
+   }
+  },
+  {
+   "id": "pk-05",
+   "type": "fix",
+   "band": 3,
+   "topic": "by_until",
+   "context": "Notice on a lift",
+   "sentence": "The lift is out of order [by] noon tomorrow. Please use the stairs.",
+   "options": [
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = something that continues up to a time.",
+      "ja": "until ＝ ある時まで続くこと。",
+      "ja_en": "until = something continuing until some time.",
+      "ms": "until = perkara yang berterusan hingga satu masa."
+     },
+     "why": {
+      "en": "“is out of order” shows that this is something that continues up to a time, so use “until”.",
+      "ja": "「is out of order」とあるので、ある時まで続くことだとわかります。「until」を使います。",
+      "ja_en": "As it says \"is out of order\", we know it is something continuing until some time. Use \"until\".",
+      "ms": "“is out of order” menunjukkan perkara yang berterusan hingga satu masa, jadi gunakan “until”."
+     }
+    },
+    {
+     "text": "within",
+     "meaning": {
+      "en": "within = any time before a period ends.",
+      "ja": "within ＝ ある期間がすぎる前。",
+      "ja_en": "within = before a certain period passes.",
+      "ms": "within = bila-bila masa sebelum satu tempoh tamat."
+     },
+     "why": {
+      "en": "“within” is for any time before a period ends. That does not fit “is out of order”.",
+      "ja": "「within」が表すのはある期間がすぎる前です。「is out of order」とは合いません。",
+      "ja_en": "What \"within\" expresses is before a certain period passes. It does not fit \"is out of order\".",
+      "ms": "“within” digunakan untuk bila-bila masa sebelum satu tempoh tamat. Itu tidak sesuai dengan “is out of order”."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = the starting point of something still going on.",
+      "ja": "since ＝ 今も続くことが始まった時。",
+      "ja_en": "since = the time when something still continuing began.",
+      "ms": "since = titik mula sesuatu yang masih berterusan."
+     },
+     "why": {
+      "en": "“since” is for the starting point of something still going on. That does not fit “is out of order”.",
+      "ja": "「since」が表すのは今も続くことが始まった時です。「is out of order」とは合いません。",
+      "ja_en": "What \"since\" expresses is the time when something still continuing began. It does not fit \"is out of order\".",
+      "ms": "“since” digunakan untuk titik mula sesuatu yang masih berterusan. Itu tidak sesuai dengan “is out of order”."
+     }
+    }
+   ],
+   "corrected": "The lift is out of order until noon tomorrow. Please use the stairs.",
+   "rule": {
+    "en": "by Friday: not later than Friday. until Friday: it continues up to Friday. within two days: any time before two days pass. in two days: two days from now.",
+    "ja": "by Friday：金曜より遅くならない。until Friday：金曜までずっと。within two days：2日以内。in two days：今から2日後。",
+    "ja_en": "by Friday: not later than Friday. until Friday: all the way to Friday. within two days: inside two days. in two days: two days from now.",
+    "ms": "by Friday: tidak lewat daripada Jumaat. until Friday: berterusan hingga Jumaat. within two days: dalam tempoh dua hari. in two days: dua hari dari sekarang."
+   }
+  },
+  {
+   "id": "pk-06",
+   "type": "choose",
+   "band": 4,
+   "topic": "by_until",
+   "context": "Payment terms",
+   "prompt": "Payment is due ___ 30 days of the invoice date.",
+   "options": [
+    {
+     "text": "within",
+     "meaning": {
+      "en": "within = any time before a period ends.",
+      "ja": "within ＝ ある期間がすぎる前。",
+      "ja_en": "within = before a certain period passes.",
+      "ms": "within = bila-bila masa sebelum satu tempoh tamat."
+     },
+     "why": {
+      "en": "“30 days of” shows that this is any time before a period ends, so use “within”.",
+      "ja": "「30 days of」とあるので、ある期間がすぎる前だとわかります。「within」を使います。",
+      "ja_en": "As it says \"30 days of\", we know it is before a certain period passes. Use \"within\".",
+      "ms": "“30 days of” menunjukkan bila-bila masa sebelum satu tempoh tamat, jadi gunakan “within”."
+     }
+    },
+    {
+     "text": "until",
+     "meaning": {
+      "en": "until = something that continues up to a time.",
+      "ja": "until ＝ ある時まで続くこと。",
+      "ja_en": "until = something continuing until some time.",
+      "ms": "until = perkara yang berterusan hingga satu masa."
+     },
+     "why": {
+      "en": "“until” is for something that continues up to a time. That does not fit “30 days of”.",
+      "ja": "「until」が表すのはある時まで続くことです。「30 days of」とは合いません。",
+      "ja_en": "What \"until\" expresses is something continuing until some time. It does not fit \"30 days of\".",
+      "ms": "“until” digunakan untuk perkara yang berterusan hingga satu masa. Itu tidak sesuai dengan “30 days of”."
+     }
+    },
+    {
+     "text": "since",
+     "meaning": {
+      "en": "since = the starting point of something still going on.",
+      "ja": "since ＝ 今も続くことが始まった時。",
+      "ja_en": "since = the time when something still continuing began.",
+      "ms": "since = titik mula sesuatu yang masih berterusan."
+     },
+     "why": {
+      "en": "“since” is for the starting point of something still going on. That does not fit “30 days of”.",
+      "ja": "「since」が表すのは今も続くことが始まった時です。「30 days of」とは合いません。",
+      "ja_en": "What \"since\" expresses is the time when something still continuing began. It does not fit \"30 days of\".",
+      "ms": "“since” digunakan untuk titik mula sesuatu yang masih berterusan. Itu tidak sesuai dengan “30 days of”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "by Friday: not later than Friday. until Friday: it continues up to Friday. within two days: any time before two days pass. in two days: two days from now.",
+    "ja": "by Friday：金曜より遅くならない。until Friday：金曜までずっと。within two days：2日以内。in two days：今から2日後。",
+    "ja_en": "by Friday: not later than Friday. until Friday: all the way to Friday. within two days: inside two days. in two days: two days from now.",
+    "ms": "by Friday: tidak lewat daripada Jumaat. until Friday: berterusan hingga Jumaat. within two days: dalam tempoh dua hari. in two days: dua hari dari sekarang."
+   }
+  },
+  {
+   "id": "pk-07",
+   "type": "build",
+   "band": 4,
+   "topic": "by_until",
+   "context": "A deadline in an email",
+   "target": "Please send me the figures by Thursday at noon.",
+   "distractors": [
+    "until"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "by Friday: not later than Friday. until Friday: it continues up to Friday. within two days: any time before two days pass. in two days: two days from now.",
+    "ja": "by Friday：金曜より遅くならない。until Friday：金曜までずっと。within two days：2日以内。in two days：今から2日後。",
+    "ja_en": "by Friday: not later than Friday. until Friday: all the way to Friday. within two days: inside two days. in two days: two days from now.",
+    "ms": "by Friday: tidak lewat daripada Jumaat. until Friday: berterusan hingga Jumaat. within two days: dalam tempoh dua hari. in two days: dua hari dari sekarang."
+   }
+  },
+  {
+   "id": "pk-08",
+   "type": "choose",
+   "band": 2,
+   "topic": "to_for",
+   "context": "Handing over a parcel",
+   "prompt": "Please give this parcel ___ the driver.",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the person or place that receives something.",
+      "ja": "to ＝ 受け取る人や場所。",
+      "ja_en": "to = the person or place that receives.",
+      "ms": "to = orang atau tempat yang menerima."
+     },
+     "why": {
+      "en": "“give” shows that this is the person or place that receives something, so use “to”.",
+      "ja": "「give」とあるので、受け取る人や場所だとわかります。「to」を使います。",
+      "ja_en": "As it says \"give\", we know it is the person or place that receives. Use \"to\".",
+      "ms": "“give” menunjukkan orang atau tempat yang menerima, jadi gunakan “to”."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = the person who is helped by something.",
+      "ja": "for ＝ あることで助かる人。",
+      "ja_en": "for = the person helped by something.",
+      "ms": "for = orang yang mendapat manfaat."
+     },
+     "why": {
+      "en": "“for” is for the person who is helped by something. That does not fit “give”.",
+      "ja": "「for」が表すのはあることで助かる人です。「give」とは合いません。",
+      "ja_en": "What \"for\" expresses is the person helped by something. It does not fit \"give\".",
+      "ms": "“for” digunakan untuk orang yang mendapat manfaat. Itu tidak sesuai dengan “give”."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or thing that did it.",
+      "ja": "by ＝ それをした人やもの。",
+      "ja_en": "by = the person or thing that did it.",
+      "ms": "by = orang atau benda yang melakukannya."
+     },
+     "why": {
+      "en": "“by” is for the person or thing that did it. That does not fit “give”.",
+      "ja": "「by」が表すのはそれをした人やものです。「give」とは合いません。",
+      "ja_en": "What \"by\" expresses is the person or thing that did it. It does not fit \"give\".",
+      "ms": "“by” digunakan untuk orang atau benda yang melakukannya. Itu tidak sesuai dengan “give”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "to: something goes to a person or place (give, send, explain). for: it helps someone (make, buy, a chance for you) or has a purpose (a form for claims).",
+    "ja": "to：人や場所に届く（give, send, explain）。for：だれかのため（make, buy, a chance for you）や目的（a form for claims）。",
+    "ja_en": "to: reaches a person or place (give, send, explain). for: for the sake of someone (make, buy, a chance for you) or a purpose (a form for claims).",
+    "ms": "to: sesuatu pergi kepada orang atau tempat (give, send, explain). for: ia membantu seseorang (make, buy, a chance for you) atau ada tujuan (a form for claims)."
+   }
+  },
+  {
+   "id": "pk-09",
+   "type": "choose",
+   "band": 2,
+   "topic": "to_for",
+   "context": "A helpful colleague",
+   "prompt": "I made a copy ___ you. Here it is.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = the person who is helped by something.",
+      "ja": "for ＝ あることで助かる人。",
+      "ja_en": "for = the person helped by something.",
+      "ms": "for = orang yang mendapat manfaat."
+     },
+     "why": {
+      "en": "“made” shows that this is the person who is helped by something, so use “for”.",
+      "ja": "「made」とあるので、あることで助かる人だとわかります。「for」を使います。",
+      "ja_en": "As it says \"made\", we know it is the person helped by something. Use \"for\".",
+      "ms": "“made” menunjukkan orang yang mendapat manfaat, jadi gunakan “for”."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the person or place that receives something.",
+      "ja": "to ＝ 受け取る人や場所。",
+      "ja_en": "to = the person or place that receives.",
+      "ms": "to = orang atau tempat yang menerima."
+     },
+     "why": {
+      "en": "“to” is for the person or place that receives something. That does not fit “made”.",
+      "ja": "「to」が表すのは受け取る人や場所です。「made」とは合いません。",
+      "ja_en": "What \"to\" expresses is the person or place that receives. It does not fit \"made\".",
+      "ms": "“to” digunakan untuk orang atau tempat yang menerima. Itu tidak sesuai dengan “made”."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or thing that did it.",
+      "ja": "by ＝ それをした人やもの。",
+      "ja_en": "by = the person or thing that did it.",
+      "ms": "by = orang atau benda yang melakukannya."
+     },
+     "why": {
+      "en": "“by” is for the person or thing that did it. That does not fit “made”.",
+      "ja": "「by」が表すのはそれをした人やものです。「made」とは合いません。",
+      "ja_en": "What \"by\" expresses is the person or thing that did it. It does not fit \"made\".",
+      "ms": "“by” digunakan untuk orang atau benda yang melakukannya. Itu tidak sesuai dengan “made”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "to: something goes to a person or place (give, send, explain). for: it helps someone (make, buy, a chance for you) or has a purpose (a form for claims).",
+    "ja": "to：人や場所に届く（give, send, explain）。for：だれかのため（make, buy, a chance for you）や目的（a form for claims）。",
+    "ja_en": "to: reaches a person or place (give, send, explain). for: for the sake of someone (make, buy, a chance for you) or a purpose (a form for claims).",
+    "ms": "to: sesuatu pergi kepada orang atau tempat (give, send, explain). for: ia membantu seseorang (make, buy, a chance for you) atau ada tujuan (a form for claims)."
+   }
+  },
+  {
+   "id": "pk-10",
+   "type": "fix",
+   "band": 2,
+   "topic": "to_for",
+   "context": "Sending a file",
+   "sentence": "I sent the file [for] your work address.",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the person or place that receives something.",
+      "ja": "to ＝ 受け取る人や場所。",
+      "ja_en": "to = the person or place that receives.",
+      "ms": "to = orang atau tempat yang menerima."
+     },
+     "why": {
+      "en": "“sent” shows that this is the person or place that receives something, so use “to”.",
+      "ja": "「sent」とあるので、受け取る人や場所だとわかります。「to」を使います。",
+      "ja_en": "As it says \"sent\", we know it is the person or place that receives. Use \"to\".",
+      "ms": "“sent” menunjukkan orang atau tempat yang menerima, jadi gunakan “to”."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = the tool or thing you use.",
+      "ja": "with ＝ 使う道具や物。",
+      "ja_en": "with = the tool or thing used.",
+      "ms": "with = alat atau benda yang digunakan."
+     },
+     "why": {
+      "en": "“with” is for the tool or thing you use. That does not fit “sent”.",
+      "ja": "「with」が表すのは使う道具や物です。「sent」とは合いません。",
+      "ja_en": "What \"with\" expresses is the tool or thing used. It does not fit \"sent\".",
+      "ms": "“with” digunakan untuk alat atau benda yang digunakan. Itu tidak sesuai dengan “sent”."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or thing that did it.",
+      "ja": "by ＝ それをした人やもの。",
+      "ja_en": "by = the person or thing that did it.",
+      "ms": "by = orang atau benda yang melakukannya."
+     },
+     "why": {
+      "en": "“by” is for the person or thing that did it. That does not fit “sent”.",
+      "ja": "「by」が表すのはそれをした人やものです。「sent」とは合いません。",
+      "ja_en": "What \"by\" expresses is the person or thing that did it. It does not fit \"sent\".",
+      "ms": "“by” digunakan untuk orang atau benda yang melakukannya. Itu tidak sesuai dengan “sent”."
+     }
+    }
+   ],
+   "corrected": "I sent the file to your work address.",
+   "rule": {
+    "en": "to: something goes to a person or place (give, send, explain). for: it helps someone (make, buy, a chance for you) or has a purpose (a form for claims).",
+    "ja": "to：人や場所に届く（give, send, explain）。for：だれかのため（make, buy, a chance for you）や目的（a form for claims）。",
+    "ja_en": "to: reaches a person or place (give, send, explain). for: for the sake of someone (make, buy, a chance for you) or a purpose (a form for claims).",
+    "ms": "to: sesuatu pergi kepada orang atau tempat (give, send, explain). for: ia membantu seseorang (make, buy, a chance for you) atau ada tujuan (a form for claims)."
+   }
+  },
+  {
+   "id": "pk-11",
+   "type": "choose",
+   "band": 3,
+   "topic": "to_for",
+   "context": "Showing a new colleague the forms",
+   "prompt": "This form is ___ claiming travel costs.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = the use or purpose of something.",
+      "ja": "for ＝ 使い道や目的。",
+      "ja_en": "for = the use or purpose.",
+      "ms": "for = kegunaan atau tujuan sesuatu."
+     },
+     "why": {
+      "en": "“claiming travel costs” shows that this is the use or purpose of something, so use “for”.",
+      "ja": "「claiming travel costs」とあるので、使い道や目的だとわかります。「for」を使います。",
+      "ja_en": "As it says \"claiming travel costs\", we know it is the use or purpose. Use \"for\".",
+      "ms": "“claiming travel costs” menunjukkan kegunaan atau tujuan sesuatu, jadi gunakan “for”."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = movement to a place.",
+      "ja": "to ＝ ある場所へ行く動き。",
+      "ja_en": "to = movement of going to a place.",
+      "ms": "to = pergerakan ke sesuatu tempat."
+     },
+     "why": {
+      "en": "“to” is for movement to a place. That does not fit “claiming travel costs”.",
+      "ja": "「to」が表すのはある場所へ行く動きです。「claiming travel costs」とは合いません。",
+      "ja_en": "What \"to\" expresses is movement of going to a place. It does not fit \"claiming travel costs\".",
+      "ms": "“to” digunakan untuk pergerakan ke sesuatu tempat. Itu tidak sesuai dengan “claiming travel costs”."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or thing that did it.",
+      "ja": "by ＝ それをした人やもの。",
+      "ja_en": "by = the person or thing that did it.",
+      "ms": "by = orang atau benda yang melakukannya."
+     },
+     "why": {
+      "en": "“by” is for the person or thing that did it. That does not fit “claiming travel costs”.",
+      "ja": "「by」が表すのはそれをした人やものです。「claiming travel costs」とは合いません。",
+      "ja_en": "What \"by\" expresses is the person or thing that did it. It does not fit \"claiming travel costs\".",
+      "ms": "“by” digunakan untuk orang atau benda yang melakukannya. Itu tidak sesuai dengan “claiming travel costs”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "to: something goes to a person or place (give, send, explain). for: it helps someone (make, buy, a chance for you) or has a purpose (a form for claims).",
+    "ja": "to：人や場所に届く（give, send, explain）。for：だれかのため（make, buy, a chance for you）や目的（a form for claims）。",
+    "ja_en": "to: reaches a person or place (give, send, explain). for: for the sake of someone (make, buy, a chance for you) or a purpose (a form for claims).",
+    "ms": "to: sesuatu pergi kepada orang atau tempat (give, send, explain). for: ia membantu seseorang (make, buy, a chance for you) atau ada tujuan (a form for claims)."
+   }
+  },
+  {
+   "id": "pk-12",
+   "type": "choose",
+   "band": 3,
+   "topic": "to_for",
+   "context": "Helping with a new system",
+   "prompt": "Let me explain the system ___ you.",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the person or place that receives something.",
+      "ja": "to ＝ 受け取る人や場所。",
+      "ja_en": "to = the person or place that receives.",
+      "ms": "to = orang atau tempat yang menerima."
+     },
+     "why": {
+      "en": "“explain” shows that this is the person or place that receives something, so use “to”.",
+      "ja": "「explain」とあるので、受け取る人や場所だとわかります。「to」を使います。",
+      "ja_en": "As it says \"explain\", we know it is the person or place that receives. Use \"to\".",
+      "ms": "“explain” menunjukkan orang atau tempat yang menerima, jadi gunakan “to”."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point.",
+      "ja": "at ＝ 1つの点。",
+      "ja_en": "at = one point.",
+      "ms": "at = satu titik."
+     },
+     "why": {
+      "en": "“at” is for a point. That does not fit “explain”.",
+      "ja": "「at」が表すのは1つの点です。「explain」とは合いません。",
+      "ja_en": "What \"at\" expresses is one point. It does not fit \"explain\".",
+      "ms": "“at” digunakan untuk satu titik. Itu tidak sesuai dengan “explain”."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or thing that did it.",
+      "ja": "by ＝ それをした人やもの。",
+      "ja_en": "by = the person or thing that did it.",
+      "ms": "by = orang atau benda yang melakukannya."
+     },
+     "why": {
+      "en": "“by” is for the person or thing that did it. That does not fit “explain”.",
+      "ja": "「by」が表すのはそれをした人やものです。「explain」とは合いません。",
+      "ja_en": "What \"by\" expresses is the person or thing that did it. It does not fit \"explain\".",
+      "ms": "“by” digunakan untuk orang atau benda yang melakukannya. Itu tidak sesuai dengan “explain”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "to: something goes to a person or place (give, send, explain). for: it helps someone (make, buy, a chance for you) or has a purpose (a form for claims).",
+    "ja": "to：人や場所に届く（give, send, explain）。for：だれかのため（make, buy, a chance for you）や目的（a form for claims）。",
+    "ja_en": "to: reaches a person or place (give, send, explain). for: for the sake of someone (make, buy, a chance for you) or a purpose (a form for claims).",
+    "ms": "to: sesuatu pergi kepada orang atau tempat (give, send, explain). for: ia membantu seseorang (make, buy, a chance for you) atau ada tujuan (a form for claims)."
+   }
+  },
+  {
+   "id": "pk-13",
+   "type": "fix",
+   "band": 3,
+   "topic": "to_for",
+   "context": "A generous manager",
+   "sentence": "I'll buy lunch [to] everyone today.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = the person who is helped by something.",
+      "ja": "for ＝ あることで助かる人。",
+      "ja_en": "for = the person helped by something.",
+      "ms": "for = orang yang mendapat manfaat."
+     },
+     "why": {
+      "en": "“buy lunch” shows that this is the person who is helped by something, so use “for”.",
+      "ja": "「buy lunch」とあるので、あることで助かる人だとわかります。「for」を使います。",
+      "ja_en": "As it says \"buy lunch\", we know it is the person helped by something. Use \"for\".",
+      "ms": "“buy lunch” menunjukkan orang yang mendapat manfaat, jadi gunakan “for”."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point.",
+      "ja": "at ＝ 1つの点。",
+      "ja_en": "at = one point.",
+      "ms": "at = satu titik."
+     },
+     "why": {
+      "en": "“at” is for a point. That does not fit “buy lunch”.",
+      "ja": "「at」が表すのは1つの点です。「buy lunch」とは合いません。",
+      "ja_en": "What \"at\" expresses is one point. It does not fit \"buy lunch\".",
+      "ms": "“at” digunakan untuk satu titik. Itu tidak sesuai dengan “buy lunch”."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or thing that did it.",
+      "ja": "by ＝ それをした人やもの。",
+      "ja_en": "by = the person or thing that did it.",
+      "ms": "by = orang atau benda yang melakukannya."
+     },
+     "why": {
+      "en": "“by” is for the person or thing that did it. That does not fit “buy lunch”.",
+      "ja": "「by」が表すのはそれをした人やものです。「buy lunch」とは合いません。",
+      "ja_en": "What \"by\" expresses is the person or thing that did it. It does not fit \"buy lunch\".",
+      "ms": "“by” digunakan untuk orang atau benda yang melakukannya. Itu tidak sesuai dengan “buy lunch”."
+     }
+    }
+   ],
+   "corrected": "I'll buy lunch for everyone today.",
+   "rule": {
+    "en": "to: something goes to a person or place (give, send, explain). for: it helps someone (make, buy, a chance for you) or has a purpose (a form for claims).",
+    "ja": "to：人や場所に届く（give, send, explain）。for：だれかのため（make, buy, a chance for you）や目的（a form for claims）。",
+    "ja_en": "to: reaches a person or place (give, send, explain). for: for the sake of someone (make, buy, a chance for you) or a purpose (a form for claims).",
+    "ms": "to: sesuatu pergi kepada orang atau tempat (give, send, explain). for: ia membantu seseorang (make, buy, a chance for you) atau ada tujuan (a form for claims)."
+   }
+  },
+  {
+   "id": "pk-14",
+   "type": "choose",
+   "band": 4,
+   "topic": "to_for",
+   "context": "Talking about a training course",
+   "prompt": "This is a great chance ___ our young engineers.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = the person who is helped by something.",
+      "ja": "for ＝ あることで助かる人。",
+      "ja_en": "for = the person helped by something.",
+      "ms": "for = orang yang mendapat manfaat."
+     },
+     "why": {
+      "en": "“a great chance” shows that this is the person who is helped by something, so use “for”.",
+      "ja": "「a great chance」とあるので、あることで助かる人だとわかります。「for」を使います。",
+      "ja_en": "As it says \"a great chance\", we know it is the person helped by something. Use \"for\".",
+      "ms": "“a great chance” menunjukkan orang yang mendapat manfaat, jadi gunakan “for”."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = the person or place that receives something.",
+      "ja": "to ＝ 受け取る人や場所。",
+      "ja_en": "to = the person or place that receives.",
+      "ms": "to = orang atau tempat yang menerima."
+     },
+     "why": {
+      "en": "“to” is for the person or place that receives something. That does not fit “a great chance”.",
+      "ja": "「to」が表すのは受け取る人や場所です。「a great chance」とは合いません。",
+      "ja_en": "What \"to\" expresses is the person or place that receives. It does not fit \"a great chance\".",
+      "ms": "“to” digunakan untuk orang atau tempat yang menerima. Itu tidak sesuai dengan “a great chance”."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or thing that did it.",
+      "ja": "by ＝ それをした人やもの。",
+      "ja_en": "by = the person or thing that did it.",
+      "ms": "by = orang atau benda yang melakukannya."
+     },
+     "why": {
+      "en": "“by” is for the person or thing that did it. That does not fit “a great chance”.",
+      "ja": "「by」が表すのはそれをした人やものです。「a great chance」とは合いません。",
+      "ja_en": "What \"by\" expresses is the person or thing that did it. It does not fit \"a great chance\".",
+      "ms": "“by” digunakan untuk orang atau benda yang melakukannya. Itu tidak sesuai dengan “a great chance”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "to: something goes to a person or place (give, send, explain). for: it helps someone (make, buy, a chance for you) or has a purpose (a form for claims).",
+    "ja": "to：人や場所に届く（give, send, explain）。for：だれかのため（make, buy, a chance for you）や目的（a form for claims）。",
+    "ja_en": "to: reaches a person or place (give, send, explain). for: for the sake of someone (make, buy, a chance for you) or a purpose (a form for claims).",
+    "ms": "to: sesuatu pergi kepada orang atau tempat (give, send, explain). for: ia membantu seseorang (make, buy, a chance for you) atau ada tujuan (a form for claims)."
+   }
+  },
+  {
+   "id": "pk-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "near_pairs",
+   "context": "A train that wasn't late",
+   "prompt": "The train left exactly ___, at 9.00 as planned.",
+   "options": [
+    {
+     "text": "on time",
+     "meaning": {
+      "en": "on time = exactly at the planned time.",
+      "ja": "on time ＝ 予定の時刻ちょうど。",
+      "ja_en": "on time = exactly at the planned time.",
+      "ms": "on time = tepat pada masa yang dirancang."
+     },
+     "why": {
+      "en": "“as planned” shows that this is exactly at the planned time, so use “on time”.",
+      "ja": "「as planned」とあるので、予定の時刻ちょうどだとわかります。「on time」を使います。",
+      "ja_en": "As it says \"as planned\", we know it is exactly at the planned time. Use \"on time\".",
+      "ms": "“as planned” menunjukkan tepat pada masa yang dirancang, jadi gunakan “on time”."
+     }
+    },
+    {
+     "text": "in time",
+     "meaning": {
+      "en": "in time = early enough.",
+      "ja": "in time ＝ 間に合う時刻。",
+      "ja_en": "in time = a time that is early enough.",
+      "ms": "in time = cukup awal."
+     },
+     "why": {
+      "en": "“in time” is for early enough. That does not fit “as planned”.",
+      "ja": "「in time」が表すのは間に合う時刻です。「as planned」とは合いません。",
+      "ja_en": "What \"in time\" expresses is a time that is early enough. It does not fit \"as planned\".",
+      "ms": "“in time” digunakan untuk cukup awal. Itu tidak sesuai dengan “as planned”."
+     }
+    },
+    {
+     "text": "at time",
+     "meaning": {
+      "en": "at time = not a fixed English phrase here.",
+      "ja": "at time ＝ 英語の決まった言い方ではない。",
+      "ja_en": "at time = not a set English expression.",
+      "ms": "at time = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "on time: exactly as planned. in time: early enough. at the end of: the last part. in the end: finally. at first: before a change. first: number one in a list.",
+    "ja": "on time：予定どおり。in time：間に合う。at the end of：最後の部分。in the end：結局。at first：はじめのうちは。first：1番目に。",
+    "ja_en": "on time: as planned. in time: early enough. at the end of: the last part. in the end: after all. at first: in the beginning. first: firstly.",
+    "ms": "on time: tepat seperti dirancang. in time: cukup awal. at the end of: bahagian terakhir. in the end: akhirnya. at first: pada mulanya. first: yang pertama."
+   }
+  },
+  {
+   "id": "pk-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "near_pairs",
+   "context": "Almost missing a flight",
+   "prompt": "We got to the gate just ___ to board. One minute later, it closed.",
+   "options": [
+    {
+     "text": "in time",
+     "meaning": {
+      "en": "in time = early enough.",
+      "ja": "in time ＝ 間に合う時刻。",
+      "ja_en": "in time = a time that is early enough.",
+      "ms": "in time = cukup awal."
+     },
+     "why": {
+      "en": "“One minute later, it closed” shows that this is early enough, so use “in time”.",
+      "ja": "「One minute later, it closed」とあるので、間に合う時刻だとわかります。「in time」を使います。",
+      "ja_en": "As it says \"One minute later, it closed\", we know it is a time that is early enough. Use \"in time\".",
+      "ms": "“One minute later, it closed” menunjukkan cukup awal, jadi gunakan “in time”."
+     }
+    },
+    {
+     "text": "on time",
+     "meaning": {
+      "en": "on time = exactly at the planned time.",
+      "ja": "on time ＝ 予定の時刻ちょうど。",
+      "ja_en": "on time = exactly at the planned time.",
+      "ms": "on time = tepat pada masa yang dirancang."
+     },
+     "why": {
+      "en": "“on time” is for exactly at the planned time. That does not fit “One minute later, it closed”.",
+      "ja": "「on time」が表すのは予定の時刻ちょうどです。「One minute later, it closed」とは合いません。",
+      "ja_en": "What \"on time\" expresses is exactly at the planned time. It does not fit \"One minute later, it closed\".",
+      "ms": "“on time” digunakan untuk tepat pada masa yang dirancang. Itu tidak sesuai dengan “One minute later, it closed”."
+     }
+    },
+    {
+     "text": "by time",
+     "meaning": {
+      "en": "by time = not a fixed English phrase here.",
+      "ja": "by time ＝ 英語の決まった言い方ではない。",
+      "ja_en": "by time = not a set English expression.",
+      "ms": "by time = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "on time: exactly as planned. in time: early enough. at the end of: the last part. in the end: finally. at first: before a change. first: number one in a list.",
+    "ja": "on time：予定どおり。in time：間に合う。at the end of：最後の部分。in the end：結局。at first：はじめのうちは。first：1番目に。",
+    "ja_en": "on time: as planned. in time: early enough. at the end of: the last part. in the end: after all. at first: in the beginning. first: firstly.",
+    "ms": "on time: tepat seperti dirancang. in time: cukup awal. at the end of: bahagian terakhir. in the end: akhirnya. at first: pada mulanya. first: yang pertama."
+   }
+  },
+  {
+   "id": "pk-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "near_pairs",
+   "context": "A long decision",
+   "prompt": "We talked for weeks, and ___ we chose the first design.",
+   "options": [
+    {
+     "text": "in the end",
+     "meaning": {
+      "en": "in the end = finally, after everything.",
+      "ja": "in the end ＝ いろいろあって、最後には。",
+      "ja_en": "in the end = finally, after many things.",
+      "ms": "in the end = akhirnya, selepas segala-galanya."
+     },
+     "why": {
+      "en": "“We talked for weeks” shows that this is finally, after everything, so use “in the end”.",
+      "ja": "「We talked for weeks」とあるので、いろいろあって、最後にはだとわかります。「in the end」を使います。",
+      "ja_en": "As it says \"We talked for weeks\", we know it is finally, after many things. Use \"in the end\".",
+      "ms": "“We talked for weeks” menunjukkan akhirnya, selepas segala-galanya, jadi gunakan “in the end”."
+     }
+    },
+    {
+     "text": "at the end",
+     "meaning": {
+      "en": "at the end = the last part of something.",
+      "ja": "at the end ＝ あるものの最後の部分。",
+      "ja_en": "at the end = the last part of something.",
+      "ms": "at the end = bahagian terakhir sesuatu."
+     },
+     "why": {
+      "en": "“at the end” is for the last part of something. That does not fit “We talked for weeks”.",
+      "ja": "「at the end」が表すのはあるものの最後の部分です。「We talked for weeks」とは合いません。",
+      "ja_en": "What \"at the end\" expresses is the last part of something. It does not fit \"We talked for weeks\".",
+      "ms": "“at the end” digunakan untuk bahagian terakhir sesuatu. Itu tidak sesuai dengan “We talked for weeks”."
+     }
+    },
+    {
+     "text": "by the end",
+     "meaning": {
+      "en": "by the end = a deadline at the last part of something.",
+      "ja": "by the end ＝ 終わりまでの締め切り。",
+      "ja_en": "by the end = a deadline by the end.",
+      "ms": "by the end = tarikh akhir pada penghujung sesuatu."
+     },
+     "why": {
+      "en": "“by the end” is for a deadline at the last part of something. That does not fit “We talked for weeks”.",
+      "ja": "「by the end」が表すのは終わりまでの締め切りです。「We talked for weeks」とは合いません。",
+      "ja_en": "What \"by the end\" expresses is a deadline by the end. It does not fit \"We talked for weeks\".",
+      "ms": "“by the end” digunakan untuk tarikh akhir pada penghujung sesuatu. Itu tidak sesuai dengan “We talked for weeks”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "on time: exactly as planned. in time: early enough. at the end of: the last part. in the end: finally. at first: before a change. first: number one in a list.",
+    "ja": "on time：予定どおり。in time：間に合う。at the end of：最後の部分。in the end：結局。at first：はじめのうちは。first：1番目に。",
+    "ja_en": "on time: as planned. in time: early enough. at the end of: the last part. in the end: after all. at first: in the beginning. first: firstly.",
+    "ms": "on time: tepat seperti dirancang. in time: cukup awal. at the end of: bahagian terakhir. in the end: akhirnya. at first: pada mulanya. first: yang pertama."
+   }
+  },
+  {
+   "id": "pk-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "near_pairs",
+   "context": "When to ask questions",
+   "sentence": "Please ask your questions [in the end] of the talk.",
+   "options": [
+    {
+     "text": "at the end",
+     "meaning": {
+      "en": "at the end = the last part of something.",
+      "ja": "at the end ＝ あるものの最後の部分。",
+      "ja_en": "at the end = the last part of something.",
+      "ms": "at the end = bahagian terakhir sesuatu."
+     },
+     "why": {
+      "en": "“of the talk” shows that this is the last part of something, so use “at the end”.",
+      "ja": "「of the talk」とあるので、あるものの最後の部分だとわかります。「at the end」を使います。",
+      "ja_en": "As it says \"of the talk\", we know it is the last part of something. Use \"at the end\".",
+      "ms": "“of the talk” menunjukkan bahagian terakhir sesuatu, jadi gunakan “at the end”."
+     }
+    },
+    {
+     "text": "on the end",
+     "meaning": {
+      "en": "on the end = not a fixed English phrase here.",
+      "ja": "on the end ＝ 英語の決まった言い方ではない。",
+      "ja_en": "on the end = not a set English expression.",
+      "ms": "on the end = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "to the end",
+     "meaning": {
+      "en": "to the end = not a fixed English phrase here.",
+      "ja": "to the end ＝ 英語の決まった言い方ではない。",
+      "ja_en": "to the end = not a set English expression.",
+      "ms": "to the end = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "Please ask your questions at the end of the talk.",
+   "rule": {
+    "en": "on time: exactly as planned. in time: early enough. at the end of: the last part. in the end: finally. at first: before a change. first: number one in a list.",
+    "ja": "on time：予定どおり。in time：間に合う。at the end of：最後の部分。in the end：結局。at first：はじめのうちは。first：1番目に。",
+    "ja_en": "on time: as planned. in time: early enough. at the end of: the last part. in the end: after all. at first: in the beginning. first: firstly.",
+    "ms": "on time: tepat seperti dirancang. in time: cukup awal. at the end of: bahagian terakhir. in the end: akhirnya. at first: pada mulanya. first: yang pertama."
+   }
+  },
+  {
+   "id": "pk-19",
+   "type": "choose",
+   "band": 4,
+   "topic": "near_pairs",
+   "context": "Settling into a new job",
+   "prompt": "___, I found the work hard, but now I enjoy it.",
+   "options": [
+    {
+     "text": "At first",
+     "meaning": {
+      "en": "At first = the early time, before a change.",
+      "ja": "At first ＝ 変わる前の、はじめのころ。",
+      "ja_en": "At first = the early days before a change.",
+      "ms": "At first = masa awal, sebelum perubahan."
+     },
+     "why": {
+      "en": "“but now” shows that this is the early time, before a change, so use “At first”.",
+      "ja": "「but now」とあるので、変わる前の、はじめのころだとわかります。「At first」を使います。",
+      "ja_en": "As it says \"but now\", we know it is the early days before a change. Use \"At first\".",
+      "ms": "“but now” menunjukkan masa awal, sebelum perubahan, jadi gunakan “At first”."
+     }
+    },
+    {
+     "text": "First",
+     "meaning": {
+      "en": "First = number one in a list.",
+      "ja": "First ＝ 順番の1番目。",
+      "ja_en": "First = number one in order.",
+      "ms": "First = yang pertama dalam senarai."
+     },
+     "why": {
+      "en": "“First” is for number one in a list. That does not fit “but now”.",
+      "ja": "「First」が表すのは順番の1番目です。「but now」とは合いません。",
+      "ja_en": "What \"First\" expresses is number one in order. It does not fit \"but now\".",
+      "ms": "“First” digunakan untuk yang pertama dalam senarai. Itu tidak sesuai dengan “but now”."
+     }
+    },
+    {
+     "text": "At the first",
+     "meaning": {
+      "en": "At the first = not a fixed English phrase here.",
+      "ja": "At the first ＝ 英語の決まった言い方ではない。",
+      "ja_en": "At the first = not a set English expression.",
+      "ms": "At the first = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "on time: exactly as planned. in time: early enough. at the end of: the last part. in the end: finally. at first: before a change. first: number one in a list.",
+    "ja": "on time：予定どおり。in time：間に合う。at the end of：最後の部分。in the end：結局。at first：はじめのうちは。first：1番目に。",
+    "ja_en": "on time: as planned. in time: early enough. at the end of: the last part. in the end: after all. at first: in the beginning. first: firstly.",
+    "ms": "on time: tepat seperti dirancang. in time: cukup awal. at the end of: bahagian terakhir. in the end: akhirnya. at first: pada mulanya. first: yang pertama."
+   }
+  },
+  {
+   "id": "pk-20",
+   "type": "build",
+   "band": 4,
+   "topic": "near_pairs",
+   "context": "Arriving early enough",
+   "target": "We arrived in time for the opening speech.",
+   "distractors": [
+    "on"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "on time: exactly as planned. in time: early enough. at the end of: the last part. in the end: finally. at first: before a change. first: number one in a list.",
+    "ja": "on time：予定どおり。in time：間に合う。at the end of：最後の部分。in the end：結局。at first：はじめのうちは。first：1番目に。",
+    "ja_en": "on time: as planned. in time: early enough. at the end of: the last part. in the end: after all. at first: in the beginning. first: firstly.",
+    "ms": "on time: tepat seperti dirancang. in time: cukup awal. at the end of: bahagian terakhir. in the end: akhirnya. at first: pada mulanya. first: yang pertama."
+   }
+  },
+  {
+   "id": "pk-21",
+   "type": "choose",
+   "band": 4,
+   "topic": "near_pairs",
+   "context": "Where to sign",
+   "prompt": "Please sign ___ of the last page.",
+   "options": [
+    {
+     "text": "at the bottom",
+     "meaning": {
+      "en": "at the bottom = the lowest part of a page.",
+      "ja": "at the bottom ＝ ページのいちばん下。",
+      "ja_en": "at the bottom = the very bottom of a page.",
+      "ms": "at the bottom = bahagian paling bawah halaman."
+     },
+     "why": {
+      "en": "“the last page” shows that this is the lowest part of a page, so use “at the bottom”.",
+      "ja": "「the last page」とあるので、ページのいちばん下だとわかります。「at the bottom」を使います。",
+      "ja_en": "As it says \"the last page\", we know it is the very bottom of a page. Use \"at the bottom\".",
+      "ms": "“the last page” menunjukkan bahagian paling bawah halaman, jadi gunakan “at the bottom”."
+     }
+    },
+    {
+     "text": "in the bottom",
+     "meaning": {
+      "en": "in the bottom = not a fixed English phrase here.",
+      "ja": "in the bottom ＝ 英語の決まった言い方ではない。",
+      "ja_en": "in the bottom = not a set English expression.",
+      "ms": "in the bottom = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "by the bottom",
+     "meaning": {
+      "en": "by the bottom = not a fixed English phrase here.",
+      "ja": "by the bottom ＝ 英語の決まった言い方ではない。",
+      "ja_en": "by the bottom = not a set English expression.",
+      "ms": "by the bottom = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "on time: exactly as planned. in time: early enough. at the end of: the last part. in the end: finally. at first: before a change. first: number one in a list.",
+    "ja": "on time：予定どおり。in time：間に合う。at the end of：最後の部分。in the end：結局。at first：はじめのうちは。first：1番目に。",
+    "ja_en": "on time: as planned. in time: early enough. at the end of: the last part. in the end: after all. at first: in the beginning. first: firstly.",
+    "ms": "on time: tepat seperti dirancang. in time: cukup awal. at the end of: bahagian terakhir. in the end: akhirnya. at first: pada mulanya. first: yang pertama."
+   }
+  }
+ ]
+}

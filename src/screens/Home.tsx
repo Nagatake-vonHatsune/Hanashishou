@@ -152,7 +152,12 @@ export function Home() {
           <h2 id="home-focus">🎯 {t('focus.title')}</h2>
           <p class="muted small">{t('focus.home.sub')}</p>
           <div class="tiles">
-            {focus.packs.map((p) => (
+            {focus.homes?.map((h) => (
+              <a key={h.id} class="btn tile" href={href.topicHome(h.id)} data-testid="home-topic">
+                {h.icon} {txIn(h.title, profile.settings.uiLang)} <span class="sub">{t('topicHome.home.sub')}</span>
+              </a>
+            ))}
+            {focus.packs.filter((p) => !focus.homes?.some((h) => h.packs.includes(p.id))).map((p) => (
               <a key={p.id} class="btn tile" href={href.focus(p.id)} data-testid="home-focus-pack">
                 {p.icon} {txIn(p.title, profile.settings.uiLang)} <span class="sub">{t(`focus.kind.${p.kind}`)}</span>
               </a>

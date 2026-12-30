@@ -784,6 +784,15 @@ ruby rt { font-size: 0.55em; font-weight: 400; color: var(--muted); } ruby { rub
 .focus-band.b2 { border-color: var(--accent-3); }
 .focus-band.b3 { border-color: var(--accent); }
 .focus-band.b4 { border-color: var(--accent-2); }
+.topic-pattern { display: block; }
+.topic-tried { white-space: nowrap; }
+.topic-map h3 { margin: 10px 0 4px; font-size: 1rem; }
+.topic-map-row ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; }
+.topic-map-row li { display: flex; }
+.topic-map-row a { flex: 1; display: flex; flex-direction: column; gap: 2px; min-height: 44px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); color: var(--text); text-decoration: none; overflow-wrap: anywhere; }
+.topic-formula { margin: 0 0 6px; font-weight: 700; font-size: 1.15rem; }
+.topic-examples { margin: 4px 0 10px; padding-left: 1.2em; }
+.topic-nav { justify-content: space-between; margin-top: 12px; }
 .focus-modes { display: flex; flex-direction: column; gap: 8px; }
 .focus-topics { margin: 6px 0; padding-left: 1.2em; }
 .focus-units { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }

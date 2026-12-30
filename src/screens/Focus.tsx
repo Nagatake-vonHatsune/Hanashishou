@@ -9,27 +9,30 @@ import { KATAKATA_SILAP, katakataSilapUrl } from '../primer/katakata';
 import { currentTarget } from '../store';
 import { pickRound, txIn, type RoundMode } from '../focus/logic';
 import { unitRecord } from '../focus/record';
-import { FOCUS_BANDS, LESSON_GROUPS, PACK_GROUPS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Lesson, type LessonMeta, type Text3 } from '../focus/types';
+import { FOCUS_BANDS, LESSON_GROUPS, PACK_GROUPS, type FocusBand, type FocusIndex, type FocusPack, type FocusPackMeta, type GrammarPack, type Lesson, type LessonMeta, type Text3, type TopicHomeMeta } from '../focus/types';
 import { LessonRun } from '../focus/LessonRun';
 import { GrammarRound } from '../focus/GrammarRound';
 import { EmailRun } from '../focus/EmailRun';
 import { TalkRun } from '../focus/TalkRun';
 import { BandChips, bandLabel, FocusHeader, ICON_FOCUS, toggleSupport, useFocusView, useWakeLock, ViewToggle } from '../focus/ui';
 import { useFocusKeyListener } from '../focus/keys';
+import { TopicHomeCard, TopicHomeRoute } from './TopicHome';
 
-export function Focus({ pack, unit, mode, topic }: { pack?: string; unit?: string; mode?: string; topic?: string }) {
+export function Focus({ pack, unit, section, mode, topic }: { pack?: string; unit?: string; section?: string; mode?: string; topic?: string }) {
   const [index, setIndex] = useState<FocusIndex | null>(null);
   const [data, setData] = useState<FocusPack | null>(null);
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [error, setError] = useState(false);
   // #/focus/lesson/<id> is a lesson ("lesson" is never a pack id).
   const isLesson = pack === 'lesson';
+  // #/focus/topic/<home>[/<section>] is a topic home ("topic" is never a pack id either).
+  const isTopic = pack === 'topic';
   // Each learnt language has its own Focus (content/focus for English, content/focus/targets/<lang> for the others).
   const target = currentTarget();
   useEffect(() => {
     void loadFocusIndex().then(setIndex).catch(() => setError(true));
     if (isLesson && unit) void loadFocusLesson(unit).then(setLesson).catch(() => setError(true));
-    else if (pack && !isLesson) void loadFocusPack(pack).then(setData).catch(() => setError(true));
+    else if (pack && !isLesson && !isTopic) void loadFocusPack(pack).then(setData).catch(() => setError(true));
   }, [pack, unit, target]);
   const { view } = useFocusView();
   // Class view: presenter-clicker keys (H hides the support text here; the screens add the rest) and a screen that stays awake.
@@ -42,10 +45,14 @@ export function Focus({ pack, unit, mode, topic }: { pack?: string; unit?: strin
     if (!lesson || !lm || lesson.id !== unit) return <div class="screen center">{t('common.loading')}</div>;
     return <LessonRun key={lesson.id} lesson={lesson} meta={lm} />;
   }
+  const parsed: RoundMode | undefined = mode === 'mix' ? 'mix' : FOCUS_BANDS.includes(Number(mode) as FocusBand) ? (Number(mode) as FocusBand) : undefined;
+  if (isTopic && index) {
+    const hm = index.homes?.find((h) => h.id === unit);
+    return hm ? <TopicHomeRoute index={index} meta={hm} section={section} mode={parsed} /> : <FocusHome index={index} />;
+  }
   if (!index || (pack && !data)) return <div class="screen center">{t('common.loading')}</div>;
   const meta = index.packs.find((p) => p.id === pack);
   if (!pack || !data || !meta) return <FocusHome index={index} />;
-  const parsed: RoundMode | undefined = mode === 'mix' ? 'mix' : FOCUS_BANDS.includes(Number(mode) as FocusBand) ? (Number(mode) as FocusBand) : undefined;
   if (data.kind === 'grammar' && parsed) return <GrammarRound pack={data} meta={meta} mode={parsed} topic={topic} />;
   if (data.kind === 'email' && unit) {
     const e = data.emails.find((x) => x.id === unit);
@@ -55,12 +62,15 @@ export function Focus({ pack, unit, mode, topic }: { pack?: string; unit?: strin
     const c = data.cards.find((x) => x.id === unit);
     if (c) return <TalkRun pack={data} meta={meta} card={c} mode={parsed} />;
   }
-  return <PackScreen meta={meta} data={data} lessons={(index.lessons ?? []).filter((l) => l.pack === meta.id)} />;
+  return <PackScreen meta={meta} data={data} lessons={(index.lessons ?? []).filter((l) => l.pack === meta.id)} home={index.homes?.find((h) => h.packs.includes(meta.id))} />;
 }
 
 function FocusHome({ index }: { index: FocusIndex }) {
   const profile = useProfile();
   const { cls } = useFocusView();
+  // A pack that a topic home brings together is found there, not one by one here (its own address still works).
+  const homes = index.homes ?? [];
+  const packs = index.packs.filter((p) => !homes.some((h) => h.packs.includes(p.id)));
   return (
     <div class={cls} data-testid="focus-home">
       <FocusHeader title={`${ICON_FOCUS} ${t('focus.title')}`} back={href.home()} />
@@ -68,6 +78,13 @@ function FocusHome({ index }: { index: FocusIndex }) {
       <ViewToggle />
       <p class="muted small">{t(profile.settings.focusView === 'class' ? 'focus.view.class.hint' : 'focus.view.personal.hint')}</p>
       {!index.packs.length && !index.lessons?.length && <p class="card muted" data-testid="focus-none">{t('focus.none')}</p>}
+      {!!homes.length && (
+        <section class="focus-lessons" data-testid="topic-homes">
+          <h2 class="card-kicker">🗂️ {t('topicHome.title')}</h2>
+          <p class="muted small">{t('topicHome.intro')}</p>
+          <div class="focus-packs">{homes.map((h) => <TopicHomeCard key={h.id} h={h} />)}</div>
+        </section>
+      )}
       {!!index.lessons?.length && (
         <section class="focus-lessons" data-testid="focus-lessons">
           <h2 class="card-kicker">📚 {t('lesson.title')}</h2>
@@ -90,10 +107,10 @@ function FocusHome({ index }: { index: FocusIndex }) {
         </section>
       )}
       <div class="focus-packs">
-        {index.packs.filter((p) => !p.group).map((p) => <PackCard key={p.id} p={p} />)}
+        {packs.filter((p) => !p.group).map((p) => <PackCard key={p.id} p={p} />)}
       </div>
       {PACK_GROUPS.map((g) => {
-        const ps = index.packs.filter((p) => p.group === g);
+        const ps = packs.filter((p) => p.group === g);
         if (!ps.length) return null;
         return (
           <section key={g} class="focus-pack-group" data-testid={`pack-group-${g}`}>
@@ -193,7 +210,7 @@ function ModeButtons({ meta }: { meta: FocusPackMeta }) {
   );
 }
 
-function PackScreen({ meta, data, lessons }: { meta: FocusPackMeta; data: FocusPack; lessons: LessonMeta[] }) {
+function PackScreen({ meta, data, lessons, home }: { meta: FocusPackMeta; data: FocusPack; lessons: LessonMeta[]; home?: TopicHomeMeta }) {
   const profile = useProfile();
   const { cls } = useFocusView();
   const ui = profile.settings.uiLang;
@@ -202,6 +219,7 @@ function PackScreen({ meta, data, lessons }: { meta: FocusPackMeta; data: FocusP
       <FocusHeader title={`${meta.icon} ${txIn(meta.title, ui)}`} back={href.focus()} />
       <p class="muted">{txIn(meta.summary, ui)}</p>
       <BandChips bands={meta.bands} />
+      {home && <p><a href={href.topicHome(home.id)} data-testid="pack-topic-home">{home.icon} {t('topicHome.partOf', { title: txIn(home.title, ui) })}</a></p>}
       {data.kind === 'grammar' ? <GrammarIntro pack={data} meta={meta} lessons={lessons} /> : <UnitList meta={meta} data={data} />}
     </div>
   );

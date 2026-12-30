@@ -1,0 +1,2985 @@
+{
+ "id": "prep-forms",
+ "kind": "grammar",
+ "icon": "🧭",
+ "order": 2.1,
+ "title": {
+  "en": "Prepositions, use by use",
+  "ja": "前置詞：使い方ごとに",
+  "ja_en": "Prepositions: by use",
+  "ms": "Kata sendi mengikut kegunaan"
+ },
+ "summary": {
+  "en": "Movement, position, how you do it, and the prepositions that go with verbs, adjectives and nouns.",
+  "ja": "動き、位置、方法、そして動詞・形容詞・名詞といっしょに使う前置詞です。",
+  "ja_en": "Movement, position, method, and prepositions used with verbs, adjectives and nouns.",
+  "ms": "Pergerakan, kedudukan, cara, dan kata sendi yang digunakan dengan kata kerja, kata adjektif dan kata nama."
+ },
+ "topics": {
+  "movement": {
+   "en": "Movement: to, into, through, across, past",
+   "ja": "動き：to, into, through, across, past",
+   "ja_en": "Movement: to, into, through, across, past",
+   "ms": "Pergerakan: to, into, through, across, past"
+  },
+  "position": {
+   "en": "Position: under, above, between, behind",
+   "ja": "位置：under, above, between, behind",
+   "ja_en": "Position: under, above, between, behind",
+   "ms": "Kedudukan: under, above, between, behind"
+  },
+  "means": {
+   "en": "How: by, with, without",
+   "ja": "方法：by, with, without",
+   "ja_en": "Method: by, with, without",
+   "ms": "Cara: by, with, without"
+  },
+  "after_verbs": {
+   "en": "After verbs: wait for, listen to, deal with",
+   "ja": "動詞の後：wait for, listen to, deal with",
+   "ja_en": "After verbs: wait for, listen to, deal with",
+   "ms": "Selepas kata kerja: wait for, listen to, deal with"
+  },
+  "after_adjectives": {
+   "en": "After adjectives: good at, afraid of",
+   "ja": "形容詞の後：good at, afraid of",
+   "ja_en": "After adjectives: good at, afraid of",
+   "ms": "Selepas kata adjektif: good at, afraid of"
+  },
+  "after_nouns": {
+   "en": "After nouns: reason for, solution to",
+   "ja": "名詞の後：reason for, solution to",
+   "ja_en": "After nouns: reason for, solution to",
+   "ms": "Selepas kata nama: reason for, solution to"
+  }
+ },
+ "items": [
+  {
+   "id": "pf-01",
+   "type": "choose",
+   "band": 2,
+   "topic": "movement",
+   "context": "Showing a visitor the way",
+   "prompt": "Go ___ the glass door and you'll see the lift.",
+   "options": [
+    {
+     "text": "through",
+     "meaning": {
+      "en": "through = movement in one side and out the other.",
+      "ja": "through ＝ 中を通りぬける動き。",
+      "ja_en": "through = movement of passing through the inside.",
+      "ms": "through = pergerakan masuk satu sisi dan keluar di sisi lain."
+     },
+     "why": {
+      "en": "“the glass door” shows that this is movement in one side and out the other, so use “through”.",
+      "ja": "「the glass door」とあるので、中を通りぬける動きだとわかります。「through」を使います。",
+      "ja_en": "As it says \"the glass door\", we know it is movement of passing through the inside. Use \"through\".",
+      "ms": "“the glass door” menunjukkan pergerakan masuk satu sisi dan keluar di sisi lain, jadi gunakan “through”."
+     }
+    },
+    {
+     "text": "across",
+     "meaning": {
+      "en": "across = movement from one side to the other.",
+      "ja": "across ＝ 反対側へわたる動き。",
+      "ja_en": "across = movement of crossing to the other side.",
+      "ms": "across = pergerakan dari satu sisi ke sisi lain."
+     },
+     "why": {
+      "en": "“across” is for movement from one side to the other. That does not fit “the glass door”.",
+      "ja": "「across」が表すのは反対側へわたる動きです。「the glass door」とは合いません。",
+      "ja_en": "What \"across\" expresses is movement of crossing to the other side. It does not fit \"the glass door\".",
+      "ms": "“across” digunakan untuk pergerakan dari satu sisi ke sisi lain. Itu tidak sesuai dengan “the glass door”."
+     }
+    },
+    {
+     "text": "onto",
+     "meaning": {
+      "en": "onto = movement to a surface.",
+      "ja": "onto ＝ 表面の上へ移る動き。",
+      "ja_en": "onto = movement of going onto a surface.",
+      "ms": "onto = pergerakan ke atas permukaan."
+     },
+     "why": {
+      "en": "“onto” is for movement to a surface. That does not fit “the glass door”.",
+      "ja": "「onto」が表すのは表面の上へ移る動きです。「the glass door」とは合いません。",
+      "ja_en": "What \"onto\" expresses is movement of going onto a surface. It does not fit \"the glass door\".",
+      "ms": "“onto” digunakan untuk pergerakan ke atas permukaan. Itu tidak sesuai dengan “the glass door”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   }
+  },
+  {
+   "id": "pf-02",
+   "type": "choose",
+   "band": 2,
+   "topic": "movement",
+   "context": "Taking papers to another building",
+   "prompt": "Could you take this envelope ___ the post office?",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = movement to a place.",
+      "ja": "to ＝ ある場所へ行く動き。",
+      "ja_en": "to = movement of going to a place.",
+      "ms": "to = pergerakan ke sesuatu tempat."
+     },
+     "why": {
+      "en": "“take” shows that this is movement to a place, so use “to”.",
+      "ja": "「take」とあるので、ある場所へ行く動きだとわかります。「to」を使います。",
+      "ja_en": "As it says \"take\", we know it is movement of going to a place. Use \"to\".",
+      "ms": "“take” menunjukkan pergerakan ke sesuatu tempat, jadi gunakan “to”."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point.",
+      "ja": "at ＝ 1つの点。",
+      "ja_en": "at = one point.",
+      "ms": "at = satu titik."
+     },
+     "why": {
+      "en": "“at” is for a point. That does not fit “take”.",
+      "ja": "「at」が表すのは1つの点です。「take」とは合いません。",
+      "ja_en": "What \"at\" expresses is one point. It does not fit \"take\".",
+      "ms": "“at” digunakan untuk satu titik. Itu tidak sesuai dengan “take”."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = a surface or a line.",
+      "ja": "on ＝ 表面や線の上。",
+      "ja_en": "on = on a surface or line.",
+      "ms": "on = permukaan atau garisan."
+     },
+     "why": {
+      "en": "“on” is for a surface or a line. That does not fit “take”.",
+      "ja": "「on」が表すのは表面や線の上です。「take」とは合いません。",
+      "ja_en": "What \"on\" expresses is on a surface or line. It does not fit \"take\".",
+      "ms": "“on” digunakan untuk permukaan atau garisan. Itu tidak sesuai dengan “take”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   }
+  },
+  {
+   "id": "pf-03",
+   "type": "fix",
+   "band": 2,
+   "topic": "movement",
+   "context": "Rain during a delivery",
+   "sentence": "It's raining! Please carry the boxes [onto] the warehouse, where it's dry.",
+   "options": [
+    {
+     "text": "into",
+     "meaning": {
+      "en": "into = movement to the inside.",
+      "ja": "into ＝ 中へ入る動き。",
+      "ja_en": "into = movement of going inside.",
+      "ms": "into = pergerakan ke dalam."
+     },
+     "why": {
+      "en": "“where it's dry” shows that this is movement to the inside, so use “into”.",
+      "ja": "「where it's dry」とあるので、中へ入る動きだとわかります。「into」を使います。",
+      "ja_en": "As it says \"where it's dry\", we know it is movement of going inside. Use \"into\".",
+      "ms": "“where it's dry” menunjukkan pergerakan ke dalam, jadi gunakan “into”."
+     }
+    },
+    {
+     "text": "off",
+     "meaning": {
+      "en": "off = movement down or away from a surface.",
+      "ja": "off ＝ 表面から離れる動き。",
+      "ja_en": "off = movement away from a surface.",
+      "ms": "off = pergerakan turun atau jauh dari permukaan."
+     },
+     "why": {
+      "en": "“off” is for movement down or away from a surface. That does not fit “where it's dry”.",
+      "ja": "「off」が表すのは表面から離れる動きです。「where it's dry」とは合いません。",
+      "ja_en": "What \"off\" expresses is movement away from a surface. It does not fit \"where it's dry\".",
+      "ms": "“off” digunakan untuk pergerakan turun atau jauh dari permukaan. Itu tidak sesuai dengan “where it's dry”."
+     }
+    },
+    {
+     "text": "across",
+     "meaning": {
+      "en": "across = movement from one side to the other.",
+      "ja": "across ＝ 反対側へわたる動き。",
+      "ja_en": "across = movement of crossing to the other side.",
+      "ms": "across = pergerakan dari satu sisi ke sisi lain."
+     },
+     "why": {
+      "en": "“across” is for movement from one side to the other. That does not fit “where it's dry”.",
+      "ja": "「across」が表すのは反対側へわたる動きです。「where it's dry」とは合いません。",
+      "ja_en": "What \"across\" expresses is movement of crossing to the other side. It does not fit \"where it's dry\".",
+      "ms": "“across” digunakan untuk pergerakan dari satu sisi ke sisi lain. Itu tidak sesuai dengan “where it's dry”."
+     }
+    }
+   ],
+   "corrected": "It's raining! Please carry the boxes into the warehouse, where it's dry.",
+   "rule": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   }
+  },
+  {
+   "id": "pf-04",
+   "type": "build",
+   "band": 2,
+   "topic": "movement",
+   "context": "Directions to the canteen",
+   "target": "Walk along this corridor and turn left.",
+   "distractors": [
+    "across"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   }
+  },
+  {
+   "id": "pf-05",
+   "type": "choose",
+   "band": 3,
+   "topic": "movement",
+   "context": "A busy road outside the office",
+   "prompt": "Use the bridge to get ___ the road safely.",
+   "options": [
+    {
+     "text": "across",
+     "meaning": {
+      "en": "across = movement from one side to the other.",
+      "ja": "across ＝ 反対側へわたる動き。",
+      "ja_en": "across = movement of crossing to the other side.",
+      "ms": "across = pergerakan dari satu sisi ke sisi lain."
+     },
+     "why": {
+      "en": "“the bridge” shows that this is movement from one side to the other, so use “across”.",
+      "ja": "「the bridge」とあるので、反対側へわたる動きだとわかります。「across」を使います。",
+      "ja_en": "As it says \"the bridge\", we know it is movement of crossing to the other side. Use \"across\".",
+      "ms": "“the bridge” menunjukkan pergerakan dari satu sisi ke sisi lain, jadi gunakan “across”."
+     }
+    },
+    {
+     "text": "along",
+     "meaning": {
+      "en": "along = movement that follows a line, such as a road.",
+      "ja": "along ＝ 道などにそって進む動き。",
+      "ja_en": "along = movement going along a road, etc..",
+      "ms": "along = pergerakan mengikut garisan, seperti jalan."
+     },
+     "why": {
+      "en": "“along” is for movement that follows a line, such as a road. That does not fit “the bridge”.",
+      "ja": "「along」が表すのは道などにそって進む動きです。「the bridge」とは合いません。",
+      "ja_en": "What \"along\" expresses is movement going along a road, etc.. It does not fit \"the bridge\".",
+      "ms": "“along” digunakan untuk pergerakan mengikut garisan, seperti jalan. Itu tidak sesuai dengan “the bridge”."
+     }
+    },
+    {
+     "text": "into",
+     "meaning": {
+      "en": "into = movement to the inside.",
+      "ja": "into ＝ 中へ入る動き。",
+      "ja_en": "into = movement of going inside.",
+      "ms": "into = pergerakan ke dalam."
+     },
+     "why": {
+      "en": "“into” is for movement to the inside. That does not fit “the bridge”.",
+      "ja": "「into」が表すのは中へ入る動きです。「the bridge」とは合いません。",
+      "ja_en": "What \"into\" expresses is movement of going inside. It does not fit \"the bridge\".",
+      "ms": "“into” digunakan untuk pergerakan ke dalam. Itu tidak sesuai dengan “the bridge”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   }
+  },
+  {
+   "id": "pf-06",
+   "type": "choose",
+   "band": 3,
+   "topic": "movement",
+   "context": "Loading a lorry",
+   "prompt": "The driver lifted the last box ___ the top shelf.",
+   "options": [
+    {
+     "text": "onto",
+     "meaning": {
+      "en": "onto = movement to a surface.",
+      "ja": "onto ＝ 表面の上へ移る動き。",
+      "ja_en": "onto = movement of going onto a surface.",
+      "ms": "onto = pergerakan ke atas permukaan."
+     },
+     "why": {
+      "en": "“lifted” shows that this is movement to a surface, so use “onto”.",
+      "ja": "「lifted」とあるので、表面の上へ移る動きだとわかります。「onto」を使います。",
+      "ja_en": "As it says \"lifted\", we know it is movement of going onto a surface. Use \"onto\".",
+      "ms": "“lifted” menunjukkan pergerakan ke atas permukaan, jadi gunakan “onto”."
+     }
+    },
+    {
+     "text": "through",
+     "meaning": {
+      "en": "through = movement in one side and out the other.",
+      "ja": "through ＝ 中を通りぬける動き。",
+      "ja_en": "through = movement of passing through the inside.",
+      "ms": "through = pergerakan masuk satu sisi dan keluar di sisi lain."
+     },
+     "why": {
+      "en": "“through” is for movement in one side and out the other. That does not fit “lifted”.",
+      "ja": "「through」が表すのは中を通りぬける動きです。「lifted」とは合いません。",
+      "ja_en": "What \"through\" expresses is movement of passing through the inside. It does not fit \"lifted\".",
+      "ms": "“through” digunakan untuk pergerakan masuk satu sisi dan keluar di sisi lain. Itu tidak sesuai dengan “lifted”."
+     }
+    },
+    {
+     "text": "past",
+     "meaning": {
+      "en": "past = movement beside something and beyond it.",
+      "ja": "past ＝ 横を通りすぎる動き。",
+      "ja_en": "past = movement of passing by the side.",
+      "ms": "past = pergerakan melepasi sesuatu."
+     },
+     "why": {
+      "en": "“past” is for movement beside something and beyond it. That does not fit “lifted”.",
+      "ja": "「past」が表すのは横を通りすぎる動きです。「lifted」とは合いません。",
+      "ja_en": "What \"past\" expresses is movement of passing by the side. It does not fit \"lifted\".",
+      "ms": "“past” digunakan untuk pergerakan melepasi sesuatu. Itu tidak sesuai dengan “lifted”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   }
+  },
+  {
+   "id": "pf-07",
+   "type": "choose",
+   "band": 3,
+   "topic": "movement",
+   "context": "Driving directions to the plant",
+   "prompt": "Drive ___ the petrol station. Our gate is just after it.",
+   "options": [
+    {
+     "text": "past",
+     "meaning": {
+      "en": "past = movement beside something and beyond it.",
+      "ja": "past ＝ 横を通りすぎる動き。",
+      "ja_en": "past = movement of passing by the side.",
+      "ms": "past = pergerakan melepasi sesuatu."
+     },
+     "why": {
+      "en": "“just after it” shows that this is movement beside something and beyond it, so use “past”.",
+      "ja": "「just after it」とあるので、横を通りすぎる動きだとわかります。「past」を使います。",
+      "ja_en": "As it says \"just after it\", we know it is movement of passing by the side. Use \"past\".",
+      "ms": "“just after it” menunjukkan pergerakan melepasi sesuatu, jadi gunakan “past”."
+     }
+    },
+    {
+     "text": "into",
+     "meaning": {
+      "en": "into = movement to the inside.",
+      "ja": "into ＝ 中へ入る動き。",
+      "ja_en": "into = movement of going inside.",
+      "ms": "into = pergerakan ke dalam."
+     },
+     "why": {
+      "en": "“into” is for movement to the inside. That does not fit “just after it”.",
+      "ja": "「into」が表すのは中へ入る動きです。「just after it」とは合いません。",
+      "ja_en": "What \"into\" expresses is movement of going inside. It does not fit \"just after it\".",
+      "ms": "“into” digunakan untuk pergerakan ke dalam. Itu tidak sesuai dengan “just after it”."
+     }
+    },
+    {
+     "text": "onto",
+     "meaning": {
+      "en": "onto = movement to a surface.",
+      "ja": "onto ＝ 表面の上へ移る動き。",
+      "ja_en": "onto = movement of going onto a surface.",
+      "ms": "onto = pergerakan ke atas permukaan."
+     },
+     "why": {
+      "en": "“onto” is for movement to a surface. That does not fit “just after it”.",
+      "ja": "「onto」が表すのは表面の上へ移る動きです。「just after it」とは合いません。",
+      "ja_en": "What \"onto\" expresses is movement of going onto a surface. It does not fit \"just after it\".",
+      "ms": "“onto” digunakan untuk pergerakan ke atas permukaan. Itu tidak sesuai dengan “just after it”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   }
+  },
+  {
+   "id": "pf-08",
+   "type": "fix",
+   "band": 3,
+   "topic": "movement",
+   "context": "A small accident in the storeroom",
+   "sentence": "A box fell [out] the top shelf and broke.",
+   "options": [
+    {
+     "text": "off",
+     "meaning": {
+      "en": "off = movement down or away from a surface.",
+      "ja": "off ＝ 表面から離れる動き。",
+      "ja_en": "off = movement away from a surface.",
+      "ms": "off = pergerakan turun atau jauh dari permukaan."
+     },
+     "why": {
+      "en": "“fell” shows that this is movement down or away from a surface, so use “off”.",
+      "ja": "「fell」とあるので、表面から離れる動きだとわかります。「off」を使います。",
+      "ja_en": "As it says \"fell\", we know it is movement away from a surface. Use \"off\".",
+      "ms": "“fell” menunjukkan pergerakan turun atau jauh dari permukaan, jadi gunakan “off”."
+     }
+    },
+    {
+     "text": "into",
+     "meaning": {
+      "en": "into = movement to the inside.",
+      "ja": "into ＝ 中へ入る動き。",
+      "ja_en": "into = movement of going inside.",
+      "ms": "into = pergerakan ke dalam."
+     },
+     "why": {
+      "en": "“into” is for movement to the inside. That does not fit “fell”.",
+      "ja": "「into」が表すのは中へ入る動きです。「fell」とは合いません。",
+      "ja_en": "What \"into\" expresses is movement of going inside. It does not fit \"fell\".",
+      "ms": "“into” digunakan untuk pergerakan ke dalam. Itu tidak sesuai dengan “fell”."
+     }
+    },
+    {
+     "text": "along",
+     "meaning": {
+      "en": "along = movement that follows a line, such as a road.",
+      "ja": "along ＝ 道などにそって進む動き。",
+      "ja_en": "along = movement going along a road, etc..",
+      "ms": "along = pergerakan mengikut garisan, seperti jalan."
+     },
+     "why": {
+      "en": "“along” is for movement that follows a line, such as a road. That does not fit “fell”.",
+      "ja": "「along」が表すのは道などにそって進む動きです。「fell」とは合いません。",
+      "ja_en": "What \"along\" expresses is movement going along a road, etc.. It does not fit \"fell\".",
+      "ms": "“along” digunakan untuk pergerakan mengikut garisan, seperti jalan. Itu tidak sesuai dengan “fell”."
+     }
+    }
+   ],
+   "corrected": "A box fell off the top shelf and broke.",
+   "rule": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   }
+  },
+  {
+   "id": "pf-09",
+   "type": "choose",
+   "band": 4,
+   "topic": "movement",
+   "context": "Report about a stranger near the gate",
+   "prompt": "The man was walking ___ the car park, but nobody saw him get there.",
+   "options": [
+    {
+     "text": "towards",
+     "meaning": {
+      "en": "towards = movement in the direction of something.",
+      "ja": "towards ＝ あるものの方向へ向かう動き。",
+      "ja_en": "towards = movement heading in the direction of something.",
+      "ms": "towards = pergerakan ke arah sesuatu."
+     },
+     "why": {
+      "en": "“nobody saw him get there” shows that this is movement in the direction of something, so use “towards”.",
+      "ja": "「nobody saw him get there」とあるので、あるものの方向へ向かう動きだとわかります。「towards」を使います。",
+      "ja_en": "As it says \"nobody saw him get there\", we know it is movement heading in the direction of something. Use \"towards\".",
+      "ms": "“nobody saw him get there” menunjukkan pergerakan ke arah sesuatu, jadi gunakan “towards”."
+     }
+    },
+    {
+     "text": "into",
+     "meaning": {
+      "en": "into = movement to the inside.",
+      "ja": "into ＝ 中へ入る動き。",
+      "ja_en": "into = movement of going inside.",
+      "ms": "into = pergerakan ke dalam."
+     },
+     "why": {
+      "en": "“into” is for movement to the inside. That does not fit “nobody saw him get there”.",
+      "ja": "「into」が表すのは中へ入る動きです。「nobody saw him get there」とは合いません。",
+      "ja_en": "What \"into\" expresses is movement of going inside. It does not fit \"nobody saw him get there\".",
+      "ms": "“into” digunakan untuk pergerakan ke dalam. Itu tidak sesuai dengan “nobody saw him get there”."
+     }
+    },
+    {
+     "text": "out of",
+     "meaning": {
+      "en": "out of = movement from the inside to the outside.",
+      "ja": "out of ＝ 中から外へ出る動き。",
+      "ja_en": "out of = movement from inside to outside.",
+      "ms": "out of = pergerakan dari dalam ke luar."
+     },
+     "why": {
+      "en": "“out of” is for movement from the inside to the outside. That does not fit “nobody saw him get there”.",
+      "ja": "「out of」が表すのは中から外へ出る動きです。「nobody saw him get there」とは合いません。",
+      "ja_en": "What \"out of\" expresses is movement from inside to outside. It does not fit \"nobody saw him get there\".",
+      "ms": "“out of” digunakan untuk pergerakan dari dalam ke luar. Itu tidak sesuai dengan “nobody saw him get there”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Picture the path. to: arrive there. into: go inside. onto: go on top. through: in one side and out the other. across: side to side. along: follow the line. past: go by.",
+    "ja": "道すじを思いうかべます。to：着く、into：中へ、onto：上へ、through：通りぬける、across：わたる、along：そって進む、past：通りすぎる。",
+    "ja_en": "Imagine the path. to: arrive, into: inside, onto: on top, through: pass through, across: cross, along: go along, past: pass by.",
+    "ms": "Bayangkan laluannya. to: sampai. into: ke dalam. onto: ke atas. through: masuk dan keluar. across: menyeberang. along: mengikut garisan. past: melepasi."
+   }
+  },
+  {
+   "id": "pf-10",
+   "type": "choose",
+   "band": 2,
+   "topic": "position",
+   "context": "Looking for a stapler",
+   "prompt": "The stapler is ___ that pile of papers. Lift them up and you'll see it.",
+   "options": [
+    {
+     "text": "under",
+     "meaning": {
+      "en": "under = a place lower than something, often covered by it.",
+      "ja": "under ＝ あるものの下、かくれていることも多い場所。",
+      "ja_en": "under = a place under something, often hidden.",
+      "ms": "under = tempat di bawah sesuatu, selalunya terlindung."
+     },
+     "why": {
+      "en": "“Lift them up” shows that this is a place lower than something, often covered by it, so use “under”.",
+      "ja": "「Lift them up」とあるので、あるものの下、かくれていることも多い場所だとわかります。「under」を使います。",
+      "ja_en": "As it says \"Lift them up\", we know it is a place under something, often hidden. Use \"under\".",
+      "ms": "“Lift them up” menunjukkan tempat di bawah sesuatu, selalunya terlindung, jadi gunakan “under”."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = a surface or a line.",
+      "ja": "on ＝ 表面や線の上。",
+      "ja_en": "on = on a surface or line.",
+      "ms": "on = permukaan atau garisan."
+     },
+     "why": {
+      "en": "“on” is for a surface or a line. That does not fit “Lift them up”.",
+      "ja": "「on」が表すのは表面や線の上です。「Lift them up」とは合いません。",
+      "ja_en": "What \"on\" expresses is on a surface or line. It does not fit \"Lift them up\".",
+      "ms": "“on” digunakan untuk permukaan atau garisan. Itu tidak sesuai dengan “Lift them up”."
+     }
+    },
+    {
+     "text": "between",
+     "meaning": {
+      "en": "between = a place with one thing on each side.",
+      "ja": "between ＝ 2つのものにはさまれた場所。",
+      "ja_en": "between = a place with something on both sides.",
+      "ms": "between = tempat dengan satu benda di setiap sisi."
+     },
+     "why": {
+      "en": "“between” is for a place with one thing on each side. That does not fit “Lift them up”.",
+      "ja": "「between」が表すのは2つのものにはさまれた場所です。「Lift them up」とは合いません。",
+      "ja_en": "What \"between\" expresses is a place with something on both sides. It does not fit \"Lift them up\".",
+      "ms": "“between” digunakan untuk tempat dengan satu benda di setiap sisi. Itu tidak sesuai dengan “Lift them up”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   }
+  },
+  {
+   "id": "pf-11",
+   "type": "choose",
+   "band": 2,
+   "topic": "position",
+   "context": "Describing your desk",
+   "prompt": "My desk is ___ the window and the printer.",
+   "options": [
+    {
+     "text": "between",
+     "meaning": {
+      "en": "between = a place with one thing on each side.",
+      "ja": "between ＝ 2つのものにはさまれた場所。",
+      "ja_en": "between = a place with something on both sides.",
+      "ms": "between = tempat dengan satu benda di setiap sisi."
+     },
+     "why": {
+      "en": "“the window and the printer” shows that this is a place with one thing on each side, so use “between”.",
+      "ja": "「the window and the printer」とあるので、2つのものにはさまれた場所だとわかります。「between」を使います。",
+      "ja_en": "As it says \"the window and the printer\", we know it is a place with something on both sides. Use \"between\".",
+      "ms": "“the window and the printer” menunjukkan tempat dengan satu benda di setiap sisi, jadi gunakan “between”."
+     }
+    },
+    {
+     "text": "among",
+     "meaning": {
+      "en": "among = a place in the middle of a group.",
+      "ja": "among ＝ 多くのものの中。",
+      "ja_en": "among = in the middle of many things.",
+      "ms": "among = tempat di tengah-tengah sekumpulan benda."
+     },
+     "why": {
+      "en": "“among” is for a place in the middle of a group. That does not fit “the window and the printer”.",
+      "ja": "「among」が表すのは多くのものの中です。「the window and the printer」とは合いません。",
+      "ja_en": "What \"among\" expresses is in the middle of many things. It does not fit \"the window and the printer\".",
+      "ms": "“among” digunakan untuk tempat di tengah-tengah sekumpulan benda. Itu tidak sesuai dengan “the window and the printer”."
+     }
+    },
+    {
+     "text": "above",
+     "meaning": {
+      "en": "above = a higher place, not touching.",
+      "ja": "above ＝ あるものより高い、ふれていない場所。",
+      "ja_en": "above = a place higher than something, not touching.",
+      "ms": "above = tempat yang lebih tinggi, tidak bersentuhan."
+     },
+     "why": {
+      "en": "“above” is for a higher place, not touching. That does not fit “the window and the printer”.",
+      "ja": "「above」が表すのはあるものより高い、ふれていない場所です。「the window and the printer」とは合いません。",
+      "ja_en": "What \"above\" expresses is a place higher than something, not touching. It does not fit \"the window and the printer\".",
+      "ms": "“above” digunakan untuk tempat yang lebih tinggi, tidak bersentuhan. Itu tidak sesuai dengan “the window and the printer”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   }
+  },
+  {
+   "id": "pf-12",
+   "type": "fix",
+   "band": 2,
+   "topic": "position",
+   "context": "Where to meet a taxi",
+   "sentence": "Let's wait [front of] the main entrance.",
+   "options": [
+    {
+     "text": "in front of",
+     "meaning": {
+      "en": "in front of = a place before the front of something.",
+      "ja": "in front of ＝ あるものの前。",
+      "ja_en": "in front of = in front of something.",
+      "ms": "in front of = tempat di hadapan sesuatu."
+     },
+     "why": {
+      "en": "“the main entrance” shows that this is a place before the front of something, so use “in front of”.",
+      "ja": "「the main entrance」とあるので、あるものの前だとわかります。「in front of」を使います。",
+      "ja_en": "As it says \"the main entrance\", we know it is in front of something. Use \"in front of\".",
+      "ms": "“the main entrance” menunjukkan tempat di hadapan sesuatu, jadi gunakan “in front of”."
+     }
+    },
+    {
+     "text": "on front of",
+     "meaning": {
+      "en": "on front of = not a fixed English phrase here.",
+      "ja": "on front of ＝ 英語の決まった言い方ではない。",
+      "ja_en": "on front of = not a set English expression.",
+      "ms": "on front of = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "the front",
+     "meaning": {
+      "en": "the front = not a fixed English phrase here.",
+      "ja": "the front ＝ 英語の決まった言い方ではない。",
+      "ja_en": "the front = not a set English expression.",
+      "ms": "the front = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "Let's wait in front of the main entrance.",
+   "rule": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   }
+  },
+  {
+   "id": "pf-13",
+   "type": "build",
+   "band": 2,
+   "topic": "position",
+   "context": "Finding the pantry",
+   "target": "The pantry is next to the meeting room.",
+   "distractors": [
+    "between"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   }
+  },
+  {
+   "id": "pf-14",
+   "type": "choose",
+   "band": 3,
+   "topic": "position",
+   "context": "Directions on a street",
+   "prompt": "The bank is directly ___ our office. We can see it across the road.",
+   "options": [
+    {
+     "text": "opposite",
+     "meaning": {
+      "en": "opposite = the facing side.",
+      "ja": "opposite ＝ 向かい側。",
+      "ja_en": "opposite = the facing side.",
+      "ms": "opposite = tempat yang bertentangan."
+     },
+     "why": {
+      "en": "“across the road” shows that this is the facing side, so use “opposite”.",
+      "ja": "「across the road」とあるので、向かい側だとわかります。「opposite」を使います。",
+      "ja_en": "As it says \"across the road\", we know it is the facing side. Use \"opposite\".",
+      "ms": "“across the road” menunjukkan tempat yang bertentangan, jadi gunakan “opposite”."
+     }
+    },
+    {
+     "text": "behind",
+     "meaning": {
+      "en": "behind = the back of something.",
+      "ja": "behind ＝ あるものの後ろ。",
+      "ja_en": "behind = behind something.",
+      "ms": "behind = bahagian belakang sesuatu."
+     },
+     "why": {
+      "en": "“behind” is for the back of something. That does not fit “across the road”.",
+      "ja": "「behind」が表すのはあるものの後ろです。「across the road」とは合いません。",
+      "ja_en": "What \"behind\" expresses is behind something. It does not fit \"across the road\".",
+      "ms": "“behind” digunakan untuk bahagian belakang sesuatu. Itu tidak sesuai dengan “across the road”."
+     }
+    },
+    {
+     "text": "among",
+     "meaning": {
+      "en": "among = a place in the middle of a group.",
+      "ja": "among ＝ 多くのものの中。",
+      "ja_en": "among = in the middle of many things.",
+      "ms": "among = tempat di tengah-tengah sekumpulan benda."
+     },
+     "why": {
+      "en": "“among” is for a place in the middle of a group. That does not fit “across the road”.",
+      "ja": "「among」が表すのは多くのものの中です。「across the road」とは合いません。",
+      "ja_en": "What \"among\" expresses is in the middle of many things. It does not fit \"across the road\".",
+      "ms": "“among” digunakan untuk tempat di tengah-tengah sekumpulan benda. Itu tidak sesuai dengan “across the road”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   }
+  },
+  {
+   "id": "pf-15",
+   "type": "choose",
+   "band": 3,
+   "topic": "position",
+   "context": "Reporting a leak",
+   "prompt": "The pipe ___ my desk is leaking, and water is dripping on my head.",
+   "options": [
+    {
+     "text": "above",
+     "meaning": {
+      "en": "above = a higher place, not touching.",
+      "ja": "above ＝ あるものより高い、ふれていない場所。",
+      "ja_en": "above = a place higher than something, not touching.",
+      "ms": "above = tempat yang lebih tinggi, tidak bersentuhan."
+     },
+     "why": {
+      "en": "“dripping on my head” shows that this is a higher place, not touching, so use “above”.",
+      "ja": "「dripping on my head」とあるので、あるものより高い、ふれていない場所だとわかります。「above」を使います。",
+      "ja_en": "As it says \"dripping on my head\", we know it is a place higher than something, not touching. Use \"above\".",
+      "ms": "“dripping on my head” menunjukkan tempat yang lebih tinggi, tidak bersentuhan, jadi gunakan “above”."
+     }
+    },
+    {
+     "text": "below",
+     "meaning": {
+      "en": "below = a lower place.",
+      "ja": "below ＝ あるものより低い場所。",
+      "ja_en": "below = a place lower than something.",
+      "ms": "below = tempat yang lebih rendah."
+     },
+     "why": {
+      "en": "“below” is for a lower place. That does not fit “dripping on my head”.",
+      "ja": "「below」が表すのはあるものより低い場所です。「dripping on my head」とは合いません。",
+      "ja_en": "What \"below\" expresses is a place lower than something. It does not fit \"dripping on my head\".",
+      "ms": "“below” digunakan untuk tempat yang lebih rendah. Itu tidak sesuai dengan “dripping on my head”."
+     }
+    },
+    {
+     "text": "next to",
+     "meaning": {
+      "en": "next to = a place right beside something.",
+      "ja": "next to ＝ すぐとなり。",
+      "ja_en": "next to = right next to.",
+      "ms": "next to = tempat betul-betul di sebelah."
+     },
+     "why": {
+      "en": "“next to” is for a place right beside something. That does not fit “dripping on my head”.",
+      "ja": "「next to」が表すのはすぐとなりです。「dripping on my head」とは合いません。",
+      "ja_en": "What \"next to\" expresses is right next to. It does not fit \"dripping on my head\".",
+      "ms": "“next to” digunakan untuk tempat betul-betul di sebelah. Itu tidak sesuai dengan “dripping on my head”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   }
+  },
+  {
+   "id": "pf-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "position",
+   "context": "Finding a lost contract",
+   "prompt": "I found the contract ___ hundreds of old invoices.",
+   "options": [
+    {
+     "text": "among",
+     "meaning": {
+      "en": "among = a place in the middle of a group.",
+      "ja": "among ＝ 多くのものの中。",
+      "ja_en": "among = in the middle of many things.",
+      "ms": "among = tempat di tengah-tengah sekumpulan benda."
+     },
+     "why": {
+      "en": "“hundreds of old invoices” shows that this is a place in the middle of a group, so use “among”.",
+      "ja": "「hundreds of old invoices」とあるので、多くのものの中だとわかります。「among」を使います。",
+      "ja_en": "As it says \"hundreds of old invoices\", we know it is in the middle of many things. Use \"among\".",
+      "ms": "“hundreds of old invoices” menunjukkan tempat di tengah-tengah sekumpulan benda, jadi gunakan “among”."
+     }
+    },
+    {
+     "text": "between",
+     "meaning": {
+      "en": "between = a place with one thing on each side.",
+      "ja": "between ＝ 2つのものにはさまれた場所。",
+      "ja_en": "between = a place with something on both sides.",
+      "ms": "between = tempat dengan satu benda di setiap sisi."
+     },
+     "why": {
+      "en": "“between” is for a place with one thing on each side. That does not fit “hundreds of old invoices”.",
+      "ja": "「between」が表すのは2つのものにはさまれた場所です。「hundreds of old invoices」とは合いません。",
+      "ja_en": "What \"between\" expresses is a place with something on both sides. It does not fit \"hundreds of old invoices\".",
+      "ms": "“between” digunakan untuk tempat dengan satu benda di setiap sisi. Itu tidak sesuai dengan “hundreds of old invoices”."
+     }
+    },
+    {
+     "text": "above",
+     "meaning": {
+      "en": "above = a higher place, not touching.",
+      "ja": "above ＝ あるものより高い、ふれていない場所。",
+      "ja_en": "above = a place higher than something, not touching.",
+      "ms": "above = tempat yang lebih tinggi, tidak bersentuhan."
+     },
+     "why": {
+      "en": "“above” is for a higher place, not touching. That does not fit “hundreds of old invoices”.",
+      "ja": "「above」が表すのはあるものより高い、ふれていない場所です。「hundreds of old invoices」とは合いません。",
+      "ja_en": "What \"above\" expresses is a place higher than something, not touching. It does not fit \"hundreds of old invoices\".",
+      "ms": "“above” digunakan untuk tempat yang lebih tinggi, tidak bersentuhan. Itu tidak sesuai dengan “hundreds of old invoices”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   }
+  },
+  {
+   "id": "pf-17",
+   "type": "choose",
+   "band": 4,
+   "topic": "position",
+   "context": "Safety inspection",
+   "prompt": "The switch is ___ the cabinet, so we have to move the cabinet to reach it.",
+   "options": [
+    {
+     "text": "behind",
+     "meaning": {
+      "en": "behind = the back of something.",
+      "ja": "behind ＝ あるものの後ろ。",
+      "ja_en": "behind = behind something.",
+      "ms": "behind = bahagian belakang sesuatu."
+     },
+     "why": {
+      "en": "“move the cabinet” shows that this is the back of something, so use “behind”.",
+      "ja": "「move the cabinet」とあるので、あるものの後ろだとわかります。「behind」を使います。",
+      "ja_en": "As it says \"move the cabinet\", we know it is behind something. Use \"behind\".",
+      "ms": "“move the cabinet” menunjukkan bahagian belakang sesuatu, jadi gunakan “behind”."
+     }
+    },
+    {
+     "text": "in front of",
+     "meaning": {
+      "en": "in front of = a place before the front of something.",
+      "ja": "in front of ＝ あるものの前。",
+      "ja_en": "in front of = in front of something.",
+      "ms": "in front of = tempat di hadapan sesuatu."
+     },
+     "why": {
+      "en": "“in front of” is for a place before the front of something. That does not fit “move the cabinet”.",
+      "ja": "「in front of」が表すのはあるものの前です。「move the cabinet」とは合いません。",
+      "ja_en": "What \"in front of\" expresses is in front of something. It does not fit \"move the cabinet\".",
+      "ms": "“in front of” digunakan untuk tempat di hadapan sesuatu. Itu tidak sesuai dengan “move the cabinet”."
+     }
+    },
+    {
+     "text": "opposite",
+     "meaning": {
+      "en": "opposite = the facing side.",
+      "ja": "opposite ＝ 向かい側。",
+      "ja_en": "opposite = the facing side.",
+      "ms": "opposite = tempat yang bertentangan."
+     },
+     "why": {
+      "en": "“opposite” is for the facing side. That does not fit “move the cabinet”.",
+      "ja": "「opposite」が表すのは向かい側です。「move the cabinet」とは合いません。",
+      "ja_en": "What \"opposite\" expresses is the facing side. It does not fit \"move the cabinet\".",
+      "ms": "“opposite” digunakan untuk tempat yang bertentangan. Itu tidak sesuai dengan “move the cabinet”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   }
+  },
+  {
+   "id": "pf-18",
+   "type": "fix",
+   "band": 4,
+   "topic": "position",
+   "context": "Email about seats at a dinner",
+   "sentence": "Please don't put me [among] Mr Goh and the kitchen door.",
+   "options": [
+    {
+     "text": "between",
+     "meaning": {
+      "en": "between = a place with one thing on each side.",
+      "ja": "between ＝ 2つのものにはさまれた場所。",
+      "ja_en": "between = a place with something on both sides.",
+      "ms": "between = tempat dengan satu benda di setiap sisi."
+     },
+     "why": {
+      "en": "“Mr Goh and the kitchen door” shows that this is a place with one thing on each side, so use “between”.",
+      "ja": "「Mr Goh and the kitchen door」とあるので、2つのものにはさまれた場所だとわかります。「between」を使います。",
+      "ja_en": "As it says \"Mr Goh and the kitchen door\", we know it is a place with something on both sides. Use \"between\".",
+      "ms": "“Mr Goh and the kitchen door” menunjukkan tempat dengan satu benda di setiap sisi, jadi gunakan “between”."
+     }
+    },
+    {
+     "text": "above",
+     "meaning": {
+      "en": "above = a higher place, not touching.",
+      "ja": "above ＝ あるものより高い、ふれていない場所。",
+      "ja_en": "above = a place higher than something, not touching.",
+      "ms": "above = tempat yang lebih tinggi, tidak bersentuhan."
+     },
+     "why": {
+      "en": "“above” is for a higher place, not touching. That does not fit “Mr Goh and the kitchen door”.",
+      "ja": "「above」が表すのはあるものより高い、ふれていない場所です。「Mr Goh and the kitchen door」とは合いません。",
+      "ja_en": "What \"above\" expresses is a place higher than something, not touching. It does not fit \"Mr Goh and the kitchen door\".",
+      "ms": "“above” digunakan untuk tempat yang lebih tinggi, tidak bersentuhan. Itu tidak sesuai dengan “Mr Goh and the kitchen door”."
+     }
+    },
+    {
+     "text": "through",
+     "meaning": {
+      "en": "through = movement in one side and out the other.",
+      "ja": "through ＝ 中を通りぬける動き。",
+      "ja_en": "through = movement of passing through the inside.",
+      "ms": "through = pergerakan masuk satu sisi dan keluar di sisi lain."
+     },
+     "why": {
+      "en": "“through” is for movement in one side and out the other. That does not fit “Mr Goh and the kitchen door”.",
+      "ja": "「through」が表すのは中を通りぬける動きです。「Mr Goh and the kitchen door」とは合いません。",
+      "ja_en": "What \"through\" expresses is movement of passing through the inside. It does not fit \"Mr Goh and the kitchen door\".",
+      "ms": "“through” digunakan untuk pergerakan masuk satu sisi dan keluar di sisi lain. Itu tidak sesuai dengan “Mr Goh and the kitchen door”."
+     }
+    }
+   ],
+   "corrected": "Please don't put me between Mr Goh and the kitchen door.",
+   "rule": {
+    "en": "between is for two sides, among is for a group. above is higher, under is lower. in front of is near the front, opposite is on the facing side.",
+    "ja": "between は両側に1つずつ、among はたくさんの中です。above は上、under は下。in front of は前、opposite は向かい側です。",
+    "ja_en": "between is one on each side, among is in the middle of many. above is up, under is down. in front of is the front, opposite is the facing side.",
+    "ms": "between untuk dua sisi, among untuk sekumpulan. above lebih tinggi, under lebih rendah. in front of di hadapan, opposite di bahagian yang bertentangan."
+   }
+  },
+  {
+   "id": "pf-19",
+   "type": "choose",
+   "band": 2,
+   "topic": "means",
+   "context": "How a contract was sent",
+   "prompt": "I sent the contract ___ email this morning.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the way you travel, send or pay, with no a or the.",
+      "ja": "by ＝ 移動・連絡・支払いの方法（a や the は付けない）。",
+      "ja_en": "by = the means of travel, contact, payment (no a or the).",
+      "ms": "by = cara bergerak, menghantar atau membayar, tanpa a atau the."
+     },
+     "why": {
+      "en": "“email” shows that this is the way you travel, send or pay, with no a or the, so use “by”.",
+      "ja": "「email」とあるので、移動・連絡・支払いの方法（a や the は付けない）だとわかります。「by」を使います。",
+      "ja_en": "As it says \"email\", we know it is the means of travel, contact, payment (no a or the). Use \"by\".",
+      "ms": "“email” menunjukkan cara bergerak, menghantar atau membayar, tanpa a atau the, jadi gunakan “by”."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = the tool or thing you use.",
+      "ja": "with ＝ 使う道具や物。",
+      "ja_en": "with = the tool or thing used.",
+      "ms": "with = alat atau benda yang digunakan."
+     },
+     "why": {
+      "en": "“with” is for the tool or thing you use. That does not fit “email”.",
+      "ja": "「with」が表すのは使う道具や物です。「email」とは合いません。",
+      "ja_en": "What \"with\" expresses is the tool or thing used. It does not fit \"email\".",
+      "ms": "“with” digunakan untuk alat atau benda yang digunakan. Itu tidak sesuai dengan “email”."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = a space with an inside.",
+      "ja": "in ＝ 中のある空間。",
+      "ja_en": "in = a space with an inside.",
+      "ms": "in = ruang yang mempunyai bahagian dalam."
+     },
+     "why": {
+      "en": "“in” is for a space with an inside. That does not fit “email”.",
+      "ja": "「in」が表すのは中のある空間です。「email」とは合いません。",
+      "ja_en": "What \"in\" expresses is a space with an inside. It does not fit \"email\".",
+      "ms": "“in” digunakan untuk ruang yang mempunyai bahagian dalam. Itu tidak sesuai dengan “email”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "with + a tool (with a knife). by + a way of doing it, with no a or the (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing says how.",
+    "ja": "with ＋道具（with a knife）。by ＋方法には a や the を付けません（by bus, by email）。by ＋した人（written by Ms Tan）。by ＋ -ing は「〜することで」です。",
+    "ja_en": "with + tool (with a knife). Do not add a or the to by + method (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing is \"by doing\".",
+    "ms": "with + alat (with a knife). by + cara, tanpa a atau the (by bus, by email). by + orang yang melakukannya (written by Ms Tan). by + -ing menyatakan caranya."
+   }
+  },
+  {
+   "id": "pf-20",
+   "type": "choose",
+   "band": 2,
+   "topic": "means",
+   "context": "Opening a box",
+   "prompt": "I opened the box ___ a knife.",
+   "options": [
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = the tool or thing you use.",
+      "ja": "with ＝ 使う道具や物。",
+      "ja_en": "with = the tool or thing used.",
+      "ms": "with = alat atau benda yang digunakan."
+     },
+     "why": {
+      "en": "“a knife” shows that this is the tool or thing you use, so use “with”.",
+      "ja": "「a knife」とあるので、使う道具や物だとわかります。「with」を使います。",
+      "ja_en": "As it says \"a knife\", we know it is the tool or thing used. Use \"with\".",
+      "ms": "“a knife” menunjukkan alat atau benda yang digunakan, jadi gunakan “with”."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or thing that did it.",
+      "ja": "by ＝ それをした人やもの。",
+      "ja_en": "by = the person or thing that did it.",
+      "ms": "by = orang atau benda yang melakukannya."
+     },
+     "why": {
+      "en": "“by” is for the person or thing that did it. That does not fit “a knife”.",
+      "ja": "「by」が表すのはそれをした人やものです。「a knife」とは合いません。",
+      "ja_en": "What \"by\" expresses is the person or thing that did it. It does not fit \"a knife\".",
+      "ms": "“by” digunakan untuk orang atau benda yang melakukannya. Itu tidak sesuai dengan “a knife”."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point.",
+      "ja": "at ＝ 1つの点。",
+      "ja_en": "at = one point.",
+      "ms": "at = satu titik."
+     },
+     "why": {
+      "en": "“at” is for a point. That does not fit “a knife”.",
+      "ja": "「at」が表すのは1つの点です。「a knife」とは合いません。",
+      "ja_en": "What \"at\" expresses is one point. It does not fit \"a knife\".",
+      "ms": "“at” digunakan untuk satu titik. Itu tidak sesuai dengan “a knife”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "with + a tool (with a knife). by + a way of doing it, with no a or the (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing says how.",
+    "ja": "with ＋道具（with a knife）。by ＋方法には a や the を付けません（by bus, by email）。by ＋した人（written by Ms Tan）。by ＋ -ing は「〜することで」です。",
+    "ja_en": "with + tool (with a knife). Do not add a or the to by + method (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing is \"by doing\".",
+    "ms": "with + alat (with a knife). by + cara, tanpa a atau the (by bus, by email). by + orang yang melakukannya (written by Ms Tan). by + -ing menyatakan caranya."
+   }
+  },
+  {
+   "id": "pf-21",
+   "type": "fix",
+   "band": 2,
+   "topic": "means",
+   "context": "Going to a site visit",
+   "sentence": "We're going to the plant [with] bus.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the way you travel, send or pay, with no a or the.",
+      "ja": "by ＝ 移動・連絡・支払いの方法（a や the は付けない）。",
+      "ja_en": "by = the means of travel, contact, payment (no a or the).",
+      "ms": "by = cara bergerak, menghantar atau membayar, tanpa a atau the."
+     },
+     "why": {
+      "en": "“bus” shows that this is the way you travel, send or pay, with no a or the, so use “by”.",
+      "ja": "「bus」とあるので、移動・連絡・支払いの方法（a や the は付けない）だとわかります。「by」を使います。",
+      "ja_en": "As it says \"bus\", we know it is the means of travel, contact, payment (no a or the). Use \"by\".",
+      "ms": "“bus” menunjukkan cara bergerak, menghantar atau membayar, tanpa a atau the, jadi gunakan “by”."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = a space with an inside.",
+      "ja": "in ＝ 中のある空間。",
+      "ja_en": "in = a space with an inside.",
+      "ms": "in = ruang yang mempunyai bahagian dalam."
+     },
+     "why": {
+      "en": "“in” is for a space with an inside. That does not fit “bus”.",
+      "ja": "「in」が表すのは中のある空間です。「bus」とは合いません。",
+      "ja_en": "What \"in\" expresses is a space with an inside. It does not fit \"bus\".",
+      "ms": "“in” digunakan untuk ruang yang mempunyai bahagian dalam. Itu tidak sesuai dengan “bus”."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point.",
+      "ja": "at ＝ 1つの点。",
+      "ja_en": "at = one point.",
+      "ms": "at = satu titik."
+     },
+     "why": {
+      "en": "“at” is for a point. That does not fit “bus”.",
+      "ja": "「at」が表すのは1つの点です。「bus」とは合いません。",
+      "ja_en": "What \"at\" expresses is one point. It does not fit \"bus\".",
+      "ms": "“at” digunakan untuk satu titik. Itu tidak sesuai dengan “bus”."
+     }
+    }
+   ],
+   "corrected": "We're going to the plant by bus.",
+   "rule": {
+    "en": "with + a tool (with a knife). by + a way of doing it, with no a or the (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing says how.",
+    "ja": "with ＋道具（with a knife）。by ＋方法には a や the を付けません（by bus, by email）。by ＋した人（written by Ms Tan）。by ＋ -ing は「〜することで」です。",
+    "ja_en": "with + tool (with a knife). Do not add a or the to by + method (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing is \"by doing\".",
+    "ms": "with + alat (with a knife). by + cara, tanpa a atau the (by bus, by email). by + orang yang melakukannya (written by Ms Tan). by + -ing menyatakan caranya."
+   }
+  },
+  {
+   "id": "pf-22",
+   "type": "build",
+   "band": 2,
+   "topic": "means",
+   "context": "How a customer paid",
+   "target": "The customer paid by credit card.",
+   "distractors": [
+    "with"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "with + a tool (with a knife). by + a way of doing it, with no a or the (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing says how.",
+    "ja": "with ＋道具（with a knife）。by ＋方法には a や the を付けません（by bus, by email）。by ＋した人（written by Ms Tan）。by ＋ -ing は「〜することで」です。",
+    "ja_en": "with + tool (with a knife). Do not add a or the to by + method (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing is \"by doing\".",
+    "ms": "with + alat (with a knife). by + cara, tanpa a atau the (by bus, by email). by + orang yang melakukannya (written by Ms Tan). by + -ing menyatakan caranya."
+   }
+  },
+  {
+   "id": "pf-23",
+   "type": "choose",
+   "band": 3,
+   "topic": "means",
+   "context": "Who wrote a report",
+   "prompt": "This report was written ___ an outside expert.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = the person or thing that did it.",
+      "ja": "by ＝ それをした人やもの。",
+      "ja_en": "by = the person or thing that did it.",
+      "ms": "by = orang atau benda yang melakukannya."
+     },
+     "why": {
+      "en": "“an outside expert” shows that this is the person or thing that did it, so use “by”.",
+      "ja": "「an outside expert」とあるので、それをした人やものだとわかります。「by」を使います。",
+      "ja_en": "As it says \"an outside expert\", we know it is the person or thing that did it. Use \"by\".",
+      "ms": "“an outside expert” menunjukkan orang atau benda yang melakukannya, jadi gunakan “by”."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = the tool or thing you use.",
+      "ja": "with ＝ 使う道具や物。",
+      "ja_en": "with = the tool or thing used.",
+      "ms": "with = alat atau benda yang digunakan."
+     },
+     "why": {
+      "en": "“with” is for the tool or thing you use. That does not fit “an outside expert”.",
+      "ja": "「with」が表すのは使う道具や物です。「an outside expert」とは合いません。",
+      "ja_en": "What \"with\" expresses is the tool or thing used. It does not fit \"an outside expert\".",
+      "ms": "“with” digunakan untuk alat atau benda yang digunakan. Itu tidak sesuai dengan “an outside expert”."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = the starting point.",
+      "ja": "from ＝ 出発点。",
+      "ja_en": "from = the starting point.",
+      "ms": "from = titik permulaan."
+     },
+     "why": {
+      "en": "“from” is for the starting point. That does not fit “an outside expert”.",
+      "ja": "「from」が表すのは出発点です。「an outside expert」とは合いません。",
+      "ja_en": "What \"from\" expresses is the starting point. It does not fit \"an outside expert\".",
+      "ms": "“from” digunakan untuk titik permulaan. Itu tidak sesuai dengan “an outside expert”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "with + a tool (with a knife). by + a way of doing it, with no a or the (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing says how.",
+    "ja": "with ＋道具（with a knife）。by ＋方法には a や the を付けません（by bus, by email）。by ＋した人（written by Ms Tan）。by ＋ -ing は「〜することで」です。",
+    "ja_en": "with + tool (with a knife). Do not add a or the to by + method (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing is \"by doing\".",
+    "ms": "with + alat (with a knife). by + cara, tanpa a atau the (by bus, by email). by + orang yang melakukannya (written by Ms Tan). by + -ing menyatakan caranya."
+   }
+  },
+  {
+   "id": "pf-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "means",
+   "context": "Describing a product",
+   "prompt": "The cover is made ___ steel, so it's very strong.",
+   "options": [
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = what goes with “made”.",
+      "ja": "of ＝ 「made」といっしょに使う形。",
+      "ja_en": "of = the form used together with \"made\".",
+      "ms": "of = yang digunakan bersama “made”."
+     },
+     "why": {
+      "en": "“made” takes “of”. Learn the two together.",
+      "ja": "「made」には「of」を使います。セットで覚えましょう。",
+      "ja_en": "\"made\" uses \"of\". Learn them as a set.",
+      "ms": "“made” menggunakan “of”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = does not go with “made” here.",
+      "ja": "by ＝ ここでは「made」といっしょに使わない。",
+      "ja_en": "by = not used together with \"made\" here.",
+      "ms": "by = tidak digunakan bersama “made” di sini."
+     },
+     "why": {
+      "en": "“made” does not take “by” with this meaning.",
+      "ja": "この意味では「made」に「by」を使いません。",
+      "ja_en": "With this meaning \"made\" does not use \"by\".",
+      "ms": "“made” tidak menggunakan “by” dengan maksud ini."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “made” here.",
+      "ja": "to ＝ ここでは「made」といっしょに使わない。",
+      "ja_en": "to = not used together with \"made\" here.",
+      "ms": "to = tidak digunakan bersama “made” di sini."
+     },
+     "why": {
+      "en": "“made” does not take “to” with this meaning.",
+      "ja": "この意味では「made」に「to」を使いません。",
+      "ja_en": "With this meaning \"made\" does not use \"to\".",
+      "ms": "“made” tidak menggunakan “to” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "with + a tool (with a knife). by + a way of doing it, with no a or the (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing says how.",
+    "ja": "with ＋道具（with a knife）。by ＋方法には a や the を付けません（by bus, by email）。by ＋した人（written by Ms Tan）。by ＋ -ing は「〜することで」です。",
+    "ja_en": "with + tool (with a knife). Do not add a or the to by + method (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing is \"by doing\".",
+    "ms": "with + alat (with a knife). by + cara, tanpa a atau the (by bus, by email). by + orang yang melakukannya (written by Ms Tan). by + -ing menyatakan caranya."
+   }
+  },
+  {
+   "id": "pf-25",
+   "type": "fix",
+   "band": 3,
+   "topic": "means",
+   "context": "A power cut during a stock count",
+   "sentence": "We had to finish the stock count [no] light.",
+   "options": [
+    {
+     "text": "without",
+     "meaning": {
+      "en": "without = not having or not using something.",
+      "ja": "without ＝ ない状態、使わない状態。",
+      "ja_en": "without = the state of not having or not using.",
+      "ms": "without = tidak mempunyai atau tidak menggunakan sesuatu."
+     },
+     "why": {
+      "en": "“power cut” shows that this is not having or not using something, so use “without”.",
+      "ja": "「power cut」とあるので、ない状態、使わない状態だとわかります。「without」を使います。",
+      "ja_en": "As it says \"power cut\", we know it is the state of not having or not using. Use \"without\".",
+      "ms": "“power cut” menunjukkan tidak mempunyai atau tidak menggunakan sesuatu, jadi gunakan “without”."
+     }
+    },
+    {
+     "text": "not",
+     "meaning": {
+      "en": "not = not a fixed English phrase here.",
+      "ja": "not ＝ 英語の決まった言い方ではない。",
+      "ja_en": "not = not a set English expression.",
+      "ms": "not = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    },
+    {
+     "text": "non",
+     "meaning": {
+      "en": "non = not a fixed English phrase here.",
+      "ja": "non ＝ 英語の決まった言い方ではない。",
+      "ja_en": "non = not a set English expression.",
+      "ms": "non = bukan frasa bahasa Inggeris yang tetap."
+     },
+     "why": {
+      "en": "English does not put these words together this way.",
+      "ja": "英語ではこのような組み合わせで言いません。",
+      "ja_en": "English does not say it in this combination.",
+      "ms": "Bahasa Inggeris tidak menggabungkan perkataan ini begini."
+     }
+    }
+   ],
+   "corrected": "We had to finish the stock count without light.",
+   "rule": {
+    "en": "with + a tool (with a knife). by + a way of doing it, with no a or the (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing says how.",
+    "ja": "with ＋道具（with a knife）。by ＋方法には a や the を付けません（by bus, by email）。by ＋した人（written by Ms Tan）。by ＋ -ing は「〜することで」です。",
+    "ja_en": "with + tool (with a knife). Do not add a or the to by + method (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing is \"by doing\".",
+    "ms": "with + alat (with a knife). by + cara, tanpa a atau the (by bus, by email). by + orang yang melakukannya (written by Ms Tan). by + -ing menyatakan caranya."
+   }
+  },
+  {
+   "id": "pf-26",
+   "type": "choose",
+   "band": 4,
+   "topic": "means",
+   "context": "Tip on an order form",
+   "prompt": "You can save 10% ___ ordering online.",
+   "options": [
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = how you do something, before -ing.",
+      "ja": "by ＝ 方法（後に -ing が来る）。",
+      "ja_en": "by = the method (followed by -ing).",
+      "ms": "by = cara melakukan sesuatu, sebelum -ing."
+     },
+     "why": {
+      "en": "“ordering” shows that this is how you do something, before -ing, so use “by”.",
+      "ja": "「ordering」とあるので、方法（後に -ing が来る）だとわかります。「by」を使います。",
+      "ja_en": "As it says \"ordering\", we know it is the method (followed by -ing). Use \"by\".",
+      "ms": "“ordering” menunjukkan cara melakukan sesuatu, sebelum -ing, jadi gunakan “by”."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = the tool or thing you use.",
+      "ja": "with ＝ 使う道具や物。",
+      "ja_en": "with = the tool or thing used.",
+      "ms": "with = alat atau benda yang digunakan."
+     },
+     "why": {
+      "en": "“with” is for the tool or thing you use. That does not fit “ordering”.",
+      "ja": "「with」が表すのは使う道具や物です。「ordering」とは合いません。",
+      "ja_en": "What \"with\" expresses is the tool or thing used. It does not fit \"ordering\".",
+      "ms": "“with” digunakan untuk alat atau benda yang digunakan. Itu tidak sesuai dengan “ordering”."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = a point.",
+      "ja": "at ＝ 1つの点。",
+      "ja_en": "at = one point.",
+      "ms": "at = satu titik."
+     },
+     "why": {
+      "en": "“at” is for a point. That does not fit “ordering”.",
+      "ja": "「at」が表すのは1つの点です。「ordering」とは合いません。",
+      "ja_en": "What \"at\" expresses is one point. It does not fit \"ordering\".",
+      "ms": "“at” digunakan untuk satu titik. Itu tidak sesuai dengan “ordering”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "with + a tool (with a knife). by + a way of doing it, with no a or the (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing says how.",
+    "ja": "with ＋道具（with a knife）。by ＋方法には a や the を付けません（by bus, by email）。by ＋した人（written by Ms Tan）。by ＋ -ing は「〜することで」です。",
+    "ja_en": "with + tool (with a knife). Do not add a or the to by + method (by bus, by email). by + the person who did it (written by Ms Tan). by + -ing is \"by doing\".",
+    "ms": "with + alat (with a knife). by + cara, tanpa a atau the (by bus, by email). by + orang yang melakukannya (written by Ms Tan). by + -ing menyatakan caranya."
+   }
+  },
+  {
+   "id": "pf-27",
+   "type": "choose",
+   "band": 2,
+   "topic": "after_verbs",
+   "context": "A colleague on the stairs",
+   "prompt": "Please wait ___ me. I'll be down in two minutes.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = what goes with “wait”.",
+      "ja": "for ＝ 「wait」といっしょに使う形。",
+      "ja_en": "for = the form used together with \"wait\".",
+      "ms": "for = yang digunakan bersama “wait”."
+     },
+     "why": {
+      "en": "“wait” takes “for”. Learn the two together.",
+      "ja": "「wait」には「for」を使います。セットで覚えましょう。",
+      "ja_en": "\"wait\" uses \"for\". Learn them as a set.",
+      "ms": "“wait” menggunakan “for”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “wait” here.",
+      "ja": "to ＝ ここでは「wait」といっしょに使わない。",
+      "ja_en": "to = not used together with \"wait\" here.",
+      "ms": "to = tidak digunakan bersama “wait” di sini."
+     },
+     "why": {
+      "en": "“wait” does not take “to” with this meaning.",
+      "ja": "この意味では「wait」に「to」を使いません。",
+      "ja_en": "With this meaning \"wait\" does not use \"to\".",
+      "ms": "“wait” tidak menggunakan “to” dengan maksud ini."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = does not go with “wait” here.",
+      "ja": "at ＝ ここでは「wait」といっしょに使わない。",
+      "ja_en": "at = not used together with \"wait\" here.",
+      "ms": "at = tidak digunakan bersama “wait” di sini."
+     },
+     "why": {
+      "en": "“wait” does not take “at” with this meaning.",
+      "ja": "この意味では「wait」に「at」を使いません。",
+      "ja_en": "With this meaning \"wait\" does not use \"at\".",
+      "ms": "“wait” tidak menggunakan “at” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-28",
+   "type": "choose",
+   "band": 2,
+   "topic": "after_verbs",
+   "context": "A message on the phone",
+   "prompt": "Could you listen ___ this message and tell me what he wants?",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = what goes with “listen”.",
+      "ja": "to ＝ 「listen」といっしょに使う形。",
+      "ja_en": "to = the form used together with \"listen\".",
+      "ms": "to = yang digunakan bersama “listen”."
+     },
+     "why": {
+      "en": "“listen” takes “to”. Learn the two together.",
+      "ja": "「listen」には「to」を使います。セットで覚えましょう。",
+      "ja_en": "\"listen\" uses \"to\". Learn them as a set.",
+      "ms": "“listen” menggunakan “to”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = does not go with “listen” here.",
+      "ja": "at ＝ ここでは「listen」といっしょに使わない。",
+      "ja_en": "at = not used together with \"listen\" here.",
+      "ms": "at = tidak digunakan bersama “listen” di sini."
+     },
+     "why": {
+      "en": "“listen” does not take “at” with this meaning.",
+      "ja": "この意味では「listen」に「at」を使いません。",
+      "ja_en": "With this meaning \"listen\" does not use \"at\".",
+      "ms": "“listen” tidak menggunakan “at” dengan maksud ini."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = does not go with “listen” here.",
+      "ja": "with ＝ ここでは「listen」といっしょに使わない。",
+      "ja_en": "with = not used together with \"listen\" here.",
+      "ms": "with = tidak digunakan bersama “listen” di sini."
+     },
+     "why": {
+      "en": "“listen” does not take “with” with this meaning.",
+      "ja": "この意味では「listen」に「with」を使いません。",
+      "ja_en": "With this meaning \"listen\" does not use \"with\".",
+      "ms": "“listen” tidak menggunakan “with” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-29",
+   "type": "fix",
+   "band": 2,
+   "topic": "after_verbs",
+   "context": "A lost visitor pass",
+   "sentence": "I'm looking [to] my visitor pass. Have you seen it?",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = what goes with “look”.",
+      "ja": "for ＝ 「look」といっしょに使う形。",
+      "ja_en": "for = the form used together with \"look\".",
+      "ms": "for = yang digunakan bersama “look”."
+     },
+     "why": {
+      "en": "“look” takes “for”. Learn the two together.",
+      "ja": "「look」には「for」を使います。セットで覚えましょう。",
+      "ja_en": "\"look\" uses \"for\". Learn them as a set.",
+      "ms": "“look” menggunakan “for”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = does not go with “look” here.",
+      "ja": "by ＝ ここでは「look」といっしょに使わない。",
+      "ja_en": "by = not used together with \"look\" here.",
+      "ms": "by = tidak digunakan bersama “look” di sini."
+     },
+     "why": {
+      "en": "“look” does not take “by” with this meaning.",
+      "ja": "この意味では「look」に「by」を使いません。",
+      "ja_en": "With this meaning \"look\" does not use \"by\".",
+      "ms": "“look” tidak menggunakan “by” dengan maksud ini."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = does not go with “look” here.",
+      "ja": "with ＝ ここでは「look」といっしょに使わない。",
+      "ja_en": "with = not used together with \"look\" here.",
+      "ms": "with = tidak digunakan bersama “look” di sini."
+     },
+     "why": {
+      "en": "“look” does not take “with” with this meaning.",
+      "ja": "この意味では「look」に「with」を使いません。",
+      "ja_en": "With this meaning \"look\" does not use \"with\".",
+      "ms": "“look” tidak menggunakan “with” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "I'm looking for my visitor pass. Have you seen it?",
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-30",
+   "type": "build",
+   "band": 2,
+   "topic": "after_verbs",
+   "context": "Whose laptop is it?",
+   "target": "This laptop belongs to the finance team.",
+   "distractors": [
+    "for"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-31",
+   "type": "choose",
+   "band": 3,
+   "topic": "after_verbs",
+   "context": "Apology to a client",
+   "prompt": "We apologise ___ the delay to your order.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = what goes with “apologise”.",
+      "ja": "for ＝ 「apologise」といっしょに使う形。",
+      "ja_en": "for = the form used together with \"apologise\".",
+      "ms": "for = yang digunakan bersama “apologise”."
+     },
+     "why": {
+      "en": "“apologise” takes “for”. Learn the two together.",
+      "ja": "「apologise」には「for」を使います。セットで覚えましょう。",
+      "ja_en": "\"apologise\" uses \"for\". Learn them as a set.",
+      "ms": "“apologise” menggunakan “for”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = does not go with “apologise” here.",
+      "ja": "of ＝ ここでは「apologise」といっしょに使わない。",
+      "ja_en": "of = not used together with \"apologise\" here.",
+      "ms": "of = tidak digunakan bersama “apologise” di sini."
+     },
+     "why": {
+      "en": "“apologise” does not take “of” with this meaning.",
+      "ja": "この意味では「apologise」に「of」を使いません。",
+      "ja_en": "With this meaning \"apologise\" does not use \"of\".",
+      "ms": "“apologise” tidak menggunakan “of” dengan maksud ini."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = does not go with “apologise” here.",
+      "ja": "at ＝ ここでは「apologise」といっしょに使わない。",
+      "ja_en": "at = not used together with \"apologise\" here.",
+      "ms": "at = tidak digunakan bersama “apologise” di sini."
+     },
+     "why": {
+      "en": "“apologise” does not take “at” with this meaning.",
+      "ja": "この意味では「apologise」に「at」を使いません。",
+      "ja_en": "With this meaning \"apologise\" does not use \"at\".",
+      "ms": "“apologise” tidak menggunakan “at” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-32",
+   "type": "choose",
+   "band": 3,
+   "topic": "after_verbs",
+   "context": "Result of a meeting",
+   "prompt": "Everyone agreed ___ a new date, so I'll change the calendar.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = what goes with “agree”.",
+      "ja": "on ＝ 「agree」といっしょに使う形。",
+      "ja_en": "on = the form used together with \"agree\".",
+      "ms": "on = yang digunakan bersama “agree”."
+     },
+     "why": {
+      "en": "“agree” takes “on”. Learn the two together.",
+      "ja": "「agree」には「on」を使います。セットで覚えましょう。",
+      "ja_en": "\"agree\" uses \"on\". Learn them as a set.",
+      "ms": "“agree” menggunakan “on”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = does not go with “agree” here.",
+      "ja": "in ＝ ここでは「agree」といっしょに使わない。",
+      "ja_en": "in = not used together with \"agree\" here.",
+      "ms": "in = tidak digunakan bersama “agree” di sini."
+     },
+     "why": {
+      "en": "“agree” does not take “in” with this meaning.",
+      "ja": "この意味では「agree」に「in」を使いません。",
+      "ja_en": "With this meaning \"agree\" does not use \"in\".",
+      "ms": "“agree” tidak menggunakan “in” dengan maksud ini."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = does not go with “agree” here.",
+      "ja": "at ＝ ここでは「agree」といっしょに使わない。",
+      "ja_en": "at = not used together with \"agree\" here.",
+      "ms": "at = tidak digunakan bersama “agree” di sini."
+     },
+     "why": {
+      "en": "“agree” does not take “at” with this meaning.",
+      "ja": "この意味では「agree」に「at」を使いません。",
+      "ja_en": "With this meaning \"agree\" does not use \"at\".",
+      "ms": "“agree” tidak menggunakan “at” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-33",
+   "type": "fix",
+   "band": 3,
+   "topic": "after_verbs",
+   "context": "Chasing a reply",
+   "sentence": "We are still [waiting] your reply.",
+   "options": [
+    {
+     "text": "waiting for",
+     "meaning": {
+      "en": "waiting for = what goes with “wait”.",
+      "ja": "waiting for ＝ 「wait」といっしょに使う形。",
+      "ja_en": "waiting for = the form used together with \"wait\".",
+      "ms": "waiting for = yang digunakan bersama “wait”."
+     },
+     "why": {
+      "en": "“wait” takes “waiting for”. Learn the two together.",
+      "ja": "「wait」には「waiting for」を使います。セットで覚えましょう。",
+      "ja_en": "\"wait\" uses \"waiting for\". Learn them as a set.",
+      "ms": "“wait” menggunakan “waiting for”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "waiting to",
+     "meaning": {
+      "en": "waiting to = does not go with “wait” here.",
+      "ja": "waiting to ＝ ここでは「wait」といっしょに使わない。",
+      "ja_en": "waiting to = not used together with \"wait\" here.",
+      "ms": "waiting to = tidak digunakan bersama “wait” di sini."
+     },
+     "why": {
+      "en": "“wait” does not take “waiting to” with this meaning.",
+      "ja": "この意味では「wait」に「waiting to」を使いません。",
+      "ja_en": "With this meaning \"wait\" does not use \"waiting to\".",
+      "ms": "“wait” tidak menggunakan “waiting to” dengan maksud ini."
+     }
+    },
+    {
+     "text": "waiting at",
+     "meaning": {
+      "en": "waiting at = does not go with “wait” here.",
+      "ja": "waiting at ＝ ここでは「wait」といっしょに使わない。",
+      "ja_en": "waiting at = not used together with \"wait\" here.",
+      "ms": "waiting at = tidak digunakan bersama “wait” di sini."
+     },
+     "why": {
+      "en": "“wait” does not take “waiting at” with this meaning.",
+      "ja": "この意味では「wait」に「waiting at」を使いません。",
+      "ja_en": "With this meaning \"wait\" does not use \"waiting at\".",
+      "ms": "“wait” tidak menggunakan “waiting at” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "We are still waiting for your reply.",
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "after_verbs",
+   "context": "Cost report",
+   "prompt": "Transport accounts ___ a third of our costs.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = what goes with “account”.",
+      "ja": "for ＝ 「account」といっしょに使う形。",
+      "ja_en": "for = the form used together with \"account\".",
+      "ms": "for = yang digunakan bersama “account”."
+     },
+     "why": {
+      "en": "“account” takes “for”. Learn the two together.",
+      "ja": "「account」には「for」を使います。セットで覚えましょう。",
+      "ja_en": "\"account\" uses \"for\". Learn them as a set.",
+      "ms": "“account” menggunakan “for”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = does not go with “account” here.",
+      "ja": "of ＝ ここでは「account」といっしょに使わない。",
+      "ja_en": "of = not used together with \"account\" here.",
+      "ms": "of = tidak digunakan bersama “account” di sini."
+     },
+     "why": {
+      "en": "“account” does not take “of” with this meaning.",
+      "ja": "この意味では「account」に「of」を使いません。",
+      "ja_en": "With this meaning \"account\" does not use \"of\".",
+      "ms": "“account” tidak menggunakan “of” dengan maksud ini."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “account” here.",
+      "ja": "to ＝ ここでは「account」といっしょに使わない。",
+      "ja_en": "to = not used together with \"account\" here.",
+      "ms": "to = tidak digunakan bersama “account” di sini."
+     },
+     "why": {
+      "en": "“account” does not take “to” with this meaning.",
+      "ja": "この意味では「account」に「to」を使いません。",
+      "ja_en": "With this meaning \"account\" does not use \"to\".",
+      "ms": "“account” tidak menggunakan “to” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "after_verbs",
+   "context": "Child safety at a showroom",
+   "prompt": "The new lock prevents children ___ opening the cabinet.",
+   "options": [
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = what goes with “prevent”.",
+      "ja": "from ＝ 「prevent」といっしょに使う形。",
+      "ja_en": "from = the form used together with \"prevent\".",
+      "ms": "from = yang digunakan bersama “prevent”."
+     },
+     "why": {
+      "en": "“prevent” takes “from”. Learn the two together.",
+      "ja": "「prevent」には「from」を使います。セットで覚えましょう。",
+      "ja_en": "\"prevent\" uses \"from\". Learn them as a set.",
+      "ms": "“prevent” menggunakan “from”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “prevent” here.",
+      "ja": "to ＝ ここでは「prevent」といっしょに使わない。",
+      "ja_en": "to = not used together with \"prevent\" here.",
+      "ms": "to = tidak digunakan bersama “prevent” di sini."
+     },
+     "why": {
+      "en": "“prevent” does not take “to” with this meaning.",
+      "ja": "この意味では「prevent」に「to」を使いません。",
+      "ja_en": "With this meaning \"prevent\" does not use \"to\".",
+      "ms": "“prevent” tidak menggunakan “to” dengan maksud ini."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = does not go with “prevent” here.",
+      "ja": "of ＝ ここでは「prevent」といっしょに使わない。",
+      "ja_en": "of = not used together with \"prevent\" here.",
+      "ms": "of = tidak digunakan bersama “prevent” di sini."
+     },
+     "why": {
+      "en": "“prevent” does not take “of” with this meaning.",
+      "ja": "この意味では「prevent」に「of」を使いません。",
+      "ja_en": "With this meaning \"prevent\" does not use \"of\".",
+      "ms": "“prevent” tidak menggunakan “of” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-36",
+   "type": "fix",
+   "band": 4,
+   "topic": "after_verbs",
+   "context": "Handling a complaint",
+   "sentence": "The manager dealt [to] the complaint the same day.",
+   "options": [
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = what goes with “deal”.",
+      "ja": "with ＝ 「deal」といっしょに使う形。",
+      "ja_en": "with = the form used together with \"deal\".",
+      "ms": "with = yang digunakan bersama “deal”."
+     },
+     "why": {
+      "en": "“deal” takes “with”. Learn the two together.",
+      "ja": "「deal」には「with」を使います。セットで覚えましょう。",
+      "ja_en": "\"deal\" uses \"with\". Learn them as a set.",
+      "ms": "“deal” menggunakan “with”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = does not go with “deal” here.",
+      "ja": "for ＝ ここでは「deal」といっしょに使わない。",
+      "ja_en": "for = not used together with \"deal\" here.",
+      "ms": "for = tidak digunakan bersama “deal” di sini."
+     },
+     "why": {
+      "en": "“deal” does not take “for” with this meaning.",
+      "ja": "この意味では「deal」に「for」を使いません。",
+      "ja_en": "With this meaning \"deal\" does not use \"for\".",
+      "ms": "“deal” tidak menggunakan “for” dengan maksud ini."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = does not go with “deal” here.",
+      "ja": "at ＝ ここでは「deal」といっしょに使わない。",
+      "ja_en": "at = not used together with \"deal\" here.",
+      "ms": "at = tidak digunakan bersama “deal” di sini."
+     },
+     "why": {
+      "en": "“deal” does not take “at” with this meaning.",
+      "ja": "この意味では「deal」に「at」を使いません。",
+      "ja_en": "With this meaning \"deal\" does not use \"at\".",
+      "ms": "“deal” tidak menggunakan “at” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "The manager dealt with the complaint the same day.",
+   "rule": {
+    "en": "Learn the verb and its preposition as one: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ja": "動詞と前置詞をセットで覚えます：wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent 人 from。",
+    "ja_en": "Learn the verb and preposition as a set: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from.",
+    "ms": "Pelajari kata kerja dan kata sendinya sebagai satu: wait for, look for, listen to, belong to, apologise for, agree on, account for, deal with, prevent someone from."
+   }
+  },
+  {
+   "id": "pf-37",
+   "type": "choose",
+   "band": 2,
+   "topic": "after_adjectives",
+   "context": "Talking about a colleague's skills",
+   "prompt": "Aina is very good ___ fixing printers.",
+   "options": [
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = what goes with “good”.",
+      "ja": "at ＝ 「good」といっしょに使う形。",
+      "ja_en": "at = the form used together with \"good\".",
+      "ms": "at = yang digunakan bersama “good”."
+     },
+     "why": {
+      "en": "“good” takes “at”. Learn the two together.",
+      "ja": "「good」には「at」を使います。セットで覚えましょう。",
+      "ja_en": "\"good\" uses \"at\". Learn them as a set.",
+      "ms": "“good” menggunakan “at”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = does not go with “good” here.",
+      "ja": "in ＝ ここでは「good」といっしょに使わない。",
+      "ja_en": "in = not used together with \"good\" here.",
+      "ms": "in = tidak digunakan bersama “good” di sini."
+     },
+     "why": {
+      "en": "“good” does not take “in” with this meaning.",
+      "ja": "この意味では「good」に「in」を使いません。",
+      "ja_en": "With this meaning \"good\" does not use \"in\".",
+      "ms": "“good” tidak menggunakan “in” dengan maksud ini."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = does not go with “good” here.",
+      "ja": "on ＝ ここでは「good」といっしょに使わない。",
+      "ja_en": "on = not used together with \"good\" here.",
+      "ms": "on = tidak digunakan bersama “good” di sini."
+     },
+     "why": {
+      "en": "“good” does not take “on” with this meaning.",
+      "ja": "この意味では「good」に「on」を使いません。",
+      "ja_en": "With this meaning \"good\" does not use \"on\".",
+      "ms": "“good” tidak menggunakan “on” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the pair: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ja": "セットで覚えます：good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from。",
+    "ja_en": "Learn as sets: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ms": "Pelajari pasangannya: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from."
+   }
+  },
+  {
+   "id": "pf-38",
+   "type": "choose",
+   "band": 2,
+   "topic": "after_adjectives",
+   "context": "Advice for a new colleague",
+   "prompt": "Don't be afraid ___ making mistakes.",
+   "options": [
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = what goes with “afraid”.",
+      "ja": "of ＝ 「afraid」といっしょに使う形。",
+      "ja_en": "of = the form used together with \"afraid\".",
+      "ms": "of = yang digunakan bersama “afraid”."
+     },
+     "why": {
+      "en": "“afraid” takes “of”. Learn the two together.",
+      "ja": "「afraid」には「of」を使います。セットで覚えましょう。",
+      "ja_en": "\"afraid\" uses \"of\". Learn them as a set.",
+      "ms": "“afraid” menggunakan “of”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “afraid” here.",
+      "ja": "to ＝ ここでは「afraid」といっしょに使わない。",
+      "ja_en": "to = not used together with \"afraid\" here.",
+      "ms": "to = tidak digunakan bersama “afraid” di sini."
+     },
+     "why": {
+      "en": "“afraid” does not take “to” with this meaning.",
+      "ja": "この意味では「afraid」に「to」を使いません。",
+      "ja_en": "With this meaning \"afraid\" does not use \"to\".",
+      "ms": "“afraid” tidak menggunakan “to” dengan maksud ini."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = does not go with “afraid” here.",
+      "ja": "from ＝ ここでは「afraid」といっしょに使わない。",
+      "ja_en": "from = not used together with \"afraid\" here.",
+      "ms": "from = tidak digunakan bersama “afraid” di sini."
+     },
+     "why": {
+      "en": "“afraid” does not take “from” with this meaning.",
+      "ja": "この意味では「afraid」に「from」を使いません。",
+      "ja_en": "With this meaning \"afraid\" does not use \"from\".",
+      "ms": "“afraid” tidak menggunakan “from” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the pair: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ja": "セットで覚えます：good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from。",
+    "ja_en": "Learn as sets: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ms": "Pelajari pasangannya: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from."
+   }
+  },
+  {
+   "id": "pf-39",
+   "type": "fix",
+   "band": 2,
+   "topic": "after_adjectives",
+   "context": "New chairs in the office",
+   "sentence": "Everyone is happy [for] the new chairs.",
+   "options": [
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = what goes with “happy”.",
+      "ja": "with ＝ 「happy」といっしょに使う形。",
+      "ja_en": "with = the form used together with \"happy\".",
+      "ms": "with = yang digunakan bersama “happy”."
+     },
+     "why": {
+      "en": "“happy” takes “with”. Learn the two together.",
+      "ja": "「happy」には「with」を使います。セットで覚えましょう。",
+      "ja_en": "\"happy\" uses \"with\". Learn them as a set.",
+      "ms": "“happy” menggunakan “with”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “happy” here.",
+      "ja": "to ＝ ここでは「happy」といっしょに使わない。",
+      "ja_en": "to = not used together with \"happy\" here.",
+      "ms": "to = tidak digunakan bersama “happy” di sini."
+     },
+     "why": {
+      "en": "“happy” does not take “to” with this meaning.",
+      "ja": "この意味では「happy」に「to」を使いません。",
+      "ja_en": "With this meaning \"happy\" does not use \"to\".",
+      "ms": "“happy” tidak menggunakan “to” dengan maksud ini."
+     }
+    },
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = does not go with “happy” here.",
+      "ja": "from ＝ ここでは「happy」といっしょに使わない。",
+      "ja_en": "from = not used together with \"happy\" here.",
+      "ms": "from = tidak digunakan bersama “happy” di sini."
+     },
+     "why": {
+      "en": "“happy” does not take “from” with this meaning.",
+      "ja": "この意味では「happy」に「from」を使いません。",
+      "ja_en": "With this meaning \"happy\" does not use \"from\".",
+      "ms": "“happy” tidak menggunakan “from” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "Everyone is happy with the new chairs.",
+   "rule": {
+    "en": "Learn the pair: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ja": "セットで覚えます：good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from。",
+    "ja_en": "Learn as sets: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ms": "Pelajari pasangannya: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from."
+   }
+  },
+  {
+   "id": "pf-40",
+   "type": "choose",
+   "band": 3,
+   "topic": "after_adjectives",
+   "context": "Comparing two quotations",
+   "prompt": "This quotation is very different ___ the first one.",
+   "options": [
+    {
+     "text": "from",
+     "meaning": {
+      "en": "from = what goes with “different”.",
+      "ja": "from ＝ 「different」といっしょに使う形。",
+      "ja_en": "from = the form used together with \"different\".",
+      "ms": "from = yang digunakan bersama “different”."
+     },
+     "why": {
+      "en": "“different” takes “from”. Learn the two together.",
+      "ja": "「different」には「from」を使います。セットで覚えましょう。",
+      "ja_en": "\"different\" uses \"from\". Learn them as a set.",
+      "ms": "“different” menggunakan “from”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = does not go with “different” here.",
+      "ja": "of ＝ ここでは「different」といっしょに使わない。",
+      "ja_en": "of = not used together with \"different\" here.",
+      "ms": "of = tidak digunakan bersama “different” di sini."
+     },
+     "why": {
+      "en": "“different” does not take “of” with this meaning.",
+      "ja": "この意味では「different」に「of」を使いません。",
+      "ja_en": "With this meaning \"different\" does not use \"of\".",
+      "ms": "“different” tidak menggunakan “of” dengan maksud ini."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = does not go with “different” here.",
+      "ja": "with ＝ ここでは「different」といっしょに使わない。",
+      "ja_en": "with = not used together with \"different\" here.",
+      "ms": "with = tidak digunakan bersama “different” di sini."
+     },
+     "why": {
+      "en": "“different” does not take “with” with this meaning.",
+      "ja": "この意味では「different」に「with」を使いません。",
+      "ja_en": "With this meaning \"different\" does not use \"with\".",
+      "ms": "“different” tidak menggunakan “with” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the pair: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ja": "セットで覚えます：good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from。",
+    "ja_en": "Learn as sets: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ms": "Pelajari pasangannya: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from."
+   }
+  },
+  {
+   "id": "pf-41",
+   "type": "choose",
+   "band": 3,
+   "topic": "after_adjectives",
+   "context": "Checking a new colleague's knowledge",
+   "prompt": "Are you familiar ___ our safety rules?",
+   "options": [
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = what goes with “familiar”.",
+      "ja": "with ＝ 「familiar」といっしょに使う形。",
+      "ja_en": "with = the form used together with \"familiar\".",
+      "ms": "with = yang digunakan bersama “familiar”."
+     },
+     "why": {
+      "en": "“familiar” takes “with”. Learn the two together.",
+      "ja": "「familiar」には「with」を使います。セットで覚えましょう。",
+      "ja_en": "\"familiar\" uses \"with\". Learn them as a set.",
+      "ms": "“familiar” menggunakan “with”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = does not go with “familiar” here.",
+      "ja": "of ＝ ここでは「familiar」といっしょに使わない。",
+      "ja_en": "of = not used together with \"familiar\" here.",
+      "ms": "of = tidak digunakan bersama “familiar” di sini."
+     },
+     "why": {
+      "en": "“familiar” does not take “of” with this meaning.",
+      "ja": "この意味では「familiar」に「of」を使いません。",
+      "ja_en": "With this meaning \"familiar\" does not use \"of\".",
+      "ms": "“familiar” tidak menggunakan “of” dengan maksud ini."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = does not go with “familiar” here.",
+      "ja": "at ＝ ここでは「familiar」といっしょに使わない。",
+      "ja_en": "at = not used together with \"familiar\" here.",
+      "ms": "at = tidak digunakan bersama “familiar” di sini."
+     },
+     "why": {
+      "en": "“familiar” does not take “at” with this meaning.",
+      "ja": "この意味では「familiar」に「at」を使いません。",
+      "ja_en": "With this meaning \"familiar\" does not use \"at\".",
+      "ms": "“familiar” tidak menggunakan “at” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the pair: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ja": "セットで覚えます：good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from。",
+    "ja_en": "Learn as sets: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ms": "Pelajari pasangannya: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from."
+   }
+  },
+  {
+   "id": "pf-42",
+   "type": "build",
+   "band": 3,
+   "topic": "after_adjectives",
+   "context": "Praising a team",
+   "target": "I'm very proud of my team.",
+   "distractors": [
+    "for"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Learn the pair: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ja": "セットで覚えます：good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from。",
+    "ja_en": "Learn as sets: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ms": "Pelajari pasangannya: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from."
+   }
+  },
+  {
+   "id": "pf-43",
+   "type": "choose",
+   "band": 4,
+   "topic": "after_adjectives",
+   "context": "Safety email",
+   "prompt": "All staff must be aware ___ the new fire exits.",
+   "options": [
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = what goes with “aware”.",
+      "ja": "of ＝ 「aware」といっしょに使う形。",
+      "ja_en": "of = the form used together with \"aware\".",
+      "ms": "of = yang digunakan bersama “aware”."
+     },
+     "why": {
+      "en": "“aware” takes “of”. Learn the two together.",
+      "ja": "「aware」には「of」を使います。セットで覚えましょう。",
+      "ja_en": "\"aware\" uses \"of\". Learn them as a set.",
+      "ms": "“aware” menggunakan “of”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = does not go with “aware” here.",
+      "ja": "with ＝ ここでは「aware」といっしょに使わない。",
+      "ja_en": "with = not used together with \"aware\" here.",
+      "ms": "with = tidak digunakan bersama “aware” di sini."
+     },
+     "why": {
+      "en": "“aware” does not take “with” with this meaning.",
+      "ja": "この意味では「aware」に「with」を使いません。",
+      "ja_en": "With this meaning \"aware\" does not use \"with\".",
+      "ms": "“aware” tidak menggunakan “with” dengan maksud ini."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “aware” here.",
+      "ja": "to ＝ ここでは「aware」といっしょに使わない。",
+      "ja_en": "to = not used together with \"aware\" here.",
+      "ms": "to = tidak digunakan bersama “aware” di sini."
+     },
+     "why": {
+      "en": "“aware” does not take “to” with this meaning.",
+      "ja": "この意味では「aware」に「to」を使いません。",
+      "ja_en": "With this meaning \"aware\" does not use \"to\".",
+      "ms": "“aware” tidak menggunakan “to” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Learn the pair: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ja": "セットで覚えます：good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from。",
+    "ja_en": "Learn as sets: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ms": "Pelajari pasangannya: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from."
+   }
+  },
+  {
+   "id": "pf-44",
+   "type": "fix",
+   "band": 4,
+   "topic": "after_adjectives",
+   "context": "Checking spare parts",
+   "sentence": "These parts are not compatible [to] our machines.",
+   "options": [
+    {
+     "text": "with",
+     "meaning": {
+      "en": "with = what goes with “compatible”.",
+      "ja": "with ＝ 「compatible」といっしょに使う形。",
+      "ja_en": "with = the form used together with \"compatible\".",
+      "ms": "with = yang digunakan bersama “compatible”."
+     },
+     "why": {
+      "en": "“compatible” takes “with”. Learn the two together.",
+      "ja": "「compatible」には「with」を使います。セットで覚えましょう。",
+      "ja_en": "\"compatible\" uses \"with\". Learn them as a set.",
+      "ms": "“compatible” menggunakan “with”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = does not go with “compatible” here.",
+      "ja": "for ＝ ここでは「compatible」といっしょに使わない。",
+      "ja_en": "for = not used together with \"compatible\" here.",
+      "ms": "for = tidak digunakan bersama “compatible” di sini."
+     },
+     "why": {
+      "en": "“compatible” does not take “for” with this meaning.",
+      "ja": "この意味では「compatible」に「for」を使いません。",
+      "ja_en": "With this meaning \"compatible\" does not use \"for\".",
+      "ms": "“compatible” tidak menggunakan “for” dengan maksud ini."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = does not go with “compatible” here.",
+      "ja": "of ＝ ここでは「compatible」といっしょに使わない。",
+      "ja_en": "of = not used together with \"compatible\" here.",
+      "ms": "of = tidak digunakan bersama “compatible” di sini."
+     },
+     "why": {
+      "en": "“compatible” does not take “of” with this meaning.",
+      "ja": "この意味では「compatible」に「of」を使いません。",
+      "ja_en": "With this meaning \"compatible\" does not use \"of\".",
+      "ms": "“compatible” tidak menggunakan “of” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "These parts are not compatible with our machines.",
+   "rule": {
+    "en": "Learn the pair: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ja": "セットで覚えます：good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from。",
+    "ja_en": "Learn as sets: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from.",
+    "ms": "Pelajari pasangannya: good at, afraid of, proud of, aware of, happy with, familiar with, compatible with, different from."
+   }
+  },
+  {
+   "id": "pf-45",
+   "type": "choose",
+   "band": 2,
+   "topic": "after_nouns",
+   "context": "Asking why",
+   "prompt": "What's the reason ___ the delay?",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = what goes with “reason”.",
+      "ja": "for ＝ 「reason」といっしょに使う形。",
+      "ja_en": "for = the form used together with \"reason\".",
+      "ms": "for = yang digunakan bersama “reason”."
+     },
+     "why": {
+      "en": "“reason” takes “for”. Learn the two together.",
+      "ja": "「reason」には「for」を使います。セットで覚えましょう。",
+      "ja_en": "\"reason\" uses \"for\". Learn them as a set.",
+      "ms": "“reason” menggunakan “for”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = does not go with “reason” here.",
+      "ja": "of ＝ ここでは「reason」といっしょに使わない。",
+      "ja_en": "of = not used together with \"reason\" here.",
+      "ms": "of = tidak digunakan bersama “reason” di sini."
+     },
+     "why": {
+      "en": "“reason” does not take “of” with this meaning.",
+      "ja": "この意味では「reason」に「of」を使いません。",
+      "ja_en": "With this meaning \"reason\" does not use \"of\".",
+      "ms": "“reason” tidak menggunakan “of” dengan maksud ini."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “reason” here.",
+      "ja": "to ＝ ここでは「reason」といっしょに使わない。",
+      "ja_en": "to = not used together with \"reason\" here.",
+      "ms": "to = tidak digunakan bersama “reason” di sini."
+     },
+     "why": {
+      "en": "“reason” does not take “to” with this meaning.",
+      "ja": "この意味では「reason」に「to」を使いません。",
+      "ja_en": "With this meaning \"reason\" does not use \"to\".",
+      "ms": "“reason” tidak menggunakan “to” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese の is often of, but not always: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ja": "日本語の「の」は of とはかぎりません：reason for, demand for, solution to, key to, access to, question about, effect on, opinion of。",
+    "ja_en": "Japanese \"no\" is not always of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ms": "Perkataan の dalam bahasa Jepun tidak semestinya of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of."
+   }
+  },
+  {
+   "id": "pf-46",
+   "type": "choose",
+   "band": 2,
+   "topic": "after_nouns",
+   "context": "A locked door",
+   "prompt": "Do you have the key ___ the storeroom?",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = what goes with “key”.",
+      "ja": "to ＝ 「key」といっしょに使う形。",
+      "ja_en": "to = the form used together with \"key\".",
+      "ms": "to = yang digunakan bersama “key”."
+     },
+     "why": {
+      "en": "“key” takes “to”. Learn the two together.",
+      "ja": "「key」には「to」を使います。セットで覚えましょう。",
+      "ja_en": "\"key\" uses \"to\". Learn them as a set.",
+      "ms": "“key” menggunakan “to”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = does not go with “key” here.",
+      "ja": "at ＝ ここでは「key」といっしょに使わない。",
+      "ja_en": "at = not used together with \"key\" here.",
+      "ms": "at = tidak digunakan bersama “key” di sini."
+     },
+     "why": {
+      "en": "“key” does not take “at” with this meaning.",
+      "ja": "この意味では「key」に「at」を使いません。",
+      "ja_en": "With this meaning \"key\" does not use \"at\".",
+      "ms": "“key” tidak menggunakan “at” dengan maksud ini."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = does not go with “key” here.",
+      "ja": "on ＝ ここでは「key」といっしょに使わない。",
+      "ja_en": "on = not used together with \"key\" here.",
+      "ms": "on = tidak digunakan bersama “key” di sini."
+     },
+     "why": {
+      "en": "“key” does not take “on” with this meaning.",
+      "ja": "この意味では「key」に「on」を使いません。",
+      "ja_en": "With this meaning \"key\" does not use \"on\".",
+      "ms": "“key” tidak menggunakan “on” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese の is often of, but not always: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ja": "日本語の「の」は of とはかぎりません：reason for, demand for, solution to, key to, access to, question about, effect on, opinion of。",
+    "ja_en": "Japanese \"no\" is not always of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ms": "Perkataan の dalam bahasa Jepun tidak semestinya of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of."
+   }
+  },
+  {
+   "id": "pf-47",
+   "type": "build",
+   "band": 2,
+   "topic": "after_nouns",
+   "context": "Email about an invoice",
+   "target": "I have a question about the invoice.",
+   "distractors": [
+    "at"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Japanese の is often of, but not always: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ja": "日本語の「の」は of とはかぎりません：reason for, demand for, solution to, key to, access to, question about, effect on, opinion of。",
+    "ja_en": "Japanese \"no\" is not always of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ms": "Perkataan の dalam bahasa Jepun tidak semestinya of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of."
+   }
+  },
+  {
+   "id": "pf-48",
+   "type": "choose",
+   "band": 3,
+   "topic": "after_nouns",
+   "context": "Good news about parking",
+   "prompt": "We've found a solution ___ the parking problem.",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = what goes with “solution”.",
+      "ja": "to ＝ 「solution」といっしょに使う形。",
+      "ja_en": "to = the form used together with \"solution\".",
+      "ms": "to = yang digunakan bersama “solution”."
+     },
+     "why": {
+      "en": "“solution” takes “to”. Learn the two together.",
+      "ja": "「solution」には「to」を使います。セットで覚えましょう。",
+      "ja_en": "\"solution\" uses \"to\". Learn them as a set.",
+      "ms": "“solution” menggunakan “to”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = does not go with “solution” here.",
+      "ja": "of ＝ ここでは「solution」といっしょに使わない。",
+      "ja_en": "of = not used together with \"solution\" here.",
+      "ms": "of = tidak digunakan bersama “solution” di sini."
+     },
+     "why": {
+      "en": "“solution” does not take “of” with this meaning.",
+      "ja": "この意味では「solution」に「of」を使いません。",
+      "ja_en": "With this meaning \"solution\" does not use \"of\".",
+      "ms": "“solution” tidak menggunakan “of” dengan maksud ini."
+     }
+    },
+    {
+     "text": "in",
+     "meaning": {
+      "en": "in = does not go with “solution” here.",
+      "ja": "in ＝ ここでは「solution」といっしょに使わない。",
+      "ja_en": "in = not used together with \"solution\" here.",
+      "ms": "in = tidak digunakan bersama “solution” di sini."
+     },
+     "why": {
+      "en": "“solution” does not take “in” with this meaning.",
+      "ja": "この意味では「solution」に「in」を使いません。",
+      "ja_en": "With this meaning \"solution\" does not use \"in\".",
+      "ms": "“solution” tidak menggunakan “in” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese の is often of, but not always: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ja": "日本語の「の」は of とはかぎりません：reason for, demand for, solution to, key to, access to, question about, effect on, opinion of。",
+    "ja_en": "Japanese \"no\" is not always of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ms": "Perkataan の dalam bahasa Jepun tidak semestinya of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of."
+   }
+  },
+  {
+   "id": "pf-49",
+   "type": "fix",
+   "band": 3,
+   "topic": "after_nouns",
+   "context": "Sales meeting",
+   "sentence": "There is a big demand [of] electric bikes.",
+   "options": [
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = what goes with “demand”.",
+      "ja": "for ＝ 「demand」といっしょに使う形。",
+      "ja_en": "for = the form used together with \"demand\".",
+      "ms": "for = yang digunakan bersama “demand”."
+     },
+     "why": {
+      "en": "“demand” takes “for”. Learn the two together.",
+      "ja": "「demand」には「for」を使います。セットで覚えましょう。",
+      "ja_en": "\"demand\" uses \"for\". Learn them as a set.",
+      "ms": "“demand” menggunakan “for”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “demand” here.",
+      "ja": "to ＝ ここでは「demand」といっしょに使わない。",
+      "ja_en": "to = not used together with \"demand\" here.",
+      "ms": "to = tidak digunakan bersama “demand” di sini."
+     },
+     "why": {
+      "en": "“demand” does not take “to” with this meaning.",
+      "ja": "この意味では「demand」に「to」を使いません。",
+      "ja_en": "With this meaning \"demand\" does not use \"to\".",
+      "ms": "“demand” tidak menggunakan “to” dengan maksud ini."
+     }
+    },
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = does not go with “demand” here.",
+      "ja": "on ＝ ここでは「demand」といっしょに使わない。",
+      "ja_en": "on = not used together with \"demand\" here.",
+      "ms": "on = tidak digunakan bersama “demand” di sini."
+     },
+     "why": {
+      "en": "“demand” does not take “on” with this meaning.",
+      "ja": "この意味では「demand」に「on」を使いません。",
+      "ja_en": "With this meaning \"demand\" does not use \"on\".",
+      "ms": "“demand” tidak menggunakan “on” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "There is a big demand for electric bikes.",
+   "rule": {
+    "en": "Japanese の is often of, but not always: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ja": "日本語の「の」は of とはかぎりません：reason for, demand for, solution to, key to, access to, question about, effect on, opinion of。",
+    "ja_en": "Japanese \"no\" is not always of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ms": "Perkataan の dalam bahasa Jepun tidak semestinya of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of."
+   }
+  },
+  {
+   "id": "pf-50",
+   "type": "choose",
+   "band": 4,
+   "topic": "after_nouns",
+   "context": "IT request",
+   "prompt": "Only managers have access ___ the salary files.",
+   "options": [
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = what goes with “access”.",
+      "ja": "to ＝ 「access」といっしょに使う形。",
+      "ja_en": "to = the form used together with \"access\".",
+      "ms": "to = yang digunakan bersama “access”."
+     },
+     "why": {
+      "en": "“access” takes “to”. Learn the two together.",
+      "ja": "「access」には「to」を使います。セットで覚えましょう。",
+      "ja_en": "\"access\" uses \"to\". Learn them as a set.",
+      "ms": "“access” menggunakan “to”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "for",
+     "meaning": {
+      "en": "for = does not go with “access” here.",
+      "ja": "for ＝ ここでは「access」といっしょに使わない。",
+      "ja_en": "for = not used together with \"access\" here.",
+      "ms": "for = tidak digunakan bersama “access” di sini."
+     },
+     "why": {
+      "en": "“access” does not take “for” with this meaning.",
+      "ja": "この意味では「access」に「for」を使いません。",
+      "ja_en": "With this meaning \"access\" does not use \"for\".",
+      "ms": "“access” tidak menggunakan “for” dengan maksud ini."
+     }
+    },
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = does not go with “access” here.",
+      "ja": "of ＝ ここでは「access」といっしょに使わない。",
+      "ja_en": "of = not used together with \"access\" here.",
+      "ms": "of = tidak digunakan bersama “access” di sini."
+     },
+     "why": {
+      "en": "“access” does not take “of” with this meaning.",
+      "ja": "この意味では「access」に「of」を使いません。",
+      "ja_en": "With this meaning \"access\" does not use \"of\".",
+      "ms": "“access” tidak menggunakan “of” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese の is often of, but not always: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ja": "日本語の「の」は of とはかぎりません：reason for, demand for, solution to, key to, access to, question about, effect on, opinion of。",
+    "ja_en": "Japanese \"no\" is not always of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ms": "Perkataan の dalam bahasa Jepun tidak semestinya of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of."
+   }
+  },
+  {
+   "id": "pf-51",
+   "type": "choose",
+   "band": 4,
+   "topic": "after_nouns",
+   "context": "Market report",
+   "prompt": "The report looks at the effect of the new tax ___ small shops.",
+   "options": [
+    {
+     "text": "on",
+     "meaning": {
+      "en": "on = what goes with “effect”.",
+      "ja": "on ＝ 「effect」といっしょに使う形。",
+      "ja_en": "on = the form used together with \"effect\".",
+      "ms": "on = yang digunakan bersama “effect”."
+     },
+     "why": {
+      "en": "“effect” takes “on”. Learn the two together.",
+      "ja": "「effect」には「on」を使います。セットで覚えましょう。",
+      "ja_en": "\"effect\" uses \"on\". Learn them as a set.",
+      "ms": "“effect” menggunakan “on”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "to",
+     "meaning": {
+      "en": "to = does not go with “effect” here.",
+      "ja": "to ＝ ここでは「effect」といっしょに使わない。",
+      "ja_en": "to = not used together with \"effect\" here.",
+      "ms": "to = tidak digunakan bersama “effect” di sini."
+     },
+     "why": {
+      "en": "“effect” does not take “to” with this meaning.",
+      "ja": "この意味では「effect」に「to」を使いません。",
+      "ja_en": "With this meaning \"effect\" does not use \"to\".",
+      "ms": "“effect” tidak menggunakan “to” dengan maksud ini."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = does not go with “effect” here.",
+      "ja": "at ＝ ここでは「effect」といっしょに使わない。",
+      "ja_en": "at = not used together with \"effect\" here.",
+      "ms": "at = tidak digunakan bersama “effect” di sini."
+     },
+     "why": {
+      "en": "“effect” does not take “at” with this meaning.",
+      "ja": "この意味では「effect」に「at」を使いません。",
+      "ja_en": "With this meaning \"effect\" does not use \"at\".",
+      "ms": "“effect” tidak menggunakan “at” dengan maksud ini."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Japanese の is often of, but not always: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ja": "日本語の「の」は of とはかぎりません：reason for, demand for, solution to, key to, access to, question about, effect on, opinion of。",
+    "ja_en": "Japanese \"no\" is not always of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ms": "Perkataan の dalam bahasa Jepun tidak semestinya of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of."
+   }
+  },
+  {
+   "id": "pf-52",
+   "type": "fix",
+   "band": 4,
+   "topic": "after_nouns",
+   "context": "Asking for a view",
+   "sentence": "What is your opinion [for] the new layout?",
+   "options": [
+    {
+     "text": "of",
+     "meaning": {
+      "en": "of = what goes with “opinion”.",
+      "ja": "of ＝ 「opinion」といっしょに使う形。",
+      "ja_en": "of = the form used together with \"opinion\".",
+      "ms": "of = yang digunakan bersama “opinion”."
+     },
+     "why": {
+      "en": "“opinion” takes “of”. Learn the two together.",
+      "ja": "「opinion」には「of」を使います。セットで覚えましょう。",
+      "ja_en": "\"opinion\" uses \"of\". Learn them as a set.",
+      "ms": "“opinion” menggunakan “of”. Pelajari kedua-duanya bersama."
+     }
+    },
+    {
+     "text": "at",
+     "meaning": {
+      "en": "at = does not go with “opinion” here.",
+      "ja": "at ＝ ここでは「opinion」といっしょに使わない。",
+      "ja_en": "at = not used together with \"opinion\" here.",
+      "ms": "at = tidak digunakan bersama “opinion” di sini."
+     },
+     "why": {
+      "en": "“opinion” does not take “at” with this meaning.",
+      "ja": "この意味では「opinion」に「at」を使いません。",
+      "ja_en": "With this meaning \"opinion\" does not use \"at\".",
+      "ms": "“opinion” tidak menggunakan “at” dengan maksud ini."
+     }
+    },
+    {
+     "text": "by",
+     "meaning": {
+      "en": "by = does not go with “opinion” here.",
+      "ja": "by ＝ ここでは「opinion」といっしょに使わない。",
+      "ja_en": "by = not used together with \"opinion\" here.",
+      "ms": "by = tidak digunakan bersama “opinion” di sini."
+     },
+     "why": {
+      "en": "“opinion” does not take “by” with this meaning.",
+      "ja": "この意味では「opinion」に「by」を使いません。",
+      "ja_en": "With this meaning \"opinion\" does not use \"by\".",
+      "ms": "“opinion” tidak menggunakan “by” dengan maksud ini."
+     }
+    }
+   ],
+   "corrected": "What is your opinion of the new layout?",
+   "rule": {
+    "en": "Japanese の is often of, but not always: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ja": "日本語の「の」は of とはかぎりません：reason for, demand for, solution to, key to, access to, question about, effect on, opinion of。",
+    "ja_en": "Japanese \"no\" is not always of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of.",
+    "ms": "Perkataan の dalam bahasa Jepun tidak semestinya of: reason for, demand for, solution to, key to, access to, question about, effect on, opinion of."
+   }
+  }
+ ]
+}

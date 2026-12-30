@@ -49,8 +49,10 @@ if (fs.existsSync(focusDir)) {
   md += `# Focus packs\n\nEnglish learners only (content/focus/). The English sentences learners practise are not translated; the tables cover the explanations, notes, briefs and labels. The JA → EN column is stored inline as \`ja_en\`.\n\n`;
   // Packs, then the Lesson mode lessons (content/focus/lessons/).
   const lessonDir = path.join(focusDir, 'lessons');
+  const homeDir = path.join(focusDir, 'homes'); // topic homes
   const focusFiles = [
     ...fs.readdirSync(focusDir).filter((x) => x.endsWith('.json')).sort(),
+    ...(fs.existsSync(homeDir) ? fs.readdirSync(homeDir).filter((x) => x.endsWith('.json')).sort().map((x) => `homes/${x}`) : []),
     ...(fs.existsSync(lessonDir) ? fs.readdirSync(lessonDir).filter((x) => x.endsWith('.json')).sort().map((x) => `lessons/${x}`) : []),
   ];
   for (const f of focusFiles) {

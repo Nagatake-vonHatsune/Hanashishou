@@ -411,6 +411,17 @@ back as "Does this sentence work here?" (the sentence, right or with one of the 
 right sentence, build it from tiles). Nothing extra is written for these, so the `context` line must be enough to say why a wrong answer
 is wrong when it stands in the sentence alone.
 
+**Topic homes** (`content/focus/homes/<id>.json`; Sam, 30 Dec 2026: "all tenses together and with their dedicated section ... and also the
+all in one version"): one topic in one place, at `#/focus/topic/<id>`. A home has no questions of its own. Its `sections` point at the items
+of its `packs` (`from`: a pack with `topics`, `ids`, both, or neither for the whole pack), so an answer counts the same in the pack, the home,
+Redo my mistakes and homework. A section has a `part` (`forms`: one form alone; `contrasts`: forms side by side; `advanced`: harder uses), a
+`title`, an English `pattern`, a `use` (what it is for, read before the drill), `signals`, `examples` and a `slip` to watch for. `map` is the
+forms at a glance. The all-in-one run draws one question from each section in turn (20 when Mixed). The home's `id` must be one of its packs,
+which the all-in-one run counts as. The build fails when a section has fewer than 6 questions, points at a question that isn't there, or when
+a question of the home's packs is in no section (`scripts/home-content.ts`). Packs in a home are no longer listed one by one on Focus home;
+their own addresses, class plans and links keep working. To give a topic more questions, write a new pack and add it to `packs`: `tense-forms`,
+`tense-contrasts` and `tense-advanced` do this for `tenses`, `prep-forms`, `prep-contrasts` and `prep-advanced` for `prepositions`.
+
 **Trouble spots for Japanese speakers** (`group: "trouble"`; Sam, 12 Dec 2026): a pack may set `group`, and Focus
 home then lists it under that group's heading after the other packs. The trouble-spot packs are ordinary grammar packs
 on the English that Japanese speakers most often get wrong: `articles` (a, an, the, no article), `countables`

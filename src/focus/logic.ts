@@ -48,13 +48,34 @@ const freshness = (r?: UnitRecord) => (!r ? 0 : r.lastRight ? 2 : 1);
  * unseen and missed ones first, then shuffled so the topics interleave.
  */
 export function pickRound<U extends FocusUnit>(units: U[], learner: Band, mode: RoundMode, seen: (u: U) => UnitRecord | undefined, size = ROUND_SIZE, rng = Math.random): U[] {
+  return shuffle(rankUnits(units, learner, mode, seen, rng).slice(0, size), rng);
+}
+
+/** The units of a mode, best first: nearest the learner's band (Mixed), then unseen, missed and longest ago. */
+function rankUnits<U extends FocusUnit>(units: U[], learner: Band, mode: RoundMode, seen: (u: U) => UnitRecord | undefined, rng: () => number): U[] {
   const pool = mode === 'mix' ? units : units.filter((u) => u.band === mode);
   const keyed = shuffle(pool, rng).map((u) => {
     const r = seen(u);
     return { u, d: mode === 'mix' ? bandDistance(learner, u.band) : 0, f: freshness(r), last: r?.last ?? 0 };
   });
   keyed.sort((a, b) => a.d - b.d || a.f - b.f || a.last - b.last);
-  return shuffle(keyed.slice(0, size).map((k) => k.u), rng);
+  return keyed.map((k) => k.u);
+}
+
+/** A round drawn from groups in turn (the all-in-one run of a topic home): one unit of each group before a second of any, so
+ *  a run meets as many forms as it can. A unit in two groups is asked once. */
+export function pickSpread<U extends FocusUnit>(groups: U[][], learner: Band, mode: RoundMode, seen: (u: U) => UnitRecord | undefined, size: number, rng = Math.random): U[] {
+  const queues = shuffle(groups, rng).map((g) => rankUnits(g, learner, mode, seen, rng));
+  const out = new Map<string, U>();
+  while (out.size < size && queues.some((q) => q.length)) {
+    for (const q of queues) {
+      while (q.length && out.has(q[0].id)) q.shift();
+      if (out.size >= size) break;
+      const u = q.shift();
+      if (u) out.set(u.id, u);
+    }
+  }
+  return shuffle([...out.values()], rng);
 }
 
 /** Only work at or above the learner's band feeds the level; easier review does not move it (SPEC 6.2). */

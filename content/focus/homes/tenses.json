@@ -1,0 +1,1329 @@
+{
+ "id": "tenses",
+ "icon": "⏳",
+ "order": 1,
+ "title": {
+  "en": "Tenses",
+  "ja": "時制",
+  "ja_en": "Tenses",
+  "ms": "Kala"
+ },
+ "summary": {
+  "en": "Every tense in one place: past, present and future, simple, continuous and perfect. Study one form, compare two, or mix them all.",
+  "ja": "すべての時制を1か所で。過去・現在・未来と、単純形・進行形・完了形です。1つずつ、くらべて、全部まぜて練習できます。",
+  "ja_en": "All the tenses in one place: past, present, future, and simple, continuous, perfect. You can practise one at a time, comparing, or mixing them all.",
+  "ms": "Semua kala di satu tempat: lampau, kini dan hadapan, simple, continuous dan perfect. Pelajari satu bentuk, bandingkan dua, atau campurkan semuanya."
+ },
+ "packs": [
+  "tenses",
+  "present-perfect",
+  "tense-forms",
+  "tense-contrasts",
+  "tense-advanced"
+ ],
+ "map": {
+  "cols": [
+   {
+    "en": "Simple",
+    "ja": "単純形",
+    "ja_en": "Simple form",
+    "ms": "Simple"
+   },
+   {
+    "en": "Continuous",
+    "ja": "進行形",
+    "ja_en": "Continuous",
+    "ms": "Continuous"
+   },
+   {
+    "en": "Perfect",
+    "ja": "完了形",
+    "ja_en": "Perfect",
+    "ms": "Perfect"
+   },
+   {
+    "en": "Perfect continuous",
+    "ja": "完了進行形",
+    "ja_en": "Perfect continuous",
+    "ms": "Perfect continuous"
+   }
+  ],
+  "rows": [
+   {
+    "label": {
+     "en": "Past",
+     "ja": "過去",
+     "ja_en": "Past",
+     "ms": "Lampau"
+    },
+    "cells": [
+     {
+      "section": "past-simple",
+      "example": "I checked it."
+     },
+     {
+      "section": "past-continuous",
+      "example": "I was checking it."
+     },
+     {
+      "section": "past-perfect",
+      "example": "I had checked it."
+     },
+     {
+      "section": "past-perfect-continuous",
+      "example": "I had been checking it."
+     }
+    ]
+   },
+   {
+    "label": {
+     "en": "Present",
+     "ja": "現在",
+     "ja_en": "Present",
+     "ms": "Kini"
+    },
+    "cells": [
+     {
+      "section": "present-simple",
+      "example": "I check it."
+     },
+     {
+      "section": "present-continuous",
+      "example": "I am checking it."
+     },
+     {
+      "section": "present-perfect",
+      "example": "I have checked it."
+     },
+     {
+      "section": "present-perfect-continuous",
+      "example": "I have been checking it."
+     }
+    ]
+   },
+   {
+    "label": {
+     "en": "Future",
+     "ja": "未来",
+     "ja_en": "Future",
+     "ms": "Hadapan"
+    },
+    "cells": [
+     {
+      "section": "will",
+      "example": "I will check it."
+     },
+     {
+      "section": "future-continuous",
+      "example": "I will be checking it."
+     },
+     {
+      "section": "future-perfect",
+      "example": "I will have checked it."
+     },
+     {
+      "section": "future-perfect-continuous",
+      "example": "I will have been checking it."
+     }
+    ]
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "present-simple",
+   "part": "forms",
+   "title": {
+    "en": "Present simple",
+    "ja": "現在形",
+    "ja_en": "Present tense",
+    "ms": "Present simple"
+   },
+   "pattern": "do / does",
+   "use": {
+    "en": "What is always or regularly true: routines, facts and states.",
+    "ja": "いつも本当のこと：習慣、事実、状態。",
+    "ja_en": "Things that are always true: habits, facts, states.",
+    "ms": "Perkara yang sentiasa atau selalu benar: rutin, fakta dan keadaan."
+   },
+   "signals": [
+    "every day",
+    "usually",
+    "always",
+    "never",
+    "how often"
+   ],
+   "examples": [
+    "The office opens at eight.",
+    "Does Mr Ong know about the change?",
+    "We don't open on public holidays."
+   ],
+   "slip": {
+    "en": "he, she and it need -s: she works. In questions and negatives, does takes the -s: does she work?",
+    "ja": "he, she, it には -s が必要です（she works）。疑問文と否定文では does に -s が移ります（does she work?）。",
+    "ja_en": "he, she, it need -s (she works). In questions and negatives the -s moves to does (does she work?).",
+    "ms": "he, she dan it memerlukan -s: she works. Dalam soalan dan ayat nafi, does membawa -s itu: does she work?"
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "present_simple"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "present-continuous",
+   "part": "forms",
+   "title": {
+    "en": "Present continuous",
+    "ja": "現在進行形",
+    "ja_en": "Present continuous",
+    "ms": "Present continuous"
+   },
+   "pattern": "am / is / are + doing",
+   "use": {
+    "en": "What is in progress now, or only for a short time around now.",
+    "ja": "今進行中のこと、またはこのごろの一時的なこと。",
+    "ja_en": "Things in progress now, or temporary things these days.",
+    "ms": "Perkara yang sedang berlaku sekarang, atau hanya untuk sementara sekitar masa ini."
+   },
+   "signals": [
+    "now",
+    "right now",
+    "at the moment",
+    "this week",
+    "today"
+   ],
+   "examples": [
+    "I'm talking to a client.",
+    "She is working from home this week.",
+    "What are you looking for?"
+   ],
+   "slip": {
+    "en": "〜している can be a state in Japanese: 知っている is I know, not I am knowing.",
+    "ja": "日本語の「〜している」は状態のこともあります。「知っている」は I know で、I am knowing とは言いません。",
+    "ja_en": "Japanese \"~shite iru\" can also be a state. \"Shitte iru\" is I know, and we do not say I am knowing.",
+    "ms": "〜している dalam bahasa Jepun boleh jadi keadaan: 知っている ialah I know, bukan I am knowing."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "present_continuous"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "present-perfect",
+   "part": "forms",
+   "title": {
+    "en": "Present perfect",
+    "ja": "現在完了形",
+    "ja_en": "Present perfect",
+    "ms": "Present perfect"
+   },
+   "pattern": "have / has + done",
+   "use": {
+    "en": "The past joined to now: experience, a result you can see now, or a state that began before and is still true.",
+    "ja": "過去と今をつなぐ形：経験、今に残る結果、前から今も続く状態。",
+    "ja_en": "A form that joins past and now: experience, a result that remains now, a state that has continued from before.",
+    "ms": "Masa lampau yang dihubungkan dengan sekarang: pengalaman, hasil yang ada sekarang, atau keadaan yang bermula dahulu dan masih benar."
+   },
+   "signals": [
+    "since",
+    "for",
+    "already",
+    "yet",
+    "just",
+    "ever",
+    "so far"
+   ],
+   "examples": [
+    "I have worked here since 2021.",
+    "Have you ever been to Ipoh?",
+    "The client has signed the contract."
+   ],
+   "slip": {
+    "en": "Do not use it with a finished time: I finished it yesterday, not I have finished it yesterday.",
+    "ja": "終わった時といっしょに使いません。I finished it yesterday と言い、I have finished it yesterday とは言いません。",
+    "ja_en": "Do not use it with a finished time. Say I finished it yesterday, not I have finished it yesterday.",
+    "ms": "Jangan gunakan dengan masa yang sudah tamat: I finished it yesterday, bukan I have finished it yesterday."
+   },
+   "from": [
+    {
+     "pack": "present-perfect",
+     "topics": [
+      "since_for",
+      "yet_already",
+      "experience"
+     ],
+     "ids": [
+      "pp-16",
+      "pp-21",
+      "pp-32",
+      "pp-38",
+      "pp-40"
+     ]
+    },
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-02",
+      "ten-03",
+      "ten-10",
+      "ten-11",
+      "ten-14",
+      "ten-28",
+      "ten-36",
+      "ten-43"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "present-perfect-continuous",
+   "part": "forms",
+   "title": {
+    "en": "Present perfect continuous",
+    "ja": "現在完了進行形",
+    "ja_en": "Present perfect continuous",
+    "ms": "Present perfect continuous"
+   },
+   "pattern": "have / has been + doing",
+   "use": {
+    "en": "An action that started before and is still going on, or has only just stopped.",
+    "ja": "前に始まって今も続いている、または今終わったばかりの動作。",
+    "ja_en": "An action that started before and is still continuing, or has just ended.",
+    "ms": "Tindakan yang bermula sebelum ini dan masih berterusan, atau baru sahaja berhenti."
+   },
+   "signals": [
+    "since",
+    "for",
+    "all day",
+    "how long"
+   ],
+   "examples": [
+    "I have been waiting since nine.",
+    "How long have you been learning Malay?",
+    "It has been raining all day."
+   ],
+   "slip": {
+    "en": "With since or for, am doing is not enough: I have been waiting for an hour, not I am waiting for an hour.",
+    "ja": "since や for があるとき、am -ing では足りません。I am waiting for an hour ではなく I have been waiting for an hour です。",
+    "ja_en": "When there is since or for, am -ing is not enough. Not I am waiting for an hour but I have been waiting for an hour.",
+    "ms": "Dengan since atau for, am doing tidak mencukupi: I have been waiting for an hour, bukan I am waiting for an hour."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "perfect_continuous"
+     ]
+    },
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-12"
+     ]
+    },
+    {
+     "pack": "present-perfect",
+     "ids": [
+      "pp-31",
+      "pp-44",
+      "pp-49"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past-simple",
+   "part": "forms",
+   "title": {
+    "en": "Past simple",
+    "ja": "過去形",
+    "ja_en": "Past tense",
+    "ms": "Past simple"
+   },
+   "pattern": "did (sent, called, went)",
+   "use": {
+    "en": "Something that happened and finished at a time in the past.",
+    "ja": "過去のある時に起きて、終わったこと。",
+    "ja_en": "Something that happened at some time in the past and finished.",
+    "ms": "Sesuatu yang berlaku dan tamat pada satu masa lampau."
+   },
+   "signals": [
+    "yesterday",
+    "last week",
+    "ago",
+    "in 2019",
+    "when I joined"
+   ],
+   "examples": [
+    "I sent the invoice yesterday.",
+    "When did you join the company?",
+    "We didn't sell any units in May."
+   ],
+   "slip": {
+    "en": "After did, the verb is plain: did you send, not did you sent.",
+    "ja": "did の後は動詞の原形です。did you sent ではなく did you send です。",
+    "ja_en": "After did comes the plain verb. Not did you sent but did you send.",
+    "ms": "Selepas did, kata kerja kekal dasar: did you send, bukan did you sent."
+   },
+   "from": [
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-01",
+      "ten-04",
+      "ten-13",
+      "ten-27",
+      "ten-31",
+      "ten-34",
+      "ten-39"
+     ]
+    },
+    {
+     "pack": "present-perfect",
+     "ids": [
+      "pp-01",
+      "pp-05",
+      "pp-10",
+      "pp-11",
+      "pp-15",
+      "pp-22",
+      "pp-25",
+      "pp-35",
+      "pp-41"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past-continuous",
+   "part": "forms",
+   "title": {
+    "en": "Past continuous",
+    "ja": "過去進行形",
+    "ja_en": "Past continuous",
+    "ms": "Past continuous"
+   },
+   "pattern": "was / were + doing",
+   "use": {
+    "en": "What was in the middle of happening at a moment in the past.",
+    "ja": "過去のある時に進行中だったこと。",
+    "ja_en": "Something that was in progress at some time in the past.",
+    "ms": "Perkara yang sedang berlaku pada satu masa lampau."
+   },
+   "signals": [
+    "while",
+    "when",
+    "at ten yesterday"
+   ],
+   "examples": [
+    "I was driving when you called.",
+    "What were you doing at ten?",
+    "While we were talking, the line went dead."
+   ],
+   "slip": {
+    "en": "The short event that breaks in takes the past simple: the phone rang while I was talking.",
+    "ja": "途中で起きた短い出来事は過去形です（the phone rang while I was talking）。",
+    "ja_en": "A short event that happens in the middle is in the past tense (the phone rang while I was talking).",
+    "ms": "Peristiwa pendek yang mencelah menggunakan past simple: the phone rang while I was talking."
+   },
+   "from": [
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-08",
+      "ten-09",
+      "ten-17",
+      "ten-18",
+      "ten-20",
+      "ten-35",
+      "ten-38"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past-perfect",
+   "part": "forms",
+   "title": {
+    "en": "Past perfect",
+    "ja": "過去完了形",
+    "ja_en": "Past perfect",
+    "ms": "Past perfect"
+   },
+   "pattern": "had + done",
+   "use": {
+    "en": "The earlier of two past events: a step back in the story.",
+    "ja": "過去の2つの出来事のうち、先に起きたほう。話の中で1つ前に戻ります。",
+    "ja_en": "Of two past events, the one that happened first. It goes one step back in the story.",
+    "ms": "Yang lebih awal antara dua peristiwa lampau: satu langkah ke belakang dalam cerita."
+   },
+   "signals": [
+    "by the time",
+    "before",
+    "already",
+    "by then",
+    "the day before"
+   ],
+   "examples": [
+    "The meeting had ended when I arrived.",
+    "I had never flown before.",
+    "By six, everyone had gone home."
+   ],
+   "slip": {
+    "en": "You do not need it when before or after makes the order clear, or when you tell events in order.",
+    "ja": "before や after で順番がはっきりしているとき、順番どおりに話すときは、なくてもかまいません。",
+    "ja_en": "You do not need it when the order is clear from before or after, or when telling events in order.",
+    "ms": "Anda tidak memerlukannya apabila before atau after sudah menjelaskan urutan, atau apabila bercerita mengikut urutan."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "past_perfect"
+     ]
+    },
+    {
+     "pack": "present-perfect",
+     "ids": [
+      "pp-33",
+      "pp-48",
+      "pp-50"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past-perfect-continuous",
+   "part": "forms",
+   "title": {
+    "en": "Past perfect continuous",
+    "ja": "過去完了進行形",
+    "ja_en": "Past perfect continuous",
+    "ms": "Past perfect continuous"
+   },
+   "pattern": "had been + doing",
+   "use": {
+    "en": "How long something had been going on up to a moment in the past, or the reason for what people saw then.",
+    "ja": "過去のある時までどのくらい続いていたか、またはその時の様子の理由。",
+    "ja_en": "How long something had continued until some time in the past, or the reason for how things looked then.",
+    "ms": "Berapa lama sesuatu berterusan hingga satu masa lampau, atau sebab bagi keadaan pada masa itu."
+   },
+   "signals": [
+    "for",
+    "since",
+    "all week",
+    "before",
+    "when"
+   ],
+   "examples": [
+    "We had been waiting for an hour when the bus came.",
+    "Her eyes were red because she had been working all night."
+   ],
+   "slip": {
+    "en": "Now or then? has been waiting reaches now; had been waiting reaches a moment in the past.",
+    "ja": "今までか、その時までか。has been waiting は今まで、had been waiting は過去のある時までです。",
+    "ja_en": "Until now or until then? has been waiting is until now, had been waiting is until some time in the past.",
+    "ms": "Sekarang atau ketika itu? has been waiting sampai sekarang; had been waiting sampai satu masa lampau."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "past_perfect_continuous"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "will",
+   "part": "forms",
+   "title": {
+    "en": "will",
+    "ja": "will",
+    "ja_en": "will",
+    "ms": "will"
+   },
+   "pattern": "will + do",
+   "use": {
+    "en": "A decision made as you speak, an offer, a promise, or what you think will happen.",
+    "ja": "話しながら決めたこと、申し出、約束、予想。",
+    "ja_en": "Something decided while speaking, an offer, a promise, a prediction.",
+    "ms": "Keputusan yang dibuat semasa bercakap, tawaran, janji, atau apa yang anda rasa akan berlaku."
+   },
+   "signals": [
+    "I think",
+    "I'm sure",
+    "don't worry",
+    "probably"
+   ],
+   "examples": [
+    "I'll help you with that.",
+    "Prices will probably rise.",
+    "I won't be late, I promise."
+   ],
+   "slip": {
+    "en": "For an offer, say I'll do it, not I do it. Japanese やります is the same word for both.",
+    "ja": "申し出は I do it ではなく I'll do it と言います。日本語の「やります」はどちらにも使うので注意します。",
+    "ja_en": "For an offer say I'll do it, not I do it. Be careful because Japanese \"yarimasu\" is used for both.",
+    "ms": "Untuk tawaran, katakan I'll do it, bukan I do it. Dalam bahasa Jepun やります digunakan untuk kedua-duanya."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "will"
+     ]
+    },
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-05",
+      "ten-15",
+      "ten-32"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "going-to",
+   "part": "forms",
+   "title": {
+    "en": "going to",
+    "ja": "be going to",
+    "ja_en": "be going to",
+    "ms": "going to"
+   },
+   "pattern": "am / is / are going to + do",
+   "use": {
+    "en": "A plan you already have, or something you can see is about to happen. was going to: a plan that did not happen.",
+    "ja": "もう決めていた予定や、今にも起こりそうなこと。was going to は、するつもりだったがしなかったこと。",
+    "ja_en": "Plans already decided, or things about to happen. was going to is something you intended to do but did not.",
+    "ms": "Rancangan yang sudah ada, atau perkara yang jelas akan berlaku. was going to: rancangan yang tidak berlaku."
+   },
+   "signals": [
+    "I've decided",
+    "look at",
+    "next month",
+    "my plan"
+   ],
+   "examples": [
+    "We're going to hire two more people.",
+    "Look, it's going to rain.",
+    "I was going to call you, but I forgot."
+   ],
+   "slip": {
+    "en": "Keep the be word: I am going to apply, not I going to apply.",
+    "ja": "be 動詞を忘れないようにします。I going to apply ではなく I am going to apply です。",
+    "ja_en": "Do not forget the be verb. Not I going to apply but I am going to apply.",
+    "ms": "Jangan tinggalkan kata be: I am going to apply, bukan I going to apply."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "going_to"
+     ]
+    },
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-07",
+      "ten-16",
+      "ten-37"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "timetable-plans",
+   "part": "forms",
+   "title": {
+    "en": "Timetables and fixed plans",
+    "ja": "時刻表と決まった予定",
+    "ja_en": "Timetables and fixed plans",
+    "ms": "Jadual dan rancangan tetap"
+   },
+   "pattern": "leaves at 9 / am meeting / when it ends",
+   "use": {
+    "en": "Present forms for the future: a timetable (it leaves), a plan fixed with someone (I am meeting) and after when, until or if.",
+    "ja": "未来を表す現在の形：時刻表（it leaves）、相手と決めた予定（I am meeting）、when, until, if の後。",
+    "ja_en": "Present forms that express the future: timetables (it leaves), plans fixed with someone (I am meeting), after when, until, if.",
+    "ms": "Bentuk present untuk masa hadapan: jadual (it leaves), rancangan yang ditetapkan dengan seseorang (I am meeting) dan selepas when, until atau if."
+   },
+   "signals": [
+    "tonight",
+    "on Friday",
+    "as soon as",
+    "until",
+    "when"
+   ],
+   "examples": [
+    "The train leaves at 7.15 tomorrow.",
+    "I'm seeing the dentist on Friday.",
+    "I'll call you when I arrive."
+   ],
+   "slip": {
+    "en": "No will after when, if, until or as soon as: when I arrive, not when I will arrive.",
+    "ja": "when, if, until, as soon as の後に will は使いません。when I will arrive ではなく when I arrive です。",
+    "ja_en": "Do not use will after when, if, until, as soon as. Not when I will arrive but when I arrive.",
+    "ms": "Tiada will selepas when, if, until atau as soon as: when I arrive, bukan when I will arrive."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "timetable"
+     ]
+    },
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-06",
+      "ten-19",
+      "ten-33",
+      "ten-40"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "future-continuous",
+   "part": "forms",
+   "title": {
+    "en": "Future continuous",
+    "ja": "未来進行形",
+    "ja_en": "Future continuous",
+    "ms": "Future continuous"
+   },
+   "pattern": "will be + doing",
+   "use": {
+    "en": "What will be in progress at a time in the future. Also a polite way to ask about someone's plans.",
+    "ja": "未来のある時に進行中のこと。相手の予定をていねいにたずねるときにも使います。",
+    "ja_en": "Something in progress at some time in the future. Also used to ask politely about someone's plans.",
+    "ms": "Perkara yang sedang berlaku pada satu masa hadapan. Juga cara sopan untuk bertanya tentang rancangan seseorang."
+   },
+   "signals": [
+    "this time tomorrow",
+    "at 3 p.m. tomorrow",
+    "all next week"
+   ],
+   "examples": [
+    "This time tomorrow I'll be flying to Osaka.",
+    "Will you be using the car this afternoon?"
+   ],
+   "slip": {
+    "en": "It is not finished by then. For finished, use will have done.",
+    "ja": "その時にはまだ終わっていません。終わっているなら will have done です。",
+    "ja_en": "It is not yet finished at that time. If it is finished, use will have done.",
+    "ms": "Ia belum selesai pada masa itu. Jika sudah selesai, gunakan will have done."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "future_continuous"
+     ]
+    },
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-22",
+      "ten-24",
+      "ten-26",
+      "ten-30",
+      "ten-42"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "future-perfect",
+   "part": "forms",
+   "title": {
+    "en": "Future perfect",
+    "ja": "未来完了形",
+    "ja_en": "Future perfect",
+    "ms": "Future perfect"
+   },
+   "pattern": "will have + done",
+   "use": {
+    "en": "What will be finished before a time in the future: good for deadlines.",
+    "ja": "未来のある時までに終わっていること。締め切りの話に便利です。",
+    "ja_en": "Something that will be finished by some time in the future. Useful for talking about deadlines.",
+    "ms": "Perkara yang akan selesai sebelum satu masa hadapan: sesuai untuk tarikh akhir."
+   },
+   "signals": [
+    "by Friday",
+    "by then",
+    "by the time",
+    "by the end of March"
+   ],
+   "examples": [
+    "By Friday we will have finished the audit.",
+    "She will have left by the time you get there."
+   ],
+   "slip": {
+    "en": "by Friday needs will have done. until Friday means it goes on up to Friday.",
+    "ja": "by Friday には will have done が合います。until Friday は「金曜までずっと続く」という意味です。",
+    "ja_en": "will have done fits by Friday. until Friday means \"continues all the way to Friday\".",
+    "ms": "by Friday memerlukan will have done. until Friday bermaksud berterusan hingga Jumaat."
+   },
+   "from": [
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-21",
+      "ten-23",
+      "ten-25",
+      "ten-29",
+      "ten-41",
+      "ten-44",
+      "ten-45"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "future-perfect-continuous",
+   "part": "forms",
+   "title": {
+    "en": "Future perfect continuous",
+    "ja": "未来完了進行形",
+    "ja_en": "Future perfect continuous",
+    "ms": "Future perfect continuous"
+   },
+   "pattern": "will have been + doing",
+   "use": {
+    "en": "How long something will have gone on by a time in the future.",
+    "ja": "未来のある時までに、どのくらい続いているか。",
+    "ja_en": "How long something will have continued by some time in the future.",
+    "ms": "Berapa lama sesuatu akan berterusan hingga satu masa hadapan."
+   },
+   "signals": [
+    "by June ... for two years",
+    "by the time",
+    "next month"
+   ],
+   "examples": [
+    "By June I will have been working here for ten years.",
+    "By noon they will have been talking for four hours."
+   ],
+   "slip": {
+    "en": "You need two things: the time (by June) and the length (for ten years).",
+    "ja": "必要なものは2つ：時（by June）と長さ（for ten years）です。",
+    "ja_en": "You need two things: the time (by June) and the length (for ten years).",
+    "ms": "Anda memerlukan dua perkara: masa (by June) dan tempoh (for ten years)."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "future_perfect_continuous"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "used-to",
+   "part": "forms",
+   "title": {
+    "en": "used to, would, be used to",
+    "ja": "used to・would・be used to",
+    "ja_en": "used to, would, be used to",
+    "ms": "used to, would, be used to"
+   },
+   "pattern": "used to + do / am used to + doing",
+   "use": {
+    "en": "used to do: true before, not now. be used to doing: it feels normal. get used to doing: it is becoming normal. would do: a repeated action in a story about the past.",
+    "ja": "used to do：昔はそうだったが今はちがう。be used to doing：慣れている。get used to doing：慣れていく。would do：昔の話で、くり返した動作。",
+    "ja_en": "used to do: it was so before but not now. be used to doing: am used to it. get used to doing: become used to it. would do: a repeated action in a story of the past.",
+    "ms": "used to do: benar dahulu, bukan sekarang. be used to doing: sudah biasa. get used to doing: semakin biasa. would do: tindakan berulang dalam cerita lampau."
+   },
+   "signals": [
+    "but now",
+    "any more",
+    "when I was young",
+    "whenever"
+   ],
+   "examples": [
+    "I used to live in Nagoya.",
+    "I'm used to driving on the left.",
+    "You'll get used to the heat."
+   ],
+   "slip": {
+    "en": "I am used to drive mixes two forms. Choose: I used to drive (before) or I am used to driving (normal for me).",
+    "ja": "I am used to drive は2つの形がまざっています。I used to drive（昔）か I am used to driving（慣れている）のどちらかです。",
+    "ja_en": "I am used to drive mixes two forms. It is either I used to drive (before) or I am used to driving (am used to it).",
+    "ms": "I am used to drive mencampurkan dua bentuk. Pilih: I used to drive (dahulu) atau I am used to driving (sudah biasa)."
+   },
+   "from": [
+    {
+     "pack": "tense-forms",
+     "topics": [
+      "used_to"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simple-or-continuous",
+   "part": "contrasts",
+   "title": {
+    "en": "Present simple or continuous",
+    "ja": "現在形か現在進行形か",
+    "ja_en": "Present tense or present continuous",
+    "ms": "Present simple atau continuous"
+   },
+   "pattern": "I work / I am working",
+   "use": {
+    "en": "Usually or always: simple. Now or for a while: continuous. State verbs such as know and need stay simple.",
+    "ja": "「ふだん・いつも」は現在形、「今・一時的」は現在進行形。know や need などの状態動詞は進行形にしません。",
+    "ja_en": "\"Usually, always\" is the present tense, \"now, temporary\" is the present continuous. State verbs like know and need are not put in the continuous.",
+    "ms": "Biasanya atau sentiasa: simple. Sekarang atau sementara: continuous. Kata kerja keadaan seperti know dan need kekal simple."
+   },
+   "examples": [
+    "She works in sales, but this month she is helping finance.",
+    "I think it's fine. I'm thinking about the price."
+   ],
+   "from": [
+    {
+     "pack": "tense-contrasts",
+     "topics": [
+      "now"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past-simple-or-continuous",
+   "part": "contrasts",
+   "title": {
+    "en": "Past simple or continuous",
+    "ja": "過去形か過去進行形か",
+    "ja_en": "Past tense or past continuous",
+    "ms": "Past simple atau continuous"
+   },
+   "pattern": "it stopped / I was printing",
+   "use": {
+    "en": "The long action in progress takes was doing. The short event takes the past simple.",
+    "ja": "進行中だった長い動作は was -ing、短い出来事は過去形です。",
+    "ja_en": "A long action in progress is was -ing, a short event is the past tense.",
+    "ms": "Tindakan panjang yang sedang berlaku menggunakan was doing. Peristiwa pendek menggunakan past simple."
+   },
+   "signals": [
+    "while",
+    "when"
+   ],
+   "examples": [
+    "The system crashed while I was saving the file."
+   ],
+   "from": [
+    {
+     "pack": "tenses",
+     "topics": [
+      "report"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "perfect-or-past",
+   "part": "contrasts",
+   "title": {
+    "en": "Present perfect or past simple",
+    "ja": "現在完了形か過去形か",
+    "ja_en": "Present perfect or past tense",
+    "ms": "Present perfect atau past simple"
+   },
+   "pattern": "I have sent it / I sent it yesterday",
+   "use": {
+    "en": "A finished time (yesterday, last week): past simple. No finished time, and it matters now: present perfect.",
+    "ja": "終わった時（yesterday, last week）があれば過去形。時を言わず、今に関係があれば現在完了形です。",
+    "ja_en": "If there is a finished time (yesterday, last week), the past tense. If you do not say the time and it relates to now, the present perfect.",
+    "ms": "Masa yang sudah tamat (yesterday, last week): past simple. Tiada masa yang tamat, dan ia penting sekarang: present perfect."
+   },
+   "signals": [
+    "yesterday",
+    "ago",
+    "since",
+    "so far"
+   ],
+   "examples": [
+    "I have sent the quotation. I sent it at nine."
+   ],
+   "from": [
+    {
+     "pack": "tenses",
+     "topics": [
+      "pp_ps"
+     ]
+    },
+    {
+     "pack": "present-perfect",
+     "topics": [
+      "pp_ps"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "perfect-simple-or-continuous",
+   "part": "contrasts",
+   "title": {
+    "en": "Present perfect: simple or continuous",
+    "ja": "現在完了形か現在完了進行形か",
+    "ja_en": "Present perfect or present perfect continuous",
+    "ms": "Present perfect: simple atau continuous"
+   },
+   "pattern": "I have written / I have been writing",
+   "use": {
+    "en": "Result or how many: have done. The action itself, perhaps not finished: have been doing.",
+    "ja": "結果や数は have done、動作そのもの（まだ途中かもしれない）は have been -ing です。",
+    "ja_en": "Result or number is have done, the action itself (perhaps still midway) is have been -ing.",
+    "ms": "Hasil atau berapa banyak: have done. Tindakan itu sendiri, mungkin belum selesai: have been doing."
+   },
+   "signals": [
+    "so far",
+    "how many",
+    "how long",
+    "all day"
+   ],
+   "examples": [
+    "I have written six emails. I have been writing emails all morning."
+   ],
+   "from": [
+    {
+     "pack": "tense-contrasts",
+     "topics": [
+      "perfect_two"
+     ]
+    },
+    {
+     "pack": "tenses",
+     "ids": [
+      "ten-11",
+      "ten-12"
+     ]
+    },
+    {
+     "pack": "present-perfect",
+     "ids": [
+      "pp-31"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "past-simple-or-perfect",
+   "part": "contrasts",
+   "title": {
+    "en": "Past simple or past perfect",
+    "ja": "過去形か過去完了形か",
+    "ja_en": "Past tense or past perfect",
+    "ms": "Past simple atau past perfect"
+   },
+   "pattern": "he left / he had left",
+   "use": {
+    "en": "In order: past simple. A step back to something earlier: had done.",
+    "ja": "順番どおりなら過去形。それより前に戻るときは had done です。",
+    "ja_en": "In order, the past tense. When going back to something earlier, had done.",
+    "ms": "Mengikut urutan: past simple. Kembali kepada perkara yang lebih awal: had done."
+   },
+   "signals": [
+    "when",
+    "because",
+    "by the time"
+   ],
+   "examples": [
+    "When I arrived, they started. (first I arrived)",
+    "When I arrived, they had started. (first they started)"
+   ],
+   "from": [
+    {
+     "pack": "tense-contrasts",
+     "topics": [
+      "past_two"
+     ]
+    },
+    {
+     "pack": "present-perfect",
+     "ids": [
+      "pp-33",
+      "pp-48",
+      "pp-50"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "which-future",
+   "part": "contrasts",
+   "title": {
+    "en": "will, going to or present continuous",
+    "ja": "will・going to・現在進行形",
+    "ja_en": "will, going to, present continuous",
+    "ms": "will, going to atau present continuous"
+   },
+   "pattern": "I'll do / I'm going to do / I'm doing",
+   "use": {
+    "en": "Decided now: will. Decided before: going to. Fixed with someone: present continuous.",
+    "ja": "今決めたことは will、前から決めていたことは going to、相手と決めた予定は現在進行形です。",
+    "ja_en": "Decided now is will, decided before is going to, a plan fixed with someone is the present continuous.",
+    "ms": "Diputuskan sekarang: will. Diputuskan sebelum ini: going to. Ditetapkan dengan seseorang: present continuous."
+   },
+   "examples": [
+    "I'll ask her now. I'm going to ask for a refund. I'm meeting her at three."
+   ],
+   "from": [
+    {
+     "pack": "tenses",
+     "topics": [
+      "plans"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "future-continuous-or-perfect",
+   "part": "contrasts",
+   "title": {
+    "en": "Future continuous or perfect",
+    "ja": "未来進行形か未来完了形か",
+    "ja_en": "Future continuous or future perfect",
+    "ms": "Future continuous atau perfect"
+   },
+   "pattern": "will be doing / will have done",
+   "use": {
+    "en": "In the middle at that time: will be doing. Finished by that time: will have done.",
+    "ja": "その時に途中なら will be -ing、その時までに終わっているなら will have done です。",
+    "ja_en": "If midway at that time, will be -ing. If finished by that time, will have done.",
+    "ms": "Di tengah-tengah pada masa itu: will be doing. Selesai menjelang masa itu: will have done."
+   },
+   "signals": [
+    "at three",
+    "this time next week",
+    "by Friday"
+   ],
+   "examples": [
+    "At noon I'll be writing the report. By six I'll have finished it."
+   ],
+   "from": [
+    {
+     "pack": "tenses",
+     "topics": [
+      "future"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "across-time",
+   "part": "contrasts",
+   "title": {
+    "en": "One verb in every tense",
+    "ja": "1つの動詞を全部の時制で",
+    "ja_en": "One verb in all the tenses",
+    "ms": "Satu kata kerja dalam semua kala"
+   },
+   "pattern": "check: past, present, future",
+   "use": {
+    "en": "The same job, told at ten different times. Ask when it is, and whether it is whole, in progress, finished or going on for a while.",
+    "ja": "同じ仕事を10のちがう時で言います。いつのことか、全体・途中・完了・続いた長さのどれかを考えます。",
+    "ja_en": "Say the same job at ten different times. Think about when it is, and which of whole, midway, completed, or length continued.",
+    "ms": "Kerja yang sama, diceritakan pada sepuluh masa yang berbeza. Tanya bila, dan sama ada ia penuh, sedang berlaku, selesai atau berterusan."
+   },
+   "examples": [
+    "We check the stock every Friday.",
+    "We had checked it before the auditors came."
+   ],
+   "from": [
+    {
+     "pack": "tense-contrasts",
+     "topics": [
+      "across_time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conditions",
+   "part": "advanced",
+   "title": {
+    "en": "Tenses with if",
+    "ja": "if の文の時制",
+    "ja_en": "Tenses in if sentences",
+    "ms": "Kala dengan if"
+   },
+   "pattern": "if it is, we will / if I knew, I would / if I had known, I would have",
+   "use": {
+    "en": "Real chance: present, then will. Imagined now: past form, then would. Imagined past: had done, then would have done.",
+    "ja": "ありうること：現在形＋ will。今の想像：過去の形＋ would。過去の想像：had done ＋ would have done。",
+    "ja_en": "Possible: present tense + will. Imagining now: past form + would. Imagining the past: had done + would have done.",
+    "ms": "Mungkin berlaku: present, kemudian will. Dibayangkan sekarang: bentuk past, kemudian would. Dibayangkan lampau: had done, kemudian would have done."
+   },
+   "signals": [
+    "if",
+    "unless"
+   ],
+   "examples": [
+    "If we had more staff, we would open on Sundays.",
+    "If you had told us, we would have waited."
+   ],
+   "slip": {
+    "en": "Keep would out of the if part: if I had time, not if I would have time.",
+    "ja": "if の部分に would は入れません。if I would have time ではなく if I had time です。",
+    "ja_en": "Do not put would in the if part. Not if I would have time but if I had time.",
+    "ms": "Jangan letak would dalam bahagian if: if I had time, bukan if I would have time."
+   },
+   "from": [
+    {
+     "pack": "tense-advanced",
+     "topics": [
+      "conditions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reported",
+   "part": "advanced",
+   "title": {
+    "en": "Reporting what someone said",
+    "ja": "人の言葉を伝える",
+    "ja_en": "Conveying what someone said",
+    "ms": "Melaporkan kata-kata orang"
+   },
+   "pattern": "\"I will\" → she said she would",
+   "use": {
+    "en": "Later, the verb usually moves one step back: will to would, is to was, has done to had done.",
+    "ja": "後で伝えるとき、動詞はふつう1つ前の形になります：will → would、is → was、has done → had done。",
+    "ja_en": "When conveying it later, the verb usually becomes one form earlier: will to would, is to was, has done to had done.",
+    "ms": "Kemudian, kata kerja biasanya berundur satu langkah: will kepada would, is kepada was, has done kepada had done."
+   },
+   "signals": [
+    "said",
+    "told me",
+    "asked if"
+   ],
+   "examples": [
+    "He said the parts would arrive on Monday.",
+    "She asked me where the file was."
+   ],
+   "slip": {
+    "en": "No question order inside the sentence: where the file was, not where was the file.",
+    "ja": "文の中では疑問文の語順にしません。where was the file ではなく where the file was です。",
+    "ja_en": "Do not use question order inside the sentence. Not where was the file but where the file was.",
+    "ms": "Tiada susunan soalan di dalam ayat: where the file was, bukan where was the file."
+   },
+   "from": [
+    {
+     "pack": "tense-advanced",
+     "topics": [
+      "reported"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wishes",
+   "part": "advanced",
+   "title": {
+    "en": "wish, if only, I'd rather",
+    "ja": "wish, if only, I'd rather",
+    "ja_en": "wish, if only, I'd rather",
+    "ms": "wish, if only, I'd rather"
+   },
+   "pattern": "I wish I knew / I wish I had known",
+   "use": {
+    "en": "A past form that means \"not true\": past form for now, had done for the past.",
+    "ja": "「事実とちがう」ことを表す過去の形：今のことは過去の形、過去のことは had done。",
+    "ja_en": "Past forms that express \"different from the facts\": past form for the present, had done for the past.",
+    "ms": "Bentuk past yang bermaksud \"tidak benar\": bentuk past untuk sekarang, had done untuk masa lampau."
+   },
+   "signals": [
+    "I wish",
+    "if only",
+    "I'd rather you",
+    "as if"
+   ],
+   "examples": [
+    "I wish I spoke Tamil.",
+    "I wish we had booked earlier.",
+    "I'd rather you called him."
+   ],
+   "from": [
+    {
+     "pack": "tense-advanced",
+     "topics": [
+      "unreal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polite-past",
+   "part": "advanced",
+   "title": {
+    "en": "Past forms to be polite",
+    "ja": "ていねいに言うための過去の形",
+    "ja_en": "Past forms to speak politely",
+    "ms": "Bentuk past untuk bersopan"
+   },
+   "pattern": "I was wondering if / I wanted to ask",
+   "use": {
+    "en": "The time is now, but a past form makes the request softer.",
+    "ja": "今のことですが、過去の形を使うと依頼がやわらかくなります。",
+    "ja_en": "It is about now, but using a past form makes the request softer.",
+    "ms": "Masanya sekarang, tetapi bentuk past melembutkan permintaan."
+   },
+   "examples": [
+    "I was wondering if you were free on Friday.",
+    "Did you have a date in mind?"
+   ],
+   "from": [
+    {
+     "pack": "tense-advanced",
+     "topics": [
+      "polite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reports",
+   "part": "advanced",
+   "title": {
+    "en": "Several tenses in one report",
+    "ja": "1つの報告にいくつもの時制",
+    "ja_en": "Several tenses in one report",
+    "ms": "Beberapa kala dalam satu laporan"
+   },
+   "pattern": "what happened / what came before / since then / next",
+   "use": {
+    "en": "A report moves between tenses. Each sentence answers: when, and before or after what?",
+    "ja": "報告では時制が変わります。文ごとに「いつのことか、何より前か後か」を考えます。",
+    "ja_en": "In a report the tenses change. For each sentence, think \"when is it, before or after what?\"",
+    "ms": "Laporan bergerak antara kala. Setiap ayat menjawab: bila, dan sebelum atau selepas apa?"
+   },
+   "examples": [
+    "A shelf fell on Monday. Nobody had checked it. We have replaced it, and we will test the others this week."
+   ],
+   "from": [
+    {
+     "pack": "tense-advanced",
+     "topics": [
+      "story"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2147 @@
+{
+ "id": "tense-advanced",
+ "kind": "grammar",
+ "icon": "🚀",
+ "order": 1.3,
+ "title": {
+  "en": "Tenses: advanced use",
+  "ja": "時制の応用",
+  "ja_en": "Application of tenses",
+  "ms": "Kala: penggunaan lanjutan"
+ },
+ "summary": {
+  "en": "Tenses with if and wish, reporting what people said, polite past forms, and reports that move between tenses.",
+  "ja": "if や wish の文、人の言葉の伝え方、ていねいな過去の形、いくつもの時制を使う報告を練習します。",
+  "ja_en": "Practise sentences with if and wish, how to convey people's words, polite past forms, and reports using several tenses.",
+  "ms": "Kala dengan if dan wish, melaporkan kata-kata orang, bentuk past yang sopan, dan laporan yang bergerak antara kala."
+ },
+ "topics": {
+  "conditions": {
+   "en": "Tenses with if",
+   "ja": "if の文の時制",
+   "ja_en": "Tenses in if sentences",
+   "ms": "Kala dengan if"
+  },
+  "reported": {
+   "en": "Reporting what someone said",
+   "ja": "人の言葉を伝える",
+   "ja_en": "Conveying what someone said",
+   "ms": "Melaporkan kata-kata orang"
+  },
+  "unreal": {
+   "en": "wish, if only, I'd rather",
+   "ja": "wish, if only, I'd rather",
+   "ja_en": "wish, if only, I'd rather",
+   "ms": "wish, if only, I'd rather"
+  },
+  "polite": {
+   "en": "Past forms to be polite",
+   "ja": "ていねいに言うための過去の形",
+   "ja_en": "Past forms to speak politely",
+   "ms": "Bentuk past untuk bersopan"
+  },
+  "story": {
+   "en": "Several tenses in one report",
+   "ja": "1つの報告にいくつもの時制",
+   "ja_en": "Several tenses in one report",
+   "ms": "Beberapa kala dalam satu laporan"
+  }
+ },
+ "items": [
+  {
+   "id": "ta-01",
+   "type": "choose",
+   "band": 3,
+   "topic": "conditions",
+   "context": "Warning to a transport company",
+   "prompt": "If the shipment ___ late again, we will look for another forwarder.",
+   "options": [
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = the future after if, when, until or as soon as.",
+      "ja": "is ＝ if, when, until, as soon as の後の未来。",
+      "ja_en": "is = the future after if, when, until, as soon as.",
+      "ms": "is = masa hadapan selepas if, when, until atau as soon as."
+     },
+     "why": {
+      "en": "“we will look” points to the future after if, when, until or as soon as, so use the present simple.",
+      "ja": "「we will look」から、if, when, until, as soon as の後の未来だとわかります。現在形を使います。",
+      "ja_en": "From \"we will look\", we know it is the future after if, when, until, as soon as. Use the present tense.",
+      "ms": "“we will look” menunjukkan masa hadapan selepas if, when, until atau as soon as, jadi gunakan present simple."
+     }
+    },
+    {
+     "text": "will be",
+     "meaning": {
+      "en": "will be = a decision now, an offer, a promise or a prediction.",
+      "ja": "will be ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will be = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will be = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “we will look”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「we will look」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"we will look\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “we will look”."
+     }
+    },
+    {
+     "text": "was",
+     "meaning": {
+      "en": "was = something finished at a past time.",
+      "ja": "was ＝ 過去のある時に終わったこと。",
+      "ja_en": "was = something that finished at some time in the past.",
+      "ms": "was = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "The past simple is for something finished at a past time. That does not fit “we will look”.",
+      "ja": "過去形は過去のある時に終わったことに使います。「we will look」とは合いません。",
+      "ja_en": "The past tense is used for something that finished at some time in the past. It does not fit \"we will look\".",
+      "ms": "Past simple digunakan untuk perkara yang tamat pada masa lampau. Itu tidak sesuai dengan “we will look”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Possible: if it is late, we will ... Imagined now: if I knew, I would ... Imagined past: if you had told us, we would have ... Keep would out of the if part.",
+    "ja": "ありうること：if it is late, we will ... 今の想像：if I knew, I would ... 過去の想像：if you had told us, we would have ... ふつう、if の部分に would は入れません。",
+    "ja_en": "Possible: if it is late, we will ... Imagining now: if I knew, I would ... Imagining the past: if you had told us, we would have ... Usually, do not put would in the if part.",
+    "ms": "Mungkin berlaku: if it is late, we will ... Dibayangkan sekarang: if I knew, I would ... Dibayangkan lampau: if you had told us, we would have ... Jangan letak would dalam bahagian if."
+   }
+  },
+  {
+   "id": "ta-02",
+   "type": "choose",
+   "band": 3,
+   "topic": "conditions",
+   "context": "You can't help a caller",
+   "prompt": "If I ___ the answer, I would tell you.",
+   "options": [
+    {
+     "text": "knew",
+     "meaning": {
+      "en": "knew = something not true now, only imagined.",
+      "ja": "knew ＝ 今の事実とちがう想像。",
+      "ja_en": "knew = an imagining different from the present facts.",
+      "ms": "knew = perkara yang tidak benar sekarang, hanya dibayangkan."
+     },
+     "why": {
+      "en": "“I would tell you” points to something not true now, only imagined, so use the past form.",
+      "ja": "「I would tell you」から、今の事実とちがう想像だとわかります。過去形を使います。",
+      "ja_en": "From \"I would tell you\", we know it is an imagining different from the present facts. Use the past form.",
+      "ms": "“I would tell you” menunjukkan perkara yang tidak benar sekarang, hanya dibayangkan, jadi gunakan bentuk past."
+     }
+    },
+    {
+     "text": "know",
+     "meaning": {
+      "en": "know = something repeated, a fact or a state.",
+      "ja": "know ＝ くり返すこと・事実・状態。",
+      "ja_en": "know = something repeated, a fact or a state.",
+      "ms": "know = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “I would tell you”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「I would tell you」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"I would tell you\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “I would tell you”."
+     }
+    },
+    {
+     "text": "will know",
+     "meaning": {
+      "en": "will know = a decision now, an offer, a promise or a prediction.",
+      "ja": "will know ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will know = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will know = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “I would tell you”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「I would tell you」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"I would tell you\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “I would tell you”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Possible: if it is late, we will ... Imagined now: if I knew, I would ... Imagined past: if you had told us, we would have ... Keep would out of the if part.",
+    "ja": "ありうること：if it is late, we will ... 今の想像：if I knew, I would ... 過去の想像：if you had told us, we would have ... ふつう、if の部分に would は入れません。",
+    "ja_en": "Possible: if it is late, we will ... Imagining now: if I knew, I would ... Imagining the past: if you had told us, we would have ... Usually, do not put would in the if part.",
+    "ms": "Mungkin berlaku: if it is late, we will ... Dibayangkan sekarang: if I knew, I would ... Dibayangkan lampau: if you had told us, we would have ... Jangan letak would dalam bahagian if."
+   }
+  },
+  {
+   "id": "ta-03",
+   "type": "fix",
+   "band": 3,
+   "topic": "conditions",
+   "context": "Short of staff",
+   "sentence": "If we [would have] more staff, we could open on Sundays.",
+   "options": [
+    {
+     "text": "had",
+     "meaning": {
+      "en": "had = something not true now, only imagined.",
+      "ja": "had ＝ 今の事実とちがう想像。",
+      "ja_en": "had = an imagining different from the present facts.",
+      "ms": "had = perkara yang tidak benar sekarang, hanya dibayangkan."
+     },
+     "why": {
+      "en": "“we could open” points to something not true now, only imagined, so use the past form.",
+      "ja": "「we could open」から、今の事実とちがう想像だとわかります。過去形を使います。",
+      "ja_en": "From \"we could open\", we know it is an imagining different from the present facts. Use the past form.",
+      "ms": "“we could open” menunjukkan perkara yang tidak benar sekarang, hanya dibayangkan, jadi gunakan bentuk past."
+     }
+    },
+    {
+     "text": "have",
+     "meaning": {
+      "en": "have = something repeated, a fact or a state.",
+      "ja": "have ＝ くり返すこと・事実・状態。",
+      "ja_en": "have = something repeated, a fact or a state.",
+      "ms": "have = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “we could open”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「we could open」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"we could open\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “we could open”."
+     }
+    },
+    {
+     "text": "will have",
+     "meaning": {
+      "en": "will have = a decision now, an offer, a promise or a prediction.",
+      "ja": "will have ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will have = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will have = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “we could open”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「we could open」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"we could open\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “we could open”."
+     }
+    }
+   ],
+   "corrected": "If we had more staff, we could open on Sundays.",
+   "rule": {
+    "en": "Possible: if it is late, we will ... Imagined now: if I knew, I would ... Imagined past: if you had told us, we would have ... Keep would out of the if part.",
+    "ja": "ありうること：if it is late, we will ... 今の想像：if I knew, I would ... 過去の想像：if you had told us, we would have ... ふつう、if の部分に would は入れません。",
+    "ja_en": "Possible: if it is late, we will ... Imagining now: if I knew, I would ... Imagining the past: if you had told us, we would have ... Usually, do not put would in the if part.",
+    "ms": "Mungkin berlaku: if it is late, we will ... Dibayangkan sekarang: if I knew, I would ... Dibayangkan lampau: if you had told us, we would have ... Jangan letak would dalam bahagian if."
+   }
+  },
+  {
+   "id": "ta-04",
+   "type": "choose",
+   "band": 4,
+   "topic": "conditions",
+   "context": "Too late to change an order",
+   "prompt": "If you ___ us on Monday, we would have changed the order.",
+   "options": [
+    {
+     "text": "had told",
+     "meaning": {
+      "en": "had told = a past we imagine differently.",
+      "ja": "had told ＝ 過去の事実とちがう想像。",
+      "ja_en": "had told = an imagining different from past facts.",
+      "ms": "had told = masa lampau yang dibayangkan secara berbeza."
+     },
+     "why": {
+      "en": "“we would have changed” points to a past we imagine differently, so use the past perfect.",
+      "ja": "「we would have changed」から、過去の事実とちがう想像だとわかります。過去完了形を使います。",
+      "ja_en": "From \"we would have changed\", we know it is an imagining different from past facts. Use the past perfect.",
+      "ms": "“we would have changed” menunjukkan masa lampau yang dibayangkan secara berbeza, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "tell",
+     "meaning": {
+      "en": "tell = something repeated, a fact or a state.",
+      "ja": "tell ＝ くり返すこと・事実・状態。",
+      "ja_en": "tell = something repeated, a fact or a state.",
+      "ms": "tell = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “we would have changed”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「we would have changed」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"we would have changed\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “we would have changed”."
+     }
+    },
+    {
+     "text": "have told",
+     "meaning": {
+      "en": "have told = the time up to now: experience, result or amount.",
+      "ja": "have told ＝ 今までの経験・結果・量。",
+      "ja_en": "have told = experience, result or amount up to now.",
+      "ms": "have told = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “we would have changed”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「we would have changed」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"we would have changed\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “we would have changed”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Possible: if it is late, we will ... Imagined now: if I knew, I would ... Imagined past: if you had told us, we would have ... Keep would out of the if part.",
+    "ja": "ありうること：if it is late, we will ... 今の想像：if I knew, I would ... 過去の想像：if you had told us, we would have ... ふつう、if の部分に would は入れません。",
+    "ja_en": "Possible: if it is late, we will ... Imagining now: if I knew, I would ... Imagining the past: if you had told us, we would have ... Usually, do not put would in the if part.",
+    "ms": "Mungkin berlaku: if it is late, we will ... Dibayangkan sekarang: if I knew, I would ... Dibayangkan lampau: if you had told us, we would have ... Jangan letak would dalam bahagian if."
+   }
+  },
+  {
+   "id": "ta-05",
+   "type": "choose",
+   "band": 4,
+   "topic": "conditions",
+   "context": "After losing a tender",
+   "prompt": "We ___ the tender if our price had been lower.",
+   "options": [
+    {
+     "text": "would have won",
+     "meaning": {
+      "en": "would have won = a past result that did not happen.",
+      "ja": "would have won ＝ 過去に実際には起きなかった結果。",
+      "ja_en": "would have won = a result that did not actually happen in the past.",
+      "ms": "would have won = hasil lampau yang tidak berlaku."
+     },
+     "why": {
+      "en": "“if our price had been lower” points to a past result that did not happen, so use the form would have done.",
+      "ja": "「if our price had been lower」から、過去に実際には起きなかった結果だとわかります。would have doneを使います。",
+      "ja_en": "From \"if our price had been lower\", we know it is a result that did not actually happen in the past. Use would have done.",
+      "ms": "“if our price had been lower” menunjukkan hasil lampau yang tidak berlaku, jadi gunakan would have done."
+     }
+    },
+    {
+     "text": "will have won",
+     "meaning": {
+      "en": "will have won = something finished before a future moment.",
+      "ja": "will have won ＝ 未来のある時までに終わっていること。",
+      "ja_en": "will have won = something finished by some time in the future.",
+      "ms": "will have won = perkara yang selesai sebelum satu masa hadapan."
+     },
+     "why": {
+      "en": "The future perfect is for something finished before a future moment. That does not fit “if our price had been lower”.",
+      "ja": "未来完了形は未来のある時までに終わっていることに使います。「if our price had been lower」とは合いません。",
+      "ja_en": "The future perfect is used for something finished by some time in the future. It does not fit \"if our price had been lower\".",
+      "ms": "Future perfect digunakan untuk perkara yang selesai sebelum satu masa hadapan. Itu tidak sesuai dengan “if our price had been lower”."
+     }
+    },
+    {
+     "text": "have won",
+     "meaning": {
+      "en": "have won = the time up to now: experience, result or amount.",
+      "ja": "have won ＝ 今までの経験・結果・量。",
+      "ja_en": "have won = experience, result or amount up to now.",
+      "ms": "have won = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “if our price had been lower”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「if our price had been lower」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"if our price had been lower\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “if our price had been lower”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Possible: if it is late, we will ... Imagined now: if I knew, I would ... Imagined past: if you had told us, we would have ... Keep would out of the if part.",
+    "ja": "ありうること：if it is late, we will ... 今の想像：if I knew, I would ... 過去の想像：if you had told us, we would have ... ふつう、if の部分に would は入れません。",
+    "ja_en": "Possible: if it is late, we will ... Imagining now: if I knew, I would ... Imagining the past: if you had told us, we would have ... Usually, do not put would in the if part.",
+    "ms": "Mungkin berlaku: if it is late, we will ... Dibayangkan sekarang: if I knew, I would ... Dibayangkan lampau: if you had told us, we would have ... Jangan letak would dalam bahagian if."
+   }
+  },
+  {
+   "id": "ta-06",
+   "type": "fix",
+   "band": 4,
+   "topic": "conditions",
+   "context": "Stuck in traffic because of a strike",
+   "sentence": "If I [knew] about the strike this morning, I would have left earlier.",
+   "options": [
+    {
+     "text": "had known",
+     "meaning": {
+      "en": "had known = a past we imagine differently.",
+      "ja": "had known ＝ 過去の事実とちがう想像。",
+      "ja_en": "had known = an imagining different from past facts.",
+      "ms": "had known = masa lampau yang dibayangkan secara berbeza."
+     },
+     "why": {
+      "en": "“I would have left earlier” points to a past we imagine differently, so use the past perfect.",
+      "ja": "「I would have left earlier」から、過去の事実とちがう想像だとわかります。過去完了形を使います。",
+      "ja_en": "From \"I would have left earlier\", we know it is an imagining different from past facts. Use the past perfect.",
+      "ms": "“I would have left earlier” menunjukkan masa lampau yang dibayangkan secara berbeza, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "have known",
+     "meaning": {
+      "en": "have known = the time up to now: experience, result or amount.",
+      "ja": "have known ＝ 今までの経験・結果・量。",
+      "ja_en": "have known = experience, result or amount up to now.",
+      "ms": "have known = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “I would have left earlier”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「I would have left earlier」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"I would have left earlier\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “I would have left earlier”."
+     }
+    },
+    {
+     "text": "would know",
+     "meaning": {
+      "en": "would know = a result we only imagine now.",
+      "ja": "would know ＝ 今のことを想像した結果。",
+      "ja_en": "would know = a result imagined about the present.",
+      "ms": "would know = hasil yang hanya dibayangkan sekarang."
+     },
+     "why": {
+      "en": "The form would is for a result we only imagine now. That does not fit “I would have left earlier”.",
+      "ja": "wouldは今のことを想像した結果に使います。「I would have left earlier」とは合いません。",
+      "ja_en": "Would is used for a result imagined about the present. It does not fit \"I would have left earlier\".",
+      "ms": "Would digunakan untuk hasil yang hanya dibayangkan sekarang. Itu tidak sesuai dengan “I would have left earlier”."
+     }
+    }
+   ],
+   "corrected": "If I had known about the strike this morning, I would have left earlier.",
+   "rule": {
+    "en": "Possible: if it is late, we will ... Imagined now: if I knew, I would ... Imagined past: if you had told us, we would have ... Keep would out of the if part.",
+    "ja": "ありうること：if it is late, we will ... 今の想像：if I knew, I would ... 過去の想像：if you had told us, we would have ... ふつう、if の部分に would は入れません。",
+    "ja_en": "Possible: if it is late, we will ... Imagining now: if I knew, I would ... Imagining the past: if you had told us, we would have ... Usually, do not put would in the if part.",
+    "ms": "Mungkin berlaku: if it is late, we will ... Dibayangkan sekarang: if I knew, I would ... Dibayangkan lampau: if you had told us, we would have ... Jangan letak would dalam bahagian if."
+   }
+  },
+  {
+   "id": "ta-07",
+   "type": "build",
+   "band": 4,
+   "topic": "conditions",
+   "context": "A wrong label on a box",
+   "target": "If we had checked the label, we wouldn't have sent it.",
+   "distractors": [
+    "have"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "Possible: if it is late, we will ... Imagined now: if I knew, I would ... Imagined past: if you had told us, we would have ... Keep would out of the if part.",
+    "ja": "ありうること：if it is late, we will ... 今の想像：if I knew, I would ... 過去の想像：if you had told us, we would have ... ふつう、if の部分に would は入れません。",
+    "ja_en": "Possible: if it is late, we will ... Imagining now: if I knew, I would ... Imagining the past: if you had told us, we would have ... Usually, do not put would in the if part.",
+    "ms": "Mungkin berlaku: if it is late, we will ... Dibayangkan sekarang: if I knew, I would ... Dibayangkan lampau: if you had told us, we would have ... Jangan letak would dalam bahagian if."
+   }
+  },
+  {
+   "id": "ta-08",
+   "type": "choose",
+   "band": 4,
+   "topic": "conditions",
+   "context": "A choice made years ago",
+   "prompt": "If Kenji had taken the job in Osaka in 2020, he ___ in Japan now.",
+   "options": [
+    {
+     "text": "would be",
+     "meaning": {
+      "en": "would be = a result we only imagine now.",
+      "ja": "would be ＝ 今のことを想像した結果。",
+      "ja_en": "would be = a result imagined about the present.",
+      "ms": "would be = hasil yang hanya dibayangkan sekarang."
+     },
+     "why": {
+      "en": "“now” points to a result we only imagine now, so use the form would.",
+      "ja": "「now」から、今のことを想像した結果だとわかります。wouldを使います。",
+      "ja_en": "From \"now\", we know it is a result imagined about the present. Use would.",
+      "ms": "“now” menunjukkan hasil yang hanya dibayangkan sekarang, jadi gunakan would."
+     }
+    },
+    {
+     "text": "will be",
+     "meaning": {
+      "en": "will be = a decision now, an offer, a promise or a prediction.",
+      "ja": "will be ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will be = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will be = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “now”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「now」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"now\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “now”."
+     }
+    },
+    {
+     "text": "would have been",
+     "meaning": {
+      "en": "would have been = a past result that did not happen.",
+      "ja": "would have been ＝ 過去に実際には起きなかった結果。",
+      "ja_en": "would have been = a result that did not actually happen in the past.",
+      "ms": "would have been = hasil lampau yang tidak berlaku."
+     },
+     "why": {
+      "en": "The form would have done is for a past result that did not happen. That does not fit “now”.",
+      "ja": "would have doneは過去に実際には起きなかった結果に使います。「now」とは合いません。",
+      "ja_en": "Would have done is used for a result that did not actually happen in the past. It does not fit \"now\".",
+      "ms": "Would have done digunakan untuk hasil lampau yang tidak berlaku. Itu tidak sesuai dengan “now”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Possible: if it is late, we will ... Imagined now: if I knew, I would ... Imagined past: if you had told us, we would have ... Keep would out of the if part.",
+    "ja": "ありうること：if it is late, we will ... 今の想像：if I knew, I would ... 過去の想像：if you had told us, we would have ... ふつう、if の部分に would は入れません。",
+    "ja_en": "Possible: if it is late, we will ... Imagining now: if I knew, I would ... Imagining the past: if you had told us, we would have ... Usually, do not put would in the if part.",
+    "ms": "Mungkin berlaku: if it is late, we will ... Dibayangkan sekarang: if I knew, I would ... Dibayangkan lampau: if you had told us, we would have ... Jangan letak would dalam bahagian if."
+   }
+  },
+  {
+   "id": "ta-09",
+   "type": "choose",
+   "band": 3,
+   "topic": "reported",
+   "context": "Passing on a promise that wasn't kept",
+   "prompt": "Ms Tan said she ___ the contract the next day, but it never came.",
+   "options": [
+    {
+     "text": "would send",
+     "meaning": {
+      "en": "would send = words about the future, reported later.",
+      "ja": "would send ＝ 未来について言ったことを後で伝える場合。",
+      "ja_en": "would send = when reporting later what someone said about the future.",
+      "ms": "would send = kata-kata tentang masa hadapan yang dilaporkan kemudian."
+     },
+     "why": {
+      "en": "“but it never came” points to words about the future, reported later, so use the form would.",
+      "ja": "「but it never came」から、未来について言ったことを後で伝える場合だとわかります。wouldを使います。",
+      "ja_en": "From \"but it never came\", we know it is when reporting later what someone said about the future. Use would.",
+      "ms": "“but it never came” menunjukkan kata-kata tentang masa hadapan yang dilaporkan kemudian, jadi gunakan would."
+     }
+    },
+    {
+     "text": "will send",
+     "meaning": {
+      "en": "will send = a decision now, an offer, a promise or a prediction.",
+      "ja": "will send ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will send = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will send = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “but it never came”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「but it never came」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"but it never came\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “but it never came”."
+     }
+    },
+    {
+     "text": "sends",
+     "meaning": {
+      "en": "sends = something repeated, a fact or a state.",
+      "ja": "sends ＝ くり返すこと・事実・状態。",
+      "ja_en": "sends = something repeated, a fact or a state.",
+      "ms": "sends = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “but it never came”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「but it never came」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"but it never came\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “but it never came”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When you report words later, the verb usually moves one step back: will to would, has done to had done. A reported question has no question order.",
+    "ja": "後で人の言葉を伝えるとき、動詞はふつう1つ前の形になります（will → would, has done → had done）。中に入った質問は疑問文の語順にしません。",
+    "ja_en": "When conveying someone's words later, the verb usually becomes one form earlier (will to would, has done to had done). A question placed inside does not take question order.",
+    "ms": "Apabila melaporkan kata-kata kemudian, kata kerja biasanya berundur satu langkah: will kepada would, has done kepada had done. Soalan yang dilaporkan tidak menggunakan susunan soalan."
+   }
+  },
+  {
+   "id": "ta-10",
+   "type": "choose",
+   "band": 3,
+   "topic": "reported",
+   "context": "Report about a night on duty",
+   "prompt": "When I asked him, the guard said he ___ nobody that night.",
+   "options": [
+    {
+     "text": "had seen",
+     "meaning": {
+      "en": "had seen = an earlier event, reported later.",
+      "ja": "had seen ＝ 前にあったことを後で伝える場合。",
+      "ja_en": "had seen = when reporting later something that had happened before.",
+      "ms": "had seen = peristiwa terdahulu yang dilaporkan kemudian."
+     },
+     "why": {
+      "en": "“that night” points to an earlier event, reported later, so use the past perfect.",
+      "ja": "「that night」から、前にあったことを後で伝える場合だとわかります。過去完了形を使います。",
+      "ja_en": "From \"that night\", we know it is when reporting later something that had happened before. Use the past perfect.",
+      "ms": "“that night” menunjukkan peristiwa terdahulu yang dilaporkan kemudian, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "has seen",
+     "meaning": {
+      "en": "has seen = the time up to now: experience, result or amount.",
+      "ja": "has seen ＝ 今までの経験・結果・量。",
+      "ja_en": "has seen = experience, result or amount up to now.",
+      "ms": "has seen = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “that night”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「that night」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"that night\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “that night”."
+     }
+    },
+    {
+     "text": "sees",
+     "meaning": {
+      "en": "sees = something repeated, a fact or a state.",
+      "ja": "sees ＝ くり返すこと・事実・状態。",
+      "ja_en": "sees = something repeated, a fact or a state.",
+      "ms": "sees = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “that night”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「that night」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"that night\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “that night”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When you report words later, the verb usually moves one step back: will to would, has done to had done. A reported question has no question order.",
+    "ja": "後で人の言葉を伝えるとき、動詞はふつう1つ前の形になります（will → would, has done → had done）。中に入った質問は疑問文の語順にしません。",
+    "ja_en": "When conveying someone's words later, the verb usually becomes one form earlier (will to would, has done to had done). A question placed inside does not take question order.",
+    "ms": "Apabila melaporkan kata-kata kemudian, kata kerja biasanya berundur satu langkah: will kepada would, has done kepada had done. Soalan yang dilaporkan tidak menggunakan susunan soalan."
+   }
+  },
+  {
+   "id": "ta-11",
+   "type": "fix",
+   "band": 3,
+   "topic": "reported",
+   "context": "A caller looking for a file",
+   "sentence": "Ms Lau asked me where [was the file].",
+   "options": [
+    {
+     "text": "the file was",
+     "meaning": {
+      "en": "the file was = a question inside another sentence: subject first, then verb.",
+      "ja": "the file was ＝ 文の中に入った質問（主語→動詞の順）。",
+      "ja_en": "the file was = a question placed inside a sentence (order: subject, then verb).",
+      "ms": "the file was = soalan di dalam ayat lain: subjek dahulu, kemudian kata kerja."
+     },
+     "why": {
+      "en": "“Ms Lau asked me” points to a question inside another sentence: subject first, then verb, so use the order of a reported question.",
+      "ja": "「Ms Lau asked me」から、文の中に入った質問（主語→動詞の順）だとわかります。間接疑問の語順を使います。",
+      "ja_en": "From \"Ms Lau asked me\", we know it is a question placed inside a sentence (order: subject, then verb). Use the word order of an indirect question.",
+      "ms": "“Ms Lau asked me” menunjukkan soalan di dalam ayat lain: subjek dahulu, kemudian kata kerja, jadi gunakan susunan soalan yang dilaporkan."
+     }
+    },
+    {
+     "text": "is the file",
+     "meaning": {
+      "en": "is the file = not a correct form here.",
+      "ja": "is the file ＝ ここでは正しくない形。",
+      "ja_en": "is the file = a form that is not correct here.",
+      "ms": "is the file = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    },
+    {
+     "text": "did the file be",
+     "meaning": {
+      "en": "did the file be = not a correct form here.",
+      "ja": "did the file be ＝ ここでは正しくない形。",
+      "ja_en": "did the file be = a form that is not correct here.",
+      "ms": "did the file be = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    }
+   ],
+   "corrected": "Ms Lau asked me where the file was.",
+   "rule": {
+    "en": "When you report words later, the verb usually moves one step back: will to would, has done to had done. A reported question has no question order.",
+    "ja": "後で人の言葉を伝えるとき、動詞はふつう1つ前の形になります（will → would, has done → had done）。中に入った質問は疑問文の語順にしません。",
+    "ja_en": "When conveying someone's words later, the verb usually becomes one form earlier (will to would, has done to had done). A question placed inside does not take question order.",
+    "ms": "Apabila melaporkan kata-kata kemudian, kata kerja biasanya berundur satu langkah: will kepada would, has done kepada had done. Soalan yang dilaporkan tidak menggunakan susunan soalan."
+   }
+  },
+  {
+   "id": "ta-12",
+   "type": "build",
+   "band": 3,
+   "topic": "reported",
+   "context": "Passing on what the driver said",
+   "target": "He told me that the order had already left.",
+   "distractors": [
+    "has"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "When you report words later, the verb usually moves one step back: will to would, has done to had done. A reported question has no question order.",
+    "ja": "後で人の言葉を伝えるとき、動詞はふつう1つ前の形になります（will → would, has done → had done）。中に入った質問は疑問文の語順にしません。",
+    "ja_en": "When conveying someone's words later, the verb usually becomes one form earlier (will to would, has done to had done). A question placed inside does not take question order.",
+    "ms": "Apabila melaporkan kata-kata kemudian, kata kerja biasanya berundur satu langkah: will kepada would, has done kepada had done. Soalan yang dilaporkan tidak menggunakan susunan soalan."
+   }
+  },
+  {
+   "id": "ta-13",
+   "type": "choose",
+   "band": 4,
+   "topic": "reported",
+   "context": "A promise about a lift",
+   "prompt": "In March the landlord said the lift ___ working by April, but it's still broken.",
+   "options": [
+    {
+     "text": "would be",
+     "meaning": {
+      "en": "would be = words about the future, reported later.",
+      "ja": "would be ＝ 未来について言ったことを後で伝える場合。",
+      "ja_en": "would be = when reporting later what someone said about the future.",
+      "ms": "would be = kata-kata tentang masa hadapan yang dilaporkan kemudian."
+     },
+     "why": {
+      "en": "“it's still broken” points to words about the future, reported later, so use the form would.",
+      "ja": "「it's still broken」から、未来について言ったことを後で伝える場合だとわかります。wouldを使います。",
+      "ja_en": "From \"it's still broken\", we know it is when reporting later what someone said about the future. Use would.",
+      "ms": "“it's still broken” menunjukkan kata-kata tentang masa hadapan yang dilaporkan kemudian, jadi gunakan would."
+     }
+    },
+    {
+     "text": "will be",
+     "meaning": {
+      "en": "will be = a decision now, an offer, a promise or a prediction.",
+      "ja": "will be ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will be = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will be = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “it's still broken”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「it's still broken」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"it's still broken\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “it's still broken”."
+     }
+    },
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = something repeated, a fact or a state.",
+      "ja": "is ＝ くり返すこと・事実・状態。",
+      "ja_en": "is = something repeated, a fact or a state.",
+      "ms": "is = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “it's still broken”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「it's still broken」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"it's still broken\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “it's still broken”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When you report words later, the verb usually moves one step back: will to would, has done to had done. A reported question has no question order.",
+    "ja": "後で人の言葉を伝えるとき、動詞はふつう1つ前の形になります（will → would, has done → had done）。中に入った質問は疑問文の語順にしません。",
+    "ja_en": "When conveying someone's words later, the verb usually becomes one form earlier (will to would, has done to had done). A question placed inside does not take question order.",
+    "ms": "Apabila melaporkan kata-kata kemudian, kata kerja biasanya berundur satu langkah: will kepada would, has done kepada had done. Soalan yang dilaporkan tidak menggunakan susunan soalan."
+   }
+  },
+  {
+   "id": "ta-14",
+   "type": "choose",
+   "band": 4,
+   "topic": "reported",
+   "context": "Telling a friend about an interview",
+   "prompt": "They asked me whether I ___ a large team before.",
+   "options": [
+    {
+     "text": "had ever led",
+     "meaning": {
+      "en": "had ever led = an earlier event, reported later.",
+      "ja": "had ever led ＝ 前にあったことを後で伝える場合。",
+      "ja_en": "had ever led = when reporting later something that had happened before.",
+      "ms": "had ever led = peristiwa terdahulu yang dilaporkan kemudian."
+     },
+     "why": {
+      "en": "“They asked me” points to an earlier event, reported later, so use the past perfect.",
+      "ja": "「They asked me」から、前にあったことを後で伝える場合だとわかります。過去完了形を使います。",
+      "ja_en": "From \"They asked me\", we know it is when reporting later something that had happened before. Use the past perfect.",
+      "ms": "“They asked me” menunjukkan peristiwa terdahulu yang dilaporkan kemudian, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "have ever led",
+     "meaning": {
+      "en": "have ever led = the time up to now: experience, result or amount.",
+      "ja": "have ever led ＝ 今までの経験・結果・量。",
+      "ja_en": "have ever led = experience, result or amount up to now.",
+      "ms": "have ever led = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “They asked me”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「They asked me」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"They asked me\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “They asked me”."
+     }
+    },
+    {
+     "text": "did I ever lead",
+     "meaning": {
+      "en": "did I ever lead = not a correct form here.",
+      "ja": "did I ever lead ＝ ここでは正しくない形。",
+      "ja_en": "did I ever lead = a form that is not correct here.",
+      "ms": "did I ever lead = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Inside another sentence, a question goes back to normal order: where it was.",
+      "ja": "文の中に入った質問は、ふつうの語順（where it was）に戻ります。",
+      "ja_en": "A question placed inside a sentence returns to the usual order (where it was).",
+      "ms": "Di dalam ayat lain, soalan kembali kepada susunan biasa: where it was."
+     }
+    }
+   ],
+   "rule": {
+    "en": "When you report words later, the verb usually moves one step back: will to would, has done to had done. A reported question has no question order.",
+    "ja": "後で人の言葉を伝えるとき、動詞はふつう1つ前の形になります（will → would, has done → had done）。中に入った質問は疑問文の語順にしません。",
+    "ja_en": "When conveying someone's words later, the verb usually becomes one form earlier (will to would, has done to had done). A question placed inside does not take question order.",
+    "ms": "Apabila melaporkan kata-kata kemudian, kata kerja biasanya berundur satu langkah: will kepada would, has done kepada had done. Soalan yang dilaporkan tidak menggunakan susunan soalan."
+   }
+  },
+  {
+   "id": "ta-15",
+   "type": "fix",
+   "band": 4,
+   "topic": "reported",
+   "context": "Looking back at a forecast",
+   "sentence": "The report in January warned that costs [will rise] by summer, and they did.",
+   "options": [
+    {
+     "text": "would rise",
+     "meaning": {
+      "en": "would rise = words about the future, reported later.",
+      "ja": "would rise ＝ 未来について言ったことを後で伝える場合。",
+      "ja_en": "would rise = when reporting later what someone said about the future.",
+      "ms": "would rise = kata-kata tentang masa hadapan yang dilaporkan kemudian."
+     },
+     "why": {
+      "en": "“and they did” points to words about the future, reported later, so use the form would.",
+      "ja": "「and they did」から、未来について言ったことを後で伝える場合だとわかります。wouldを使います。",
+      "ja_en": "From \"and they did\", we know it is when reporting later what someone said about the future. Use would.",
+      "ms": "“and they did” menunjukkan kata-kata tentang masa hadapan yang dilaporkan kemudian, jadi gunakan would."
+     }
+    },
+    {
+     "text": "rise",
+     "meaning": {
+      "en": "rise = something repeated, a fact or a state.",
+      "ja": "rise ＝ くり返すこと・事実・状態。",
+      "ja_en": "rise = something repeated, a fact or a state.",
+      "ms": "rise = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “and they did”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「and they did」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"and they did\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “and they did”."
+     }
+    },
+    {
+     "text": "have risen",
+     "meaning": {
+      "en": "have risen = the time up to now: experience, result or amount.",
+      "ja": "have risen ＝ 今までの経験・結果・量。",
+      "ja_en": "have risen = experience, result or amount up to now.",
+      "ms": "have risen = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “and they did”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「and they did」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"and they did\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “and they did”."
+     }
+    }
+   ],
+   "corrected": "The report in January warned that costs would rise by summer, and they did.",
+   "rule": {
+    "en": "When you report words later, the verb usually moves one step back: will to would, has done to had done. A reported question has no question order.",
+    "ja": "後で人の言葉を伝えるとき、動詞はふつう1つ前の形になります（will → would, has done → had done）。中に入った質問は疑問文の語順にしません。",
+    "ja_en": "When conveying someone's words later, the verb usually becomes one form earlier (will to would, has done to had done). A question placed inside does not take question order.",
+    "ms": "Apabila melaporkan kata-kata kemudian, kata kerja biasanya berundur satu langkah: will kepada would, has done kepada had done. Soalan yang dilaporkan tidak menggunakan susunan soalan."
+   }
+  },
+  {
+   "id": "ta-16",
+   "type": "choose",
+   "band": 3,
+   "topic": "unreal",
+   "context": "A long way to work",
+   "prompt": "I wish our office ___ nearer the station. It takes me an hour to get here.",
+   "options": [
+    {
+     "text": "were",
+     "meaning": {
+      "en": "were = something not true now, only imagined.",
+      "ja": "were ＝ 今の事実とちがう想像。",
+      "ja_en": "were = an imagining different from the present facts.",
+      "ms": "were = perkara yang tidak benar sekarang, hanya dibayangkan."
+     },
+     "why": {
+      "en": "“It takes me an hour” points to something not true now, only imagined, so use the past form.",
+      "ja": "「It takes me an hour」から、今の事実とちがう想像だとわかります。過去形を使います。",
+      "ja_en": "From \"It takes me an hour\", we know it is an imagining different from the present facts. Use the past form.",
+      "ms": "“It takes me an hour” menunjukkan perkara yang tidak benar sekarang, hanya dibayangkan, jadi gunakan bentuk past."
+     }
+    },
+    {
+     "text": "is",
+     "meaning": {
+      "en": "is = something repeated, a fact or a state.",
+      "ja": "is ＝ くり返すこと・事実・状態。",
+      "ja_en": "is = something repeated, a fact or a state.",
+      "ms": "is = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “It takes me an hour”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「It takes me an hour」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"It takes me an hour\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “It takes me an hour”."
+     }
+    },
+    {
+     "text": "will be",
+     "meaning": {
+      "en": "will be = a decision now, an offer, a promise or a prediction.",
+      "ja": "will be ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will be = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will be = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “It takes me an hour”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「It takes me an hour」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"It takes me an hour\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “It takes me an hour”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A past form here does not mean the past. It means \"not true\". I wish I knew = I don't know. I wish we had checked = we didn't check.",
+    "ja": "ここでの過去の形は、過去ではなく「事実とちがう」ことを表します。I wish I knew ＝ 知らない。I wish we had checked ＝ 確認しなかった。",
+    "ja_en": "The past form here expresses not the past but \"different from the facts\". I wish I knew = I don't know. I wish we had checked = we did not check.",
+    "ms": "Bentuk past di sini tidak bermaksud masa lampau. Ia bermaksud \"tidak benar\". I wish I knew = saya tidak tahu. I wish we had checked = kami tidak semak."
+   }
+  },
+  {
+   "id": "ta-17",
+   "type": "choose",
+   "band": 3,
+   "topic": "unreal",
+   "context": "A manual with no English pages",
+   "prompt": "I wish I ___ German. This manual is no use to me.",
+   "options": [
+    {
+     "text": "could read",
+     "meaning": {
+      "en": "could read = something not true now, only imagined.",
+      "ja": "could read ＝ 今の事実とちがう想像。",
+      "ja_en": "could read = an imagining different from the present facts.",
+      "ms": "could read = perkara yang tidak benar sekarang, hanya dibayangkan."
+     },
+     "why": {
+      "en": "“no use to me” points to something not true now, only imagined, so use the past form.",
+      "ja": "「no use to me」から、今の事実とちがう想像だとわかります。過去形を使います。",
+      "ja_en": "From \"no use to me\", we know it is an imagining different from the present facts. Use the past form.",
+      "ms": "“no use to me” menunjukkan perkara yang tidak benar sekarang, hanya dibayangkan, jadi gunakan bentuk past."
+     }
+    },
+    {
+     "text": "can read",
+     "meaning": {
+      "en": "can read = something repeated, a fact or a state.",
+      "ja": "can read ＝ くり返すこと・事実・状態。",
+      "ja_en": "can read = something repeated, a fact or a state.",
+      "ms": "can read = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “no use to me”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「no use to me」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"no use to me\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “no use to me”."
+     }
+    },
+    {
+     "text": "will read",
+     "meaning": {
+      "en": "will read = a decision now, an offer, a promise or a prediction.",
+      "ja": "will read ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will read = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will read = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “no use to me”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「no use to me」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"no use to me\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “no use to me”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A past form here does not mean the past. It means \"not true\". I wish I knew = I don't know. I wish we had checked = we didn't check.",
+    "ja": "ここでの過去の形は、過去ではなく「事実とちがう」ことを表します。I wish I knew ＝ 知らない。I wish we had checked ＝ 確認しなかった。",
+    "ja_en": "The past form here expresses not the past but \"different from the facts\". I wish I knew = I don't know. I wish we had checked = we did not check.",
+    "ms": "Bentuk past di sini tidak bermaksud masa lampau. Ia bermaksud \"tidak benar\". I wish I knew = saya tidak tahu. I wish we had checked = kami tidak semak."
+   }
+  },
+  {
+   "id": "ta-18",
+   "type": "fix",
+   "band": 3,
+   "topic": "unreal",
+   "context": "A question you can't answer",
+   "sentence": "I wish I [know] the reason, but nobody has told me.",
+   "options": [
+    {
+     "text": "knew",
+     "meaning": {
+      "en": "knew = something not true now, only imagined.",
+      "ja": "knew ＝ 今の事実とちがう想像。",
+      "ja_en": "knew = an imagining different from the present facts.",
+      "ms": "knew = perkara yang tidak benar sekarang, hanya dibayangkan."
+     },
+     "why": {
+      "en": "“nobody has told me” points to something not true now, only imagined, so use the past form.",
+      "ja": "「nobody has told me」から、今の事実とちがう想像だとわかります。過去形を使います。",
+      "ja_en": "From \"nobody has told me\", we know it is an imagining different from the present facts. Use the past form.",
+      "ms": "“nobody has told me” menunjukkan perkara yang tidak benar sekarang, hanya dibayangkan, jadi gunakan bentuk past."
+     }
+    },
+    {
+     "text": "have known",
+     "meaning": {
+      "en": "have known = the time up to now: experience, result or amount.",
+      "ja": "have known ＝ 今までの経験・結果・量。",
+      "ja_en": "have known = experience, result or amount up to now.",
+      "ms": "have known = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “nobody has told me”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「nobody has told me」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"nobody has told me\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “nobody has told me”."
+     }
+    },
+    {
+     "text": "will know",
+     "meaning": {
+      "en": "will know = a decision now, an offer, a promise or a prediction.",
+      "ja": "will know ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will know = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will know = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “nobody has told me”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「nobody has told me」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"nobody has told me\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “nobody has told me”."
+     }
+    }
+   ],
+   "corrected": "I wish I knew the reason, but nobody has told me.",
+   "rule": {
+    "en": "A past form here does not mean the past. It means \"not true\". I wish I knew = I don't know. I wish we had checked = we didn't check.",
+    "ja": "ここでの過去の形は、過去ではなく「事実とちがう」ことを表します。I wish I knew ＝ 知らない。I wish we had checked ＝ 確認しなかった。",
+    "ja_en": "The past form here expresses not the past but \"different from the facts\". I wish I knew = I don't know. I wish we had checked = we did not check.",
+    "ms": "Bentuk past di sini tidak bermaksud masa lampau. Ia bermaksud \"tidak benar\". I wish I knew = saya tidak tahu. I wish we had checked = kami tidak semak."
+   }
+  },
+  {
+   "id": "ta-19",
+   "type": "choose",
+   "band": 4,
+   "topic": "unreal",
+   "context": "A bad contract",
+   "prompt": "I wish we ___ the contract more carefully before we signed it.",
+   "options": [
+    {
+     "text": "had checked",
+     "meaning": {
+      "en": "had checked = a past we imagine differently.",
+      "ja": "had checked ＝ 過去の事実とちがう想像。",
+      "ja_en": "had checked = an imagining different from past facts.",
+      "ms": "had checked = masa lampau yang dibayangkan secara berbeza."
+     },
+     "why": {
+      "en": "“before we signed it” points to a past we imagine differently, so use the past perfect.",
+      "ja": "「before we signed it」から、過去の事実とちがう想像だとわかります。過去完了形を使います。",
+      "ja_en": "From \"before we signed it\", we know it is an imagining different from past facts. Use the past perfect.",
+      "ms": "“before we signed it” menunjukkan masa lampau yang dibayangkan secara berbeza, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "have checked",
+     "meaning": {
+      "en": "have checked = the time up to now: experience, result or amount.",
+      "ja": "have checked ＝ 今までの経験・結果・量。",
+      "ja_en": "have checked = experience, result or amount up to now.",
+      "ms": "have checked = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “before we signed it”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「before we signed it」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"before we signed it\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “before we signed it”."
+     }
+    },
+    {
+     "text": "check",
+     "meaning": {
+      "en": "check = something repeated, a fact or a state.",
+      "ja": "check ＝ くり返すこと・事実・状態。",
+      "ja_en": "check = something repeated, a fact or a state.",
+      "ms": "check = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “before we signed it”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「before we signed it」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"before we signed it\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “before we signed it”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A past form here does not mean the past. It means \"not true\". I wish I knew = I don't know. I wish we had checked = we didn't check.",
+    "ja": "ここでの過去の形は、過去ではなく「事実とちがう」ことを表します。I wish I knew ＝ 知らない。I wish we had checked ＝ 確認しなかった。",
+    "ja_en": "The past form here expresses not the past but \"different from the facts\". I wish I knew = I don't know. I wish we had checked = we did not check.",
+    "ms": "Bentuk past di sini tidak bermaksud masa lampau. Ia bermaksud \"tidak benar\". I wish I knew = saya tidak tahu. I wish we had checked = kami tidak semak."
+   }
+  },
+  {
+   "id": "ta-20",
+   "type": "choose",
+   "band": 4,
+   "topic": "unreal",
+   "context": "Asking a colleague to take a call",
+   "prompt": "I'd rather you ___ the client today. I'm too busy.",
+   "options": [
+    {
+     "text": "called",
+     "meaning": {
+      "en": "called = something not true now, only imagined.",
+      "ja": "called ＝ 今の事実とちがう想像。",
+      "ja_en": "called = an imagining different from the present facts.",
+      "ms": "called = perkara yang tidak benar sekarang, hanya dibayangkan."
+     },
+     "why": {
+      "en": "“I'd rather you” points to something not true now, only imagined, so use the past form.",
+      "ja": "「I'd rather you」から、今の事実とちがう想像だとわかります。過去形を使います。",
+      "ja_en": "From \"I'd rather you\", we know it is an imagining different from the present facts. Use the past form.",
+      "ms": "“I'd rather you” menunjukkan perkara yang tidak benar sekarang, hanya dibayangkan, jadi gunakan bentuk past."
+     }
+    },
+    {
+     "text": "will call",
+     "meaning": {
+      "en": "will call = a decision now, an offer, a promise or a prediction.",
+      "ja": "will call ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will call = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will call = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “I'd rather you”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「I'd rather you」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"I'd rather you\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “I'd rather you”."
+     }
+    },
+    {
+     "text": "are calling",
+     "meaning": {
+      "en": "are calling = something in progress now or around now.",
+      "ja": "are calling ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "are calling = something in progress now or these days.",
+      "ms": "are calling = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "The present continuous is for something in progress now or around now. That does not fit “I'd rather you”.",
+      "ja": "現在進行形は今、またはこのごろ進行中のことに使います。「I'd rather you」とは合いません。",
+      "ja_en": "The present continuous is used for something in progress now or these days. It does not fit \"I'd rather you\".",
+      "ms": "Present continuous digunakan untuk perkara yang sedang berlaku sekarang atau sekitar masa ini. Itu tidak sesuai dengan “I'd rather you”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A past form here does not mean the past. It means \"not true\". I wish I knew = I don't know. I wish we had checked = we didn't check.",
+    "ja": "ここでの過去の形は、過去ではなく「事実とちがう」ことを表します。I wish I knew ＝ 知らない。I wish we had checked ＝ 確認しなかった。",
+    "ja_en": "The past form here expresses not the past but \"different from the facts\". I wish I knew = I don't know. I wish we had checked = we did not check.",
+    "ms": "Bentuk past di sini tidak bermaksud masa lampau. Ia bermaksud \"tidak benar\". I wish I knew = saya tidak tahu. I wish we had checked = kami tidak semak."
+   }
+  },
+  {
+   "id": "ta-21",
+   "type": "fix",
+   "band": 4,
+   "topic": "unreal",
+   "context": "No rooms left for a visitor",
+   "sentence": "If only we [have booked] earlier! The hotel is full.",
+   "options": [
+    {
+     "text": "had booked",
+     "meaning": {
+      "en": "had booked = a past we imagine differently.",
+      "ja": "had booked ＝ 過去の事実とちがう想像。",
+      "ja_en": "had booked = an imagining different from past facts.",
+      "ms": "had booked = masa lampau yang dibayangkan secara berbeza."
+     },
+     "why": {
+      "en": "“The hotel is full” points to a past we imagine differently, so use the past perfect.",
+      "ja": "「The hotel is full」から、過去の事実とちがう想像だとわかります。過去完了形を使います。",
+      "ja_en": "From \"The hotel is full\", we know it is an imagining different from past facts. Use the past perfect.",
+      "ms": "“The hotel is full” menunjukkan masa lampau yang dibayangkan secara berbeza, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "book",
+     "meaning": {
+      "en": "book = something repeated, a fact or a state.",
+      "ja": "book ＝ くり返すこと・事実・状態。",
+      "ja_en": "book = something repeated, a fact or a state.",
+      "ms": "book = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “The hotel is full”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「The hotel is full」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"The hotel is full\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “The hotel is full”."
+     }
+    },
+    {
+     "text": "will book",
+     "meaning": {
+      "en": "will book = a decision now, an offer, a promise or a prediction.",
+      "ja": "will book ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will book = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will book = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “The hotel is full”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「The hotel is full」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"The hotel is full\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “The hotel is full”."
+     }
+    }
+   ],
+   "corrected": "If only we had booked earlier! The hotel is full.",
+   "rule": {
+    "en": "A past form here does not mean the past. It means \"not true\". I wish I knew = I don't know. I wish we had checked = we didn't check.",
+    "ja": "ここでの過去の形は、過去ではなく「事実とちがう」ことを表します。I wish I knew ＝ 知らない。I wish we had checked ＝ 確認しなかった。",
+    "ja_en": "The past form here expresses not the past but \"different from the facts\". I wish I knew = I don't know. I wish we had checked = we did not check.",
+    "ms": "Bentuk past di sini tidak bermaksud masa lampau. Ia bermaksud \"tidak benar\". I wish I knew = saya tidak tahu. I wish we had checked = kami tidak semak."
+   }
+  },
+  {
+   "id": "ta-22",
+   "type": "choose",
+   "band": 4,
+   "topic": "unreal",
+   "context": "Talking about a very confident new colleague",
+   "prompt": "Dan talks as if he ___ the company, but he only joined in May.",
+   "options": [
+    {
+     "text": "owned",
+     "meaning": {
+      "en": "owned = something not true now, only imagined.",
+      "ja": "owned ＝ 今の事実とちがう想像。",
+      "ja_en": "owned = an imagining different from the present facts.",
+      "ms": "owned = perkara yang tidak benar sekarang, hanya dibayangkan."
+     },
+     "why": {
+      "en": "“he only joined in May” points to something not true now, only imagined, so use the past form.",
+      "ja": "「he only joined in May」から、今の事実とちがう想像だとわかります。過去形を使います。",
+      "ja_en": "From \"he only joined in May\", we know it is an imagining different from the present facts. Use the past form.",
+      "ms": "“he only joined in May” menunjukkan perkara yang tidak benar sekarang, hanya dibayangkan, jadi gunakan bentuk past."
+     }
+    },
+    {
+     "text": "will own",
+     "meaning": {
+      "en": "will own = a decision now, an offer, a promise or a prediction.",
+      "ja": "will own ＝ その場の決定・申し出・約束・予想。",
+      "ja_en": "will own = a decision on the spot, an offer, a promise, a prediction.",
+      "ms": "will own = keputusan pada masa itu, tawaran, janji atau ramalan."
+     },
+     "why": {
+      "en": "The future with will is for a decision now, an offer, a promise or a prediction. That does not fit “he only joined in May”.",
+      "ja": "will の未来形はその場の決定・申し出・約束・予想に使います。「he only joined in May」とは合いません。",
+      "ja_en": "The future form with will is used for a decision on the spot, an offer, a promise, a prediction. It does not fit \"he only joined in May\".",
+      "ms": "Will digunakan untuk keputusan pada masa itu, tawaran, janji atau ramalan. Itu tidak sesuai dengan “he only joined in May”."
+     }
+    },
+    {
+     "text": "owning",
+     "meaning": {
+      "en": "owning = not a correct form here.",
+      "ja": "owning ＝ ここでは正しくない形。",
+      "ja_en": "owning = a form that is not correct here.",
+      "ms": "owning = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "An -ing form needs am, is, are, was, were or been before it.",
+      "ja": "-ing の形の前には am, is, are, was, were, been のどれかが必要です。",
+      "ja_en": "Before an -ing form you need one of am, is, are, was, were, been.",
+      "ms": "Bentuk -ing memerlukan am, is, are, was, were atau been sebelumnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A past form here does not mean the past. It means \"not true\". I wish I knew = I don't know. I wish we had checked = we didn't check.",
+    "ja": "ここでの過去の形は、過去ではなく「事実とちがう」ことを表します。I wish I knew ＝ 知らない。I wish we had checked ＝ 確認しなかった。",
+    "ja_en": "The past form here expresses not the past but \"different from the facts\". I wish I knew = I don't know. I wish we had checked = we did not check.",
+    "ms": "Bentuk past di sini tidak bermaksud masa lampau. Ia bermaksud \"tidak benar\". I wish I knew = saya tidak tahu. I wish we had checked = kami tidak semak."
+   }
+  },
+  {
+   "id": "ta-23",
+   "type": "build",
+   "band": 4,
+   "topic": "unreal",
+   "context": "Keeping a price secret",
+   "target": "I'd rather you didn't mention the price yet.",
+   "distractors": [
+    "don't"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "A past form here does not mean the past. It means \"not true\". I wish I knew = I don't know. I wish we had checked = we didn't check.",
+    "ja": "ここでの過去の形は、過去ではなく「事実とちがう」ことを表します。I wish I knew ＝ 知らない。I wish we had checked ＝ 確認しなかった。",
+    "ja_en": "The past form here expresses not the past but \"different from the facts\". I wish I knew = I don't know. I wish we had checked = we did not check.",
+    "ms": "Bentuk past di sini tidak bermaksud masa lampau. Ia bermaksud \"tidak benar\". I wish I knew = saya tidak tahu. I wish we had checked = kami tidak semak."
+   }
+  },
+  {
+   "id": "ta-24",
+   "type": "choose",
+   "band": 3,
+   "topic": "polite",
+   "context": "Asking a busy manager for time",
+   "prompt": "I ___ if you could spare ten minutes this afternoon.",
+   "options": [
+    {
+     "text": "was wondering",
+     "meaning": {
+      "en": "was wondering = a polite, softer request about now.",
+      "ja": "was wondering ＝ 今のことを、ていねいにやわらかくたずねる場合。",
+      "ja_en": "was wondering = when asking about something now politely and softly.",
+      "ms": "was wondering = permintaan sekarang yang sopan dan lebih lembut."
+     },
+     "why": {
+      "en": "“if you could” points to a polite, softer request about now, so use the softer past form.",
+      "ja": "「if you could」から、今のことを、ていねいにやわらかくたずねる場合だとわかります。ていねいな過去の形を使います。",
+      "ja_en": "From \"if you could\", we know it is when asking about something now politely and softly. Use the polite past form.",
+      "ms": "“if you could” menunjukkan permintaan sekarang yang sopan dan lebih lembut, jadi gunakan bentuk past yang lebih lembut."
+     }
+    },
+    {
+     "text": "am wonder",
+     "meaning": {
+      "en": "am wonder = not a correct form here.",
+      "ja": "am wonder ＝ ここでは正しくない形。",
+      "ja_en": "am wonder = a form that is not correct here.",
+      "ms": "am wonder = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    },
+    {
+     "text": "wondering",
+     "meaning": {
+      "en": "wondering = not a correct form here.",
+      "ja": "wondering ＝ ここでは正しくない形。",
+      "ja_en": "wondering = a form that is not correct here.",
+      "ms": "wondering = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "An -ing form needs am, is, are, was, were or been before it.",
+      "ja": "-ing の形の前には am, is, are, was, were, been のどれかが必要です。",
+      "ja_en": "Before an -ing form you need one of am, is, are, was, were, been.",
+      "ms": "Bentuk -ing memerlukan am, is, are, was, were atau been sebelumnya."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A past form can make a request softer: I was wondering, I wanted to ask, did you have ... in mind. The time is still now.",
+    "ja": "過去の形を使うと、依頼がやわらかくなります（I was wondering, I wanted to ask, did you have ... in mind）。話しているのは今のことです。",
+    "ja_en": "Using past forms makes a request softer (I was wondering, I wanted to ask, did you have ... in mind). It is about now.",
+    "ms": "Bentuk past boleh melembutkan permintaan: I was wondering, I wanted to ask, did you have ... in mind. Masanya tetap sekarang."
+   }
+  },
+  {
+   "id": "ta-25",
+   "type": "choose",
+   "band": 3,
+   "topic": "polite",
+   "context": "Calling a restaurant about a client dinner",
+   "prompt": "Hello. I ___ to ask about your private rooms.",
+   "options": [
+    {
+     "text": "wanted",
+     "meaning": {
+      "en": "wanted = a polite, softer request about now.",
+      "ja": "wanted ＝ 今のことを、ていねいにやわらかくたずねる場合。",
+      "ja_en": "wanted = when asking about something now politely and softly.",
+      "ms": "wanted = permintaan sekarang yang sopan dan lebih lembut."
+     },
+     "why": {
+      "en": "“to ask about” points to a polite, softer request about now, so use the softer past form.",
+      "ja": "「to ask about」から、今のことを、ていねいにやわらかくたずねる場合だとわかります。ていねいな過去の形を使います。",
+      "ja_en": "From \"to ask about\", we know it is when asking about something now politely and softly. Use the polite past form.",
+      "ms": "“to ask about” menunjukkan permintaan sekarang yang sopan dan lebih lembut, jadi gunakan bentuk past yang lebih lembut."
+     }
+    },
+    {
+     "text": "wanting",
+     "meaning": {
+      "en": "wanting = not a correct form here.",
+      "ja": "wanting ＝ ここでは正しくない形。",
+      "ja_en": "wanting = a form that is not correct here.",
+      "ms": "wanting = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "An -ing form needs am, is, are, was, were or been before it.",
+      "ja": "-ing の形の前には am, is, are, was, were, been のどれかが必要です。",
+      "ja_en": "Before an -ing form you need one of am, is, are, was, were, been.",
+      "ms": "Bentuk -ing memerlukan am, is, are, was, were atau been sebelumnya."
+     }
+    },
+    {
+     "text": "am want",
+     "meaning": {
+      "en": "am want = not a correct form here.",
+      "ja": "am want ＝ ここでは正しくない形。",
+      "ja_en": "am want = a form that is not correct here.",
+      "ms": "am want = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A past form can make a request softer: I was wondering, I wanted to ask, did you have ... in mind. The time is still now.",
+    "ja": "過去の形を使うと、依頼がやわらかくなります（I was wondering, I wanted to ask, did you have ... in mind）。話しているのは今のことです。",
+    "ja_en": "Using past forms makes a request softer (I was wondering, I wanted to ask, did you have ... in mind). It is about now.",
+    "ms": "Bentuk past boleh melembutkan permintaan: I was wondering, I wanted to ask, did you have ... in mind. Masanya tetap sekarang."
+   }
+  },
+  {
+   "id": "ta-26",
+   "type": "fix",
+   "band": 3,
+   "topic": "polite",
+   "context": "Following up on an order",
+   "sentence": "I was [wonder] if you had any news about the order.",
+   "options": [
+    {
+     "text": "wondering",
+     "meaning": {
+      "en": "wondering = a polite, softer request about now.",
+      "ja": "wondering ＝ 今のことを、ていねいにやわらかくたずねる場合。",
+      "ja_en": "wondering = when asking about something now politely and softly.",
+      "ms": "wondering = permintaan sekarang yang sopan dan lebih lembut."
+     },
+     "why": {
+      "en": "After “I was”, use the -ing form.",
+      "ja": "「I was」の後は -ing の形を使います。",
+      "ja_en": "After \"I was\", use the -ing form.",
+      "ms": "Selepas “I was”, gunakan bentuk -ing."
+     }
+    },
+    {
+     "text": "wondered",
+     "meaning": {
+      "en": "wondered = not a correct form here.",
+      "ja": "wondered ＝ ここでは正しくない形。",
+      "ja_en": "wondered = a form that is not correct here.",
+      "ms": "wondered = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "This place needs the -ing form.",
+      "ja": "ここには -ing の形が必要です。",
+      "ja_en": "The -ing form is needed here.",
+      "ms": "Tempat ini memerlukan bentuk -ing."
+     }
+    },
+    {
+     "text": "wonders",
+     "meaning": {
+      "en": "wonders = not a correct form here.",
+      "ja": "wonders ＝ ここでは正しくない形。",
+      "ja_en": "wonders = a form that is not correct here.",
+      "ms": "wonders = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "This place needs the -ing form.",
+      "ja": "ここには -ing の形が必要です。",
+      "ja_en": "The -ing form is needed here.",
+      "ms": "Tempat ini memerlukan bentuk -ing."
+     }
+    }
+   ],
+   "corrected": "I was wondering if you had any news about the order.",
+   "rule": {
+    "en": "A past form can make a request softer: I was wondering, I wanted to ask, did you have ... in mind. The time is still now.",
+    "ja": "過去の形を使うと、依頼がやわらかくなります（I was wondering, I wanted to ask, did you have ... in mind）。話しているのは今のことです。",
+    "ja_en": "Using past forms makes a request softer (I was wondering, I wanted to ask, did you have ... in mind). It is about now.",
+    "ms": "Bentuk past boleh melembutkan permintaan: I was wondering, I wanted to ask, did you have ... in mind. Masanya tetap sekarang."
+   }
+  },
+  {
+   "id": "ta-27",
+   "type": "build",
+   "band": 3,
+   "topic": "polite",
+   "context": "Asking a colleague to look at your work",
+   "target": "I was hoping you could check my slides.",
+   "distractors": [
+    "hope"
+   ],
+   "direction": "front",
+   "rule": {
+    "en": "A past form can make a request softer: I was wondering, I wanted to ask, did you have ... in mind. The time is still now.",
+    "ja": "過去の形を使うと、依頼がやわらかくなります（I was wondering, I wanted to ask, did you have ... in mind）。話しているのは今のことです。",
+    "ja_en": "Using past forms makes a request softer (I was wondering, I wanted to ask, did you have ... in mind). It is about now.",
+    "ms": "Bentuk past boleh melembutkan permintaan: I was wondering, I wanted to ask, did you have ... in mind. Masanya tetap sekarang."
+   }
+  },
+  {
+   "id": "ta-28",
+   "type": "choose",
+   "band": 4,
+   "topic": "polite",
+   "context": "Asking a client for more time",
+   "prompt": "We ___ that we could move the deadline to the 20th, if that suits you.",
+   "options": [
+    {
+     "text": "were hoping",
+     "meaning": {
+      "en": "were hoping = a polite, softer request about now.",
+      "ja": "were hoping ＝ 今のことを、ていねいにやわらかくたずねる場合。",
+      "ja_en": "were hoping = when asking about something now politely and softly.",
+      "ms": "were hoping = permintaan sekarang yang sopan dan lebih lembut."
+     },
+     "why": {
+      "en": "“if that suits you” points to a polite, softer request about now, so use the softer past form.",
+      "ja": "「if that suits you」から、今のことを、ていねいにやわらかくたずねる場合だとわかります。ていねいな過去の形を使います。",
+      "ja_en": "From \"if that suits you\", we know it is when asking about something now politely and softly. Use the polite past form.",
+      "ms": "“if that suits you” menunjukkan permintaan sekarang yang sopan dan lebih lembut, jadi gunakan bentuk past yang lebih lembut."
+     }
+    },
+    {
+     "text": "hoping",
+     "meaning": {
+      "en": "hoping = not a correct form here.",
+      "ja": "hoping ＝ ここでは正しくない形。",
+      "ja_en": "hoping = a form that is not correct here.",
+      "ms": "hoping = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "An -ing form needs am, is, are, was, were or been before it.",
+      "ja": "-ing の形の前には am, is, are, was, were, been のどれかが必要です。",
+      "ja_en": "Before an -ing form you need one of am, is, are, was, were, been.",
+      "ms": "Bentuk -ing memerlukan am, is, are, was, were atau been sebelumnya."
+     }
+    },
+    {
+     "text": "were hope",
+     "meaning": {
+      "en": "were hope = not a correct form here.",
+      "ja": "were hope ＝ ここでは正しくない形。",
+      "ja_en": "were hope = a form that is not correct here.",
+      "ms": "were hope = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A past form can make a request softer: I was wondering, I wanted to ask, did you have ... in mind. The time is still now.",
+    "ja": "過去の形を使うと、依頼がやわらかくなります（I was wondering, I wanted to ask, did you have ... in mind）。話しているのは今のことです。",
+    "ja_en": "Using past forms makes a request softer (I was wondering, I wanted to ask, did you have ... in mind). It is about now.",
+    "ms": "Bentuk past boleh melembutkan permintaan: I was wondering, I wanted to ask, did you have ... in mind. Masanya tetap sekarang."
+   }
+  },
+  {
+   "id": "ta-29",
+   "type": "choose",
+   "band": 4,
+   "topic": "polite",
+   "context": "Starting to talk about price",
+   "prompt": "___ any particular price in mind?",
+   "options": [
+    {
+     "text": "Did you have",
+     "meaning": {
+      "en": "Did you have = a polite, softer request about now.",
+      "ja": "Did you have ＝ 今のことを、ていねいにやわらかくたずねる場合。",
+      "ja_en": "Did you have = when asking about something now politely and softly.",
+      "ms": "Did you have = permintaan sekarang yang sopan dan lebih lembut."
+     },
+     "why": {
+      "en": "“in mind” points to a polite, softer request about now, so use the softer past form.",
+      "ja": "「in mind」から、今のことを、ていねいにやわらかくたずねる場合だとわかります。ていねいな過去の形を使います。",
+      "ja_en": "From \"in mind\", we know it is when asking about something now politely and softly. Use the polite past form.",
+      "ms": "“in mind” menunjukkan permintaan sekarang yang sopan dan lebih lembut, jadi gunakan bentuk past yang lebih lembut."
+     }
+    },
+    {
+     "text": "Did you had",
+     "meaning": {
+      "en": "Did you had = not a correct form here.",
+      "ja": "Did you had ＝ ここでは正しくない形。",
+      "ja_en": "Did you had = a form that is not correct here.",
+      "ms": "Did you had = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After did, the verb stays plain: did have, not did had.",
+      "ja": "did の後は動詞の原形です（did had ではなく did have）。",
+      "ja_en": "After did comes the plain verb (did have, not did had).",
+      "ms": "Selepas did, kata kerja kekal dasar: did have, bukan did had."
+     }
+    },
+    {
+     "text": "Are you have",
+     "meaning": {
+      "en": "Are you have = not a correct form here.",
+      "ja": "Are you have ＝ ここでは正しくない形。",
+      "ja_en": "Are you have = a form that is not correct here.",
+      "ms": "Are you have = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A past form can make a request softer: I was wondering, I wanted to ask, did you have ... in mind. The time is still now.",
+    "ja": "過去の形を使うと、依頼がやわらかくなります（I was wondering, I wanted to ask, did you have ... in mind）。話しているのは今のことです。",
+    "ja_en": "Using past forms makes a request softer (I was wondering, I wanted to ask, did you have ... in mind). It is about now.",
+    "ms": "Bentuk past boleh melembutkan permintaan: I was wondering, I wanted to ask, did you have ... in mind. Masanya tetap sekarang."
+   }
+  },
+  {
+   "id": "ta-30",
+   "type": "fix",
+   "band": 4,
+   "topic": "polite",
+   "context": "Planning a client event",
+   "sentence": "How many people [you were thinking] of inviting?",
+   "options": [
+    {
+     "text": "were you thinking",
+     "meaning": {
+      "en": "were you thinking = a polite, softer request about now.",
+      "ja": "were you thinking ＝ 今のことを、ていねいにやわらかくたずねる場合。",
+      "ja_en": "were you thinking = when asking about something now politely and softly.",
+      "ms": "were you thinking = permintaan sekarang yang sopan dan lebih lembut."
+     },
+     "why": {
+      "en": "“How many people” points to a polite, softer request about now, so use the softer past form.",
+      "ja": "「How many people」から、今のことを、ていねいにやわらかくたずねる場合だとわかります。ていねいな過去の形を使います。",
+      "ja_en": "From \"How many people\", we know it is when asking about something now politely and softly. Use the polite past form.",
+      "ms": "“How many people” menunjukkan permintaan sekarang yang sopan dan lebih lembut, jadi gunakan bentuk past yang lebih lembut."
+     }
+    },
+    {
+     "text": "are you think",
+     "meaning": {
+      "en": "are you think = not a correct form here.",
+      "ja": "are you think ＝ ここでは正しくない形。",
+      "ja_en": "are you think = a form that is not correct here.",
+      "ms": "are you think = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    },
+    {
+     "text": "did you thinking",
+     "meaning": {
+      "en": "did you thinking = not a correct form here.",
+      "ja": "did you thinking ＝ ここでは正しくない形。",
+      "ja_en": "did you thinking = a form that is not correct here.",
+      "ms": "did you thinking = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "After did, the verb stays plain: did have, not did had.",
+      "ja": "did の後は動詞の原形です（did had ではなく did have）。",
+      "ja_en": "After did comes the plain verb (did have, not did had).",
+      "ms": "Selepas did, kata kerja kekal dasar: did have, bukan did had."
+     }
+    }
+   ],
+   "corrected": "How many people were you thinking of inviting?",
+   "rule": {
+    "en": "A past form can make a request softer: I was wondering, I wanted to ask, did you have ... in mind. The time is still now.",
+    "ja": "過去の形を使うと、依頼がやわらかくなります（I was wondering, I wanted to ask, did you have ... in mind）。話しているのは今のことです。",
+    "ja_en": "Using past forms makes a request softer (I was wondering, I wanted to ask, did you have ... in mind). It is about now.",
+    "ms": "Bentuk past boleh melembutkan permintaan: I was wondering, I wanted to ask, did you have ... in mind. Masanya tetap sekarang."
+   }
+  },
+  {
+   "id": "ta-31",
+   "type": "choose",
+   "band": 3,
+   "topic": "story",
+   "context": "Incident report: what happened",
+   "prompt": "At 10.15 a forklift ___ a shelf while the driver was reversing.",
+   "options": [
+    {
+     "text": "hit",
+     "meaning": {
+      "en": "hit = something finished at a past time.",
+      "ja": "hit ＝ 過去のある時に終わったこと。",
+      "ja_en": "hit = something that finished at some time in the past.",
+      "ms": "hit = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "“At 10.15” points to something finished at a past time, so use the past simple.",
+      "ja": "「At 10.15」から、過去のある時に終わったことだとわかります。過去形を使います。",
+      "ja_en": "From \"At 10.15\", we know it is something that finished at some time in the past. Use the past tense.",
+      "ms": "“At 10.15” menunjukkan perkara yang tamat pada masa lampau, jadi gunakan past simple."
+     }
+    },
+    {
+     "text": "has hit",
+     "meaning": {
+      "en": "has hit = the time up to now: experience, result or amount.",
+      "ja": "has hit ＝ 今までの経験・結果・量。",
+      "ja_en": "has hit = experience, result or amount up to now.",
+      "ms": "has hit = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “At 10.15”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「At 10.15」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"At 10.15\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “At 10.15”."
+     }
+    },
+    {
+     "text": "hits",
+     "meaning": {
+      "en": "hits = something repeated, a fact or a state.",
+      "ja": "hits ＝ くり返すこと・事実・状態。",
+      "ja_en": "hits = something repeated, a fact or a state.",
+      "ms": "hits = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “At 10.15”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「At 10.15」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"At 10.15\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “At 10.15”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A report moves between tenses: what happened (past simple), what came before it (had done), what has changed since (has done), and what comes next (will).",
+    "ja": "報告では時制が変わります。起きたこと（過去形）、その前のこと（had done）、その後変わったこと（has done）、次にすること（will）です。",
+    "ja_en": "In a report the tenses change: what happened (past tense), what was before it (had done), what has changed since (has done), what to do next (will).",
+    "ms": "Laporan bergerak antara kala: apa yang berlaku (past simple), apa yang berlaku sebelumnya (had done), apa yang berubah sejak itu (has done), dan apa seterusnya (will)."
+   }
+  },
+  {
+   "id": "ta-32",
+   "type": "choose",
+   "band": 3,
+   "topic": "story",
+   "context": "Incident report: the reason",
+   "prompt": "The driver ___ the shelf because boxes were blocking the view.",
+   "options": [
+    {
+     "text": "hadn't seen",
+     "meaning": {
+      "en": "hadn't seen = something finished before another past moment.",
+      "ja": "hadn't seen ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "hadn't seen = something finished before some time in the past.",
+      "ms": "hadn't seen = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "“were blocking” points to something finished before another past moment, so use the past perfect.",
+      "ja": "「were blocking」から、過去のある時より前に終わっていたことだとわかります。過去完了形を使います。",
+      "ja_en": "From \"were blocking\", we know it is something finished before some time in the past. Use the past perfect.",
+      "ms": "“were blocking” menunjukkan perkara yang selesai sebelum satu masa lampau yang lain, jadi gunakan past perfect."
+     }
+    },
+    {
+     "text": "hasn't seen",
+     "meaning": {
+      "en": "hasn't seen = the time up to now: experience, result or amount.",
+      "ja": "hasn't seen ＝ 今までの経験・結果・量。",
+      "ja_en": "hasn't seen = experience, result or amount up to now.",
+      "ms": "hasn't seen = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “were blocking”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「were blocking」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"were blocking\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “were blocking”."
+     }
+    },
+    {
+     "text": "doesn't see",
+     "meaning": {
+      "en": "doesn't see = something repeated, a fact or a state.",
+      "ja": "doesn't see ＝ くり返すこと・事実・状態。",
+      "ja_en": "doesn't see = something repeated, a fact or a state.",
+      "ms": "doesn't see = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “were blocking”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「were blocking」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"were blocking\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “were blocking”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A report moves between tenses: what happened (past simple), what came before it (had done), what has changed since (has done), and what comes next (will).",
+    "ja": "報告では時制が変わります。起きたこと（過去形）、その前のこと（had done）、その後変わったこと（has done）、次にすること（will）です。",
+    "ja_en": "In a report the tenses change: what happened (past tense), what was before it (had done), what has changed since (has done), what to do next (will).",
+    "ms": "Laporan bergerak antara kala: apa yang berlaku (past simple), apa yang berlaku sebelumnya (had done), apa yang berubah sejak itu (has done), dan apa seterusnya (will)."
+   }
+  },
+  {
+   "id": "ta-33",
+   "type": "choose",
+   "band": 3,
+   "topic": "story",
+   "context": "Incident report: what was done",
+   "prompt": "Since the accident, all drivers ___ a short safety course.",
+   "options": [
+    {
+     "text": "have taken",
+     "meaning": {
+      "en": "have taken = the time up to now: experience, result or amount.",
+      "ja": "have taken ＝ 今までの経験・結果・量。",
+      "ja_en": "have taken = experience, result or amount up to now.",
+      "ms": "have taken = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "“Since the accident” points to the time up to now: experience, result or amount, so use the present perfect.",
+      "ja": "「Since the accident」から、今までの経験・結果・量だとわかります。現在完了形を使います。",
+      "ja_en": "From \"Since the accident\", we know it is experience, result or amount up to now. Use the present perfect.",
+      "ms": "“Since the accident” menunjukkan masa hingga sekarang: pengalaman, hasil atau jumlah, jadi gunakan present perfect."
+     }
+    },
+    {
+     "text": "take",
+     "meaning": {
+      "en": "take = something repeated, a fact or a state.",
+      "ja": "take ＝ くり返すこと・事実・状態。",
+      "ja_en": "take = something repeated, a fact or a state.",
+      "ms": "take = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “Since the accident”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「Since the accident」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"Since the accident\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “Since the accident”."
+     }
+    },
+    {
+     "text": "had taken",
+     "meaning": {
+      "en": "had taken = something finished before another past moment.",
+      "ja": "had taken ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had taken = something finished before some time in the past.",
+      "ms": "had taken = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "The past perfect is for something finished before another past moment. That does not fit “Since the accident”.",
+      "ja": "過去完了形は過去のある時より前に終わっていたことに使います。「Since the accident」とは合いません。",
+      "ja_en": "The past perfect is used for something finished before some time in the past. It does not fit \"Since the accident\".",
+      "ms": "Past perfect digunakan untuk perkara yang selesai sebelum satu masa lampau yang lain. Itu tidak sesuai dengan “Since the accident”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A report moves between tenses: what happened (past simple), what came before it (had done), what has changed since (has done), and what comes next (will).",
+    "ja": "報告では時制が変わります。起きたこと（過去形）、その前のこと（had done）、その後変わったこと（has done）、次にすること（will）です。",
+    "ja_en": "In a report the tenses change: what happened (past tense), what was before it (had done), what has changed since (has done), what to do next (will).",
+    "ms": "Laporan bergerak antara kala: apa yang berlaku (past simple), apa yang berlaku sebelumnya (had done), apa yang berubah sejak itu (has done), dan apa seterusnya (will)."
+   }
+  },
+  {
+   "id": "ta-34",
+   "type": "choose",
+   "band": 4,
+   "topic": "story",
+   "context": "Incident report: work going on",
+   "prompt": "We ___ the floor plan this week, and the new one will be ready on Friday.",
+   "options": [
+    {
+     "text": "are changing",
+     "meaning": {
+      "en": "are changing = something in progress now or around now.",
+      "ja": "are changing ＝ 今、またはこのごろ進行中のこと。",
+      "ja_en": "are changing = something in progress now or these days.",
+      "ms": "are changing = perkara yang sedang berlaku sekarang atau sekitar masa ini."
+     },
+     "why": {
+      "en": "“this week” points to something in progress now or around now, so use the present continuous.",
+      "ja": "「this week」から、今、またはこのごろ進行中のことだとわかります。現在進行形を使います。",
+      "ja_en": "From \"this week\", we know it is something in progress now or these days. Use the present continuous.",
+      "ms": "“this week” menunjukkan perkara yang sedang berlaku sekarang atau sekitar masa ini, jadi gunakan present continuous."
+     }
+    },
+    {
+     "text": "had changed",
+     "meaning": {
+      "en": "had changed = something finished before another past moment.",
+      "ja": "had changed ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had changed = something finished before some time in the past.",
+      "ms": "had changed = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "The past perfect is for something finished before another past moment. That does not fit “this week”.",
+      "ja": "過去完了形は過去のある時より前に終わっていたことに使います。「this week」とは合いません。",
+      "ja_en": "The past perfect is used for something finished before some time in the past. It does not fit \"this week\".",
+      "ms": "Past perfect digunakan untuk perkara yang selesai sebelum satu masa lampau yang lain. Itu tidak sesuai dengan “this week”."
+     }
+    },
+    {
+     "text": "were changed",
+     "meaning": {
+      "en": "were changed = not a correct form here.",
+      "ja": "were changed ＝ ここでは正しくない形。",
+      "ja_en": "were changed = a form that is not correct here.",
+      "ms": "were changed = bentuk yang tidak betul di sini."
+     },
+     "why": {
+      "en": "Am, is and are do not go straight before a plain verb.",
+      "ja": "am, is, are のすぐ後に動詞の原形は来ません。",
+      "ja_en": "A plain verb does not come right after am, is, are.",
+      "ms": "Am, is dan are tidak diikuti terus oleh kata kerja dasar."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A report moves between tenses: what happened (past simple), what came before it (had done), what has changed since (has done), and what comes next (will).",
+    "ja": "報告では時制が変わります。起きたこと（過去形）、その前のこと（had done）、その後変わったこと（has done）、次にすること（will）です。",
+    "ja_en": "In a report the tenses change: what happened (past tense), what was before it (had done), what has changed since (has done), what to do next (will).",
+    "ms": "Laporan bergerak antara kala: apa yang berlaku (past simple), apa yang berlaku sebelumnya (had done), apa yang berubah sejak itu (has done), dan apa seterusnya (will)."
+   }
+  },
+  {
+   "id": "ta-35",
+   "type": "choose",
+   "band": 4,
+   "topic": "story",
+   "context": "Incident report: the next step",
+   "prompt": "By the next inspection, we ___ mirrors at every corner.",
+   "options": [
+    {
+     "text": "will have fitted",
+     "meaning": {
+      "en": "will have fitted = something finished before a future moment.",
+      "ja": "will have fitted ＝ 未来のある時までに終わっていること。",
+      "ja_en": "will have fitted = something finished by some time in the future.",
+      "ms": "will have fitted = perkara yang selesai sebelum satu masa hadapan."
+     },
+     "why": {
+      "en": "“By the next inspection” points to something finished before a future moment, so use the future perfect.",
+      "ja": "「By the next inspection」から、未来のある時までに終わっていることだとわかります。未来完了形を使います。",
+      "ja_en": "From \"By the next inspection\", we know it is something finished by some time in the future. Use the future perfect.",
+      "ms": "“By the next inspection” menunjukkan perkara yang selesai sebelum satu masa hadapan, jadi gunakan future perfect."
+     }
+    },
+    {
+     "text": "have fitted",
+     "meaning": {
+      "en": "have fitted = the time up to now: experience, result or amount.",
+      "ja": "have fitted ＝ 今までの経験・結果・量。",
+      "ja_en": "have fitted = experience, result or amount up to now.",
+      "ms": "have fitted = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "The present perfect is for the time up to now: experience, result or amount. That does not fit “By the next inspection”.",
+      "ja": "現在完了形は今までの経験・結果・量に使います。「By the next inspection」とは合いません。",
+      "ja_en": "The present perfect is used for experience, result or amount up to now. It does not fit \"By the next inspection\".",
+      "ms": "Present perfect digunakan untuk masa hingga sekarang: pengalaman, hasil atau jumlah. Itu tidak sesuai dengan “By the next inspection”."
+     }
+    },
+    {
+     "text": "fitted",
+     "meaning": {
+      "en": "fitted = something finished at a past time.",
+      "ja": "fitted ＝ 過去のある時に終わったこと。",
+      "ja_en": "fitted = something that finished at some time in the past.",
+      "ms": "fitted = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "The past simple is for something finished at a past time. That does not fit “By the next inspection”.",
+      "ja": "過去形は過去のある時に終わったことに使います。「By the next inspection」とは合いません。",
+      "ja_en": "The past tense is used for something that finished at some time in the past. It does not fit \"By the next inspection\".",
+      "ms": "Past simple digunakan untuk perkara yang tamat pada masa lampau. Itu tidak sesuai dengan “By the next inspection”."
+     }
+    }
+   ],
+   "rule": {
+    "en": "A report moves between tenses: what happened (past simple), what came before it (had done), what has changed since (has done), and what comes next (will).",
+    "ja": "報告では時制が変わります。起きたこと（過去形）、その前のこと（had done）、その後変わったこと（has done）、次にすること（will）です。",
+    "ja_en": "In a report the tenses change: what happened (past tense), what was before it (had done), what has changed since (has done), what to do next (will).",
+    "ms": "Laporan bergerak antara kala: apa yang berlaku (past simple), apa yang berlaku sebelumnya (had done), apa yang berubah sejak itu (has done), dan apa seterusnya (will)."
+   }
+  },
+  {
+   "id": "ta-36",
+   "type": "fix",
+   "band": 4,
+   "topic": "story",
+   "context": "Company profile: the beginning",
+   "sentence": "The company [has opened] its first store in 1998 and has grown every year since.",
+   "options": [
+    {
+     "text": "opened",
+     "meaning": {
+      "en": "opened = something finished at a past time.",
+      "ja": "opened ＝ 過去のある時に終わったこと。",
+      "ja_en": "opened = something that finished at some time in the past.",
+      "ms": "opened = perkara yang tamat pada masa lampau."
+     },
+     "why": {
+      "en": "“in 1998” points to something finished at a past time, so use the past simple.",
+      "ja": "「in 1998」から、過去のある時に終わったことだとわかります。過去形を使います。",
+      "ja_en": "From \"in 1998\", we know it is something that finished at some time in the past. Use the past tense.",
+      "ms": "“in 1998” menunjukkan perkara yang tamat pada masa lampau, jadi gunakan past simple."
+     }
+    },
+    {
+     "text": "opens",
+     "meaning": {
+      "en": "opens = something repeated, a fact or a state.",
+      "ja": "opens ＝ くり返すこと・事実・状態。",
+      "ja_en": "opens = something repeated, a fact or a state.",
+      "ms": "opens = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “in 1998”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「in 1998」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"in 1998\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “in 1998”."
+     }
+    },
+    {
+     "text": "was opening",
+     "meaning": {
+      "en": "was opening = something in progress at a past moment.",
+      "ja": "was opening ＝ 過去のある時に進行中だったこと。",
+      "ja_en": "was opening = something in progress at some time in the past.",
+      "ms": "was opening = perkara yang sedang berlaku pada satu masa lampau."
+     },
+     "why": {
+      "en": "The past continuous is for something in progress at a past moment. That does not fit “in 1998”.",
+      "ja": "過去進行形は過去のある時に進行中だったことに使います。「in 1998」とは合いません。",
+      "ja_en": "The past continuous is used for something in progress at some time in the past. It does not fit \"in 1998\".",
+      "ms": "Past continuous digunakan untuk perkara yang sedang berlaku pada satu masa lampau. Itu tidak sesuai dengan “in 1998”."
+     }
+    }
+   ],
+   "corrected": "The company opened its first store in 1998 and has grown every year since.",
+   "rule": {
+    "en": "A report moves between tenses: what happened (past simple), what came before it (had done), what has changed since (has done), and what comes next (will).",
+    "ja": "報告では時制が変わります。起きたこと（過去形）、その前のこと（had done）、その後変わったこと（has done）、次にすること（will）です。",
+    "ja_en": "In a report the tenses change: what happened (past tense), what was before it (had done), what has changed since (has done), what to do next (will).",
+    "ms": "Laporan bergerak antara kala: apa yang berlaku (past simple), apa yang berlaku sebelumnya (had done), apa yang berubah sejak itu (has done), dan apa seterusnya (will)."
+   }
+  },
+  {
+   "id": "ta-37",
+   "type": "fix",
+   "band": 4,
+   "topic": "story",
+   "context": "Company profile: up to today",
+   "sentence": "Since then it [expanded] into four countries, and now it is looking at Vietnam.",
+   "options": [
+    {
+     "text": "has expanded",
+     "meaning": {
+      "en": "has expanded = the time up to now: experience, result or amount.",
+      "ja": "has expanded ＝ 今までの経験・結果・量。",
+      "ja_en": "has expanded = experience, result or amount up to now.",
+      "ms": "has expanded = masa hingga sekarang: pengalaman, hasil atau jumlah."
+     },
+     "why": {
+      "en": "“Since then” points to the time up to now: experience, result or amount, so use the present perfect.",
+      "ja": "「Since then」から、今までの経験・結果・量だとわかります。現在完了形を使います。",
+      "ja_en": "From \"Since then\", we know it is experience, result or amount up to now. Use the present perfect.",
+      "ms": "“Since then” menunjukkan masa hingga sekarang: pengalaman, hasil atau jumlah, jadi gunakan present perfect."
+     }
+    },
+    {
+     "text": "expands",
+     "meaning": {
+      "en": "expands = something repeated, a fact or a state.",
+      "ja": "expands ＝ くり返すこと・事実・状態。",
+      "ja_en": "expands = something repeated, a fact or a state.",
+      "ms": "expands = perkara yang berulang, fakta atau keadaan."
+     },
+     "why": {
+      "en": "The present simple is for something repeated, a fact or a state. That does not fit “Since then”.",
+      "ja": "現在形はくり返すこと・事実・状態に使います。「Since then」とは合いません。",
+      "ja_en": "The present tense is used for something repeated, a fact or a state. It does not fit \"Since then\".",
+      "ms": "Present simple digunakan untuk perkara yang berulang, fakta atau keadaan. Itu tidak sesuai dengan “Since then”."
+     }
+    },
+    {
+     "text": "had expanded",
+     "meaning": {
+      "en": "had expanded = something finished before another past moment.",
+      "ja": "had expanded ＝ 過去のある時より前に終わっていたこと。",
+      "ja_en": "had expanded = something finished before some time in the past.",
+      "ms": "had expanded = perkara yang selesai sebelum satu masa lampau yang lain."
+     },
+     "why": {
+      "en": "The past perfect is for something finished before another past moment. That does not fit “Since then”.",
+      "ja": "過去完了形は過去のある時より前に終わっていたことに使います。「Since then」とは合いません。",
+      "ja_en": "The past perfect is used for something finished before some time in the past. It does not fit \"Since then\".",
+      "ms": "Past perfect digunakan untuk perkara yang selesai sebelum satu masa lampau yang lain. Itu tidak sesuai dengan “Since then”."
+     }
+    }
+   ],
+   "corrected": "Since then it has expanded into four countries, and now it is looking at Vietnam.",
+   "rule": {
+    "en": "A report moves between tenses: what happened (past simple), what came before it (had done), what has changed since (has done), and what comes next (will).",
+    "ja": "報告では時制が変わります。起きたこと（過去形）、その前のこと（had done）、その後変わったこと（has done）、次にすること（will）です。",
+    "ja_en": "In a report the tenses change: what happened (past tense), what was before it (had done), what has changed since (has done), what to do next (will).",
+    "ms": "Laporan bergerak antara kala: apa yang berlaku (past simple), apa yang berlaku sebelumnya (had done), apa yang berubah sejak itu (has done), dan apa seterusnya (will)."
+   }
+  }
+ ]
+}
